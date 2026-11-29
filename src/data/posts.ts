@@ -17011,6 +17011,10 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
     author: "Andrew",
     date: "2026-03-09",
     updated: "2026-11-28",
+    youtubeId: "D6kWzs3ksYM",
+    youtubeTitle: "Why One Big RRSP Withdrawal Costs You Thousands",
+    youtubeUploadDate: "2026-11-29T14:00:00-05:00",
+    youtubeDuration: "PT5M7S",
     excerpt: "In Canada, the 2026 OAS clawback starts at $95,323 of net income. You repay 15% of every dollar above it.",
     image: "/images/blog/oas-gis-clawback-canada.png",
     content: `<div class="container">
