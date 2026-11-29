@@ -1,6 +1,6 @@
 import { batchFooter, batchPost } from './types';
 
-const D = '2026-11-28';
+const D = '2026-11-29';
 const HUB = '/category/investing/passive-etf/';
 const VGRO = 'https://www.vanguard.ca/en/product/etf/asset-allocation/9579/vanguard-growth-etf-portfolio';
 const VFACTS = 'https://fund-docs.vanguard.com/VGRO_Growth_ETF_Portfolio_ETF_9579_EN_FACTS.pdf';
@@ -37,7 +37,7 @@ const content = `<div class="container">
             <li><a href="#choose">How to choose</a></li>
             <li><a href="#faq">FAQ</a></li>
         </ul>
-    </div>
+    </nav>
 
     <h2 id="same">What do VGRO and XGRO have in common?</h2>
     <p>Both are asset-allocation ETFs that aim for the same split, hold a handful of other index ETFs and charge the same management fee. Vanguard says VGRO's sub-advisor will strive to maintain a long-term mix of approximately 80% equity and 20% fixed income, and BlackRock says XGRO targets a strategic asset allocation of 80% equity and 20% fixed income.</p>

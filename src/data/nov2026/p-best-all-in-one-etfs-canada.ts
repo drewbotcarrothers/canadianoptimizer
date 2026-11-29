@@ -1,6 +1,6 @@
 import { batchFooter, batchPost } from './types';
 
-const D = '2026-11-28';
+const D = '2026-11-29';
 const HUB = '/category/investing/passive-etf/';
 const VEQT = 'https://www.vanguard.ca/en/product/etf/asset-allocation/9692/vanguard-all-equity-etf-portfolio';
 const VGRO = 'https://www.vanguard.ca/en/product/etf/asset-allocation/9579/vanguard-growth-etf-portfolio';
@@ -48,7 +48,7 @@ const content = `<div class="container">
             <li><a href="#choose">How to choose</a></li>
             <li><a href="#faq">FAQ</a></li>
         </ul>
-    </div>
+    </nav>
 
     <h2 id="method">How we compared the all-in-one ETFs</h2>
     <p>We compared the Vanguard and iShares families because both offer four risk levels from all-equity down to 40% stocks, and we took each fund's figures from its own issuer page, adding the VGRO ETF Facts and Vanguard's fee-cut press release for the 2025 fee cuts and the March 2026 expense date. Nothing here is ranked by past returns, because a fund's recent return says little about its next ten years and the funds started in different years.</p>

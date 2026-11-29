@@ -1,6 +1,6 @@
 import { batchFooter, batchPost } from './types';
 
-const D = '2026-11-28';
+const D = '2026-11-29';
 const HUB = '/category/credit-cards/balance-transfer-low-interest/';
 const DC = 'https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-consolidation.html';
 const PL = 'https://www.canada.ca/en/financial-consumer-agency/services/loans/personal-loans.html';
@@ -38,7 +38,7 @@ const content = `<div class="container">
             <li><a href="#ask">What to ask before you accept</a></li>
             <li><a href="#faq">FAQ</a></li>
         </ul>
-    </div>
+    </nav>
 
     <h2 id="how">How do a balance transfer and a consolidation loan work?</h2>
     <p>A balance transfer moves debt from one or more credit cards to a new card with a lower or 0% introductory rate, and a consolidation loan is a new loan that pays the cards off and replaces them with one fixed payment. The FCAC lists both, along with lines of credit and home equity products, as ways to combine debts into one.</p>
