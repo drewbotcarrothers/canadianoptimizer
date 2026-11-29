@@ -1,0 +1,7 @@
+
+> site@0.1.0 content:figures
+> node scripts/content/figures.mjs check vgro-vs-xgro-canada best-all-in-one-etfs-canada balance-transfer-vs-consolidation-loan-canada --date 2026-11-29
+
+vgro-vs-xgro-canada: PASS {"numbers":153,"rows":144,"missing":0,"sourced":69,"example":8,"derived":67,"unclassified":0,"sources":4}
+best-all-in-one-etfs-canada: PASS {"numbers":177,"rows":165,"missing":0,"sourced":60,"example":8,"derived":97,"unclassified":0,"sources":11}
+balance-transfer-vs-consolidation-loan-canada: PASS {"numbers":156,"rows":150,"missing":0,"sourced":32,"example":74,"derived":44,"unclassified":0,"sources":5}
