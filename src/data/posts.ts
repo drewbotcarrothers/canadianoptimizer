@@ -17010,178 +17010,222 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
     categorySlug: "retirement",
     author: "Andrew",
     date: "2026-03-09",
-    updated: "2026-09-26",
-    excerpt: "For every dollar above $90,997 in net income, the government takes back 15 cents of your OAS — on top of your regular income tax.",
+    updated: "2026-11-28",
+    excerpt: "In Canada, the 2026 OAS clawback starts at $95,323 of net income. You repay 15% of every dollar above it.",
     image: "/images/blog/oas-gis-clawback-canada.png",
     content: `<div class="container">
-<div class="hook"><strong>For every dollar above $90,997 in net income, the government takes back 15 cents of your OAS — on top of your regular income tax.</strong> That means a <strong>15% additional tax rate</strong> on income in the clawback zone, reducing an already tight retirement budget. For high-income retirees, this can escalate quickly: hit $148,000 net income, and you've lost 100% of your OAS, permanently.</div>
-<p>Old Age Security (OAS) is a cornerstone of Canadian retirement, but the clawback rules confuse most people — and confusion costs money. This guide reveals how OAS works, when the clawback kicks in, and five concrete strategies to keep more of what you've earned.</p>
-<h2>How Old Age Security Works</h2>
-<p>OAS is fundamentally different from CPP. While <a href="/blog/cpp-when-to-take-canada/">CPP</a> is <strong>contributory</strong> (based on what you paid in), OAS is funded from <strong>general tax revenue</strong> and is based purely on <strong>residency</strong>. You don't need any employment history to receive OAS — only time lived in Canada.</p>
-<p>To qualify for OAS at age 65, you must have been a Canadian resident for at least <strong>40 years</strong> after age 18. If you have fewer than 40 years but at least 10 years of residency, you receive a partial OAS benefit — prorated on your residency years. This matters for Canadians who immigrated later in life.</p>
-<p>The amount paid has nothing to do with your earnings history. Everyone with the same age and residency receives the same base OAS payment — though individual circumstances (income clawback, marital status) affect the net amount received.</p>
-<h3>2026 OAS Payment Amounts</h3>
-<p>In 2026, the base OAS payment is approximately:</p>
+<div class="hook"><strong>In Canada, Old Age Security (OAS) recovery tax for the 2026 income year takes 15% of net world income above $95,323.</strong> That income sets the recovery tax on OAS paid from July 2027 to June 2028. A dollar of interest, a Registered Retirement Income Fund (RRIF) payment or a pension above the line costs 15 cents of OAS. A Tax-Free Savings Account (TFSA) withdrawal costs none.</div>
+<p>This page is for people in Canada who receive Old Age Security, or who will. It sits with the other <a href="/category/retirement/">Retirement</a> guides. The dollar figures come from the Service Canada and Canada Revenue Agency pages linked under Sources. The worked example is labelled, and the arithmetic is shown.</p>
+<div class="callout">
+<strong>Key takeaways:</strong>
 <ul>
-<li><strong>Ages 65–74:</strong> approximately <strong>$727 per month</strong> ($8,724 annually)</li>
-<li><strong>Ages 75 and older:</strong> approximately <strong>$800 per month</strong> ($9,600 annually), reflecting a <strong>10% increase introduced in 2022</strong></li>
+<li>For 2026 income, the OAS recovery tax starts at $95,323 and is 15% of net world income above that line. The October to December figures for a full clawback are final: $155,320 (ages 65 to 74) and $161,320 (75 and over).</li>
+<li>October to December 2026 maximum OAS is $762.50 a month at 65 to 74 and $838.75 at 75 and over. The 10% increase at 75 has been in place since July 2022.</li>
+<li>Above the 2026 line, each extra dollar costs 20.7 cents of OAS if it is an eligible dividend, 17.25 cents if it is a non-eligible dividend, 15 cents if it is interest, an RRIF or a pension, 7.5 cents if it is a capital gain, and nothing if it is a TFSA withdrawal.</li>
+<li>The recovery tax is estimated again from each year's reported income. A high year does not end OAS for later years.</li>
+<li>The Guaranteed Income Supplement (GIS) uses a much lower income test. TFSA withdrawals do not count toward OAS or GIS.</li>
 </ul>
-<p>These amounts are indexed quarterly to inflation, so they increase slightly each quarter. The figures above are estimates for mid-2026 and will be higher by year-end. The July to September 2026 amounts, and the recovery threshold for July 2026 to June 2027, are in <a href="/blog/oas-eligibility-deferral-canada/">OAS eligibility, deferral, and the age-75 increase</a>.</p>
-<h2>The OAS Clawback: How It Works</h2>
-<p>Here's where retirement planning gets thorny. If your <strong>net income</strong> (line 23600 on your tax return) exceeds a threshold, Service Canada reclaims part of your OAS benefit. In 2026, the clawback threshold is approximately <strong>$90,997</strong>.</p>
-<h3>The Clawback Formula</h3>
-<p>For every dollar of net income above the threshold, you lose <strong>15 cents of OAS</strong>. This applies until your OAS is entirely clawed back.</p>
-<p>Let's work through an example:</p>
-<div class="example-box">
-<strong>Example: OAS Clawback Calculation</strong>
-<p>Sarah turns 65 in 2026. Her OAS entitlement is $727/month ($8,724 annually). Her net income is $110,000.</p>
-<p>Income above threshold: $110,000 - $90,997 = $19,003</p>
-<p>Clawback amount: $19,003 × 15% = $2,850</p>
-<p>OAS received: $8,724 - $2,850 = <strong>$5,874 annually</strong> ($490/month)</p>
-<p>That's a loss of $2,850 per year — effectively a 15% tax on income between $90,997 and the clawback threshold, <em>on top</em> of regular income tax.</p>
 </div>
-<h3>Full Clawback: The Point of No Return</h3>
-<p>Keep accumulating income, and you hit complete clawback. Using 2026 amounts, your OAS is fully clawed back at approximately <strong>$148,000 net income</strong>.</p>
-<p>Here's the critical part: <strong>once your income exceeds $148,000, you receive $0 OAS for that entire year</strong>. Even if income drops back below that in future years, the benefit doesn't automatically reinstate — you must apply for reinstatement.</p>
-<p>For high-income retirees, this creates a cliff: every extra dollar of income between roughly $91,000 and $148,000 faces a 50%+ marginal tax rate (15% clawback plus combined federal and provincial income tax).</p>
-<h2>Strategy 1: Withdraw from Your TFSA, Not Your RRSP</h2>
-<p>This is the most powerful clawback-minimization tool available to you. <strong>TFSA withdrawals don't count as income.</strong> They never have, and they never will. This is the whole point of the TFSA — tax-free growth with no income test for benefits.</p>
-<p>If you have $200,000 in a TFSA and $100,000 in an RRSP, prioritize drawing from the TFSA first in retirement. The TFSA withdrawal doesn't trigger OAS clawback, while the RRSP withdrawal does.</p>
-<p>Conversely, if you're in the clawback zone and need cash, liquidating your TFSA is almost always better than liquidating your RRSP or non-registered investments. No income impact, no clawback trigger.</p>
-<div class="warning-box">
-<strong>Important:</strong> Every dollar withdrawn from an RRSP is added to your net income. If you're clawing back at 15% on the OAS, plus paying marginal tax on that RRSP withdrawal, you're losing 50%+ of the withdrawn amount in taxes and benefit reductions combined.
-</div>
-<h2>Strategy 2: Spousal RRSP and Pension Income Splitting</h2>
-<p>If one spouse has substantially higher income than the other, <strong>spousal RRSP contributions</strong> and <strong>pension income splitting</strong> are powerful equalizers.</p>
-<h3>Spousal RRSP</h3>
-<p>When a high-income earner contributes to a spousal RRSP (using their own deduction limit), the contribution is added to the higher earner's income, but the withdrawal in retirement comes out in the lower-earning spouse's name. This splits income in retirement.</p>
-<p>Example: David (high earner) contributes $20,000 to a spousal RRSP in 2026. David's income is reduced by $20,000 for tax purposes. When his wife Rachel withdraws from that spousal RRSP in retirement, it's her income, not his. This shifts income from the high-earning spouse to the lower-earning spouse, reducing overall OAS clawback.</p>
-<h3>Pension Income Splitting</h3>
-<p>If you receive <strong>eligible pension income</strong> (RRIF withdrawals, annuity payments, CPP), you can split up to 50% of that income with your spouse. This is done on your tax return and reduces the income-earner's net income, lowering OAS clawback.</p>
-<p>You don't have to have been married during your earning years for pension income splitting to apply — only at the time you claim the deduction. This is powerful for second marriages where one spouse has a much larger pension.</p>
-<h2>Strategy 3: RRSP Meltdown (Managed RRSP Collapse)</h2>
-<p>This advanced strategy works when you're in low-income years and have a large RRSP balance. The idea: collapse your RRSP strategically during years when your income is low (and you're not yet receiving OAS), withdraw the funds, pay the withholding tax and income tax, and keep the cash outside the RRSP.</p>
-<p>Why? Because RRSP withdrawals in future years (when OAS is active) trigger clawback. If you can withdraw large RRSP amounts while you're 60–64 and income is temporarily low, you avoid the OAS clawback zone later.</p>
-<p>This only makes sense if you can stomach the upfront tax hit. Withdrawing $100,000 from an RRSP might incur $40,000+ in immediate taxes. But if that withdrawal would otherwise trigger $15,000+ in annual OAS clawback for 20 years, the math works.</p>
-<p>Consult a tax professional before attempting this — it requires careful timing and modeling.</p>
-<h2>Strategy 4: Capital Gains Harvesting and Tax-Loss Selling</h2>
-<p>Non-registered investment income — capital gains, interest, and dividends — all count as net income for OAS clawback purposes. But the tax treatment differs:</p>
+<nav aria-label="On this page">
 <ul>
-<li><strong>Capital gains:</strong> Only 50% of realized gains are taxable income. Recognize gains in years when you're below the clawback threshold to stay under the radar.</li>
-<li><strong>Eligible dividends:</strong> Taxed at preferential rates due to the dividend tax credit, but still count toward net income.</li>
-<li><strong>Interest income:</strong> Fully taxable, worst case for net income.</li>
+<li><a href="#threshold">2026 OAS threshold</a></li>
+<li><a href="#income-test">Income the tax uses</a></li>
+<li><a href="#extra-dollar">Cost of each extra dollar</a></li>
+<li><a href="#example">A $60,000 withdrawal, two ways</a></li>
+<li><a href="#payments">October to December 2026 payments</a></li>
+<li><a href="#full">When OAS is fully repaid</a></li>
+<li><a href="#gis">GIS, the Allowance and the survivor benefit</a></li>
+<li><a href="#lower">How to lower the income test</a></li>
+<li><a href="#year-end">Before December 31</a></li>
+<li><a href="#faq">FAQ</a></li>
 </ul>
-<p>Reposition your non-registered portfolio to generate more capital gains and fewer interest payments. Bond interest or GIC interest hits hard on the income test. Dividend-paying Canadian stocks or growth stocks (creating capital gains) are more OAS-friendly.</p>
-<p>Also, use tax-loss selling: if you have non-registered losses, realize them in high-income years to offset gains and reduce net income.</p>
-<h2>Strategy 5: Defer OAS and Increase the Benefit</h2>
-<p>You don't have to claim OAS at 65. You can defer it up to age 70, and your benefit increases by <strong>0.6% per month</strong>, or <strong>7.2% per year</strong>. At age 70, you receive a <strong>36% higher OAS payment</strong> than you would at 65.</p>
-<p>This strategy is particularly valuable if you're in the clawback zone. By deferring OAS, you reduce your income in years 65–70 (no OAS payment), potentially dropping below the clawback threshold and improving other benefits (<a href="/blog/oas-gis-income-stacking-canada/">GIS</a>, depending on circumstances). Then, at 70, you claim a much larger OAS payment.</p>
-<p>Deferral also acts as longevity insurance: the higher payment at 70 is guaranteed for life, providing better income if you live into your 80s and beyond.</p>
-<div class="tip-box">
-<strong>Pro Tip:</strong> If your income is above $148,000 (full clawback) and you're still working, deferring OAS until 70 is nearly a no-brainer. Years 65–70 you'd get zero OAS anyway due to the clawback; defer officially and take a 36% increase at 70 when your income hopefully drops after retirement.
-</div>
-<h2>Guaranteed Income Supplement (GIS): Low-Income Retirees' Secret Weapon</h2>
-<p>If your net income is low, you might qualify for the <strong>Guaranteed Income Supplement (GIS)</strong>, which tops up your OAS to a higher level. GIS is strictly <strong>income-tested</strong> — the lower your income, the more you receive. For low-income retirees, GIS is often more valuable than OAS itself.</p>
-<h3>GIS Eligibility and Amounts (2026)</h3>
-<p>You must be receiving OAS to qualify for GIS. Income thresholds are aggressive:</p>
-<ul>
-<li><strong>Single person:</strong> Maximum GIS is approximately <strong>$1,086 per month</strong> ($13,032 annually) if your net income is below approximately $20,000.</li>
-<li><strong>Married couple (both receiving OAS):</strong> Thresholds and amounts differ. Combined income limits apply.</li>
-</ul>
-<p>GIS is <strong>non-taxable income</strong>, unlike OAS. This is a critical difference: a dollar of GIS is worth more than a dollar of OAS because GIS doesn't count as taxable income.</p>
-<h3>GIS Clawback: The 50-Cent Rule</h3>
-<p>As your income rises above zero, GIS is reduced by <strong>50 cents for every dollar of income</strong>. This is steeper than OAS clawback (15%), which means higher-income seniors can lose GIS eligibility quickly.</p>
-<p>Important: <strong>TFSA withdrawals don't count as income for GIS purposes</strong>. This matters hugely. A senior with a low income but a substantial TFSA can draw from the TFSA without triggering GIS clawback — a powerful advantage.</p>
-<div class="example-box">
-<strong>Example: GIS and TFSA Strategy</strong>
-<p>Margaret is 72, receiving OAS and GIS. Her net income (from a small pension) is $18,000, allowing her to receive the maximum GIS of about $1,086/month. She has $150,000 in a TFSA.</p>
-<p>If Margaret withdrew $20,000 from an RRSP, her net income would rise to $38,000, and she'd lose significant GIS (50¢ per dollar). But if she withdraws $20,000 from her TFSA instead, her net income stays at $18,000, GIS remains unchanged, and she has the cash she needs.</p>
-</div>
-<h2>The Allowance and Allowance for the Survivor</h2>
-<p>Canadians aged 60–64 who don't yet qualify for OAS have a separate program: <strong>The Allowance</strong>. This is only available to spouses or common-law partners of OAS recipients, and it provides income support between ages 60 and 65.</p>
-<p><strong>The Allowance for the Survivor</strong> is similar but for widows and widowers aged 60–64 of deceased OAS recipients.</p>
-<p>Like GIS, the Allowance is income-tested and non-taxable. It bridges the gap for lower-income individuals until OAS kicks in at 65.</p>
-<h2>Five Strategies to Minimize OAS Clawback: Quick Reference</h2>
+</nav>
+
+<h2 id="threshold">What is the OAS clawback threshold in Canada for 2026?</h2>
+<p>For the 2026 income year in Canada, you repay 15% of Old Age Security once net world income is above $95,323. That repayment is the recovery tax on OAS paid from July 2027 to June 2028. The same page lists the two earlier income years, because the tax always follows the calendar year before the July-to-June payment period.</p>
 <table>
+<caption>OAS recovery tax thresholds, Service Canada recovery tax page, checked November 28, 2026. Amounts in Canadian dollars.</caption>
 <thead>
-<tr>
-<th>Strategy</th>
-<th>Best For</th>
-<th>Complexity</th>
-<th>Potential Savings</th>
-</tr>
+<tr><th>Income year</th><th>Recovery tax period</th><th>Minimum income</th><th>Full repayment, age 65 to 74</th><th>Full repayment, age 75 and over</th></tr>
 </thead>
 <tbody>
-<tr>
-<td>TFSA Withdrawal Priority</td>
-<td>Anyone with TFSA savings; anyone in clawback zone</td>
-<td>Low</td>
-<td>15% of withdrawals (OAS clawback only)</td>
-</tr>
-<tr>
-<td>Spousal RRSP &amp; Pension Income Splitting</td>
-<td>Couples with unequal incomes</td>
-<td>Medium</td>
-<td>$1,000–$5,000+ per year depending on income split</td>
-</tr>
-<tr>
-<td>RRSP <a href="/blog/rrsp-meltdown-strategy/">Meltdown</a></td>
-<td>Large RRSP, low income years 60–64</td>
-<td>High</td>
-<td>Avoiding 15% clawback on $50,000+ RRSP</td>
-</tr>
-<tr>
-<td>Capital Gains vs. Interest Income</td>
-<td>Non-registered portfolios; high-income retirees</td>
-<td>Medium</td>
-<td>$500–$2,000+ per year via better asset location</td>
-</tr>
-<tr>
-<td>Defer OAS to Age 70</td>
-<td>High-income retirees; those in full clawback zone; strong longevity</td>
-<td>Low</td>
-<td>36% higher benefit; escape clawback 5 years</td>
-</tr>
+<tr><td>2024</td><td>July 2025 to June 2026</td><td>$90,997</td><td>$148,451</td><td>$154,196</td></tr>
+<tr><td>2025</td><td>July 2026 to June 2027</td><td>$93,454</td><td>$152,062</td><td>$157,923</td></tr>
+<tr><td>2026</td><td>July 2027 to June 2028</td><td>$95,323</td><td>$155,320</td><td>$161,320</td></tr>
 </tbody>
 </table>
-<h2>Monitoring Your OAS: Check Your CRA Records</h2>
-<p>Service Canada determines your OAS eligibility and amount, but the CRA (Canada Revenue Agency) calculates your net income based on your tax return. Errors on either side can cost you money.</p>
-<p>Every year after you apply for OAS, Service Canada sends a <strong>Notice of Assessment (NOA)</strong> for OAS purposes. Review it carefully:</p>
+<p>The 2026 full-repayment amounts carry a footnote on the recovery tax page: from January to September they are estimates, and from October to December they are final. The minimum for 2026 income is $95,323. The opening sentence of that page still quotes $93,454, which is the 2025 minimum in the table, not the 2026 line.</p>
+<p>The page's reference example uses 2025 income. Income of $100,000 in 2025 produces a repayment of $981.90 for July 2026 to June 2027:</p>
+<p>$100,000 − $93,454 = $6,546</p>
+<p>$6,546 × 0.15 = $981.90</p>
+<p>The page says that example is for reference. A resident works the repayment on the chart for line 23500 of the federal worksheet. The rate in the example is the same 15%.</p>
+
+<h2 id="income-test">Which income does the OAS recovery tax use in Canada?</h2>
+<p>The OAS recovery tax in Canada uses net income, after a short list of adjustments, not taxable income. On the CRA line 23500 page, you may have to repay OAS (line 11300) or net federal supplements (line 14600) when this result is over the year's threshold: line 23400, minus line 11700 and line 12500, plus line 21300 or a repayment of RDSP income included on line 23200 (or both).</p>
+<p>The line 23500 page, read for this update, compares that result with $93,454. That is the 2025 income-year threshold. The 2026 income-year threshold of $95,323 is the minimum on the recovery tax table above. OAS itself is taxable income. The payments page says the pension is subject to recovery tax when individual net annual income is higher than the net world income threshold for the year.</p>
+<p>Recovery tax already withheld appears in box 22 of the T4A(OAS). The CRA says to claim that box 22 amount on line 43700, not on line 23200. The repayment calculated for the year goes on line 23500. The recovery tax page says you receive a letter that sets out the recovery tax withheld from OAS payments.</p>
+
+<h2 id="extra-dollar">How much OAS does each extra $1 cost above the threshold?</h2>
+<p>Once income is already above the OAS threshold in Canada, the recovery tax takes 15% of each extra dollar that enters the income test. The cash you received is not always the dollar that enters the test. Eligible dividends are grossed up to 138%, other-than-eligible dividends to 115%, and a capital gain is generally included at one-half. A TFSA withdrawal adds nothing.</p>
+<table>
+<caption>How much OAS each extra $1 costs above the threshold. Gross-up and inclusion rates are from the CRA. The cents are those rates times the 15% recovery tax.</caption>
+<thead>
+<tr><th>Extra dollar, once you are over the line</th><th>What enters the OAS income test</th><th>OAS repaid per $1</th></tr>
+</thead>
+<tbody>
+<tr><td>Eligible dividend</td><td>138% of the cash (line 12000)</td><td>20.7 cents</td></tr>
+<tr><td>Other-than-eligible dividend</td><td>115% of the cash (lines 12000 and 12010)</td><td>17.25 cents</td></tr>
+<tr><td>Interest, RRSP or RRIF withdrawal, pension</td><td>100% of the cash</td><td>15 cents</td></tr>
+<tr><td>Capital gain</td><td>Generally one-half</td><td>7.5 cents</td></tr>
+<tr><td>TFSA withdrawal</td><td>Nothing</td><td>0 cents</td></tr>
+</tbody>
+</table>
+<p>The 20.7 cents is 1.38 × 15%. The 17.25 cents is 1.15 × 15%. The 7.5 cents is one-half × 15%. Interest, a Registered Retirement Savings Plan (RRSP) withdrawal, an RRIF payment and a pension are included in full, so they cost 15 cents. The CRA dividend page says you may claim a dividend tax credit on line 40425. That credit can reduce tax payable. The recovery tax still uses the grossed-up amount. Eligible dividends are the least friendly of these dollars for OAS, not the most. More on the gross-up is in <a href="/blog/dividends-oas-clawback-canada/">dividends and the OAS clawback</a>.</p>
+<p>The CRA capital-gains definitions page says the inclusion rate is generally one-half. The sentence on that page is written for 2025. On March 21, 2025, the government cancelled the proposed increase to two-thirds. This table uses one-half for that reason. A TFSA is the zero row: the CRA says income earned in a TFSA, and withdrawals from it, do not affect OAS, GIS or Employment Insurance.</p>
+
+<h2 id="example">What does one large RRSP withdrawal do to OAS in 2026?</h2>
+<p>In Canada, for the 2026 income year, taking a $60,000 RRSP withdrawal on top of $80,000 of other net income produces $140,000 and an OAS repayment of $6,701.55. The same $60,000 spread as $20,000 a year over three years produces $100,000 each year, a repayment of $701.55 a year, and $2,104.65 in total. Spreading the withdrawal keeps $4,596.90 more OAS.</p>
+<div class="example-box">
+<p><strong>Example (illustrative).</strong> One person, OAS recovery tax applying in each year, 2026 threshold held constant. Income tax is not included. Real thresholds are indexed, so holding $95,323 flat overstates the later repayments. That makes the savings figure conservative.</p>
+<p>All in one year: $80,000 + $60,000 = $140,000. ($140,000 − $95,323) × 15% = $6,701.55 repaid.</p>
+<p>Spread as $20,000 a year over three years: $80,000 + $20,000 = $100,000 each year. ($100,000 − $95,323) × 15% = $701.55 a year. Three years: $701.55 × 3 = $2,104.65.</p>
+<p>$6,701.55 − $2,104.65 = $4,596.90 more OAS kept by spreading the withdrawal.</p>
+</div>
+<p data-info-gain="true">The gap is $4,596.90 of OAS only. It is not a tax refund, and it ignores provincial tax, the federal brackets, and any change in the threshold after 2026. The point of the example is the shape: one spike is tested as one year, and three smaller years are tested three times.</p>
+
+<h2 id="payments">What is the maximum OAS payment in Canada for October to December 2026?</h2>
+<p>For October to December 2026, the maximum full OAS pension in Canada is $762.50 a month at ages 65 to 74, and $838.75 a month at 75 and over. In July 2022 the pension was permanently increased by 10% for people 75 and over. OAS is taxable income. If you lived in Canada for at least 10 years after age 18 but fewer than 40, you receive a partial pension, and the payments page says not to use the maximum table for that pension.</p>
+<p>Twelve months at the October to December 2026 rate is $9,150 at 65 to 74 ($762.50 × 12) and $10,065 at 75 and over ($838.75 × 12). A year that crosses a quarterly change will differ. OAS benefits will increase by 0.4% for January to March 2027. Payment rates are reviewed in January, April, July and October. They do not fall when the cost of living falls.</p>
+<p>You can start OAS at 65 or delay to 70. Waiting adds 0.6% for each month (7.2% a year), up to 36% at 70. The when-to-start page lists the October to December 2026 maximum at 70 as $1,037.00 a month. There is no benefit to waiting if you are eligible for GIS, or if you are already over 70. GIS and Allowance amounts do not increase when you delay OAS. If you are not receiving OAS, you cannot get GIS, and your spouse or common-law partner cannot apply for the Allowance. The start-date rules are in <a href="/blog/oas-eligibility-deferral-canada/">OAS eligibility and deferral</a>.</p>
+<table>
+<caption>Maximum full OAS if you delay, October to December 2026, from the when-to-start page. A partial pension is a fraction of these amounts.</caption>
+<thead>
+<tr><th>Age at start</th><th>Increase</th><th>Maximum monthly payment</th></tr>
+</thead>
+<tbody>
+<tr><td>65</td><td>None</td><td>$762.50</td></tr>
+<tr><td>66</td><td>7.2%</td><td>$817.40</td></tr>
+<tr><td>67</td><td>14.4%</td><td>$872.30</td></tr>
+<tr><td>68</td><td>21.6%</td><td>$927.20</td></tr>
+<tr><td>69</td><td>28.8%</td><td>$982.10</td></tr>
+<tr><td>70</td><td>36%</td><td>$1,037.00</td></tr>
+</tbody>
+</table>
+<p>A partial OAS pension equals the years you lived in Canada after age 18, divided by 40. You need at least 10 of those years if you live in Canada, and at least 20 if you live outside Canada. The page's example: 20 years after age 18 is 20 divided by 40, or 50% of the full pension. Once the pension has started, later years in Canada do not raise it.</p>
+
+<h2 id="full">At what income is OAS fully clawed back in Canada?</h2>
+<p>For 2026 income in Canada, OAS is fully repaid at $155,320 of net world income if you are 65 to 74, and at $161,320 if you are 75 or older. Those are the final October to December amounts on the recovery tax page. For 2025 income, recovered from July 2026 to June 2027, the full-repayment lines are $152,062 and $157,923. For 2024 income, recovered from July 2025 to June 2026, they are $148,451 and $154,196.</p>
+<p>The recovery tax is estimated again from the income you report for each calendar year. Reported net world income is used to estimate the repayment for the following payment period, and that amount is then divided into monthly deductions from OAS. A year above the full-repayment line means the pension is fully withheld for the July-to-June period that follows that year. The next year's income sets the next estimate. When that later income is lower, the withholding that starts the following July is lower with it.</p>
+
+<h2 id="gis">How much Guaranteed Income Supplement can you receive in Canada?</h2>
+<p>For October to December 2026, the maximum GIS in Canada is $1,138.90 a month if you are single, widowed or divorced and your income is less than $23,112. If your spouse or common-law partner receives a full OAS pension, the maximum is $685.56 a month when combined income is less than $30,528. The maximums are not a guarantee. The payment depends on income, and the payments page says to use the OAS estimator for an amount that is not the maximum.</p>
+<table>
+<caption>Maximum GIS, Allowance and Allowance for the Survivor, October to December 2026, from the OAS payments page. Income tests are annual net income.</caption>
+<thead>
+<tr><th>Benefit and situation</th><th>Income must be under</th><th>Maximum monthly payment</th></tr>
+</thead>
+<tbody>
+<tr><td>GIS, single, widowed or divorced</td><td>$23,112</td><td>$1,138.90</td></tr>
+<tr><td>GIS, spouse receives a full OAS pension</td><td>$30,528 combined</td><td>$685.56</td></tr>
+<tr><td>GIS, spouse receives the Allowance</td><td>$42,768 combined</td><td>$685.56</td></tr>
+<tr><td>GIS, spouse receives neither OAS nor the Allowance</td><td>$55,392 combined</td><td>$1,138.90</td></tr>
+<tr><td>Allowance, spouse receives GIS and full OAS</td><td>$42,768 combined</td><td>$1,448.06</td></tr>
+<tr><td>Allowance for the Survivor</td><td>$31,152</td><td>$1,726.18</td></tr>
+</tbody>
+</table>
+<p>GIS, the Allowance and the Allowance for the Survivor are not considered taxable income. For all three, the benefit is recalculated each July from net income in the previous calendar year. Payments can rise, fall or stop when that income changes. You generally need to be receiving OAS, be 65 or older, and live in Canada to receive GIS. The Allowance is for ages 60 to 64 when your spouse or common-law partner receives GIS. The Allowance for the Survivor is for a surviving spouse or common-law partner aged 60 to 64 who has not remarried or entered a new common-law relationship. Residence, citizenship and sponsorship rules are on the payments page. How to file is in <a href="/blog/how-to-apply-for-gis/">how to apply for GIS</a>. Whose income counts in a household is in <a href="/blog/oas-gis-income-stacking-canada/">OAS and GIS income stacking</a>.</p>
+
+<h2 id="lower">How do you lower the income OAS tests in Canada?</h2>
+<p>For the 2026 OAS recovery tax in Canada, the useful order is the one that keeps taxable dollars off the line, or moves them to a year or a spouse where the 15% does less harm. Start with the TFSA when you are near $95,323. Then time RRSP and RRIF withdrawals. Then, at 65 or older, split eligible pension income. Then watch the dividend gross-up in a non-registered account. Defer OAS to 70 only when income is already above the full-repayment line. Plan GIS on its own.</p>
+<ol>
+<li><strong>Use the TFSA first when you are near the line.</strong> A TFSA withdrawal is not income. The CRA says it does not affect OAS, GIS or Employment Insurance. An RRSP or RRIF withdrawal is income in full. How to hold spending money in the TFSA is in <a href="/blog/tfsa-retirement-strategy/">the TFSA retirement strategy</a>.</li>
+<li><strong>Spread and time RRSP and RRIF withdrawals.</strong> The income year is the calendar year. The illustrative example above is the whole argument: $60,000 in one year costs $6,701.55 of OAS at the 2026 threshold, and the same money over three years costs $2,104.65. A RRIF also has a minimum you cannot decline. If that minimum alone crosses $95,323, the recovery tax follows. See <a href="/blog/rrif-minimum-only-mistake/">the RRIF minimum</a> and the <a href="/blog/retirement-withdrawal-strategy/">withdrawal order</a>.</li>
+<li><strong>Split eligible pension income at 65 or older. Do not put CPP on that form.</strong> You and your spouse or common-law partner can elect, on Form T1032, to allocate up to 50% of eligible pension income. RRIF, life income fund and annuity payments qualify when the person transferring the income is 65 or older at the end of the year. A life annuity from a pension plan can qualify at any age. OAS, the Canada Pension Plan and the Quebec Pension Plan are not eligible. The allocation changes tests that use one person's net income, including the OAS repayment. It does not change a credit that uses both incomes together, such as the GST/HST credit. The form steps are in <a href="/blog/pension-income-splitting-canada/">pension income splitting</a>.</li>
+<li><strong>Watch the dividend gross-up against capital gains in a non-registered account.</strong> Above the threshold, an eligible dividend costs 20.7 cents of OAS per dollar of cash, a non-eligible dividend 17.25 cents, interest 15 cents, and a capital gain 7.5 cents. The dividend tax credit does not remove the gross-up from the OAS test.</li>
+<li><strong>Consider deferring OAS to 70 when income is already above the full-repayment line.</strong> For 2026 income that line is $155,320 (65 to 74) or $161,320 (75 and over). Deferral adds 0.6% a month, up to 36% at 70, which is a maximum of $1,037.00 a month on the October to December 2026 table. There is no benefit to delaying if you are eligible for GIS.</li>
+<li><strong>Plan GIS separately.</strong> GIS looks at a much lower income test, and TFSA withdrawals do not count. Delaying OAS does not increase GIS, and you cannot receive GIS in a year you are not receiving OAS.</li>
+</ol>
+<p>A spousal or common-law partner RRSP is a different tool from Form T1032. The contributor deducts the contribution, and it uses the contributor's RRSP deduction limit, not the annuitant's. The annuitant is the person who withdraws. If the contributor paid into any spousal RRSP in the year of the withdrawal, or in either of the two preceding calendar years, the CRA can include all or part of the withdrawal in the contributor's income. The CRA's tax tip is to leave that window clear when you want the withdrawal taxed to the annuitant. The couple reports the split on Form T2205. The contribution page's current note says contributions in 2024, 2025 or 2026 can pull a 2026 withdrawal back onto the contributor. That is the same window, applied to a 2026 withdrawal. Details are in <a href="/blog/spousal-rrsp-canada/">the spousal RRSP guide</a>.</p>
+<p>CPP pension sharing is also separate. Service Canada lets you share a CPP retirement pension with a spouse or common-law partner if you are both at least 60, you live together, and you have applied for CPP. If both of you contributed, the combined CPP does not increase. Service Canada says pension sharing is not the same as the CRA's pension income splitting. Because OAS recovery tax uses one person's net income, moving CPP from one return to the other can change each person's recovery tax. It does not take CPP out of the household.</p>
+<table>
+<caption>How each move changes the income OAS tests in Canada. No dollar "savings" column: the test result depends on the rest of the return.</caption>
+<thead>
+<tr><th>Move</th><th>How it lowers the OAS income test</th></tr>
+</thead>
+<tbody>
+<tr><td>TFSA withdrawal near the line</td><td>Adds $0 to net income. CRA says it does not affect OAS or GIS.</td></tr>
+<tr><td>Spread RRSP and RRIF withdrawals</td><td>Each calendar year is tested on its own. One spike sets one July-to-June recovery period.</td></tr>
+<tr><td>Pension income splitting at 65 or older</td><td>Up to 50% of eligible pension income can move on Form T1032. RRIF income can qualify. CPP and OAS cannot.</td></tr>
+<tr><td>Capital gains instead of dividends, in a non-registered account</td><td>A capital gain generally enters at one-half (7.5 cents of OAS). An eligible dividend enters at 138% (20.7 cents).</td></tr>
+<tr><td>Defer OAS to 70, only above the full-repayment line</td><td>The pension would be fully repaid for that income year. The later payment is up to 36% higher. GIS does not rise with the deferral.</td></tr>
+<tr><td>GIS planning</td><td>GIS uses the lower income limits in the table above and is recalculated each July. TFSA withdrawals do not count.</td></tr>
+</tbody>
+</table>
+
+<h2 id="year-end">What should you do before December 31 after a high-income year?</h2>
+<p>The OAS income year in Canada closes on December 31. A one-off spike in that calendar year, such as a large RRSP or RRIF withdrawal or a capital gain, is part of that year's net world income. The recovery tax withheld from OAS then runs from July of the following year through the next June. A spike in 2026 sets the withholding from July 2027 to June 2028, using the $95,323 threshold.</p>
+<p>If the next year's income will be substantially lower, you can ask the CRA to reduce the recovery tax withheld at source. The request is Form T1213(OAS), Request to Reduce Old Age Security Recovery Tax at Source, and it has to be in writing. The line 23500 page describes the case where income was over the threshold and the next year is expected to be substantially lower. Tax already withheld still shows in box 22 of the T4A(OAS), and the year's repayment is still calculated at line 23500. The form changes the withholding. It does not rewrite the year that already closed.</p>
+
+<h2 id="faq">FAQ</h2>
+<h3>What is the OAS clawback threshold for 2026?</h3>
+<p>In Canada, the OAS recovery tax for the 2026 income year starts at $95,323 of net world income. You repay 15% of income above that line. The repayment is taken from OAS paid from July 2027 to June 2028.</p>
+<h3>At what income is OAS fully clawed back?</h3>
+<p>For 2026 income in Canada, OAS is fully repaid at $155,320 if you are 65 to 74, and at $161,320 if you are 75 or older. Those October to December figures are final. The recovery tax is estimated again from each year's income, so a high year does not cancel OAS in later years.</p>
+<h3>Do TFSA withdrawals affect OAS?</h3>
+<p>No. The CRA says income earned in a TFSA, and withdrawals from it, do not affect Old Age Security, the Guaranteed Income Supplement or Employment Insurance in Canada.</p>
+<h3>Can I split CPP to avoid the clawback?</h3>
+<p>Form T1032 cannot move the Canada Pension Plan, the Quebec Pension Plan or OAS. Service Canada's CPP pension sharing is a separate program for spouses or common-law partners who are both at least 60 and living together. The combined CPP does not increase. Sharing can change whose return reports the CPP, and OAS recovery tax uses one person's net income, so each person's repayment can change. It does not remove the income from the household.</p>
+<h3>Do capital gains count toward the OAS clawback?</h3>
+<p>Yes, at the included half. The CRA says the capital-gains inclusion rate is generally one-half, and the proposed increase to two-thirds was cancelled. Above the 2026 OAS threshold in Canada, each dollar of capital gain costs 7.5 cents of OAS, because one-half of the gain is in the income test and the recovery tax is 15%.</p>
+<h3>How do I lower recovery tax after a one-time high-income year?</h3>
+<p>The income year closes on December 31, and that year's income sets OAS recovery tax withheld from July of the next year. If the next year will be substantially lower, ask the CRA with Form T1213(OAS) to reduce the recovery tax withheld at source. Amounts already withheld are in box 22 of the T4A(OAS), and the repayment is calculated at line 23500.</p>
+
+<h2>Sources</h2>
 <ul>
-<li>Is the net income figure accurate? It should match your most recent tax return's line 23600.</li>
-<li>Are years of residency in Canada correctly recorded? If you immigrated, verify the date.</li>
-<li>Is the OAS amount correct given your residency and age?</li>
+<li><a href="https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html">Service Canada: Old Age Security pension recovery tax</a>, checked November 28, 2026. Thresholds, the 15% rate, the 2025 reference example of $981.90, and the note that October to December amounts are final.</li>
+<li><a href="https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html">Service Canada: Old Age Security payment amounts</a>, checked November 28, 2026. October to December 2026 maximums, the age-75 increase, GIS, the Allowance, the Allowance for the Survivor, and the January to March 2027 increase of 0.4%.</li>
+<li><a href="https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html">Service Canada: When to start your OAS pension</a>, checked November 28, 2026. Deferral of 0.6% a month up to $1,037.00 at 70, the partial pension, and GIS.</li>
+<li><a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/pension-income-splitting/eligible-pension-income.html">CRA: Pension income splitting, eligible pension income</a>, checked November 28, 2026. Form T1032, the 50% limit, and income that does not qualify, including OAS and CPP/QPP.</li>
+<li><a href="https://www.canada.ca/en/services/benefits/publicpensions/cpp/share-cpp.html">Service Canada: CPP pension sharing</a>, checked November 28, 2026. A separate program from CRA pension income splitting.</li>
+<li><a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/what.html">CRA: What is a TFSA</a>, checked November 28, 2026. TFSA income and withdrawals do not affect OAS, GIS or EI.</li>
+<li><a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-23500-social-benefits-repayment.html">CRA: Line 23500, social benefits repayment</a>, checked November 28, 2026. The income test, T4A(OAS) box 22, and Form T1213(OAS).</li>
+<li><a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12000-taxable-amount-dividends-eligible-other-than-eligible-taxable-canadian-corporations.html">CRA: Line 12000, taxable amount of dividends</a>, checked November 28, 2026. Eligible dividends at 138%, other-than-eligible at 115%.</li>
+<li><a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/definitions-capital-gains.html">CRA: Definitions for capital gains</a>, checked November 28, 2026. Inclusion rate generally one-half.</li>
+<li><a href="https://www.pm.gc.ca/en/news/news-releases/2025/03/21/prime-minister-mark-carney-cancels-proposed-capital-gains-tax-increase">Prime Minister of Canada: cancellation of the proposed capital gains inclusion rate increase, March 21, 2025</a>, checked November 28, 2026.</li>
+<li><a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributing-your-spouse-s-common-law-partner-s-rrsps.html">CRA: Contributing to your spouse's or common-law partner's RRSPs</a>, checked November 28, 2026. The contributor deducts, using the contributor's own limit.</li>
+<li><a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/making-withdrawals/withdrawing-spousal-common-law-partner-rrsps.html">CRA: Withdrawing from spousal or common-law partner RRSPs</a>, checked November 28, 2026. Attribution in the year of withdrawal or the two preceding calendar years, and Form T2205.</li>
 </ul>
-<p>If you spot an error, contact Service Canada immediately. Also, file your tax return on time every year — if you don't file, Service Canada can't recalculate your OAS properly, and you might lose entitlements.</p>
-<h2>Action Steps for OAS and GIS Planning</h2>
-<p>Before age 65 (or whenever you plan to claim OAS):</p>
+
+<h2>Related reading</h2>
 <ul>
-<li><strong>Estimate your net income in retirement.</strong> Add up CPP, pension, investment income, and other sources. Use this estimate to see if you'll be in the clawback zone.</li>
-<li><strong>Build your TFSA strategically.</strong> If you haven't maximized TFSA room, prioritize it. Maximize TFSA before RRSP if you expect high retirement income.</li>
-<li><strong>Consider spousal income splitting if applicable.</strong> Run scenarios with a tax planner to see if spousal RRSP contributions or pension income splitting make sense for your household.</li>
-<li><strong>Assess RRSP meltdown feasibility.</strong> If you have a large RRSP and a window of low income (before OAS kicks in), talk to a tax professional about timing RRSP withdrawals.</li>
-<li><strong>Reposition non-registered investments.</strong> Replace interest-bearing assets (GICs, bonds) with dividend-paying or growth stocks if income is a concern.</li>
-<li><strong>Decide on deferral.</strong> If you're above $148,000 income or expect to be, strongly consider deferring OAS until 70.</li>
-<li><strong>Check your CRA and Service Canada records before age 65.</strong> Verify residency history, CPP and OAS eligibility, and correct any errors early.</li>
+<li><a href="/category/retirement/">Retirement guides</a></li>
+<li><a href="/blog/oas-eligibility-deferral-canada/">OAS eligibility and deferral</a></li>
+<li><a href="/blog/oas-gis-income-stacking-canada/">OAS and GIS income stacking</a></li>
+<li><a href="/blog/dividends-oas-clawback-canada/">Dividends and the OAS clawback</a></li>
+<li><a href="/blog/pension-income-splitting-canada/">Pension income splitting</a></li>
+<li><a href="/blog/rrif-minimum-only-mistake/">The RRIF minimum, and the OAS math</a></li>
+<li><a href="/blog/retirement-withdrawal-strategy/">Retirement withdrawal order</a></li>
+<li><a href="/blog/tfsa-retirement-strategy/">TFSA strategy in retirement</a></li>
+<li><a href="/blog/how-to-apply-for-gis/">How to apply for GIS</a></li>
+<li><a href="/blog/spousal-rrsp-canada/">Spousal RRSPs</a></li>
+<li><a href="/ebooks/retirement-guide/">The Canadian Retirement Guide</a></li>
+<li><a href="/ebooks/tax-guide/">How to Reduce Your Taxes &amp; Maximize Your Tax Refund</a></li>
 </ul>
-<p>OAS clawback is a hidden tax that most retirees don't anticipate. But with planning and the right strategies, you can substantially reduce its bite. The five approaches above aren't mutually exclusive — many high-income retirees combine multiple strategies for maximum tax efficiency. The earlier you start thinking about OAS and GIS, the more time you have to structure your retirement income optimally.</p>
-<p>Your goal isn't to avoid income in retirement — it's to organize that income wisely so you keep more of what you earn.</p>
 
-
-
-    <p><strong>Related:</strong> <a href="/blog/rrif-minimum-only-mistake/">Should you only take the RRIF minimum? The tax and OAS math</a> &middot; <a href="/blog/seniors-tax-credits-canada/">Tax credits for seniors: age amount, pension amount and more</a></p>
-
-    <div class="cta-section">
-<p><strong>Ready to Build Your Complete Retirement Plan?</strong></p>
-<p>Download <em>The Canadian Retirement Guide</em> — our free 71-page ebook covering everything from CPP optimization to estate planning.</p>
-<a class="cta-button" href="https://canadianoptimizer.com/ebooks/">Get the Free Ebook →</a>
+<div class="cta-section">
+<p><strong>The recovery tax is one decision inside a retirement income plan.</strong></p>
+<p><a href="/ebooks/retirement-guide/">The Canadian Retirement Guide</a> is the 2026 edition, 180 pages, $29 CAD. It covers how much you need, when to start CPP and OAS, workplace pensions, RRIF withdrawals and the order to draw your accounts.</p>
+<p>The filing side is <a href="/ebooks/tax-guide/">How to Reduce Your Taxes &amp; Maximize Your Tax Refund</a>, the 2026 tax year edition, $49 CAD.</p>
+<a class="cta-button" href="/ebooks/retirement-guide/">See the Retirement Guide</a>
 </div>
 
 <div class="article-footer">
 <p><strong>Disclaimer:</strong> This guide is for informational purposes only and does not constitute financial, legal, or tax advice. Canadian retirement rules are complex and subject to change. Always consult with a qualified financial planner or tax professional before making major retirement decisions.</p>
-<p><em>Last updated: March 2026. Based on 2026 CRA and Service Canada thresholds.</em></p>
+<p><em>Last updated: November 2026. Based on 2026 income-year thresholds from CRA and Service Canada.</em></p>
+<div class="footer-note">Published: March 9, 2026 | Updated: November 28, 2026 | Category: Retirement | Author: Andrew</div>
 </div>
-</div>`
+</div>
+`
   },
   {
     title: "Defined Benefit vs Defined Contribution Pensions in Canada",
