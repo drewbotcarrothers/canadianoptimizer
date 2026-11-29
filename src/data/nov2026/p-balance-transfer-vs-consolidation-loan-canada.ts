@@ -7,7 +7,7 @@ const PL = 'https://www.canada.ca/en/financial-consumer-agency/services/loans/pe
 const CC = 'https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/choose-credit-card.html';
 const PAY = 'https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/pay-off-credit-card.html';
 const OBSI = 'https://www.obsi.ca/en/news/posts/consumer-bulletin-things-to-consider-before-you-accept-a-balance-transfer-offer/';
-const disclaimer = `General education, not credit, debt or financial advice. How balance transfers and consolidation loans work, the usual length of promotional rates, the 35% annual limit on loan interest, the loss of promotional rates after a missed payment and the typical transfer fee range come from the Financial Consumer Agency of Canada (FCAC) and the Ombudsman for Banking Services and Investments (OBSI) pages listed under Sources, all read on November 28, 2026. The $8,000 balance, the $400 monthly payment, the 20.99%, 22.99%, 12.99% and 19.99% rates, the 0% promotion lengths and the 3% and 5% fees are our own example inputs, not offers from any lender; the results are our own month-by-month arithmetic using monthly interest, whereas real cards usually charge interest daily, so your statement will differ. Your own rates, fees and approval depend on your credit and the lender. Canadian Optimizer has no affiliate relationship with any lender and links to no paid credit product.`;
+const disclaimer = `General education, not credit, debt or financial advice. How balance transfers and consolidation loans work, the usual length of promotional rates, the 35% annual limit on loan interest, the loss of promotional rates after a missed payment and the typical transfer fee range come from the Financial Consumer Agency of Canada (FCAC) and the Ombudsman for Banking Services and Investments (OBSI) pages listed under Sources, all read on November 29, 2026. The $8,000 balance, the $400 monthly payment, the 20.99%, 22.99%, 12.99% and 19.99% rates, the 0% promotion lengths and the 3% and 5% fees are our own example inputs, not offers from any lender; the results are our own month-by-month arithmetic using monthly interest, whereas real cards usually charge interest daily, so your statement will differ. Your own rates, fees and approval depend on your credit and the lender. Canadian Optimizer has no affiliate relationship with any lender and links to no paid credit product.`;
 
 const content = `<div class="container">
 
@@ -44,7 +44,7 @@ const content = `<div class="container">
     <p>A balance transfer moves debt from one or more credit cards to a new card with a lower or 0% introductory rate, and a consolidation loan is a new loan that pays the cards off and replaces them with one fixed payment. The FCAC lists both, along with lines of credit and home equity products, as ways to combine debts into one.</p>
     <div class="table-wrapper">
         <table>
-            <caption>The two options side by side (FCAC and OBSI, read November 28, 2026)</caption>
+            <caption>The two options side by side (FCAC and OBSI, read November 29, 2026)</caption>
             <thead><tr><th></th><th>Balance transfer</th><th>Consolidation loan</th></tr></thead>
             <tbody>
                 <tr><td>Rate</td><td>A lower or 0% introductory rate, then the card's standard rate</td><td>A fixed or variable rate for the whole term</td></tr>
@@ -142,11 +142,11 @@ const content = `<div class="container">
 
     <h2>Sources</h2>
     <ul>
-        <li><a href="${DC}">Financial Consumer Agency of Canada: Debt consolidation</a>, reviewed November 28, 2026</li>
-        <li><a href="${PL}">Financial Consumer Agency of Canada: Personal loans</a>, reviewed November 28, 2026</li>
-        <li><a href="${CC}">Financial Consumer Agency of Canada: Choosing a credit card</a>, reviewed November 28, 2026</li>
-        <li><a href="${PAY}">Financial Consumer Agency of Canada: Paying off your credit card</a>, reviewed November 28, 2026</li>
-        <li><a href="${OBSI}">Ombudsman for Banking Services and Investments: Things to consider before you accept a balance transfer offer</a> (consumer bulletin, February 14, 2025), reviewed November 28, 2026</li>
+        <li><a href="${DC}">Financial Consumer Agency of Canada: Debt consolidation</a>, reviewed November 29, 2026</li>
+        <li><a href="${PL}">Financial Consumer Agency of Canada: Personal loans</a>, reviewed November 29, 2026</li>
+        <li><a href="${CC}">Financial Consumer Agency of Canada: Choosing a credit card</a>, reviewed November 29, 2026</li>
+        <li><a href="${PAY}">Financial Consumer Agency of Canada: Paying off your credit card</a>, reviewed November 29, 2026</li>
+        <li><a href="${OBSI}">Ombudsman for Banking Services and Investments: Things to consider before you accept a balance transfer offer</a> (consumer bulletin, February 14, 2025), reviewed November 29, 2026</li>
     </ul>
 
     <h2>Related reading</h2>
