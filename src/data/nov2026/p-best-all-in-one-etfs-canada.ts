@@ -13,7 +13,7 @@ const XCNS = 'https://www.blackrock.com/ca/investors/en/products/309484/ishares-
 const VFEE = 'https://www.vanguard.ca/content/dam/intl/americas/canada/en/documents/PressRelease_Vanguard_PriceChanges_Final.pdf';
 const VBUILT = 'https://www.vanguard.ca/en/latest-updates/built-for-investors';
 const VFACTS = 'https://fund-docs.vanguard.com/VGRO_Growth_ETF_Portfolio_ETF_9579_EN_FACTS.pdf';
-const disclaimer = `General education, not investment, tax or financial advice, and not a recommendation to buy any fund. Target mixes, fees, MERs, fund sizes, start dates, distribution schedules, asset mixes and country weights come from the Vanguard Canada and BlackRock Canada fund pages, the Vanguard ETF Facts document and the Vanguard fee-cut press release listed under Sources, all read on November 28, 2026; they change, so confirm them on the issuer pages before you buy. Vanguard's weights are dated October 31, 2026 and BlackRock's holdings November 25, 2026. The Canadian share of stocks for the iShares funds and the dollar costs are our own arithmetic on the published weights and rates, and the weights are rounded. Only the Vanguard and iShares asset-allocation families are compared; other providers are not covered. Past returns are not shown and do not predict future returns. Canadian Optimizer has no affiliate relationship with Vanguard or BlackRock and links to no paid investment product.`;
+const disclaimer = `General education, not investment, tax or financial advice, and not a recommendation to buy any fund. Target mixes, fees, MERs, fund sizes, start dates, distribution schedules, asset mixes and country weights come from the Vanguard Canada and BlackRock Canada fund pages, the Vanguard ETF Facts document and the Vanguard fee-cut press release listed under Sources, all read on November 29, 2026; they change, so confirm them on the issuer pages before you buy. Vanguard's weights are dated October 31, 2026 and BlackRock's holdings November 27, 2026. The Canadian share of stocks for the iShares funds and the dollar costs are our own arithmetic on the published weights and rates, and the weights are rounded. Only the Vanguard and iShares asset-allocation families are compared; other providers are not covered. Past returns are not shown and do not predict future returns. Canadian Optimizer has no affiliate relationship with Vanguard or BlackRock and links to no paid investment product.`;
 
 const content = `<div class="container">
 
@@ -68,7 +68,7 @@ const content = `<div class="container">
     <p>Each family offers the same four risk levels, and at every level the targets are identical, while the fees, MERs and Canadian weights differ slightly. Vanguard publishes VGRO, VBAL and VCNS as approximate targets, states VEQT's target as 100% equity, and BlackRock publishes strategic targets.</p>
     <div class="table-wrapper">
         <table>
-            <caption>Vanguard and iShares asset-allocation ETFs (issuer pages, read November 28, 2026)</caption>
+            <caption>Vanguard and iShares asset-allocation ETFs (issuer pages, read November 29, 2026)</caption>
             <thead><tr><th>Mix (stocks / bonds)</th><th>Vanguard</th><th>iShares</th><th>Management fee</th><th>MER (Vanguard / iShares)</th><th>Distributions (Vanguard / iShares)</th></tr></thead>
             <tbody>
                 <tr><td>100 / 0</td><td>VEQT</td><td>XEQT</td><td>0.17% / 0.17%</td><td>0.22% / 0.19%</td><td>Annually / quarterly</td></tr>
@@ -106,13 +106,13 @@ const content = `<div class="container">
     <p>This is the 80/20 pair for investors who want growth with a little ballast, and we compare the two fund by fund, bucket by bucket, in <a href="/blog/vgro-vs-xgro-canada/">VGRO vs XGRO</a>. The short version is that the MER gap of 0.22% against 0.19% is $30 a year on $100,000, so the mix, not the fee, should decide.</p>
 
     <h2 id="balanced">VBAL or XBAL: which 60/40 fund?</h2>
-    <p>Both target 60% stocks and 40% bonds. VBAL's page shows 60.53% in stocks and 39.45% in bonds as at October 31, 2026, with 17,362 bonds held and an effective yield to maturity of 4.2% on the bond side, while XBAL's holdings put about 26.8% in a Canadian universe bond ETF and the rest of its bonds in short-term corporate, US Treasury and US investment-grade ETFs.</p>
+    <p>Both target 60% stocks and 40% bonds. VBAL's page shows 60.53% in stocks and 39.45% in bonds as at October 31, 2026, with 17,362 bonds held and an effective yield to maturity of 4.2% on the bond side, while XBAL's holdings put 26.45% in a Canadian universe bond ETF and the rest of its bonds in short-term corporate, US Treasury and US investment-grade ETFs.</p>
     <p>The bonds are what separate these funds from the equity-heavy ones. Vanguard splits them into a Canadian aggregate bond ETF and two CAD-hedged foreign bond ETFs. BlackRock's list shows two Canadian-dollar bond ETFs and two US-dollar bond ETFs, and its page does not say whether the US-dollar ones are hedged. If currency swings on your bonds worry you, ask the issuer before you buy.</p>
     <p>XBAL's MER of 0.18% is the lowest in the table, 0.04 points below VBAL's 0.22%, which is $40 a year on $100,000. The funds suit people who are close enough to spending the money that a bad year in stocks would matter, or who simply want a smoother ride. See our <a href="/blog/stay-the-course-balanced-portfolios-canada/">guide to staying the course with balanced portfolios</a> for the behaviour side.</p>
 
     <h2 id="conservative">VCNS or XCNS: which 40/60 fund?</h2>
     <p>Both target 40% stocks and 60% bonds, and both are far smaller than their siblings. VCNS has $977.26 million in total assets and XCNS has net assets of CAD 451,152,137, against billions for the growth funds, so check that your broker shows a normal bid and ask before you place a large order.</p>
-    <p>VCNS's page shows 59.47% bonds and 40.51% stocks, with 30.82% of the stocks in Canada. XCNS's largest holding is a Canadian universe bond ETF at 38.66%, and about 24.6% of its stocks are Canadian by our arithmetic. XCNS's MER is 0.18% against VCNS's 0.22%. These funds fit investors who are drawing on the money soon or who know they would not tolerate large drops.</p>
+    <p>VCNS's page shows 59.47% bonds and 40.51% stocks, with 30.82% of the stocks in Canada. XCNS's largest holding is a Canadian universe bond ETF at 38.34%, and about 24.6% of its stocks are Canadian by our arithmetic. XCNS's MER is 0.18% against VCNS's 0.22%. These funds fit investors who are drawing on the money soon or who know they would not tolerate large drops.</p>
     <p>A fund's distribution is not the same thing as guaranteed income. If you want income by design, the <a href="/blog/bond-etfs-vs-gics-canada/">bond ETFs versus GICs</a> comparison is a better starting point.</p>
 
     <h2 id="cost">What does each all-in-one ETF cost in dollars?</h2>
@@ -140,7 +140,7 @@ const content = `<div class="container">
     <p>For you, the practical point is to read two numbers and not one. The management fee tells you what the issuer charges now; the MER tells you what the fund actually paid over its last reported period. Right now the two differ most for the Vanguard funds, whose 0.22% MER sits next to a 0.17% fee. When you read an older article quoting a fee for these funds, check the date, because it may predate the cuts.</p>
 
     <h2 id="choose">How do you choose between them?</h2>
-    <p>Choose in five short steps: pick your stock share, then pick the family whose holdings you prefer, then check the payout schedule and your broker's costs. Most people can stop after the first step, because the difference between the families is small next to the difference between 100% stocks and 60% stocks.</p>
+    <p>Choose in five short steps: pick the mix, pick the family, check the payout schedule and your broker's costs, hold one fund, and place it in the right account. Most people can stop after the first step, because the difference between the families is small next to the difference between 100% stocks and 60% stocks.</p>
     <ol>
         <li><strong>Pick the mix.</strong> Decide how large a fall you could live through without selling, and match it to one of the four mixes. A written mix you can hold in a bad year beats an optimal one you abandon.</li>
         <li><strong>Pick the family.</strong> If you want a bigger Canadian tilt, Vanguard's funds hold roughly 5 to 6 points more of it. If you want more developed markets outside North America, the iShares funds hold more.</li>
@@ -154,7 +154,7 @@ const content = `<div class="container">
 
     <h2 id="faq">Frequently asked questions</h2>
     <h3>What is an all-in-one ETF?</h3>
-    <p>An all-in-one ETF is a single fund that holds several underlying index ETFs in a target mix of stocks and bonds and rebalances automatically. Vanguard says its asset-allocation ETFs are designed to provide a complete, diversified portfolio through a single ETF, and BlackRock describes XGRO as a simple way to gain exposure to a portfolio of ETFs in one convenient package.</p>
+    <p>An all-in-one ETF is a single fund that holds several underlying index ETFs in a target mix of stocks and bonds, and the issuer rebalances that mix. Vanguard says its asset-allocation ETFs are designed to provide a complete, diversified portfolio through a single ETF, and BlackRock describes XGRO as a simple way to gain exposure to a portfolio of ETFs in one convenient package.</p>
     <h3>Which all-in-one ETF has the lowest fee?</h3>
     <p>All eight compared here charge a 0.17% management fee. On the published MER, XBAL and XCNS are lowest at 0.18%, followed by XEQT and XGRO at 0.19%, with every Vanguard fund at 0.22%.</p>
     <h3>Which all-in-one ETF is the safest?</h3>
@@ -168,17 +168,17 @@ const content = `<div class="container">
 
     <h2>Sources</h2>
     <ul>
-        <li><a href="${VEQT}">Vanguard Canada: All-Equity ETF Portfolio (VEQT)</a>, reviewed November 28, 2026</li>
-        <li><a href="${VGRO}">Vanguard Canada: Growth ETF Portfolio (VGRO)</a>, reviewed November 28, 2026</li>
-        <li><a href="${VBAL}">Vanguard Canada: Balanced ETF Portfolio (VBAL)</a>, reviewed November 28, 2026</li>
-        <li><a href="${VCNS}">Vanguard Canada: Conservative ETF Portfolio (VCNS)</a>, reviewed November 28, 2026</li>
-        <li><a href="${XEQT}">BlackRock Canada: iShares Core Equity ETF Portfolio (XEQT)</a>, reviewed November 28, 2026</li>
-        <li><a href="${XGRO}">BlackRock Canada: iShares Core Growth ETF Portfolio (XGRO)</a>, reviewed November 28, 2026</li>
-        <li><a href="${XBAL}">BlackRock Canada: iShares Core Balanced ETF Portfolio (XBAL)</a>, reviewed November 28, 2026</li>
-        <li><a href="${XCNS}">BlackRock Canada: iShares Core Conservative Balanced ETF Portfolio (XCNS)</a>, reviewed November 28, 2026</li>
-        <li><a href="${VFEE}">Vanguard Canada: fee reductions press release</a>, November 18, 2025, reviewed November 28, 2026</li>
-        <li><a href="${VFACTS}">Vanguard Investments Canada: VGRO ETF Facts</a>, dated July 16, 2026, reviewed November 28, 2026</li>
-        <li><a href="${VBUILT}">Vanguard Canada: Built for investors (asset-allocation ETFs)</a>, reviewed November 28, 2026</li>
+        <li><a href="${VEQT}">Vanguard Canada: All-Equity ETF Portfolio (VEQT)</a>, reviewed November 29, 2026</li>
+        <li><a href="${VGRO}">Vanguard Canada: Growth ETF Portfolio (VGRO)</a>, reviewed November 29, 2026</li>
+        <li><a href="${VBAL}">Vanguard Canada: Balanced ETF Portfolio (VBAL)</a>, reviewed November 29, 2026</li>
+        <li><a href="${VCNS}">Vanguard Canada: Conservative ETF Portfolio (VCNS)</a>, reviewed November 29, 2026</li>
+        <li><a href="${XEQT}">BlackRock Canada: iShares Core Equity ETF Portfolio (XEQT)</a>, reviewed November 29, 2026</li>
+        <li><a href="${XGRO}">BlackRock Canada: iShares Core Growth ETF Portfolio (XGRO)</a>, reviewed November 29, 2026</li>
+        <li><a href="${XBAL}">BlackRock Canada: iShares Core Balanced ETF Portfolio (XBAL)</a>, reviewed November 29, 2026</li>
+        <li><a href="${XCNS}">BlackRock Canada: iShares Core Conservative Balanced ETF Portfolio (XCNS)</a>, reviewed November 29, 2026</li>
+        <li><a href="${VFEE}">Vanguard Canada: fee reductions press release</a>, November 18, 2025, reviewed November 29, 2026</li>
+        <li><a href="${VFACTS}">Vanguard Investments Canada: VGRO ETF Facts</a>, dated July 16, 2026, reviewed November 29, 2026</li>
+        <li><a href="${VBUILT}">Vanguard Canada: Built for investors (asset-allocation ETFs)</a>, reviewed November 29, 2026</li>
     </ul>
 
     <h2>Related reading</h2>

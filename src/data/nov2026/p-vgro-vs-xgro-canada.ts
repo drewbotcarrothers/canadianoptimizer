@@ -6,7 +6,7 @@ const VGRO = 'https://www.vanguard.ca/en/product/etf/asset-allocation/9579/vangu
 const VFACTS = 'https://fund-docs.vanguard.com/VGRO_Growth_ETF_Portfolio_ETF_9579_EN_FACTS.pdf';
 const VFEE = 'https://www.vanguard.ca/content/dam/intl/americas/canada/en/documents/PressRelease_Vanguard_PriceChanges_Final.pdf';
 const XGRO = 'https://www.blackrock.com/ca/investors/en/products/239447/ishares-balanced-growth-coreportfoliotm-fund';
-const disclaimer = `General education, not investment, tax or financial advice, and not a recommendation to buy either fund. Fees, targets, holdings, fund size and dates come from the Vanguard Canada and BlackRock Canada fund pages, the Vanguard ETF Facts document and the Vanguard fee-cut press release listed under Sources, all read on November 28, 2026; they change, so confirm them on the issuer pages before you buy. The percentages of equity and of $100,000 are our own arithmetic on the published weights, which are rounded and dated differently (October 31, 2026 for Vanguard, November 25, 2026 for BlackRock). Past returns are not shown here and do not predict future returns. Canadian Optimizer has no affiliate relationship with Vanguard or BlackRock and links to no paid investment product.`;
+const disclaimer = `General education, not investment, tax or financial advice, and not a recommendation to buy either fund. Fees, targets, holdings, fund size and dates come from the Vanguard Canada and BlackRock Canada fund pages, the Vanguard ETF Facts document and the Vanguard fee-cut press release listed under Sources, all read on November 29, 2026; they change, so confirm them on the issuer pages before you buy. The percentages of equity and of $100,000 are our own arithmetic on the published weights, which are rounded and dated differently (October 31, 2026 for Vanguard, November 27, 2026 for BlackRock). Past returns are not shown here and do not predict future returns. Canadian Optimizer has no affiliate relationship with Vanguard or BlackRock and links to no paid investment product.`;
 
 const content = `<div class="container">
 
@@ -43,7 +43,7 @@ const content = `<div class="container">
     <p>Both are asset-allocation ETFs that aim for the same split, hold a handful of other index ETFs and charge the same management fee. Vanguard says VGRO's sub-advisor will strive to maintain a long-term mix of approximately 80% equity and 20% fixed income, and BlackRock says XGRO targets a strategic asset allocation of 80% equity and 20% fixed income.</p>
     <div class="table-wrapper">
         <table>
-            <caption>VGRO and XGRO side by side (issuer pages, read November 28, 2026)</caption>
+            <caption>VGRO and XGRO side by side (issuer pages, read November 29, 2026)</caption>
             <thead><tr><th></th><th>VGRO (Vanguard)</th><th>XGRO (iShares)</th></tr></thead>
             <tbody>
                 <tr><td>Target mix</td><td>Approximately 80% equity, 20% fixed income</td><td>80% equity, 20% fixed income</td></tr>
@@ -62,17 +62,17 @@ const content = `<div class="container">
     <p>Each fund is a wrapper around other ETFs. VGRO holds seven Vanguard index ETFs and XGRO holds eight iShares ETFs plus a little cash, so owning either one gives you exposure to thousands of stocks and bonds without buying them one at a time.</p>
     <div class="table-wrapper">
         <table>
-            <caption>Underlying holdings as published (VGRO as at October 31, 2026; XGRO as at November 25, 2026)</caption>
+            <caption>Underlying holdings as published (VGRO as at October 31, 2026; XGRO as at November 27, 2026)</caption>
             <thead><tr><th>VGRO holds</th><th>Weight</th><th>XGRO holds</th><th>Weight</th></tr></thead>
             <tbody>
-                <tr><td>Morningstar US Total Market Index ETF</td><td>36.62%</td><td>iShares Core S&amp;P Total U.S. Stock (ITOT)</td><td>36.23%</td></tr>
-                <tr><td>FTSE Canada All Cap Index ETF</td><td>24.76%</td><td>iShares S&amp;P/TSX Capped Composite (XIC)</td><td>19.92%</td></tr>
-                <tr><td>FTSE Developed All Cap ex-North America Index ETF</td><td>14.36%</td><td>iShares MSCI EAFE IMI Index (XEF)</td><td>19.70%</td></tr>
-                <tr><td>Canadian Aggregate Bond Index ETF</td><td>11.54%</td><td>iShares Core CAD Universe Bond Index ETF (XBB)</td><td>13.12%</td></tr>
-                <tr><td>FTSE Emerging Markets All Cap Index ETF</td><td>5.35%</td><td>iShares MSCI Emerging Market (XEC)</td><td>3.85%</td></tr>
-                <tr><td>Global ex-U.S. Aggregate Bond Index ETF, CAD-hedged</td><td>3.77%</td><td>iShares Core CAD ST Corporate Bond Index (XSH)</td><td>3.06%</td></tr>
-                <tr><td>US Aggregate Bond Index ETF, CAD-hedged</td><td>3.59%</td><td>iShares US Treasury Bond ETF (GOVT)</td><td>1.99%</td></tr>
-                <tr><td>(none)</td><td></td><td>iShares Broad USD Investment Grade (USIG)</td><td>1.97%</td></tr>
+                <tr><td>Morningstar US Total Market Index ETF</td><td>36.62%</td><td>iShares Core S&amp;P Total U.S. Stock (ITOT)</td><td>36.34%</td></tr>
+                <tr><td>FTSE Canada All Cap Index ETF</td><td>24.76%</td><td>iShares S&amp;P/TSX Capped Composite (XIC)</td><td>20.02%</td></tr>
+                <tr><td>FTSE Developed All Cap ex-North America Index ETF</td><td>14.36%</td><td>iShares MSCI EAFE IMI Index (XEF)</td><td>19.74%</td></tr>
+                <tr><td>Canadian Aggregate Bond Index ETF</td><td>11.54%</td><td>iShares Core CAD Universe Bond Index ETF (XBB)</td><td>12.90%</td></tr>
+                <tr><td>FTSE Emerging Markets All Cap Index ETF</td><td>5.35%</td><td>iShares MSCI Emerging Market (XEC)</td><td>3.93%</td></tr>
+                <tr><td>Global ex-U.S. Aggregate Bond Index ETF, CAD-hedged</td><td>3.77%</td><td>iShares Core CAD ST Corporate Bond Index (XSH)</td><td>3.02%</td></tr>
+                <tr><td>US Aggregate Bond Index ETF, CAD-hedged</td><td>3.59%</td><td>iShares US Treasury Bond ETF (GOVT)</td><td>1.96%</td></tr>
+                <tr><td>(none)</td><td></td><td>iShares Broad USD Investment Grade (USIG)</td><td>1.94%</td></tr>
                 <tr><td>Short-term reserves</td><td>0.02%</td><td>CAD and USD cash</td><td>0.24%</td></tr>
             </tbody>
         </table>
@@ -86,18 +86,18 @@ const content = `<div class="container">
             <caption>The same weights sorted into common buckets (our arithmetic on the published weights; rounding applies)</caption>
             <thead><tr><th>Bucket</th><th>VGRO, % of fund</th><th>XGRO, % of fund</th><th>VGRO, % of its stocks</th><th>XGRO, % of its stocks</th></tr></thead>
             <tbody>
-                <tr><td>US stocks</td><td>36.62%</td><td>36.23%</td><td>45.2%</td><td>45.5%</td></tr>
-                <tr><td>Canadian stocks</td><td>24.76%</td><td>19.92%</td><td>30.5%</td><td>25.0%</td></tr>
-                <tr><td>Developed markets outside North America</td><td>14.36%</td><td>19.70%</td><td>17.7%</td><td>24.7%</td></tr>
-                <tr><td>Emerging markets</td><td>5.35%</td><td>3.85%</td><td>6.6%</td><td>4.8%</td></tr>
-                <tr class="highlight-row"><td>All stocks</td><td>81.09%</td><td>79.70%</td><td>100%</td><td>100%</td></tr>
-                <tr><td>Canadian-dollar bonds</td><td>11.54%</td><td>16.18%</td><td></td><td></td></tr>
-                <tr><td>Foreign bonds</td><td>7.36%</td><td>3.96%</td><td></td><td></td></tr>
-                <tr class="highlight-row"><td>All bonds</td><td>18.90%</td><td>20.14%</td><td></td><td></td></tr>
+                <tr><td>US stocks</td><td>36.62%</td><td>36.34%</td><td>45.2%</td><td>45.4%</td></tr>
+                <tr><td>Canadian stocks</td><td>24.76%</td><td>20.02%</td><td>30.5%</td><td>25.0%</td></tr>
+                <tr><td>Developed markets outside North America</td><td>14.36%</td><td>19.74%</td><td>17.7%</td><td>24.7%</td></tr>
+                <tr><td>Emerging markets</td><td>5.35%</td><td>3.93%</td><td>6.6%</td><td>4.9%</td></tr>
+                <tr class="highlight-row"><td>All stocks</td><td>81.09%</td><td>80.03%</td><td>100%</td><td>100%</td></tr>
+                <tr><td>Canadian-dollar bonds</td><td>11.54%</td><td>15.92%</td><td></td><td></td></tr>
+                <tr><td>Foreign bonds</td><td>7.36%</td><td>3.90%</td><td></td><td></td></tr>
+                <tr class="highlight-row"><td>All bonds</td><td>18.90%</td><td>19.82%</td><td></td><td></td></tr>
             </tbody>
         </table>
     </div>
-    <p>On $100,000, that means VGRO holds about $24,760 in Canadian stocks and XGRO about $19,920, while XGRO holds about $19,700 in developed markets outside North America against $14,360 for VGRO. Vanguard's own country table, which covers stocks only, shows 45.30% in the United States and 30.59% in Canada as at October 31, 2026. Those are close to the 45.2% and 30.5% we calculate but not identical, and the page does not say how it assigns each security, so treat Vanguard's published figures as the official ones. The 81.09% in the table is the sum of the rounded holding weights; Vanguard's own asset-allocation line shows 81.08% for stocks.</p>
+    <p>On $100,000, that means VGRO holds about $24,760 in Canadian stocks and XGRO about $20,020, while XGRO holds about $19,740 in developed markets outside North America against $14,360 for VGRO. Vanguard's own country table, which covers stocks only, shows 45.30% in the United States and 30.59% in Canada as at October 31, 2026. Those are close to the 45.2% and 30.5% we calculate but not identical, and the page does not say how it assigns each security, so treat Vanguard's published figures as the official ones. The 81.09% in the table is the sum of the rounded holding weights; Vanguard's own asset-allocation line shows 81.08% for stocks.</p>
     <p>Neither mix is the "right" one. A larger Canadian share means more exposure to the banks, energy and materials companies that dominate the Canadian market and a smaller share of everything else, while a larger international share does the opposite. The difference between the two is about 5 percentage points of the whole portfolio.</p>
 
     <h2 id="cost">Which costs less, VGRO or XGRO?</h2>
@@ -128,7 +128,7 @@ const content = `<div class="container">
         <li><strong>Decide whether 80/20 is your mix.</strong> If you want all stocks, compare <a href="/blog/xeqt-vs-veqt-canada/">XEQT and VEQT</a>. If you want a more balanced split, <a href="/blog/all-in-one-etfs-vs-diy-canada/">all-in-one ETFs versus a DIY portfolio</a> is the wider comparison.</li>
         <li><strong>Re-read the fees in a year.</strong> Both issuers changed their management fees in late 2025, so the MERs should be re-checked when each fund reports its next full year.</li>
     </ul>
-    <p>If you already own one of them, the comparison above is rarely a reason to switch. Selling a fund to buy its near-twin can trigger a taxable gain in a non-registered account, costs you trading commissions at some brokers, and leaves you out of the market for however long the trade takes to settle, all to chase a difference that is small next to the choice of stock share. Switching is easier to justify when you are starting fresh, or when you are inside a TFSA or RRSP where a sale does not create a tax bill. Either way, the decision is about which holdings you want, not about which fund will win.</p>
+    <p>If you already own one of them, the comparison above is rarely a reason to switch. Selling a fund to buy its near-twin can trigger a taxable gain in a non-registered account and can cost a trading commission at some brokers, all to chase a difference that is small next to the choice of stock share. Switching is easier to justify when you are starting fresh, or when you are inside a TFSA or RRSP where a sale does not create a tax bill. Either way, the decision is about which holdings you want, not about which fund will win.</p>
 
     <h2 id="faq">Frequently asked questions</h2>
     <h3>Is VGRO or XGRO better?</h3>
@@ -144,10 +144,10 @@ const content = `<div class="container">
 
     <h2>Sources</h2>
     <ul>
-        <li><a href="${VGRO}">Vanguard Canada: Growth ETF Portfolio (VGRO)</a>, reviewed November 28, 2026</li>
-        <li><a href="${VFACTS}">Vanguard Investments Canada: VGRO ETF Facts</a>, dated July 16, 2026, reviewed November 28, 2026</li>
-        <li><a href="${VFEE}">Vanguard Canada: fee reductions press release</a>, November 18, 2025, reviewed November 28, 2026</li>
-        <li><a href="${XGRO}">BlackRock Canada: iShares Core Growth ETF Portfolio (XGRO)</a>, reviewed November 28, 2026</li>
+        <li><a href="${VGRO}">Vanguard Canada: Growth ETF Portfolio (VGRO)</a>, reviewed November 29, 2026</li>
+        <li><a href="${VFACTS}">Vanguard Investments Canada: VGRO ETF Facts</a>, dated July 16, 2026, reviewed November 29, 2026</li>
+        <li><a href="${VFEE}">Vanguard Canada: fee reductions press release</a>, November 18, 2025, reviewed November 29, 2026</li>
+        <li><a href="${XGRO}">BlackRock Canada: iShares Core Growth ETF Portfolio (XGRO)</a>, reviewed November 29, 2026</li>
     </ul>
 
     <h2>Related reading</h2>

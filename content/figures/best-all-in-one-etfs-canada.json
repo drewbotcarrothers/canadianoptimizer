@@ -9,16 +9,16 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9579/vanguard-growth-etf-portfolio",
         "https://www.blackrock.com/ca/investors/en/products/239447/ishares-balanced-growth-coreportfoliotm-fund"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (vgro,vgro,xgro)"
       },
       "needle": "approximately 80%",
       "needleSource": "vgro",
@@ -47,16 +47,16 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9579/vanguard-growth-etf-portfolio",
         "https://www.blackrock.com/ca/investors/en/products/239447/ishares-balanced-growth-coreportfoliotm-fund"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (vgro,vgro,xgro)"
       },
       "needle": "approximately 20%",
       "needleSource": "vgro",
@@ -85,7 +85,7 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9578/vanguard-balanced-etf-portfolio",
         "https://www.blackrock.com/ca/investors/en/products/239449/ishares-balanced-income-coreportfoliotm-fund",
@@ -93,10 +93,10 @@
         "https://www.blackrock.com/ca/investors/en/products/309484/ishares-core-conservative-balanced-etf-portfolio"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (vbal,vbal,xbal,vcns,xcns)"
       },
       "needle": "equity \\(approximately 60%\\) and fixed income \\(approximately 40%\\)",
       "needleSource": "vbal",
@@ -141,7 +141,7 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9578/vanguard-balanced-etf-portfolio",
         "https://www.blackrock.com/ca/investors/en/products/239449/ishares-balanced-income-coreportfoliotm-fund",
@@ -149,10 +149,10 @@
         "https://www.blackrock.com/ca/investors/en/products/309484/ishares-core-conservative-balanced-etf-portfolio"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (vbal,vbal,xbal,vcns,xcns)"
       },
       "needle": "equity \\(approximately 60%\\) and fixed income \\(approximately 40%\\)",
       "needleSource": "vbal",
@@ -197,7 +197,7 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9692/vanguard-all-equity-etf-portfolio",
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9579/vanguard-growth-etf-portfolio",
@@ -209,10 +209,10 @@
         "https://www.blackrock.com/ca/investors/en/products/309484/ishares-core-conservative-balanced-etf-portfolio"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (veqt,veqt,vgro,vbal,vcns,xeqt,xgro,xbal,xcns)"
       },
       "needle": "Management Fee\\s*0\\.17%",
       "needleSource": "veqt",
@@ -289,16 +289,16 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9579/vanguard-growth-etf-portfolio",
         "https://www.blackrock.com/ca/investors/en/products/239447/ishares-balanced-growth-coreportfoliotm-fund"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (vgro,vgro,xgro)"
       },
       "needle": "approximately 80%",
       "needleSource": "vgro",
@@ -327,16 +327,16 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9579/vanguard-growth-etf-portfolio",
         "https://www.blackrock.com/ca/investors/en/products/239447/ishares-balanced-growth-coreportfoliotm-fund"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (vgro,vgro,xgro)"
       },
       "needle": "approximately 20%",
       "needleSource": "vgro",
@@ -365,7 +365,7 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9578/vanguard-balanced-etf-portfolio",
         "https://www.blackrock.com/ca/investors/en/products/239449/ishares-balanced-income-coreportfoliotm-fund",
@@ -373,10 +373,10 @@
         "https://www.blackrock.com/ca/investors/en/products/309484/ishares-core-conservative-balanced-etf-portfolio"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (vbal,vbal,xbal,vcns,xcns)"
       },
       "needle": "equity \\(approximately 60%\\) and fixed income \\(approximately 40%\\)",
       "needleSource": "vbal",
@@ -421,7 +421,7 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9578/vanguard-balanced-etf-portfolio",
         "https://www.blackrock.com/ca/investors/en/products/239449/ishares-balanced-income-coreportfoliotm-fund",
@@ -429,10 +429,10 @@
         "https://www.blackrock.com/ca/investors/en/products/309484/ishares-core-conservative-balanced-etf-portfolio"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (vbal,vbal,xbal,vcns,xcns)"
       },
       "needle": "equity \\(approximately 60%\\) and fixed income \\(approximately 40%\\)",
       "needleSource": "vbal",
@@ -477,7 +477,7 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9692/vanguard-all-equity-etf-portfolio",
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9579/vanguard-growth-etf-portfolio",
@@ -489,10 +489,10 @@
         "https://www.blackrock.com/ca/investors/en/products/309484/ishares-core-conservative-balanced-etf-portfolio"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (veqt,veqt,vgro,vbal,vcns,xeqt,xgro,xbal,xcns)"
       },
       "needle": "Management Fee\\s*0\\.17%",
       "needleSource": "veqt",
@@ -569,7 +569,7 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9692/vanguard-all-equity-etf-portfolio",
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9579/vanguard-growth-etf-portfolio",
@@ -577,10 +577,10 @@
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9577/vanguard-conservative-etf-portfolio"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (veqt,veqt,vgro,vbal,vcns)"
       },
       "needle": "Management Expense Ratio \\(MER\\)\\s*0\\.22%",
       "needleSource": "veqt",
@@ -625,16 +625,16 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.blackrock.com/ca/investors/en/products/309480/ishares-core-equity-etf-portfolio",
         "https://www.blackrock.com/ca/investors/en/products/239447/ishares-balanced-growth-coreportfoliotm-fund"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (xeqt,xeqt,xgro)"
       },
       "needle": "Management Expense Ratio \\(MER\\)\\s*0\\.19%",
       "needleSource": "xeqt",
@@ -663,17 +663,16 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.blackrock.com/ca/investors/en/products/239449/ishares-balanced-income-coreportfoliotm-fund",
-        "https://www.blackrock.com/ca/investors/en/products/309484/ishares-core-conservative-balanced-etf-portfolio",
-        "https://www.blackrock.com/ca/investors/en/products/239447/ishares-balanced-growth-coreportfoliotm-fund"
+        "https://www.blackrock.com/ca/investors/en/products/309484/ishares-core-conservative-balanced-etf-portfolio"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (xbal,xbal,xcns)"
       },
       "needle": "Management Expense Ratio \\(MER\\)\\s*0\\.18%",
       "needleSource": "xbal",
@@ -681,10 +680,6 @@
         [
           "xcns",
           "Management Expense Ratio \\(MER\\)\\s*0\\.18%"
-        ],
-        [
-          "xgro",
-          "reduced from 0\\.18% to 0\\.17%"
         ]
       ],
       "formula": "same value stated on each cited page (checked page by page)",
@@ -696,10 +691,6 @@
         [
           "xcns",
           "Management Expense Ratio \\(MER\\)\\s*0\\.18%"
-        ],
-        [
-          "xgro",
-          "reduced from 0\\.18% to 0\\.17%"
         ]
       ]
     },
@@ -710,15 +701,15 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: recomputed from page numbers: vbal.CA/stocks*100"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "recomputed today from page figures: vbal.CA/stocks*100"
       },
-      "needle": "ixed(2)),formattedX: \"Jun 24, 2024\"},{x:Date.UTC(2024,5,25),y:Number((30.6).toFixed(2)),formattedX: \"Jun 25, 2024\"},{x:Date.UTC(2024,5,26),y:Num",
+      "needle": "",
       "formula": "recomputed from page numbers: vbal.CA/stocks*100"
     },
     {
@@ -728,15 +719,15 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: recomputed from page numbers: vcns.CA/stocks*100"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "recomputed today from page figures: vcns.CA/stocks*100"
       },
-      "needle": "ixed(2)),formattedX: \"May 16, 2024\"},{x:Date.UTC(2024,4,17),y:Number((30.8).toFixed(2)),formattedX: \"May 17, 2024\"},{x:Date.UTC(2024,4,21),y:Num",
+      "needle": "",
       "formula": "recomputed from page numbers: vcns.CA/stocks*100"
     },
     {
@@ -746,15 +737,15 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: recomputed from page numbers: xcns.XIC/stocks*100; xcns.XEF/stocks*100"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "recomputed today from page figures: xcns.XIC/stocks*100"
       },
-      "needle": "Fixed(2)),formattedX: \"Mar 9, 2021\"},{x:Date.UTC(2021,2,10),y:Number((24.6).toFixed(2)),formattedX: \"Mar 10, 2021\"},{x:Date.UTC(2021,2,11),y:Num",
+      "needle": "",
       "formula": "recomputed from page numbers: xcns.XIC/stocks*100; xcns.XEF/stocks*100"
     },
     {
@@ -764,15 +755,15 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: recomputed from page numbers: xeqt.XIC/stocks*100"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "recomputed today from page figures: xeqt.XIC/stocks*100"
       },
-      "needle": "oFixed(2)),formattedX: \"Mar 6, 2023\"},{x:Date.UTC(2023,2,7),y:Number((25.6).toFixed(2)),formattedX: \"Mar 7, 2023\"},{x:Date.UTC(2023,2,8),y:Numbe",
+      "needle": "",
       "formula": "recomputed from page numbers: xeqt.XIC/stocks*100"
     },
     {
@@ -782,16 +773,16 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9579/vanguard-growth-etf-portfolio",
         "https://www.blackrock.com/ca/investors/en/products/239447/ishares-balanced-growth-coreportfoliotm-fund"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (vgro,vgro,xgro)"
       },
       "needle": "approximately 80%",
       "needleSource": "vgro",
@@ -820,16 +811,16 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9579/vanguard-growth-etf-portfolio",
         "https://www.blackrock.com/ca/investors/en/products/239447/ishares-balanced-growth-coreportfoliotm-fund"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (vgro,vgro,xgro)"
       },
       "needle": "approximately 20%",
       "needleSource": "vgro",
@@ -858,16 +849,16 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9578/vanguard-balanced-etf-portfolio",
         "https://www.blackrock.com/ca/investors/en/products/239449/ishares-balanced-income-coreportfoliotm-fund"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (vbal,vbal,xbal)"
       },
       "needle": "equity \\(approximately 60%\\) and fixed income \\(approximately 40%\\)",
       "needleSource": "vbal",
@@ -904,16 +895,16 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9578/vanguard-balanced-etf-portfolio",
         "https://www.blackrock.com/ca/investors/en/products/239449/ishares-balanced-income-coreportfoliotm-fund"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (vbal,vbal,xbal)"
       },
       "needle": "equity \\(approximately 60%\\) and fixed income \\(approximately 40%\\)",
       "needleSource": "vbal",
@@ -950,16 +941,16 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9577/vanguard-conservative-etf-portfolio",
         "https://www.blackrock.com/ca/investors/en/products/309484/ishares-core-conservative-balanced-etf-portfolio"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (vbal,vcns,xcns)"
       },
       "needle": "equity \\(approximately 60%\\) and fixed income \\(approximately 40%\\)",
       "needleSource": "vbal",
@@ -996,16 +987,16 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9577/vanguard-conservative-etf-portfolio",
         "https://www.blackrock.com/ca/investors/en/products/309484/ishares-core-conservative-balanced-etf-portfolio"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (vbal,vcns,xcns)"
       },
       "needle": "equity \\(approximately 60%\\) and fixed income \\(approximately 40%\\)",
       "needleSource": "vbal",
@@ -1042,29 +1033,19 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
-        "https://www.vanguard.ca/en/product/etf/asset-allocation/9578/vanguard-balanced-etf-portfolio",
-        "https://www.blackrock.com/ca/investors/en/products/239449/ishares-balanced-income-coreportfoliotm-fund",
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9577/vanguard-conservative-etf-portfolio",
         "https://www.blackrock.com/ca/investors/en/products/309484/ishares-core-conservative-balanced-etf-portfolio"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (vcns,xcns)"
       },
       "formula": "same value stated on each cited page (checked page by page)",
       "combo": [
-        [
-          "vbal",
-          "equity \\(approximately 60%\\) and fixed income \\(approximately 40%\\)"
-        ],
-        [
-          "xbal",
-          "60% equity and 40% fixed income"
-        ],
         [
           "vcns",
           "equity \\(approximately 40%\\) and fixed income \\(approximately 60%\\)"
@@ -1082,32 +1063,32 @@
       "kind": "sourced",
       "sourceUrl": "https://www.vanguard.ca/en/product/etf/asset-allocation/9692/vanguard-all-equity-etf-portfolio",
       "sourceName": "Vanguard Canada: All-Equity ETF Portfolio (VEQT)",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited veqt page states this value (needle matched)"
       },
       "needle": "approximately 100%|100% equity",
       "needleSource": "veqt",
       "extraNeedles": []
     },
     {
-      "id": "b168e380e984",
-      "value": "November 28, 2026",
-      "context": "Vanguard and iShares asset-allocation ETFs (issuer pages, read November 28, 2026)",
+      "id": "1b38f0b5e5da",
+      "value": "November 29, 2026",
+      "context": "Vanguard and iShares asset-allocation ETFs (issuer pages, read November 29, 2026)",
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "declared example input: review date (date of this check)"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "labelled example or review date, not a published product figure"
       },
       "needle": " CADChange+$0.771.31% As at Nov 27 2026 NAV 52-week high $63.02 As at Nov 28 2026 NAV 52-week low $52.27 As at Nov 28 2026 NAV 52-week difference $10.7",
       "note": "review date (date of this check)"
@@ -1119,16 +1100,16 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9692/vanguard-all-equity-etf-portfolio",
         "https://www.blackrock.com/ca/investors/en/products/309480/ishares-core-equity-etf-portfolio"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (veqt,veqt,xeqt)"
       },
       "needle": "approximately 100%|100% equity",
       "needleSource": "veqt",
@@ -1157,16 +1138,16 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9692/vanguard-all-equity-etf-portfolio",
         "https://www.blackrock.com/ca/investors/en/products/309480/ishares-core-equity-etf-portfolio"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (veqt,veqt,xeqt)"
       },
       "needle": "Management Fee\\s*0\\.17%",
       "needleSource": "veqt",
@@ -1219,13 +1200,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.vanguard.ca/en/product/etf/asset-allocation/9692/vanguard-all-equity-etf-portfolio",
       "sourceName": "Vanguard Canada: All-Equity ETF Portfolio (VEQT)",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited veqt page states this value (needle matched)"
       },
       "needle": "Management Expense Ratio \\(MER\\)\\s*0\\.22%",
       "needleSource": "veqt",
@@ -1238,13 +1219,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.blackrock.com/ca/investors/en/products/309480/ishares-core-equity-etf-portfolio",
       "sourceName": "BlackRock Canada: iShares Core Equity ETF Portfolio (XEQT)",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited xeqt page states this value (needle matched)"
       },
       "needle": "Management Expense Ratio \\(MER\\)\\s*0\\.19%",
       "needleSource": "xeqt",
@@ -1257,16 +1238,16 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9579/vanguard-growth-etf-portfolio",
         "https://www.blackrock.com/ca/investors/en/products/239447/ishares-balanced-growth-coreportfoliotm-fund"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (vgro,vgro,xgro)"
       },
       "needle": "approximately 80%",
       "needleSource": "vgro",
@@ -1295,16 +1276,16 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9579/vanguard-growth-etf-portfolio",
         "https://www.blackrock.com/ca/investors/en/products/239447/ishares-balanced-growth-coreportfoliotm-fund"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (vgro,vgro,xgro)"
       },
       "needle": "approximately 20%",
       "needleSource": "vgro",
@@ -1333,16 +1314,16 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9579/vanguard-growth-etf-portfolio",
         "https://www.blackrock.com/ca/investors/en/products/239447/ishares-balanced-growth-coreportfoliotm-fund"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (veqt,vgro,xgro)"
       },
       "needle": "Management Fee\\s*0\\.17%",
       "needleSource": "veqt",
@@ -1395,13 +1376,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.vanguard.ca/en/product/etf/asset-allocation/9579/vanguard-growth-etf-portfolio",
       "sourceName": "Vanguard Canada: Growth ETF Portfolio (VGRO)",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited vgro page states this value (needle matched)"
       },
       "needle": "Management Expense Ratio \\(MER\\)\\s*0\\.22%",
       "needleSource": "vgro",
@@ -1414,13 +1395,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.blackrock.com/ca/investors/en/products/239447/ishares-balanced-growth-coreportfoliotm-fund",
       "sourceName": "BlackRock Canada: iShares Core Growth ETF Portfolio (XGRO)",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited xgro page states this value (needle matched)"
       },
       "needle": "Management Expense Ratio \\(MER\\)\\s*0\\.19%",
       "needleSource": "xgro",
@@ -1433,16 +1414,16 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9578/vanguard-balanced-etf-portfolio",
         "https://www.blackrock.com/ca/investors/en/products/239449/ishares-balanced-income-coreportfoliotm-fund"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (vbal,vbal,xbal)"
       },
       "needle": "equity \\(approximately 60%\\) and fixed income \\(approximately 40%\\)",
       "needleSource": "vbal",
@@ -1479,16 +1460,16 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9578/vanguard-balanced-etf-portfolio",
         "https://www.blackrock.com/ca/investors/en/products/239449/ishares-balanced-income-coreportfoliotm-fund"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (vbal,vbal,xbal)"
       },
       "needle": "equity \\(approximately 60%\\) and fixed income \\(approximately 40%\\)",
       "needleSource": "vbal",
@@ -1525,16 +1506,16 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9578/vanguard-balanced-etf-portfolio",
         "https://www.blackrock.com/ca/investors/en/products/239449/ishares-balanced-income-coreportfoliotm-fund"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (veqt,vbal,xbal)"
       },
       "needle": "Management Fee\\s*0\\.17%",
       "needleSource": "veqt",
@@ -1587,13 +1568,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.vanguard.ca/en/product/etf/asset-allocation/9578/vanguard-balanced-etf-portfolio",
       "sourceName": "Vanguard Canada: Balanced ETF Portfolio (VBAL)",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited vbal page states this value (needle matched)"
       },
       "needle": "Management Expense Ratio \\(MER\\)\\s*0\\.22%",
       "needleSource": "vbal",
@@ -1606,13 +1587,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.blackrock.com/ca/investors/en/products/239449/ishares-balanced-income-coreportfoliotm-fund",
       "sourceName": "BlackRock Canada: iShares Core Balanced ETF Portfolio (XBAL)",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited xbal page states this value (needle matched)"
       },
       "needle": "Management Expense Ratio \\(MER\\)\\s*0\\.18%",
       "needleSource": "xbal",
@@ -1625,16 +1606,16 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9577/vanguard-conservative-etf-portfolio",
         "https://www.blackrock.com/ca/investors/en/products/309484/ishares-core-conservative-balanced-etf-portfolio"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (vbal,vcns,xcns)"
       },
       "needle": "equity \\(approximately 60%\\) and fixed income \\(approximately 40%\\)",
       "needleSource": "vbal",
@@ -1671,16 +1652,16 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9577/vanguard-conservative-etf-portfolio",
         "https://www.blackrock.com/ca/investors/en/products/309484/ishares-core-conservative-balanced-etf-portfolio"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (vbal,vcns,xcns)"
       },
       "needle": "equity \\(approximately 60%\\) and fixed income \\(approximately 40%\\)",
       "needleSource": "vbal",
@@ -1717,16 +1698,16 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9577/vanguard-conservative-etf-portfolio",
         "https://www.blackrock.com/ca/investors/en/products/309484/ishares-core-conservative-balanced-etf-portfolio"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (veqt,vcns,xcns)"
       },
       "needle": "Management Fee\\s*0\\.17%",
       "needleSource": "veqt",
@@ -1779,13 +1760,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.vanguard.ca/en/product/etf/asset-allocation/9577/vanguard-conservative-etf-portfolio",
       "sourceName": "Vanguard Canada: Conservative ETF Portfolio (VCNS)",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited vcns page states this value (needle matched)"
       },
       "needle": "Management Expense Ratio \\(MER\\)\\s*0\\.22%",
       "needleSource": "vcns",
@@ -1798,13 +1779,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.blackrock.com/ca/investors/en/products/309484/ishares-core-conservative-balanced-etf-portfolio",
       "sourceName": "BlackRock Canada: iShares Core Conservative Balanced ETF Portfolio (XCNS)",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited xcns page states this value (needle matched)"
       },
       "needle": "Management Expense Ratio \\(MER\\)\\s*0\\.18%",
       "needleSource": "xcns",
@@ -1817,13 +1798,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.vanguard.ca/en/product/etf/asset-allocation/9692/vanguard-all-equity-etf-portfolio",
       "sourceName": "Vanguard Canada: All-Equity ETF Portfolio (VEQT)",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited veqt page states this value (needle matched)"
       },
       "needle": "Total assets\\s*\\$17\\.64 B",
       "needleSource": "veqt",
@@ -1836,13 +1817,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.vanguard.ca/en/product/etf/asset-allocation/9692/vanguard-all-equity-etf-portfolio",
       "sourceName": "Vanguard Canada: All-Equity ETF Portfolio (VEQT)",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited veqt page states this value (needle matched)"
       },
       "needle": "Inception date\\s*Jan 29 2019",
       "needleSource": "veqt",
@@ -1855,13 +1836,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.vanguard.ca/en/product/etf/asset-allocation/9692/vanguard-all-equity-etf-portfolio",
       "sourceName": "Vanguard Canada: All-Equity ETF Portfolio (VEQT)",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited veqt page states this value (needle matched)"
       },
       "needle": "Canada\\s*North America\\s*30\\.79%",
       "needleSource": "veqt",
@@ -1874,13 +1855,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.blackrock.com/ca/investors/en/products/309480/ishares-core-equity-etf-portfolio",
       "sourceName": "BlackRock Canada: iShares Core Equity ETF Portfolio (XEQT)",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited xeqt page states this value (needle matched)"
       },
       "needle": "24,169,949,662",
       "needleSource": "xeqt",
@@ -1893,13 +1874,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.blackrock.com/ca/investors/en/products/309480/ishares-core-equity-etf-portfolio",
       "sourceName": "BlackRock Canada: iShares Core Equity ETF Portfolio (XEQT)",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited xeqt page states this value (needle matched)"
       },
       "needle": "Inception Date\\s*Aug 7, 2019",
       "needleSource": "xeqt",
@@ -1912,15 +1893,15 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: recomputed from page numbers: xeqt.XIC/stocks*100"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "recomputed today from page figures: xeqt.XIC/stocks*100"
       },
-      "needle": "oFixed(2)),formattedX: \"Mar 6, 2023\"},{x:Date.UTC(2023,2,7),y:Number((25.6).toFixed(2)),formattedX: \"Mar 7, 2023\"},{x:Date.UTC(2023,2,8),y:Numbe",
+      "needle": "",
       "formula": "recomputed from page numbers: xeqt.XIC/stocks*100"
     },
     {
@@ -1930,13 +1911,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.vanguard.ca/en/product/etf/asset-allocation/9579/vanguard-growth-etf-portfolio",
       "sourceName": "Vanguard Canada: Growth ETF Portfolio (VGRO)",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited vgro page states this value (needle matched)"
       },
       "needle": "Total assets\\s*\\$10\\.88 B",
       "needleSource": "vgro",
@@ -1949,13 +1930,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.vanguard.ca/en/product/etf/asset-allocation/9579/vanguard-growth-etf-portfolio",
       "sourceName": "Vanguard Canada: Growth ETF Portfolio (VGRO)",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited vgro page states this value (needle matched)"
       },
       "needle": "Inception date\\s*Jan 25 2018",
       "needleSource": "vgro",
@@ -1968,13 +1949,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.vanguard.ca/en/product/etf/asset-allocation/9579/vanguard-growth-etf-portfolio",
       "sourceName": "Vanguard Canada: Growth ETF Portfolio (VGRO)",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited vgro page states this value (needle matched)"
       },
       "needle": "Canada\\s*North America\\s*30\\.59%",
       "needleSource": "vgro",
@@ -1982,18 +1963,18 @@
     },
     {
       "id": "69eb2f9a98f6",
-      "value": "272,287,718",
+      "value": "5,272,287,718",
       "context": "XGRO CAD 5,272,287,718 net assets June 21, 2007 about 25.0%",
       "kind": "sourced",
       "sourceUrl": "https://www.blackrock.com/ca/investors/en/products/239447/ishares-balanced-growth-coreportfoliotm-fund",
       "sourceName": "BlackRock Canada: iShares Core Growth ETF Portfolio (XGRO)",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited xgro page states this value (needle matched)"
       },
       "needle": "CAD 5,272,287,718",
       "needleSource": "xgro",
@@ -2006,13 +1987,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.blackrock.com/ca/investors/en/products/239447/ishares-balanced-growth-coreportfoliotm-fund",
       "sourceName": "BlackRock Canada: iShares Core Growth ETF Portfolio (XGRO)",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited xgro page states this value (needle matched)"
       },
       "needle": "Inception Date\\s*Jun 21, 2007",
       "needleSource": "xgro",
@@ -2025,13 +2006,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: recomputed from page numbers: xgro.XIC/stocks*100"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "recomputed today from page figures: xgro.XIC/stocks*100"
       },
       "formula": "recomputed from page numbers: xgro.XIC/stocks*100"
     },
@@ -2042,13 +2023,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.vanguard.ca/en/product/etf/asset-allocation/9578/vanguard-balanced-etf-portfolio",
       "sourceName": "Vanguard Canada: Balanced ETF Portfolio (VBAL)",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited vbal page states this value (needle matched)"
       },
       "needle": "Total assets\\s*\\$5\\.98 B",
       "needleSource": "vbal",
@@ -2061,13 +2042,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.vanguard.ca/en/product/etf/asset-allocation/9579/vanguard-growth-etf-portfolio",
       "sourceName": "Vanguard Canada: Growth ETF Portfolio (VGRO)",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited vgro page states this value (needle matched)"
       },
       "needle": "Inception date\\s*Jan 25 2018",
       "needleSource": "vgro",
@@ -2080,13 +2061,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.vanguard.ca/en/product/etf/asset-allocation/9578/vanguard-balanced-etf-portfolio",
       "sourceName": "Vanguard Canada: Balanced ETF Portfolio (VBAL)",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited vbal page states this value (needle matched)"
       },
       "needle": "Canada\\s*North America\\s*30\\.64%",
       "needleSource": "vbal",
@@ -2094,18 +2075,18 @@
     },
     {
       "id": "08b77514f2f6",
-      "value": "571,121,567",
+      "value": "3,571,121,567",
       "context": "XBAL CAD 3,571,121,567 net assets June 21, 2007 about 25.2%",
       "kind": "sourced",
       "sourceUrl": "https://www.blackrock.com/ca/investors/en/products/239449/ishares-balanced-income-coreportfoliotm-fund",
       "sourceName": "BlackRock Canada: iShares Core Balanced ETF Portfolio (XBAL)",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited xbal page states this value (needle matched)"
       },
       "needle": "CAD 3,571,121,567",
       "needleSource": "xbal",
@@ -2118,13 +2099,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.blackrock.com/ca/investors/en/products/239447/ishares-balanced-growth-coreportfoliotm-fund",
       "sourceName": "BlackRock Canada: iShares Core Growth ETF Portfolio (XGRO)",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited xgro page states this value (needle matched)"
       },
       "needle": "Inception Date\\s*Jun 21, 2007",
       "needleSource": "xgro",
@@ -2137,15 +2118,15 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: recomputed from page numbers: xbal.XIC/stocks*100"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "recomputed today from page figures: xbal.XIC/stocks*100"
       },
-      "needle": "oFixed(2)),formattedX: \"Jul 2, 2021\"},{x:Date.UTC(2021,6,5),y:Number((25.2).toFixed(2)),formattedX: \"Jul 5, 2021\"},{x:Date.UTC(2021,6,6),y:Numbe",
+      "needle": "",
       "formula": "recomputed from page numbers: xbal.XIC/stocks*100"
     },
     {
@@ -2155,13 +2136,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.vanguard.ca/en/product/etf/asset-allocation/9577/vanguard-conservative-etf-portfolio",
       "sourceName": "Vanguard Canada: Conservative ETF Portfolio (VCNS)",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited vcns page states this value (needle matched)"
       },
       "needle": "Total assets\\s*\\$977\\.26 M",
       "needleSource": "vcns",
@@ -2174,13 +2155,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.vanguard.ca/en/product/etf/asset-allocation/9579/vanguard-growth-etf-portfolio",
       "sourceName": "Vanguard Canada: Growth ETF Portfolio (VGRO)",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited vgro page states this value (needle matched)"
       },
       "needle": "Inception date\\s*Jan 25 2018",
       "needleSource": "vgro",
@@ -2193,13 +2174,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.vanguard.ca/en/product/etf/asset-allocation/9577/vanguard-conservative-etf-portfolio",
       "sourceName": "Vanguard Canada: Conservative ETF Portfolio (VCNS)",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited vcns page states this value (needle matched)"
       },
       "needle": "Canada\\s*North America\\s*30\\.82%",
       "needleSource": "vcns",
@@ -2212,13 +2193,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.blackrock.com/ca/investors/en/products/309484/ishares-core-conservative-balanced-etf-portfolio",
       "sourceName": "BlackRock Canada: iShares Core Conservative Balanced ETF Portfolio (XCNS)",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited xcns page states this value (needle matched)"
       },
       "needle": "451,152,137",
       "needleSource": "xcns",
@@ -2231,13 +2212,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.blackrock.com/ca/investors/en/products/309480/ishares-core-equity-etf-portfolio",
       "sourceName": "BlackRock Canada: iShares Core Equity ETF Portfolio (XEQT)",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited xeqt page states this value (needle matched)"
       },
       "needle": "Inception Date\\s*Aug 7, 2019",
       "needleSource": "xeqt",
@@ -2250,15 +2231,15 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: recomputed from page numbers: xcns.XIC/stocks*100; xcns.XEF/stocks*100"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "recomputed today from page figures: xcns.XIC/stocks*100"
       },
-      "needle": "Fixed(2)),formattedX: \"Mar 9, 2021\"},{x:Date.UTC(2021,2,10),y:Number((24.6).toFixed(2)),formattedX: \"Mar 10, 2021\"},{x:Date.UTC(2021,2,11),y:Num",
+      "needle": "",
       "formula": "recomputed from page numbers: xcns.XIC/stocks*100; xcns.XEF/stocks*100"
     },
     {
@@ -2268,13 +2249,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.blackrock.com/ca/investors/en/products/239447/ishares-balanced-growth-coreportfoliotm-fund",
       "sourceName": "BlackRock Canada: iShares Core Growth ETF Portfolio (XGRO)",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited xgro page states this value (needle matched)"
       },
       "needle": "Inception Date\\s*Jun 21, 2007",
       "needleSource": "xgro",
@@ -2287,16 +2268,16 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.blackrock.com/ca/investors/en/products/239447/ishares-balanced-growth-coreportfoliotm-fund",
         "https://www.blackrock.com/ca/investors/en/products/239449/ishares-balanced-income-coreportfoliotm-fund"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (xgro,xbal)"
       },
       "formula": "same value stated on each cited page (checked page by page)",
       "combo": [
@@ -2317,13 +2298,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.vanguard.ca/en/product/etf/asset-allocation/9692/vanguard-all-equity-etf-portfolio",
       "sourceName": "Vanguard Canada: All-Equity ETF Portfolio (VEQT)",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited veqt page states this value (needle matched)"
       },
       "needle": "Canada\\s*North America\\s*30\\.79%",
       "needleSource": "veqt",
@@ -2336,13 +2317,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.vanguard.ca/en/product/etf/asset-allocation/9692/vanguard-all-equity-etf-portfolio",
       "sourceName": "Vanguard Canada: All-Equity ETF Portfolio (VEQT)",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited veqt page states this value (needle matched)"
       },
       "needle": "United States of America\\s*North America\\s*45\\.40%",
       "needleSource": "veqt",
@@ -2355,15 +2336,15 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: recomputed from page numbers: xeqt.XIC/stocks*100"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "recomputed today from page figures: xeqt.XIC/stocks*100"
       },
-      "needle": "oFixed(2)),formattedX: \"Mar 6, 2023\"},{x:Date.UTC(2023,2,7),y:Number((25.6).toFixed(2)),formattedX: \"Mar 7, 2023\"},{x:Date.UTC(2023,2,8),y:Numbe",
+      "needle": "",
       "formula": "recomputed from page numbers: xeqt.XIC/stocks*100"
     },
     {
@@ -2373,13 +2354,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.blackrock.com/ca/investors/en/products/309480/ishares-core-equity-etf-portfolio",
       "sourceName": "BlackRock Canada: iShares Core Equity ETF Portfolio (XEQT)",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited xeqt page states this value (needle matched)"
       },
       "needle": "Management Expense Ratio \\(MER\\)\\s*0\\.19%",
       "needleSource": "xeqt",
@@ -2392,13 +2373,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.vanguard.ca/en/product/etf/asset-allocation/9692/vanguard-all-equity-etf-portfolio",
       "sourceName": "Vanguard Canada: All-Equity ETF Portfolio (VEQT)",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited veqt page states this value (needle matched)"
       },
       "needle": "Management Expense Ratio \\(MER\\)\\s*0\\.22%",
       "needleSource": "veqt",
@@ -2411,16 +2392,16 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9692/vanguard-all-equity-etf-portfolio",
         "https://www.blackrock.com/ca/investors/en/products/309480/ishares-core-equity-etf-portfolio"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (veqt,veqt,xeqt)"
       },
       "needle": "Management Fee\\s*0\\.17%",
       "needleSource": "veqt",
@@ -2473,13 +2454,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.vanguard.ca/en/product/etf/asset-allocation/9692/vanguard-all-equity-etf-portfolio",
       "sourceName": "Vanguard Canada: All-Equity ETF Portfolio (VEQT)",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited veqt page states this value (needle matched)"
       },
       "needle": "Standard Deviation\\s*9\\.55%",
       "needleSource": "veqt",
@@ -2492,13 +2473,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.vanguard.ca/en/product/etf/asset-allocation/9579/vanguard-growth-etf-portfolio",
       "sourceName": "Vanguard Canada: Growth ETF Portfolio (VGRO)",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited vgro page states this value (needle matched)"
       },
       "needle": "AS AT OCT 31 2026",
       "needleSource": "vgro",
@@ -2511,13 +2492,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.vanguard.ca/en/product/etf/asset-allocation/9579/vanguard-growth-etf-portfolio",
       "sourceName": "Vanguard Canada: Growth ETF Portfolio (VGRO)",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited vgro page states this value (needle matched)"
       },
       "needle": "Standard Deviation\\s*8\\.27%",
       "needleSource": "vgro",
@@ -2530,16 +2511,16 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9579/vanguard-growth-etf-portfolio",
         "https://www.blackrock.com/ca/investors/en/products/239447/ishares-balanced-growth-coreportfoliotm-fund"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (vgro,vgro,xgro)"
       },
       "needle": "approximately 80%",
       "needleSource": "vgro",
@@ -2568,16 +2549,16 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9579/vanguard-growth-etf-portfolio",
         "https://www.blackrock.com/ca/investors/en/products/239447/ishares-balanced-growth-coreportfoliotm-fund"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (vgro,vgro,xgro)"
       },
       "needle": "approximately 20%",
       "needleSource": "vgro",
@@ -2606,16 +2587,16 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9579/vanguard-growth-etf-portfolio",
         "https://www.blackrock.com/ca/investors/en/products/239447/ishares-balanced-growth-coreportfoliotm-fund"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (vgro,vgro,xgro)"
       },
       "needle": "approximately 80%",
       "needleSource": "vgro",
@@ -2644,16 +2625,16 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9579/vanguard-growth-etf-portfolio",
         "https://www.blackrock.com/ca/investors/en/products/239447/ishares-balanced-growth-coreportfoliotm-fund"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (vgro,vgro,xgro)"
       },
       "needle": "approximately 20%",
       "needleSource": "vgro",
@@ -2682,87 +2663,29 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
-        "https://www.vanguard.ca/en/product/etf/asset-allocation/9692/vanguard-all-equity-etf-portfolio",
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9579/vanguard-growth-etf-portfolio",
-        "https://www.vanguard.ca/en/product/etf/asset-allocation/9578/vanguard-balanced-etf-portfolio",
-        "https://www.vanguard.ca/en/product/etf/asset-allocation/9577/vanguard-conservative-etf-portfolio",
-        "https://www.blackrock.com/ca/investors/en/products/309480/ishares-core-equity-etf-portfolio",
-        "https://www.blackrock.com/ca/investors/en/products/239447/ishares-balanced-growth-coreportfoliotm-fund",
-        "https://www.blackrock.com/ca/investors/en/products/239449/ishares-balanced-income-coreportfoliotm-fund",
-        "https://www.blackrock.com/ca/investors/en/products/309484/ishares-core-conservative-balanced-etf-portfolio"
+        "https://www.blackrock.com/ca/investors/en/products/239447/ishares-balanced-growth-coreportfoliotm-fund"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (vgro,xgro)"
       },
       "needle": "Management Fee\\s*0\\.17%",
-      "needleSource": "veqt",
+      "needleSource": "vgro",
       "extraNeedles": [
         [
-          "vgro",
-          "Management Fee\\s*0\\.17%"
-        ],
-        [
-          "vbal",
-          "Management Fee\\s*0\\.17%"
-        ],
-        [
-          "vcns",
-          "Management Fee\\s*0\\.17%"
-        ],
-        [
-          "xeqt",
-          "Management Fee\\s*0\\.17%"
-        ],
-        [
           "xgro",
-          "Management Fee\\s*0\\.17%"
-        ],
-        [
-          "xbal",
-          "Management Fee\\s*0\\.17%"
-        ],
-        [
-          "xcns",
           "Management Fee\\s*0\\.17%"
         ]
       ],
       "formula": "same value stated on each cited page (checked page by page)",
       "combo": [
         [
-          "veqt",
-          "Management Fee\\s*0\\.17%"
-        ],
-        [
-          "vgro",
-          "Management Fee\\s*0\\.17%"
-        ],
-        [
-          "vbal",
-          "Management Fee\\s*0\\.17%"
-        ],
-        [
-          "vcns",
-          "Management Fee\\s*0\\.17%"
-        ],
-        [
-          "xeqt",
-          "Management Fee\\s*0\\.17%"
-        ],
-        [
           "xgro",
-          "Management Fee\\s*0\\.17%"
-        ],
-        [
-          "xbal",
-          "Management Fee\\s*0\\.17%"
-        ],
-        [
-          "xcns",
           "Management Fee\\s*0\\.17%"
         ]
       ]
@@ -2774,13 +2697,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.vanguard.ca/en/product/etf/asset-allocation/9579/vanguard-growth-etf-portfolio",
       "sourceName": "Vanguard Canada: Growth ETF Portfolio (VGRO)",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited vgro page states this value (needle matched)"
       },
       "needle": "Canada\\s*North America\\s*30\\.59%",
       "needleSource": "vgro",
@@ -2793,13 +2716,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: recomputed from page numbers: xgro.XIC/stocks*100"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "recomputed today from page figures: xgro.XIC/stocks*100"
       },
       "formula": "recomputed from page numbers: xgro.XIC/stocks*100"
     },
@@ -2810,16 +2733,16 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9579/vanguard-growth-etf-portfolio",
         "https://www.blackrock.com/ca/investors/en/products/239447/ishares-balanced-growth-coreportfoliotm-fund"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (vgro,xgro)"
       },
       "formula": "same value stated on each cited page (checked page by page)",
       "combo": [
@@ -2840,16 +2763,16 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9579/vanguard-growth-etf-portfolio",
         "https://www.blackrock.com/ca/investors/en/products/239447/ishares-balanced-growth-coreportfoliotm-fund"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (vgro,xgro)"
       },
       "formula": "same value stated on each cited page (checked page by page)",
       "combo": [
@@ -2870,7 +2793,7 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9692/vanguard-all-equity-etf-portfolio",
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9579/vanguard-growth-etf-portfolio",
@@ -2878,10 +2801,10 @@
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9577/vanguard-conservative-etf-portfolio"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (veqt,veqt,vgro,vbal,vcns)"
       },
       "needle": "Management Expense Ratio \\(MER\\)\\s*0\\.22%",
       "needleSource": "veqt",
@@ -2926,16 +2849,16 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.blackrock.com/ca/investors/en/products/309480/ishares-core-equity-etf-portfolio",
         "https://www.blackrock.com/ca/investors/en/products/239447/ishares-balanced-growth-coreportfoliotm-fund"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (xeqt,xeqt,xgro)"
       },
       "needle": "Management Expense Ratio \\(MER\\)\\s*0\\.19%",
       "needleSource": "xeqt",
@@ -2961,18 +2884,19 @@
       "id": "dff24b9f6616",
       "value": "$30",
       "context": "The short version is that the MER gap of 0.22% against 0.19% is $30 a year on $100,000, so the mix, not the fee, should decide.",
-      "kind": "example",
+      "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "declared example input: derived from declared $100,000 example (see D)"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "recomputed today from page figures: MER gap $100k vgro-xgro"
       },
-      "note": "derived from declared $100,000 example (see D)"
+      "note": "",
+      "formula": "recomputed from page numbers: MER gap $100k vgro-xgro"
     },
     {
       "id": "018772aa170f",
@@ -2981,13 +2905,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "declared example input: declared example portfolio size"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "labelled example or review date, not a published product figure"
       },
       "note": "declared example portfolio size"
     },
@@ -2998,16 +2922,16 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9578/vanguard-balanced-etf-portfolio",
         "https://www.blackrock.com/ca/investors/en/products/239449/ishares-balanced-income-coreportfoliotm-fund"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (vbal,vbal,xbal)"
       },
       "needle": "equity \\(approximately 60%\\) and fixed income \\(approximately 40%\\)",
       "needleSource": "vbal",
@@ -3044,16 +2968,16 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9578/vanguard-balanced-etf-portfolio",
         "https://www.blackrock.com/ca/investors/en/products/239449/ishares-balanced-income-coreportfoliotm-fund"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (vbal,vbal,xbal)"
       },
       "needle": "equity \\(approximately 60%\\) and fixed income \\(approximately 40%\\)",
       "needleSource": "vbal",
@@ -3090,18 +3014,16 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9578/vanguard-balanced-etf-portfolio",
-        "https://www.blackrock.com/ca/investors/en/products/239449/ishares-balanced-income-coreportfoliotm-fund",
-        "https://www.vanguard.ca/en/product/etf/asset-allocation/9577/vanguard-conservative-etf-portfolio",
-        "https://www.blackrock.com/ca/investors/en/products/309484/ishares-core-conservative-balanced-etf-portfolio"
+        "https://www.blackrock.com/ca/investors/en/products/239449/ishares-balanced-income-coreportfoliotm-fund"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (vbal,vbal,xbal)"
       },
       "needle": "equity \\(approximately 60%\\) and fixed income \\(approximately 40%\\)",
       "needleSource": "vbal",
@@ -3109,14 +3031,6 @@
         [
           "xbal",
           "60% equity and 40% fixed income"
-        ],
-        [
-          "vcns",
-          "equity \\(approximately 40%\\) and fixed income \\(approximately 60%\\)"
-        ],
-        [
-          "xcns",
-          "40% equity and 60% fixed income"
         ]
       ],
       "formula": "same value stated on each cited page (checked page by page)",
@@ -3128,14 +3042,6 @@
         [
           "xbal",
           "60% equity and 40% fixed income"
-        ],
-        [
-          "vcns",
-          "equity \\(approximately 40%\\) and fixed income \\(approximately 60%\\)"
-        ],
-        [
-          "xcns",
-          "40% equity and 60% fixed income"
         ]
       ]
     },
@@ -3146,18 +3052,16 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9578/vanguard-balanced-etf-portfolio",
-        "https://www.blackrock.com/ca/investors/en/products/239449/ishares-balanced-income-coreportfoliotm-fund",
-        "https://www.vanguard.ca/en/product/etf/asset-allocation/9577/vanguard-conservative-etf-portfolio",
-        "https://www.blackrock.com/ca/investors/en/products/309484/ishares-core-conservative-balanced-etf-portfolio"
+        "https://www.blackrock.com/ca/investors/en/products/239449/ishares-balanced-income-coreportfoliotm-fund"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (vbal,vbal,xbal)"
       },
       "needle": "equity \\(approximately 60%\\) and fixed income \\(approximately 40%\\)",
       "needleSource": "vbal",
@@ -3165,14 +3069,6 @@
         [
           "xbal",
           "60% equity and 40% fixed income"
-        ],
-        [
-          "vcns",
-          "equity \\(approximately 40%\\) and fixed income \\(approximately 60%\\)"
-        ],
-        [
-          "xcns",
-          "40% equity and 60% fixed income"
         ]
       ],
       "formula": "same value stated on each cited page (checked page by page)",
@@ -3184,31 +3080,23 @@
         [
           "xbal",
           "60% equity and 40% fixed income"
-        ],
-        [
-          "vcns",
-          "equity \\(approximately 40%\\) and fixed income \\(approximately 60%\\)"
-        ],
-        [
-          "xcns",
-          "40% equity and 60% fixed income"
         ]
       ]
     },
     {
       "id": "8d227bfd0444",
       "value": "60.53%",
-      "context": "VBAL's page shows 60.53% in stocks and 39.45% in bonds as at October 31, 2026, with 17,362 bonds held and an effective yield to maturity of 4.2% on the bond side, while XBAL's holdings put about 26.8% in a Canadian universe bond ETF and the rest of its bonds in short-term corporate, US Treasury and US investment-grade ETFs.",
+      "context": "VBAL's page shows 60.53% in stocks and 39.45% in bonds as at October 31, 2026, with 17,362 bonds held and an effective yield to maturity of 4.2% on the bond side, while XBAL's holdings put 26.45% in a Canadian universe bond ETF and the rest of its bonds in short-term corporate, US Treasury and US investment-grade ETFs.",
       "kind": "sourced",
       "sourceUrl": "https://www.vanguard.ca/en/product/etf/asset-allocation/9578/vanguard-balanced-etf-portfolio",
       "sourceName": "Vanguard Canada: Balanced ETF Portfolio (VBAL)",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited vbal page states this value (needle matched)"
       },
       "needle": "Stock\\s*60\\.53%",
       "needleSource": "vbal",
@@ -3217,17 +3105,17 @@
     {
       "id": "7aba7b35bd37",
       "value": "39.45%",
-      "context": "VBAL's page shows 60.53% in stocks and 39.45% in bonds as at October 31, 2026, with 17,362 bonds held and an effective yield to maturity of 4.2% on the bond side, while XBAL's holdings put about 26.8% in a Canadian universe bond ETF and the rest of its bonds in short-term corporate, US Treasury and US investment-grade ETFs.",
+      "context": "VBAL's page shows 60.53% in stocks and 39.45% in bonds as at October 31, 2026, with 17,362 bonds held and an effective yield to maturity of 4.2% on the bond side, while XBAL's holdings put 26.45% in a Canadian universe bond ETF and the rest of its bonds in short-term corporate, US Treasury and US investment-grade ETFs.",
       "kind": "sourced",
       "sourceUrl": "https://www.vanguard.ca/en/product/etf/asset-allocation/9578/vanguard-balanced-etf-portfolio",
       "sourceName": "Vanguard Canada: Balanced ETF Portfolio (VBAL)",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited vbal page states this value (needle matched)"
       },
       "needle": "Bond\\s*39\\.45%",
       "needleSource": "vbal",
@@ -3236,17 +3124,17 @@
     {
       "id": "7528d457f246",
       "value": "October 31, 2026",
-      "context": "VBAL's page shows 60.53% in stocks and 39.45% in bonds as at October 31, 2026, with 17,362 bonds held and an effective yield to maturity of 4.2% on the bond side, while XBAL's holdings put about 26.8% in a Canadian universe bond ETF and the rest of its bonds in short-term corporate, US Treasury and US investment-grade ETFs.",
+      "context": "VBAL's page shows 60.53% in stocks and 39.45% in bonds as at October 31, 2026, with 17,362 bonds held and an effective yield to maturity of 4.2% on the bond side, while XBAL's holdings put 26.45% in a Canadian universe bond ETF and the rest of its bonds in short-term corporate, US Treasury and US investment-grade ETFs.",
       "kind": "sourced",
       "sourceUrl": "https://www.vanguard.ca/en/product/etf/asset-allocation/9579/vanguard-growth-etf-portfolio",
       "sourceName": "Vanguard Canada: Growth ETF Portfolio (VGRO)",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited vgro page states this value (needle matched)"
       },
       "needle": "AS AT OCT 31 2026",
       "needleSource": "vgro",
@@ -3255,17 +3143,17 @@
     {
       "id": "3b0f3c439310",
       "value": "17,362",
-      "context": "VBAL's page shows 60.53% in stocks and 39.45% in bonds as at October 31, 2026, with 17,362 bonds held and an effective yield to maturity of 4.2% on the bond side, while XBAL's holdings put about 26.8% in a Canadian universe bond ETF and the rest of its bonds in short-term corporate, US Treasury and US investment-grade ETFs.",
+      "context": "VBAL's page shows 60.53% in stocks and 39.45% in bonds as at October 31, 2026, with 17,362 bonds held and an effective yield to maturity of 4.2% on the bond side, while XBAL's holdings put 26.45% in a Canadian universe bond ETF and the rest of its bonds in short-term corporate, US Treasury and US investment-grade ETFs.",
       "kind": "sourced",
       "sourceUrl": "https://www.vanguard.ca/en/product/etf/asset-allocation/9578/vanguard-balanced-etf-portfolio",
       "sourceName": "Vanguard Canada: Balanced ETF Portfolio (VBAL)",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited vbal page states this value (needle matched)"
       },
       "needle": "Number of bonds\\s*17,362",
       "needleSource": "vbal",
@@ -3274,39 +3162,41 @@
     {
       "id": "f044c5e205e7",
       "value": "4.2%",
-      "context": "VBAL's page shows 60.53% in stocks and 39.45% in bonds as at October 31, 2026, with 17,362 bonds held and an effective yield to maturity of 4.2% on the bond side, while XBAL's holdings put about 26.8% in a Canadian universe bond ETF and the rest of its bonds in short-term corporate, US Treasury and US investment-grade ETFs.",
+      "context": "VBAL's page shows 60.53% in stocks and 39.45% in bonds as at October 31, 2026, with 17,362 bonds held and an effective yield to maturity of 4.2% on the bond side, while XBAL's holdings put 26.45% in a Canadian universe bond ETF and the rest of its bonds in short-term corporate, US Treasury and US investment-grade ETFs.",
       "kind": "sourced",
       "sourceUrl": "https://www.vanguard.ca/en/product/etf/asset-allocation/9578/vanguard-balanced-etf-portfolio",
       "sourceName": "Vanguard Canada: Balanced ETF Portfolio (VBAL)",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited vbal page states this value (needle matched)"
       },
       "needle": "YTM \\(Yield to Maturity\\) effective\\s*4\\.2%",
       "needleSource": "vbal",
       "extraNeedles": []
     },
     {
-      "id": "c5538b4f7489",
-      "value": "26.8%",
-      "context": "VBAL's page shows 60.53% in stocks and 39.45% in bonds as at October 31, 2026, with 17,362 bonds held and an effective yield to maturity of 4.2% on the bond side, while XBAL's holdings put about 26.8% in a Canadian universe bond ETF and the rest of its bonds in short-term corporate, US Treasury and US investment-grade ETFs.",
-      "kind": "derived",
-      "sourceUrl": "",
-      "sourceName": "",
-      "asOf": "2026-11-28",
+      "id": "60c56d4d3a43",
+      "value": "26.45%",
+      "context": "VBAL's page shows 60.53% in stocks and 39.45% in bonds as at October 31, 2026, with 17,362 bonds held and an effective yield to maturity of 4.2% on the bond side, while XBAL's holdings put 26.45% in a Canadian universe bond ETF and the rest of its bonds in short-term corporate, US Treasury and US investment-grade ETFs.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.blackrock.com/ca/investors/en/products/239449/ishares-balanced-income-coreportfoliotm-fund",
+      "sourceName": "BlackRock Canada: iShares Core Balanced ETF Portfolio (XBAL)",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: recomputed from page numbers: xbal.XBB rounded"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited xbal page states this value (needle matched)"
       },
-      "needle": "ixed(2)),formattedX: \"Aug 18, 2021\"},{x:Date.UTC(2021,7,19),y:Number((26.8).toFixed(2)),formattedX: \"Aug 19, 2021\"},{x:Date.UTC(2021,7,20),y:Num",
-      "formula": "recomputed from page numbers: xbal.XBB rounded"
+      "needle": "XBB ISHS CORE CAD UNIV BND IDX ETF.{0,80}? 26\\.45 ",
+      "formula": "",
+      "needleSource": "xbal",
+      "extraNeedles": []
     },
     {
       "id": "917c9bba06fd",
@@ -3315,13 +3205,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.blackrock.com/ca/investors/en/products/239449/ishares-balanced-income-coreportfoliotm-fund",
       "sourceName": "BlackRock Canada: iShares Core Balanced ETF Portfolio (XBAL)",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited xbal page states this value (needle matched)"
       },
       "needle": "Management Expense Ratio \\(MER\\)\\s*0\\.18%",
       "needleSource": "xbal",
@@ -3334,13 +3224,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: recomputed from page numbers: MER gap veqt-xbal; MER gap veqt-xcns; MER gap vgro-xbal"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "recomputed today from page figures: MER gap veqt-xbal"
       },
       "formula": "recomputed from page numbers: MER gap veqt-xbal; MER gap veqt-xcns; MER gap vgro-xbal"
     },
@@ -3351,13 +3241,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.vanguard.ca/en/product/etf/asset-allocation/9578/vanguard-balanced-etf-portfolio",
       "sourceName": "Vanguard Canada: Balanced ETF Portfolio (VBAL)",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited vbal page states this value (needle matched)"
       },
       "needle": "Management Expense Ratio \\(MER\\)\\s*0\\.22%",
       "needleSource": "vbal",
@@ -3367,18 +3257,19 @@
       "id": "649daf6865bd",
       "value": "$40",
       "context": "XBAL's MER of 0.18% is the lowest in the table, 0.04 points below VBAL's 0.22%, which is $40 a year on $100,000.",
-      "kind": "example",
+      "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "declared example input: derived from declared $100,000 example (see D)"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "recomputed today from page figures: MER gap $100k vbal-xbal"
       },
-      "note": "derived from declared $100,000 example (see D)"
+      "note": "",
+      "formula": "recomputed from page numbers: MER gap $100k vbal-xbal"
     },
     {
       "id": "a62db0e4b63a",
@@ -3387,13 +3278,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "declared example input: declared example portfolio size"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "labelled example or review date, not a published product figure"
       },
       "note": "declared example portfolio size"
     },
@@ -3404,16 +3295,16 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9577/vanguard-conservative-etf-portfolio",
         "https://www.blackrock.com/ca/investors/en/products/309484/ishares-core-conservative-balanced-etf-portfolio"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (vbal,vcns,xcns)"
       },
       "needle": "equity \\(approximately 60%\\) and fixed income \\(approximately 40%\\)",
       "needleSource": "vbal",
@@ -3450,16 +3341,16 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9577/vanguard-conservative-etf-portfolio",
         "https://www.blackrock.com/ca/investors/en/products/309484/ishares-core-conservative-balanced-etf-portfolio"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (vbal,vcns,xcns)"
       },
       "needle": "equity \\(approximately 60%\\) and fixed income \\(approximately 40%\\)",
       "needleSource": "vbal",
@@ -3496,30 +3387,20 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
-        "https://www.vanguard.ca/en/product/etf/asset-allocation/9578/vanguard-balanced-etf-portfolio",
-        "https://www.blackrock.com/ca/investors/en/products/239449/ishares-balanced-income-coreportfoliotm-fund",
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9577/vanguard-conservative-etf-portfolio",
         "https://www.blackrock.com/ca/investors/en/products/309484/ishares-core-conservative-balanced-etf-portfolio"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (vcns,xcns)"
       },
-      "needle": "equity \\(approximately 60%\\) and fixed income \\(approximately 40%\\)",
-      "needleSource": "vbal",
+      "needle": "equity \\(approximately 40%\\) and fixed income \\(approximately 60%\\)",
+      "needleSource": "vcns",
       "extraNeedles": [
-        [
-          "xbal",
-          "60% equity and 40% fixed income"
-        ],
-        [
-          "vcns",
-          "equity \\(approximately 40%\\) and fixed income \\(approximately 60%\\)"
-        ],
         [
           "xcns",
           "40% equity and 60% fixed income"
@@ -3527,18 +3408,6 @@
       ],
       "formula": "same value stated on each cited page (checked page by page)",
       "combo": [
-        [
-          "vbal",
-          "equity \\(approximately 60%\\) and fixed income \\(approximately 40%\\)"
-        ],
-        [
-          "xbal",
-          "60% equity and 40% fixed income"
-        ],
-        [
-          "vcns",
-          "equity \\(approximately 40%\\) and fixed income \\(approximately 60%\\)"
-        ],
         [
           "xcns",
           "40% equity and 60% fixed income"
@@ -3552,30 +3421,20 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
-        "https://www.vanguard.ca/en/product/etf/asset-allocation/9578/vanguard-balanced-etf-portfolio",
-        "https://www.blackrock.com/ca/investors/en/products/239449/ishares-balanced-income-coreportfoliotm-fund",
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9577/vanguard-conservative-etf-portfolio",
         "https://www.blackrock.com/ca/investors/en/products/309484/ishares-core-conservative-balanced-etf-portfolio"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (vcns,xcns)"
       },
-      "needle": "equity \\(approximately 60%\\) and fixed income \\(approximately 40%\\)",
-      "needleSource": "vbal",
+      "needle": "equity \\(approximately 40%\\) and fixed income \\(approximately 60%\\)",
+      "needleSource": "vcns",
       "extraNeedles": [
-        [
-          "xbal",
-          "60% equity and 40% fixed income"
-        ],
-        [
-          "vcns",
-          "equity \\(approximately 40%\\) and fixed income \\(approximately 60%\\)"
-        ],
         [
           "xcns",
           "40% equity and 60% fixed income"
@@ -3583,18 +3442,6 @@
       ],
       "formula": "same value stated on each cited page (checked page by page)",
       "combo": [
-        [
-          "vbal",
-          "equity \\(approximately 60%\\) and fixed income \\(approximately 40%\\)"
-        ],
-        [
-          "xbal",
-          "60% equity and 40% fixed income"
-        ],
-        [
-          "vcns",
-          "equity \\(approximately 40%\\) and fixed income \\(approximately 60%\\)"
-        ],
         [
           "xcns",
           "40% equity and 60% fixed income"
@@ -3608,13 +3455,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.vanguard.ca/en/product/etf/asset-allocation/9577/vanguard-conservative-etf-portfolio",
       "sourceName": "Vanguard Canada: Conservative ETF Portfolio (VCNS)",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited vcns page states this value (needle matched)"
       },
       "needle": "Total assets\\s*\\$977\\.26 M",
       "needleSource": "vcns",
@@ -3627,13 +3474,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.blackrock.com/ca/investors/en/products/309484/ishares-core-conservative-balanced-etf-portfolio",
       "sourceName": "BlackRock Canada: iShares Core Conservative Balanced ETF Portfolio (XCNS)",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited xcns page states this value (needle matched)"
       },
       "needle": "451,152,137",
       "needleSource": "xcns",
@@ -3646,13 +3493,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.vanguard.ca/en/product/etf/asset-allocation/9577/vanguard-conservative-etf-portfolio",
       "sourceName": "Vanguard Canada: Conservative ETF Portfolio (VCNS)",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited vcns page states this value (needle matched)"
       },
       "needle": "Bond\\s*59\\.47%",
       "needleSource": "vcns",
@@ -3665,13 +3512,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.vanguard.ca/en/product/etf/asset-allocation/9577/vanguard-conservative-etf-portfolio",
       "sourceName": "Vanguard Canada: Conservative ETF Portfolio (VCNS)",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited vcns page states this value (needle matched)"
       },
       "needle": "Stock\\s*40\\.51%",
       "needleSource": "vcns",
@@ -3684,53 +3531,53 @@
       "kind": "sourced",
       "sourceUrl": "https://www.vanguard.ca/en/product/etf/asset-allocation/9577/vanguard-conservative-etf-portfolio",
       "sourceName": "Vanguard Canada: Conservative ETF Portfolio (VCNS)",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited vcns page states this value (needle matched)"
       },
       "needle": "Canada\\s*North America\\s*30\\.82%",
       "needleSource": "vcns",
       "extraNeedles": []
     },
     {
-      "id": "8d8dcec010d6",
-      "value": "38.66%",
-      "context": "XCNS's largest holding is a Canadian universe bond ETF at 38.66%, and about 24.6% of its stocks are Canadian by our arithmetic.",
+      "id": "a46d7a8eed37",
+      "value": "38.34%",
+      "context": "XCNS's largest holding is a Canadian universe bond ETF at 38.34%, and about 24.6% of its stocks are Canadian by our arithmetic.",
       "kind": "sourced",
       "sourceUrl": "https://www.blackrock.com/ca/investors/en/products/309484/ishares-core-conservative-balanced-etf-portfolio",
       "sourceName": "BlackRock Canada: iShares Core Conservative Balanced ETF Portfolio (XCNS)",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited xcns page states this value (needle matched)"
       },
-      "needle": "XBB ISHS CORE CAD UNIV BND IDX ETF.{0,70}? 38\\.66 ",
+      "needle": "XBB ISHS CORE CAD UNIV BND IDX ETF.{0,70}? 38\\.34 ",
       "needleSource": "xcns",
       "extraNeedles": []
     },
     {
-      "id": "dba14baeea74",
+      "id": "7f7b0ae5e4b0",
       "value": "24.6%",
-      "context": "XCNS's largest holding is a Canadian universe bond ETF at 38.66%, and about 24.6% of its stocks are Canadian by our arithmetic.",
+      "context": "XCNS's largest holding is a Canadian universe bond ETF at 38.34%, and about 24.6% of its stocks are Canadian by our arithmetic.",
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: recomputed from page numbers: xcns.XIC/stocks*100; xcns.XEF/stocks*100"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "recomputed today from page figures: xcns.XIC/stocks*100"
       },
-      "needle": "Fixed(2)),formattedX: \"Mar 9, 2021\"},{x:Date.UTC(2021,2,10),y:Number((24.6).toFixed(2)),formattedX: \"Mar 10, 2021\"},{x:Date.UTC(2021,2,11),y:Num",
+      "needle": "",
       "formula": "recomputed from page numbers: xcns.XIC/stocks*100; xcns.XEF/stocks*100"
     },
     {
@@ -3740,13 +3587,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.blackrock.com/ca/investors/en/products/309484/ishares-core-conservative-balanced-etf-portfolio",
       "sourceName": "BlackRock Canada: iShares Core Conservative Balanced ETF Portfolio (XCNS)",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited xcns page states this value (needle matched)"
       },
       "needle": "Management Expense Ratio \\(MER\\)\\s*0\\.18%",
       "needleSource": "xcns",
@@ -3759,13 +3606,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.vanguard.ca/en/product/etf/asset-allocation/9577/vanguard-conservative-etf-portfolio",
       "sourceName": "Vanguard Canada: Conservative ETF Portfolio (VCNS)",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited vcns page states this value (needle matched)"
       },
       "needle": "Management Expense Ratio \\(MER\\)\\s*0\\.22%",
       "needleSource": "vcns",
@@ -3778,13 +3625,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "declared example input: declared example portfolio size"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "labelled example or review date, not a published product figure"
       },
       "note": "declared example portfolio size"
     },
@@ -3795,13 +3642,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: recomputed from page numbers: veqt MER $ per 100k; vgro MER $ per 100k; vbal MER $ per 100k"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "recomputed today from page figures: veqt MER $ per 100k"
       },
       "formula": "recomputed from page numbers: veqt MER $ per 100k; vgro MER $ per 100k; vbal MER $ per 100k"
     },
@@ -3812,13 +3659,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: recomputed from page numbers: xeqt MER $ per 100k; xgro MER $ per 100k; xeqt MER $100k"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "recomputed today from page figures: xeqt MER $ per 100k"
       },
       "formula": "recomputed from page numbers: xeqt MER $ per 100k; xgro MER $ per 100k; xeqt MER $100k"
     },
@@ -3829,13 +3676,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: recomputed from page numbers: xbal MER $ per 100k; xcns MER $ per 100k; xbal MER $100k"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "recomputed today from page figures: xbal MER $ per 100k"
       },
       "formula": "recomputed from page numbers: xbal MER $ per 100k; xcns MER $ per 100k; xbal MER $100k"
     },
@@ -3846,7 +3693,7 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9692/vanguard-all-equity-etf-portfolio",
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9579/vanguard-growth-etf-portfolio",
@@ -3858,10 +3705,10 @@
         "https://www.blackrock.com/ca/investors/en/products/309484/ishares-core-conservative-balanced-etf-portfolio"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (veqt,veqt,vgro,vbal,vcns,xeqt,xgro,xbal,xcns)"
       },
       "needle": "Management Fee\\s*0\\.17%",
       "needleSource": "veqt",
@@ -3938,13 +3785,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "declared example input: declared example portfolio size"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "labelled example or review date, not a published product figure"
       },
       "note": "declared example portfolio size"
     },
@@ -3955,13 +3802,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: recomputed from page numbers: veqt FEE $ per 100k; vgro FEE $ per 100k; vbal FEE $ per 100k"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "recomputed today from page figures: veqt FEE $ per 100k"
       },
       "formula": "recomputed from page numbers: veqt FEE $ per 100k; vgro FEE $ per 100k; vbal FEE $ per 100k"
     },
@@ -3972,13 +3819,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "declared example input: declared example portfolio size"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "labelled example or review date, not a published product figure"
       },
       "note": "declared example portfolio size"
     },
@@ -3989,7 +3836,7 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9692/vanguard-all-equity-etf-portfolio",
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9579/vanguard-growth-etf-portfolio",
@@ -4001,10 +3848,10 @@
         "https://www.blackrock.com/ca/investors/en/products/309484/ishares-core-conservative-balanced-etf-portfolio"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (veqt,veqt,vgro,vbal,vcns,xeqt,xgro,xbal,xcns)"
       },
       "needle": "Management Fee\\s*0\\.17%",
       "needleSource": "veqt",
@@ -4081,7 +3928,7 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9692/vanguard-all-equity-etf-portfolio",
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9579/vanguard-growth-etf-portfolio",
@@ -4093,10 +3940,10 @@
         "https://www.blackrock.com/ca/investors/en/products/309484/ishares-core-conservative-balanced-etf-portfolio"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (veqt,veqt,vgro,vbal,vcns,xeqt,xgro,xbal,xcns)"
       },
       "needle": "Management Fee\\s*0\\.17%",
       "needleSource": "veqt",
@@ -4173,7 +4020,7 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9692/vanguard-all-equity-etf-portfolio",
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9579/vanguard-growth-etf-portfolio",
@@ -4181,10 +4028,10 @@
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9577/vanguard-conservative-etf-portfolio"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (veqt,veqt,vgro,vbal,vcns)"
       },
       "needle": "Management Expense Ratio \\(MER\\)\\s*0\\.22%",
       "needleSource": "veqt",
@@ -4229,13 +4076,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: recomputed from page numbers: veqt MER $ per 100k; vgro MER $ per 100k; vbal MER $ per 100k"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "recomputed today from page figures: veqt MER $ per 100k"
       },
       "formula": "recomputed from page numbers: veqt MER $ per 100k; vgro MER $ per 100k; vbal MER $ per 100k"
     },
@@ -4246,13 +4093,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: recomputed from page numbers: veqt FEE $ per 100k; vgro FEE $ per 100k; vbal FEE $ per 100k"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "recomputed today from page figures: veqt FEE $ per 100k"
       },
       "formula": "recomputed from page numbers: veqt FEE $ per 100k; vgro FEE $ per 100k; vbal FEE $ per 100k"
     },
@@ -4263,16 +4110,16 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.blackrock.com/ca/investors/en/products/309480/ishares-core-equity-etf-portfolio",
         "https://www.blackrock.com/ca/investors/en/products/239447/ishares-balanced-growth-coreportfoliotm-fund"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (xeqt,xeqt,xgro)"
       },
       "needle": "Management Expense Ratio \\(MER\\)\\s*0\\.19%",
       "needleSource": "xeqt",
@@ -4301,13 +4148,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: recomputed from page numbers: xeqt MER $ per 100k; xgro MER $ per 100k; xeqt MER $100k"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "recomputed today from page figures: xeqt MER $ per 100k"
       },
       "formula": "recomputed from page numbers: xeqt MER $ per 100k; xgro MER $ per 100k; xeqt MER $100k"
     },
@@ -4318,13 +4165,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: recomputed from page numbers: veqt FEE $ per 100k; vgro FEE $ per 100k; vbal FEE $ per 100k"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "recomputed today from page figures: veqt FEE $ per 100k"
       },
       "formula": "recomputed from page numbers: veqt FEE $ per 100k; vgro FEE $ per 100k; vbal FEE $ per 100k"
     },
@@ -4335,16 +4182,16 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.blackrock.com/ca/investors/en/products/239449/ishares-balanced-income-coreportfoliotm-fund",
         "https://www.blackrock.com/ca/investors/en/products/309484/ishares-core-conservative-balanced-etf-portfolio"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (xbal,xbal,xcns)"
       },
       "needle": "Management Expense Ratio \\(MER\\)\\s*0\\.18%",
       "needleSource": "xbal",
@@ -4377,13 +4224,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: recomputed from page numbers: xbal MER $ per 100k; xcns MER $ per 100k; xbal MER $100k"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "recomputed today from page figures: xbal MER $ per 100k"
       },
       "formula": "recomputed from page numbers: xbal MER $ per 100k; xcns MER $ per 100k; xbal MER $100k"
     },
@@ -4394,13 +4241,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: recomputed from page numbers: veqt FEE $ per 100k; vgro FEE $ per 100k; vbal FEE $ per 100k"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "recomputed today from page figures: veqt FEE $ per 100k"
       },
       "formula": "recomputed from page numbers: veqt FEE $ per 100k; vgro FEE $ per 100k; vbal FEE $ per 100k"
     },
@@ -4411,13 +4258,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.vanguard.ca/content/dam/intl/americas/canada/en/documents/PressRelease_Vanguard_PriceChanges_Final.pdf",
       "sourceName": "Vanguard Canada: fee reductions press release",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited vfeepress page states this value (needle matched)"
       },
       "needle": "TORONTO \\(November 18, 2025\\)",
       "needleSource": "vfeepress",
@@ -4430,13 +4277,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.vanguard.ca/content/dam/intl/americas/canada/en/documents/PressRelease_Vanguard_PriceChanges_Final.pdf",
       "sourceName": "Vanguard Canada: fee reductions press release",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited vfeepress page states this value (needle matched)"
       },
       "needle": "Vanguard All-Equity ETF\\s+VEQT\\s+0\\.22%\\s+0\\.17%",
       "needleSource": "vfeepress",
@@ -4462,13 +4309,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.vanguard.ca/content/dam/intl/americas/canada/en/documents/PressRelease_Vanguard_PriceChanges_Final.pdf",
       "sourceName": "Vanguard Canada: fee reductions press release",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited vfeepress page states this value (needle matched)"
       },
       "needle": "Vanguard All-Equity ETF\\s+VEQT\\s+0\\.22%\\s+0\\.17%",
       "needleSource": "vfeepress",
@@ -4494,13 +4341,13 @@
       "kind": "sourced",
       "sourceUrl": "https://fund-docs.vanguard.com/VGRO_Growth_ETF_Portfolio_ETF_9579_EN_FACTS.pdf",
       "sourceName": "Vanguard Investments Canada: VGRO ETF Facts",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited vgro_etffacts_raw page states this value (needle matched)"
       },
       "needle": "As of March 31, 2026, the ETF's expenses were 0\\.22% of its value",
       "needleSource": "vgro_etffacts_raw",
@@ -4513,7 +4360,7 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.blackrock.com/ca/investors/en/products/309480/ishares-core-equity-etf-portfolio",
         "https://www.blackrock.com/ca/investors/en/products/239447/ishares-balanced-growth-coreportfoliotm-fund",
@@ -4521,10 +4368,10 @@
         "https://www.blackrock.com/ca/investors/en/products/309484/ishares-core-conservative-balanced-etf-portfolio"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (veqt,xeqt,xgro,xbal,xcns)"
       },
       "needle": "Management Fee\\s*0\\.17%",
       "needleSource": "veqt",
@@ -4585,13 +4432,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "declared example input: declared example age"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "labelled example or review date, not a published product figure"
       },
       "needle": "res Core Balanced ETF Portfolio How to buy NAV as of Nov 27, 2026 CAD 35.17 52 WK: 32.66 - 36.45 1 Day NAV Change as of Nov 27, 2026 CAD 0.21 ",
       "note": "declared example age"
@@ -4600,57 +4447,22 @@
       "id": "ff37301e7545",
       "value": "60",
       "context": "That is the point for most people, but it means the fund keeps its mix whether or not your plans change, so the fund you chose at 35 is not automatically the right one at 60.",
-      "kind": "derived",
+      "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
-      "derivedFrom": [
-        "https://www.vanguard.ca/en/product/etf/asset-allocation/9578/vanguard-balanced-etf-portfolio",
-        "https://www.blackrock.com/ca/investors/en/products/239449/ishares-balanced-income-coreportfoliotm-fund",
-        "https://www.vanguard.ca/en/product/etf/asset-allocation/9577/vanguard-conservative-etf-portfolio",
-        "https://www.blackrock.com/ca/investors/en/products/309484/ishares-core-conservative-balanced-etf-portfolio"
-      ],
+      "asOf": "2026-11-29",
+      "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "labelled example or review date, not a published product figure"
       },
-      "needle": "equity \\(approximately 60%\\) and fixed income \\(approximately 40%\\)",
-      "needleSource": "vbal",
-      "extraNeedles": [
-        [
-          "xbal",
-          "60% equity and 40% fixed income"
-        ],
-        [
-          "vcns",
-          "equity \\(approximately 40%\\) and fixed income \\(approximately 60%\\)"
-        ],
-        [
-          "xcns",
-          "40% equity and 60% fixed income"
-        ]
-      ],
-      "formula": "same value stated on each cited page (checked page by page)",
-      "combo": [
-        [
-          "vbal",
-          "equity \\(approximately 60%\\) and fixed income \\(approximately 40%\\)"
-        ],
-        [
-          "xbal",
-          "60% equity and 40% fixed income"
-        ],
-        [
-          "vcns",
-          "equity \\(approximately 40%\\) and fixed income \\(approximately 60%\\)"
-        ],
-        [
-          "xcns",
-          "40% equity and 60% fixed income"
-        ]
-      ]
+      "needle": "",
+      "needleSource": "",
+      "extraNeedles": [],
+      "formula": "",
+      "note": "illustrative age in a sentence about revisiting the mix, not a 60/40 fund target"
     },
     {
       "id": "91ea3603c57f",
@@ -4659,13 +4471,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.vanguard.ca/content/dam/intl/americas/canada/en/documents/PressRelease_Vanguard_PriceChanges_Final.pdf",
       "sourceName": "Vanguard Canada: fee reductions press release",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited vfeepress page states this value (needle matched)"
       },
       "needle": "Vanguard All-Equity ETF\\s+VEQT\\s+0\\.22%\\s+0\\.17%",
       "needleSource": "vfeepress",
@@ -4691,7 +4503,7 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/content/dam/intl/americas/canada/en/documents/PressRelease_Vanguard_PriceChanges_Final.pdf",
         "https://www.blackrock.com/ca/investors/en/products/309480/ishares-core-equity-etf-portfolio",
@@ -4700,10 +4512,10 @@
         "https://www.blackrock.com/ca/investors/en/products/309484/ishares-core-conservative-balanced-etf-portfolio"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (veqt,vfeepress,xeqt,xgro,xbal,xcns)"
       },
       "needle": "Management Fee\\s*0\\.17%",
       "needleSource": "veqt",
@@ -4768,13 +4580,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.vanguard.ca/content/dam/intl/americas/canada/en/documents/PressRelease_Vanguard_PriceChanges_Final.pdf",
       "sourceName": "Vanguard Canada: fee reductions press release",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "cited vfeepress page states this value (needle matched)"
       },
       "needle": "TORONTO \\(November 18, 2025\\)",
       "needleSource": "vfeepress",
@@ -4787,7 +4599,7 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.blackrock.com/ca/investors/en/products/309480/ishares-core-equity-etf-portfolio",
         "https://www.blackrock.com/ca/investors/en/products/239447/ishares-balanced-growth-coreportfoliotm-fund",
@@ -4795,10 +4607,10 @@
         "https://www.blackrock.com/ca/investors/en/products/309484/ishares-core-conservative-balanced-etf-portfolio"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (xbal,xeqt,xgro,xbal,xcns)"
       },
       "needle": "Management Expense Ratio \\(MER\\)\\s*0\\.18%",
       "needleSource": "xbal",
@@ -4839,7 +4651,7 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.blackrock.com/ca/investors/en/products/309480/ishares-core-equity-etf-portfolio",
         "https://www.blackrock.com/ca/investors/en/products/239447/ishares-balanced-growth-coreportfoliotm-fund",
@@ -4847,10 +4659,10 @@
         "https://www.blackrock.com/ca/investors/en/products/309484/ishares-core-conservative-balanced-etf-portfolio"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (xgro,xeqt,xgro,xbal,xcns)"
       },
       "needle": "Effective December 18, 2025, the management fee of the ETF was reduced from 0\\.18% to 0\\.17%",
       "needleSource": "xgro",
@@ -4882,7 +4694,7 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9692/vanguard-all-equity-etf-portfolio",
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9579/vanguard-growth-etf-portfolio",
@@ -4890,10 +4702,10 @@
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9577/vanguard-conservative-etf-portfolio"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (veqt,veqt,vgro,vbal,vcns)"
       },
       "needle": "Management Expense Ratio \\(MER\\)\\s*0\\.22%",
       "needleSource": "veqt",
@@ -4938,22 +4750,18 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9692/vanguard-all-equity-etf-portfolio",
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9579/vanguard-growth-etf-portfolio",
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9578/vanguard-balanced-etf-portfolio",
-        "https://www.vanguard.ca/en/product/etf/asset-allocation/9577/vanguard-conservative-etf-portfolio",
-        "https://www.blackrock.com/ca/investors/en/products/309480/ishares-core-equity-etf-portfolio",
-        "https://www.blackrock.com/ca/investors/en/products/239447/ishares-balanced-growth-coreportfoliotm-fund",
-        "https://www.blackrock.com/ca/investors/en/products/239449/ishares-balanced-income-coreportfoliotm-fund",
-        "https://www.blackrock.com/ca/investors/en/products/309484/ishares-core-conservative-balanced-etf-portfolio"
+        "https://www.vanguard.ca/en/product/etf/asset-allocation/9577/vanguard-conservative-etf-portfolio"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (veqt,veqt,vgro,vbal,vcns)"
       },
       "needle": "Management Fee\\s*0\\.17%",
       "needleSource": "veqt",
@@ -4968,22 +4776,6 @@
         ],
         [
           "vcns",
-          "Management Fee\\s*0\\.17%"
-        ],
-        [
-          "xeqt",
-          "Management Fee\\s*0\\.17%"
-        ],
-        [
-          "xgro",
-          "Management Fee\\s*0\\.17%"
-        ],
-        [
-          "xbal",
-          "Management Fee\\s*0\\.17%"
-        ],
-        [
-          "xcns",
           "Management Fee\\s*0\\.17%"
         ]
       ],
@@ -5004,22 +4796,6 @@
         [
           "vcns",
           "Management Fee\\s*0\\.17%"
-        ],
-        [
-          "xeqt",
-          "Management Fee\\s*0\\.17%"
-        ],
-        [
-          "xgro",
-          "Management Fee\\s*0\\.17%"
-        ],
-        [
-          "xbal",
-          "Management Fee\\s*0\\.17%"
-        ],
-        [
-          "xcns",
-          "Management Fee\\s*0\\.17%"
         ]
       ]
     },
@@ -5030,16 +4806,16 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9692/vanguard-all-equity-etf-portfolio",
         "https://www.blackrock.com/ca/investors/en/products/309480/ishares-core-equity-etf-portfolio"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (veqt,veqt,xeqt)"
       },
       "needle": "approximately 100%|100% equity",
       "needleSource": "veqt",
@@ -5068,18 +4844,16 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9578/vanguard-balanced-etf-portfolio",
-        "https://www.blackrock.com/ca/investors/en/products/239449/ishares-balanced-income-coreportfoliotm-fund",
-        "https://www.vanguard.ca/en/product/etf/asset-allocation/9577/vanguard-conservative-etf-portfolio",
-        "https://www.blackrock.com/ca/investors/en/products/309484/ishares-core-conservative-balanced-etf-portfolio"
+        "https://www.blackrock.com/ca/investors/en/products/239449/ishares-balanced-income-coreportfoliotm-fund"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (vbal,vbal,xbal)"
       },
       "needle": "equity \\(approximately 60%\\) and fixed income \\(approximately 40%\\)",
       "needleSource": "vbal",
@@ -5087,14 +4861,6 @@
         [
           "xbal",
           "60% equity and 40% fixed income"
-        ],
-        [
-          "vcns",
-          "equity \\(approximately 40%\\) and fixed income \\(approximately 60%\\)"
-        ],
-        [
-          "xcns",
-          "40% equity and 60% fixed income"
         ]
       ],
       "formula": "same value stated on each cited page (checked page by page)",
@@ -5106,14 +4872,6 @@
         [
           "xbal",
           "60% equity and 40% fixed income"
-        ],
-        [
-          "vcns",
-          "equity \\(approximately 40%\\) and fixed income \\(approximately 60%\\)"
-        ],
-        [
-          "xcns",
-          "40% equity and 60% fixed income"
         ]
       ]
     },
@@ -5124,16 +4882,16 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9579/vanguard-growth-etf-portfolio",
         "https://www.blackrock.com/ca/investors/en/products/239447/ishares-balanced-growth-coreportfoliotm-fund"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (vgro,vgro,xgro)"
       },
       "needle": "approximately 80%",
       "needleSource": "vgro",
@@ -5162,16 +4920,16 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9579/vanguard-growth-etf-portfolio",
         "https://www.blackrock.com/ca/investors/en/products/239447/ishares-balanced-growth-coreportfoliotm-fund"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (vgro,vgro,xgro)"
       },
       "needle": "approximately 20%",
       "needleSource": "vgro",
@@ -5200,18 +4958,16 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9578/vanguard-balanced-etf-portfolio",
-        "https://www.blackrock.com/ca/investors/en/products/239449/ishares-balanced-income-coreportfoliotm-fund",
-        "https://www.vanguard.ca/en/product/etf/asset-allocation/9577/vanguard-conservative-etf-portfolio",
-        "https://www.blackrock.com/ca/investors/en/products/309484/ishares-core-conservative-balanced-etf-portfolio"
+        "https://www.blackrock.com/ca/investors/en/products/239449/ishares-balanced-income-coreportfoliotm-fund"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (vbal,vbal,xbal)"
       },
       "needle": "equity \\(approximately 60%\\) and fixed income \\(approximately 40%\\)",
       "needleSource": "vbal",
@@ -5219,14 +4975,6 @@
         [
           "xbal",
           "60% equity and 40% fixed income"
-        ],
-        [
-          "vcns",
-          "equity \\(approximately 40%\\) and fixed income \\(approximately 60%\\)"
-        ],
-        [
-          "xcns",
-          "40% equity and 60% fixed income"
         ]
       ],
       "formula": "same value stated on each cited page (checked page by page)",
@@ -5238,14 +4986,6 @@
         [
           "xbal",
           "60% equity and 40% fixed income"
-        ],
-        [
-          "vcns",
-          "equity \\(approximately 40%\\) and fixed income \\(approximately 60%\\)"
-        ],
-        [
-          "xcns",
-          "40% equity and 60% fixed income"
         ]
       ]
     },
@@ -5256,18 +4996,16 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9578/vanguard-balanced-etf-portfolio",
-        "https://www.blackrock.com/ca/investors/en/products/239449/ishares-balanced-income-coreportfoliotm-fund",
-        "https://www.vanguard.ca/en/product/etf/asset-allocation/9577/vanguard-conservative-etf-portfolio",
-        "https://www.blackrock.com/ca/investors/en/products/309484/ishares-core-conservative-balanced-etf-portfolio"
+        "https://www.blackrock.com/ca/investors/en/products/239449/ishares-balanced-income-coreportfoliotm-fund"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (vbal,vbal,xbal)"
       },
       "needle": "equity \\(approximately 60%\\) and fixed income \\(approximately 40%\\)",
       "needleSource": "vbal",
@@ -5275,14 +5013,6 @@
         [
           "xbal",
           "60% equity and 40% fixed income"
-        ],
-        [
-          "vcns",
-          "equity \\(approximately 40%\\) and fixed income \\(approximately 60%\\)"
-        ],
-        [
-          "xcns",
-          "40% equity and 60% fixed income"
         ]
       ],
       "formula": "same value stated on each cited page (checked page by page)",
@@ -5294,14 +5024,6 @@
         [
           "xbal",
           "60% equity and 40% fixed income"
-        ],
-        [
-          "vcns",
-          "equity \\(approximately 40%\\) and fixed income \\(approximately 60%\\)"
-        ],
-        [
-          "xcns",
-          "40% equity and 60% fixed income"
         ]
       ]
     },
@@ -5312,7 +5034,7 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9692/vanguard-all-equity-etf-portfolio",
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9579/vanguard-growth-etf-portfolio",
@@ -5324,10 +5046,10 @@
         "https://www.blackrock.com/ca/investors/en/products/309484/ishares-core-conservative-balanced-etf-portfolio"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (veqt,veqt,vgro,vbal,vcns,xeqt,xgro,xbal,xcns)"
       },
       "needle": "Management Fee\\s*0\\.17%",
       "needleSource": "veqt",
@@ -5404,17 +5126,16 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.blackrock.com/ca/investors/en/products/239449/ishares-balanced-income-coreportfoliotm-fund",
-        "https://www.blackrock.com/ca/investors/en/products/309484/ishares-core-conservative-balanced-etf-portfolio",
-        "https://www.blackrock.com/ca/investors/en/products/239447/ishares-balanced-growth-coreportfoliotm-fund"
+        "https://www.blackrock.com/ca/investors/en/products/309484/ishares-core-conservative-balanced-etf-portfolio"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (xbal,xbal,xcns)"
       },
       "needle": "Management Expense Ratio \\(MER\\)\\s*0\\.18%",
       "needleSource": "xbal",
@@ -5422,10 +5143,6 @@
         [
           "xcns",
           "Management Expense Ratio \\(MER\\)\\s*0\\.18%"
-        ],
-        [
-          "xgro",
-          "reduced from 0\\.18% to 0\\.17%"
         ]
       ],
       "formula": "same value stated on each cited page (checked page by page)",
@@ -5437,10 +5154,6 @@
         [
           "xcns",
           "Management Expense Ratio \\(MER\\)\\s*0\\.18%"
-        ],
-        [
-          "xgro",
-          "reduced from 0\\.18% to 0\\.17%"
         ]
       ]
     },
@@ -5451,16 +5164,16 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.blackrock.com/ca/investors/en/products/309480/ishares-core-equity-etf-portfolio",
         "https://www.blackrock.com/ca/investors/en/products/239447/ishares-balanced-growth-coreportfoliotm-fund"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (xeqt,xeqt,xgro)"
       },
       "needle": "Management Expense Ratio \\(MER\\)\\s*0\\.19%",
       "needleSource": "xeqt",
@@ -5489,7 +5202,7 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9692/vanguard-all-equity-etf-portfolio",
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9579/vanguard-growth-etf-portfolio",
@@ -5497,10 +5210,10 @@
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9577/vanguard-conservative-etf-portfolio"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (veqt,veqt,vgro,vbal,vcns)"
       },
       "needle": "Management Expense Ratio \\(MER\\)\\s*0\\.22%",
       "needleSource": "veqt",
@@ -5545,16 +5258,16 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "derivedFrom": [
         "https://www.vanguard.ca/en/product/etf/asset-allocation/9577/vanguard-conservative-etf-portfolio",
         "https://www.blackrock.com/ca/investors/en/products/309484/ishares-core-conservative-balanced-etf-portfolio"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "formula: same value stated on each of the cited fund pages; each page checked separately"
+        "status": "match",
+        "checkedOn": "2026-11-29",
+        "verifier": "cloud checker 2026-11-29 (fresh, not the drafter)",
+        "note": "each cited page states this figure for the claim (vbal,vcns,xcns)"
       },
       "needle": "equity \\(approximately 60%\\) and fixed income \\(approximately 40%\\)",
       "needleSource": "vbal",
