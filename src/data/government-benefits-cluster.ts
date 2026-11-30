@@ -1323,7 +1323,7 @@ export const governmentBenefitsClusterPosts: BenefitsPost[] = [
         <a href="/ebooks/government-benefits-guide/" class="cta-button">Get the Government Benefits Guide — $29 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/how-to-apply-for-cpp/">How to apply for CPP: steps, documents and when to submit</a> &middot; <a href="/blog/how-to-apply-for-oas/">How to apply for OAS, or confirm you are signed up automatically</a></p>
+    <p><strong>Related:</strong> <a href="/blog/how-to-apply-for-cpp/">How to apply for CPP: steps, documents and when to submit</a> &middot; <a href="/blog/how-to-apply-for-oas/">How to apply for OAS, or confirm you are signed up automatically</a> &middot; <a href="/blog/working-while-collecting-cpp/">Working while collecting CPP: the post-retirement benefit</a></p>
 
     ${footer(published, 'November 13, 2026', 'This is general education about the Canada Pension Plan. It is not tax, legal, or benefits advice, and it is not a determination of what you will be paid. Figures are from Canada.ca, ESDC and CRA pages checked November 13, 2026. Dollar examples marked as illustrations are arithmetic on those figures, not a quote of your file. Confirm My Service Canada Account and your statement of contributions before you choose a start date.')}
 

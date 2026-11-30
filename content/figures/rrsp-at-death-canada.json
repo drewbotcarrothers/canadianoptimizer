@@ -1,0 +1,1526 @@
+{
+  "slug": "rrsp-at-death-canada",
+  "publishDate": "2026-11-30",
+  "figures": [
+    {
+      "id": "bbbbe1c4b001",
+      "value": "December 31",
+      "context": "The spouse must be named in the contract or the will as the sole beneficiary, and by December 31 of the year following the year of death the eligible property must be transferred directly to an RRSP, a pooled registered pension plan, a specified pension plan or a RRIF of the spouse, or used to buy an eligible annuity for the spouse.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4177/death-rrsp-annuitant-a-prpp-member.html",
+      "sourceName": "CRA: death of an RRSP or RRIF annuitant",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "December 31 deadline printed in RC4177 and RC4178."
+      }
+    },
+    {
+      "id": "a31e71b8e148",
+      "value": "December 31",
+      "context": "The spouse or common-law partner must be the sole beneficiary named in the contract or the will, and by December 31 of the year after the year of death all of the RRSP property must be transferred directly to a plan of the spouse or used to buy an eligible annuity.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4177/death-rrsp-annuitant-a-prpp-member.html",
+      "sourceName": "CRA: death of an RRSP or RRIF annuitant",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "December 31 deadline printed in RC4177 and RC4178."
+      }
+    },
+    {
+      "id": "e01406904e12",
+      "value": "60",
+      "context": "The transfer has to be done in the year the amount is received, or within 60 days after the end of that year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4177/death-rrsp-annuitant-a-prpp-member.html",
+      "sourceName": "CRA: RC4177",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Transfer within 60 days after the end of the year. RC4178 states the same window."
+      }
+    },
+    {
+      "id": "28de124d9186",
+      "value": "71",
+      "context": "A transfer to an RRSP is available only if the survivor is 71 or younger at the end of the year of the transfer, and if they turn 71 in that year the RRSP transfer has to be finished by December 31 of that year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4177/death-rrsp-annuitant-a-prpp-member.html",
+      "sourceName": "CRA: RC4177",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "RRSP transfer only if the survivor is 71 or younger at the end of the year."
+      }
+    },
+    {
+      "id": "7cb64bece856",
+      "value": "December 31",
+      "context": "A transfer to an RRSP is available only if the survivor is 71 or younger at the end of the year of the transfer, and if they turn 71 in that year the RRSP transfer has to be finished by December 31 of that year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4177/death-rrsp-annuitant-a-prpp-member.html",
+      "sourceName": "CRA: death of an RRSP or RRIF annuitant",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "December 31 deadline printed in RC4177 and RC4178."
+      }
+    },
+    {
+      "id": "5ac607a500cd",
+      "value": "18",
+      "context": "The only option in the table is an annuity, and the annuity period cannot be more than 18 years minus the child's age when the annuity is bought.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4177/death-rrsp-annuitant-a-prpp-member.html",
+      "sourceName": "CRA: RC4177",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Annuity period of not more than 18 years minus the child's age. RC4178 states the same limit."
+      }
+    },
+    {
+      "id": "cbe1ea83c257",
+      "value": "28",
+      "context": "RC4177 says the RRSP rollover is reported in box 28 of a T4RSP, reduces the amount on the deceased's final return, and is included and then deducted on the eligible individual's return.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4177/death-rrsp-annuitant-a-prpp-member.html",
+      "sourceName": "CRA: RC4177",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Box 28 of the T4RSP reports the RDSP rollover."
+      }
+    },
+    {
+      "id": "95c69f5cb561",
+      "value": "22",
+      "context": "RC4178 says the RRIF version is reported in box 22 of a T4RIF and follows the same include-and-deduct pattern.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4178/death-a-rrif-annuitant.html",
+      "sourceName": "CRA: RC4178",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "T4RIF box for the RDSP rollover or the spouse transfer."
+      }
+    },
+    {
+      "id": "74fa7de18426",
+      "value": "$200,000",
+      "context": "Both also say the amount rolled cannot exceed the RDSP lifetime limit of $200,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4177/death-rrsp-annuitant-a-prpp-member.html",
+      "sourceName": "CRA: RC4177",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "RDSP rollover cannot exceed the $200,000 lifetime limit. RC4178 states the same limit."
+      }
+    },
+    {
+      "id": "dc69df52da82",
+      "value": "34",
+      "context": "RC4177 says the fair market value of an unmatured RRSP at death is reported in box 34 of a T4RSP issued in the annuitant's name for the year of death, and that the amount is reported on line 12900.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4177/death-rrsp-annuitant-a-prpp-member.html",
+      "sourceName": "CRA: RC4177 and T4RSP instructions",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Box 34 of the T4RSP reports the fair market value at death."
+      }
+    },
+    {
+      "id": "df1b39d26115",
+      "value": "34",
+      "context": "The CRA's instructions for issuing T4RSP slips repeat box 34 for the date-of-death value whenever the spouse exception is not used.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/completing-slips-summaries/t4rsp-t4rif-information-returns/death-annuitant/unmatured-rrsps/issue-t4rsp-slips.html",
+      "sourceName": "CRA: RC4177 and T4RSP instructions",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Box 34 of the T4RSP reports the fair market value at death."
+      }
+    },
+    {
+      "id": "cf4d40cc4d6b",
+      "value": "18",
+      "context": "When the spouse exception is used, the same instructions say to issue the slip to the spouse, show the payout as a refund of premiums in box 18, and not to issue a slip to the deceased.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/completing-slips-summaries/t4rsp-t4rif-information-returns/death-annuitant/unmatured-rrsps/issue-t4rsp-slips.html",
+      "sourceName": "CRA: How to issue T4RSP slips",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Box 18 of the T4RSP is the refund of premiums when the spouse exception is used."
+      }
+    },
+    {
+      "id": "7f073eccbd0e",
+      "value": "18",
+      "context": "RC4178 says the RRIF fair market value at death is reported in box 18 of a T4RIF in the annuitant's name, and that the amount included in income goes on line 13000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4178/death-a-rrif-annuitant.html",
+      "sourceName": "CRA: RC4178",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Box 18 of the T4RIF is the fair market value treated as received at death."
+      }
+    },
+    {
+      "id": "c90bb29f0b0b",
+      "value": "16",
+      "context": "When the spouse is the sole beneficiary and the transfer conditions are met, the sheet says the spouse's slip shows the total paid in box 16 and the transferred part in box 24, reported on line 11500, with a deduction for the transfer.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4178/death-a-rrif-annuitant.html",
+      "sourceName": "CRA: RC4178",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "T4RIF box for the RDSP rollover or the spouse transfer."
+      }
+    },
+    {
+      "id": "5fa7222178c2",
+      "value": "24",
+      "context": "When the spouse is the sole beneficiary and the transfer conditions are met, the sheet says the spouse's slip shows the total paid in box 16 and the transferred part in box 24, reported on line 11500, with a deduction for the transfer.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4178/death-a-rrif-annuitant.html",
+      "sourceName": "CRA: RC4178",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "T4RIF box for the RDSP rollover or the spouse transfer."
+      }
+    },
+    {
+      "id": "0427d81ccaab",
+      "value": "$300,000",
+      "context": "What is the 2026 tax on an example $300,000 RRIF?",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled example RRIF fair market value, not a published statistic."
+      }
+    },
+    {
+      "id": "0996199bb4c1",
+      "value": "$300,000",
+      "context": "On this labelled example, a spouse successor annuitant puts none of the RRIF on the final return, and both the estate and a non-dependent adult child leave the full $300,000 on it.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled example RRIF fair market value, not a published statistic."
+      }
+    },
+    {
+      "id": "49844d207065",
+      "value": "$72,976.05",
+      "context": "Using only the CRA's published 2026 brackets, that inclusion is $72,976.05 of federal bracket tax and $31,403.99 of Ontario bracket tax, $104,380.04 combined, before credits, Ontario surtax and the Ontario health premium.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+      }
+    },
+    {
+      "id": "713828d3169d",
+      "value": "$31,403.99",
+      "context": "Using only the CRA's published 2026 brackets, that inclusion is $72,976.05 of federal bracket tax and $31,403.99 of Ontario bracket tax, $104,380.04 combined, before credits, Ontario surtax and the Ontario health premium.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+      }
+    },
+    {
+      "id": "88db5274672d",
+      "value": "$104,380.04",
+      "context": "Using only the CRA's published 2026 brackets, that inclusion is $72,976.05 of federal bracket tax and $31,403.99 of Ontario bracket tax, $104,380.04 combined, before credits, Ontario surtax and the Ontario health premium.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+      }
+    },
+    {
+      "id": "2e15fe174cb7",
+      "value": "14%",
+      "context": "Federal tax is 14% up to $58,523, 20.5% on the next slice to $117,045, 26% to $181,440, 29% to $258,482, and 33% above $258,482.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal and provincial tax rates",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+      }
+    },
+    {
+      "id": "d37e153d6f6b",
+      "value": "$58,523,",
+      "context": "Federal tax is 14% up to $58,523, 20.5% on the next slice to $117,045, 26% to $181,440, 29% to $258,482, and 33% above $258,482.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal and provincial tax rates",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+      }
+    },
+    {
+      "id": "e246aaa3486e",
+      "value": "20.5%",
+      "context": "Federal tax is 14% up to $58,523, 20.5% on the next slice to $117,045, 26% to $181,440, 29% to $258,482, and 33% above $258,482.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal and provincial tax rates",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+      }
+    },
+    {
+      "id": "efcc947e9080",
+      "value": "$117,045,",
+      "context": "Federal tax is 14% up to $58,523, 20.5% on the next slice to $117,045, 26% to $181,440, 29% to $258,482, and 33% above $258,482.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal and provincial tax rates",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+      }
+    },
+    {
+      "id": "228c8ff92e31",
+      "value": "26%",
+      "context": "Federal tax is 14% up to $58,523, 20.5% on the next slice to $117,045, 26% to $181,440, 29% to $258,482, and 33% above $258,482.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal and provincial tax rates",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+      }
+    },
+    {
+      "id": "977a3b5ad847",
+      "value": "$181,440,",
+      "context": "Federal tax is 14% up to $58,523, 20.5% on the next slice to $117,045, 26% to $181,440, 29% to $258,482, and 33% above $258,482.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal and provincial tax rates",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+      }
+    },
+    {
+      "id": "af85e30c2a4b",
+      "value": "29%",
+      "context": "Federal tax is 14% up to $58,523, 20.5% on the next slice to $117,045, 26% to $181,440, 29% to $258,482, and 33% above $258,482.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal and provincial tax rates",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+      }
+    },
+    {
+      "id": "9447ca491106",
+      "value": "$258,482,",
+      "context": "Federal tax is 14% up to $58,523, 20.5% on the next slice to $117,045, 26% to $181,440, 29% to $258,482, and 33% above $258,482.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal and provincial tax rates",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+      }
+    },
+    {
+      "id": "595c10940e3e",
+      "value": "33%",
+      "context": "Federal tax is 14% up to $58,523, 20.5% on the next slice to $117,045, 26% to $181,440, 29% to $258,482, and 33% above $258,482.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal and provincial tax rates",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+      }
+    },
+    {
+      "id": "30131b41a9a3",
+      "value": "$258,482",
+      "context": "Federal tax is 14% up to $58,523, 20.5% on the next slice to $117,045, 26% to $181,440, 29% to $258,482, and 33% above $258,482.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal and provincial tax rates",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+      }
+    },
+    {
+      "id": "54c707704920",
+      "value": "December 31",
+      "context": "Ontario, for a person resident in Ontario on December 31 of the year, is 5.05% up to $53,891, 9.15% to $107,785, 11.16% to $150,000, 12.16% to $220,000, and 13.16% above $220,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4177/death-rrsp-annuitant-a-prpp-member.html",
+      "sourceName": "CRA: death of an RRSP or RRIF annuitant",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "December 31 deadline printed in RC4177 and RC4178."
+      }
+    },
+    {
+      "id": "d7189c70b00a",
+      "value": "5.05%",
+      "context": "Ontario, for a person resident in Ontario on December 31 of the year, is 5.05% up to $53,891, 9.15% to $107,785, 11.16% to $150,000, 12.16% to $220,000, and 13.16% above $220,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal and provincial tax rates",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+      }
+    },
+    {
+      "id": "c63c2e43e1b8",
+      "value": "$53,891,",
+      "context": "Ontario, for a person resident in Ontario on December 31 of the year, is 5.05% up to $53,891, 9.15% to $107,785, 11.16% to $150,000, 12.16% to $220,000, and 13.16% above $220,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal and provincial tax rates",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+      }
+    },
+    {
+      "id": "ca4932ab8ac9",
+      "value": "9.15%",
+      "context": "Ontario, for a person resident in Ontario on December 31 of the year, is 5.05% up to $53,891, 9.15% to $107,785, 11.16% to $150,000, 12.16% to $220,000, and 13.16% above $220,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal and provincial tax rates",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+      }
+    },
+    {
+      "id": "a310cdea41f9",
+      "value": "$107,785,",
+      "context": "Ontario, for a person resident in Ontario on December 31 of the year, is 5.05% up to $53,891, 9.15% to $107,785, 11.16% to $150,000, 12.16% to $220,000, and 13.16% above $220,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal and provincial tax rates",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+      }
+    },
+    {
+      "id": "97fa8f66afe9",
+      "value": "11.16%",
+      "context": "Ontario, for a person resident in Ontario on December 31 of the year, is 5.05% up to $53,891, 9.15% to $107,785, 11.16% to $150,000, 12.16% to $220,000, and 13.16% above $220,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal and provincial tax rates",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+      }
+    },
+    {
+      "id": "98dcba744541",
+      "value": "$150,000,",
+      "context": "Ontario, for a person resident in Ontario on December 31 of the year, is 5.05% up to $53,891, 9.15% to $107,785, 11.16% to $150,000, 12.16% to $220,000, and 13.16% above $220,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal and provincial tax rates",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+      }
+    },
+    {
+      "id": "c6090d71dfe6",
+      "value": "12.16%",
+      "context": "Ontario, for a person resident in Ontario on December 31 of the year, is 5.05% up to $53,891, 9.15% to $107,785, 11.16% to $150,000, 12.16% to $220,000, and 13.16% above $220,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal and provincial tax rates",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+      }
+    },
+    {
+      "id": "77c9ce5cbb4b",
+      "value": "$220,000,",
+      "context": "Ontario, for a person resident in Ontario on December 31 of the year, is 5.05% up to $53,891, 9.15% to $107,785, 11.16% to $150,000, 12.16% to $220,000, and 13.16% above $220,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal and provincial tax rates",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+      }
+    },
+    {
+      "id": "1ec5d8574638",
+      "value": "13.16%",
+      "context": "Ontario, for a person resident in Ontario on December 31 of the year, is 5.05% up to $53,891, 9.15% to $107,785, 11.16% to $150,000, 12.16% to $220,000, and 13.16% above $220,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal and provincial tax rates",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+      }
+    },
+    {
+      "id": "55bd4f936539",
+      "value": "$220,000",
+      "context": "Ontario, for a person resident in Ontario on December 31 of the year, is 5.05% up to $53,891, 9.15% to $107,785, 11.16% to $150,000, 12.16% to $220,000, and 13.16% above $220,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal and provincial tax rates",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+      }
+    },
+    {
+      "id": "8cd7f2b3bee3",
+      "value": "$300,000",
+      "context": "Labelled example, not a return: one $300,000 RRIF, death in 2026, no other income",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled example RRIF fair market value, not a published statistic."
+      }
+    },
+    {
+      "id": "b9f33374c5ae",
+      "value": "$300,000",
+      "context": "The RRIF fair market value is $300,000 and there is no other income and no deduction, so taxable income is $300,000 when the amount is included.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled example RRIF fair market value, not a published statistic."
+      }
+    },
+    {
+      "id": "af9eccc11270",
+      "value": "$300,000",
+      "context": "The estate, and no qualifying survivor uses the reduction $300,000 $72,976.05 $31,403.99 $104,380.04",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled example RRIF fair market value, not a published statistic."
+      }
+    },
+    {
+      "id": "89b94075a5cb",
+      "value": "$72,976.05",
+      "context": "The estate, and no qualifying survivor uses the reduction $300,000 $72,976.05 $31,403.99 $104,380.04",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+      }
+    },
+    {
+      "id": "80035ea5ffb9",
+      "value": "$31,403.99",
+      "context": "The estate, and no qualifying survivor uses the reduction $300,000 $72,976.05 $31,403.99 $104,380.04",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+      }
+    },
+    {
+      "id": "a16d0301afcc",
+      "value": "$104,380.04",
+      "context": "The estate, and no qualifying survivor uses the reduction $300,000 $72,976.05 $31,403.99 $104,380.04",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+      }
+    },
+    {
+      "id": "f23cc123a539",
+      "value": "$300,000",
+      "context": "An adult child who is not a qualifying survivor $300,000 $72,976.05 $31,403.99 $104,380.04",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled example RRIF fair market value, not a published statistic."
+      }
+    },
+    {
+      "id": "c65a3a33ef0f",
+      "value": "$72,976.05",
+      "context": "An adult child who is not a qualifying survivor $300,000 $72,976.05 $31,403.99 $104,380.04",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+      }
+    },
+    {
+      "id": "38c4ae1ccbe7",
+      "value": "$31,403.99",
+      "context": "An adult child who is not a qualifying survivor $300,000 $72,976.05 $31,403.99 $104,380.04",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+      }
+    },
+    {
+      "id": "e883a6ff0d0c",
+      "value": "$104,380.04",
+      "context": "An adult child who is not a qualifying survivor $300,000 $72,976.05 $31,403.99 $104,380.04",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+      }
+    },
+    {
+      "id": "541f1b2d74b7",
+      "value": "$300,000",
+      "context": "Federal slices of $300,000: $58,523 at 14% is $8,193.22; the next $58,522 at 20.5% is $11,997.01; the next $64,395 at 26% is $16,742.70; the next $77,042 at 29% is $22,342.18; the last $41,518 at 33% is $13,700.94.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled example RRIF fair market value, not a published statistic."
+      }
+    },
+    {
+      "id": "62020aabbdb2",
+      "value": "$58,523",
+      "context": "Federal slices of $300,000: $58,523 at 14% is $8,193.22; the next $58,522 at 20.5% is $11,997.01; the next $64,395 at 26% is $16,742.70; the next $77,042 at 29% is $22,342.18; the last $41,518 at 33% is $13,700.94.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal and provincial tax rates",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+      }
+    },
+    {
+      "id": "54609fd5e13a",
+      "value": "14%",
+      "context": "Federal slices of $300,000: $58,523 at 14% is $8,193.22; the next $58,522 at 20.5% is $11,997.01; the next $64,395 at 26% is $16,742.70; the next $77,042 at 29% is $22,342.18; the last $41,518 at 33% is $13,700.94.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal and provincial tax rates",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+      }
+    },
+    {
+      "id": "94e40f9a5df9",
+      "value": "$8,193.22",
+      "context": "Federal slices of $300,000: $58,523 at 14% is $8,193.22; the next $58,522 at 20.5% is $11,997.01; the next $64,395 at 26% is $16,742.70; the next $77,042 at 29% is $22,342.18; the last $41,518 at 33% is $13,700.94.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+      }
+    },
+    {
+      "id": "f439b2e1555a",
+      "value": "$58,522",
+      "context": "Federal slices of $300,000: $58,523 at 14% is $8,193.22; the next $58,522 at 20.5% is $11,997.01; the next $64,395 at 26% is $16,742.70; the next $77,042 at 29% is $22,342.18; the last $41,518 at 33% is $13,700.94.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+      }
+    },
+    {
+      "id": "798198b87021",
+      "value": "20.5%",
+      "context": "Federal slices of $300,000: $58,523 at 14% is $8,193.22; the next $58,522 at 20.5% is $11,997.01; the next $64,395 at 26% is $16,742.70; the next $77,042 at 29% is $22,342.18; the last $41,518 at 33% is $13,700.94.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal and provincial tax rates",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+      }
+    },
+    {
+      "id": "883abbeea5b9",
+      "value": "$11,997.01",
+      "context": "Federal slices of $300,000: $58,523 at 14% is $8,193.22; the next $58,522 at 20.5% is $11,997.01; the next $64,395 at 26% is $16,742.70; the next $77,042 at 29% is $22,342.18; the last $41,518 at 33% is $13,700.94.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+      }
+    },
+    {
+      "id": "e6b535ef42cf",
+      "value": "$64,395",
+      "context": "Federal slices of $300,000: $58,523 at 14% is $8,193.22; the next $58,522 at 20.5% is $11,997.01; the next $64,395 at 26% is $16,742.70; the next $77,042 at 29% is $22,342.18; the last $41,518 at 33% is $13,700.94.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+      }
+    },
+    {
+      "id": "0eb1e0c0bf96",
+      "value": "26%",
+      "context": "Federal slices of $300,000: $58,523 at 14% is $8,193.22; the next $58,522 at 20.5% is $11,997.01; the next $64,395 at 26% is $16,742.70; the next $77,042 at 29% is $22,342.18; the last $41,518 at 33% is $13,700.94.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal and provincial tax rates",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+      }
+    },
+    {
+      "id": "c924258362a3",
+      "value": "$16,742.70",
+      "context": "Federal slices of $300,000: $58,523 at 14% is $8,193.22; the next $58,522 at 20.5% is $11,997.01; the next $64,395 at 26% is $16,742.70; the next $77,042 at 29% is $22,342.18; the last $41,518 at 33% is $13,700.94.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+      }
+    },
+    {
+      "id": "68a460d0e11a",
+      "value": "$77,042",
+      "context": "Federal slices of $300,000: $58,523 at 14% is $8,193.22; the next $58,522 at 20.5% is $11,997.01; the next $64,395 at 26% is $16,742.70; the next $77,042 at 29% is $22,342.18; the last $41,518 at 33% is $13,700.94.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+      }
+    },
+    {
+      "id": "3fc995aa4723",
+      "value": "29%",
+      "context": "Federal slices of $300,000: $58,523 at 14% is $8,193.22; the next $58,522 at 20.5% is $11,997.01; the next $64,395 at 26% is $16,742.70; the next $77,042 at 29% is $22,342.18; the last $41,518 at 33% is $13,700.94.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal and provincial tax rates",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+      }
+    },
+    {
+      "id": "454227b42df6",
+      "value": "$22,342.18",
+      "context": "Federal slices of $300,000: $58,523 at 14% is $8,193.22; the next $58,522 at 20.5% is $11,997.01; the next $64,395 at 26% is $16,742.70; the next $77,042 at 29% is $22,342.18; the last $41,518 at 33% is $13,700.94.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+      }
+    },
+    {
+      "id": "a0363014554a",
+      "value": "$41,518",
+      "context": "Federal slices of $300,000: $58,523 at 14% is $8,193.22; the next $58,522 at 20.5% is $11,997.01; the next $64,395 at 26% is $16,742.70; the next $77,042 at 29% is $22,342.18; the last $41,518 at 33% is $13,700.94.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+      }
+    },
+    {
+      "id": "4b072a967667",
+      "value": "33%",
+      "context": "Federal slices of $300,000: $58,523 at 14% is $8,193.22; the next $58,522 at 20.5% is $11,997.01; the next $64,395 at 26% is $16,742.70; the next $77,042 at 29% is $22,342.18; the last $41,518 at 33% is $13,700.94.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal and provincial tax rates",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+      }
+    },
+    {
+      "id": "b3b887b29204",
+      "value": "$13,700.94",
+      "context": "Federal slices of $300,000: $58,523 at 14% is $8,193.22; the next $58,522 at 20.5% is $11,997.01; the next $64,395 at 26% is $16,742.70; the next $77,042 at 29% is $22,342.18; the last $41,518 at 33% is $13,700.94.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+      }
+    },
+    {
+      "id": "dcec963a2649",
+      "value": "$72,976.05",
+      "context": "Those five amounts add to $72,976.05.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+      }
+    },
+    {
+      "id": "5a7baba5b480",
+      "value": "$300,000",
+      "context": "Ontario slices of the same $300,000: $53,891 at 5.05% is $2,721.50; the next $53,894 at 9.15% is $4,931.30; the next $42,215 at 11.16% is $4,711.19; the next $70,000 at 12.16% is $8,512.00; the last $80,000 at 13.16% is $10,528.00.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled example RRIF fair market value, not a published statistic."
+      }
+    },
+    {
+      "id": "cec252d3b282",
+      "value": "$53,891",
+      "context": "Ontario slices of the same $300,000: $53,891 at 5.05% is $2,721.50; the next $53,894 at 9.15% is $4,931.30; the next $42,215 at 11.16% is $4,711.19; the next $70,000 at 12.16% is $8,512.00; the last $80,000 at 13.16% is $10,528.00.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal and provincial tax rates",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+      }
+    },
+    {
+      "id": "738855620076",
+      "value": "5.05%",
+      "context": "Ontario slices of the same $300,000: $53,891 at 5.05% is $2,721.50; the next $53,894 at 9.15% is $4,931.30; the next $42,215 at 11.16% is $4,711.19; the next $70,000 at 12.16% is $8,512.00; the last $80,000 at 13.16% is $10,528.00.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal and provincial tax rates",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+      }
+    },
+    {
+      "id": "53742af78b1f",
+      "value": "$2,721.50",
+      "context": "Ontario slices of the same $300,000: $53,891 at 5.05% is $2,721.50; the next $53,894 at 9.15% is $4,931.30; the next $42,215 at 11.16% is $4,711.19; the next $70,000 at 12.16% is $8,512.00; the last $80,000 at 13.16% is $10,528.00.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+      }
+    },
+    {
+      "id": "6e91c93564d3",
+      "value": "$53,894",
+      "context": "Ontario slices of the same $300,000: $53,891 at 5.05% is $2,721.50; the next $53,894 at 9.15% is $4,931.30; the next $42,215 at 11.16% is $4,711.19; the next $70,000 at 12.16% is $8,512.00; the last $80,000 at 13.16% is $10,528.00.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+      }
+    },
+    {
+      "id": "f366c92bc008",
+      "value": "9.15%",
+      "context": "Ontario slices of the same $300,000: $53,891 at 5.05% is $2,721.50; the next $53,894 at 9.15% is $4,931.30; the next $42,215 at 11.16% is $4,711.19; the next $70,000 at 12.16% is $8,512.00; the last $80,000 at 13.16% is $10,528.00.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal and provincial tax rates",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+      }
+    },
+    {
+      "id": "3628a681a963",
+      "value": "$4,931.30",
+      "context": "Ontario slices of the same $300,000: $53,891 at 5.05% is $2,721.50; the next $53,894 at 9.15% is $4,931.30; the next $42,215 at 11.16% is $4,711.19; the next $70,000 at 12.16% is $8,512.00; the last $80,000 at 13.16% is $10,528.00.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+      }
+    },
+    {
+      "id": "7d832c8c17d0",
+      "value": "$42,215",
+      "context": "Ontario slices of the same $300,000: $53,891 at 5.05% is $2,721.50; the next $53,894 at 9.15% is $4,931.30; the next $42,215 at 11.16% is $4,711.19; the next $70,000 at 12.16% is $8,512.00; the last $80,000 at 13.16% is $10,528.00.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+      }
+    },
+    {
+      "id": "77d3089c3ea1",
+      "value": "11.16%",
+      "context": "Ontario slices of the same $300,000: $53,891 at 5.05% is $2,721.50; the next $53,894 at 9.15% is $4,931.30; the next $42,215 at 11.16% is $4,711.19; the next $70,000 at 12.16% is $8,512.00; the last $80,000 at 13.16% is $10,528.00.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal and provincial tax rates",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+      }
+    },
+    {
+      "id": "29fd75e5eff9",
+      "value": "$4,711.19",
+      "context": "Ontario slices of the same $300,000: $53,891 at 5.05% is $2,721.50; the next $53,894 at 9.15% is $4,931.30; the next $42,215 at 11.16% is $4,711.19; the next $70,000 at 12.16% is $8,512.00; the last $80,000 at 13.16% is $10,528.00.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+      }
+    },
+    {
+      "id": "5a1298e0399e",
+      "value": "$70,000",
+      "context": "Ontario slices of the same $300,000: $53,891 at 5.05% is $2,721.50; the next $53,894 at 9.15% is $4,931.30; the next $42,215 at 11.16% is $4,711.19; the next $70,000 at 12.16% is $8,512.00; the last $80,000 at 13.16% is $10,528.00.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+      }
+    },
+    {
+      "id": "6e0209673046",
+      "value": "12.16%",
+      "context": "Ontario slices of the same $300,000: $53,891 at 5.05% is $2,721.50; the next $53,894 at 9.15% is $4,931.30; the next $42,215 at 11.16% is $4,711.19; the next $70,000 at 12.16% is $8,512.00; the last $80,000 at 13.16% is $10,528.00.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal and provincial tax rates",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+      }
+    },
+    {
+      "id": "d1569a4e442c",
+      "value": "$8,512.00",
+      "context": "Ontario slices of the same $300,000: $53,891 at 5.05% is $2,721.50; the next $53,894 at 9.15% is $4,931.30; the next $42,215 at 11.16% is $4,711.19; the next $70,000 at 12.16% is $8,512.00; the last $80,000 at 13.16% is $10,528.00.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+      }
+    },
+    {
+      "id": "aa0c7c66c663",
+      "value": "$80,000",
+      "context": "Ontario slices of the same $300,000: $53,891 at 5.05% is $2,721.50; the next $53,894 at 9.15% is $4,931.30; the next $42,215 at 11.16% is $4,711.19; the next $70,000 at 12.16% is $8,512.00; the last $80,000 at 13.16% is $10,528.00.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+      }
+    },
+    {
+      "id": "52f95fb1745f",
+      "value": "13.16%",
+      "context": "Ontario slices of the same $300,000: $53,891 at 5.05% is $2,721.50; the next $53,894 at 9.15% is $4,931.30; the next $42,215 at 11.16% is $4,711.19; the next $70,000 at 12.16% is $8,512.00; the last $80,000 at 13.16% is $10,528.00.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal and provincial tax rates",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+      }
+    },
+    {
+      "id": "631089ba1214",
+      "value": "$10,528.00",
+      "context": "Ontario slices of the same $300,000: $53,891 at 5.05% is $2,721.50; the next $53,894 at 9.15% is $4,931.30; the next $42,215 at 11.16% is $4,711.19; the next $70,000 at 12.16% is $8,512.00; the last $80,000 at 13.16% is $10,528.00.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+      }
+    },
+    {
+      "id": "3f5ec7f90b54",
+      "value": "$31,403.99",
+      "context": "Those five amounts add to $31,403.99.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+      }
+    },
+    {
+      "id": "1ca9c73737ee",
+      "value": "$104,380.04",
+      "context": "Combined bracket tax is $104,380.04.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+      }
+    },
+    {
+      "id": "f9d965469fb5",
+      "value": "$258,482,",
+      "context": "On the slice above $258,482, the federal rate is 33% and the Ontario rate is 13.16%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal and provincial tax rates",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+      }
+    },
+    {
+      "id": "9f91dff1bf52",
+      "value": "33%",
+      "context": "On the slice above $258,482, the federal rate is 33% and the Ontario rate is 13.16%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal and provincial tax rates",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+      }
+    },
+    {
+      "id": "85cb20b0406a",
+      "value": "13.16%",
+      "context": "On the slice above $258,482, the federal rate is 33% and the Ontario rate is 13.16%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal and provincial tax rates",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+      }
+    },
+    {
+      "id": "28d49592d9fa",
+      "value": "46.16%",
+      "context": "Together that is 46.16% of each extra dollar in this example, still before credits and surtax.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+      }
+    },
+    {
+      "id": "b16a1fc0d979",
+      "value": "$300,000",
+      "context": "What this page adds: the same example $300,000 RRIF, taxed only with the CRA's 2026 federal brackets and the Ontario brackets, is $104,380.04 of bracket tax on the final return if the estate or a non-dependent adult child is the recipient, and it is not included at all if a spouse is the successor annuitant.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled example RRIF fair market value, not a published statistic."
+      }
+    },
+    {
+      "id": "19b357400a1a",
+      "value": "$104,380.04",
+      "context": "What this page adds: the same example $300,000 RRIF, taxed only with the CRA's 2026 federal brackets and the Ontario brackets, is $104,380.04 of bracket tax on the final return if the estate or a non-dependent adult child is the recipient, and it is not included at all if a spouse is the successor annuitant.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+      }
+    },
+    {
+      "id": "05fd10ea680f",
+      "value": "18",
+      "context": "A child who is not infirm is pointed at an annuity with an 18-year cap, and only if they are financially dependent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4177/death-rrsp-annuitant-a-prpp-member.html",
+      "sourceName": "CRA: RC4177",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Annuity period of not more than 18 years minus the child's age. RC4178 states the same limit."
+      }
+    },
+    {
+      "id": "a2b93cdd866a",
+      "value": "34",
+      "context": "The slip boxes differ too: box 34 on a T4RSP, box 18 on a T4RIF, for the amount treated as received at death.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4177/death-rrsp-annuitant-a-prpp-member.html",
+      "sourceName": "CRA: RC4177 and T4RSP instructions",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Box 34 of the T4RSP reports the fair market value at death."
+      }
+    },
+    {
+      "id": "c1a1203b3d36",
+      "value": "18",
+      "context": "The slip boxes differ too: box 34 on a T4RSP, box 18 on a T4RIF, for the amount treated as received at death.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4178/death-a-rrif-annuitant.html",
+      "sourceName": "CRA: RC4178",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Box 18 of the T4RIF is the fair market value treated as received at death."
+      }
+    }
+  ]
+}
