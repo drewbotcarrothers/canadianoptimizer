@@ -21613,6 +21613,10 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
     author: "Andrew",
     date: "2026-09-17",
     updated: "2026-11-29",
+    youtubeId: "9HORLANGbYo",
+    youtubeTitle: "How Much Land Transfer Tax Will You Pay?",
+    youtubeUploadDate: "2026-11-30T19:00:00-05:00",
+    youtubeDuration: "PT4M24S",
     excerpt: "The same $700,000 home costs $750 to transfer in Alberta and $20,950 in Toronto. 2026 land transfer tax by province, first-time refunds and closing costs.",
     image: "/images/blog/land-transfer-tax-closing-costs-canada.png",
     content: `<div class="container">
