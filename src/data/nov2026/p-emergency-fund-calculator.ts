@@ -123,6 +123,8 @@ const content = `<div class="container">
         <li><a href="/blog/severance-pay-tax-canada/">Severance pay tax</a></li>
     </ul>
 
+    <p><strong>Related:</strong> <a href="/blog/maternity-parental-benefits-standard-vs-extended/">EI maternity and parental benefits: standard vs extended</a></p>
+
     ${batchFooter(D, 'Budgeting & Saving', disclaimer)}
 
 </div>`;

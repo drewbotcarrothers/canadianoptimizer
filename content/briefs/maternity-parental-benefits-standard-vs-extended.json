@@ -1,0 +1,39 @@
+{
+  "slug": "maternity-parental-benefits-standard-vs-extended",
+  "title": "EI Maternity and Parental Benefits: Standard vs Extended",
+  "family": "vs",
+  "category": "government-benefits",
+  "subcategory": "employment-insurance",
+  "targetQuery": "standard vs extended parental leave",
+  "secondaryQueries": [
+    "ei maternity benefits",
+    "extended parental benefits 33",
+    "parental benefits weeks canada",
+    "ei parental benefit maximum 2026"
+  ],
+  "infoGain": "Total-dollar comparison of standard and extended parental benefits at example weekly earnings and at the 2026 published maximums, plus the break-even week count. Extended pays less per week at every earnings level and less in total until about 58.33 weeks; taking all 61 weeks pays more in total than taking all 35.",
+  "money": false,
+  "offers": [],
+  "ebook": "government-benefits-guide",
+  "publishDate": "2026-11-30",
+  "agentChecks": {
+    "2a": {
+      "pass": true,
+      "by": "drafter b",
+      "on": "2026-11-30",
+      "note": "direct answer and each question H2 open with the answer; checker re-records"
+    },
+    "4a": {
+      "pass": true,
+      "by": "drafter b",
+      "on": "2026-11-30",
+      "note": "no quotes, no first-person experience, example earnings labelled; checker re-records"
+    },
+    "6a": {
+      "pass": null,
+      "by": "",
+      "on": "",
+      "note": "money pages only: picks by buyer type, one CTA per pick, non-affiliate option shown"
+    }
+  }
+}
