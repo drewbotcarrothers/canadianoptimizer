@@ -1,0 +1,39 @@
+{
+  "slug": "rdsp-grants-bonds-canada",
+  "title": "RDSP Grants and Bonds: How to Get the Most Government Money",
+  "family": "core",
+  "category": "government-benefits",
+  "subcategory": "disability",
+  "targetQuery": "rdsp grant and bond",
+  "secondaryQueries": [
+    "canada disability savings grant",
+    "canada disability savings bond",
+    "rdsp contribution match",
+    "rdsp repayment rules"
+  ],
+  "infoGain": "Worked table of the 2026 Canada Disability Savings Grant and Bond at example family incomes and contribution levels, including a $500 bond at the midpoint of the two published bond cutoffs, computed from ESDC's 2026 tiers and the bond formula in the Canada Disability Savings Act.",
+  "money": false,
+  "offers": [],
+  "ebook": "government-benefits-guide",
+  "publishDate": "2026-11-30",
+  "agentChecks": {
+    "2a": {
+      "pass": true,
+      "by": "drafter b",
+      "on": "2026-11-30",
+      "note": "direct answer and each question H2 open with the answer; checker re-records"
+    },
+    "4a": {
+      "pass": true,
+      "by": "drafter b",
+      "on": "2026-11-30",
+      "note": "no quotes, no first-person experience, example incomes labelled; checker re-records"
+    },
+    "6a": {
+      "pass": null,
+      "by": "",
+      "on": "",
+      "note": "money pages only: picks by buyer type, one CTA per pick, non-affiliate option shown"
+    }
+  }
+}
