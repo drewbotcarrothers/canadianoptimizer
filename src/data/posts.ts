@@ -24231,7 +24231,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/why-did-my-ccb-change/">Why did my CCB change? The July reset and other causes</a></p>
+    <p><strong>Related:</strong> <a href="/blog/why-did-my-ccb-change/">Why did my CCB change? The July reset and other causes</a> &middot; <a href="/blog/resp-grants-cesg-clb-canada/">RESP grants explained: CESG, the Canada Learning Bond and provincial grants</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about the Canada Child Benefit and the income it reads. It is not tax, family-law, or financial advice. Benefit maximums, thresholds, reduction rates, and provincial top-ups change and are not stated as current figures here. Shared-custody outcomes depend on facts. Confirm amounts in CRA My Account and on the official CCB page, and get advice before you structure custody or support around a payment.</p>
