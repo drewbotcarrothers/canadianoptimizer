@@ -173,6 +173,8 @@ const content = `<div class="container">
         <a href="/ebooks/tax-guide/" class="cta-button">See the Tax Guide</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/cra-notice-of-objection/">How to file a notice of objection with the CRA</a> &middot; <a href="/blog/late-filing-penalty-canada/">CRA late-filing penalty: how it is calculated</a> &middot; <a href="/blog/cra-taxpayer-relief-penalties-interest/">CRA taxpayer relief: cancel penalties and interest</a></p>
+
     ${batchFooter(D, 'Taxes', disclaimer)}
 
 </div>`;
