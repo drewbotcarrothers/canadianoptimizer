@@ -979,8 +979,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with how much CPP you'll get and OAS eligibility and deferral, then the stacking guides that show how other income affects OAS and GIS. Amounts and thresholds link to Canada.ca for the period named, because OAS and GIS amounts are adjusted during the year.",
       "When to start CPP and OAS is a retirement strategy question; see the CPP and OAS timing hub in Retirement.",
     ],
-    decisions: ["How much CPP will I get?", "How and when do I apply for CPP, OAS and GIS?", "Am I eligible for OAS, and should I defer it?", "Do I qualify for GIS?", "How does my other income affect these benefits?"],
-    startHere: ["how-much-cpp-will-i-get", "how-to-apply-for-cpp", "oas-eligibility-deferral-canada", "how-to-apply-for-oas", "how-to-apply-for-gis", "cpp-timing-benefits-stacking-canada", "oas-gis-income-stacking-canada"],
+    decisions: ["How much CPP will I get?", "How and when do I apply for CPP, OAS and GIS?", "Who gets the CPP survivor's pension and the death benefit?", "Am I eligible for OAS, and should I defer it?", "Do I qualify for GIS?", "How does my other income affect these benefits?"],
+    startHere: ["how-much-cpp-will-i-get", "how-to-apply-for-cpp", "cpp-survivor-benefit-canada", "oas-eligibility-deferral-canada", "how-to-apply-for-oas", "how-to-apply-for-gis", "cpp-timing-benefits-stacking-canada", "oas-gis-income-stacking-canada"],
   },
   "government-benefits/disability": {
     intro: [
