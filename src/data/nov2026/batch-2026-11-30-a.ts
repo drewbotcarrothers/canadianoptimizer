@@ -1,4 +1,11 @@
 import type { BlogPostRecord } from '../../lib/post-video';
+import { craNoticeOfObjectionPost } from './p-cra-notice-of-objection';
+import { lateFilingPenaltyCanadaPost } from './p-late-filing-penalty-canada';
+import { craTaxpayerReliefPenaltiesInterestPost } from './p-cra-taxpayer-relief-penalties-interest';
 
-/** Nov 30, 2026 batch, part A (drafter A adds its post imports here; merged into batch-2026-11-30.ts before the PR). */
-export const batch20261130APosts: BlogPostRecord[] = [];
+/** Nov 30, 2026 batch, part A. Taxes › Filing, CRA & Disputes. */
+export const batch20261130APosts: BlogPostRecord[] = [
+  craNoticeOfObjectionPost,
+  lateFilingPenaltyCanadaPost,
+  craTaxpayerReliefPenaltiesInterestPost,
+];

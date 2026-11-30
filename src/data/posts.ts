@@ -13944,6 +13944,8 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
 
     <p><strong>Related:</strong> <a href="/blog/change-tax-return-refile-t1-adj/">How to change your tax return: Change my return, ReFILE or T1-ADJ</a></p>
 
+    <p><strong>Related:</strong> <a href="/blog/cra-notice-of-objection/">How to file a notice of objection with the CRA</a> &middot; <a href="/blog/late-filing-penalty-canada/">CRA late-filing penalty: how it is calculated</a> &middot; <a href="/blog/cra-taxpayer-relief-penalties-interest/">CRA taxpayer relief: cancel penalties and interest</a></p>
+
     <div class="article-footer">
         <div class="container">
 <p>© 2026 Canadian Optimizer. All rights reserved. This article is for informational purposes and does not constitute tax advice. Consult a qualified tax professional for guidance on your specific situation.</p>
@@ -14269,6 +14271,8 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
         </div>
 
     <p><strong>Related:</strong> <a href="/blog/cra-my-account-guide/">CRA My Account: how to register, sign in and what to check</a> &middot; <a href="/blog/change-tax-return-refile-t1-adj/">How to change your tax return: Change my return, ReFILE or T1-ADJ</a></p>
+
+    <p><strong>Related:</strong> <a href="/blog/cra-notice-of-objection/">How to file a notice of objection with the CRA</a> &middot; <a href="/blog/late-filing-penalty-canada/">CRA late-filing penalty: how it is calculated</a> &middot; <a href="/blog/cra-taxpayer-relief-penalties-interest/">CRA taxpayer relief: cancel penalties and interest</a></p>
 
     <div class="article-footer">
         <p><strong>About the Author:</strong> Andrew is a Canadian tax optimization specialist and author of "The Canadian Optimizer's Guide to Tax Planning." With over 15 years of experience helping Canadians reduce their tax burden legally, Andrew provides practical, research-backed strategies for maximizing deductions and building wealth.</p>
@@ -15536,6 +15540,8 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
         </div>
 
     <p><strong>Related:</strong> <a href="/blog/cra-my-account-guide/">CRA My Account: how to register, sign in and what to check</a> &middot; <a href="/blog/change-tax-return-refile-t1-adj/">How to change your tax return: Change my return, ReFILE or T1-ADJ</a></p>
+
+    <p><strong>Related:</strong> <a href="/blog/cra-notice-of-objection/">How to file a notice of objection with the CRA</a> &middot; <a href="/blog/late-filing-penalty-canada/">CRA late-filing penalty: how it is calculated</a> &middot; <a href="/blog/cra-taxpayer-relief-penalties-interest/">CRA taxpayer relief: cancel penalties and interest</a></p>
 
     <div class="article-footer">
         <p><strong>Related Articles:</strong>
