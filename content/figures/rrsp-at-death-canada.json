@@ -7,15 +7,15 @@
       "value": "December 31",
       "context": "The spouse must be named in the contract or the will as the sole beneficiary, and by December 31 of the year following the year of death the eligible property must be transferred directly to an RRSP, a pooled registered pension plan, a specified pension plan or a RRIF of the spouse, or used to buy an eligible annuity for the spouse.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4177/death-rrsp-annuitant-a-prpp-member.html",
-      "sourceName": "CRA: death of an RRSP or RRIF annuitant",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4178/death-a-rrif-annuitant.html",
+      "sourceName": "CRA: RC4178, Death of a RRIF Annuitant",
       "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "December 31 deadline printed in RC4177 and RC4178."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "December 31 of the year after the year of death, or December 31 of the year a 71-year-old survivor transfers to an RRSP. Both RC4177 and RC4178 print the deadline that fits this sentence."
       }
     },
     {
@@ -24,14 +24,14 @@
       "context": "The spouse or common-law partner must be the sole beneficiary named in the contract or the will, and by December 31 of the year after the year of death all of the RRSP property must be transferred directly to a plan of the spouse or used to buy an eligible annuity.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4177/death-rrsp-annuitant-a-prpp-member.html",
-      "sourceName": "CRA: death of an RRSP or RRIF annuitant",
+      "sourceName": "CRA: RC4177, Death of an RRSP Annuitant",
       "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "December 31 deadline printed in RC4177 and RC4178."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "December 31 of the year after the year of death, or December 31 of the year a 71-year-old survivor transfers to an RRSP. Both RC4177 and RC4178 print the deadline that fits this sentence."
       }
     },
     {
@@ -40,14 +40,14 @@
       "context": "The transfer has to be done in the year the amount is received, or within 60 days after the end of that year.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4177/death-rrsp-annuitant-a-prpp-member.html",
-      "sourceName": "CRA: RC4177",
+      "sourceName": "CRA: RC4177, Death of an RRSP Annuitant",
       "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Transfer within 60 days after the end of the year. RC4178 states the same window."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "RC4177: the transfer is made in the year the refund of premiums is received or within 60 days after that year. RC4178 states the same window for a designated benefit."
       }
     },
     {
@@ -56,14 +56,14 @@
       "context": "A transfer to an RRSP is available only if the survivor is 71 or younger at the end of the year of the transfer, and if they turn 71 in that year the RRSP transfer has to be finished by December 31 of that year.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4177/death-rrsp-annuitant-a-prpp-member.html",
-      "sourceName": "CRA: RC4177",
+      "sourceName": "CRA: RC4177, Death of an RRSP Annuitant",
       "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "RRSP transfer only if the survivor is 71 or younger at the end of the year."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "RC4177: an RRSP transfer is available only if the qualifying survivor is 71 or younger at the end of the year of the transfer. RC4178 states the same limit."
       }
     },
     {
@@ -72,14 +72,14 @@
       "context": "A transfer to an RRSP is available only if the survivor is 71 or younger at the end of the year of the transfer, and if they turn 71 in that year the RRSP transfer has to be finished by December 31 of that year.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4177/death-rrsp-annuitant-a-prpp-member.html",
-      "sourceName": "CRA: death of an RRSP or RRIF annuitant",
+      "sourceName": "CRA: RC4177, Death of an RRSP Annuitant",
       "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "December 31 deadline printed in RC4177 and RC4178."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "December 31 of the year after the year of death, or December 31 of the year a 71-year-old survivor transfers to an RRSP. Both RC4177 and RC4178 print the deadline that fits this sentence."
       }
     },
     {
@@ -88,14 +88,14 @@
       "context": "The only option in the table is an annuity, and the annuity period cannot be more than 18 years minus the child's age when the annuity is bought.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4177/death-rrsp-annuitant-a-prpp-member.html",
-      "sourceName": "CRA: RC4177",
+      "sourceName": "CRA: RC4177, Death of an RRSP Annuitant",
       "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Annuity period of not more than 18 years minus the child's age. RC4178 states the same limit."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "RC4177 limits the annuity for a financially dependent child who is not infirm to 18 years minus the child's age. RC4178 states the same limit."
       }
     },
     {
@@ -104,14 +104,14 @@
       "context": "RC4177 says the RRSP rollover is reported in box 28 of a T4RSP, reduces the amount on the deceased's final return, and is included and then deducted on the eligible individual's return.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4177/death-rrsp-annuitant-a-prpp-member.html",
-      "sourceName": "CRA: RC4177",
+      "sourceName": "CRA: RC4177, Death of an RRSP Annuitant",
       "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Box 28 of the T4RSP reports the RDSP rollover."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "RC4177 says the RDSP rollover is shown in box 28 of a T4RSP."
       }
     },
     {
@@ -120,14 +120,14 @@
       "context": "RC4178 says the RRIF version is reported in box 22 of a T4RIF and follows the same include-and-deduct pattern.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4178/death-a-rrif-annuitant.html",
-      "sourceName": "CRA: RC4178",
+      "sourceName": "CRA: RC4178, Death of a RRIF Annuitant",
       "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "T4RIF box for the RDSP rollover or the spouse transfer."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "RC4178 says the RRIF RDSP rollover is shown in box 22 of a T4RIF."
       }
     },
     {
@@ -136,14 +136,14 @@
       "context": "Both also say the amount rolled cannot exceed the RDSP lifetime limit of $200,000.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4177/death-rrsp-annuitant-a-prpp-member.html",
-      "sourceName": "CRA: RC4177",
+      "sourceName": "CRA: RC4177, Death of an RRSP Annuitant",
       "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "RDSP rollover cannot exceed the $200,000 lifetime limit. RC4178 states the same limit."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "RC4177 says the RDSP rollover cannot exceed the $200,000 lifetime limit. RC4178 states the same limit."
       }
     },
     {
@@ -152,14 +152,14 @@
       "context": "RC4177 says the fair market value of an unmatured RRSP at death is reported in box 34 of a T4RSP issued in the annuitant's name for the year of death, and that the amount is reported on line 12900.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4177/death-rrsp-annuitant-a-prpp-member.html",
-      "sourceName": "CRA: RC4177 and T4RSP instructions",
+      "sourceName": "CRA: RC4177, Death of an RRSP Annuitant",
       "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Box 34 of the T4RSP reports the fair market value at death."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "RC4177 says the fair market value of an unmatured RRSP at death is reported in box 34 of a T4RSP."
       }
     },
     {
@@ -168,14 +168,14 @@
       "context": "The CRA's instructions for issuing T4RSP slips repeat box 34 for the date-of-death value whenever the spouse exception is not used.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/completing-slips-summaries/t4rsp-t4rif-information-returns/death-annuitant/unmatured-rrsps/issue-t4rsp-slips.html",
-      "sourceName": "CRA: RC4177 and T4RSP instructions",
+      "sourceName": "CRA: How to issue T4RSP slips when the annuitant dies",
       "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Box 34 of the T4RSP reports the fair market value at death."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "The T4RSP slip instructions say to report the date-of-death fair market value in box 34 when the spouse exception is not used."
       }
     },
     {
@@ -184,14 +184,14 @@
       "context": "When the spouse exception is used, the same instructions say to issue the slip to the spouse, show the payout as a refund of premiums in box 18, and not to issue a slip to the deceased.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/completing-slips-summaries/t4rsp-t4rif-information-returns/death-annuitant/unmatured-rrsps/issue-t4rsp-slips.html",
-      "sourceName": "CRA: How to issue T4RSP slips",
+      "sourceName": "CRA: How to issue T4RSP slips when the annuitant dies",
       "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Box 18 of the T4RSP is the refund of premiums when the spouse exception is used."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "T4RSP instructions, situation 1: the spouse slip shows the payout as a refund of premiums in box 18, and no slip is issued to the deceased."
       }
     },
     {
@@ -200,14 +200,14 @@
       "context": "RC4178 says the RRIF fair market value at death is reported in box 18 of a T4RIF in the annuitant's name, and that the amount included in income goes on line 13000.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4178/death-a-rrif-annuitant.html",
-      "sourceName": "CRA: RC4178",
+      "sourceName": "CRA: RC4178, Death of a RRIF Annuitant",
       "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Box 18 of the T4RIF is the fair market value treated as received at death."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "RC4178 says the RRIF fair market value at death is reported in box 18 of a T4RIF. The FAQ sentence that names box 18 on a T4RIF uses this page, not the T4RSP box 18."
       }
     },
     {
@@ -216,14 +216,14 @@
       "context": "When the spouse is the sole beneficiary and the transfer conditions are met, the sheet says the spouse's slip shows the total paid in box 16 and the transferred part in box 24, reported on line 11500, with a deduction for the transfer.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4178/death-a-rrif-annuitant.html",
-      "sourceName": "CRA: RC4178",
+      "sourceName": "CRA: RC4178, Death of a RRIF Annuitant",
       "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "T4RIF box for the RDSP rollover or the spouse transfer."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "RC4178: when the spouse transfer conditions are met, box 16 is the total paid and box 24 is the part transferred."
       }
     },
     {
@@ -232,14 +232,14 @@
       "context": "When the spouse is the sole beneficiary and the transfer conditions are met, the sheet says the spouse's slip shows the total paid in box 16 and the transferred part in box 24, reported on line 11500, with a deduction for the transfer.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4178/death-a-rrif-annuitant.html",
-      "sourceName": "CRA: RC4178",
+      "sourceName": "CRA: RC4178, Death of a RRIF Annuitant",
       "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "T4RIF box for the RDSP rollover or the spouse transfer."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "RC4178: when the spouse transfer conditions are met, box 16 is the total paid and box 24 is the part transferred."
       }
     },
     {
@@ -249,13 +249,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled example RRIF fair market value, not a published statistic."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "The post labels the $300,000 RRIF as an example, not a filed return."
       }
     },
     {
@@ -265,61 +265,93 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled example RRIF fair market value, not a published statistic."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "The post labels the $300,000 RRIF as an example, not a filed return."
       }
     },
     {
-      "id": "49844d207065",
+      "id": "13ce39b42e76",
       "value": "$72,976.05",
-      "context": "Using only the CRA's published 2026 brackets, that inclusion is $72,976.05 of federal bracket tax and $31,403.99 of Ontario bracket tax, $104,380.04 combined, before credits, Ontario surtax and the Ontario health premium.",
+      "context": "With no non-refundable credits, that inclusion is $72,976.05 of federal bracket tax, $31,403.99 of Ontario bracket tax, $13,742.08 of Ontario surtax and a $900 Ontario health premium, $119,022.12 combined.",
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Federal bracket tax on the labelled $300,000. recheck.py sums the five rounded slices: 8193.22+11997.01+16742.70+22342.18+13700.94."
       }
     },
     {
-      "id": "713828d3169d",
+      "id": "394c72c6e3a9",
       "value": "$31,403.99",
-      "context": "Using only the CRA's published 2026 brackets, that inclusion is $72,976.05 of federal bracket tax and $31,403.99 of Ontario bracket tax, $104,380.04 combined, before credits, Ontario surtax and the Ontario health premium.",
+      "context": "With no non-refundable credits, that inclusion is $72,976.05 of federal bracket tax, $31,403.99 of Ontario bracket tax, $13,742.08 of Ontario surtax and a $900 Ontario health premium, $119,022.12 combined.",
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Ontario bracket tax on the labelled $300,000. recheck.py: 2721.50+4931.30+4711.19+8512.00+10528.00."
       }
     },
     {
-      "id": "88db5274672d",
-      "value": "$104,380.04",
-      "context": "Using only the CRA's published 2026 brackets, that inclusion is $72,976.05 of federal bracket tax and $31,403.99 of Ontario bracket tax, $104,380.04 combined, before credits, Ontario surtax and the Ontario health premium.",
+      "id": "34b579ad6fce",
+      "value": "$13,742.08",
+      "context": "With no non-refundable credits, that inclusion is $72,976.05 of federal bracket tax, $31,403.99 of Ontario bracket tax, $13,742.08 of Ontario surtax and a $900 Ontario health premium, $119,022.12 combined.",
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Ontario surtax on basic provincial tax of $31,403.99 with no credits. 20% of (31403.99-5818) rounds to 5117.20; 36% of (31403.99-7446) rounds to 8624.88; sum 13742.08. recheck.py."
+      }
+    },
+    {
+      "id": "ef0ce65918d2",
+      "value": "$900",
+      "context": "With no non-refundable credits, that inclusion is $72,976.05 of federal bracket tax, $31,403.99 of Ontario bracket tax, $13,742.08 of Ontario surtax and a $900 Ontario health premium, $119,022.12 combined.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4032-payroll-deductions-tables/t4032on-jan/t4032on-january-general-information.html",
+      "sourceName": "CRA: T4032-ON payroll tables, effective January 1, 2026",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "T4032-ON 2026: above $200,000 of taxable income the health premium is the lesser of $900 and $750 plus 25% of the excess. At $300,000 the lesser amount is $900."
+      }
+    },
+    {
+      "id": "9426c043cbae",
+      "value": "$119,022.12",
+      "context": "With no non-refundable credits, that inclusion is $72,976.05 of federal bracket tax, $31,403.99 of Ontario bracket tax, $13,742.08 of Ontario surtax and a $900 Ontario health premium, $119,022.12 combined.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "72,976.05 + 31,403.99 + 13,742.08 + 900. recheck.py."
       }
     },
     {
@@ -332,10 +364,10 @@
       "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Printed for 2026 on the CRA current-year rates page read 2026-11-30. The same Ontario thresholds are on that page."
       }
     },
     {
@@ -348,10 +380,10 @@
       "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Printed for 2026 on the CRA current-year rates page read 2026-11-30. The same Ontario thresholds are on that page."
       }
     },
     {
@@ -364,10 +396,10 @@
       "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Printed for 2026 on the CRA current-year rates page read 2026-11-30. The same Ontario thresholds are on that page."
       }
     },
     {
@@ -380,10 +412,10 @@
       "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Printed for 2026 on the CRA current-year rates page read 2026-11-30. The same Ontario thresholds are on that page."
       }
     },
     {
@@ -396,10 +428,10 @@
       "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Printed for 2026 on the CRA current-year rates page read 2026-11-30. The same Ontario thresholds are on that page."
       }
     },
     {
@@ -412,10 +444,10 @@
       "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Printed for 2026 on the CRA current-year rates page read 2026-11-30. The same Ontario thresholds are on that page."
       }
     },
     {
@@ -428,10 +460,10 @@
       "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Printed for 2026 on the CRA current-year rates page read 2026-11-30. The same Ontario thresholds are on that page."
       }
     },
     {
@@ -444,10 +476,10 @@
       "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Printed for 2026 on the CRA current-year rates page read 2026-11-30. The same Ontario thresholds are on that page."
       }
     },
     {
@@ -460,10 +492,10 @@
       "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Printed for 2026 on the CRA current-year rates page read 2026-11-30. The same Ontario thresholds are on that page."
       }
     },
     {
@@ -476,10 +508,10 @@
       "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Printed for 2026 on the CRA current-year rates page read 2026-11-30. The same Ontario thresholds are on that page."
       }
     },
     {
@@ -488,14 +520,14 @@
       "context": "Ontario, for a person resident in Ontario on December 31 of the year, is 5.05% up to $53,891, 9.15% to $107,785, 11.16% to $150,000, 12.16% to $220,000, and 13.16% above $220,000.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4177/death-rrsp-annuitant-a-prpp-member.html",
-      "sourceName": "CRA: death of an RRSP or RRIF annuitant",
+      "sourceName": "CRA: RC4177, Death of an RRSP Annuitant",
       "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "December 31 deadline printed in RC4177 and RC4178."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "December 31 of the year after the year of death, or December 31 of the year a 71-year-old survivor transfers to an RRSP. Both RC4177 and RC4178 print the deadline that fits this sentence."
       }
     },
     {
@@ -508,10 +540,10 @@
       "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Printed for 2026 on the CRA current-year rates page read 2026-11-30. The same Ontario thresholds are on that page."
       }
     },
     {
@@ -524,10 +556,10 @@
       "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Printed for 2026 on the CRA current-year rates page read 2026-11-30. The same Ontario thresholds are on that page."
       }
     },
     {
@@ -540,10 +572,10 @@
       "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Printed for 2026 on the CRA current-year rates page read 2026-11-30. The same Ontario thresholds are on that page."
       }
     },
     {
@@ -556,10 +588,10 @@
       "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Printed for 2026 on the CRA current-year rates page read 2026-11-30. The same Ontario thresholds are on that page."
       }
     },
     {
@@ -572,10 +604,10 @@
       "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Printed for 2026 on the CRA current-year rates page read 2026-11-30. The same Ontario thresholds are on that page."
       }
     },
     {
@@ -588,10 +620,10 @@
       "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Printed for 2026 on the CRA current-year rates page read 2026-11-30. The same Ontario thresholds are on that page."
       }
     },
     {
@@ -604,10 +636,10 @@
       "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Printed for 2026 on the CRA current-year rates page read 2026-11-30. The same Ontario thresholds are on that page."
       }
     },
     {
@@ -620,10 +652,10 @@
       "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Printed for 2026 on the CRA current-year rates page read 2026-11-30. The same Ontario thresholds are on that page."
       }
     },
     {
@@ -636,10 +668,10 @@
       "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Printed for 2026 on the CRA current-year rates page read 2026-11-30. The same Ontario thresholds are on that page."
       }
     },
     {
@@ -652,10 +684,10 @@
       "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Printed for 2026 on the CRA current-year rates page read 2026-11-30. The same Ontario thresholds are on that page."
       }
     },
     {
@@ -665,13 +697,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled example RRIF fair market value, not a published statistic."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "The post labels the $300,000 RRIF as an example, not a filed return."
       }
     },
     {
@@ -681,141 +713,349 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled example RRIF fair market value, not a published statistic."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "The post labels the $300,000 RRIF as an example, not a filed return."
       }
     },
     {
-      "id": "af9eccc11270",
+      "id": "6a0568341f6e",
+      "value": "$12,989",
+      "context": "T4032-ON prints the 2026 Ontario basic personal amount as $12,989.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4032-payroll-deductions-tables/t4032on-jan/t4032on-january-general-information.html",
+      "sourceName": "CRA: T4032-ON payroll tables, effective January 1, 2026",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "T4032-ON, read 2026-11-30, prints the 2026 Ontario basic personal amount as $12,989. The example says this credit is not subtracted."
+      }
+    },
+    {
+      "id": "9aaffc289a4e",
+      "value": "$31,403.99",
+      "context": "With those credits at zero, the surtax base is the $31,403.99 of bracket tax.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Ontario bracket tax on the labelled $300,000. recheck.py: 2721.50+4931.30+4711.19+8512.00+10528.00."
+      }
+    },
+    {
+      "id": "532dbba6c621",
+      "value": "$12,989",
+      "context": "A return that claims the credit for $12,989 would owe less Ontario tax and less surtax than this table.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4032-payroll-deductions-tables/t4032on-jan/t4032on-january-general-information.html",
+      "sourceName": "CRA: T4032-ON payroll tables, effective January 1, 2026",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "T4032-ON, read 2026-11-30, prints the 2026 Ontario basic personal amount as $12,989. The example says this credit is not subtracted."
+      }
+    },
+    {
+      "id": "30bb3fd3a275",
+      "value": "$900",
+      "context": "The health premium is $900: taxable income is over $200,000, and T4032 says the premium is then the lesser of $900 and $750 plus 25% of taxable income over $200,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4032-payroll-deductions-tables/t4032on-jan/t4032on-january-general-information.html",
+      "sourceName": "CRA: T4032-ON payroll tables, effective January 1, 2026",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "T4032-ON 2026: above $200,000 of taxable income the health premium is the lesser of $900 and $750 plus 25% of the excess. At $300,000 the lesser amount is $900."
+      }
+    },
+    {
+      "id": "12d14df18f24",
+      "value": "$200,000,",
+      "context": "The health premium is $900: taxable income is over $200,000, and T4032 says the premium is then the lesser of $900 and $750 plus 25% of taxable income over $200,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4032-payroll-deductions-tables/t4032on-jan/t4032on-january-general-information.html",
+      "sourceName": "CRA: T4032-ON payroll tables, effective January 1, 2026",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "T4032-ON 2026 health premium changes at taxable income of $200,000. This is not the RDSP lifetime limit."
+      }
+    },
+    {
+      "id": "913023f3da71",
+      "value": "$750",
+      "context": "The health premium is $900: taxable income is over $200,000, and T4032 says the premium is then the lesser of $900 and $750 plus 25% of taxable income over $200,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4032-payroll-deductions-tables/t4032on-jan/t4032on-january-general-information.html",
+      "sourceName": "CRA: T4032-ON payroll tables, effective January 1, 2026",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "T4032-ON 2026 health-premium formula uses $750 plus 25% of taxable income over $200,000, capped at $900."
+      }
+    },
+    {
+      "id": "fc1a99b64e0c",
+      "value": "25%",
+      "context": "The health premium is $900: taxable income is over $200,000, and T4032 says the premium is then the lesser of $900 and $750 plus 25% of taxable income over $200,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4032-payroll-deductions-tables/t4032on-jan/t4032on-january-general-information.html",
+      "sourceName": "CRA: T4032-ON payroll tables, effective January 1, 2026",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "The 25% factor is in the T4032-ON 2026 Ontario health premium formula."
+      }
+    },
+    {
+      "id": "5c0979fb8ec3",
+      "value": "$200,000",
+      "context": "The health premium is $900: taxable income is over $200,000, and T4032 says the premium is then the lesser of $900 and $750 plus 25% of taxable income over $200,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4032-payroll-deductions-tables/t4032on-jan/t4032on-january-general-information.html",
+      "sourceName": "CRA: T4032-ON payroll tables, effective January 1, 2026",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "T4032-ON 2026 health premium changes at taxable income of $200,000. This is not the RDSP lifetime limit."
+      }
+    },
+    {
+      "id": "15a3f33af29e",
+      "value": "$300",
+      "context": "T4032 says that reduction is nil when provincial tax before the reduction is more than twice the personal amounts, and the basic amount in that test is $300.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4032-payroll-deductions-tables/t4032on-jan/t4032on-january-general-information.html",
+      "sourceName": "CRA: T4032-ON payroll tables, effective January 1, 2026",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "T4032-ON says the 2026 Ontario tax-reduction basic amount is $300, and the reduction is nil when provincial tax is more than twice the personal amounts."
+      }
+    },
+    {
+      "id": "dd80dc15a462",
       "value": "$300,000",
-      "context": "The estate, and no qualifying survivor uses the reduction $300,000 $72,976.05 $31,403.99 $104,380.04",
+      "context": "The estate, and no qualifying survivor uses the reduction $300,000 $72,976.05 $31,403.99 $13,742.08 $900 $119,022.12",
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled example RRIF fair market value, not a published statistic."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "The post labels the $300,000 RRIF as an example, not a filed return."
       }
     },
     {
-      "id": "89b94075a5cb",
+      "id": "af8a2ba664a7",
       "value": "$72,976.05",
-      "context": "The estate, and no qualifying survivor uses the reduction $300,000 $72,976.05 $31,403.99 $104,380.04",
+      "context": "The estate, and no qualifying survivor uses the reduction $300,000 $72,976.05 $31,403.99 $13,742.08 $900 $119,022.12",
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Federal bracket tax on the labelled $300,000. recheck.py sums the five rounded slices: 8193.22+11997.01+16742.70+22342.18+13700.94."
       }
     },
     {
-      "id": "80035ea5ffb9",
+      "id": "735f6f5ecc1a",
       "value": "$31,403.99",
-      "context": "The estate, and no qualifying survivor uses the reduction $300,000 $72,976.05 $31,403.99 $104,380.04",
+      "context": "The estate, and no qualifying survivor uses the reduction $300,000 $72,976.05 $31,403.99 $13,742.08 $900 $119,022.12",
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Ontario bracket tax on the labelled $300,000. recheck.py: 2721.50+4931.30+4711.19+8512.00+10528.00."
       }
     },
     {
-      "id": "a16d0301afcc",
-      "value": "$104,380.04",
-      "context": "The estate, and no qualifying survivor uses the reduction $300,000 $72,976.05 $31,403.99 $104,380.04",
+      "id": "06bd13fe397d",
+      "value": "$13,742.08",
+      "context": "The estate, and no qualifying survivor uses the reduction $300,000 $72,976.05 $31,403.99 $13,742.08 $900 $119,022.12",
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Ontario surtax on basic provincial tax of $31,403.99 with no credits. 20% of (31403.99-5818) rounds to 5117.20; 36% of (31403.99-7446) rounds to 8624.88; sum 13742.08. recheck.py."
       }
     },
     {
-      "id": "f23cc123a539",
+      "id": "5b3864b9d251",
+      "value": "$900",
+      "context": "The estate, and no qualifying survivor uses the reduction $300,000 $72,976.05 $31,403.99 $13,742.08 $900 $119,022.12",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4032-payroll-deductions-tables/t4032on-jan/t4032on-january-general-information.html",
+      "sourceName": "CRA: T4032-ON payroll tables, effective January 1, 2026",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "T4032-ON 2026: above $200,000 of taxable income the health premium is the lesser of $900 and $750 plus 25% of the excess. At $300,000 the lesser amount is $900."
+      }
+    },
+    {
+      "id": "033fefab5009",
+      "value": "$119,022.12",
+      "context": "The estate, and no qualifying survivor uses the reduction $300,000 $72,976.05 $31,403.99 $13,742.08 $900 $119,022.12",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "72,976.05 + 31,403.99 + 13,742.08 + 900. recheck.py."
+      }
+    },
+    {
+      "id": "c81f4de13ca4",
       "value": "$300,000",
-      "context": "An adult child who is not a qualifying survivor $300,000 $72,976.05 $31,403.99 $104,380.04",
+      "context": "An adult child who is not a qualifying survivor $300,000 $72,976.05 $31,403.99 $13,742.08 $900 $119,022.12",
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled example RRIF fair market value, not a published statistic."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "The post labels the $300,000 RRIF as an example, not a filed return."
       }
     },
     {
-      "id": "c65a3a33ef0f",
+      "id": "45d3c4a3672e",
       "value": "$72,976.05",
-      "context": "An adult child who is not a qualifying survivor $300,000 $72,976.05 $31,403.99 $104,380.04",
+      "context": "An adult child who is not a qualifying survivor $300,000 $72,976.05 $31,403.99 $13,742.08 $900 $119,022.12",
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Federal bracket tax on the labelled $300,000. recheck.py sums the five rounded slices: 8193.22+11997.01+16742.70+22342.18+13700.94."
       }
     },
     {
-      "id": "38c4ae1ccbe7",
+      "id": "a1bcc65b9572",
       "value": "$31,403.99",
-      "context": "An adult child who is not a qualifying survivor $300,000 $72,976.05 $31,403.99 $104,380.04",
+      "context": "An adult child who is not a qualifying survivor $300,000 $72,976.05 $31,403.99 $13,742.08 $900 $119,022.12",
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Ontario bracket tax on the labelled $300,000. recheck.py: 2721.50+4931.30+4711.19+8512.00+10528.00."
       }
     },
     {
-      "id": "e883a6ff0d0c",
-      "value": "$104,380.04",
-      "context": "An adult child who is not a qualifying survivor $300,000 $72,976.05 $31,403.99 $104,380.04",
+      "id": "fb73f787dc96",
+      "value": "$13,742.08",
+      "context": "An adult child who is not a qualifying survivor $300,000 $72,976.05 $31,403.99 $13,742.08 $900 $119,022.12",
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Ontario surtax on basic provincial tax of $31,403.99 with no credits. 20% of (31403.99-5818) rounds to 5117.20; 36% of (31403.99-7446) rounds to 8624.88; sum 13742.08. recheck.py."
+      }
+    },
+    {
+      "id": "3f76e4a6e2f5",
+      "value": "$900",
+      "context": "An adult child who is not a qualifying survivor $300,000 $72,976.05 $31,403.99 $13,742.08 $900 $119,022.12",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4032-payroll-deductions-tables/t4032on-jan/t4032on-january-general-information.html",
+      "sourceName": "CRA: T4032-ON payroll tables, effective January 1, 2026",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "T4032-ON 2026: above $200,000 of taxable income the health premium is the lesser of $900 and $750 plus 25% of the excess. At $300,000 the lesser amount is $900."
+      }
+    },
+    {
+      "id": "6f7ffd9b21f9",
+      "value": "$119,022.12",
+      "context": "An adult child who is not a qualifying survivor $300,000 $72,976.05 $31,403.99 $13,742.08 $900 $119,022.12",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "72,976.05 + 31,403.99 + 13,742.08 + 900. recheck.py."
       }
     },
     {
@@ -825,13 +1065,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled example RRIF fair market value, not a published statistic."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "The post labels the $300,000 RRIF as an example, not a filed return."
       }
     },
     {
@@ -844,10 +1084,10 @@
       "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Printed for 2026 on the CRA current-year rates page read 2026-11-30. The same Ontario thresholds are on that page."
       }
     },
     {
@@ -860,10 +1100,10 @@
       "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Printed for 2026 on the CRA current-year rates page read 2026-11-30. The same Ontario thresholds are on that page."
       }
     },
     {
@@ -873,13 +1113,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "First federal slice: $58,523 times 14%. recheck.py."
       }
     },
     {
@@ -889,13 +1129,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Width of the 20.5% federal slice: $117,045 minus $58,523. recheck.py."
       }
     },
     {
@@ -908,10 +1148,10 @@
       "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Printed for 2026 on the CRA current-year rates page read 2026-11-30. The same Ontario thresholds are on that page."
       }
     },
     {
@@ -921,13 +1161,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "$58,522 times 20.5%. recheck.py."
       }
     },
     {
@@ -937,13 +1177,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Width of the 26% federal slice: $181,440 minus $117,045. recheck.py."
       }
     },
     {
@@ -956,10 +1196,10 @@
       "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Printed for 2026 on the CRA current-year rates page read 2026-11-30. The same Ontario thresholds are on that page."
       }
     },
     {
@@ -969,13 +1209,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "$64,395 times 26%. recheck.py."
       }
     },
     {
@@ -985,13 +1225,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Width of the 29% federal slice: $258,482 minus $181,440. recheck.py."
       }
     },
     {
@@ -1004,10 +1244,10 @@
       "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Printed for 2026 on the CRA current-year rates page read 2026-11-30. The same Ontario thresholds are on that page."
       }
     },
     {
@@ -1017,13 +1257,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "$77,042 times 29%. recheck.py."
       }
     },
     {
@@ -1033,13 +1273,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Top federal slice: $300,000 minus $258,482. recheck.py."
       }
     },
     {
@@ -1052,10 +1292,10 @@
       "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Printed for 2026 on the CRA current-year rates page read 2026-11-30. The same Ontario thresholds are on that page."
       }
     },
     {
@@ -1065,13 +1305,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "$41,518 times 33%. recheck.py."
       }
     },
     {
@@ -1081,13 +1321,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Federal bracket tax on the labelled $300,000. recheck.py sums the five rounded slices: 8193.22+11997.01+16742.70+22342.18+13700.94."
       }
     },
     {
@@ -1097,13 +1337,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled example RRIF fair market value, not a published statistic."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "The post labels the $300,000 RRIF as an example, not a filed return."
       }
     },
     {
@@ -1116,10 +1356,10 @@
       "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Printed for 2026 on the CRA current-year rates page read 2026-11-30. The same Ontario thresholds are on that page."
       }
     },
     {
@@ -1132,10 +1372,10 @@
       "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Printed for 2026 on the CRA current-year rates page read 2026-11-30. The same Ontario thresholds are on that page."
       }
     },
     {
@@ -1145,13 +1385,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "$53,891 times 5.05%, rounded half-up to the cent. recheck.py."
       }
     },
     {
@@ -1161,13 +1401,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Width of the 9.15% Ontario slice: $107,785 minus $53,891. recheck.py."
       }
     },
     {
@@ -1180,10 +1420,10 @@
       "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Printed for 2026 on the CRA current-year rates page read 2026-11-30. The same Ontario thresholds are on that page."
       }
     },
     {
@@ -1193,13 +1433,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "$53,894 times 9.15%, rounded half-up. recheck.py."
       }
     },
     {
@@ -1209,13 +1449,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Width of the 11.16% Ontario slice: $150,000 minus $107,785. recheck.py."
       }
     },
     {
@@ -1228,10 +1468,10 @@
       "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Printed for 2026 on the CRA current-year rates page read 2026-11-30. The same Ontario thresholds are on that page."
       }
     },
     {
@@ -1241,13 +1481,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "$42,215 times 11.16%, rounded half-up. recheck.py."
       }
     },
     {
@@ -1257,13 +1497,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Width of the 12.16% Ontario slice: $220,000 minus $150,000. recheck.py."
       }
     },
     {
@@ -1276,10 +1516,10 @@
       "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Printed for 2026 on the CRA current-year rates page read 2026-11-30. The same Ontario thresholds are on that page."
       }
     },
     {
@@ -1289,13 +1529,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "$70,000 times 12.16%. recheck.py."
       }
     },
     {
@@ -1305,13 +1545,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Top Ontario slice: $300,000 minus $220,000. recheck.py."
       }
     },
     {
@@ -1324,10 +1564,10 @@
       "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Printed for 2026 on the CRA current-year rates page read 2026-11-30. The same Ontario thresholds are on that page."
       }
     },
     {
@@ -1337,13 +1577,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "$80,000 times 13.16%. recheck.py."
       }
     },
     {
@@ -1353,29 +1593,189 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Ontario bracket tax on the labelled $300,000. recheck.py: 2721.50+4931.30+4711.19+8512.00+10528.00."
       }
     },
     {
-      "id": "1ca9c73737ee",
+      "id": "b079f45b4558",
       "value": "$104,380.04",
-      "context": "Combined bracket tax is $104,380.04.",
+      "context": "Combined bracket tax, before surtax and the health premium, is $104,380.04.",
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Federal bracket tax plus Ontario bracket tax, before surtax and the health premium. 72976.05+31403.99."
+      }
+    },
+    {
+      "id": "336857e12707",
+      "value": "$31,403.99",
+      "context": "Ontario surtax on basic provincial tax of $31,403.99: 20% of the amount over $5,818 is $5,117.20, and 36% of the amount over $7,446 is $8,624.88.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Ontario bracket tax on the labelled $300,000. recheck.py: 2721.50+4931.30+4711.19+8512.00+10528.00."
+      }
+    },
+    {
+      "id": "581410fe1c7a",
+      "value": "20%",
+      "context": "Ontario surtax on basic provincial tax of $31,403.99: 20% of the amount over $5,818 is $5,117.20, and 36% of the amount over $7,446 is $8,624.88.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4032-payroll-deductions-tables/t4032on-jan/t4032on-january-general-information.html",
+      "sourceName": "CRA: T4032-ON payroll tables, effective January 1, 2026",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "T4032-ON 2026 Ontario surtax rates, applied because basic provincial tax in the example is over $7,446."
+      }
+    },
+    {
+      "id": "ac6e0db3a648",
+      "value": "$5,818",
+      "context": "Ontario surtax on basic provincial tax of $31,403.99: 20% of the amount over $5,818 is $5,117.20, and 36% of the amount over $7,446 is $8,624.88.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4032-payroll-deductions-tables/t4032on-jan/t4032on-january-general-information.html",
+      "sourceName": "CRA: T4032-ON payroll tables, effective January 1, 2026",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "T4032-ON 2026 surtax thresholds: 20% of basic provincial tax over $5,818, plus 36% over $7,446."
+      }
+    },
+    {
+      "id": "b7da8ebfa7f5",
+      "value": "$5,117.20",
+      "context": "Ontario surtax on basic provincial tax of $31,403.99: 20% of the amount over $5,818 is $5,117.20, and 36% of the amount over $7,446 is $8,624.88.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "20% of ($31,403.99 minus $5,818) is $5,117.198, rounded half-up to the cent. recheck.py."
+      }
+    },
+    {
+      "id": "022307b998fb",
+      "value": "36%",
+      "context": "Ontario surtax on basic provincial tax of $31,403.99: 20% of the amount over $5,818 is $5,117.20, and 36% of the amount over $7,446 is $8,624.88.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4032-payroll-deductions-tables/t4032on-jan/t4032on-january-general-information.html",
+      "sourceName": "CRA: T4032-ON payroll tables, effective January 1, 2026",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "T4032-ON 2026 Ontario surtax rates, applied because basic provincial tax in the example is over $7,446."
+      }
+    },
+    {
+      "id": "fc1d34c3f244",
+      "value": "$7,446",
+      "context": "Ontario surtax on basic provincial tax of $31,403.99: 20% of the amount over $5,818 is $5,117.20, and 36% of the amount over $7,446 is $8,624.88.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4032-payroll-deductions-tables/t4032on-jan/t4032on-january-general-information.html",
+      "sourceName": "CRA: T4032-ON payroll tables, effective January 1, 2026",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "T4032-ON 2026 surtax thresholds: 20% of basic provincial tax over $5,818, plus 36% over $7,446."
+      }
+    },
+    {
+      "id": "a9a4af7586e0",
+      "value": "$8,624.88",
+      "context": "Ontario surtax on basic provincial tax of $31,403.99: 20% of the amount over $5,818 is $5,117.20, and 36% of the amount over $7,446 is $8,624.88.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "36% of ($31,403.99 minus $7,446) is $8,624.8764, rounded half-up to the cent. recheck.py."
+      }
+    },
+    {
+      "id": "119bea85bc44",
+      "value": "$13,742.08",
+      "context": "Each of those two amounts is rounded to the nearest cent, and they add to $13,742.08.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Ontario surtax on basic provincial tax of $31,403.99 with no credits. 20% of (31403.99-5818) rounds to 5117.20; 36% of (31403.99-7446) rounds to 8624.88; sum 13742.08. recheck.py."
+      }
+    },
+    {
+      "id": "1fbe9b60703d",
+      "value": "$900",
+      "context": "The health premium is $900.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4032-payroll-deductions-tables/t4032on-jan/t4032on-january-general-information.html",
+      "sourceName": "CRA: T4032-ON payroll tables, effective January 1, 2026",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "T4032-ON 2026: above $200,000 of taxable income the health premium is the lesser of $900 and $750 plus 25% of the excess. At $300,000 the lesser amount is $900."
+      }
+    },
+    {
+      "id": "25f37020de75",
+      "value": "$119,022.12",
+      "context": "Bracket tax, surtax and the premium add to $119,022.12.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "72,976.05 + 31,403.99 + 13,742.08 + 900. recheck.py."
       }
     },
     {
@@ -1388,10 +1788,10 @@
       "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Printed for 2026 on the CRA current-year rates page read 2026-11-30. The same Ontario thresholds are on that page."
       }
     },
     {
@@ -1404,10 +1804,10 @@
       "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Printed for 2026 on the CRA current-year rates page read 2026-11-30. The same Ontario thresholds are on that page."
       }
     },
     {
@@ -1420,58 +1820,138 @@
       "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 bracket threshold or rate on the CRA current-year rates page."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Printed for 2026 on the CRA current-year rates page read 2026-11-30. The same Ontario thresholds are on that page."
       }
     },
     {
-      "id": "28d49592d9fa",
+      "id": "4025387ca437",
       "value": "46.16%",
-      "context": "Together that is 46.16% of each extra dollar in this example, still before credits and surtax.",
+      "context": "Together that is 46.16% of each extra dollar before the surtax.",
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "33% plus 13.16% on the slice above $258,482, before the Ontario surtax. recheck.py."
       }
     },
     {
-      "id": "b16a1fc0d979",
+      "id": "22392eaf3632",
+      "value": "$7,446,",
+      "context": "Once basic Ontario tax is over $7,446, the surtax is 20% of the tax over $5,818 plus 36% of the tax over $7,446, so more Ontario bracket tax also means more surtax.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4032-payroll-deductions-tables/t4032on-jan/t4032on-january-general-information.html",
+      "sourceName": "CRA: T4032-ON payroll tables, effective January 1, 2026",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "T4032-ON 2026 surtax thresholds: 20% of basic provincial tax over $5,818, plus 36% over $7,446."
+      }
+    },
+    {
+      "id": "1dd9176e78d9",
+      "value": "20%",
+      "context": "Once basic Ontario tax is over $7,446, the surtax is 20% of the tax over $5,818 plus 36% of the tax over $7,446, so more Ontario bracket tax also means more surtax.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4032-payroll-deductions-tables/t4032on-jan/t4032on-january-general-information.html",
+      "sourceName": "CRA: T4032-ON payroll tables, effective January 1, 2026",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "T4032-ON 2026 Ontario surtax rates, applied because basic provincial tax in the example is over $7,446."
+      }
+    },
+    {
+      "id": "76f425b886cf",
+      "value": "$5,818",
+      "context": "Once basic Ontario tax is over $7,446, the surtax is 20% of the tax over $5,818 plus 36% of the tax over $7,446, so more Ontario bracket tax also means more surtax.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4032-payroll-deductions-tables/t4032on-jan/t4032on-january-general-information.html",
+      "sourceName": "CRA: T4032-ON payroll tables, effective January 1, 2026",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "T4032-ON 2026 surtax thresholds: 20% of basic provincial tax over $5,818, plus 36% over $7,446."
+      }
+    },
+    {
+      "id": "57882cd12b39",
+      "value": "36%",
+      "context": "Once basic Ontario tax is over $7,446, the surtax is 20% of the tax over $5,818 plus 36% of the tax over $7,446, so more Ontario bracket tax also means more surtax.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4032-payroll-deductions-tables/t4032on-jan/t4032on-january-general-information.html",
+      "sourceName": "CRA: T4032-ON payroll tables, effective January 1, 2026",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "T4032-ON 2026 Ontario surtax rates, applied because basic provincial tax in the example is over $7,446."
+      }
+    },
+    {
+      "id": "90f07ed29df7",
+      "value": "$900",
+      "context": "The health premium does not rise again once the T4032 formula has reached $900.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4032-payroll-deductions-tables/t4032on-jan/t4032on-january-general-information.html",
+      "sourceName": "CRA: T4032-ON payroll tables, effective January 1, 2026",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "T4032-ON 2026: above $200,000 of taxable income the health premium is the lesser of $900 and $750 plus 25% of the excess. At $300,000 the lesser amount is $900."
+      }
+    },
+    {
+      "id": "c551d6f79797",
       "value": "$300,000",
-      "context": "What this page adds: the same example $300,000 RRIF, taxed only with the CRA's 2026 federal brackets and the Ontario brackets, is $104,380.04 of bracket tax on the final return if the estate or a non-dependent adult child is the recipient, and it is not included at all if a spouse is the successor annuitant.",
+      "context": "What this page adds: the same example $300,000 RRIF, using the CRA's 2026 federal brackets, Ontario brackets, Ontario surtax and Ontario health premium, and leaving out non-refundable credits, is $119,022.12 on the final return if the estate or a non-dependent adult child is the recipient, and it is not included at all if a spouse is the successor annuitant.",
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled example RRIF fair market value, not a published statistic."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "The post labels the $300,000 RRIF as an example, not a filed return."
       }
     },
     {
-      "id": "19b357400a1a",
-      "value": "$104,380.04",
-      "context": "What this page adds: the same example $300,000 RRIF, taxed only with the CRA's 2026 federal brackets and the Ontario brackets, is $104,380.04 of bracket tax on the final return if the estate or a non-dependent adult child is the recipient, and it is not included at all if a spouse is the successor annuitant.",
+      "id": "e32f8187b8a7",
+      "value": "$119,022.12",
+      "context": "What this page adds: the same example $300,000 RRIF, using the CRA's 2026 federal brackets, Ontario brackets, Ontario surtax and Ontario health premium, and leaving out non-refundable credits, is $119,022.12 on the final return if the estate or a non-dependent adult child is the recipient, and it is not included at all if a spouse is the successor annuitant.",
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bracket arithmetic in qa/figs/2026-11-30/draft-d/model.py rrsp_example(): published 2026 federal and Ontario brackets applied to the example $300,000. Slice products are rounded half up to the cent and summed. 46.16% is 33% + 13.16%."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "72,976.05 + 31,403.99 + 13,742.08 + 900. recheck.py."
       }
     },
     {
@@ -1480,14 +1960,14 @@
       "context": "A child who is not infirm is pointed at an annuity with an 18-year cap, and only if they are financially dependent.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4177/death-rrsp-annuitant-a-prpp-member.html",
-      "sourceName": "CRA: RC4177",
+      "sourceName": "CRA: RC4177, Death of an RRSP Annuitant",
       "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Annuity period of not more than 18 years minus the child's age. RC4178 states the same limit."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "RC4177 limits the annuity for a financially dependent child who is not infirm to 18 years minus the child's age. RC4178 states the same limit."
       }
     },
     {
@@ -1496,14 +1976,14 @@
       "context": "The slip boxes differ too: box 34 on a T4RSP, box 18 on a T4RIF, for the amount treated as received at death.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4177/death-rrsp-annuitant-a-prpp-member.html",
-      "sourceName": "CRA: RC4177 and T4RSP instructions",
+      "sourceName": "CRA: RC4177, Death of an RRSP Annuitant",
       "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Box 34 of the T4RSP reports the fair market value at death."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "RC4177 says the fair market value of an unmatured RRSP at death is reported in box 34 of a T4RSP."
       }
     },
     {
@@ -1512,14 +1992,14 @@
       "context": "The slip boxes differ too: box 34 on a T4RSP, box 18 on a T4RIF, for the amount treated as received at death.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4178/death-a-rrif-annuitant.html",
-      "sourceName": "CRA: RC4178",
+      "sourceName": "CRA: RC4178, Death of a RRIF Annuitant",
       "asOf": "2026-11-30",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Box 18 of the T4RIF is the fair market value treated as received at death."
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "RC4178 says the RRIF fair market value at death is reported in box 18 of a T4RIF. The FAQ sentence that names box 18 on a T4RIF uses this page, not the T4RSP box 18."
       }
     }
   ]

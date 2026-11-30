@@ -17,8 +17,8 @@
   "ebook": "retirement-guide",
   "publishDate": "2026-11-30",
   "agentChecks": {
-    "2a": { "pass": null, "by": "", "on": "", "note": "answers read as answers under the title and each question heading" },
-    "4a": { "pass": null, "by": "", "on": "", "note": "no invented quotes, experience, tests or review claims" },
-    "6a": { "pass": null, "by": "", "on": "", "note": "money pages only: picks by buyer type, one CTA per pick, non-affiliate option shown" }
+    "2a": { "pass": true, "by": "cloud checker 2026-11-30 d (fresh)", "on": "2026-11-30", "note": "The opening paragraph and every question H2, including the FAQ, start with the direct answer. The $40,000 section answers with the contribution before the table." },
+    "4a": { "pass": true, "by": "cloud checker 2026-11-30 d (fresh)", "on": "2026-11-30", "note": "No first-person experience, no invented quotes, tests, or review claims. Ages 62, 63, 64 and 69 are labelled as examples or illustrations, and the $40,000 earnings are labelled as an example. The post does not estimate an unpublished post-retirement benefit." },
+    "6a": { "pass": true, "by": "cloud checker 2026-11-30 d (fresh)", "on": "2026-11-30", "note": "Not a money page. No offer markers, no product picks, and no affiliate links. The ebook CTA points at the live Retirement Guide." }
   }
 }
