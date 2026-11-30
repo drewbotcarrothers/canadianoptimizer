@@ -17009,7 +17009,7 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
 <a class="cta-button" href="https://canadianoptimizer.com/ebooks/">Get the Free Ebook →</a>
 </div>
 
-<p><strong>Related:</strong> <a href="/blog/cpp-survivor-benefit-canada/">CPP survivor's pension and death benefit: who gets what</a></p>
+<p><strong>Related:</strong> <a href="/blog/cpp-survivor-benefit-canada/">CPP survivor's pension and death benefit: who gets what</a> &middot; <a href="/blog/working-while-collecting-cpp/">Working while collecting CPP: the post-retirement benefit</a></p>
 
 <div class="article-footer">
 <p><strong>Disclaimer:</strong> This guide is for informational purposes only and does not constitute financial, legal, or tax advice. Canadian retirement rules are complex and subject to change. Always consult with a qualified financial planner or tax professional before making major retirement decisions.</p>
@@ -17236,6 +17236,8 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
 <p>The filing side is <a href="/ebooks/tax-guide/">How to Reduce Your Taxes &amp; Maximize Your Tax Refund</a>, the 2026 tax year edition, $49 CAD.</p>
 <a class="cta-button" href="/ebooks/retirement-guide/">See the Retirement Guide</a>
 </div>
+
+    <p><strong>Related:</strong> <a href="/blog/working-while-collecting-cpp/">Working while collecting CPP: the post-retirement benefit</a></p>
 
 <div class="article-footer">
 <p><strong>Disclaimer:</strong> This guide is for informational purposes only and does not constitute financial, legal, or tax advice. Canadian retirement rules are complex and subject to change. Always consult with a qualified financial planner or tax professional before making major retirement decisions.</p>
@@ -20007,6 +20009,8 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
 <a class="cta-button" href="https://canadianoptimizer.com/ebooks/">Get the Free Ebook →</a>
 </div>
 
+    <p><strong>Related:</strong> <a href="/blog/rrsp-at-death-canada/">What happens to your RRSP or RRIF when you die</a></p>
+
 <div class="article-footer">
 <p><strong>Disclaimer:</strong> This guide is for informational purposes only and does not constitute financial, legal, or tax advice. Canadian retirement rules are complex and subject to change. Always consult with a qualified financial planner or tax professional before making major retirement decisions.</p>
 <p><em>Last updated: March 2026. Based on 2026 CRA and Service Canada thresholds.</em></p>
@@ -20230,6 +20234,8 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
 <p>Download <em>The Canadian Retirement Guide</em> — our free 71-page ebook covering everything from CPP optimization to estate planning.</p>
 <a class="cta-button" href="https://canadianoptimizer.com/ebooks/">Get the Free Ebook →</a>
 </div>
+
+    <p><strong>Related:</strong> <a href="/blog/rrsp-at-death-canada/">What happens to your RRSP or RRIF when you die</a></p>
 
 <div class="article-footer">
 <p><strong>Disclaimer:</strong> This guide is for informational purposes only and does not constitute financial, legal, or tax advice. Canadian retirement rules are complex and subject to change. Always consult with a qualified financial planner or tax professional before making major retirement decisions.</p>
@@ -23912,7 +23918,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/cpp-survivor-benefit-canada/">CPP survivor's pension and death benefit: who gets what</a></p>
+    <p><strong>Related:</strong> <a href="/blog/cpp-survivor-benefit-canada/">CPP survivor's pension and death benefit: who gets what</a> &middot; <a href="/blog/working-while-collecting-cpp/">Working while collecting CPP: the post-retirement benefit</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about how a CPP or QPP start date interacts with other Canadian benefits. It is not tax, legal, or financial advice, and it is not a recommendation to start or delay a pension. Adjustment rates, GIS tables, survivor formulas, and administrative windows change. Dollar figures are deliberately absent. Use My Service Canada Account or Retraite Québec for your estimate, and the current GIS and OAS pages for income tests. Have a planner run the household, not a single breakeven.</p>

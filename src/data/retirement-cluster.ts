@@ -510,7 +510,7 @@ export const retirementClusterPosts: RetirementPost[] = [
         <li><a href="https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html">CRA: MP, RRSP, ALDA, TFSA limits and the YMPE</a></li>
     </ul>
 
-        <p><strong>Related:</strong> <a href="/blog/rrif-minimum-only-mistake/">Should you only take the RRIF minimum? The tax and OAS math</a> &middot; <a href="/blog/seniors-tax-credits-canada/">Tax credits for seniors: age amount, pension amount and more</a></p>
+        <p><strong>Related:</strong> <a href="/blog/rrif-minimum-only-mistake/">Should you only take the RRIF minimum? The tax and OAS math</a> &middot; <a href="/blog/seniors-tax-credits-canada/">Tax credits for seniors: age amount, pension amount and more</a> &middot; <a href="/blog/rrsp-at-death-canada/">What happens to your RRSP or RRIF when you die</a></p>
 
     <div class="cta-section">
         <p><strong>The deadline is a date. The tax is the door you pick.</strong></p>
@@ -1239,6 +1239,8 @@ export const retirementClusterPosts: RetirementPost[] = [
         <p>A beneficiary designation can do both jobs, or only one. The 2026 tax guide is the income-tax half of an estate.</p>
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
+
+    <p><strong>Related:</strong> <a href="/blog/rrsp-at-death-canada/">What happens to your RRSP or RRIF when you die</a></p>
 
     ${footer}
 

@@ -799,8 +799,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the CPP timing guide, then the OAS clawback and GIS guide. The guides show how timing interacts with your RRSP and RRIF withdrawals and with income-tested benefits, using the adjustment rules and thresholds published on Canada.ca for the year named.",
       "Applying for CPP, OAS and GIS step by step is covered in the Government Benefits hub for seniors.",
     ],
-    decisions: ["When should I start CPP?", "Should I defer OAS?", "Will the OAS clawback affect me?", "How does timing change my withdrawals?"],
-    startHere: ["cpp-when-to-take-canada", "oas-gis-clawback-canada"],
+    decisions: ["When should I start CPP?", "Should I defer OAS?", "Will the OAS clawback affect me?", "What if I work while collecting CPP?"],
+    startHere: ["cpp-when-to-take-canada", "oas-gis-clawback-canada", "working-while-collecting-cpp"],
   },
   "retirement/estate-legacy": {
     intro: [
@@ -808,8 +808,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with wills and powers of attorney, then probate fees by province and tax-efficient wealth transfer. The guides explain beneficiary and successor designations, what happens to registered accounts at death, and the digital assets people forget. Probate rules link to each province's own page.",
       "Estate law is provincial and personal, so each guide says when to see a lawyer or notary for your own will.",
     ],
-    decisions: ["Do I have the right will and powers of attorney?", "How much probate will my estate pay?", "Who should I name as beneficiary or successor?", "How do I pass on wealth tax-efficiently?"],
-    startHere: ["estate-planning-wills-poa", "probate-fees-by-province-canada", "tax-efficient-wealth-transfer", "retirement-legacy-digital-assets"],
+    decisions: ["Do I have the right will and powers of attorney?", "How much probate will my estate pay?", "What happens to my RRSP or RRIF when I die?", "How do I pass on wealth tax-efficiently?"],
+    startHere: ["estate-planning-wills-poa", "rrsp-at-death-canada", "probate-fees-by-province-canada", "tax-efficient-wealth-transfer", "retirement-legacy-digital-assets"],
   },
   "retirement/early-retirement": {
     intro: [
