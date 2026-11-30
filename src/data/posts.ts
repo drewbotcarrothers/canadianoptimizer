@@ -17009,6 +17009,8 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
 <a class="cta-button" href="https://canadianoptimizer.com/ebooks/">Get the Free Ebook →</a>
 </div>
 
+<p><strong>Related:</strong> <a href="/blog/cpp-survivor-benefit-canada/">CPP survivor's pension and death benefit: who gets what</a></p>
+
 <div class="article-footer">
 <p><strong>Disclaimer:</strong> This guide is for informational purposes only and does not constitute financial, legal, or tax advice. Canadian retirement rules are complex and subject to change. Always consult with a qualified financial planner or tax professional before making major retirement decisions.</p>
 <p><em>Last updated: March 2026. Based on 2026 CRA and Service Canada thresholds.</em></p>
@@ -23910,6 +23912,8 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/cpp-survivor-benefit-canada/">CPP survivor's pension and death benefit: who gets what</a></p>
+
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about how a CPP or QPP start date interacts with other Canadian benefits. It is not tax, legal, or financial advice, and it is not a recommendation to start or delay a pension. Adjustment rates, GIS tables, survivor formulas, and administrative windows change. Dollar figures are deliberately absent. Use My Service Canada Account or Retraite Québec for your estimate, and the current GIS and OAS pages for income tests. Have a planner run the household, not a single breakeven.</p>
         <div class="footer-note">Published: September 16, 2026 | Category: Government Benefits | Author: Andrew</div>
@@ -24237,7 +24241,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/why-did-my-ccb-change/">Why did my CCB change? The July reset and other causes</a> &middot; <a href="/blog/maternity-parental-benefits-standard-vs-extended/">EI maternity and parental benefits: standard vs extended</a></p>
+    <p><strong>Related:</strong> <a href="/blog/why-did-my-ccb-change/">Why did my CCB change? The July reset and other causes</a> &middot; <a href="/blog/maternity-parental-benefits-standard-vs-extended/">EI maternity and parental benefits: standard vs extended</a> &middot; <a href="/blog/resp-grants-cesg-clb-canada/">RESP grants explained: CESG, the Canada Learning Bond and provincial grants</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about the Canada Child Benefit and the income it reads. It is not tax, family-law, or financial advice. Benefit maximums, thresholds, reduction rates, and provincial top-ups change and are not stated as current figures here. Shared-custody outcomes depend on facts. Confirm amounts in CRA My Account and on the official CCB page, and get advice before you structure custody or support around a payment.</p>

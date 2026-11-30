@@ -191,6 +191,8 @@ export const respInvestingAgeGlidePathCanada = invPost(
     </div>
 
 
+    <p><strong>Related:</strong> <a href="/blog/resp-grants-cesg-clb-canada/">RESP grants explained: CESG, the Canada Learning Bond and provincial grants</a></p>
+
     ${invFooter("General education about RESP investing and CESG as of October 24, 2026. Glide path figures are examples, not advice.", "October 24, 2026")}
 
 </div>`,
