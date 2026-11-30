@@ -25,6 +25,7 @@ import { batch20261122Posts } from './nov2026/batch-2026-11-22';
 import { batch20261123Posts } from './nov2026/batch-2026-11-23';
 import { batch20261126Posts } from './nov2026/batch-2026-11-26';
 import { batch20261129Posts } from './nov2026/batch-2026-11-29';
+import { batch20261130Posts } from './nov2026/batch-2026-11-30';
 
 const allPosts: BlogPostRecord[] = [
   {
@@ -27103,6 +27104,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
   ...batch20261123Posts,
   ...batch20261126Posts,
   ...batch20261129Posts,
+  ...batch20261130Posts,
 
 ];
 
