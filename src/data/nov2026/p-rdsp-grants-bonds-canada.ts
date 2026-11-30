@@ -12,6 +12,7 @@ const WD = 'https://www.canada.ca/en/employment-social-development/programs/disa
 const DTCLOSS = 'https://www.canada.ca/en/employment-social-development/programs/disability/savings/dtc-approval.html';
 const APPLY = 'https://www.canada.ca/en/employment-social-development/programs/disability/savings/apply.html';
 const ACT = 'https://laws-lois.justice.gc.ca/eng/acts/C-3.5/FullText.html';
+const INDEX = 'https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html';
 
 const disclaimer = `General education, not tax, benefits or legal advice. Grant rates, bond rules, age limits and repayment rules come from Employment and Social Development Canada, the Canada Revenue Agency and the Canada Disability Savings Act, read on November 30, 2026. The worked table uses labelled example family incomes and contribution amounts. It is our arithmetic from the published 2026 tiers and from the bond formula in the Act, using ESDC's published 2026 cutoffs as the formula's two endpoints. Your issuer's statement, and the Statement of Entitlement ESDC mails, are the authority for a real plan. Talk to the issuer before you contribute or withdraw, and to a tax professional about your own return.`;
 
@@ -97,7 +98,7 @@ const content = `<div class="container">
             </tbody>
         </table>
     </div>
-    <p>ESDC does not print the dollar amount of that middle portion. The <a href="${ACT}">Canada Disability Savings Act</a> does print the formula. Where family income is above the phase-out income and below the first threshold, the bond is $1,000 minus $1,000 times (income minus the phase-out income) divided by (the first threshold minus the phase-out income). A fraction of a cent rounds to the nearest cent, and a tie rounds up. The Act defines those two cutoffs by reference to the Income Tax Act, and it does not print this year's dollar amounts. ESDC's page is the one that prints $38,237 and $58,523 for 2026, in the same three-band shape: full bond at or below the lower figure, a declining portion between them, and no bond at or above the higher figure. The worked row below treats those two published figures as the formula's endpoints.</p>
+    <p>ESDC does not print the dollar amount of that middle portion. The <a href="${ACT}">Canada Disability Savings Act</a> does print the formula. Where family income is above the phase-out income and below the first threshold, the bond is $1,000 minus $1,000 times (income minus the phase-out income) divided by (the first threshold minus the phase-out income). A fraction of a cent rounds to the nearest cent, and a tie rounds up. The Act defines the phase-out income by pointing at the child-benefit phase-out amount in the Income Tax Act, and the first threshold by pointing at the first federal tax-bracket amount, each as adjusted for the year. It does not print this year's dollars. The <a href="${INDEX}">CRA indexation table</a> prints the 2026 child-benefit phase-out start as $38,237 and the 2026 amount above which the next federal bracket begins as $58,523. ESDC prints the same two dollars as the 2026 bond cutoffs: full bond at or below the lower figure, a declining portion between them, and no bond at or above the higher figure. The worked row uses those published figures as the formula's endpoints.</p>
     <p>The CRA's 2025 bond bands, labelled as 2025 on the page read today, are $37,487 or less for the full $1,000, a partial bond between $37,487 and $57,375, and no bond above $57,375. They are last year's lines. A 2026 payment uses the ESDC lines.</p>
     <p>Twenty years of the $1,000 maximum is the $20,000 lifetime bond, which is our division of the two limits ESDC publishes. Like the grant, a bond can be paid until the end of the year the beneficiary turns 49. If the family qualifies, ESDC says the bond is deposited automatically each year once the plan is open and the application is in. There is still a form. "Automatic" means you do not have to contribute, not that a closed plan receives a cheque.</p>
 
@@ -180,6 +181,7 @@ const content = `<div class="container">
         <li><a href="${DTCLOSS}">Employment and Social Development Canada: if you lose disability tax credit approval</a>, reviewed November 30, 2026</li>
         <li><a href="${APPLY}">Employment and Social Development Canada: who can open a plan and apply for grants and bonds</a>, reviewed November 30, 2026</li>
         <li><a href="${ACT}">Justice Laws: Canada Disability Savings Act, bond amount and formula</a>, reviewed November 30, 2026</li>
+        <li><a href="${INDEX}">Canada Revenue Agency: indexation adjustment for personal income tax and benefit amounts, 2026 child-benefit phase-out and federal bracket thresholds</a>, reviewed November 30, 2026</li>
     </ul>
 
     <h2>Related reading</h2>
