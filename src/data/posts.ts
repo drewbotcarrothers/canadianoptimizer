@@ -21597,169 +21597,414 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
     categorySlug: "real-estate",
     author: "Andrew",
     date: "2026-09-17",
-    updated: "2026-09-17",
-    excerpt: "A province-by-province map of land transfer tax, the municipal add-ons, and the other cheques due on closing day that are not the down payment.",
+    updated: "2026-11-29",
+    excerpt: "The same $700,000 home costs $750 to transfer in Alberta and $20,950 in Toronto. 2026 land transfer tax by province, first-time refunds and closing costs.",
     image: "/images/blog/land-transfer-tax-closing-costs-canada.png",
     content: `<div class="container">
 
     <div class="hook">
-        The down payment is the number everyone repeats. The number that surprises people is the <span class="highlight">transfer tax plus the rest of the closing statement</span>, due in the lawyer's trust account whether or not the mortgage is insured.
+        In Canada, the same $700,000 home costs <span class="highlight">$750 to transfer in Alberta and $20,950 in Toronto</span>. Toronto's bill is about 28 times Alberta's on that price. The sections below are the 2026 rates, the first-time refunds, and the other cheques on the closing statement.
     </div>
 
-    <p>Land transfer tax is provincial, and in a few places municipal on top. It is not interest, it is not deductible against your salary, and on a principal residence it is simply a cost of buying. On a rental it becomes part of the cost of the property. This article is the map of what to budget, not a calculator you should waive conditions on. Brackets, rebates, and foreign-buyer rules change. Recompute on the province's own tool, or have the lawyer do it, before you sign a firm offer. How you stack an FHSA, a TFSA, and the Home Buyers' Plan against that total is the <a href="/blog/fhsa-home-purchase-sequencing-canada/">purchase sequencing guide</a>.</p>
+    <div class="direct-answer">
+        <strong>Direct answer</strong>
+        <p>In Canada there is no single land transfer tax. On the same $700,000 resale, price equal to value, Alberta's land titles fee is $750 and Toronto's combined bill is $20,950: Ontario $10,475 plus the city's $10,475. First-time refunds lower some of those bills. They do not create one national rate. These figures were checked on November 29, 2026.</p>
+    </div>
 
     <div class="callout">
-        <strong>Resale residential is not the same tax event as a new build:</strong>
-        <p>Ordinary resales of used residential housing are generally exempt from GST/HST. New construction, many assignments, and some substantial renovations are not. A new-build budget that copies a resale friend's closing costs is missing a tax. Rebates exist and phase out as the price rises. Confirm the federal new housing rebate and any provincial rebate against the purchase price you actually have, not against a threshold you remember.</p>
+        <strong>Key takeaways:</strong>
+        <ul>
+            <li>On a $700,000 resale in 2026, the transfer tax or title fee is $20,950 in Toronto and $750 in Alberta. Toronto is about 28 times Alberta.</li>
+            <li>Ontario outside Toronto is $10,475 on that price ($275 + $1,950 + $2,250 + $6,000). A qualifying first-time buyer gets at most $4,000 back, so the net is $6,475.</li>
+            <li>Toronto matches the province up to $2 million. The city's first-time rebate is up to $4,475 if you occupy within 9 months. Both refunds leave $12,475 on a $700,000 Toronto home.</li>
+            <li>New Brunswick charges a 1% Real Property Transfer Tax. It is not a province that charges only a title fee.</li>
+            <li>British Columbia exempts a qualifying first-time buyer on the first $500,000 when the home is $835,000 or less. On $700,000 that buyer pays $4,000, not zero.</li>
+            <li>Quebec's new credit repays up to $5,875 of transfer duties through the tax return. Montreal still collects the duty up front.</li>
+        </ul>
     </div>
 
-    <h2>Transfer tax is not one Canadian number</h2>
+    <p>This page sits with the other <a href="/category/real-estate/">real estate</a> guides. How an FHSA, a TFSA, and the Home Buyers' Plan become cash in the lawyer's trust account is the <a href="/blog/fhsa-home-purchase-sequencing-canada/">purchase sequencing guide</a>. The wider first-purchase order is the <a href="/blog/first-time-home-buyer-guide-canada/">first-time home buyer guide</a>.</p>
 
-    <table>
-        <thead>
-            <tr>
-                <th>Place</th>
-                <th>What you are paying</th>
-                <th>Do not assume</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td>Ontario</td>
-                <td>A graduated provincial land transfer tax. The long-standing bands are 0.5 percent up to $55,000, 1 percent on the next slice to $250,000, 1.5 percent to $400,000, 2 percent to $2,000,000, and 2.5 percent above that. Toronto charges its own municipal land transfer tax as well.</td>
-                <td>That Toronto matches the province once the price is high. The city has added higher municipal rates on the most expensive homes. Pull the current schedule. A first-time buyer refund exists and has been capped (the provincial maximum has been $4,000). It does not wipe the tax on a typical Toronto price.</td>
-            </tr>
-            <tr>
-                <td>British Columbia</td>
-                <td>Graduated property transfer tax: 1 percent on the first $200,000, 2 percent up to $2,000,000, 3 percent above that, plus a further 2 percent on the residential portion above $3,000,000.</td>
-                <td>That a first-time or newly built exemption is automatic. Both have price caps, occupancy rules, and buyer conditions that have been revised. An additional tax has applied to certain foreign buyers in specified regional districts, not the whole province. Confirm the rate, the map, and whether a federal purchase restriction also applies.</td>
-            </tr>
-            <tr>
-                <td>Quebec</td>
-                <td>Mutation duties, the welcome tax, collected by the municipality. The general scale steps through 0.5 percent, 1 percent, and 1.5 percent on brackets that are indexed. Montreal and some other cities add higher rates on expensive properties.</td>
-                <td>A dollar threshold from an old blog. Use the current year's indexed bands for that municipality.</td>
-            </tr>
-            <tr>
-                <td>Manitoba</td>
-                <td>A graduated land transfer tax. The top rate has long been 2 percent on the portion of value above $200,000, with lower bands below that, including no tax on the first $30,000.</td>
-                <td>That any first-time program zeroes the bill. Confirm rebates separately from the brackets.</td>
-            </tr>
-            <tr>
-                <td>Alberta, Saskatchewan, Newfoundland and Labrador, New Brunswick</td>
-                <td>No Ontario-style land transfer tax. You pay land titles registration fees, which are real and much smaller than a transfer tax on a large price. Saskatchewan's transfer fee is scaled to value.</td>
-                <td>That "no land transfer tax" means a cheap closing. Legal fees, adjustments, and mortgage insurance are still on the statement.</td>
-            </tr>
-            <tr>
-                <td>Nova Scotia</td>
-                <td>A deed transfer tax set by the municipality, often in the neighbourhood of 1 to 1.5 percent. Halifax is not a rural rate.</td>
-                <td>One provincial percentage. Ask the lawyer which municipality's bylaw applies.</td>
-            </tr>
-            <tr>
-                <td>Prince Edward Island</td>
-                <td>A real property transfer tax, long set at 1 percent of the greater of the price or the assessed value, with exemptions that have included qualifying first-time buyers.</td>
-                <td>That every buyer, or every price, qualifies for the exemption.</td>
-            </tr>
-            <tr>
-                <td>Yukon, Northwest Territories, Nunavut</td>
-                <td>Land titles fees rather than a graduated provincial transfer tax of the Ontario type.</td>
-                <td>That a territorial purchase has no professional fees or adjustments.</td>
-            </tr>
-        </tbody>
-    </table>
+    <nav aria-label="On this page">
+        <strong>On this page</strong>
+        <ul>
+            <li><a href="#comparison">$700,000 in each province</a></li>
+            <li><a href="#ontario">Ontario land transfer tax</a></li>
+            <li><a href="#toronto">Toronto's municipal tax</a></li>
+            <li><a href="#first-time-ontario">Ontario and Toronto first-time refunds</a></li>
+            <li><a href="#bc">British Columbia</a></li>
+            <li><a href="#quebec">Quebec and Montreal</a></li>
+            <li><a href="#manitoba">Manitoba</a></li>
+            <li><a href="#new-brunswick">New Brunswick</a></li>
+            <li><a href="#ns-pei">Nova Scotia and Prince Edward Island</a></li>
+            <li><a href="#no-tax">Provinces with a title fee only</a></li>
+            <li><a href="#foreign">Foreign buyers</a></li>
+            <li><a href="#example-800">An $800,000 example</a></li>
+            <li><a href="#closing">The rest of the closing statement</a></li>
+            <li><a href="#before-waive">Before you waive conditions</a></li>
+            <li><a href="#faq">FAQ</a></li>
+        </ul>
+    </nav>
 
-    <p>Two overlays sit on top of that table for some buyers. Ontario has imposed a non-resident speculation tax in addition to ordinary land transfer tax. The rate has been as high as 25 percent and the map has widened. Rebates exist for some people who later become resident or who qualify under a specific exception. British Columbia's additional property transfer tax for foreign nationals and other taxable trustees is a separate overlay in specified areas. Federally, a prohibition on many purchases by non-Canadians has been in force and has been extended. If the buyer is not a citizen or permanent resident, stop and confirm the federal rule, the provincial surtax, and the exemptions before anyone drafts an offer. This is not a corner of the budget to estimate.</p>
+    <h2 id="comparison">How much is land transfer tax on a $700,000 home in each province?</h2>
+    <p>In Canada, land transfer tax on the same $700,000 resale runs from a $750 land titles fee in Alberta to $20,950 in Toronto. Toronto's bill is about 28 times Alberta's on the same price. The table is the transfer tax or the title fee only, with price equal to value, checked November 29, 2026.</p>
+    <p>Outside Toronto, Ontario's tax on that price is $10,475. The arithmetic is $275 + $1,950 + $2,250 + $6,000 = $10,475. Toronto charges the same $10,475 again. Nothing else in the country doubles the provincial bill that way.</p>
 
-    <h2>A worked transfer-tax illustration</h2>
+    <div class="table-wrapper">
+        <table>
+            <caption>Example: same $700,000 resale home, transfer tax or title fee only, price = value, checked November 29, 2026. Canadian dollars.</caption>
+            <thead>
+                <tr>
+                    <th>Place</th>
+                    <th>Tax or fee</th>
+                    <th>First-time buyer (where a program applies)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr class="highlight-row">
+                    <td>Toronto, ON</td>
+                    <td>$20,950 (Ontario $10,475 + Toronto $10,475)</td>
+                    <td>$12,475 after both refunds</td>
+                </tr>
+                <tr>
+                    <td>British Columbia</td>
+                    <td>$12,000</td>
+                    <td>$4,000 (first $500,000 exempt)</td>
+                </tr>
+                <tr>
+                    <td>Manitoba</td>
+                    <td>$11,650</td>
+                    <td>none modelled</td>
+                </tr>
+                <tr>
+                    <td>Halifax, NS</td>
+                    <td>$10,500</td>
+                    <td>none modelled</td>
+                </tr>
+                <tr>
+                    <td>Rest of Ontario</td>
+                    <td>$10,475</td>
+                    <td>$6,475 after the $4,000 refund</td>
+                </tr>
+                <tr>
+                    <td>Montreal, QC</td>
+                    <td>$9,349 (matches Montreal's own $700,000 example)</td>
+                    <td>about $3,474 after the new Quebec credit (paid through the tax return)</td>
+                </tr>
+                <tr>
+                    <td>New Brunswick</td>
+                    <td>$7,000</td>
+                    <td>no first-time exemption</td>
+                </tr>
+                <tr>
+                    <td>Prince Edward Island</td>
+                    <td>$7,000</td>
+                    <td>$0 (exempt)</td>
+                </tr>
+                <tr>
+                    <td>Saskatchewan</td>
+                    <td>$2,800 (title fee)</td>
+                    <td>n/a</td>
+                </tr>
+                <tr class="highlight-row">
+                    <td>Alberta</td>
+                    <td>$750 (title fee)</td>
+                    <td>n/a</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="did-you-know">
+        <strong>Did you know:</strong>
+        <p>Toronto's $20,950 bill on this $700,000 home is about 28 times Alberta's $750 land titles fee. The gap is the tax. It is not a difference in the house.</p>
+    </div>
+
+    <p>First-time figures assume the buyer qualifies for that place's program. Manitoba's $11,650 is the land transfer tax only. Manitoba also charges a registration fee, and this table does not price it. Saskatchewan's fee formula, 0.4% of the value above $6,300, produces $2,774.80 on $700,000. The table rounds that fee to $2,800. Legal fees, adjustments, and mortgage default insurance are extra everywhere. The next sections are the brackets behind each row.</p>
+
+    <h2 id="ontario">How does Ontario calculate land transfer tax?</h2>
+    <p>Ontario land transfer tax on a $700,000 home is $10,475. <a href="https://www.ontario.ca/document/land-transfer-tax/calculating-land-transfer-tax">Ontario's calculating page</a> sets the bands at 0.5% up to $55,000, 1% from $55,000 to $250,000, 1.5% from $250,000 to $400,000, and 2% above $400,000. A further 2.5% applies above $2,000,000 where the land has one or two single-family residences.</p>
+    <p>On $700,000, none of the price reaches the $2,000,000 band. The 2% slice is the $300,000 between $400,000 and $700,000.</p>
 
     <div class="example-box">
-        <strong>Illustration using the long-standing Ontario and BC brackets, not a live assessment</strong>
-        <p>On an $800,000 resale in Ontario, outside Toronto, the provincial bands produce: 0.5 percent of $55,000 ($275), 1 percent of the next $195,000 ($1,950), 1.5 percent of the next $150,000 ($2,250), and 2 percent of the remaining $400,000 ($8,000). Total: $12,475. A qualifying first-time buyer can claim the provincial refund, up to the statutory maximum. If that maximum is the $4,000 figure that has been in place, the net provincial tax in this picture is $8,475, not zero. The same $800,000 price inside Toronto generally adds a municipal bill. Through the ordinary bands that municipal bill has mirrored the province, which would double this illustration. If the price enters Toronto's higher luxury bands, the mirror breaks and you must use the city's current schedule. Recompute. Do not wire $12,475 because a blog did the arithmetic once.</p>
-        <p>The same $800,000 price in British Columbia, with no exemption, is 1 percent of the first $200,000 ($2,000) plus 2 percent of the remaining $600,000 ($12,000), or $14,000. The further residential rate above $3,000,000 does not apply at this price. A first-time or new-build exemption either applies in full or it does not. There is no point guessing at the margin of the price cap.</p>
+        <strong>Example:</strong>
+        <p>Ontario land transfer tax on a $700,000 purchase, outside Toronto. Price is the value the tax uses.</p>
+        <div class="example-calculation">
+            <div class="line"><span>0.5% of $55,000</span><span>$275</span></div>
+            <div class="line"><span>1% of the next $195,000</span><span>$1,950</span></div>
+            <div class="line"><span>1.5% of the next $150,000</span><span>$2,250</span></div>
+            <div class="line"><span>2% of the remaining $300,000</span><span>$6,000</span></div>
+            <div class="line total"><span>Ontario land transfer tax</span><span>$10,475</span></div>
+        </div>
+        <p>$275 + $1,950 + $2,250 + $6,000 = $10,475. Toronto, in the next section, charges this amount again.</p>
     </div>
 
-    <h2>The rest of the closing statement</h2>
+    <p>The tax is not interest, and it is not deductible against employment income. On a principal residence it is a cost of buying. On a rental it becomes part of the cost of the property. Who holds title is the <a href="/blog/primary-residence-vs-rental-property-canada/">principal residence guide</a>. Foreign buyers pay a separate 25% tax on top of these bands. That surtax is in the foreign-buyer section below.</p>
 
-    <table>
-        <thead>
-            <tr>
-                <th>Line</th>
-                <th>What it is</th>
-                <th>How to budget it</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td>Legal fees and disbursements</td>
-                <td>The lawyer or notary, title search, registration, copies, couriers</td>
-                <td>Get a quote for the purchase and, if there is a mortgage, say so. Disbursements are not the professional fee.</td>
-            </tr>
-            <tr>
-                <td>Title insurance</td>
-                <td>A policy the lender will often require, and an owner's policy you should understand separately</td>
-                <td>Ask for both premiums. A lender policy protects the lender.</td>
-            </tr>
-            <tr>
-                <td>Mortgage default insurance</td>
-                <td>If the down payment is under 20 percent and the loan is insured, a premium calculated by the insurer. Some provinces charge sales tax on that premium.</td>
-                <td>Use the insurer's current table. The premium is often added to the mortgage, which means you pay interest on it for the amortization. It is still a cost. The sequencing guide covers when it is cheaper to find the last dollars than to pay the premium.</td>
-            </tr>
-            <tr>
-                <td>Adjustments</td>
-                <td>Property tax, condo fees, and sometimes utilities, split at the closing date</td>
-                <td>If the seller has prepaid, you reimburse them. It can be a four-figure surprise in a city that bills taxes in large instalments.</td>
-            </tr>
-            <tr>
-                <td>Condo documents</td>
-                <td>A status certificate or estoppel. Some provinces cap the fee. The document is the point, not the fee.</td>
-                <td>Read the reserve fund, the special assessments, and the insurance deductibles before you waive. A cheap certificate that reveals a $40,000 assessment is the expensive version.</td>
-            </tr>
-            <tr>
-                <td>Inspection, appraisal, survey</td>
-                <td>Inspection is your risk control. Appraisal serves the lender. A survey appears when title insurance or the lender will not proceed on the old one.</td>
-                <td>Do not skip the inspection to save a number you will not remember, on a house you will remember.</td>
-            </tr>
-            <tr>
-                <td>Insurance binder</td>
-                <td>The lender will not fund a burned house it cannot insure</td>
-                <td>Bind it before closing, including condo unit insurance where the building policy has a large deductible.</td>
-            </tr>
-            <tr>
-                <td>Cash reserve</td>
-                <td>The first repair, the first vacancy if this is a rental, moving, and a month of payments</td>
-                <td>This is not optional "padding." A closing that spends the emergency fund is how people carry a new house on a credit card. Consumer debt outranks prepayments later. See the <a href="/blog/mortgage-prepayment-vs-tfsa-rrsp-canada/">priority guide</a>.</td>
-            </tr>
-        </tbody>
-    </table>
+    <h2 id="toronto">How much municipal land transfer tax does Toronto add?</h2>
+    <p>Toronto charges municipal land transfer tax on top of Ontario's tax. On a $700,000 home the city charges another $10,475, so the combined bill is $20,950. <a href="https://www.toronto.ca/services-payments/property-taxes-utilities/municipal-land-transfer-tax-mltt/municipal-land-transfer-tax-mltt-rates-and-fees/">Toronto's rates page</a> uses the same bands as the province up to $2,000,000, then 2.5% from $2,000,000 to $3,000,000.</p>
+    <p>From April 1, 2026, homes with one or two single-family residences pay higher municipal rates above $3,000,000. A $700,000 or $800,000 purchase does not enter these bands. They matter when the price does.</p>
+
+    <div class="table-wrapper">
+        <table>
+            <caption>Toronto municipal land transfer tax above $2,000,000, from the city's rates page, checked November 29, 2026. The brackets from $3,000,000 up apply from April 1, 2026 to homes with one or two single-family residences.</caption>
+            <thead>
+                <tr>
+                    <th>Portion of the price</th>
+                    <th>Municipal rate</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Up to $2,000,000</td>
+                    <td>Same bands as Ontario land transfer tax</td>
+                </tr>
+                <tr>
+                    <td>$2,000,000 to $3,000,000</td>
+                    <td>2.5%</td>
+                </tr>
+                <tr>
+                    <td>$3,000,000 to $4,000,000</td>
+                    <td>4.40%</td>
+                </tr>
+                <tr>
+                    <td>$4,000,000 to $5,000,000</td>
+                    <td>5.45%</td>
+                </tr>
+                <tr>
+                    <td>$5,000,000 to $10,000,000</td>
+                    <td>6.50%</td>
+                </tr>
+                <tr>
+                    <td>$10,000,000 to $20,000,000</td>
+                    <td>7.55%</td>
+                </tr>
+                <tr>
+                    <td>Above $20,000,000</td>
+                    <td>8.60%</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <p>The city also charges a municipal Non-Resident Speculation Tax of 10% since January 1, 2025. That 10% is on top of Ontario's 25% Non-Resident Speculation Tax. It is not part of the $20,950 example, which is a resident purchase. The first-time rebate is separate from both.</p>
+
+    <h2 id="first-time-ontario">How much land transfer tax do first-time buyers pay in Ontario and Toronto?</h2>
+    <p>A qualifying first-time buyer in Ontario pays no land transfer tax on the first $368,000, and the refund is capped at $4,000. On a $700,000 home outside Toronto the net provincial tax is $6,475, which is $10,475 minus $4,000. The refund does not wipe the tax on a typical price.</p>
+    <p><a href="https://www.ontario.ca/document/land-transfer-tax/land-transfer-tax-refunds-first-time-homebuyers">Ontario's refund page</a> requires that you never owned a home anywhere in the world. The same test applies to your spouse while you have a spouse. Passing a federal first-home test does not, by itself, prove this one. The account rules are the <a href="/blog/first-time-home-buyer-guide-canada/">first-time home buyer guide</a>.</p>
+    <p>Toronto's rebate is up to $4,475, and you must occupy the home within 9 months. <a href="https://www.toronto.ca/services-payments/property-taxes-utilities/municipal-land-transfer-tax-mltt/municipal-land-transfer-tax-mltt-rebate-opportunities/">The city's rebate page</a> is the municipal program. It does not replace Ontario's $4,000 refund. On the $700,000 example, both refunds leave $12,475: $20,950 minus $4,000 minus $4,475.</p>
+
+    <h2 id="bc">How much is property transfer tax in British Columbia?</h2>
+    <p>British Columbia property transfer tax on a $700,000 home is $12,000 if no exemption applies. <a href="https://www2.gov.bc.ca/gov/content/taxes/property-taxes/property-transfer-tax">The province's property transfer tax page</a> charges 1% up to $200,000, 2% from $200,000 to $2,000,000, and 3% above $2,000,000, plus a further 2% on the residential portion above $3,000,000.</p>
+    <p>On $700,000 the tax is 1% of $200,000 ($2,000) plus 2% of the remaining $500,000 ($10,000). The rates above $2,000,000 do not apply at this price. An additional property transfer tax applies to foreign nationals in specified areas. This page does not quote that additional rate. Confirm the area on the provincial page before you use the $12,000 figure for a foreign buyer.</p>
+    <p>A qualifying first-time buyer pays $4,000 on this $700,000 home, not zero. <a href="https://www2.gov.bc.ca/gov/content/taxes/property-taxes/property-transfer-tax/exemptions/first-time-home-buyers">The first-time exemption</a>, in place since April 1, 2024, exempts the first $500,000 when fair market value is $835,000 or less, and it is partial between $835,000 and $860,000. The buyer must move in within 92 days and live there until the first anniversary. The remaining $200,000 is taxed at 2%, which is $4,000.</p>
+
+    <h2 id="quebec">How are property transfer duties calculated in Quebec and Montreal?</h2>
+    <p>Quebec transfer duties are collected by the municipality, not as an Ontario-style provincial cheque. On a $700,000 base, Montreal's 2026 duty is $9,349. <a href="https://montreal.ca/en/articles/how-property-transfer-duties-are-calculated-9279">Montreal's calculation page</a> sets the base at the highest of the price paid, the price in the deed, or assessed value times the comparative factor. Montreal's 2026 factor is 1.00.</p>
+    <p>Montreal's 2026 brackets are 0.5% to $62,900, 1% to $315,000, 1.5% to $552,300, 2% to $1,104,700, 2.5% to $2,136,500, 3.5% to $3,113,000, and 4% above that. In 2027 the first two thresholds rise to $64,400 and $322,600. The $9,349 example uses the 2026 brackets. The 2027 thresholds are not in that total.</p>
+
+    <div class="example-box">
+        <strong>Example:</strong>
+        <p>Montreal property transfer duties on a $700,000 base, using the 2026 brackets. This is the city's own $700,000 case when the base is $700,000.</p>
+        <div class="example-calculation">
+            <div class="line"><span>0.5% of $62,900</span><span>$314.50</span></div>
+            <div class="line"><span>1% of the next $252,100</span><span>$2,521</span></div>
+            <div class="line"><span>1.5% of the next $237,300</span><span>$3,559.50</span></div>
+            <div class="line"><span>2% of the remaining $147,700</span><span>$2,954</span></div>
+            <div class="line total"><span>Montreal duty</span><span>$9,349</span></div>
+        </div>
+        <p>$314.50 + $2,521 + $3,559.50 + $2,954 = $9,349. If assessed value times the 1.00 factor is higher than the price, the duty uses that higher base.</p>
+    </div>
+
+    <p>The provincial default scale, in the <a href="https://www.legisquebec.gouv.qc.ca/en/document/cs/D-15.1">Act respecting duties on transfers of immovables</a>, is 0.5%, 1%, and 1.5%, with 2026 thresholds of $62,900 and $315,000. Cities may set higher rates above a threshold. Montreal does. On a $700,000 base the default scale, before any higher municipal rate, is $314.50 + $2,521 + $5,775 = $8,610.50. The $5,775 is 1.5% of the $385,000 above $315,000. Use the city's brackets once the city has set them.</p>
+    <p>A new refundable Quebec tax credit, announced April 17, 2026, repays 100% of the first $5,000 of transfer duties plus 25% of the next $3,500. The maximum is $5,875. <a href="https://www.quebec.ca/nouvelles/actualites/details/quebec-vient-en-aide-aux-acheteurs-dune-premiere-habitation-69816">The announcement</a> makes the credit retroactive to January 1, 2026. It is reduced when the home is worth more than $750,000 and it is nil at $1,000,000. This page does not print the reduction formula between those two prices.</p>
+    <p>On the Montreal $9,349 example the home is $700,000, so the reduction does not apply. The credit is $5,000 plus $875, which is $5,875. The duty left is $9,349 minus $5,875, or $3,474. The credit is paid through the tax return. The notary still collects the $9,349. Budget the full duty at closing, then the credit on the return.</p>
+
+    <h2 id="manitoba">How much is land transfer tax in Manitoba?</h2>
+    <p>Manitoba land transfer tax on a $700,000 home is $11,650. <a href="https://www.gov.mb.ca/finance/other/landtransfertax.html">Manitoba's land transfer tax page</a> charges nothing on the first $30,000, 0.5% on the next $60,000, 1% on the next $60,000, 1.5% on the next $50,000, and 2% above $200,000, plus a registration fee this page does not price. No first-time buyer refund is applied here.</p>
+    <p>The $11,650 is 0.5% of $60,000 ($300), plus 1% of $60,000 ($600), plus 1.5% of $50,000 ($750), plus 2% of the $500,000 above $200,000 ($10,000). The first $30,000 is $0. $300 + $600 + $750 + $10,000 = $11,650.</p>
+
+    <h2 id="new-brunswick">Does New Brunswick charge land transfer tax?</h2>
+    <p>Yes. New Brunswick charges Real Property Transfer Tax at 1% of the greater of the price or the assessed value. On a $700,000 home, when price and assessed value are both $700,000, the tax is $7,000. <a href="https://laws.gnb.ca/en/document/cs/r-2.1">The Real Property Transfer Tax Act</a> sets that 1% rate, in force since April 1, 2016.</p>
+    <p>The Act's exemptions do not include first-time buyers. New Brunswick is not a province that charges only a land titles fee. Alberta, Saskatchewan, and Newfoundland and Labrador are that group. New Brunswick is a 1% transfer-tax province.</p>
+
+    <h2 id="ns-pei">How much is deed transfer tax in Nova Scotia and Prince Edward Island?</h2>
+    <p>Halifax charges 1.5% deed transfer tax, so a $700,000 home there is $10,500. Prince Edward Island charges 1%, so the same home is $7,000, or $0 for a qualifying first-time buyer. Elsewhere in Nova Scotia the municipal rate runs from 1.0% to 1.5%.</p>
+    <p><a href="https://novascotia.ca/sns/pdf/ans-property-dtt-rates.pdf">Nova Scotia's July 2026 rate list</a> is the municipal range. <a href="https://www.halifax.ca/home-property/property-taxes/taxes-halifax">Halifax's tax page</a> is the 1.5% rate. Ask which municipality's bylaw applies before you copy the Halifax figure. This page does not model a first-time refund for Nova Scotia.</p>
+    <p>Prince Edward Island's tax is 1% of the greater of the price or the assessed value. <a href="https://www.princeedwardisland.ca/sites/default/files/publications/rpttg_101.pdf">The province's transfer-tax guide</a> exempts qualifying first-time home buyers, with no price cap since October 1, 2016. A buyer who does not qualify pays the $7,000.</p>
+
+    <h2 id="no-tax">Which provinces charge a title fee instead of land transfer tax?</h2>
+    <p>Alberta, Saskatchewan, and Newfoundland and Labrador do not charge an Ontario-style land transfer tax. Each charges a land titles or registry fee that still scales with price. Yukon, the Northwest Territories, and Nunavut also use land titles fees rather than a graduated provincial transfer tax. This page does not quote territorial fee schedules.</p>
+    <p>Alberta's land titles transfer fee is $50 plus $5 per $5,000 of value. <a href="https://www.alberta.ca/register-land-title-document-plan">Alberta's registration page</a> is the source, and the $5 levy applies since October 20, 2024. On a $700,000 transfer that is $50 plus $5 times 140, which is $750. A mortgage registration is charged on the same $5 per $5,000 scale. The $750 example is the transfer alone. It does not include a mortgage registration, and it does not include legal fees.</p>
+    <p>Saskatchewan has no transfer tax. The land titles transfer fee, effective April 15, 2026, is 0.4% of the value above $6,300, and it is $25 when value is between $500.01 and $6,300. <a href="https://www.saskregistries.ca/hubfs/Land-Title-Fees-Table-04-2026.pdf">The April 2026 fee table</a> is the schedule. On $700,000 the fee is 0.4% of $693,700, which is $2,774.80. The comparison table rounds that fee to $2,800. There is no first-time transfer-tax program to apply, because there is no transfer tax.</p>
+
+    <div class="example-box">
+        <strong>Example:</strong>
+        <p>Newfoundland and Labrador charges no land transfer tax. The Registry of Deeds fee is $100 plus 40 cents per additional $100 of value over $500. <a href="https://www.gov.nl.ca/gs/files/forms-files-fees-deed.pdf">The registry fee schedule</a> is the source. On a $700,000 deed the value over $500 is $699,500, which is 6,995 units of $100. The fee is $100 plus $0.40 times 6,995, which is $100 plus $2,798, or $2,898. That fee is not in the comparison table above.</p>
+    </div>
+
+    <h2 id="foreign">What extra tax do foreign buyers pay in Ontario, Toronto, and British Columbia?</h2>
+    <p>In Ontario, the Non-Resident Speculation Tax is 25% on top of land transfer tax for foreign nationals and foreign corporations, anywhere in the province, since October 25, 2022. <a href="https://www.ontario.ca/document/land-transfer-tax/calculating-land-transfer-tax">The calculating page</a> is the ordinary tax. The 25% sits on top of it. It is not a substitute for the brackets.</p>
+    <p>Toronto adds a municipal Non-Resident Speculation Tax of 10% since January 1, 2025, on top of both the municipal land transfer tax and Ontario's 25%. A foreign buyer of a Toronto home can face the provincial tax, the municipal tax, the 25% provincial surtax, and the 10% municipal surtax. The $20,950 row in the comparison table is not that case.</p>
+    <p>British Columbia charges an additional property transfer tax for foreign nationals in specified areas. The additional rate and the map are on the <a href="https://www2.gov.bc.ca/gov/content/taxes/property-taxes/property-transfer-tax">property transfer tax page</a>. This article does not quote a percentage for that additional tax. If anyone on the offer is a foreign national or a foreign corporation, price the surtax before the offer is firm. Do not treat the resident column as the budget.</p>
+
+    <h2 id="example-800">What does an $800,000 home cost to transfer in Ontario and British Columbia?</h2>
+    <p>Outside Toronto, Ontario land transfer tax on an $800,000 home is $12,475, or $8,475 after the $4,000 first-time refund. Inside Toronto the city adds another $12,475 at that price. In British Columbia the tax with no exemption is $14,000, and a qualifying first-time buyer pays $6,000, not zero.</p>
+
+    <div class="example-box">
+        <strong>Example:</strong>
+        <p>An $800,000 resale, price equal to value, using the Ontario and British Columbia brackets checked November 29, 2026. Not an assessment of a particular house.</p>
+        <div class="example-calculation">
+            <div class="line"><span>Ontario: 0.5% of $55,000</span><span>$275</span></div>
+            <div class="line"><span>Ontario: 1% of the next $195,000</span><span>$1,950</span></div>
+            <div class="line"><span>Ontario: 1.5% of the next $150,000</span><span>$2,250</span></div>
+            <div class="line"><span>Ontario: 2% of the remaining $400,000</span><span>$8,000</span></div>
+            <div class="line total"><span>Ontario, outside Toronto</span><span>$12,475</span></div>
+            <div class="line"><span>After the $4,000 first-time refund</span><span>$8,475</span></div>
+            <div class="line"><span>Toronto municipal tax at the same bands</span><span>$12,475</span></div>
+            <div class="line total"><span>Toronto, both taxes, before refunds</span><span>$24,950</span></div>
+            <div class="line"><span>Toronto after $4,000 and $4,475 refunds</span><span>$16,475</span></div>
+            <div class="line"><span>British Columbia: 1% of $200,000 plus 2% of $600,000</span><span>$14,000</span></div>
+            <div class="line total"><span>BC first-time buyer: 2% of $300,000</span><span>$6,000</span></div>
+        </div>
+        <p>$275 + $1,950 + $2,250 + $8,000 = $12,475. Subtract the $4,000 Ontario maximum and the net outside Toronto is $8,475. Toronto's matching $12,475 brings the pre-refund total to $24,950. Subtract $4,000 and $4,475 and the Toronto net is $16,475, if both refunds apply. In British Columbia, $2,000 plus $12,000 is $14,000. The first-time exemption covers the first $500,000 because $800,000 is under the $835,000 cap, so the buyer pays 2% of the other $300,000, which is $6,000. The buyer still has to move in within 92 days and live there until the first anniversary.</p>
+    </div>
+
+    <h2 id="closing">What else is due on the closing statement?</h2>
+    <p>Land transfer tax is one line. Cash to close also includes the legal bill, title insurance, adjustments, and, when the down payment is under 20%, mortgage default insurance. A budget that stops at the down payment is short by the whole table below.</p>
+
+    <div class="table-wrapper">
+        <table>
+            <caption>Other closing-statement lines. These are categories, not a quote. Amounts depend on the file.</caption>
+            <thead>
+                <tr>
+                    <th>Line</th>
+                    <th>What it is</th>
+                    <th>How to budget it</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Legal fees and disbursements</td>
+                    <td>The lawyer or notary, plus title search, registration, and couriers</td>
+                    <td>Get a quote for the purchase. Say so if there is a mortgage. Disbursements are not the professional fee.</td>
+                </tr>
+                <tr>
+                    <td>Title insurance</td>
+                    <td>A lender policy, and an owner's policy that is a separate premium</td>
+                    <td>Ask for both premiums. A lender policy protects the lender.</td>
+                </tr>
+                <tr>
+                    <td>Mortgage default insurance</td>
+                    <td>The premium when the down payment is under 20% and the loan is insured. Some provinces charge sales tax on it.</td>
+                    <td>The premium is often added to the mortgage, so you pay interest on it. The schedule is the <a href="/blog/cmhc-mortgage-insurance-canada/">CMHC guide</a>. This page does not quote the premium rates.</td>
+                </tr>
+                <tr>
+                    <td>Adjustments</td>
+                    <td>Property tax, condo fees, and sometimes utilities, split on the closing date</td>
+                    <td>If the seller prepaid, you reimburse them. A city that bills tax in large instalments can make this a large cheque.</td>
+                </tr>
+                <tr>
+                    <td>Condo documents</td>
+                    <td>A status certificate or estoppel. The document matters more than the fee.</td>
+                    <td>Read the reserve fund, special assessments, and insurance deductibles before you waive.</td>
+                </tr>
+                <tr>
+                    <td>Inspection, appraisal, survey</td>
+                    <td>The inspection is your risk control. The appraisal serves the lender. A survey appears when the old one will not do.</td>
+                    <td>Do not skip the inspection to save a fee you will not remember, on a house you will.</td>
+                </tr>
+                <tr>
+                    <td>Insurance binder</td>
+                    <td>The lender will not fund a home it cannot insure</td>
+                    <td>Bind it before closing, including unit insurance where the building policy has a large deductible.</td>
+                </tr>
+                <tr>
+                    <td>Cash reserve</td>
+                    <td>The first repair, moving, and a month of payments. On a rental, the first vacancy as well.</td>
+                    <td>A closing that spends the emergency fund leaves the new house on a credit card. Consumer debt outranks prepayments. See the <a href="/blog/mortgage-prepayment-vs-tfsa-rrsp-canada/">priority guide</a>.</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="callout">
+        <strong>Resale and new build are different tax events:</strong>
+        <p>Land transfer tax applies to both. GST/HST is a separate question, and it is not one of the verified transfer-tax figures on this page. The first-time GST/HST rebate, where a new or substantially renovated home qualifies, is the <a href="/blog/first-time-home-buyers-gst-rebate/">GST rebate guide</a>. Ask the builder whether tax is inside the price and whether a rebate is assigned to the builder. Do not copy a resale friend's closing statement onto a new build.</p>
+    </div>
 
     <div class="tip-box">
-        <strong>Who is on title is a tax decision:</strong>
-        <p>First-time buyer rebates, the principal residence exemption, and land transfer tax on a later transfer into a spouse's name or a corporation all care who takes title on day one. Adding a parent "for the mortgage" can be a gift, a beneficial-ownership argument, or a future disposition. The principal-residence side of that choice is the <a href="/blog/primary-residence-vs-rental-property-canada/">principal residence guide</a>. Decide beneficial ownership before the lawyer drafts, not at the signing table.</p>
+        <strong>Pro tip:</strong>
+        <p>Who is on title decides the first-time rebate and the principal residence exemption. Adding a parent "for the mortgage" can be a gift, a beneficial-ownership argument, or a later disposition. Decide that before the lawyer drafts. The residence side is the <a href="/blog/primary-residence-vs-rental-property-canada/">principal residence guide</a>.</p>
     </div>
 
     <div class="warning-box">
-        <strong>Transferring a property you already own is often a second tax:</strong>
-        <p>Moving a rental into a corporation, or onto a spouse's title, can trigger both a disposition for income tax and a fresh transfer tax. Related-party exemptions are narrow and provincial. The incorporation version of this mistake is the <a href="/blog/landlord-incorporation-when-it-pays-canada/">landlord incorporation guide</a>. Get the opinion before the deed, not after.</p>
+        <strong>Watch out:</strong>
+        <p>Moving a property you already own, into a spouse's name or into a corporation, can be a second transfer tax and a disposition for income tax. Related-party exemptions are narrow and provincial. The incorporation version of that mistake is the <a href="/blog/landlord-incorporation-when-it-pays-canada/">landlord incorporation guide</a>. Get the opinion before the deed.</p>
     </div>
 
-    <h2>Before you waive conditions</h2>
-
+    <h2 id="before-waive">What should you check before you waive conditions?</h2>
+    <p>Get a cash-to-close number that includes transfer tax net of a refund you actually qualify for, then match it to money that clears in time. Waiving on the down payment alone is how the trust account comes up short.</p>
     <ol>
-        <li>Ask the lawyer for a cash-to-close estimate: down payment, transfer tax net of any rebate you actually qualify for, legal fees, disbursements, title insurance, adjustments, and the insurance premium if the mortgage is insured.</li>
-        <li>Match that total to cash that will clear in time. An FHSA withdrawal that settles after the trust deadline is a sequencing failure even if it is still a qualifying withdrawal.</li>
-        <li>If anyone on the offer is not a citizen or permanent resident, clear the federal restriction and any provincial surtax first.</li>
-        <li>On a condo, read the status certificate. On a new build, ask whether HST is included in the price or added, and what rebate is assigned to the builder.</li>
-        <li>Keep a reserve after closing. The transfer tax is painful once. A special assessment with no cash is painful monthly.</li>
+        <li>Ask the lawyer for cash to close: down payment, transfer tax net of any rebate you qualify for, legal fees, disbursements, title insurance, adjustments, and the default-insurance premium if the mortgage is insured.</li>
+        <li>Match that total to cash that clears before the trust deadline. An FHSA or Home Buyers' Plan withdrawal that arrives late fails the closing even when the withdrawal itself qualifies. The timing is the <a href="/blog/fhsa-home-purchase-sequencing-canada/">sequencing guide</a> and the <a href="/blog/home-buyers-plan-hbp-guide/">Home Buyers' Plan guide</a>.</li>
+        <li>If anyone on the offer is a foreign national or a foreign corporation, add Ontario's 25% Non-Resident Speculation Tax. In Toronto, add the city's 10% as well. In British Columbia, confirm the additional property transfer tax if the home is in a specified area.</li>
+        <li>On a condo, read the status certificate before you waive. On a new build, ask whether GST/HST is in the price and what rebate is assigned to the builder.</li>
+        <li>Keep a reserve after closing. The transfer tax is one cheque. A special assessment or a repair with no cash is the monthly problem.</li>
     </ol>
 
     <h2>Key takeaways</h2>
-
     <ul>
-        <li><strong>Budget cash to close, not just the down payment.</strong> Transfer tax, adjustments, and fees are due whether the mortgage is comfortable.</li>
-        <li><strong>Ontario and Toronto can both charge.</strong> Alberta does not charge an Ontario-style tax. Quebec's brackets are indexed. There is no national rate.</li>
-        <li><strong>First-time refunds are capped and conditional.</strong> On an expensive home they reduce the bill. They do not remove it.</li>
-        <li><strong>New builds can attract GST/HST.</strong> Ordinary resales generally do not. Rebates phase out.</li>
-        <li><strong>Non-resident buyers have a separate rulebook,</strong> federal and sometimes provincial, and it is not an estimate.</li>
-        <li><strong>Title and rebates are decided before signing,</strong> because fixing ownership later can mean paying the tax again.</li>
+        <li><strong>Budget cash to close, not just the down payment.</strong> On a $700,000 home in 2026 the transfer line alone is $750 in Alberta and $20,950 in Toronto.</li>
+        <li><strong>Ontario's $10,475 is $275 + $1,950 + $2,250 + $6,000.</strong> The first-time refund is at most $4,000, so the net outside Toronto is $6,475.</li>
+        <li><strong>New Brunswick charges 1%.</strong> It is not a no-transfer-tax province. First-time buyers are not exempt under the Act.</li>
+        <li><strong>First-time tests are local.</strong> Ontario looks at ownership anywhere in the world. British Columbia has a price cap and a 92-day move-in. Quebec's new credit is claimed on the tax return, after the municipality has already been paid.</li>
+        <li><strong>Title is a tax decision on day one.</strong> Fixing ownership later can mean paying transfer tax again.</li>
+    </ul>
+
+    <h2 id="faq">FAQ</h2>
+    <h3>How much is land transfer tax in Canada on a $700,000 home?</h3>
+    <p>In Canada there is no single land transfer tax. On the same $700,000 resale, with price equal to value, the bill checked on November 29, 2026 runs from a $750 land titles fee in Alberta to $20,950 in Toronto. The Toronto figure is Ontario's $10,475 plus Toronto's municipal $10,475. Toronto's bill is about 28 times Alberta's.</p>
+    <h3>How much is Ontario land transfer tax, and what does Toronto add?</h3>
+    <p>Ontario land transfer tax on $700,000 is $10,475, from $275 + $1,950 + $2,250 + $6,000. The bands are 0.5% up to $55,000, 1% to $250,000, 1.5% to $400,000, and 2% above $400,000, with 2.5% above $2,000,000 where the land has one or two single-family residences. Toronto charges the same $10,475 on top at this price, for $20,950 combined.</p>
+    <h3>What is the first-time homebuyer land transfer tax refund in Ontario?</h3>
+    <p>Ontario's refund is a maximum of $4,000, which removes the tax on the first $368,000. You, and your spouse while you have a spouse, must never have owned a home anywhere in the world. On a $700,000 home outside Toronto the net tax is $6,475. Toronto's separate rebate is up to $4,475 if you occupy within 9 months, and both refunds leave $12,475 in the city.</p>
+    <h3>Which provinces have no land transfer tax?</h3>
+    <p>Alberta, Saskatchewan, and Newfoundland and Labrador do not charge an Ontario-style land transfer tax. They charge a land titles or registry fee. Alberta's fee on a $700,000 transfer is $750. Saskatchewan's is 0.4% of the value above $6,300. The territories charge land titles fees as well. New Brunswick does charge a 1% Real Property Transfer Tax, and first-time buyers are not exempt.</p>
+    <h3>How much property transfer tax does a first-time buyer pay in British Columbia on a $700,000 home?</h3>
+    <p>A qualifying first-time buyer in British Columbia pays $4,000 on a $700,000 home. The tax with no exemption is $12,000. The exemption covers the first $500,000 when fair market value is $835,000 or less, so the buyer pays 2% on the remaining $200,000. The buyer has to move in within 92 days and live there until the first anniversary.</p>
+
+    <h2>Sources</h2>
+    <ul>
+        <li><a href="https://www.ontario.ca/document/land-transfer-tax/calculating-land-transfer-tax">Ontario: calculating land transfer tax</a>, checked November 29, 2026. Bands, the 2.5% above $2,000,000 for one or two single-family residences, and the 25% Non-Resident Speculation Tax since October 25, 2022.</li>
+        <li><a href="https://www.ontario.ca/document/land-transfer-tax/land-transfer-tax-refunds-first-time-homebuyers">Ontario: land transfer tax refunds for first-time homebuyers</a>, checked November 29, 2026. Maximum $4,000, no tax on the first $368,000, and the worldwide ownership test.</li>
+        <li><a href="https://www.toronto.ca/services-payments/property-taxes-utilities/municipal-land-transfer-tax-mltt/municipal-land-transfer-tax-mltt-rates-and-fees/">Toronto: municipal land transfer tax rates and fees</a>, checked November 29, 2026. Bands, the April 1, 2026 higher rates, and the 10% municipal Non-Resident Speculation Tax since January 1, 2025.</li>
+        <li><a href="https://www.toronto.ca/services-payments/property-taxes-utilities/municipal-land-transfer-tax-mltt/municipal-land-transfer-tax-mltt-rebate-opportunities/">Toronto: municipal land transfer tax rebates</a>, checked November 29, 2026. First-time rebate up to $4,475, occupy within 9 months.</li>
+        <li><a href="https://www2.gov.bc.ca/gov/content/taxes/property-taxes/property-transfer-tax">British Columbia: property transfer tax</a>, checked November 29, 2026. Rate bands and the additional tax for foreign nationals in specified areas.</li>
+        <li><a href="https://www2.gov.bc.ca/gov/content/taxes/property-taxes/property-transfer-tax/exemptions/first-time-home-buyers">British Columbia: first-time home buyers' exemption</a>, checked November 29, 2026. First $500,000 exempt at $835,000 or less since April 1, 2024, partial relief to $860,000, 92-day move-in.</li>
+        <li><a href="https://www.gov.mb.ca/finance/other/landtransfertax.html">Manitoba: land transfer tax</a>, checked November 29, 2026. Bands and the registration fee. No first-time refund is stated here.</li>
+        <li><a href="https://montreal.ca/en/articles/how-property-transfer-duties-are-calculated-9279">Montreal: how property transfer duties are calculated</a>, checked November 29, 2026. The 2026 brackets, the comparative factor of 1.00, and the city's $700,000 example.</li>
+        <li><a href="https://www.legisquebec.gouv.qc.ca/en/document/cs/D-15.1">Quebec: Act respecting duties on transfers of immovables</a>, checked November 29, 2026. The provincial default scale and the 2026 thresholds of $62,900 and $315,000.</li>
+        <li><a href="https://www.quebec.ca/nouvelles/actualites/details/quebec-vient-en-aide-aux-acheteurs-dune-premiere-habitation-69816">Quebec: first-home transfer-duty credit, announced April 17, 2026</a>, checked November 29, 2026. Up to $5,875, retroactive to January 1, 2026, reduced above $750,000 and nil at $1,000,000.</li>
+        <li><a href="https://laws.gnb.ca/en/document/cs/r-2.1">New Brunswick: Real Property Transfer Tax Act</a>, checked November 29, 2026. 1% of the greater of price or assessed value since April 1, 2016. Exemptions do not include first-time buyers.</li>
+        <li><a href="https://novascotia.ca/sns/pdf/ans-property-dtt-rates.pdf">Nova Scotia: municipal deed transfer tax rates (July 2026)</a>, checked November 29, 2026. Municipal rates from 1.0% to 1.5%.</li>
+        <li><a href="https://www.halifax.ca/home-property/property-taxes/taxes-halifax">Halifax: property taxes</a>, checked November 29, 2026. Deed transfer tax of 1.5%.</li>
+        <li><a href="https://www.princeedwardisland.ca/sites/default/files/publications/rpttg_101.pdf">Prince Edward Island: real property transfer tax guide</a>, checked November 29, 2026. 1% of the greater of price or assessed value. First-time exemption with no price cap since October 1, 2016.</li>
+        <li><a href="https://www.saskregistries.ca/hubfs/Land-Title-Fees-Table-04-2026.pdf">Saskatchewan: land title fees, effective April 15, 2026</a>, checked November 29, 2026. No transfer tax. Transfer fee of 0.4% of value above $6,300.</li>
+        <li><a href="https://www.alberta.ca/register-land-title-document-plan">Alberta: register a land titles document</a>, checked November 29, 2026. No transfer tax. Fee of $50 plus $5 per $5,000 of value. The $5 levy applies since October 20, 2024. Mortgage registration uses the same $5 scale.</li>
+        <li><a href="https://www.gov.nl.ca/gs/files/forms-files-fees-deed.pdf">Newfoundland and Labrador: Registry of Deeds fees</a>, checked November 29, 2026. No transfer tax. Fee of $100 plus 40 cents per additional $100 of value over $500.</li>
+    </ul>
+
+    <h2>Related reading</h2>
+    <ul>
+        <li><a href="/category/real-estate/">Real estate guides</a> — mortgages, first-home accounts, and rental tax on this site.</li>
+        <li><a href="/blog/first-time-home-buyer-guide-canada/">First-time home buyer guide</a> — which first-time test applies to which program.</li>
+        <li><a href="/blog/fhsa-home-purchase-sequencing-canada/">FHSA purchase sequencing</a> — getting the down payment into the trust account on time.</li>
+        <li><a href="/blog/home-buyers-plan-hbp-guide/">Home Buyers' Plan</a> — the RRSP withdrawal beside the FHSA.</li>
+        <li><a href="/blog/cmhc-mortgage-insurance-canada/">CMHC mortgage insurance</a> — the premium when the down payment is under 20%.</li>
+        <li><a href="/blog/first-time-home-buyers-gst-rebate/">First-time home buyers' GST/HST rebate</a> — the new-build tax that land transfer tax does not cover.</li>
+        <li><a href="/blog/primary-residence-vs-rental-property-canada/">Principal residence versus rental</a> — who should be on title, and what the purchase becomes later.</li>
+        <li><a href="/blog/landlord-incorporation-when-it-pays-canada/">Landlord incorporation</a> — why moving a property into a company can mean a second transfer tax.</li>
     </ul>
 
     <div class="cta-section">
@@ -21769,11 +22014,12 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
     </div>
 
     <div class="article-footer">
-        <p><strong>Disclaimer:</strong> This is general education about Canadian land transfer taxes and closing costs. It is not legal, tax, or lending advice. Brackets, municipal rates, rebates, foreign-buyer rules, and GST/HST rebates change, and several figures in this article are described as long-standing so you will recompute them. The $800,000 arithmetic is an illustration of published band structures, not an assessment. Have the closing lawyer confirm cash to close for your property and your buyers.</p>
-        <div class="footer-note">Published: September 17, 2026 | Category: Real Estate | Author: Andrew</div>
+        <p><strong>Disclaimer:</strong> This is general education about Canadian land transfer taxes and closing costs as of November 29, 2026. It is not legal, tax, or lending advice. Brackets, municipal rates, rebates, and foreign-buyer surtaxes change. The $700,000 and $800,000 figures are labelled examples using the rates linked above, with price equal to value. They are not an assessment of your home. Have the closing lawyer confirm cash to close for your property and your buyers.</p>
+        <div class="footer-note">Published: September 17, 2026 | Updated: November 29, 2026 | Category: Real Estate | Author: Andrew</div>
     </div>
 
-</div>`
+</div>
+`
   },
   {
     title: "Principal Residence vs Rental Property: The Tax Tradeoff",
