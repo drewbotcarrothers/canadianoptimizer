@@ -1,0 +1,2452 @@
+{
+  "slug": "cpp-survivor-benefit-canada",
+  "publishDate": "2026-11-30",
+  "figures": [
+    {
+      "id": "f40c10929c44",
+      "value": "$803.54",
+      "context": "For benefits beginning in January 2026, the maximum is $803.54 a month under age 65 and $904.59 a month at 65 and older.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Government of Canada: CPP monthly payment amounts",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "8c4acd085150",
+      "value": "65",
+      "context": "For benefits beginning in January 2026, the maximum is $803.54 a month under age 65 and $904.59 a month at 65 and older.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-survivor-pension.html",
+      "sourceName": "Government of Canada: CPP survivor's pension",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "f2cd76e90cc6",
+      "value": "$904.59",
+      "context": "For benefits beginning in January 2026, the maximum is $803.54 a month under age 65 and $904.59 a month at 65 and older.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Government of Canada: CPP monthly payment amounts",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "3dc6236d82b1",
+      "value": "$2,500,",
+      "context": "The death benefit is $2,500, or $5,000 with the top-up.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "75cdb6ff4019",
+      "value": "$5,000",
+      "context": "The death benefit is $2,500, or $5,000 with the top-up.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "a2182606aaec",
+      "value": "$307.81",
+      "context": "A child's benefit is a flat $307.81 a month in 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-childrens-benefit.html",
+      "sourceName": "Government of Canada: CPP benefits for children under 25",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "240beebb7eb0",
+      "value": "10",
+      "context": "The contributor must have met the minimum qualifying period: one third of the years in the contributory period, and at least 3 years, or 10 years.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/C-8/section-44.html",
+      "sourceName": "Justice Laws: Canada Pension Plan, section 44",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "97a342011460",
+      "value": "65",
+      "context": "Under 65, the pension is a flat rate plus 37.5% of the contributor's retirement pension, if no other CPP benefit is in pay.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-survivor-pension.html",
+      "sourceName": "Government of Canada: CPP survivor's pension",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "cfd4d68615bd",
+      "value": "37.5%",
+      "context": "Under 65, the pension is a flat rate plus 37.5% of the contributor's retirement pension, if no other CPP benefit is in pay.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-survivor-pension.html",
+      "sourceName": "Government of Canada: CPP survivor's pension",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "2a2032dc1999",
+      "value": "65",
+      "context": "At 65 or older, with no other CPP benefit, it is 60%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-survivor-pension.html",
+      "sourceName": "Government of Canada: CPP survivor's pension",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "9fe37f6badc3",
+      "value": "60%",
+      "context": "At 65 or older, with no other CPP benefit, it is 60%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-survivor-pension.html",
+      "sourceName": "Government of Canada: CPP survivor's pension",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "4fa01d1ac3e2",
+      "value": "65",
+      "context": "The published combined maximum at 65, for a January 2026 start, is $1,531.56.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-survivor-pension.html",
+      "sourceName": "Government of Canada: CPP survivor's pension",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "c94b93a02b0b",
+      "value": "$1,531.56",
+      "context": "The published combined maximum at 65, for a January 2026 start, is $1,531.56.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Government of Canada: CPP monthly payment amounts",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "ef3512df30c5",
+      "value": "12",
+      "context": "Back pay is limited to 12 months, counted as 11 months plus the month of application.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-survivor-pension.html",
+      "sourceName": "Government of Canada: CPP survivor's pension",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "906ebf030131",
+      "value": "11",
+      "context": "Back pay is limited to 12 months, counted as 11 months plus the month of application.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-survivor-pension.html",
+      "sourceName": "Government of Canada: CPP survivor's pension",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "26d66eaaa831",
+      "value": "12",
+      "context": "You may still be eligible if you reunited and lived together for 12 months or more immediately before the death.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-survivor-pension.html",
+      "sourceName": "Government of Canada: CPP survivor's pension",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "53da9d73893a",
+      "value": "November 12, 2026",
+      "context": "The consolidation states it is current to November 12, 2026 and was last amended on October 31, 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/C-8/section-44.html",
+      "sourceName": "Justice Laws: Canada Pension Plan, section 44",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "consolidation line reads 'Act current to 2026-11-12 and last amended on 2026-10-31', the same dates"
+      }
+    },
+    {
+      "id": "e1c2903a86cb",
+      "value": "October 31, 2026",
+      "context": "The consolidation states it is current to November 12, 2026 and was last amended on October 31, 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/C-8/section-44.html",
+      "sourceName": "Justice Laws: Canada Pension Plan, section 44",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "consolidation line reads 'Act current to 2026-11-12 and last amended on 2026-10-31', the same dates"
+      }
+    },
+    {
+      "id": "1caacb3a1191",
+      "value": "10",
+      "context": "The contributor meets it by having made base contributions for at least one third of the years in the contributory period, and in no case for less than 3 years, or by having made them for at least 10 years.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/C-8/section-44.html",
+      "sourceName": "Justice Laws: Canada Pension Plan, section 44",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "a79940a090de",
+      "value": "65",
+      "context": "When that one-third fraction is counted, the subsection leaves out some months after the year the contributor turns 65 if earnings were at or under that year's basic exemption.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/C-8/section-44.html",
+      "sourceName": "Justice Laws: Canada Pension Plan, section 44",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "section 44(3) excludes some months after the year the contributor reaches 65 when earnings are at or under the basic exemption"
+      }
+    },
+    {
+      "id": "9f44a115b57a",
+      "value": "10",
+      "context": "The death-benefit page states the test in plain language, without that month-by-month exclusion: at least one third of the calendar years in the contributory period for the base CPP, but no less than 3 calendar years, or 10 calendar years.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "death-benefit page states the plain-language test, including 10 calendar years"
+      }
+    },
+    {
+      "id": "65cf367a6652",
+      "value": "$555.70",
+      "context": "The CPP payment-amounts page lists, for new beneficiaries in July 2026, an average of $555.70 a month for a survivor younger than 65 and $336.91 for a survivor 65 and older.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Government of Canada: CPP monthly payment amounts",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "6e5f028cf0c4",
+      "value": "65",
+      "context": "The CPP payment-amounts page lists, for new beneficiaries in July 2026, an average of $555.70 a month for a survivor younger than 65 and $336.91 for a survivor 65 and older.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Government of Canada: CPP monthly payment amounts",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "a209ed4b0559",
+      "value": "$336.91",
+      "context": "The CPP payment-amounts page lists, for new beneficiaries in July 2026, an average of $555.70 a month for a survivor younger than 65 and $336.91 for a survivor 65 and older.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Government of Canada: CPP monthly payment amounts",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "174ac24e8351",
+      "value": "$803.54",
+      "context": "The maximum monthly amounts, for benefits beginning in January 2026, are $803.54 under 65 and $904.59 at 65 and older.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Government of Canada: CPP monthly payment amounts",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "866c7cbfe38e",
+      "value": "65",
+      "context": "The maximum monthly amounts, for benefits beginning in January 2026, are $803.54 under 65 and $904.59 at 65 and older.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-survivor-pension.html",
+      "sourceName": "Government of Canada: CPP survivor's pension",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "dc7fb6956acd",
+      "value": "$904.59",
+      "context": "The maximum monthly amounts, for benefits beginning in January 2026, are $803.54 under 65 and $904.59 at 65 and older.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Government of Canada: CPP monthly payment amounts",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "f57e08b97796",
+      "value": "65",
+      "context": "Service Canada first works out the retirement pension the contributor was receiving, or would have received if the contributor had been 65 at death.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-survivor-pension.html",
+      "sourceName": "Government of Canada: CPP survivor's pension",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "520dfd0dc49f",
+      "value": "65",
+      "context": "At 65 or older, the survivor receives 60% of that retirement pension.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-survivor-pension.html",
+      "sourceName": "Government of Canada: CPP survivor's pension",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "8e389ca2e1bc",
+      "value": "60%",
+      "context": "At 65 or older, the survivor receives 60% of that retirement pension.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-survivor-pension.html",
+      "sourceName": "Government of Canada: CPP survivor's pension",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "f6005e866d9b",
+      "value": "65",
+      "context": "Under 65, the survivor receives a flat-rate portion plus 37.5% of that retirement pension.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-survivor-pension.html",
+      "sourceName": "Government of Canada: CPP survivor's pension",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "021b63133c16",
+      "value": "37.5%",
+      "context": "Under 65, the survivor receives a flat-rate portion plus 37.5% of that retirement pension.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-survivor-pension.html",
+      "sourceName": "Government of Canada: CPP survivor's pension",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "3438f131a263",
+      "value": "$803.54",
+      "context": "The $803.54 maximum is the published ceiling on the whole under-65 benefit, not a number you should split by guesswork.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Government of Canada: CPP monthly payment amounts",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "b2de1154bd57",
+      "value": "60%",
+      "context": "The 60% rule lines up with the retirement maximum.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-survivor-pension.html",
+      "sourceName": "Government of Canada: CPP survivor's pension",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "a0e03e4704a0",
+      "value": "$1,507.65",
+      "context": "The payment-amounts page lists the age-65 retirement maximum, for a pension beginning in January 2026, at $1,507.65.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Government of Canada: CPP monthly payment amounts",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "4394ffe95987",
+      "value": "$1,507.65",
+      "context": "Sixty percent of $1,507.65 is $904.59, which is exactly the published survivor maximum at 65 and older.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Government of Canada: CPP monthly payment amounts",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "41f10b2ba863",
+      "value": "$904.59",
+      "context": "Sixty percent of $1,507.65 is $904.59, which is exactly the published survivor maximum at 65 and older.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [
+        "1507.65*0.60"
+      ],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "our arithmetic: 0.60 x $1,507.65 = $904.59"
+      }
+    },
+    {
+      "id": "4ec45497349c",
+      "value": "65",
+      "context": "Sixty percent of $1,507.65 is $904.59, which is exactly the published survivor maximum at 65 and older.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-survivor-pension.html",
+      "sourceName": "Government of Canada: CPP survivor's pension",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "b41e978c9fdb",
+      "value": "65",
+      "context": "It means the January 2026 ceiling for a survivor 65 or older, with no other CPP benefit, is 60% of the January 2026 retirement ceiling, not a second copy of the retirement ceiling.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-survivor-pension.html",
+      "sourceName": "Government of Canada: CPP survivor's pension",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "d34a32f8cbd1",
+      "value": "60%",
+      "context": "It means the January 2026 ceiling for a survivor 65 or older, with no other CPP benefit, is 60% of the January 2026 retirement ceiling, not a second copy of the retirement ceiling.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-survivor-pension.html",
+      "sourceName": "Government of Canada: CPP survivor's pension",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "709aedaec06b",
+      "value": "$9,642.48",
+      "context": "Turned into a year, those monthly maximums are $9,642.48 under 65 and $10,855.08 at 65 and older.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [
+        "803.54*12"
+      ],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "our arithmetic: monthly maximum x 12"
+      }
+    },
+    {
+      "id": "dd0366de35a7",
+      "value": "65",
+      "context": "Turned into a year, those monthly maximums are $9,642.48 under 65 and $10,855.08 at 65 and older.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-survivor-pension.html",
+      "sourceName": "Government of Canada: CPP survivor's pension",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "ba3734496be2",
+      "value": "$10,855.08",
+      "context": "Turned into a year, those monthly maximums are $9,642.48 under 65 and $10,855.08 at 65 and older.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [
+        "904.59*12"
+      ],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "our arithmetic: monthly maximum x 12"
+      }
+    },
+    {
+      "id": "2c9d70846619",
+      "value": "$6,668.40",
+      "context": "The July 2026 averages, annualized the same way, are $6,668.40 and $4,042.92.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [
+        "555.70*12"
+      ],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "our arithmetic: July 2026 average x 12"
+      }
+    },
+    {
+      "id": "1caeef7fa5a5",
+      "value": "$4,042.92",
+      "context": "The July 2026 averages, annualized the same way, are $6,668.40 and $4,042.92.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [
+        "336.91*12"
+      ],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "our arithmetic: July 2026 average x 12"
+      }
+    },
+    {
+      "id": "f557e3b1d789",
+      "value": "65",
+      "context": "The under-65 average is higher than the 65-and-older average because the formulas differ: under 65 includes a flat rate, and at 65 or older the payment is 60% with no flat rate.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-survivor-pension.html",
+      "sourceName": "Government of Canada: CPP survivor's pension",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "ad231ef6e91b",
+      "value": "60%",
+      "context": "The under-65 average is higher than the 65-and-older average because the formulas differ: under 65 includes a flat rate, and at 65 or older the payment is 60% with no flat rate.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-survivor-pension.html",
+      "sourceName": "Government of Canada: CPP survivor's pension",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "748891f0840d",
+      "value": "65",
+      "context": "A small contributor record can therefore produce a larger survivor payment before 65 than after.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-survivor-pension.html",
+      "sourceName": "Government of Canada: CPP survivor's pension",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "fe9b623c176d",
+      "value": "65",
+      "context": "That is why the payment table can show a combined survivor's and retirement pension at 65 with a maximum of $1,531.56, above the $1,507.65 retirement maximum.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Government of Canada: CPP monthly payment amounts",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "c15e1c7c8198",
+      "value": "$1,531.56",
+      "context": "That is why the payment table can show a combined survivor's and retirement pension at 65 with a maximum of $1,531.56, above the $1,507.65 retirement maximum.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Government of Canada: CPP monthly payment amounts",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "066ba1ec9c77",
+      "value": "$1,507.65",
+      "context": "That is why the payment table can show a combined survivor's and retirement pension at 65 with a maximum of $1,531.56, above the $1,507.65 retirement maximum.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Government of Canada: CPP monthly payment amounts",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "cd1078719628",
+      "value": "$1,086.16",
+      "context": "The July 2026 average for new beneficiaries of that combined pension is $1,086.16.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Government of Canada: CPP monthly payment amounts",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "16a631468ec5",
+      "value": "$1,372.71",
+      "context": "The combined survivor's pension and disability benefit is listed at an average of $1,372.71 and a maximum of $1,756.14.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Government of Canada: CPP monthly payment amounts",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "9d570b377a38",
+      "value": "$1,756.14",
+      "context": "The combined survivor's pension and disability benefit is listed at an average of $1,372.71 and a maximum of $1,756.14.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Government of Canada: CPP monthly payment amounts",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "3038931ffa31",
+      "value": "$1,000,",
+      "context": "Suppose the contributor's age-65 retirement pension would have been $1,000, which is an illustration, not a published pension.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "the sentence labels this as an example or illustration, not a published file"
+      }
+    },
+    {
+      "id": "a4c9810ebe09",
+      "value": "65",
+      "context": "In this illustration, a survivor aged 65 or older who is not receiving another CPP benefit would be at 60% of that amount, $600 a month, under the formula on the survivor page.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "the sentence labels this as an example or illustration, not a published file"
+      }
+    },
+    {
+      "id": "257fef220e28",
+      "value": "60%",
+      "context": "In this illustration, a survivor aged 65 or older who is not receiving another CPP benefit would be at 60% of that amount, $600 a month, under the formula on the survivor page.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "the sentence labels this as an example or illustration, not a published file"
+      }
+    },
+    {
+      "id": "41c565c85427",
+      "value": "$600",
+      "context": "In this illustration, a survivor aged 65 or older who is not receiving another CPP benefit would be at 60% of that amount, $600 a month, under the formula on the survivor page.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "the sentence labels this as an example or illustration, not a published file"
+      }
+    },
+    {
+      "id": "93ef2df6553b",
+      "value": "$600",
+      "context": "In this illustration, a survivor who is already receiving their own retirement pension does not add that $600 to that pension.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "the sentence labels this as an example or illustration, not a published file"
+      }
+    },
+    {
+      "id": "424c66fafaf8",
+      "value": "12",
+      "context": "The yearly column is our multiplication by 12.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [
+        "months-in-year"
+      ],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "our arithmetic: 12 months used to annualize a published monthly amount"
+      }
+    },
+    {
+      "id": "217922739b31",
+      "value": "$904.59",
+      "context": "What this page adds: one table of the published 2026 survivor amounts by age and by whether a retirement or disability pension is already in pay, our check that $904.59 is 60% of the $1,507.65 retirement maximum, and a document list for the spouse, the estate and the child.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Government of Canada: CPP monthly payment amounts",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "2db74790d1c6",
+      "value": "60%",
+      "context": "What this page adds: one table of the published 2026 survivor amounts by age and by whether a retirement or disability pension is already in pay, our check that $904.59 is 60% of the $1,507.65 retirement maximum, and a document list for the spouse, the estate and the child.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-survivor-pension.html",
+      "sourceName": "Government of Canada: CPP survivor's pension",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "f68d4f1d0f23",
+      "value": "$1,507.65",
+      "context": "What this page adds: one table of the published 2026 survivor amounts by age and by whether a retirement or disability pension is already in pay, our check that $904.59 is 60% of the $1,507.65 retirement maximum, and a document list for the spouse, the estate and the child.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Government of Canada: CPP monthly payment amounts",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "fbd529d630c2",
+      "value": "12",
+      "context": "The yearly column is 12 times the monthly figure, not a separate official rate.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [
+        "months-in-year"
+      ],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "our arithmetic: 12 months used to annualize a published monthly amount"
+      }
+    },
+    {
+      "id": "a26b80fe4202",
+      "value": "November 30, 2026",
+      "context": "CPP survivor situations from the 2026 payment table, reviewed November 30, 2026 (averages are for new beneficiaries, July 2026; maximums are for benefits beginning in January 2026)",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "date these pages were re-read: 2026-11-30"
+      }
+    },
+    {
+      "id": "8a921dec5a87",
+      "value": "65",
+      "context": "Survivor younger than 65, the survivor pension on its own $555.70 $803.54 $9,642.48",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-survivor-pension.html",
+      "sourceName": "Government of Canada: CPP survivor's pension",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "3103a3725ffb",
+      "value": "$555.70",
+      "context": "Survivor younger than 65, the survivor pension on its own $555.70 $803.54 $9,642.48",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Government of Canada: CPP monthly payment amounts",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "66de4ea092e9",
+      "value": "$803.54",
+      "context": "Survivor younger than 65, the survivor pension on its own $555.70 $803.54 $9,642.48",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Government of Canada: CPP monthly payment amounts",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "779ae0482566",
+      "value": "$9,642.48",
+      "context": "Survivor younger than 65, the survivor pension on its own $555.70 $803.54 $9,642.48",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [
+        "803.54*12"
+      ],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "our arithmetic: $803.54 x 12"
+      }
+    },
+    {
+      "id": "fa5cece86e96",
+      "value": "65",
+      "context": "Survivor 65 and older, the survivor pension on its own $336.91 $904.59 $10,855.08",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-survivor-pension.html",
+      "sourceName": "Government of Canada: CPP survivor's pension",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "a78b1e77a0d1",
+      "value": "$336.91",
+      "context": "Survivor 65 and older, the survivor pension on its own $336.91 $904.59 $10,855.08",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Government of Canada: CPP monthly payment amounts",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "b9f5bd7bb6e0",
+      "value": "$904.59",
+      "context": "Survivor 65 and older, the survivor pension on its own $336.91 $904.59 $10,855.08",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Government of Canada: CPP monthly payment amounts",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "6c3b4d3e8aed",
+      "value": "$10,855.08",
+      "context": "Survivor 65 and older, the survivor pension on its own $336.91 $904.59 $10,855.08",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [
+        "904.59*12"
+      ],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "our arithmetic: $904.59 x 12"
+      }
+    },
+    {
+      "id": "16cd92eb59be",
+      "value": "65",
+      "context": "Combined survivor's and retirement pension at age 65 $1,086.16 $1,531.56 $18,378.72",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-survivor-pension.html",
+      "sourceName": "Government of Canada: CPP survivor's pension",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "bbdbdd510e7a",
+      "value": "$1,086.16",
+      "context": "Combined survivor's and retirement pension at age 65 $1,086.16 $1,531.56 $18,378.72",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Government of Canada: CPP monthly payment amounts",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "60428ec41334",
+      "value": "$1,531.56",
+      "context": "Combined survivor's and retirement pension at age 65 $1,086.16 $1,531.56 $18,378.72",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Government of Canada: CPP monthly payment amounts",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "04bfb2a8e279",
+      "value": "$18,378.72",
+      "context": "Combined survivor's and retirement pension at age 65 $1,086.16 $1,531.56 $18,378.72",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [
+        "1531.56*12"
+      ],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "our arithmetic: $1,531.56 x 12"
+      }
+    },
+    {
+      "id": "1e8c238885b0",
+      "value": "$1,372.71",
+      "context": "Combined survivor's pension and disability benefit $1,372.71 $1,756.14 $21,073.68",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Government of Canada: CPP monthly payment amounts",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "a08c1348506a",
+      "value": "$1,756.14",
+      "context": "Combined survivor's pension and disability benefit $1,372.71 $1,756.14 $21,073.68",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Government of Canada: CPP monthly payment amounts",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "be4898ca6893",
+      "value": "$21,073.68",
+      "context": "Combined survivor's pension and disability benefit $1,372.71 $1,756.14 $21,073.68",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [
+        "1756.14*12"
+      ],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "our arithmetic: $1,756.14 x 12"
+      }
+    },
+    {
+      "id": "587ff0b1e330",
+      "value": "18",
+      "context": "Two children under 18, each at the 2026 flat rate of $307.81, are $615.62 a month between them.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-childrens-benefit.html",
+      "sourceName": "Government of Canada: CPP benefits for children under 25",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "c468073df15f",
+      "value": "$307.81",
+      "context": "Two children under 18, each at the 2026 flat rate of $307.81, are $615.62 a month between them.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-childrens-benefit.html",
+      "sourceName": "Government of Canada: CPP benefits for children under 25",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "a5f1413d1fe9",
+      "value": "$615.62",
+      "context": "Two children under 18, each at the 2026 flat rate of $307.81, are $615.62 a month between them.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [
+        "307.81*2"
+      ],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "our arithmetic: $307.81 x 2"
+      }
+    },
+    {
+      "id": "1ab26a147aa1",
+      "value": "$307.81",
+      "context": "Adding one child's $307.81 to a surviving spouse's under-65 maximum of $803.54 produces $1,111.35 a month moving into that example household.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-childrens-benefit.html",
+      "sourceName": "Government of Canada: CPP benefits for children under 25",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "a09107e60914",
+      "value": "$803.54",
+      "context": "Adding one child's $307.81 to a surviving spouse's under-65 maximum of $803.54 produces $1,111.35 a month moving into that example household.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Government of Canada: CPP monthly payment amounts",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "127ba3ab4068",
+      "value": "$1,111.35",
+      "context": "Adding one child's $307.81 to a surviving spouse's under-65 maximum of $803.54 produces $1,111.35 a month moving into that example household.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [
+        "803.54+307.81"
+      ],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "our arithmetic: $803.54 + $307.81"
+      }
+    },
+    {
+      "id": "a70e0606af07",
+      "value": "$2,500",
+      "context": "Who gets the death benefit, and when is it more than $2,500?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "7d3087777deb",
+      "value": "$2,500",
+      "context": "The estate gets it first, and some estates get a second $2,500.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "9f303e2b7e4e",
+      "value": "January 1, 2025",
+      "context": "For deaths on or after January 1, 2025, the death-benefit page says the payment is a basic amount of $2,500 plus a possible top-up of $2,500, and that the maximum benefit is $5,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "af39e066b24d",
+      "value": "$2,500",
+      "context": "For deaths on or after January 1, 2025, the death-benefit page says the payment is a basic amount of $2,500 plus a possible top-up of $2,500, and that the maximum benefit is $5,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "f7437cf07507",
+      "value": "$2,500,",
+      "context": "For deaths on or after January 1, 2025, the death-benefit page says the payment is a basic amount of $2,500 plus a possible top-up of $2,500, and that the maximum benefit is $5,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "d4b62208f346",
+      "value": "$5,000",
+      "context": "For deaths on or after January 1, 2025, the death-benefit page says the payment is a basic amount of $2,500 plus a possible top-up of $2,500, and that the maximum benefit is $5,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "6e8d1eedec10",
+      "value": "$2,620.72",
+      "context": "The payment-amounts table lists the death benefit as a one-time payment, with an average of $2,620.72 and a maximum column of $2,500.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Government of Canada: CPP monthly payment amounts",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "e331c7a5bf22",
+      "value": "$2,500",
+      "context": "The payment-amounts table lists the death benefit as a one-time payment, with an average of $2,620.72 and a maximum column of $2,500.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Government of Canada: CPP monthly payment amounts",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "75dea132c3c1",
+      "value": "$2,500",
+      "context": "A footnote says the estate of a contributor who dies before collecting a retirement or disability pension, and who does not leave a survivor, is entitled to an additional $2,500.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "f9b7343926c7",
+      "value": "$5,000",
+      "context": "Read the average beside that footnote and beside the $5,000 maximum on the death-benefit page.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "44470290f3da",
+      "value": "$2,500",
+      "context": "Do not treat $2,500 as the only figure, and do not treat $2,620.72 as a cap.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "bb2b9be1efa6",
+      "value": "$2,620.72",
+      "context": "Do not treat $2,500 as the only figure, and do not treat $2,620.72 as a cap.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Government of Canada: CPP monthly payment amounts",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "d6cc69ee377b",
+      "value": "60",
+      "context": "The page says the executor should apply within 60 days of the date of death.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "355ba8cbf460",
+      "value": "$307.81",
+      "context": "For 2026 the maximum is $307.81 a month for a child under 18, $307.81 for a student aged 18 to 25 in school full time, and $153.91 for a student in that age range attending part time.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-childrens-benefit.html",
+      "sourceName": "Government of Canada: CPP benefits for children under 25",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "37f7e06c859a",
+      "value": "18",
+      "context": "For 2026 the maximum is $307.81 a month for a child under 18, $307.81 for a student aged 18 to 25 in school full time, and $153.91 for a student in that age range attending part time.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-childrens-benefit.html",
+      "sourceName": "Government of Canada: CPP benefits for children under 25",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "3732ba304bce",
+      "value": "25",
+      "context": "For 2026 the maximum is $307.81 a month for a child under 18, $307.81 for a student aged 18 to 25 in school full time, and $153.91 for a student in that age range attending part time.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-childrens-benefit.html",
+      "sourceName": "Government of Canada: CPP benefits for children under 25",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "94b5950aced9",
+      "value": "$153.91",
+      "context": "For 2026 the maximum is $307.81 a month for a child under 18, $307.81 for a student aged 18 to 25 in school full time, and $153.91 for a student in that age range attending part time.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-childrens-benefit.html",
+      "sourceName": "Government of Canada: CPP benefits for children under 25",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "9cbbf2f516f9",
+      "value": "$3,693.72",
+      "context": "Over a year, the full flat rate is $3,693.72 and the part-time rate is $1,846.92, our multiplication.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [
+        "307.81*12"
+      ],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "our arithmetic: flat monthly rate x 12"
+      }
+    },
+    {
+      "id": "2ef0e056a141",
+      "value": "$1,846.92",
+      "context": "Over a year, the full flat rate is $3,693.72 and the part-time rate is $1,846.92, our multiplication.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [
+        "153.91*12"
+      ],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "our arithmetic: flat monthly rate x 12"
+      }
+    },
+    {
+      "id": "e245602ead6a",
+      "value": "18",
+      "context": "The child must be under 18, or a student from 18 through 25 attending a recognized school, college or university full time or part time.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-childrens-benefit.html",
+      "sourceName": "Government of Canada: CPP benefits for children under 25",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "6bc2cac1d8a4",
+      "value": "25",
+      "context": "The child must be under 18, or a student from 18 through 25 attending a recognized school, college or university full time or part time.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-childrens-benefit.html",
+      "sourceName": "Government of Canada: CPP benefits for children under 25",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "a94aeb555067",
+      "value": "21",
+      "context": "The child must be the contributor's natural child, a child the contributor adopted legally or in fact before age 21, or a child who lived with the contributor and was under the contributor's decision-making responsibility before age 21.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-childrens-benefit.html",
+      "sourceName": "Government of Canada: CPP benefits for children under 25",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "37043899d0a4",
+      "value": "65",
+      "context": "If the disabled contributor is 65 or older and the child stops attending school, eligibility for that child's benefit ends.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-survivor-pension.html",
+      "sourceName": "Government of Canada: CPP survivor's pension",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "a61a61451c7d",
+      "value": "65",
+      "context": "A disability benefit that converted to a retirement pension at 65 can still support the child's benefit under the third branch the page lists.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-survivor-pension.html",
+      "sourceName": "Government of Canada: CPP survivor's pension",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "2324d54abfb9",
+      "value": "12",
+      "context": "The Canada Pension Plan can make back payments for up to 12 months, which the page counts as 11 months plus the month you apply.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-survivor-pension.html",
+      "sourceName": "Government of Canada: CPP survivor's pension",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "2d047a43e6ea",
+      "value": "11",
+      "context": "The Canada Pension Plan can make back payments for up to 12 months, which the page counts as 11 months plus the month you apply.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-survivor-pension.html",
+      "sourceName": "Government of Canada: CPP survivor's pension",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "57be5f901953",
+      "value": "12",
+      "context": "From a complete application, the page says the first payment takes about 6 to 12 weeks.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-survivor-pension.html",
+      "sourceName": "Government of Canada: CPP survivor's pension",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "4f1ca01d1b69",
+      "value": "18",
+      "context": "The same form covers a child of the deceased who is under 18.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-childrens-benefit.html",
+      "sourceName": "Government of Canada: CPP benefits for children under 25",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "2f20de3f5164",
+      "value": "18",
+      "context": "A student aged 18 to 25 uses ISP-1402, including to show enrolment, or uploads proof of enrolment in the account.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-childrens-benefit.html",
+      "sourceName": "Government of Canada: CPP benefits for children under 25",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "8e72bf075f44",
+      "value": "25",
+      "context": "A student aged 18 to 25 uses ISP-1402, including to show enrolment, or uploads proof of enrolment in the account.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-childrens-benefit.html",
+      "sourceName": "Government of Canada: CPP benefits for children under 25",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "ef12fbb157d5",
+      "value": "18",
+      "context": "The click-path for that student application is \"Apply for CPP child(ren)'s benefit aged 18 to 25.\"",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-childrens-benefit.html",
+      "sourceName": "Government of Canada: CPP benefits for children under 25",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "68d73180b228",
+      "value": "25",
+      "context": "The click-path for that student application is \"Apply for CPP child(ren)'s benefit aged 18 to 25.\"",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-childrens-benefit.html",
+      "sourceName": "Government of Canada: CPP benefits for children under 25",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "555a2d0e7e3c",
+      "value": "18",
+      "context": "Children's benefits for a child of a disabled contributor, under 18, use ISP-1152, or section F of the disability application ISP-1151.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-childrens-benefit.html",
+      "sourceName": "Government of Canada: CPP benefits for children under 25",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "96aa7a0cec01",
+      "value": "18",
+      "context": "A child under 18 who lives independently and can handle their own benefits may apply without a parent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-childrens-benefit.html",
+      "sourceName": "Government of Canada: CPP benefits for children under 25",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "78f2947e69ee",
+      "value": "12",
+      "context": "The children's page uses the same 12-month back-pay limit, again counted as 11 months plus the month of application.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-childrens-benefit.html",
+      "sourceName": "Government of Canada: CPP benefits for children under 25",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "f19e5484de4b",
+      "value": "11",
+      "context": "The children's page uses the same 12-month back-pay limit, again counted as 11 months plus the month of application.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-childrens-benefit.html",
+      "sourceName": "Government of Canada: CPP benefits for children under 25",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "1c91bf691ef1",
+      "value": "12",
+      "context": "Build one envelope, or one upload set, so the 12-month clock is not spent hunting for a number.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-survivor-pension.html",
+      "sourceName": "Government of Canada: CPP survivor's pension",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "1a5925546c38",
+      "value": "12",
+      "context": "For a separated legal spouse: whether a credit split was approved in January 2025 or later, and whether you had reunited for 12 months or more immediately before the death.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-survivor-pension.html",
+      "sourceName": "Government of Canada: CPP survivor's pension",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "09f02aa3eee9",
+      "value": "18",
+      "context": "For a child under 18: the relationship to the contributor, and the name of the person with decision-making responsibility, unless the child lives independently and is applying alone.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-childrens-benefit.html",
+      "sourceName": "Government of Canada: CPP benefits for children under 25",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "ad16e783b3dc",
+      "value": "18",
+      "context": "For a student 18 to 25: proof of enrolment, or the signed ISP-1402 declaration.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-childrens-benefit.html",
+      "sourceName": "Government of Canada: CPP benefits for children under 25",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "664e20c349af",
+      "value": "25",
+      "context": "For a student 18 to 25: proof of enrolment, or the signed ISP-1402 declaration.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-childrens-benefit.html",
+      "sourceName": "Government of Canada: CPP benefits for children under 25",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "5d3e4223e6ec",
+      "value": "18",
+      "context": "The form that matches the payment: ISP1300 for the survivor pension and for a child of the deceased under 18, ISP1200 for the death benefit, ISP-1402 for a student, ISP-1152 or ISP-1151 section F for a child of a disabled contributor.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-childrens-benefit.html",
+      "sourceName": "Government of Canada: CPP benefits for children under 25",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "a2185e8d4425",
+      "value": "18",
+      "context": "Students aged 18 to 25 have to stay in school.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-childrens-benefit.html",
+      "sourceName": "Government of Canada: CPP benefits for children under 25",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "0dd4134162bf",
+      "value": "25",
+      "context": "Students aged 18 to 25 have to stay in school.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-childrens-benefit.html",
+      "sourceName": "Government of Canada: CPP benefits for children under 25",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "21aca1634fea",
+      "value": "12",
+      "context": "A credit split received and approved in January 2025 or later, for that same contributor, makes a separated legal spouse ineligible, unless you had reunited and lived together for 12 months or more immediately before the death.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-survivor-pension.html",
+      "sourceName": "Government of Canada: CPP survivor's pension",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "dfe362c6c8ec",
+      "value": "$803.54",
+      "context": "For a benefit beginning in January 2026, $803.54 a month under age 65 and $904.59 a month at 65 and older.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Government of Canada: CPP monthly payment amounts",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "594cdf392d15",
+      "value": "65",
+      "context": "For a benefit beginning in January 2026, $803.54 a month under age 65 and $904.59 a month at 65 and older.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-survivor-pension.html",
+      "sourceName": "Government of Canada: CPP survivor's pension",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "052ba800683b",
+      "value": "$904.59",
+      "context": "For a benefit beginning in January 2026, $803.54 a month under age 65 and $904.59 a month at 65 and older.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Government of Canada: CPP monthly payment amounts",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "a0e46eaa9c08",
+      "value": "$555.70",
+      "context": "New beneficiaries in July 2026 averaged $555.70 and $336.91.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Government of Canada: CPP monthly payment amounts",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "57e4047429b0",
+      "value": "$336.91",
+      "context": "New beneficiaries in July 2026 averaged $555.70 and $336.91.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Government of Canada: CPP monthly payment amounts",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "f9bf8e57a127",
+      "value": "65",
+      "context": "The published combined maximum at 65, for a January 2026 start, is $1,531.56 a month.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-survivor-pension.html",
+      "sourceName": "Government of Canada: CPP survivor's pension",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "28b61f778c1b",
+      "value": "$1,531.56",
+      "context": "The published combined maximum at 65, for a January 2026 start, is $1,531.56 a month.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Government of Canada: CPP monthly payment amounts",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "2023c167c4ee",
+      "value": "$2,500",
+      "context": "A basic $2,500.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "c80a2ee193ae",
+      "value": "January 1, 2025",
+      "context": "Deaths on or after January 1, 2025 can add a top-up of $2,500, for a maximum of $5,000, if the deceased never received a CPP or QPP disability benefit, post-retirement disability benefit or retirement pension, and no survivor is eligible for a survivor's pension.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "c026bf702680",
+      "value": "$2,500,",
+      "context": "Deaths on or after January 1, 2025 can add a top-up of $2,500, for a maximum of $5,000, if the deceased never received a CPP or QPP disability benefit, post-retirement disability benefit or retirement pension, and no survivor is eligible for a survivor's pension.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "95d620190d90",
+      "value": "$5,000,",
+      "context": "Deaths on or after January 1, 2025 can add a top-up of $2,500, for a maximum of $5,000, if the deceased never received a CPP or QPP disability benefit, post-retirement disability benefit or retirement pension, and no survivor is eligible for a survivor's pension.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "7a3b9bba85df",
+      "value": "60",
+      "context": "The estate applies, and the executor should do it within 60 days.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "43a9947e2590",
+      "value": "$307.81",
+      "context": "$307.81 a month in 2026 for a child under 18 or a full-time student aged 18 to 25, and $153.91 a month for a part-time student in that age range.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-childrens-benefit.html",
+      "sourceName": "Government of Canada: CPP benefits for children under 25",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "18e8936f5cb1",
+      "value": "18",
+      "context": "$307.81 a month in 2026 for a child under 18 or a full-time student aged 18 to 25, and $153.91 a month for a part-time student in that age range.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-childrens-benefit.html",
+      "sourceName": "Government of Canada: CPP benefits for children under 25",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "ce4a4e591d95",
+      "value": "25",
+      "context": "$307.81 a month in 2026 for a child under 18 or a full-time student aged 18 to 25, and $153.91 a month for a part-time student in that age range.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-childrens-benefit.html",
+      "sourceName": "Government of Canada: CPP benefits for children under 25",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "32d294404db1",
+      "value": "$153.91",
+      "context": "$307.81 a month in 2026 for a child under 18 or a full-time student aged 18 to 25, and $153.91 a month for a part-time student in that age range.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-childrens-benefit.html",
+      "sourceName": "Government of Canada: CPP benefits for children under 25",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "10c5755b3ba3",
+      "value": "12",
+      "context": "Back pay is limited to 12 months.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-survivor-pension.html",
+      "sourceName": "Government of Canada: CPP survivor's pension",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "ddc345814c25",
+      "value": "12",
+      "context": "Up to 12 months, counted as 11 months plus the month you apply, and no earlier than the month after the death.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-survivor-pension.html",
+      "sourceName": "Government of Canada: CPP survivor's pension",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "d45a4668726b",
+      "value": "11",
+      "context": "Up to 12 months, counted as 11 months plus the month you apply, and no earlier than the month after the death.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-survivor-pension.html",
+      "sourceName": "Government of Canada: CPP survivor's pension",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    },
+    {
+      "id": "fe07d976a61a",
+      "value": "12",
+      "context": "The first payment after a complete application takes about 6 to 12 weeks.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-survivor-pension.html",
+      "sourceName": "Government of Canada: CPP survivor's pension",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 c (fresh, not the drafter)",
+        "note": "page text fetched 2026-11-30 states this value for this program and period"
+      }
+    }
+  ]
+}
