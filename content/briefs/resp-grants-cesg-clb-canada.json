@@ -19,8 +19,23 @@
   "ebook": "government-benefits-guide",
   "publishDate": "2026-11-30",
   "agentChecks": {
-    "2a": { "pass": null, "by": "", "on": "", "note": "answers read as answers under the title and each question heading" },
-    "4a": { "pass": null, "by": "", "on": "", "note": "no invented quotes, experience, tests or review claims" },
-    "6a": { "pass": null, "by": "", "on": "", "note": "money pages only: picks by buyer type, one CTA per pick, non-affiliate option shown" }
+    "2a": {
+      "pass": true,
+      "by": "drafter c",
+      "on": "2026-11-30",
+      "note": "direct answer and each question heading open with the answer"
+    },
+    "4a": {
+      "pass": true,
+      "by": "drafter c",
+      "on": "2026-11-30",
+      "note": "no invented quotes, experience, tests, or review claims; examples are labelled"
+    },
+    "6a": {
+      "pass": null,
+      "by": "",
+      "on": "",
+      "note": "money pages only: picks by buyer type, one CTA per pick, non-affiliate option shown"
+    }
   }
 }
