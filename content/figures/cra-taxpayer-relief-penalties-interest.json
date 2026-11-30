@@ -1,0 +1,565 @@
+{
+  "slug": "cra-taxpayer-relief-penalties-interest",
+  "publishDate": "2026-11-30",
+  "figures": [
+    {
+      "id": "d40607666fdf",
+      "value": "10",
+      "context": "This guide, in our filing and CRA hub , is the form, the 10-year window, the circumstances the CRA lists, and what a \"no\" leaves you.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/about-canada-revenue-agency-cra/complaints-disputes/cancel-waive-penalties-interest/who-can-apply.html",
+      "sourceName": "Canada Revenue Agency: Who can apply for penalty and interest relief",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Drafter read the page on 2026-11-30. Needle: any of the 10 calendar years before the year in which you make a request. Checker must set match."
+      }
+    },
+    {
+      "id": "394b421c91c2",
+      "value": "January 1",
+      "context": "The window moves every January 1.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/about-canada-revenue-agency-cra/complaints-disputes/limitation-period-on-exercising-discretion-deadline-requesting-relief.html",
+      "sourceName": "Canada Revenue Agency: Limitation period for taxpayer relief",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Drafter read the page on 2026-11-30. Needle: The 10-year limitation period rolls forward every January 1. Checker must set match."
+      }
+    },
+    {
+      "id": "f4140cf66c56",
+      "value": "16",
+      "context": "The current average processing time on the CRA's page is about 16 months.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/about-canada-revenue-agency-cra/complaints-disputes/cancel-waive-penalties-interest.html",
+      "sourceName": "Canada Revenue Agency: Cancel or waive penalties and interest",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Drafter read the page on 2026-11-30. Needle: the current average processing time is approximately 16 months. Checker must set match."
+      }
+    },
+    {
+      "id": "a1bef40c259a",
+      "value": "30",
+      "context": "A second review comes before Federal Court, and the Court filing is 30 calendar days from the day you received the decision.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/about-canada-revenue-agency-cra/complaints-disputes/cancel-waive-penalties-interest/after-you-apply.html",
+      "sourceName": "Canada Revenue Agency: After you apply for penalty and interest relief",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Drafter read the page on 2026-11-30. Needle: within 30 days / 30 calendar days of the date you received the CRA decision. Checker must set match."
+      }
+    },
+    {
+      "id": "e409dc9c08f9",
+      "value": "10",
+      "context": "Penalties and interest outside the 10-year limit.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/about-canada-revenue-agency-cra/complaints-disputes/cancel-waive-penalties-interest/who-can-apply.html",
+      "sourceName": "Canada Revenue Agency: Who can apply for penalty and interest relief",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Drafter read the page on 2026-11-30. Needle: any of the 10 calendar years before the year in which you make a request. Checker must set match."
+      }
+    },
+    {
+      "id": "61a878b1cf03",
+      "value": "3.1",
+      "context": "Subsection 220(3.1) of the Income Tax Act is the authority.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-220.html",
+      "sourceName": "Justice Laws: Income Tax Act section 220",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Drafter read the page on 2026-11-30. Needle: Subsection 220(3.1): ten calendar years after the end of a taxation year. Checker must set match."
+      }
+    },
+    {
+      "id": "689982d68e63",
+      "value": "10",
+      "context": "The Who can apply page says the CRA will consider a penalty only if it relates to a tax year or fiscal period ending in any of the 10 calendar years before the year you make the request.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/about-canada-revenue-agency-cra/complaints-disputes/cancel-waive-penalties-interest/who-can-apply.html",
+      "sourceName": "Canada Revenue Agency: Who can apply for penalty and interest relief",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Drafter read the page on 2026-11-30. Needle: any of the 10 calendar years before the year in which you make a request. Checker must set match."
+      }
+    },
+    {
+      "id": "213e23c69095",
+      "value": "10",
+      "context": "The same page says that for interest, the CRA will consider only amounts that accrued during the 10 calendar years before the year of the request.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/about-canada-revenue-agency-cra/complaints-disputes/cancel-waive-penalties-interest/who-can-apply.html",
+      "sourceName": "Canada Revenue Agency: Who can apply for penalty and interest relief",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Drafter read the page on 2026-11-30. Needle: any of the 10 calendar years before the year in which you make a request. Checker must set match."
+      }
+    },
+    {
+      "id": "a4b8b2263765",
+      "value": "January 1, 2005",
+      "context": "Interest that accrued before January 1, 2005 cannot.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/about-canada-revenue-agency-cra/complaints-disputes/limitation-period-on-exercising-discretion-deadline-requesting-relief.html",
+      "sourceName": "Canada Revenue Agency: Limitation period for taxpayer relief",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Drafter read the page on 2026-11-30. Needle: Any interest that accrued before January 1, 2005, is not eligible for consideration (2015-request example). Checker must set match."
+      }
+    },
+    {
+      "id": "da67407b93f4",
+      "value": "10",
+      "context": "Both pages say the 10-year limit rolls forward every January 1.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/about-canada-revenue-agency-cra/complaints-disputes/cancel-waive-penalties-interest/who-can-apply.html",
+      "sourceName": "Canada Revenue Agency: Who can apply for penalty and interest relief",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Drafter read the page on 2026-11-30. Needle: any of the 10 calendar years before the year in which you make a request. Checker must set match."
+      }
+    },
+    {
+      "id": "1eda4f4750fb",
+      "value": "January 1",
+      "context": "Both pages say the 10-year limit rolls forward every January 1.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/about-canada-revenue-agency-cra/complaints-disputes/limitation-period-on-exercising-discretion-deadline-requesting-relief.html",
+      "sourceName": "Canada Revenue Agency: Limitation period for taxpayer relief",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Drafter read the page on 2026-11-30. Needle: The 10-year limitation period rolls forward every January 1. Checker must set match."
+      }
+    },
+    {
+      "id": "36fda8c3bdf5",
+      "value": "10",
+      "context": "On the limitation page, a taxpayer has 10 years from the end of the calendar year in which the tax year ended to ask for penalty relief.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/about-canada-revenue-agency-cra/complaints-disputes/limitation-period-on-exercising-discretion-deadline-requesting-relief.html",
+      "sourceName": "Canada Revenue Agency: Limitation period for taxpayer relief",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Drafter read the page on 2026-11-30. Needle: 10 years from the end of the calendar year in which the tax year ended; no authority when the year ended more than 10 years before the request year. Checker must set match."
+      }
+    },
+    {
+      "id": "a893ec005ac4",
+      "value": "10",
+      "context": "The Minister has no authority, that page says, when the tax year ended more than 10 years before the calendar year of the request.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/about-canada-revenue-agency-cra/complaints-disputes/limitation-period-on-exercising-discretion-deadline-requesting-relief.html",
+      "sourceName": "Canada Revenue Agency: Limitation period for taxpayer relief",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Drafter read the page on 2026-11-30. Needle: 10 years from the end of the calendar year in which the tax year ended; no authority when the year ended more than 10 years before the request year. Checker must set match."
+      }
+    },
+    {
+      "id": "cf849c955c46",
+      "value": "January 1, 2005",
+      "context": "2015 2005 and later 2005 and later, not before January 1, 2005 CRA limitation-period page, its published example",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/about-canada-revenue-agency-cra/complaints-disputes/limitation-period-on-exercising-discretion-deadline-requesting-relief.html",
+      "sourceName": "Canada Revenue Agency: Limitation period for taxpayer relief",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Drafter read the page on 2026-11-30. Needle: Any interest that accrued before January 1, 2005, is not eligible for consideration (2015-request example). Checker must set match."
+      }
+    },
+    {
+      "id": "237f84ce3294",
+      "value": "January 1, 2016",
+      "context": "Illustration for 2026, using the same subtraction 2016 and later 2016 and later, not before January 1, 2016 Not printed by the CRA as a 2026 example. 2026 minus 10 is 2016, the same step as 2023 minus 10 and 2015 minus 10",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 column applies the CRA's published subtraction (request year minus 10) and is labelled as not a CRA-printed 2026 example. model.py."
+      }
+    },
+    {
+      "id": "a2a2c003293c",
+      "value": "10",
+      "context": "Illustration for 2026, using the same subtraction 2016 and later 2016 and later, not before January 1, 2016 Not printed by the CRA as a 2026 example. 2026 minus 10 is 2016, the same step as 2023 minus 10 and 2015 minus 10",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 column applies the CRA's published subtraction (request year minus 10) and is labelled as not a CRA-printed 2026 example. model.py."
+      }
+    },
+    {
+      "id": "05039fdd4153",
+      "value": "10",
+      "context": "What this page adds: a window table that applies the CRA's published 10-year examples (a 2015 request covers 2005 and later; a 2023 request covers 2013 and later) to a request made in 2026, separating penalties from interest, plus a table of the documents the CRA tells you to attach to each circumstance it lists.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/about-canada-revenue-agency-cra/complaints-disputes/cancel-waive-penalties-interest/who-can-apply.html",
+      "sourceName": "Canada Revenue Agency: Who can apply for penalty and interest relief",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Drafter read the page on 2026-11-30. Needle: any of the 10 calendar years before the year in which you make a request. Checker must set match."
+      }
+    },
+    {
+      "id": "9271eb28bbf6",
+      "value": "December 31, 2016",
+      "context": "The 2016 tax year ended on December 31, 2016.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [
+        "qa/figs/2026-11-30/draft-a/model.py",
+        "expr: calendar year-end of the tax year named in the CRA examples"
+      ],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "An individual's taxation year is the calendar year, so the 2016 year ends December 31, 2016 and the 2015 year ends December 31, 2015. That end date is the Act's 'end of a taxation year' for the 10-calendar-year count. Checker must recompute."
+      }
+    },
+    {
+      "id": "d68e500490cc",
+      "value": "December 31, 2026",
+      "context": "Ten calendar years after that day is December 31, 2026, so a request made on or before December 31, 2026 is still inside subsection 220(3.1) for that year.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [
+        "qa/figs/2026-11-30/draft-a/model.py",
+        "expr: year_end.replace(year=year_end.year+10)"
+      ],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "ITA 220(3.1): the day that is ten calendar years after the year-end. December 31, 2016 + 10 calendar years = December 31, 2026. December 31, 2015 + 10 calendar years = December 31, 2025. Recomputed in model.py. Checker must recompute."
+      }
+    },
+    {
+      "id": "3ab2f7896493",
+      "value": "3.1",
+      "context": "Ten calendar years after that day is December 31, 2026, so a request made on or before December 31, 2026 is still inside subsection 220(3.1) for that year.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-220.html",
+      "sourceName": "Justice Laws: Income Tax Act section 220",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Drafter read the page on 2026-11-30. Needle: Subsection 220(3.1): ten calendar years after the end of a taxation year. Checker must set match."
+      }
+    },
+    {
+      "id": "decc6577f3b1",
+      "value": "December 31, 2015",
+      "context": "The 2015 tax year ended on December 31, 2015.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [
+        "qa/figs/2026-11-30/draft-a/model.py",
+        "expr: calendar year-end of the tax year named in the CRA examples"
+      ],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "An individual's taxation year is the calendar year, so the 2016 year ends December 31, 2016 and the 2015 year ends December 31, 2015. That end date is the Act's 'end of a taxation year' for the 10-calendar-year count. Checker must recompute."
+      }
+    },
+    {
+      "id": "101b42347c9d",
+      "value": "December 31, 2025",
+      "context": "Ten calendar years after that day is December 31, 2025, which has passed.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [
+        "qa/figs/2026-11-30/draft-a/model.py",
+        "expr: year_end.replace(year=year_end.year+10)"
+      ],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "ITA 220(3.1): the day that is ten calendar years after the year-end. December 31, 2016 + 10 calendar years = December 31, 2026. December 31, 2015 + 10 calendar years = December 31, 2025. Recomputed in model.py. Checker must recompute."
+      }
+    },
+    {
+      "id": "59985586dad8",
+      "value": "10",
+      "context": "The limitation page allows interest that accrued inside the 10 calendar years before the request year, for any tax year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/about-canada-revenue-agency-cra/complaints-disputes/limitation-period-on-exercising-discretion-deadline-requesting-relief.html",
+      "sourceName": "Canada Revenue Agency: Limitation period for taxpayer relief",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Drafter read the page on 2026-11-30. Needle: 10 years from the end of the calendar year in which the tax year ended; no authority when the year ended more than 10 years before the request year. Checker must set match."
+      }
+    },
+    {
+      "id": "574076f6881c",
+      "value": "December 31",
+      "context": "A fiscal period that does not end on December 31 needs the actual year-end, not the illustration column alone.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Shorthand for a non-calendar fiscal period. Not a CRA-published amount. The Act uses the actual year-end."
+      }
+    },
+    {
+      "id": "5ece2d4832a3",
+      "value": "December 31, 2026",
+      "context": "A period that ended on a day earlier in 2016 can reach its ten-year anniversary before December 31, 2026.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [
+        "qa/figs/2026-11-30/draft-a/model.py",
+        "expr: year_end.replace(year=year_end.year+10)"
+      ],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "ITA 220(3.1): the day that is ten calendar years after the year-end. December 31, 2016 + 10 calendar years = December 31, 2026. December 31, 2015 + 10 calendar years = December 31, 2025. Recomputed in model.py. Checker must recompute."
+      }
+    },
+    {
+      "id": "2590ab0307ae",
+      "value": "16",
+      "context": "The After you apply page says the current average processing time is approximately 16 months, and that your file may be shorter or longer depending on complexity, how many tax years are involved, how many programs are affected, and how complete the documents are.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/about-canada-revenue-agency-cra/complaints-disputes/cancel-waive-penalties-interest/after-you-apply.html",
+      "sourceName": "Canada Revenue Agency: After you apply for penalty and interest relief",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Drafter read the page on 2026-11-30. Needle: the current average processing time is approximately 16 months. Checker must set match."
+      }
+    },
+    {
+      "id": "48d0f4540897",
+      "value": "16",
+      "context": "The overview page says the same 16-month average.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/about-canada-revenue-agency-cra/complaints-disputes/cancel-waive-penalties-interest.html",
+      "sourceName": "Canada Revenue Agency: Cancel or waive penalties and interest",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Drafter read the page on 2026-11-30. Needle: the current average processing time is approximately 16 months. Checker must set match."
+      }
+    },
+    {
+      "id": "c15716f512e6",
+      "value": "30",
+      "context": "The CRA's Judicial review page says that if you believe the CRA did not exercise its discretion properly, you can apply to the Federal Court within 30 days of the date you received the decision.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/about-canada-revenue-agency-cra/complaints-disputes/judicial-review.html",
+      "sourceName": "Canada Revenue Agency: Judicial review",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Drafter read the page on 2026-11-30. Needle: within 30 days / 30 calendar days of the date you received the CRA decision. Checker must set match."
+      }
+    },
+    {
+      "id": "962c5aeabb22",
+      "value": "30",
+      "context": "The After you apply page says 30 calendar days from the day you received it, and recommends the second administrative review first.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/about-canada-revenue-agency-cra/complaints-disputes/cancel-waive-penalties-interest/after-you-apply.html",
+      "sourceName": "Canada Revenue Agency: After you apply for penalty and interest relief",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Drafter read the page on 2026-11-30. Needle: within 30 days / 30 calendar days of the date you received the CRA decision. Checker must set match."
+      }
+    },
+    {
+      "id": "096b0d817d21",
+      "value": "10",
+      "context": "The 2015 year ended more than 10 years before 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/about-canada-revenue-agency-cra/complaints-disputes/cancel-waive-penalties-interest/who-can-apply.html",
+      "sourceName": "Canada Revenue Agency: Who can apply for penalty and interest relief",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Drafter read the page on 2026-11-30. Needle: any of the 10 calendar years before the year in which you make a request. Checker must set match."
+      }
+    },
+    {
+      "id": "3fd06eafce5b",
+      "value": "16",
+      "context": "Can the request wait until the 16-month queue shrinks?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/about-canada-revenue-agency-cra/complaints-disputes/cancel-waive-penalties-interest/after-you-apply.html",
+      "sourceName": "Canada Revenue Agency: After you apply for penalty and interest relief",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Drafter read the page on 2026-11-30. Needle: the current average processing time is approximately 16 months. Checker must set match."
+      }
+    },
+    {
+      "id": "516a52ce3863",
+      "value": "10",
+      "context": "Waiting does not preserve a year that is about to fall out of the 10-year window.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/about-canada-revenue-agency-cra/complaints-disputes/cancel-waive-penalties-interest/who-can-apply.html",
+      "sourceName": "Canada Revenue Agency: Who can apply for penalty and interest relief",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Drafter read the page on 2026-11-30. Needle: any of the 10 calendar years before the year in which you make a request. Checker must set match."
+      }
+    },
+    {
+      "id": "4a9f98fdf0e4",
+      "value": "January 1",
+      "context": "The limit rolls forward every January 1, and interest keeps accruing during the review.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/about-canada-revenue-agency-cra/complaints-disputes/limitation-period-on-exercising-discretion-deadline-requesting-relief.html",
+      "sourceName": "Canada Revenue Agency: Limitation period for taxpayer relief",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Drafter read the page on 2026-11-30. Needle: The 10-year limitation period rolls forward every January 1. Checker must set match."
+      }
+    },
+    {
+      "id": "e8c9cd4c391f",
+      "value": "30",
+      "context": "The filing deadline is 30 days from the day you received the decision.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/about-canada-revenue-agency-cra/complaints-disputes/judicial-review.html",
+      "sourceName": "Canada Revenue Agency: Judicial review",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Drafter read the page on 2026-11-30. Needle: within 30 days / 30 calendar days of the date you received the CRA decision. Checker must set match."
+      }
+    }
+  ]
+}
