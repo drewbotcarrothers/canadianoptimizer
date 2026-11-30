@@ -988,8 +988,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the disability tax credit guide, which explains Form T2201 and transfers, then the Canada Disability Benefit guide. Eligibility rules and amounts link to Canada.ca for the period named.",
       "Disability insurance through work or privately is covered in the Insurance hub for disability and critical illness.",
     ],
-    decisions: ["Do I qualify for the disability tax credit?", "How do I complete Form T2201?", "Am I eligible for the Canada Disability Benefit?", "Should I open an RDSP?"],
-    startHere: ["disability-tax-credit-canada-guide", "canada-disability-benefit-guide"],
+    decisions: ["Do I qualify for the disability tax credit?", "How do I complete Form T2201?", "Am I eligible for the Canada Disability Benefit?", "How much RDSP grant and bond can I get?"],
+    startHere: ["disability-tax-credit-canada-guide", "canada-disability-benefit-guide", "rdsp-grants-bonds-canada"],
   },
   "government-benefits/employment-insurance": {
     intro: [
@@ -997,8 +997,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the EI benefits guide, which covers regular and special benefits and how other income is treated. Maximum insurable earnings, benefit rates and waiting periods link to Canada.ca for the year named.",
       "Self-employed Canadians can opt in to EI special benefits; the Earning More entrepreneur hub covers that choice.",
     ],
-    decisions: ["Do I qualify for EI?", "How much will EI pay, and for how long?", "What happens if I work while on claim?", "Which special benefits apply to me?"],
-    startHere: ["employment-insurance-benefits-canada"],
+    decisions: ["Do I qualify for EI?", "How much will EI pay, and for how long?", "Should I take standard or extended parental benefits?", "What happens if I work while on claim?"],
+    startHere: ["employment-insurance-benefits-canada", "maternity-parental-benefits-standard-vs-extended"],
   },
   "government-benefits/credits-low-income": {
     intro: [
