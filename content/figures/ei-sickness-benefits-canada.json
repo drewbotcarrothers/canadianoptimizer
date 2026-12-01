@@ -1,0 +1,2054 @@
+{
+  "slug": "ei-sickness-benefits-canada",
+  "publishDate": "2026-12-01",
+  "figures": [
+    {
+      "id": "b18ccc297485",
+      "value": "$729",
+      "context": "In 2026 the ceiling is $729 a week, for at most 26 weeks, and only after a medical certificate.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 weekly maximum on the sickness amount page."
+      }
+    },
+    {
+      "id": "e0d6b1dcad5e",
+      "value": "26",
+      "context": "In 2026 the ceiling is $729 a week, for at most 26 weeks, and only after a medical certificate.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Maximum weeks of sickness benefits. Also subsection 12(3) of the Act."
+      }
+    },
+    {
+      "id": "28aa89c61741",
+      "value": "26",
+      "context": "Service Canada can pay EI sickness benefits for up to 26 weeks at 55% of insurable earnings, and in 2026 that rate stops at $729 a week.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Maximum weeks of sickness benefits. Also subsection 12(3) of the Act."
+      }
+    },
+    {
+      "id": "7d371fafb43f",
+      "value": "55%",
+      "context": "Service Canada can pay EI sickness benefits for up to 26 weeks at 55% of insurable earnings, and in 2026 that rate stops at $729 a week.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Basic rate for sickness benefits."
+      }
+    },
+    {
+      "id": "7cc1add653de",
+      "value": "$729",
+      "context": "Service Canada can pay EI sickness benefits for up to 26 weeks at 55% of insurable earnings, and in 2026 that rate stops at $729 a week.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 weekly maximum on the sickness amount page."
+      }
+    },
+    {
+      "id": "0fa0c218f025",
+      "value": "600",
+      "context": "Qualifying takes 600 insured hours and a drop of more than 40% in regular weekly earnings for at least one week, plus a medical certificate.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/qualify.html",
+      "sourceName": "Service Canada, EI sickness qualify",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Insured hours required."
+      }
+    },
+    {
+      "id": "dd2f01189c62",
+      "value": "40%",
+      "context": "Qualifying takes 600 insured hours and a drop of more than 40% in regular weekly earnings for at least one week, plus a medical certificate.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/qualify.html",
+      "sourceName": "Service Canada, EI sickness qualify",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Regular weekly earnings must fall by more than 40%."
+      }
+    },
+    {
+      "id": "949f0e4ae144",
+      "value": "March 30, 2025",
+      "context": "On a new claim that starts from March 30, 2025 through October 9, 2027, the usual unpaid waiting week is waived.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/temporary-measures-for-major-economic-conditions.html",
+      "sourceName": "Service Canada, temporary EI measures",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Waiting-period waiver window for new claims."
+      }
+    },
+    {
+      "id": "40e3599a18b3",
+      "value": "October 9, 2027",
+      "context": "On a new claim that starts from March 30, 2025 through October 9, 2027, the usual unpaid waiting week is waived.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/temporary-measures-for-major-economic-conditions.html",
+      "sourceName": "Service Canada, temporary EI measures",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Waiting-period waiver window for new claims."
+      }
+    },
+    {
+      "id": "13d908931b25",
+      "value": "26",
+      "context": "The sickness overview states up to 26 weeks at 55%, to a maximum of $729 a week.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Maximum weeks of sickness benefits. Also subsection 12(3) of the Act."
+      }
+    },
+    {
+      "id": "645e5f94feb1",
+      "value": "55%",
+      "context": "The sickness overview states up to 26 weeks at 55%, to a maximum of $729 a week.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Basic rate for sickness benefits."
+      }
+    },
+    {
+      "id": "ba025a5c1472",
+      "value": "$729",
+      "context": "The sickness overview states up to 26 weeks at 55%, to a maximum of $729 a week.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 weekly maximum on the sickness amount page."
+      }
+    },
+    {
+      "id": "72e3bb644f29",
+      "value": "600",
+      "context": "The qualify page requires 600 insured hours, a drop of more than 40% in regular weekly earnings for at least one week, and that you would otherwise be available for work.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/qualify.html",
+      "sourceName": "Service Canada, EI sickness qualify",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Insured hours required."
+      }
+    },
+    {
+      "id": "870a64669fca",
+      "value": "40%",
+      "context": "The qualify page requires 600 insured hours, a drop of more than 40% in regular weekly earnings for at least one week, and that you would otherwise be available for work.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/qualify.html",
+      "sourceName": "Service Canada, EI sickness qualify",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Regular weekly earnings must fall by more than 40%."
+      }
+    },
+    {
+      "id": "c9b1b49bf708",
+      "value": "26",
+      "context": "The 26-week cap",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Maximum weeks of sickness benefits. Also subsection 12(3) of the Act."
+      }
+    },
+    {
+      "id": "9458e5bdcdd1",
+      "value": "40%",
+      "context": "Hours and the 40% test",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/qualify.html",
+      "sourceName": "Service Canada, EI sickness qualify",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Regular weekly earnings must fall by more than 40%."
+      }
+    },
+    {
+      "id": "564b6f325ad7",
+      "value": "26",
+      "context": "When 26 weeks is not the whole story",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Maximum weeks of sickness benefits. Also subsection 12(3) of the Act."
+      }
+    },
+    {
+      "id": "3f349414a1ad",
+      "value": "26",
+      "context": "Up to 26 weeks.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Maximum weeks of sickness benefits. Also subsection 12(3) of the Act."
+      }
+    },
+    {
+      "id": "bf6cbaec8c7e",
+      "value": "26",
+      "context": "Service Canada's overview says EI sickness benefits can provide up to 26 weeks of financial assistance if you cannot work for medical reasons.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Maximum weeks of sickness benefits. Also subsection 12(3) of the Act."
+      }
+    },
+    {
+      "id": "db1abe38a25a",
+      "value": "26",
+      "context": "The Employment Insurance Act, subsection 12(3) , sets the same maximum: benefits because of a prescribed illness, injury or quarantine may be paid for 26 weeks in a benefit period.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Maximum weeks of sickness benefits. Also subsection 12(3) of the Act."
+      }
+    },
+    {
+      "id": "4b84757eba61",
+      "value": "52",
+      "context": "The after-you-apply page says a claim is usually open for 52 weeks, and may be extended up to a maximum of two years.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/after-applying.html",
+      "sourceName": "Service Canada, after you apply",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "A claim is usually open for 52 weeks."
+      }
+    },
+    {
+      "id": "909a00998eae",
+      "value": "40%",
+      "context": "You qualify when you cannot work for medical reasons, your regular weekly earnings from work have fallen by more than 40% for at least one week, and you have 600 insured hours in the 52 weeks before the claim starts, or since your last claim if that stretch is shorter.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/qualify.html",
+      "sourceName": "Service Canada, EI sickness qualify",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Regular weekly earnings must fall by more than 40%."
+      }
+    },
+    {
+      "id": "90cbaee29838",
+      "value": "600",
+      "context": "You qualify when you cannot work for medical reasons, your regular weekly earnings from work have fallen by more than 40% for at least one week, and you have 600 insured hours in the 52 weeks before the claim starts, or since your last claim if that stretch is shorter.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/qualify.html",
+      "sourceName": "Service Canada, EI sickness qualify",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Insured hours required."
+      }
+    },
+    {
+      "id": "2136996941d3",
+      "value": "52",
+      "context": "You qualify when you cannot work for medical reasons, your regular weekly earnings from work have fallen by more than 40% for at least one week, and you have 600 insured hours in the 52 weeks before the claim starts, or since your last claim if that stretch is shorter.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/qualify.html",
+      "sourceName": "Service Canada, EI sickness qualify",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Qualifying window is 52 weeks, or since the last claim."
+      }
+    },
+    {
+      "id": "11876a9549d7",
+      "value": "52",
+      "context": "A claim in the past 52 weeks can mean you do not receive the full 26 weeks on the new file.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/qualify.html",
+      "sourceName": "Service Canada, EI sickness qualify",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Qualifying window is 52 weeks, or since the last claim."
+      }
+    },
+    {
+      "id": "2f9658c8c017",
+      "value": "26",
+      "context": "A claim in the past 52 weeks can mean you do not receive the full 26 weeks on the new file.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Maximum weeks of sickness benefits. Also subsection 12(3) of the Act."
+      }
+    },
+    {
+      "id": "8094bebb429d",
+      "value": "55%",
+      "context": "55% of average insurable weekly earnings, up to $729 a week in 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Basic rate for sickness benefits."
+      }
+    },
+    {
+      "id": "caa98476060f",
+      "value": "$729",
+      "context": "55% of average insurable weekly earnings, up to $729 a week in 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 weekly maximum on the sickness amount page."
+      }
+    },
+    {
+      "id": "d8a1bb7d8f68",
+      "value": "$729",
+      "context": "The amount page states both the rate and the year on the maximum: \"In 2026, the maximum amount is $729 a week.\" The basic-rate steps are on that page.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 weekly maximum on the sickness amount page."
+      }
+    },
+    {
+      "id": "cf93e41991a0",
+      "value": "55%",
+      "context": "Service Canada adds the insurable earnings from your best weeks, divides by the number of best weeks, and multiplies by 55%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Basic rate for sickness benefits."
+      }
+    },
+    {
+      "id": "3a9368da0a25",
+      "value": "14",
+      "context": "How many of them enter the average depends on the unemployment rate where you live, and the count is from 14 weeks to 22 weeks.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Best-weeks count is 14 to 22."
+      }
+    },
+    {
+      "id": "5ee1b849fbc8",
+      "value": "22",
+      "context": "How many of them enter the average depends on the unemployment rate where you live, and the count is from 14 weeks to 22 weeks.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Best-weeks count is 14 to 22."
+      }
+    },
+    {
+      "id": "7bfddf5cb64b",
+      "value": "$68,900",
+      "context": "The ceiling those earnings can reach in 2026 is the maximum insurable earnings of $68,900 on the CRA's EI premium rates and maximums page .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "Canada Revenue Agency, EI premium rates and maximums",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "CRA maximum insurable earnings, 2026 and 2027."
+      }
+    },
+    {
+      "id": "9386f2ae58e7",
+      "value": "$70,800",
+      "context": "The same CRA table prints maximum insurable earnings of $70,800 for 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "Canada Revenue Agency, EI premium rates and maximums",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "CRA maximum insurable earnings, 2026 and 2027."
+      }
+    },
+    {
+      "id": "cd35b67b31e5",
+      "value": "$25,921",
+      "context": "A family supplement can be added when annual net family income is $25,921 or less, there is at least one child under 18, and you or your spouse receive the Canada child benefit.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Family supplement income test and a child under 18."
+      }
+    },
+    {
+      "id": "5751f4c51c25",
+      "value": "18",
+      "context": "A family supplement can be added when annual net family income is $25,921 or less, there is at least one child under 18, and you or your spouse receive the Canada child benefit.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Family supplement income test and a child under 18."
+      }
+    },
+    {
+      "id": "fdc24cba16c4",
+      "value": "$729",
+      "context": "The week's total still cannot pass $729.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 weekly maximum on the sickness amount page."
+      }
+    },
+    {
+      "id": "c3fc2daae3ba",
+      "value": "March 30, 2025",
+      "context": "For a new claim that starts from March 30, 2025 through October 9, 2027, the waiting period is waived.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/temporary-measures-for-major-economic-conditions.html",
+      "sourceName": "Service Canada, temporary EI measures",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Waiting-period waiver window for new claims."
+      }
+    },
+    {
+      "id": "383918567907",
+      "value": "October 9, 2027",
+      "context": "For a new claim that starts from March 30, 2025 through October 9, 2027, the waiting period is waived.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/temporary-measures-for-major-economic-conditions.html",
+      "sourceName": "Service Canada, temporary EI measures",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Waiting-period waiver window for new claims."
+      }
+    },
+    {
+      "id": "60c6a65f1901",
+      "value": "October 9, 2027",
+      "context": "The waiver is not a permanent repeal, and the end date on the temporary-measures page is October 9, 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/temporary-measures-for-major-economic-conditions.html",
+      "sourceName": "Service Canada, temporary EI measures",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Waiting-period waiver window for new claims."
+      }
+    },
+    {
+      "id": "8e455189ec1a",
+      "value": "March 30, 2025",
+      "context": "The same temporary-measures page says separation earnings are not deducted when the claim, or the allocation, starts inside March 30, 2025 to October 9, 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/temporary-measures-for-major-economic-conditions.html",
+      "sourceName": "Service Canada, temporary EI measures",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Waiting-period waiver window for new claims."
+      }
+    },
+    {
+      "id": "f8e67ce8cdbc",
+      "value": "October 9, 2027",
+      "context": "The same temporary-measures page says separation earnings are not deducted when the claim, or the allocation, starts inside March 30, 2025 to October 9, 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/temporary-measures-for-major-economic-conditions.html",
+      "sourceName": "Service Canada, temporary EI measures",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Waiting-period waiver window for new claims."
+      }
+    },
+    {
+      "id": "4b422f00a652",
+      "value": "28",
+      "context": "The first payment arrives about 28 days after you apply, if you are eligible and the file is complete.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/after-applying.html",
+      "sourceName": "Service Canada, after you apply",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "First payment about 28 days after you apply."
+      }
+    },
+    {
+      "id": "1c023a48629b",
+      "value": "30",
+      "context": "If you are turned down, the page says you have 30 days after the decision is communicated to ask for a reconsideration.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/after-applying.html",
+      "sourceName": "Service Canada, after you apply",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Reconsideration within 30 days."
+      }
+    },
+    {
+      "id": "f1f6556f1d1c",
+      "value": "50",
+      "context": "You keep 50 cents of benefits for every dollar you earn, up to 90% of your previous weekly earnings.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/working-while-claim.html",
+      "sourceName": "ESDC, working while on claim",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Keep 50 cents of benefits per dollar earned."
+      }
+    },
+    {
+      "id": "a9c5be032eea",
+      "value": "90%",
+      "context": "You keep 50 cents of benefits for every dollar you earn, up to 90% of your previous weekly earnings.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/working-while-claim.html",
+      "sourceName": "ESDC, working while on claim",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "50-cent rule applies up to 90% of previous weekly earnings."
+      }
+    },
+    {
+      "id": "a74b34149325",
+      "value": "50",
+      "context": "If EI sickness and those payments land in the same week, and the employer is in the program, all of those earnings are deducted from EI, not at 50 cents per dollar.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/working-while-claim.html",
+      "sourceName": "ESDC, working while on claim",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Keep 50 cents of benefits per dollar earned."
+      }
+    },
+    {
+      "id": "51965d5b2a47",
+      "value": "50",
+      "context": "If the employer is not in the program, the page says the default 50-cents rule applies.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/working-while-claim-exception.html",
+      "sourceName": "ESDC, Premium Reduction Program exception",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Default is 50 cents of EI per dollar when the employer is not in the PRP."
+      }
+    },
+    {
+      "id": "42798a4bf352",
+      "value": "95%",
+      "context": "One of the conditions is that the combined weekly payments from the plan and the portion of the EI weekly benefit rate do not exceed 95% of the employee's normal weekly earnings.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/ei-employers-supplemental-unemployment-benefit.html",
+      "sourceName": "ESDC, Supplemental Unemployment Benefit program",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Registered SUB plus the EI portion cannot exceed 95% of normal weekly earnings."
+      }
+    },
+    {
+      "id": "ec2f99d05337",
+      "value": "10",
+      "context": "Federal paid medical leave Up to 10 days a year at regular wages, for employees the Canada Labour Code leave page covers.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/leaves.html",
+      "sourceName": "Canada Labour Code leaves",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Federal medical leave: 27 unpaid weeks and 10 paid days."
+      }
+    },
+    {
+      "id": "7c743d12509b",
+      "value": "27",
+      "context": "Unpaid medical leave on that page runs to 27 weeks.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/leaves.html",
+      "sourceName": "Canada Labour Code leaves",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Federal medical leave: 27 unpaid weeks and 10 paid days."
+      }
+    },
+    {
+      "id": "0c1fd862dde3",
+      "value": "50",
+      "context": "The exception page says the default applies: keep 50 cents of EI per dollar earned, up to 90% of previous weekly earnings, then dollar for dollar.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/working-while-claim-exception.html",
+      "sourceName": "ESDC, Premium Reduction Program exception",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Default is 50 cents of EI per dollar when the employer is not in the PRP."
+      }
+    },
+    {
+      "id": "eaedc61e7fd3",
+      "value": "90%",
+      "context": "The exception page says the default applies: keep 50 cents of EI per dollar earned, up to 90% of previous weekly earnings, then dollar for dollar.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/working-while-claim.html",
+      "sourceName": "ESDC, working while on claim",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "50-cent rule applies up to 90% of previous weekly earnings."
+      }
+    },
+    {
+      "id": "7c52cf4f4a43",
+      "value": "95%",
+      "context": "Combined with the portion of the EI weekly rate, the payment cannot pass 95% of normal weekly earnings.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/ei-employers-supplemental-unemployment-benefit.html",
+      "sourceName": "ESDC, Supplemental Unemployment Benefit program",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Registered SUB plus the EI portion cannot exceed 95% of normal weekly earnings."
+      }
+    },
+    {
+      "id": "4c1cc3d4302b",
+      "value": "26",
+      "context": "EI sickness Up to 26 weeks at 55%, 2026 maximum $729 a week .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Maximum weeks of sickness benefits. Also subsection 12(3) of the Act."
+      }
+    },
+    {
+      "id": "6515ca9f2038",
+      "value": "55%",
+      "context": "EI sickness Up to 26 weeks at 55%, 2026 maximum $729 a week .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Basic rate for sickness benefits."
+      }
+    },
+    {
+      "id": "1a4303ca7419",
+      "value": "$729",
+      "context": "EI sickness Up to 26 weeks at 55%, 2026 maximum $729 a week .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 weekly maximum on the sickness amount page."
+      }
+    },
+    {
+      "id": "f2eef6bd4eac",
+      "value": "50",
+      "context": "The table uses that page's deduction rule: 50 cents, or the full dollar, depending on the Premium Reduction Program.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/working-while-claim.html",
+      "sourceName": "ESDC, working while on claim",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Keep 50 cents of benefits per dollar earned."
+      }
+    },
+    {
+      "id": "fb0e3b886b02",
+      "value": "27",
+      "context": "It gives them up to 27 weeks of unpaid medical leave, and up to 10 paid days a year, for illness, injury, organ or tissue donation, medical appointments or quarantine.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/leaves.html",
+      "sourceName": "Canada Labour Code leaves",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Federal medical leave: 27 unpaid weeks and 10 paid days."
+      }
+    },
+    {
+      "id": "dc76ecbaf7fa",
+      "value": "10",
+      "context": "It gives them up to 27 weeks of unpaid medical leave, and up to 10 paid days a year, for illness, injury, organ or tissue donation, medical appointments or quarantine.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/leaves.html",
+      "sourceName": "Canada Labour Code leaves",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Federal medical leave: 27 unpaid weeks and 10 paid days."
+      }
+    },
+    {
+      "id": "65c2cbd61aa0",
+      "value": "30",
+      "context": "Paid days are wages at the regular rate, earned after 30 days of continuous employment.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/leaves.html",
+      "sourceName": "Canada Labour Code leaves",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Federal paid medical leave is earned after 30 days."
+      }
+    },
+    {
+      "id": "32abf60d466f",
+      "value": "$900",
+      "context": "At an illustration of $900 of average insurable weekly earnings, 55% is $495 a week, which is under the 2026 cap of $729.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Chosen illustration weekly earnings, not a claimant file."
+      }
+    },
+    {
+      "id": "0a6eaeb0ae82",
+      "value": "55%",
+      "context": "At an illustration of $900 of average insurable weekly earnings, 55% is $495 a week, which is under the 2026 cap of $729.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Basic rate for sickness benefits."
+      }
+    },
+    {
+      "id": "d33109cc515d",
+      "value": "$495",
+      "context": "At an illustration of $900 of average insurable weekly earnings, 55% is $495 a week, which is under the 2026 cap of $729.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "0.55 \u00d7 example $900 = $495. Rate is the published 55%."
+      }
+    },
+    {
+      "id": "8bbf9a3fb954",
+      "value": "$729",
+      "context": "At an illustration of $900 of average insurable weekly earnings, 55% is $495 a week, which is under the 2026 cap of $729.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 weekly maximum on the sickness amount page."
+      }
+    },
+    {
+      "id": "55889ba5f06f",
+      "value": "$495,",
+      "context": "Twenty-six weeks at $495, with nothing else earned, total $12,870.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "0.55 \u00d7 example $900 = $495. Rate is the published 55%."
+      }
+    },
+    {
+      "id": "2403738d313a",
+      "value": "$12,870",
+      "context": "Twenty-six weeks at $495, with nothing else earned, total $12,870.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Illustration: $495 \u00d7 26 weeks = $12,870."
+      }
+    },
+    {
+      "id": "91f11231d3c5",
+      "value": "$729",
+      "context": "Twenty-six weeks at the published cap of $729 total $18,954.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 weekly maximum on the sickness amount page."
+      }
+    },
+    {
+      "id": "81b41a2ebc01",
+      "value": "$18,954",
+      "context": "Twenty-six weeks at the published cap of $729 total $18,954.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Published cap: $729 \u00d7 26 weeks = $18,954."
+      }
+    },
+    {
+      "id": "1ace463e54f5",
+      "value": "$900",
+      "context": "The $900 is an example we chose because 55% of it is a round number.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Chosen illustration weekly earnings, not a claimant file."
+      }
+    },
+    {
+      "id": "dfb3eb8448a1",
+      "value": "55%",
+      "context": "The $900 is an example we chose because 55% of it is a round number.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Basic rate for sickness benefits."
+      }
+    },
+    {
+      "id": "e9429610328d",
+      "value": "$900",
+      "context": "Illustration, not a claimant: at $900 of average insurable weekly earnings the week is $495, and 26 such weeks total $12,870.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Chosen illustration weekly earnings, not a claimant file."
+      }
+    },
+    {
+      "id": "286c19b7ab7f",
+      "value": "$495,",
+      "context": "Illustration, not a claimant: at $900 of average insurable weekly earnings the week is $495, and 26 such weeks total $12,870.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "0.55 \u00d7 example $900 = $495. Rate is the published 55%."
+      }
+    },
+    {
+      "id": "f5f1be04de66",
+      "value": "26",
+      "context": "Illustration, not a claimant: at $900 of average insurable weekly earnings the week is $495, and 26 such weeks total $12,870.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Maximum weeks of sickness benefits. Also subsection 12(3) of the Act."
+      }
+    },
+    {
+      "id": "cffafc695199",
+      "value": "$12,870",
+      "context": "Illustration, not a claimant: at $900 of average insurable weekly earnings the week is $495, and 26 such weeks total $12,870.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Illustration: $495 \u00d7 26 weeks = $12,870."
+      }
+    },
+    {
+      "id": "1d920ac74368",
+      "value": "$200",
+      "context": "A $200 sick-pay week from an employer outside the Premium Reduction Program cuts that EI week by $100, to $395.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Chosen illustration sick-pay amount for one week."
+      }
+    },
+    {
+      "id": "6e919e364c2b",
+      "value": "$100,",
+      "context": "A $200 sick-pay week from an employer outside the Premium Reduction Program cuts that EI week by $100, to $395.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "50 cents per dollar of the example $200 sick pay = $100."
+      }
+    },
+    {
+      "id": "32af0acca83f",
+      "value": "$395",
+      "context": "A $200 sick-pay week from an employer outside the Premium Reduction Program cuts that EI week by $100, to $395.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "$495 \u2212 $100 = $395 EI in the non-PRP illustration week."
+      }
+    },
+    {
+      "id": "32b3fe06eb6c",
+      "value": "$200",
+      "context": "The same $200 from an employer inside the program, if both are paid in one week, cuts the EI week by the full $200, to $295.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Chosen illustration sick-pay amount for one week."
+      }
+    },
+    {
+      "id": "114a40391afd",
+      "value": "$200,",
+      "context": "The same $200 from an employer inside the program, if both are paid in one week, cuts the EI week by the full $200, to $295.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Chosen illustration sick-pay amount for one week."
+      }
+    },
+    {
+      "id": "8f5cbb268dfc",
+      "value": "$295",
+      "context": "The same $200 from an employer inside the program, if both are paid in one week, cuts the EI week by the full $200, to $295.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "$495 \u2212 $200 = $295 EI when the full example sick pay is deducted."
+      }
+    },
+    {
+      "id": "a953a66cbb33",
+      "value": "October 9, 2027",
+      "context": "A claim starting now has the waiting week waived through October 9, 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/temporary-measures-for-major-economic-conditions.html",
+      "sourceName": "Service Canada, temporary EI measures",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Waiting-period waiver window for new claims."
+      }
+    },
+    {
+      "id": "d7a400fa47cf",
+      "value": "$900",
+      "context": "Illustration timeline, assuming the $900 average and a claim start inside the waiver window",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Chosen illustration weekly earnings, not a claimant file."
+      }
+    },
+    {
+      "id": "81615510ca07",
+      "value": "March 30, 2025",
+      "context": "The waiting week is waived on a new claim inside the March 30, 2025 to October 9, 2027 window, unless a registered SUB top-up makes serving it better.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/temporary-measures-for-major-economic-conditions.html",
+      "sourceName": "Service Canada, temporary EI measures",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Waiting-period waiver window for new claims."
+      }
+    },
+    {
+      "id": "be2a4e1eba46",
+      "value": "October 9, 2027",
+      "context": "The waiting week is waived on a new claim inside the March 30, 2025 to October 9, 2027 window, unless a registered SUB top-up makes serving it better.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/temporary-measures-for-major-economic-conditions.html",
+      "sourceName": "Service Canada, temporary EI measures",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Waiting-period waiver window for new claims."
+      }
+    },
+    {
+      "id": "387d41ae32c4",
+      "value": "28",
+      "context": "The first deposit is about 28 days after you apply, if the file is complete.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/after-applying.html",
+      "sourceName": "Service Canada, after you apply",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "First payment about 28 days after you apply."
+      }
+    },
+    {
+      "id": "4776a552194c",
+      "value": "26",
+      "context": "Up to 26 weeks can be paid.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Maximum weeks of sickness benefits. Also subsection 12(3) of the Act."
+      }
+    },
+    {
+      "id": "364706db3ce5",
+      "value": "$12,870",
+      "context": "At the illustration rate that is $12,870.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Illustration: $495 \u00d7 26 weeks = $12,870."
+      }
+    },
+    {
+      "id": "a20103308af3",
+      "value": "$18,954",
+      "context": "At the published cap it is $18,954.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Published cap: $729 \u00d7 26 weeks = $18,954."
+      }
+    },
+    {
+      "id": "85a798f1ffec",
+      "value": "$200",
+      "context": "A $200 sick-pay week from an employer outside the Premium Reduction Program: 90% of $900 is $810, so the 50-cent rule applies.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Chosen illustration sick-pay amount for one week."
+      }
+    },
+    {
+      "id": "df1913fa70be",
+      "value": "90%",
+      "context": "A $200 sick-pay week from an employer outside the Premium Reduction Program: 90% of $900 is $810, so the 50-cent rule applies.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/working-while-claim.html",
+      "sourceName": "ESDC, working while on claim",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "50-cent rule applies up to 90% of previous weekly earnings."
+      }
+    },
+    {
+      "id": "34240c364606",
+      "value": "$900",
+      "context": "A $200 sick-pay week from an employer outside the Premium Reduction Program: 90% of $900 is $810, so the 50-cent rule applies.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Chosen illustration weekly earnings, not a claimant file."
+      }
+    },
+    {
+      "id": "0b73b5b1aec0",
+      "value": "$810,",
+      "context": "A $200 sick-pay week from an employer outside the Premium Reduction Program: 90% of $900 is $810, so the 50-cent rule applies.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "90% of the example $900 = $810, the working-while-on-claim cap for that illustration."
+      }
+    },
+    {
+      "id": "cd579286f337",
+      "value": "50",
+      "context": "A $200 sick-pay week from an employer outside the Premium Reduction Program: 90% of $900 is $810, so the 50-cent rule applies.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/working-while-claim.html",
+      "sourceName": "ESDC, working while on claim",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Keep 50 cents of benefits per dollar earned."
+      }
+    },
+    {
+      "id": "9042742bc052",
+      "value": "$495",
+      "context": "EI falls from $495 to $395.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "0.55 \u00d7 example $900 = $495. Rate is the published 55%."
+      }
+    },
+    {
+      "id": "52c55251d3be",
+      "value": "$395",
+      "context": "EI falls from $495 to $395.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "$495 \u2212 $100 = $395 EI in the non-PRP illustration week."
+      }
+    },
+    {
+      "id": "da6d48d20814",
+      "value": "$595",
+      "context": "With the sick pay, the week is $595.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "$395 EI + $200 sick pay = $595 in the non-PRP illustration week."
+      }
+    },
+    {
+      "id": "3041baa5f5a7",
+      "value": "$200",
+      "context": "The same $200 from an employer inside the program, paid in the same week as EI, comes off in full, so EI is $295.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Chosen illustration sick-pay amount for one week."
+      }
+    },
+    {
+      "id": "ecf5bd753e9e",
+      "value": "$295",
+      "context": "The same $200 from an employer inside the program, paid in the same week as EI, comes off in full, so EI is $295.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "$495 \u2212 $200 = $295 EI when the full example sick pay is deducted."
+      }
+    },
+    {
+      "id": "fa1056824d0a",
+      "value": "$900",
+      "context": "A real average will not be $900 unless your best weeks produce that figure.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Chosen illustration weekly earnings, not a claimant file."
+      }
+    },
+    {
+      "id": "560628a36cee",
+      "value": "55%",
+      "context": "Service Canada's page for self-employed people says the special-benefits agreement can pay up to 55% of earnings, to a maximum of $729 a week in 2026, and it lists sickness benefits at up to 26 weeks.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Basic rate for sickness benefits."
+      }
+    },
+    {
+      "id": "86fd5addac6d",
+      "value": "$729",
+      "context": "Service Canada's page for self-employed people says the special-benefits agreement can pay up to 55% of earnings, to a maximum of $729 a week in 2026, and it lists sickness benefits at up to 26 weeks.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 weekly maximum on the sickness amount page."
+      }
+    },
+    {
+      "id": "cdc608f2d31c",
+      "value": "26",
+      "context": "Service Canada's page for self-employed people says the special-benefits agreement can pay up to 55% of earnings, to a maximum of $729 a week in 2026, and it lists sickness benefits at up to 26 weeks.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Maximum weeks of sickness benefits. Also subsection 12(3) of the Act."
+      }
+    },
+    {
+      "id": "ff3e0bc78669",
+      "value": "40%",
+      "context": "You are treated as self-employed if you run your own business or control more than 40% of a corporation's voting shares.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-self-employed-workers.html",
+      "sourceName": "Service Canada, self-employed special benefits",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Control of more than 40% of voting shares means self-employed."
+      }
+    },
+    {
+      "id": "22132567a2b5",
+      "value": "12",
+      "context": "The self-employed eligibility page requires an agreement with the Canada Employment Insurance Commission that has been active for at least 12 months before you can be paid, net self-employed earnings of at least $9,254 between January 1 and December 31, 2025, and a drop of more than 40% in the time spent on the business for at least one week.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-self-employed-workers/eligibility.html",
+      "sourceName": "Service Canada, self-employed eligibility",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Self-employed agreement must be active at least 12 months."
+      }
+    },
+    {
+      "id": "50f343fb58e1",
+      "value": "$9,254",
+      "context": "The self-employed eligibility page requires an agreement with the Canada Employment Insurance Commission that has been active for at least 12 months before you can be paid, net self-employed earnings of at least $9,254 between January 1 and December 31, 2025, and a drop of more than 40% in the time spent on the business for at least one week.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-self-employed-workers/eligibility.html",
+      "sourceName": "Service Canada, self-employed eligibility",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Net self-employed earnings of at least $9,254 in calendar 2025."
+      }
+    },
+    {
+      "id": "abd770bcb1cf",
+      "value": "January 1",
+      "context": "The self-employed eligibility page requires an agreement with the Canada Employment Insurance Commission that has been active for at least 12 months before you can be paid, net self-employed earnings of at least $9,254 between January 1 and December 31, 2025, and a drop of more than 40% in the time spent on the business for at least one week.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-self-employed-workers/eligibility.html",
+      "sourceName": "Service Canada, self-employed eligibility",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Net self-employed earnings of at least $9,254 in calendar 2025."
+      }
+    },
+    {
+      "id": "ed974657f0c4",
+      "value": "December 31, 2025",
+      "context": "The self-employed eligibility page requires an agreement with the Canada Employment Insurance Commission that has been active for at least 12 months before you can be paid, net self-employed earnings of at least $9,254 between January 1 and December 31, 2025, and a drop of more than 40% in the time spent on the business for at least one week.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-self-employed-workers/eligibility.html",
+      "sourceName": "Service Canada, self-employed eligibility",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Net self-employed earnings of at least $9,254 in calendar 2025."
+      }
+    },
+    {
+      "id": "0161847b5240",
+      "value": "40%",
+      "context": "The self-employed eligibility page requires an agreement with the Canada Employment Insurance Commission that has been active for at least 12 months before you can be paid, net self-employed earnings of at least $9,254 between January 1 and December 31, 2025, and a drop of more than 40% in the time spent on the business for at least one week.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-self-employed-workers/eligibility.html",
+      "sourceName": "Service Canada, self-employed eligibility",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Time on the business must fall by more than 40%."
+      }
+    },
+    {
+      "id": "9bdb82b975a1",
+      "value": "12",
+      "context": "Registering the week the illness starts misses the 12-month wait.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-self-employed-workers/eligibility.html",
+      "sourceName": "Service Canada, self-employed eligibility",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Self-employed agreement must be active at least 12 months."
+      }
+    },
+    {
+      "id": "07bae260bfca",
+      "value": "52",
+      "context": "Paper records, if that is what the employer issues, have to be requested for the past 52 weeks or since the last claim, whichever is shorter, and sent in after you apply.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/apply.html",
+      "sourceName": "Service Canada, apply",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Records and employer history look back 52 weeks."
+      }
+    },
+    {
+      "id": "5bdb1917af78",
+      "value": "72",
+      "context": "A draft lasts 72 hours, then it is deleted.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/apply.html",
+      "sourceName": "Service Canada, apply",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "An unfinished application is kept for 72 hours."
+      }
+    },
+    {
+      "id": "4a4e6fc63acb",
+      "value": "52",
+      "context": "You will need employers for the past 52 weeks, why each job ended, your social insurance number, one parent's last name at birth, and banking details for direct deposit.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/apply.html",
+      "sourceName": "Service Canada, apply",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Records and employer history look back 52 weeks."
+      }
+    },
+    {
+      "id": "c2366f068442",
+      "value": "50",
+      "context": "Subsection 12(5) of the Act caps combined special-benefit weeks at 50 in a benefit period, unless the benefit period is extended.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/e-5.6/section-12.html",
+      "sourceName": "Employment Insurance Act, section 12",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Combined special benefits capped at 50 weeks."
+      }
+    },
+    {
+      "id": "f67197220175",
+      "value": "50",
+      "context": "The page on weeks in pay says you can normally receive up to 50 weeks when regular benefits are combined with maternity, parental, sickness or caregiving benefits inside a 52-week benefit period.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/while-receiving.html",
+      "sourceName": "Service Canada, regular benefits while receiving",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Up to 50 weeks when regular and special benefits are combined."
+      }
+    },
+    {
+      "id": "7f998135d6b1",
+      "value": "52",
+      "context": "The page on weeks in pay says you can normally receive up to 50 weeks when regular benefits are combined with maternity, parental, sickness or caregiving benefits inside a 52-week benefit period.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/while-receiving.html",
+      "sourceName": "Service Canada, regular benefits while receiving",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Benefit period of 52 weeks when types are combined."
+      }
+    },
+    {
+      "id": "3ffe252d929c",
+      "value": "$729",
+      "context": "$729 a week, which is 55% of insurable earnings at the top of the range Service Canada publishes for 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 weekly maximum on the sickness amount page."
+      }
+    },
+    {
+      "id": "edec0af431d1",
+      "value": "55%",
+      "context": "$729 a week, which is 55% of insurable earnings at the top of the range Service Canada publishes for 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Basic rate for sickness benefits."
+      }
+    },
+    {
+      "id": "d376e9d7319e",
+      "value": "$68,900",
+      "context": "The CRA's maximum insurable earnings for 2026 are $68,900.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "Canada Revenue Agency, EI premium rates and maximums",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "CRA maximum insurable earnings, 2026 and 2027."
+      }
+    },
+    {
+      "id": "f516176ea386",
+      "value": "$70,800",
+      "context": "The CRA table also prints $70,800 for 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "Canada Revenue Agency, EI premium rates and maximums",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "CRA maximum insurable earnings, 2026 and 2027."
+      }
+    },
+    {
+      "id": "d735de82df97",
+      "value": "March 30, 2025",
+      "context": "Not on a new claim that starts from March 30, 2025 through October 9, 2027, unless serving the week is better for you because of a Supplemental Unemployment Benefit top-up.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/temporary-measures-for-major-economic-conditions.html",
+      "sourceName": "Service Canada, temporary EI measures",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Waiting-period waiver window for new claims."
+      }
+    },
+    {
+      "id": "0cc6efec9aa4",
+      "value": "October 9, 2027",
+      "context": "Not on a new claim that starts from March 30, 2025 through October 9, 2027, unless serving the week is better for you because of a Supplemental Unemployment Benefit top-up.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/temporary-measures-for-major-economic-conditions.html",
+      "sourceName": "Service Canada, temporary EI measures",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Waiting-period waiver window for new claims."
+      }
+    },
+    {
+      "id": "0a0cc090bc16",
+      "value": "October 9, 2027",
+      "context": "The waiver's end date is October 9, 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/temporary-measures-for-major-economic-conditions.html",
+      "sourceName": "Service Canada, temporary EI measures",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Waiting-period waiver window for new claims."
+      }
+    },
+    {
+      "id": "cd52f776ca7e",
+      "value": "50",
+      "context": "If the employer is not in the Premium Reduction Program, you keep 50 cents of EI per dollar of earnings, up to 90% of previous weekly earnings.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/working-while-claim-exception.html",
+      "sourceName": "ESDC, Premium Reduction Program exception",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Default is 50 cents of EI per dollar when the employer is not in the PRP."
+      }
+    },
+    {
+      "id": "a8e97b04a438",
+      "value": "90%",
+      "context": "If the employer is not in the Premium Reduction Program, you keep 50 cents of EI per dollar of earnings, up to 90% of previous weekly earnings.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/working-while-claim.html",
+      "sourceName": "ESDC, working while on claim",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "50-cent rule applies up to 90% of previous weekly earnings."
+      }
+    },
+    {
+      "id": "3b792388c87e",
+      "value": "95%",
+      "context": "The combined plan payment and the portion of the EI weekly rate cannot exceed 95% of normal weekly earnings.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/ei-employers-supplemental-unemployment-benefit.html",
+      "sourceName": "ESDC, Supplemental Unemployment Benefit program",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Registered SUB plus the EI portion cannot exceed 95% of normal weekly earnings."
+      }
+    },
+    {
+      "id": "e0ababe4d158",
+      "value": "26",
+      "context": "Are the 26 weeks guaranteed?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Maximum weeks of sickness benefits. Also subsection 12(3) of the Act."
+      }
+    },
+    {
+      "id": "568d07c3cb46",
+      "value": "26",
+      "context": "The cap is 26 weeks, and the weeks you are paid follow how long you are unable to work.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Maximum weeks of sickness benefits. Also subsection 12(3) of the Act."
+      }
+    }
+  ]
+}

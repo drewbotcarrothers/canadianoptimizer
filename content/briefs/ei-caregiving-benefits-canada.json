@@ -1,0 +1,39 @@
+{
+  "slug": "ei-caregiving-benefits-canada",
+  "title": "EI Caregiving Benefits: Compassionate Care vs Family Caregiver",
+  "family": "vs",
+  "category": "government-benefits",
+  "subcategory": "employment-insurance",
+  "targetQuery": "ei caregiving benefits",
+  "secondaryQueries": [
+    "compassionate care benefits",
+    "family caregiver benefit for children",
+    "family caregiver benefit for adults",
+    "ei caregiving benefits weeks"
+  ],
+  "infoGain": "Comparison of compassionate care (26 weeks), family caregiver for children (35 weeks) and family caregiver for adults (15 weeks) at the 2026 maximum of $729, with a labelled $900-a-week illustration ($12,870, $17,325 and $7,425) and a two-caregiver split of 18 weeks plus 8 weeks that uses the full shared 26 and does not create a 27th week.",
+  "money": false,
+  "offers": [],
+  "ebook": "government-benefits-guide",
+  "publishDate": "2026-12-01",
+  "agentChecks": {
+    "2a": {
+      "pass": true,
+      "by": "drafter d",
+      "on": "2026-12-01",
+      "note": "Opening answer names the three week caps, the 55% rate, the 2026 maximum, and that weeks can be shared. Each question H2 opens with the direct answer."
+    },
+    "4a": {
+      "pass": true,
+      "by": "drafter d",
+      "on": "2026-12-01",
+      "note": "No invented quotes, tests, or first-person experience. The $900 earnings and the 18-plus-8 split are labelled illustrations."
+    },
+    "6a": {
+      "pass": null,
+      "by": "drafter d",
+      "on": "2026-12-01",
+      "note": "Not a money page. No offer markers, no picks, no affiliate links. N/A."
+    }
+  }
+}
