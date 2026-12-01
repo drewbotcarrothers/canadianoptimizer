@@ -1,0 +1,1798 @@
+{
+  "slug": "working-while-collecting-cpp",
+  "publishDate": "2026-11-30",
+  "figures": [
+    {
+      "id": "93a263feb0b5",
+      "value": "70",
+      "context": "Under 70 you generally keep contributing, and those contributions can add a separate post-retirement benefit the next year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/cpp/canada-pension-plan-cpp-contributions-cpp-working-beneficiaries.html",
+      "sourceName": "CRA: CPP contributions for CPP working beneficiaries",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Working-beneficiaries page, read 2026-11-30: contribute from 60 to 70; the election to stop exists only from at least 65 and under 70."
+      }
+    },
+    {
+      "id": "265a348a724a",
+      "value": "60",
+      "context": "If you are already receiving a CPP retirement pension and you keep working, you contribute from 60 up to 70 unless you are at least 65 and under 70 and you elect to stop.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/cpp/canada-pension-plan-cpp-contributions-cpp-working-beneficiaries.html",
+      "sourceName": "CRA: CPP contributions for CPP working beneficiaries",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Working-beneficiaries page, read 2026-11-30: contribute from 60 to 70; the election to stop exists only from at least 65 and under 70."
+      }
+    },
+    {
+      "id": "56070c6df458",
+      "value": "70",
+      "context": "If you are already receiving a CPP retirement pension and you keep working, you contribute from 60 up to 70 unless you are at least 65 and under 70 and you elect to stop.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/cpp/canada-pension-plan-cpp-contributions-cpp-working-beneficiaries.html",
+      "sourceName": "CRA: CPP contributions for CPP working beneficiaries",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Working-beneficiaries page, read 2026-11-30: contribute from 60 to 70; the election to stop exists only from at least 65 and under 70."
+      }
+    },
+    {
+      "id": "aec340344328",
+      "value": "65",
+      "context": "If you are already receiving a CPP retirement pension and you keep working, you contribute from 60 up to 70 unless you are at least 65 and under 70 and you elect to stop.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/cpp/canada-pension-plan-cpp-contributions-cpp-working-beneficiaries.html",
+      "sourceName": "CRA: CPP contributions for CPP working beneficiaries",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Working-beneficiaries page, read 2026-11-30: contribute from 60 to 70; the election to stop exists only from at least 65 and under 70."
+      }
+    },
+    {
+      "id": "fd85281ba6a0",
+      "value": "65",
+      "context": "For 2026, the published maximum of that benefit at age 65 is $54.69 a month.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-post-retirement/benefit-amount.html",
+      "sourceName": "Canada.ca: CPP post-retirement benefit, how much you could receive",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "The how-much page labels the 2026 post-retirement maximum and the July 2026 average at age 65. This 65 is that label, not the CPT30 age."
+      }
+    },
+    {
+      "id": "8a3b87e04930",
+      "value": "$54.69",
+      "context": "For 2026, the published maximum of that benefit at age 65 is $54.69 a month.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-post-retirement/benefit-amount.html",
+      "sourceName": "Canada.ca: CPP post-retirement benefit, how much you could receive",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Both the how-much page and the CPP payment-amounts page, read 2026-11-30, print the age-65 maximum $54.69 and the July 2026 average for new beneficiaries $26.25."
+      }
+    },
+    {
+      "id": "981c2d8fd107",
+      "value": "60",
+      "context": "From 60 to 70, a person who is working and already receiving a CPP or QPP retirement pension is a CPP working beneficiary and generally must contribute.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/cpp/canada-pension-plan-cpp-contributions-cpp-working-beneficiaries.html",
+      "sourceName": "CRA: CPP contributions for CPP working beneficiaries",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Working-beneficiaries page, read 2026-11-30: contribute from 60 to 70; the election to stop exists only from at least 65 and under 70."
+      }
+    },
+    {
+      "id": "09f50dc25f5d",
+      "value": "70",
+      "context": "From 60 to 70, a person who is working and already receiving a CPP or QPP retirement pension is a CPP working beneficiary and generally must contribute.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/cpp/canada-pension-plan-cpp-contributions-cpp-working-beneficiaries.html",
+      "sourceName": "CRA: CPP contributions for CPP working beneficiaries",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Working-beneficiaries page, read 2026-11-30: contribute from 60 to 70; the election to stop exists only from at least 65 and under 70."
+      }
+    },
+    {
+      "id": "6c570f3df2c3",
+      "value": "65",
+      "context": "There is no election to stop before 65.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/cpp/canada-pension-plan-cpp-contributions-cpp-working-beneficiaries.html",
+      "sourceName": "CRA: CPP contributions for CPP working beneficiaries",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Working-beneficiaries page, read 2026-11-30: contribute from 60 to 70; the election to stop exists only from at least 65 and under 70."
+      }
+    },
+    {
+      "id": "e9ec8197cff8",
+      "value": "65",
+      "context": "From 65 until you turn 70, stopping is optional and, for an employee, it is Form CPT30.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/cpp/canada-pension-plan-cpp-contributions-cpp-working-beneficiaries.html",
+      "sourceName": "CRA: CPP contributions for CPP working beneficiaries",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Working-beneficiaries page, read 2026-11-30: contribute from 60 to 70; the election to stop exists only from at least 65 and under 70."
+      }
+    },
+    {
+      "id": "b96d28c71b08",
+      "value": "70",
+      "context": "From 65 until you turn 70, stopping is optional and, for an employee, it is Form CPT30.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/cpp/canada-pension-plan-cpp-contributions-cpp-working-beneficiaries.html",
+      "sourceName": "CRA: CPP contributions for CPP working beneficiaries",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Working-beneficiaries page, read 2026-11-30: contribute from 60 to 70; the election to stop exists only from at least 65 and under 70."
+      }
+    },
+    {
+      "id": "694fe513ec75",
+      "value": "70",
+      "context": "Contributions stop at 70 even if you are still working.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-post-retirement/receive-benefit.html",
+      "sourceName": "Canada.ca: CPP post-retirement benefit, receiving your benefit",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "The receiving page says you cannot make CPP contributions after age 70."
+      }
+    },
+    {
+      "id": "be6194718acf",
+      "value": "65",
+      "context": "The 2026 maximum at age 65 is published.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-post-retirement/benefit-amount.html",
+      "sourceName": "Canada.ca: CPP post-retirement benefit, how much you could receive",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "The how-much page labels the 2026 post-retirement maximum and the July 2026 average at age 65. This 65 is that label, not the CPT30 age."
+      }
+    },
+    {
+      "id": "6dbb76dd241e",
+      "value": "65",
+      "context": "How do you stop between 65 and 70?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/cpp/canada-pension-plan-cpp-contributions-cpp-working-beneficiaries.html",
+      "sourceName": "CRA: CPP contributions for CPP working beneficiaries",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Working-beneficiaries page, read 2026-11-30: contribute from 60 to 70; the election to stop exists only from at least 65 and under 70."
+      }
+    },
+    {
+      "id": "9d8636aa7504",
+      "value": "70",
+      "context": "How do you stop between 65 and 70?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/cpp/canada-pension-plan-cpp-contributions-cpp-working-beneficiaries.html",
+      "sourceName": "CRA: CPP contributions for CPP working beneficiaries",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Working-beneficiaries page, read 2026-11-30: contribute from 60 to 70; the election to stop exists only from at least 65 and under 70."
+      }
+    },
+    {
+      "id": "c22a37be93b5",
+      "value": "60",
+      "context": "The CRA's page on contributions for CPP working beneficiaries says you must contribute to the CPP or the Quebec Pension Plan if you are 60 to 70, you are employed or self-employed, and you are receiving a CPP or QPP retirement pension.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/cpp/canada-pension-plan-cpp-contributions-cpp-working-beneficiaries.html",
+      "sourceName": "CRA: CPP contributions for CPP working beneficiaries",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Working-beneficiaries page, read 2026-11-30: contribute from 60 to 70; the election to stop exists only from at least 65 and under 70."
+      }
+    },
+    {
+      "id": "575426b9e115",
+      "value": "70",
+      "context": "The CRA's page on contributions for CPP working beneficiaries says you must contribute to the CPP or the Quebec Pension Plan if you are 60 to 70, you are employed or self-employed, and you are receiving a CPP or QPP retirement pension.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/cpp/canada-pension-plan-cpp-contributions-cpp-working-beneficiaries.html",
+      "sourceName": "CRA: CPP contributions for CPP working beneficiaries",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Working-beneficiaries page, read 2026-11-30: contribute from 60 to 70; the election to stop exists only from at least 65 and under 70."
+      }
+    },
+    {
+      "id": "a543ce8e199c",
+      "value": "65",
+      "context": "Under 65 there is no form that turns the contributions off.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/cpp/canada-pension-plan-cpp-contributions-cpp-working-beneficiaries.html",
+      "sourceName": "CRA: CPP contributions for CPP working beneficiaries",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Working-beneficiaries page, read 2026-11-30: contribute from 60 to 70; the election to stop exists only from at least 65 and under 70."
+      }
+    },
+    {
+      "id": "cf39283473eb",
+      "value": "65",
+      "context": "The same page says you cannot elect to stop until you are at least 65.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/cpp/canada-pension-plan-cpp-contributions-cpp-working-beneficiaries.html",
+      "sourceName": "CRA: CPP contributions for CPP working beneficiaries",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Working-beneficiaries page, read 2026-11-30: contribute from 60 to 70; the election to stop exists only from at least 65 and under 70."
+      }
+    },
+    {
+      "id": "2075966e19c2",
+      "value": "60",
+      "context": "For example, someone who started CPP at 60 and is still employed at 62 contributes, and someone who is 64 and self-employed contributes.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/cpp/canada-pension-plan-cpp-contributions-cpp-working-beneficiaries.html",
+      "sourceName": "CRA: CPP contributions for CPP working beneficiaries",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Working-beneficiaries page, read 2026-11-30: contribute from 60 to 70; the election to stop exists only from at least 65 and under 70."
+      }
+    },
+    {
+      "id": "07b2c61f68da",
+      "value": "62",
+      "context": "For example, someone who started CPP at 60 and is still employed at 62 contributes, and someone who is 64 and self-employed contributes.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Illustration only. The post labels the $40,000 as an example and the ages 62, 63, 64 and 69 as examples of the under-65 or under-70 rules. Those ages are not published statistics."
+      }
+    },
+    {
+      "id": "b1c6c2ccba71",
+      "value": "64",
+      "context": "For example, someone who started CPP at 60 and is still employed at 62 contributes, and someone who is 64 and self-employed contributes.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Illustration only. The post labels the $40,000 as an example and the ages 62, 63, 64 and 69 as examples of the under-65 or under-70 rules. Those ages are not published statistics."
+      }
+    },
+    {
+      "id": "7eade49bc1c7",
+      "value": "65",
+      "context": "The election exists only for a person who is at least 65 and under 70.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/cpp/canada-pension-plan-cpp-contributions-cpp-working-beneficiaries.html",
+      "sourceName": "CRA: CPP contributions for CPP working beneficiaries",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Working-beneficiaries page, read 2026-11-30: contribute from 60 to 70; the election to stop exists only from at least 65 and under 70."
+      }
+    },
+    {
+      "id": "fd8c48bcb866",
+      "value": "70",
+      "context": "The election exists only for a person who is at least 65 and under 70.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/cpp/canada-pension-plan-cpp-contributions-cpp-working-beneficiaries.html",
+      "sourceName": "CRA: CPP contributions for CPP working beneficiaries",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Working-beneficiaries page, read 2026-11-30: contribute from 60 to 70; the election to stop exists only from at least 65 and under 70."
+      }
+    },
+    {
+      "id": "c0b9baef282b",
+      "value": "65",
+      "context": "You do not contribute to the CPP if you are an employee working in Quebec, if the employment income is not subject to the CPP, if you are self-employed and a resident of Quebec, or if you are at least 65 and under 70 and you have elected to stop.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/cpp/canada-pension-plan-cpp-contributions-cpp-working-beneficiaries.html",
+      "sourceName": "CRA: CPP contributions for CPP working beneficiaries",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Working-beneficiaries page, read 2026-11-30: contribute from 60 to 70; the election to stop exists only from at least 65 and under 70."
+      }
+    },
+    {
+      "id": "0a8077ffcd27",
+      "value": "70",
+      "context": "You do not contribute to the CPP if you are an employee working in Quebec, if the employment income is not subject to the CPP, if you are self-employed and a resident of Quebec, or if you are at least 65 and under 70 and you have elected to stop.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/cpp/canada-pension-plan-cpp-contributions-cpp-working-beneficiaries.html",
+      "sourceName": "CRA: CPP contributions for CPP working beneficiaries",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Working-beneficiaries page, read 2026-11-30: contribute from 60 to 70; the election to stop exists only from at least 65 and under 70."
+      }
+    },
+    {
+      "id": "6fdb7855d765",
+      "value": "70",
+      "context": "After 70 the contributions end whether or not you file anything.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-post-retirement/receive-benefit.html",
+      "sourceName": "Canada.ca: CPP post-retirement benefit, receiving your benefit",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "The receiving page says you cannot make CPP contributions after age 70."
+      }
+    },
+    {
+      "id": "296351cd60f1",
+      "value": "70",
+      "context": "The Canada.ca page on receiving the post-retirement benefit says you cannot make CPP contributions after age 70.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-post-retirement/receive-benefit.html",
+      "sourceName": "Canada.ca: CPP post-retirement benefit, receiving your benefit",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "The receiving page says you cannot make CPP contributions after age 70."
+      }
+    },
+    {
+      "id": "2ab3392155c4",
+      "value": "65",
+      "context": "How do you stop contributions from 65 to 70?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/cpp/canada-pension-plan-cpp-contributions-cpp-working-beneficiaries.html",
+      "sourceName": "CRA: CPP contributions for CPP working beneficiaries",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Working-beneficiaries page, read 2026-11-30: contribute from 60 to 70; the election to stop exists only from at least 65 and under 70."
+      }
+    },
+    {
+      "id": "dfef60edf00c",
+      "value": "70",
+      "context": "How do you stop contributions from 65 to 70?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/cpp/canada-pension-plan-cpp-contributions-cpp-working-beneficiaries.html",
+      "sourceName": "CRA: CPP contributions for CPP working beneficiaries",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Working-beneficiaries page, read 2026-11-30: contribute from 60 to 70; the election to stop exists only from at least 65 and under 70."
+      }
+    },
+    {
+      "id": "9ed77ebd85b1",
+      "value": "July 1, 2026",
+      "context": "The page's own example is that a form given in June 2026 takes effect on July 1, 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/cpp/canada-pension-plan-cpp-contributions-cpp-working-beneficiaries.html",
+      "sourceName": "CRA: CPP contributions for CPP working beneficiaries",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "The working-beneficiaries page's own example: a CPT30 given to the employer in June 2026 takes effect on July 1, 2026."
+      }
+    },
+    {
+      "id": "64cc9ab49316",
+      "value": "65",
+      "context": "The same page says you cannot elect to stop until you are at least 65, and it does not give the election an effective date earlier than that first day of the following month.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/cpp/canada-pension-plan-cpp-contributions-cpp-working-beneficiaries.html",
+      "sourceName": "CRA: CPP contributions for CPP working beneficiaries",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Working-beneficiaries page, read 2026-11-30: contribute from 60 to 70; the election to stop exists only from at least 65 and under 70."
+      }
+    },
+    {
+      "id": "7d24ee4647d4",
+      "value": "70",
+      "context": "The election stays in effect until you turn 70 or until you revoke it.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/cpp/canada-pension-plan-cpp-contributions-cpp-working-beneficiaries.html",
+      "sourceName": "CRA: CPP contributions for CPP working beneficiaries",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Working-beneficiaries page, read 2026-11-30: contribute from 60 to 70; the election to stop exists only from at least 65 and under 70."
+      }
+    },
+    {
+      "id": "31c291ecd891",
+      "value": "June 15, 2027",
+      "context": "The page says an election that begins in 2025 must be filed on or before June 15, 2027 to be valid.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/cpp/canada-pension-plan-cpp-contributions-cpp-working-beneficiaries.html",
+      "sourceName": "CRA: CPP contributions for CPP working beneficiaries",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "The working-beneficiaries page says an election that begins in 2025 must be filed on or before June 15, 2027. The sentence keeps that 2025 start year."
+      }
+    },
+    {
+      "id": "5e4bdfb5d8b5",
+      "value": "65",
+      "context": "The earliest month it can take effect is the month you turn 65.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/cpp/canada-pension-plan-cpp-contributions-cpp-working-beneficiaries.html",
+      "sourceName": "CRA: CPP contributions for CPP working beneficiaries",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Working-beneficiaries page, read 2026-11-30: contribute from 60 to 70; the election to stop exists only from at least 65 and under 70."
+      }
+    },
+    {
+      "id": "f7be0fffb390",
+      "value": "January 1",
+      "context": "The Canada.ca page on how much the post-retirement benefit can be says the amount depends on your age on January 1 of the year the benefit starts, on how much you contributed the previous year, and on your earnings that previous year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-post-retirement/benefit-amount.html",
+      "sourceName": "Canada.ca: CPP post-retirement benefit, how much you could receive",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "The how-much page says the post-retirement benefit depends on age on January 1 of the year the benefit starts."
+      }
+    },
+    {
+      "id": "86f145136c8a",
+      "value": "January 1",
+      "context": "The receiving page says the benefit is paid monthly and is automatically added to the CPP retirement pension, effective January 1.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-post-retirement/receive-benefit.html",
+      "sourceName": "Canada.ca: CPP post-retirement benefit, receiving your benefit",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "The receiving page says the post-retirement benefit is automatically added effective January 1."
+      }
+    },
+    {
+      "id": "04521daa549b",
+      "value": "65",
+      "context": "The published 2026 amounts, at age 65, are on the how-much page and the CPP payment-amounts table .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-post-retirement/benefit-amount.html",
+      "sourceName": "Canada.ca: CPP post-retirement benefit, how much you could receive",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "The how-much page labels the 2026 post-retirement maximum and the July 2026 average at age 65. This 65 is that label, not the CPT30 age."
+      }
+    },
+    {
+      "id": "0f84db37a267",
+      "value": "$26.25",
+      "context": "The average for new beneficiaries, dated July 2026, is $26.25 a month.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-post-retirement/benefit-amount.html",
+      "sourceName": "Canada.ca: CPP post-retirement benefit, how much you could receive",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Both the how-much page and the CPP payment-amounts page, read 2026-11-30, print the age-65 maximum $54.69 and the July 2026 average for new beneficiaries $26.25."
+      }
+    },
+    {
+      "id": "8e21a46a1c4b",
+      "value": "$54.69",
+      "context": "The maximum monthly amount for 2026 is $54.69.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-post-retirement/benefit-amount.html",
+      "sourceName": "Canada.ca: CPP post-retirement benefit, how much you could receive",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Both the how-much page and the CPP payment-amounts page, read 2026-11-30, print the age-65 maximum $54.69 and the July 2026 average for new beneficiaries $26.25."
+      }
+    },
+    {
+      "id": "d4fb1a80068d",
+      "value": "65",
+      "context": "Age is one of the three inputs, and the published maximum is labelled \"at age 65\".",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-post-retirement/benefit-amount.html",
+      "sourceName": "Canada.ca: CPP post-retirement benefit, how much you could receive",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "The how-much page labels the 2026 post-retirement maximum and the July 2026 average at age 65. This 65 is that label, not the CPT30 age."
+      }
+    },
+    {
+      "id": "b1d4a6d1ed79",
+      "value": "65",
+      "context": "The page prints the maximum at age 65 and does not print a dollar maximum at any other age, or a monthly percentage that would turn the age-65 figure into another age.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-post-retirement/benefit-amount.html",
+      "sourceName": "Canada.ca: CPP post-retirement benefit, how much you could receive",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "The how-much page labels the 2026 post-retirement maximum and the July 2026 average at age 65. This 65 is that label, not the CPT30 age."
+      }
+    },
+    {
+      "id": "39ce0af8588a",
+      "value": "$54.69",
+      "context": "A partial year is not something you prorate from the $54.69 maximum at home.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-post-retirement/benefit-amount.html",
+      "sourceName": "Canada.ca: CPP post-retirement benefit, how much you could receive",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Both the how-much page and the CPP payment-amounts page, read 2026-11-30, print the age-65 maximum $54.69 and the July 2026 average for new beneficiaries $26.25."
+      }
+    },
+    {
+      "id": "60729ab1854d",
+      "value": "$74,600",
+      "context": "On the CRA's CPP contribution rates page , the year's maximum pensionable earnings are $74,600.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+      "sourceName": "CRA: CPP contribution rates, maximums and exemptions",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "2026 row of the CRA CPP contribution rates table, read 2026-11-30: YMPE $74,600, basic exemption $3,500, maximum contributory earnings $71,100, rate 5.95%, employee maximum $4,230.45, self-employed maximum $8,460.90."
+      }
+    },
+    {
+      "id": "f5411acf9626",
+      "value": "$3,500",
+      "context": "The basic exemption is $3,500.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+      "sourceName": "CRA: CPP contribution rates, maximums and exemptions",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "2026 row of the CRA CPP contribution rates table, read 2026-11-30: YMPE $74,600, basic exemption $3,500, maximum contributory earnings $71,100, rate 5.95%, employee maximum $4,230.45, self-employed maximum $8,460.90."
+      }
+    },
+    {
+      "id": "fa62f1aa1e65",
+      "value": "$71,100",
+      "context": "Maximum contributory earnings are $71,100.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+      "sourceName": "CRA: CPP contribution rates, maximums and exemptions",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "2026 row of the CRA CPP contribution rates table, read 2026-11-30: YMPE $74,600, basic exemption $3,500, maximum contributory earnings $71,100, rate 5.95%, employee maximum $4,230.45, self-employed maximum $8,460.90."
+      }
+    },
+    {
+      "id": "a9817f59ff02",
+      "value": "5.95%",
+      "context": "The employee and the employer each pay 5.95% of contributory earnings.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+      "sourceName": "CRA: CPP contribution rates, maximums and exemptions",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "2026 row of the CRA CPP contribution rates table, read 2026-11-30: YMPE $74,600, basic exemption $3,500, maximum contributory earnings $71,100, rate 5.95%, employee maximum $4,230.45, self-employed maximum $8,460.90."
+      }
+    },
+    {
+      "id": "8665b2750e87",
+      "value": "$4,230.45",
+      "context": "The maximum each of them pays is $4,230.45.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+      "sourceName": "CRA: CPP contribution rates, maximums and exemptions",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "2026 row of the CRA CPP contribution rates table, read 2026-11-30: YMPE $74,600, basic exemption $3,500, maximum contributory earnings $71,100, rate 5.95%, employee maximum $4,230.45, self-employed maximum $8,460.90."
+      }
+    },
+    {
+      "id": "1ecac0fdaef1",
+      "value": "$8,460.90",
+      "context": "A self-employed person pays both shares, and the maximum self-employed contribution on this base is $8,460.90.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+      "sourceName": "CRA: CPP contribution rates, maximums and exemptions",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "2026 row of the CRA CPP contribution rates table, read 2026-11-30: YMPE $74,600, basic exemption $3,500, maximum contributory earnings $71,100, rate 5.95%, employee maximum $4,230.45, self-employed maximum $8,460.90."
+      }
+    },
+    {
+      "id": "9ba6aea9d0d2",
+      "value": "$85,000",
+      "context": "The CRA's CPP2 rates page sets the 2026 additional maximum pensionable earnings at $85,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/calculating-deductions/making-deductions/second-additional-cpp-contribution-rates-maximums.html",
+      "sourceName": "CRA: Second additional CPP contribution rates and maximums",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "2026 row of the CRA CPP2 table, read 2026-11-30: additional maximum pensionable earnings $85,000, rate 4%, employee maximum $416, self-employed maximum $832."
+      }
+    },
+    {
+      "id": "87af24554e57",
+      "value": "4%",
+      "context": "The employee and the employer each pay 4% on earnings between the first ceiling and that second ceiling.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/calculating-deductions/making-deductions/second-additional-cpp-contribution-rates-maximums.html",
+      "sourceName": "CRA: Second additional CPP contribution rates and maximums",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "2026 row of the CRA CPP2 table, read 2026-11-30: additional maximum pensionable earnings $85,000, rate 4%, employee maximum $416, self-employed maximum $832."
+      }
+    },
+    {
+      "id": "9258e35f6e7e",
+      "value": "$416",
+      "context": "The maximum each of them pays is $416.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/calculating-deductions/making-deductions/second-additional-cpp-contribution-rates-maximums.html",
+      "sourceName": "CRA: Second additional CPP contribution rates and maximums",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "2026 row of the CRA CPP2 table, read 2026-11-30: additional maximum pensionable earnings $85,000, rate 4%, employee maximum $416, self-employed maximum $832."
+      }
+    },
+    {
+      "id": "5070ff8ed61e",
+      "value": "$832",
+      "context": "The self-employed maximum is $832.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/calculating-deductions/making-deductions/second-additional-cpp-contribution-rates-maximums.html",
+      "sourceName": "CRA: Second additional CPP contribution rates and maximums",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "2026 row of the CRA CPP2 table, read 2026-11-30: additional maximum pensionable earnings $85,000, rate 4%, employee maximum $416, self-employed maximum $832."
+      }
+    },
+    {
+      "id": "b0218895d5bd",
+      "value": "$85,000",
+      "context": "The gap between $85,000 and $74,600 is $10,400, and 4% of $10,400 is $416, which matches the published employee maximum.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/calculating-deductions/making-deductions/second-additional-cpp-contribution-rates-maximums.html",
+      "sourceName": "CRA: Second additional CPP contribution rates and maximums",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "2026 row of the CRA CPP2 table, read 2026-11-30: additional maximum pensionable earnings $85,000, rate 4%, employee maximum $416, self-employed maximum $832."
+      }
+    },
+    {
+      "id": "251017e622b7",
+      "value": "$74,600",
+      "context": "The gap between $85,000 and $74,600 is $10,400, and 4% of $10,400 is $416, which matches the published employee maximum.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+      "sourceName": "CRA: CPP contribution rates, maximums and exemptions",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "2026 row of the CRA CPP contribution rates table, read 2026-11-30: YMPE $74,600, basic exemption $3,500, maximum contributory earnings $71,100, rate 5.95%, employee maximum $4,230.45, self-employed maximum $8,460.90."
+      }
+    },
+    {
+      "id": "fbf2cbca6742",
+      "value": "$10,400,",
+      "context": "The gap between $85,000 and $74,600 is $10,400, and 4% of $10,400 is $416, which matches the published employee maximum.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "YAMPE minus YMPE: $85,000 minus $74,600. recheck.py. The CPP2 page does not print this gap; it prints the $416 maximum that 4% of the gap equals."
+      }
+    },
+    {
+      "id": "5be6b9818e23",
+      "value": "4%",
+      "context": "The gap between $85,000 and $74,600 is $10,400, and 4% of $10,400 is $416, which matches the published employee maximum.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/calculating-deductions/making-deductions/second-additional-cpp-contribution-rates-maximums.html",
+      "sourceName": "CRA: Second additional CPP contribution rates and maximums",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "2026 row of the CRA CPP2 table, read 2026-11-30: additional maximum pensionable earnings $85,000, rate 4%, employee maximum $416, self-employed maximum $832."
+      }
+    },
+    {
+      "id": "e743c80f84b6",
+      "value": "$10,400",
+      "context": "The gap between $85,000 and $74,600 is $10,400, and 4% of $10,400 is $416, which matches the published employee maximum.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "YAMPE minus YMPE: $85,000 minus $74,600. recheck.py. The CPP2 page does not print this gap; it prints the $416 maximum that 4% of the gap equals."
+      }
+    },
+    {
+      "id": "abfb08da4f65",
+      "value": "$416,",
+      "context": "The gap between $85,000 and $74,600 is $10,400, and 4% of $10,400 is $416, which matches the published employee maximum.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/calculating-deductions/making-deductions/second-additional-cpp-contribution-rates-maximums.html",
+      "sourceName": "CRA: Second additional CPP contribution rates and maximums",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "The CPP2 page prints the 2026 employee maximum as $416. The sentence checks that 4% of the $10,400 gap equals that published maximum."
+      }
+    },
+    {
+      "id": "123fa7243d27",
+      "value": "4%",
+      "context": "That check uses only those two ceilings and the 4% rate.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/calculating-deductions/making-deductions/second-additional-cpp-contribution-rates-maximums.html",
+      "sourceName": "CRA: Second additional CPP contribution rates and maximums",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "2026 row of the CRA CPP2 table, read 2026-11-30: additional maximum pensionable earnings $85,000, rate 4%, employee maximum $416, self-employed maximum $832."
+      }
+    },
+    {
+      "id": "c4e4d0d874c0",
+      "value": "$54.69",
+      "context": "They do not give a line that isolates CPP2 inside the $54.69.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-post-retirement/benefit-amount.html",
+      "sourceName": "Canada.ca: CPP post-retirement benefit, how much you could receive",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Both the how-much page and the CPP payment-amounts page, read 2026-11-30, print the age-65 maximum $54.69 and the July 2026 average for new beneficiaries $26.25."
+      }
+    },
+    {
+      "id": "8bbc7f1ae33b",
+      "value": "$74,600",
+      "context": "Do not add a second benefit on top of the published maximum because earnings went past $74,600.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+      "sourceName": "CRA: CPP contribution rates, maximums and exemptions",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "2026 row of the CRA CPP contribution rates table, read 2026-11-30: YMPE $74,600, basic exemption $3,500, maximum contributory earnings $71,100, rate 5.95%, employee maximum $4,230.45, self-employed maximum $8,460.90."
+      }
+    },
+    {
+      "id": "2cccb38af3fc",
+      "value": "$40,000",
+      "context": "On a labelled example of $40,000 of 2026 earnings, the employee contribution is $2,171.75, which is 51.34% of the $4,230.45 maximum employee contribution.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Illustration only. The post labels the $40,000 as an example and the ages 62, 63, 64 and 69 as examples of the under-65 or under-70 rules. Those ages are not published statistics."
+      }
+    },
+    {
+      "id": "3a29799347c6",
+      "value": "$2,171.75",
+      "context": "On a labelled example of $40,000 of 2026 earnings, the employee contribution is $2,171.75, which is 51.34% of the $4,230.45 maximum employee contribution.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "($40,000 minus $3,500) times 5.95% = $2,171.75 exactly. recheck.py. The $40,000 is the labelled example."
+      }
+    },
+    {
+      "id": "5441eb6891fa",
+      "value": "51.34%",
+      "context": "On a labelled example of $40,000 of 2026 earnings, the employee contribution is $2,171.75, which is 51.34% of the $4,230.45 maximum employee contribution.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "$2,171.75 divided by the published maximum $4,230.45 is 51.336..., which rounds half-up to 51.34%. recheck.py. Not a Service Canada benefit formula."
+      }
+    },
+    {
+      "id": "e6d71b0b1dd7",
+      "value": "$4,230.45",
+      "context": "On a labelled example of $40,000 of 2026 earnings, the employee contribution is $2,171.75, which is 51.34% of the $4,230.45 maximum employee contribution.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+      "sourceName": "CRA: CPP contribution rates, maximums and exemptions",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "2026 row of the CRA CPP contribution rates table, read 2026-11-30: YMPE $74,600, basic exemption $3,500, maximum contributory earnings $71,100, rate 5.95%, employee maximum $4,230.45, self-employed maximum $8,460.90."
+      }
+    },
+    {
+      "id": "09e1b12e4c9f",
+      "value": "65",
+      "context": "The published maximum at age 65 is $54.69 a month, and the July 2026 average for new beneficiaries is $26.25.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-post-retirement/benefit-amount.html",
+      "sourceName": "Canada.ca: CPP post-retirement benefit, how much you could receive",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "The how-much page labels the 2026 post-retirement maximum and the July 2026 average at age 65. This 65 is that label, not the CPT30 age."
+      }
+    },
+    {
+      "id": "2e6f82b833db",
+      "value": "$54.69",
+      "context": "The published maximum at age 65 is $54.69 a month, and the July 2026 average for new beneficiaries is $26.25.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-post-retirement/benefit-amount.html",
+      "sourceName": "Canada.ca: CPP post-retirement benefit, how much you could receive",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Both the how-much page and the CPP payment-amounts page, read 2026-11-30, print the age-65 maximum $54.69 and the July 2026 average for new beneficiaries $26.25."
+      }
+    },
+    {
+      "id": "54398397234e",
+      "value": "$26.25",
+      "context": "The published maximum at age 65 is $54.69 a month, and the July 2026 average for new beneficiaries is $26.25.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-post-retirement/benefit-amount.html",
+      "sourceName": "Canada.ca: CPP post-retirement benefit, how much you could receive",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Both the how-much page and the CPP payment-amounts page, read 2026-11-30, print the age-65 maximum $54.69 and the July 2026 average for new beneficiaries $26.25."
+      }
+    },
+    {
+      "id": "a008f26d5ee4",
+      "value": "$40,000",
+      "context": "Labelled example: $40,000 of earnings in 2026 while a CPP retirement pension is already in pay",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Illustration only. The post labels the $40,000 as an example and the ages 62, 63, 64 and 69 as examples of the under-65 or under-70 rules. Those ages are not published statistics."
+      }
+    },
+    {
+      "id": "b360bb2ebd76",
+      "value": "70",
+      "context": "The person is an employee outside Quebec, under 70, and has not filed CPT30.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/cpp/canada-pension-plan-cpp-contributions-cpp-working-beneficiaries.html",
+      "sourceName": "CRA: CPP contributions for CPP working beneficiaries",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Working-beneficiaries page, read 2026-11-30: contribute from 60 to 70; the election to stop exists only from at least 65 and under 70."
+      }
+    },
+    {
+      "id": "be4f5fbac68d",
+      "value": "$74,600",
+      "context": "Earnings are pensionable and are under the $74,600 ceiling, so the second contribution does not apply.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+      "sourceName": "CRA: CPP contribution rates, maximums and exemptions",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "2026 row of the CRA CPP contribution rates table, read 2026-11-30: YMPE $74,600, basic exemption $3,500, maximum contributory earnings $71,100, rate 5.95%, employee maximum $4,230.45, self-employed maximum $8,460.90."
+      }
+    },
+    {
+      "id": "34e978364a7a",
+      "value": "5.95%",
+      "context": "The contribution is 5.95% of earnings above the $3,500 exemption.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+      "sourceName": "CRA: CPP contribution rates, maximums and exemptions",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "2026 row of the CRA CPP contribution rates table, read 2026-11-30: YMPE $74,600, basic exemption $3,500, maximum contributory earnings $71,100, rate 5.95%, employee maximum $4,230.45, self-employed maximum $8,460.90."
+      }
+    },
+    {
+      "id": "7eb63f0faa7e",
+      "value": "$3,500",
+      "context": "The contribution is 5.95% of earnings above the $3,500 exemption.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+      "sourceName": "CRA: CPP contribution rates, maximums and exemptions",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "2026 row of the CRA CPP contribution rates table, read 2026-11-30: YMPE $74,600, basic exemption $3,500, maximum contributory earnings $71,100, rate 5.95%, employee maximum $4,230.45, self-employed maximum $8,460.90."
+      }
+    },
+    {
+      "id": "ad75e3555150",
+      "value": "$40,000",
+      "context": "Employee, $40,000 $2,171.75, and the same amount from the employer Not published for this earnings level",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Illustration only. The post labels the $40,000 as an example and the ages 62, 63, 64 and 69 as examples of the under-65 or under-70 rules. Those ages are not published statistics."
+      }
+    },
+    {
+      "id": "3f3a9055d422",
+      "value": "$2,171.75",
+      "context": "Employee, $40,000 $2,171.75, and the same amount from the employer Not published for this earnings level",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "($40,000 minus $3,500) times 5.95% = $2,171.75 exactly. recheck.py. The $40,000 is the labelled example."
+      }
+    },
+    {
+      "id": "7664d77d4eaa",
+      "value": "$40,000",
+      "context": "Self-employed, $40,000 $4,343.50 Not published for this earnings level",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Illustration only. The post labels the $40,000 as an example and the ages 62, 63, 64 and 69 as examples of the under-65 or under-70 rules. Those ages are not published statistics."
+      }
+    },
+    {
+      "id": "9e8a4a156250",
+      "value": "$4,343.50",
+      "context": "Self-employed, $40,000 $4,343.50 Not published for this earnings level",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Both shares: $2,171.75 times 2 = $4,343.50. recheck.py."
+      }
+    },
+    {
+      "id": "9073818aceef",
+      "value": "$74,600",
+      "context": "Employee at the $74,600 ceiling The published maximum, $4,230.45 The age-65 maximum of $54.69 a month is the top of the 2026 table, for a benefit beginning in January 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+      "sourceName": "CRA: CPP contribution rates, maximums and exemptions",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "2026 row of the CRA CPP contribution rates table, read 2026-11-30: YMPE $74,600, basic exemption $3,500, maximum contributory earnings $71,100, rate 5.95%, employee maximum $4,230.45, self-employed maximum $8,460.90."
+      }
+    },
+    {
+      "id": "8626586f8520",
+      "value": "$4,230.45",
+      "context": "Employee at the $74,600 ceiling The published maximum, $4,230.45 The age-65 maximum of $54.69 a month is the top of the 2026 table, for a benefit beginning in January 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+      "sourceName": "CRA: CPP contribution rates, maximums and exemptions",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "2026 row of the CRA CPP contribution rates table, read 2026-11-30: YMPE $74,600, basic exemption $3,500, maximum contributory earnings $71,100, rate 5.95%, employee maximum $4,230.45, self-employed maximum $8,460.90."
+      }
+    },
+    {
+      "id": "7adce71622a5",
+      "value": "$54.69",
+      "context": "Employee at the $74,600 ceiling The published maximum, $4,230.45 The age-65 maximum of $54.69 a month is the top of the 2026 table, for a benefit beginning in January 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-post-retirement/benefit-amount.html",
+      "sourceName": "Canada.ca: CPP post-retirement benefit, how much you could receive",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Both the how-much page and the CPP payment-amounts page, read 2026-11-30, print the age-65 maximum $54.69 and the July 2026 average for new beneficiaries $26.25."
+      }
+    },
+    {
+      "id": "07b6ad3a05b8",
+      "value": "$40,000",
+      "context": "The employee amount is $40,000 minus $3,500, times 5.95%, which is $2,171.75.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Illustration only. The post labels the $40,000 as an example and the ages 62, 63, 64 and 69 as examples of the under-65 or under-70 rules. Those ages are not published statistics."
+      }
+    },
+    {
+      "id": "c97a6a915b4d",
+      "value": "$3,500,",
+      "context": "The employee amount is $40,000 minus $3,500, times 5.95%, which is $2,171.75.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+      "sourceName": "CRA: CPP contribution rates, maximums and exemptions",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "2026 row of the CRA CPP contribution rates table, read 2026-11-30: YMPE $74,600, basic exemption $3,500, maximum contributory earnings $71,100, rate 5.95%, employee maximum $4,230.45, self-employed maximum $8,460.90."
+      }
+    },
+    {
+      "id": "b5938ddff18e",
+      "value": "5.95%",
+      "context": "The employee amount is $40,000 minus $3,500, times 5.95%, which is $2,171.75.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+      "sourceName": "CRA: CPP contribution rates, maximums and exemptions",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "2026 row of the CRA CPP contribution rates table, read 2026-11-30: YMPE $74,600, basic exemption $3,500, maximum contributory earnings $71,100, rate 5.95%, employee maximum $4,230.45, self-employed maximum $8,460.90."
+      }
+    },
+    {
+      "id": "d6bfad8227aa",
+      "value": "$2,171.75",
+      "context": "The employee amount is $40,000 minus $3,500, times 5.95%, which is $2,171.75.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "($40,000 minus $3,500) times 5.95% = $2,171.75 exactly. recheck.py. The $40,000 is the labelled example."
+      }
+    },
+    {
+      "id": "c500fcbe1b26",
+      "value": "$4,343.50",
+      "context": "Double that, for both shares, is the self-employed $4,343.50.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Both shares: $2,171.75 times 2 = $4,343.50. recheck.py."
+      }
+    },
+    {
+      "id": "000faad9618a",
+      "value": "$2,171.75",
+      "context": "Dividing $2,171.75 by the published maximum of $4,230.45 gives 51.34%.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "($40,000 minus $3,500) times 5.95% = $2,171.75 exactly. recheck.py. The $40,000 is the labelled example."
+      }
+    },
+    {
+      "id": "ed69a715e9c6",
+      "value": "$4,230.45",
+      "context": "Dividing $2,171.75 by the published maximum of $4,230.45 gives 51.34%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+      "sourceName": "CRA: CPP contribution rates, maximums and exemptions",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "2026 row of the CRA CPP contribution rates table, read 2026-11-30: YMPE $74,600, basic exemption $3,500, maximum contributory earnings $71,100, rate 5.95%, employee maximum $4,230.45, self-employed maximum $8,460.90."
+      }
+    },
+    {
+      "id": "ad2d3081b410",
+      "value": "51.34%",
+      "context": "Dividing $2,171.75 by the published maximum of $4,230.45 gives 51.34%.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "$2,171.75 divided by the published maximum $4,230.45 is 51.336..., which rounds half-up to 51.34%. recheck.py. Not a Service Canada benefit formula."
+      }
+    },
+    {
+      "id": "c9bc2ae2cbf0",
+      "value": "$54.69",
+      "context": "The how-much page lists age, contributions and earnings as separate inputs, and it does not say the benefit is the contribution's share of $54.69.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-post-retirement/benefit-amount.html",
+      "sourceName": "Canada.ca: CPP post-retirement benefit, how much you could receive",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Both the how-much page and the CPP payment-amounts page, read 2026-11-30, print the age-65 maximum $54.69 and the July 2026 average for new beneficiaries $26.25."
+      }
+    },
+    {
+      "id": "30653fe3c867",
+      "value": "$40,000",
+      "context": "What this page adds: on a labelled $40,000 of 2026 earnings the employee contribution is $2,171.75, 51.34% of the $4,230.45 maximum, and the self-employed contribution is $4,343.50.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Illustration only. The post labels the $40,000 as an example and the ages 62, 63, 64 and 69 as examples of the under-65 or under-70 rules. Those ages are not published statistics."
+      }
+    },
+    {
+      "id": "af2c2209a35c",
+      "value": "$2,171.75",
+      "context": "What this page adds: on a labelled $40,000 of 2026 earnings the employee contribution is $2,171.75, 51.34% of the $4,230.45 maximum, and the self-employed contribution is $4,343.50.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "($40,000 minus $3,500) times 5.95% = $2,171.75 exactly. recheck.py. The $40,000 is the labelled example."
+      }
+    },
+    {
+      "id": "4474a0f8988b",
+      "value": "51.34%",
+      "context": "What this page adds: on a labelled $40,000 of 2026 earnings the employee contribution is $2,171.75, 51.34% of the $4,230.45 maximum, and the self-employed contribution is $4,343.50.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "$2,171.75 divided by the published maximum $4,230.45 is 51.336..., which rounds half-up to 51.34%. recheck.py. Not a Service Canada benefit formula."
+      }
+    },
+    {
+      "id": "28ae55aab0bb",
+      "value": "$4,230.45",
+      "context": "What this page adds: on a labelled $40,000 of 2026 earnings the employee contribution is $2,171.75, 51.34% of the $4,230.45 maximum, and the self-employed contribution is $4,343.50.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+      "sourceName": "CRA: CPP contribution rates, maximums and exemptions",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "2026 row of the CRA CPP contribution rates table, read 2026-11-30: YMPE $74,600, basic exemption $3,500, maximum contributory earnings $71,100, rate 5.95%, employee maximum $4,230.45, self-employed maximum $8,460.90."
+      }
+    },
+    {
+      "id": "af997e93ae2d",
+      "value": "$4,343.50",
+      "context": "What this page adds: on a labelled $40,000 of 2026 earnings the employee contribution is $2,171.75, 51.34% of the $4,230.45 maximum, and the self-employed contribution is $4,343.50.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Both shares: $2,171.75 times 2 = $4,343.50. recheck.py."
+      }
+    },
+    {
+      "id": "475af060415b",
+      "value": "$54.69",
+      "context": "The published age-65 maximum is $54.69 a month and the July 2026 average for new beneficiaries is $26.25.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-post-retirement/benefit-amount.html",
+      "sourceName": "Canada.ca: CPP post-retirement benefit, how much you could receive",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Both the how-much page and the CPP payment-amounts page, read 2026-11-30, print the age-65 maximum $54.69 and the July 2026 average for new beneficiaries $26.25."
+      }
+    },
+    {
+      "id": "094bb9f9640c",
+      "value": "$26.25",
+      "context": "The published age-65 maximum is $54.69 a month and the July 2026 average for new beneficiaries is $26.25.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-post-retirement/benefit-amount.html",
+      "sourceName": "Canada.ca: CPP post-retirement benefit, how much you could receive",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Both the how-much page and the CPP payment-amounts page, read 2026-11-30, print the age-65 maximum $54.69 and the July 2026 average for new beneficiaries $26.25."
+      }
+    },
+    {
+      "id": "c86567ffa48d",
+      "value": "$4,230.45",
+      "context": "A year at the first ceiling contributes the published $4,230.45 as an employee.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+      "sourceName": "CRA: CPP contribution rates, maximums and exemptions",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "2026 row of the CRA CPP contribution rates table, read 2026-11-30: YMPE $74,600, basic exemption $3,500, maximum contributory earnings $71,100, rate 5.95%, employee maximum $4,230.45, self-employed maximum $8,460.90."
+      }
+    },
+    {
+      "id": "fd9b812b047b",
+      "value": "January 1",
+      "context": "Age on January 1 of the year the benefit starts can change it, and a pension that began mid-year can split the contributions.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-post-retirement/benefit-amount.html",
+      "sourceName": "Canada.ca: CPP post-retirement benefit, how much you could receive",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "The how-much page says the post-retirement benefit depends on age on January 1 of the year the benefit starts."
+      }
+    },
+    {
+      "id": "dd2264f01b0f",
+      "value": "65",
+      "context": "For example, a person who works from 65 to 69 and does not opt out can earn a string of them, each added the following January and each indexed later.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/cpp/canada-pension-plan-cpp-contributions-cpp-working-beneficiaries.html",
+      "sourceName": "CRA: CPP contributions for CPP working beneficiaries",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Working-beneficiaries page, read 2026-11-30: contribute from 60 to 70; the election to stop exists only from at least 65 and under 70."
+      }
+    },
+    {
+      "id": "70cc613d770a",
+      "value": "69",
+      "context": "For example, a person who works from 65 to 69 and does not opt out can earn a string of them, each added the following January and each indexed later.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Illustration only. The post labels the $40,000 as an example and the ages 62, 63, 64 and 69 as examples of the under-65 or under-70 rules. Those ages are not published statistics."
+      }
+    },
+    {
+      "id": "a349fb64e1cd",
+      "value": "65",
+      "context": "They print the maximum for the benefit at age 65 in the 2026 table.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-post-retirement/benefit-amount.html",
+      "sourceName": "Canada.ca: CPP post-retirement benefit, how much you could receive",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "The how-much page labels the 2026 post-retirement maximum and the July 2026 average at age 65. This 65 is that label, not the CPT30 age."
+      }
+    },
+    {
+      "id": "19e79dd45939",
+      "value": "63",
+      "context": "Can contributions stop at 63?",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Illustration only. The post labels the $40,000 as an example and the ages 62, 63, 64 and 69 as examples of the under-65 or under-70 rules. Those ages are not published statistics."
+      }
+    },
+    {
+      "id": "0334d9de47f5",
+      "value": "65",
+      "context": "The CRA page says you cannot elect to stop until you are at least 65.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/cpp/canada-pension-plan-cpp-contributions-cpp-working-beneficiaries.html",
+      "sourceName": "CRA: CPP contributions for CPP working beneficiaries",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Working-beneficiaries page, read 2026-11-30: contribute from 60 to 70; the election to stop exists only from at least 65 and under 70."
+      }
+    },
+    {
+      "id": "d6b7c303225a",
+      "value": "63",
+      "context": "The age 63 in the question is an illustration of that rule, not a separate cutoff the page prints.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Illustration only. The post labels the $40,000 as an example and the ages 62, 63, 64 and 69 as examples of the under-65 or under-70 rules. Those ages are not published statistics."
+      }
+    },
+    {
+      "id": "e92353cd3bc8",
+      "value": "60",
+      "context": "From 60 until that birthday, a working beneficiary contributes.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/cpp/canada-pension-plan-cpp-contributions-cpp-working-beneficiaries.html",
+      "sourceName": "CRA: CPP contributions for CPP working beneficiaries",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Working-beneficiaries page, read 2026-11-30: contribute from 60 to 70; the election to stop exists only from at least 65 and under 70."
+      }
+    },
+    {
+      "id": "0dfd4db6d8ef",
+      "value": "January 1",
+      "context": "It is added to the pension effective January 1 of the year after the contributions, and the first deposit usually arrives in early April with the months back to January included.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-post-retirement/receive-benefit.html",
+      "sourceName": "Canada.ca: CPP post-retirement benefit, receiving your benefit",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "The receiving page says the post-retirement benefit is automatically added effective January 1."
+      }
+    },
+    {
+      "id": "9b5db23e669b",
+      "value": "65",
+      "context": "The published maximum at age 65 is $54.69 a month, in the table for benefits beginning in January 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Canada.ca: Canada Pension Plan monthly payment amounts",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "The payment-amounts table labels the 2026 post-retirement maximum at age 65."
+      }
+    },
+    {
+      "id": "7f48354fb080",
+      "value": "$54.69",
+      "context": "The published maximum at age 65 is $54.69 a month, in the table for benefits beginning in January 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-post-retirement/benefit-amount.html",
+      "sourceName": "Canada.ca: CPP post-retirement benefit, how much you could receive",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Both the how-much page and the CPP payment-amounts page, read 2026-11-30, print the age-65 maximum $54.69 and the July 2026 average for new beneficiaries $26.25."
+      }
+    },
+    {
+      "id": "0d6cd8b8745e",
+      "value": "$26.25",
+      "context": "The same table's average for new beneficiaries in July 2026 is $26.25.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-post-retirement/benefit-amount.html",
+      "sourceName": "Canada.ca: CPP post-retirement benefit, how much you could receive",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "Both the how-much page and the CPP payment-amounts page, read 2026-11-30, print the age-65 maximum $54.69 and the July 2026 average for new beneficiaries $26.25."
+      }
+    },
+    {
+      "id": "519e50a072b7",
+      "value": "70",
+      "context": "Can contributions continue after 70?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-post-retirement/receive-benefit.html",
+      "sourceName": "Canada.ca: CPP post-retirement benefit, receiving your benefit",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "The receiving page says you cannot make CPP contributions after age 70."
+      }
+    },
+    {
+      "id": "069a18cd7a90",
+      "value": "70",
+      "context": "Contributions are not allowed after 70.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-post-retirement/receive-benefit.html",
+      "sourceName": "Canada.ca: CPP post-retirement benefit, receiving your benefit",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 d (fresh, not the drafter)",
+        "note": "The receiving page says you cannot make CPP contributions after age 70."
+      }
+    }
+  ]
+}
