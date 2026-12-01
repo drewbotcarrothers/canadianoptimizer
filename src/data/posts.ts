@@ -24,6 +24,9 @@ import { batch20261121Posts } from './nov2026/batch-2026-11-21';
 import { batch20261122Posts } from './nov2026/batch-2026-11-22';
 import { batch20261123Posts } from './nov2026/batch-2026-11-23';
 import { batch20261125Posts } from './nov2026/batch-2026-11-25';
+import { batch20261126Posts } from './nov2026/batch-2026-11-26';
+import { batch20261129Posts } from './nov2026/batch-2026-11-29';
+import { batch20261130Posts } from './nov2026/batch-2026-11-30';
 
 const allPosts: BlogPostRecord[] = [
   {
@@ -1901,6 +1904,8 @@ const allPosts: BlogPostRecord[] = [
     <p>If a salesperson pitches a switch for a few basis points, ask for the primary fact sheet and a one-page comparison you can keep. Most households should not pay tax or FX costs to chase a tiny MER gap.</p>
     <p>Link the refreshed page from your household one-pager so the next annual review starts from the current URL, not a bookmark to an old PDF.</p>
 
+    <p><strong>Related:</strong> <a href="/blog/vgro-vs-xgro-canada/">VGRO vs XGRO: what each 80/20 all-in-one ETF holds</a>; <a href="/blog/best-all-in-one-etfs-canada/">Best all-in-one ETFs in Canada: Vanguard and iShares compared</a></p>
+
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education comparing one-ticket asset-allocation ETFs with a multi-ETF portfolio for Canadian accounts. It is not investment, tax, or legal advice, and it is not a recommendation to buy VEQT, XEQT, or any other fund. MER gaps cited as a way to picture scale are not quotes. Holdings, fees, and tax rules change. Confirm the current ETF facts and consult a registered adviser for a plan that fits your file.</p>
         <div class="footer-note">Published: September 24, 2026 | Category: Investing | Author: Andrew</div>
@@ -3195,6 +3200,8 @@ const allPosts: BlogPostRecord[] = [
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/balance-transfer-vs-consolidation-loan-canada/">Balance transfer vs consolidation loan: which costs less?</a></p>
+
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about Canadian credit reports and card-application behaviour. It is not credit advice, not a guarantee of approval or score outcomes, and not a recommendation of any card. Scoring models, bureau contents, and issuer underwriting change. Confirm details with Equifax, TransUnion, the issuer, and the Financial Consumer Agency of Canada as appropriate.</p>
         <div class="footer-note">Published: September 21, 2026 | Category: Credit Cards | Author: Andrew</div>
@@ -4172,8 +4179,8 @@ const allPosts: BlogPostRecord[] = [
     categorySlug: "investing",
     author: "Andrew",
     date: "2026-09-15",
-    updated: "2026-09-15",
-    excerpt: "When to fund 2026 TFSA room, which assets belong inside, and the overcontribution and in-kind mistakes that quietly cost more than the contribution.",
+    updated: "2026-11-27",
+    excerpt: "When to fund TFSA room, which assets belong inside, and the overcontribution and in-kind mistakes that quietly cost more than the contribution. The 2027 limit is $7,500.",
     image: "/images/blog/tfsa-contribution-optimization.png",
     content: `<div class="container">
 
@@ -4185,7 +4192,7 @@ const allPosts: BlogPostRecord[] = [
 
     <div class="callout">
         <strong>Confirm your room before you move money:</strong>
-        <p>TFSA room is personal. It is not “the limit you saw in an article.” Log into CRA My Account and read your available room. CRA’s figure can lag contributions and withdrawals you made this year, so add those yourself. This site’s 2026 planning figures, consistent with our deduction checklist, are <span class="highlight">$7,000 of new room</span> and about <span class="highlight">$109,000 of cumulative room</span> for someone who was 18 or older and resident in Canada every year since 2009 and has never contributed. If that is not you, those numbers are not your numbers.</p>
+        <p>TFSA room is personal. It is not “the limit you saw in an article.” Log into CRA My Account and read your available room. CRA’s figure can lag contributions and withdrawals you made this year, so add those yourself. For 2026 the dollar limit is <span class="highlight">$7,000</span> and cumulative room through 2026 is <span class="highlight">$109,000</span> for someone who was 18 or older and resident in Canada every year since 2009 and has never contributed. From January 1, 2027 the dollar limit is <span class="highlight">$7,500</span> and that same person’s cumulative room is <span class="highlight">$116,500</span>. The CRA’s <a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html">indexation adjustment page</a>, reviewed November 27, 2026, sets the 2027 indexation increase at 2.6%. Footnote 5 says the limit is $5,000 indexed to inflation after 2009 and rounded to the nearest $500. If that history is not yours, those numbers are not your numbers.</p>
     </div>
 
     <h2>How 2026 room is actually built</h2>
@@ -4303,7 +4310,7 @@ const allPosts: BlogPostRecord[] = [
     <h2>Key takeaways</h2>
 
     <ul>
-        <li><strong>Room is personal.</strong> Use CRA My Account. The $7,000 and $109,000 figures are planning totals for a full-history resident, not a promise about your file.</li>
+        <li><strong>Room is personal.</strong> Use CRA My Account. The 2026 figures are $7,000 and $109,000. From January 1, 2027 they are $7,500 and $116,500. Those are planning totals for a full-history resident, not a promise about your file.</li>
         <li><strong>Withdrawals return as room the next January 1,</strong> not sooner. Recontributing the same year is how the 1 percent monthly tax starts.</li>
         <li><strong>January 1 wins</strong> when the cash can stay. It loses when you will need the money back.</li>
         <li><strong>Do not hold US dividend stocks in the TFSA</strong> if the RRSP can hold them instead. Withholding tax is not recoverable.</li>
@@ -7129,7 +7136,7 @@ const allPosts: BlogPostRecord[] = [
     categorySlug: "taxes",
     author: "Andrew",
     date: "2026-02-10",
-    updated: "2026-09-26",
+    updated: "2026-11-27",
     excerpt: "TFSA strategies past the annual deposit: how withdrawals restore room, what belongs in the account, and transfers that waste the tax-free space.",
     image: "/images/blog/tfsa-strategies.png",
     content: `<div class="container">
@@ -7153,8 +7160,9 @@ const allPosts: BlogPostRecord[] = [
         <div class="key-facts-box">
 <h3>2026 TFSA Quick Reference</h3>
 <ul>
-<li>Annual contribution limit: $7,000 (2026)</li>
-<li>Cumulative room since 2009 (if 18+ in Canada): $109,000</li>
+<li>2026 annual contribution limit: $7,000</li>
+<li>2027 annual contribution limit: $7,500, effective January 1, 2027</li>
+<li>Cumulative room since 2009 (if 18+ in Canada and never contributed): $109,000 through 2026, $116,500 from January 1, 2027</li>
 <li>Withdrawn amounts return January 1 of the FOLLOWING year</li>
 <li>Investment growth is 100% tax-free forever</li>
 <li>Withdrawals don't trigger OAS clawback or affect income-tested benefits</li>
@@ -7166,11 +7174,11 @@ const allPosts: BlogPostRecord[] = [
         <h2>TFSA Basics: The 2026 Numbers</h2>
 
         <p>
-                Before we dive into strategies, let's nail down the fundamentals. The TFSA contribution limit for 2026 is $7,000 — up from $6,500 in 2023. The annual limit has changed several times over the account's history, which is why many Canadians don't realize how much total room they may have accumulated.
+                Before we dive into strategies, let's nail down the fundamentals. The TFSA contribution limit for 2026 is $7,000, and the 2027 limit is $7,500, effective January 1, 2027, up from $6,500 in 2023. The CRA's <a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html">indexation page</a>, reviewed November 27, 2026, sets the 2027 indexation increase at 2.6% and rounds the indexed $5,000 base to the nearest $500. The annual limit has changed several times over the account's history, which is why many Canadians don't realize how much total room they may have accumulated.
             </p>
 
         <p>
-                If you've been a Canadian resident age 18 or older since 2009 (when the TFSA launched), and you've never contributed, your current cumulative room is $109,000. That's a substantial amount of tax shelter, and it's far more than the average Canadian has in unused TFSA room.
+                If you've been a Canadian resident age 18 or older since 2009 (when the TFSA launched), and you've never contributed, your cumulative room is $109,000 through 2026 and $116,500 from January 1, 2027. That's a substantial amount of tax shelter, and it's far more than the average Canadian has in unused TFSA room.
             </p>
 
         <table>
@@ -7215,7 +7223,12 @@ const allPosts: BlogPostRecord[] = [
 <tr>
 <td>2024–2026</td>
 <td>$7,000</td>
-<td>$102,000–$109,000</td>
+<td>$95,000–$109,000</td>
+</tr>
+<tr>
+<td>2027</td>
+<td>$7,500</td>
+<td>$116,500</td>
 </tr>
 </tbody>
 </table>
@@ -7251,7 +7264,7 @@ const allPosts: BlogPostRecord[] = [
 <li>June 2026: You withdraw $5,000 for a car repair.</li>
 <li>Your 2026 contribution room is now $0 (you still "used up" that $7,000).</li>
 <li>January 1, 2027: The $5,000 you withdrew RETURNS to your room on January 1.</li>
-<li>January 2027: You can now contribute $5,000 (plus the new $7,000 2027 limit) = $12,000 available.</li>
+<li>January 2027: You can now contribute $5,000 (plus the new $7,500 2027 limit) = $12,500 available.</li>
 </ul>
 </div>
 
@@ -7391,7 +7404,7 @@ const allPosts: BlogPostRecord[] = [
 <li>January 2026: You contribute $7,000 to your TFSA for your emergency fund. It's invested in a GIC ladder or high-interest savings holding within the TFSA.</li>
 <li>July 2026: Your car breaks down. You withdraw $4,000 from your TFSA emergency fund.</li>
 <li>December 2026: You still have your $3,000 emergency cushion in the TFSA, and your contribution room for the year is exhausted.</li>
-<li>January 1, 2027: The $4,000 you withdrew RETURNS to your contribution room. You now have $4,000 + $7,000 (2027 limit) = $11,000 to contribute.</li>
+<li>January 1, 2027: The $4,000 you withdrew RETURNS to your contribution room. You now have $4,000 + $7,500 (2027 limit) = $11,500 to contribute.</li>
 <li>You can re-build the emergency fund while continuing to invest.</li>
 </ul>
 </div>
@@ -8156,7 +8169,7 @@ const allPosts: BlogPostRecord[] = [
     categorySlug: "taxes",
     author: "Andrew",
     date: "2026-02-13",
-    updated: "2026-09-26",
+    updated: "2026-11-27",
     excerpt: "How to choose between an RRSP, a TFSA, and an FHSA based on your income, a first home, and which account should get the next dollar.",
     image: "/images/blog/rrsp-vs-tfsa-vs-fhsa.png",
     content: `<div class="container">
@@ -8197,13 +8210,13 @@ const allPosts: BlogPostRecord[] = [
 <tr>
 <td class="table-label">2026 Annual Limit</td>
 <td>$33,810 (or 18% of prior year earned income)</td>
-<td>$7,000</td>
+<td>$7,000. The 2027 TFSA limit is $7,500 from January 1, 2027</td>
 <td>$8,000</td>
 </tr>
 <tr>
 <td class="table-label">Lifetime Limit</td>
 <td>No limit (but capped by earned income)</td>
-<td>$109,000 (cumulative since 2009)</td>
+<td>$109,000 through 2026; $116,500 from January 1, 2027 (cumulative since 2009, if never contributed)</td>
 <td>$40,000 (lifetime)</td>
 </tr>
 <tr>
@@ -8275,7 +8288,7 @@ const allPosts: BlogPostRecord[] = [
         <h3>TFSA: The Flexible Account</h3>
 
         <p>
-                You contribute after-tax dollars. Your money grows tax-free. When you withdraw, it's completely tax-free—and next year, that contribution room comes back. <strong>The magic:</strong> Complete flexibility and zero impact on income-tested benefits. <strong>The catch:</strong> Your $7,000 annual limit is much smaller than the RRSP's.
+                You contribute after-tax dollars. Your money grows tax-free. When you withdraw, it's completely tax-free—and next year, that contribution room comes back. <strong>The magic:</strong> Complete flexibility and zero impact on income-tested benefits. <strong>The catch:</strong> The annual limit ($7,000 in 2026, $7,500 in 2027) is much smaller than the RRSP's.
             </p>
 
         <h3>FHSA: The Home Buyer's Accelerator</h3>
@@ -13575,6 +13588,8 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
             <a href="https://canadianoptimizer.com/ebooks/" class="cta-button">Get the Full Tax-Filing Guide →</a>
         </div>
 
+    <p><strong>Related:</strong> <a href="/blog/cra-my-account-guide/">CRA My Account: how to register, sign in and what to check</a> &middot; <a href="/blog/change-tax-return-refile-t1-adj/">How to change your tax return: Change my return, ReFILE or T1-ADJ</a></p>
+
     <div class="article-footer">
         <p class="article-meta">
 <strong>Published by Canadian Optimizer</strong> | canadianoptimizer.com<br/>
@@ -13928,6 +13943,10 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
             <a href="https://canadianoptimizer.com/ebooks/" class="cta-button">Explore Our Ebooks</a>
         </div>
 
+    <p><strong>Related:</strong> <a href="/blog/change-tax-return-refile-t1-adj/">How to change your tax return: Change my return, ReFILE or T1-ADJ</a></p>
+
+    <p><strong>Related:</strong> <a href="/blog/cra-notice-of-objection/">How to file a notice of objection with the CRA</a> &middot; <a href="/blog/late-filing-penalty-canada/">CRA late-filing penalty: how it is calculated</a> &middot; <a href="/blog/cra-taxpayer-relief-penalties-interest/">CRA taxpayer relief: cancel penalties and interest</a></p>
+
     <div class="article-footer">
         <div class="container">
 <p>© 2026 Canadian Optimizer. All rights reserved. This article is for informational purposes and does not constitute tax advice. Consult a qualified tax professional for guidance on your specific situation.</p>
@@ -14252,6 +14271,10 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
             <a href="https://canadianoptimizer.com/ebooks/" class="cta-button">Explore Our Tax Guides</a>
         </div>
 
+    <p><strong>Related:</strong> <a href="/blog/cra-my-account-guide/">CRA My Account: how to register, sign in and what to check</a> &middot; <a href="/blog/change-tax-return-refile-t1-adj/">How to change your tax return: Change my return, ReFILE or T1-ADJ</a></p>
+
+    <p><strong>Related:</strong> <a href="/blog/cra-notice-of-objection/">How to file a notice of objection with the CRA</a> &middot; <a href="/blog/late-filing-penalty-canada/">CRA late-filing penalty: how it is calculated</a> &middot; <a href="/blog/cra-taxpayer-relief-penalties-interest/">CRA taxpayer relief: cancel penalties and interest</a></p>
+
     <div class="article-footer">
         <p><strong>About the Author:</strong> Andrew is a Canadian tax optimization specialist and author of "The Canadian Optimizer's Guide to Tax Planning." With over 15 years of experience helping Canadians reduce their tax burden legally, Andrew provides practical, research-backed strategies for maximizing deductions and building wealth.</p>
 <p style="margin-top: 15px;"><strong>Sources:</strong> Information in this article is based on current Canada Revenue Agency (CRA) guidelines and publications. Specific sources include: <a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/long-should-you-keep-your-income-tax-records.html">Canada.ca - How long should you keep your income tax records</a>, <a href="https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/keeping-records/where-keep-your-records-long-request-permission-destroy-them-early.html">Canada.ca - Where to keep your records and request permission to destroy them</a>, and <a href="https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/ic05-1/electronic-record-keeping.html">Canada.ca - Electronic Record Keeping (IC05-1)</a>.</p>
@@ -14267,7 +14290,7 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
     categorySlug: "taxes",
     author: "Andrew",
     date: "2026-03-16",
-    updated: "2026-03-16",
+    updated: "2026-11-27",
     excerpt: "Canadians leave an average of $1,200 on the table each year by missing tax planning windows. This calendar tracks the deadlines.",
     image: "/images/blog/tax-planning-calendar.png",
     content: `<div class="container">
@@ -14403,7 +14426,7 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
 <ul>
 <li>Execute tax-loss harvesting strategy</li>
 <li>Finalize charitable donation timing</li>
-<li>Confirm TFSA contribution room (limit: $7,000)</li>
+<li>Confirm TFSA contribution room (2026 limit: $7,000; 2027 limit: $7,500 from January 1)</li>
 <li>Plan Q4 instalment if needed</li>
 </ul>
 </div>
@@ -14578,7 +14601,7 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
         <p>Both accounts have December 31 deadlines:</p>
 
         <ul>
-<li><strong>TFSA 2026 limit: $7,000</strong> (cumulative lifetime room: $95,000 for most Canadians)</li>
+<li><strong>TFSA 2026 limit: $7,000</strong> (cumulative room since 2009: $109,000 through 2026). <strong>2027 limit: $7,500</strong> from January 1, 2027 (cumulative room $116,500 if eligible every year and never contributed).</li>
 <li><strong>FHSA 2026 limit: $8,000</strong> (lifetime limit: $40,000 for first-time home buyers)</li>
 </ul>
 
@@ -15062,7 +15085,7 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
     categorySlug: "taxes",
     author: "Andrew",
     date: "2026-03-28",
-    updated: "2026-03-28",
+    updated: "2026-11-27",
     excerpt: "A checklist to open every tax season, covering deductions, credits, and other tax-saving opportunities for Canadians.",
     image: "/images/blog/tax-deduction-checklist.png",
     content: `<div class="container">
@@ -15083,7 +15106,7 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
 <li><strong>RRSP Contributions</strong> — Deduct contributions up to your limit ($33,810 for 2026 or 18% of prior-year earned income, whichever is less). Check your Notice of Assessment for your exact room. Deadline: March 1, 2027 for the 2026 tax year. <span class="form-ref">Schedule 7</span> <a href="/blog/rrsp-playbook/">[RRSP Guide]</a></li>
 <li><strong>Spousal RRSP Contributions</strong> — Contribute to your spouse's RRSP using your own contribution room. The contributor claims the deduction, but the funds belong to the spouse. Powerful for income splitting in retirement. Be aware of the 3-year attribution rule. <span class="form-ref">Schedule 7</span></li>
 <li><strong>FHSA Contributions</strong> — First Home Savings Account contributions are deductible up to $8,000 per year ($40,000 lifetime). There is no first-year catch-up provision. Carry-forward of unused room is capped at $8,000. If you're a first-time home buyer, this should be your top priority. <span class="form-ref">Schedule 15</span> <a href="/blog/fhsa-guide/">[FHSA Guide]</a></li>
-<li><strong>TFSA Contributions</strong> — While TFSA contributions aren't tax-deductible, maximizing your $7,000 annual room ($109,000 cumulative since 2009) shelters all future growth from tax permanently. Ensure you haven't over-contributed. <a href="/blog/tfsa-strategies/">[TFSA Guide]</a></li>
+<li><strong>TFSA Contributions</strong> — While TFSA contributions aren't tax-deductible, maximizing your annual room ($7,000 in 2026, $7,500 from January 1, 2027; $109,000 cumulative through 2026 and $116,500 from that date if you were eligible every year and have never contributed) shelters all future growth from tax permanently. Ensure you haven't over-contributed. <a href="/blog/tfsa-strategies/">[TFSA Guide]</a></li>
 <li><strong>RESP Contributions</strong> — Not deductible, but the government matches 20% of your contribution through the Canada Education Savings Grant (CESG) up to $500/year per child ($7,200 lifetime per child). <a href="/blog/tax-tips-families/">[Family Tax Guide]</a></li>
 </ul>
 
@@ -15257,11 +15280,11 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
 </tr>
 <tr>
 <td>TFSA Annual Limit</td>
-<td>$7,000</td>
+<td>$7,000 in 2026; $7,500 in 2027</td>
 </tr>
 <tr>
 <td>TFSA Cumulative Room (since 2009)</td>
-<td>$109,000</td>
+<td>$109,000 through 2026; $116,500 from January 1, 2027</td>
 </tr>
 <tr>
 <td>FHSA Annual Limit</td>
@@ -15517,6 +15540,10 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
             <a href="https://canadianoptimizer.com/ebooks/" class="cta-button">Get the Full Playbook →</a>
         </div>
 
+    <p><strong>Related:</strong> <a href="/blog/cra-my-account-guide/">CRA My Account: how to register, sign in and what to check</a> &middot; <a href="/blog/change-tax-return-refile-t1-adj/">How to change your tax return: Change my return, ReFILE or T1-ADJ</a></p>
+
+    <p><strong>Related:</strong> <a href="/blog/cra-notice-of-objection/">How to file a notice of objection with the CRA</a> &middot; <a href="/blog/late-filing-penalty-canada/">CRA late-filing penalty: how it is calculated</a> &middot; <a href="/blog/cra-taxpayer-relief-penalties-interest/">CRA taxpayer relief: cancel penalties and interest</a></p>
+
     <div class="article-footer">
         <p><strong>Related Articles:</strong>
 <a href="/blog/tax-planning-calendar/">12-Month Tax Calendar</a> |
@@ -15531,20 +15558,26 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
 </div>`
   },
   {
-    title: "2026 Canadian Contribution Limits | RRSP TFSA FHSA CPP",
+    title: "2027 TFSA Limit and Canadian Contribution Limits",
     slug: "contribution-limits",
     category: "Taxes",
     categorySlug: "taxes",
     author: "Andrew",
     date: "2026-03-30",
-    updated: "2026-03-30",
-    excerpt: "FHSA unused room carries forward, but only up to $8,000. That cap limits what you can contribute in a single year.",
+    updated: "2026-11-27",
+    youtubeId: "FY5hZ2io6c0",
+    youtubeTitle: "Your Contribution Room Rises Again in January",
+    youtubeUploadDate: "2026-11-28T08:51:02-05:00",
+    youtubeDuration: "PT6M32S",
+    excerpt: "The 2027 TFSA dollar limit is $7,500 from January 1, 2027. Cumulative room since 2009 is $116,500 if you have never contributed. The 2026 limit stays $7,000.",
     image: "/images/blog/contribution-limits.png",
     content: `<div class="container">
 
     <div class="hook">
-        Between your RRSP, TFSA, FHSA, and RESP, you could shelter over <strong>$58,000</strong> in contributions in a single year — generating thousands in tax savings and government grants. Here's every number you need for 2026.
+        The 2027 TFSA dollar limit is <strong>$7,500</strong>, effective January 1, 2027. That is $500 more than the $7,000 limit for 2024, 2025, and 2026. Someone eligible every year since 2009 who has never contributed has <strong>$116,500</strong> of room from that date.
     </div>
+
+    <p>The Canada Revenue Agency's <a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html">indexation adjustment for personal income tax and benefit amounts</a>, reviewed November 27, 2026, sets the 2027 indexation increase at 2.6% and the annual TFSA dollar limit at $7,500. The same row is $7,000 for 2026, 2025, and 2024. Footnote 5 says that for 2016 and each later year the limit is fixed at $5,000, indexed to inflation for each year after 2009, and rounded to the nearest $500. The $116,500 figure is the sum of every annual limit from 2009 through 2027. Through 2026 that sum is $109,000. It is not a balance the CRA prints as one number, and it is not your room if you were under 18, not a resident, or you have already contributed or withdrawn. The year-by-year reference is the <a href="/2027-contribution-limits/">2027 contribution limits</a> page.</p>
 
     <h2>Registered Account Limits</h2>
 
@@ -15566,9 +15599,9 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
 </tr>
 <tr>
 <td><strong>TFSA</strong></td>
+<td>$7,000 for 2026. $7,500 for 2027, effective January 1, 2027</td>
 <td>$7,000</td>
-<td>$7,000</td>
-<td>Cumulative room since 2009: $109,000 (if 18+ in 2009). Withdrawals restore room Jan 1 of following year.</td>
+<td>Cumulative room since 2009: $109,000 through 2026, and $116,500 from January 1, 2027, if you were eligible every year and have never contributed. Withdrawals restore room on January 1 of the following year.</td>
 </tr>
 <tr>
 <td><strong>FHSA</strong></td>
@@ -15598,44 +15631,62 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
 
         <h2>TFSA Cumulative Room by Year of Eligibility</h2>
 
-        <p>Your TFSA contribution room depends on the year you turned 18 and became a Canadian resident. The following table shows cumulative room for someone who has been eligible since each year:</p>
+        <p>Your TFSA contribution room depends on the year you turned 18 and became a Canadian resident. The totals below are the sum of the CRA annual limits for someone who has never contributed or withdrawn. The 2009–2026 limits are on the CRA limits table. The 2027 limit of $7,500 is on the indexation page. The 2015 formula on an earlier version of this table overstated the 2026 total by $500; the amounts here match the annual limits.</p>
 
         <table>
 <thead>
 <tr>
 <th>Year Turned 18</th>
-<th>Annual Limits Since Then</th>
-<th>Total Room by 2026</th>
+<th>Annual Limits Since Then, through 2026</th>
+<th>Total Room through 2026</th>
+<th>Total Room from January 1, 2027</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>2009 or earlier</td>
-<td>$5K×4 + $5.5K×2 + $10K + $5.5K×4 + $6K×3 + $6.5K + $7K×3</td>
+<td>$5,000×4 + $5,500×2 + $10,000 + $5,500×3 + $6,000×4 + $6,500 + $7,000×3</td>
 <td><strong>$109,000</strong></td>
+<td><strong>$116,500</strong></td>
 </tr>
 <tr>
 <td>2015</td>
-<td>$10K + $5.5K×4 + $6K×3 + $6.5K + $7K×3</td>
-<td><strong>$78,500</strong></td>
+<td>$10,000 + $5,500×3 + $6,000×4 + $6,500 + $7,000×3</td>
+<td><strong>$78,000</strong></td>
+<td><strong>$85,500</strong></td>
 </tr>
 <tr>
 <td>2020</td>
-<td>$6K×3 + $6.5K + $7K×3</td>
+<td>$6,000×3 + $6,500 + $7,000×3</td>
 <td><strong>$45,500</strong></td>
+<td><strong>$53,000</strong></td>
 </tr>
 <tr>
 <td>2024</td>
-<td>$7K×3</td>
+<td>$7,000×3</td>
 <td><strong>$21,000</strong></td>
+<td><strong>$28,500</strong></td>
 </tr>
 <tr>
 <td>2026</td>
-<td>$7K</td>
+<td>$7,000</td>
 <td><strong>$7,000</strong></td>
+<td><strong>$14,500</strong></td>
+</tr>
+<tr>
+<td>2027</td>
+<td>Not yet eligible in 2026</td>
+<td><strong>$0</strong></td>
+<td><strong>$7,500</strong></td>
 </tr>
 </tbody>
 </table>
+
+        <h2>Sources for the 2027 TFSA limit</h2>
+        <ul>
+<li><a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html">CRA: Indexation adjustment for personal income tax and benefit amounts</a>, reviewed November 27, 2026. 2027 indexation increase 2.6%. Annual TFSA dollar limit $7,500 for 2027 and $7,000 for 2026, 2025, and 2024. Footnote 5.</li>
+<li><a href="https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html">CRA: MP, DB, RRSP, DPSP, ALDA, TFSA limits, YMPE and the YAMPE</a>, for the 2009–2026 TFSA dollar limits and the 2026 and 2027 RRSP dollar limits.</li>
+        </ul>
 
         <h2>Payroll Contribution Limits</h2>
 
@@ -15809,8 +15860,8 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
             <a href="/blog/federal-tax-brackets/">Federal Brackets 2026</a> |
             <a href="/blog/cra-deadlines/">CRA Deadlines 2026</a>
 </p>
-<p style="margin-top: 15px;"><em>Last updated: April 2026. Extremely high search volume in January. Bookmark this page for quick reference.</em></p>
-        <p style="margin-top: 15px;"><em>Last updated: April 2026. This article is for informational purposes only and does not constitute professional tax advice. Consult a qualified tax professional for advice specific to your situation.</em></p>
+<p style="margin-top: 15px;"><em>Last updated: November 27, 2026. The 2027 TFSA dollar limit is from the CRA indexation page. Bookmark this page for the January room.</em></p>
+        <p style="margin-top: 15px;"><em>Last updated: November 27, 2026. This article is for informational purposes only and does not constitute professional tax advice. Consult a qualified tax professional for advice specific to your situation.</em></p>
     </div>
 
 </div>`
@@ -15822,7 +15873,7 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
     categorySlug: "taxes",
     author: "Andrew",
     date: "2026-04-03",
-    updated: "2026-04-03",
+    updated: "2026-11-27",
     excerpt: "A glossary of Canadian tax terms from the 2026 tax guide, with plain-language definitions you can use while you file.",
     image: "/images/blog/tax-glossary.png",
     content: `<div class="container">
@@ -16248,7 +16299,7 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
 
         <div class="term">
 <span class="term-name">Tax-Free Savings Account (TFSA)</span>
-<p class="term-def">A registered account where contributions aren't deductible, but all growth and withdrawals are completely tax-free. 2026 annual limit: $7,000. Cumulative room since 2009: $109,000. Withdrawals restore contribution room on January 1 of the following year. <a href="/blog/tfsa-strategies/">[TFSA Strategies]</a></p>
+<p class="term-def">A registered account where contributions aren't deductible, but all growth and withdrawals are completely tax-free. 2026 annual limit: $7,000. 2027 annual limit: $7,500, effective January 1, 2027, on the CRA indexation page. Cumulative room since 2009: $109,000 through 2026 and $116,500 from January 1, 2027, for someone eligible every year who has never contributed. Withdrawals restore contribution room on January 1 of the following year. <a href="/blog/tfsa-strategies/">[TFSA Strategies]</a></p>
 </div>
 
         <div class="term">
@@ -16541,7 +16592,7 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
     categorySlug: "retirement",
     author: "Andrew",
     date: "2026-03-04",
-    updated: "2026-09-26",
+    updated: "2026-11-27",
     excerpt: "A 30-year-old saving $400/month retires with $714,000.",
     image: "/images/blog/retirement-planning-by-age.png",
     content: `<div class="container"><h1>Retirement Planning by Age: What to Do in Your 30s, 40s, 50s &amp; 60s</h1>
@@ -16557,7 +16608,7 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
 <h3>Priority 3: Start Contributing to RRSP and TFSA</h3>
 <p>You have two tax-sheltered accounts in Canada: the **Registered Retirement Savings Plan (RRSP)** and the **Tax-Free Savings Account (TFSA)**.</p>
 <p><strong>RRSP:</strong> Contributions reduce your taxable income (you get a tax deduction), and all growth is tax-deferred. At age 30 earning $60,000/year, you're likely in the 20–25% tax bracket. Every $1,000 you contribute saves you $200–$250 in taxes. That's free money. By 2026, the annual RRSP contribution limit is **18% of prior-year income**, capped at $31,560. At $60,000 income, you can contribute ~$10,800/year or $900/month. You won't use your full room, and that's okay—unused room carries forward forever.</p>
-<p><strong>TFSA:</strong> Contributions don't reduce your taxable income, but all growth is completely tax-free and withdrawals are tax-free. There's no Required Minimum Distribution—your money grows untouched. By 2026, cumulative TFSA room for someone 30 years old is approximately **$95,000** (the annual limit is $7,000, with $1,000 more added annually). Most 30-year-olds haven't used all their room, so you have a backlog to catch up on.</p>
+<p><strong>TFSA:</strong> Contributions don't reduce your taxable income, but all growth is completely tax-free and withdrawals are tax-free. There's no Required Minimum Distribution—your money grows untouched. The 2026 annual limit is $7,000. The 2027 annual limit is $7,500, effective January 1, 2027. Cumulative room depends on the year you turned 18. Someone eligible every year since 2009 who has never contributed has $109,000 through 2026 and $116,500 from January 1, 2027.</p>
 <p><strong>Contribution strategy for your 30s:</strong> Start with at least **$200–$400/month** split between RRSP and TFSA. If your employer offers an RRSP match, prioritize getting that first—it's free money. Contribute enough to get the full match, then split the rest between RRSP and TFSA. A basic example: earn $60,000, employer matches 5% of RRSP contributions (up to $3,000/year). Contribute $250/month to RRSP to capture the full match ($3,000), then contribute $250/month to TFSA. Total: $500/month. This is aggressive relative to your income, but compound growth over 35 years will dwarf these early contributions.</p>
 <h3>Priority 4: Capture Employer Matching</h3>
 <p>If your employer offers an RRSP or pension match, take it. It's a guaranteed immediate return on your money. If your employer matches **5% of contributions**, and you don't contribute 5%, you're leaving free money on the table. Prioritize this over extra TFSA contributions.</p>
@@ -16959,6 +17010,8 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
 <a class="cta-button" href="https://canadianoptimizer.com/ebooks/">Get the Free Ebook →</a>
 </div>
 
+<p><strong>Related:</strong> <a href="/blog/cpp-survivor-benefit-canada/">CPP survivor's pension and death benefit: who gets what</a> &middot; <a href="/blog/working-while-collecting-cpp/">Working while collecting CPP: the post-retirement benefit</a></p>
+
 <div class="article-footer">
 <p><strong>Disclaimer:</strong> This guide is for informational purposes only and does not constitute financial, legal, or tax advice. Canadian retirement rules are complex and subject to change. Always consult with a qualified financial planner or tax professional before making major retirement decisions.</p>
 <p><em>Last updated: March 2026. Based on 2026 CRA and Service Canada thresholds.</em></p>
@@ -16972,178 +17025,228 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
     categorySlug: "retirement",
     author: "Andrew",
     date: "2026-03-09",
-    updated: "2026-09-26",
-    excerpt: "For every dollar above $90,997 in net income, the government takes back 15 cents of your OAS — on top of your regular income tax.",
+    updated: "2026-11-28",
+    youtubeId: "D6kWzs3ksYM",
+    youtubeTitle: "Why One Big RRSP Withdrawal Costs You Thousands",
+    youtubeUploadDate: "2026-11-29T14:00:00-05:00",
+    youtubeDuration: "PT5M7S",
+    excerpt: "In Canada, the 2026 OAS clawback starts at $95,323 of net income. You repay 15% of every dollar above it.",
     image: "/images/blog/oas-gis-clawback-canada.png",
     content: `<div class="container">
-<div class="hook"><strong>For every dollar above $90,997 in net income, the government takes back 15 cents of your OAS — on top of your regular income tax.</strong> That means a <strong>15% additional tax rate</strong> on income in the clawback zone, reducing an already tight retirement budget. For high-income retirees, this can escalate quickly: hit $148,000 net income, and you've lost 100% of your OAS, permanently.</div>
-<p>Old Age Security (OAS) is a cornerstone of Canadian retirement, but the clawback rules confuse most people — and confusion costs money. This guide reveals how OAS works, when the clawback kicks in, and five concrete strategies to keep more of what you've earned.</p>
-<h2>How Old Age Security Works</h2>
-<p>OAS is fundamentally different from CPP. While <a href="/blog/cpp-when-to-take-canada/">CPP</a> is <strong>contributory</strong> (based on what you paid in), OAS is funded from <strong>general tax revenue</strong> and is based purely on <strong>residency</strong>. You don't need any employment history to receive OAS — only time lived in Canada.</p>
-<p>To qualify for OAS at age 65, you must have been a Canadian resident for at least <strong>40 years</strong> after age 18. If you have fewer than 40 years but at least 10 years of residency, you receive a partial OAS benefit — prorated on your residency years. This matters for Canadians who immigrated later in life.</p>
-<p>The amount paid has nothing to do with your earnings history. Everyone with the same age and residency receives the same base OAS payment — though individual circumstances (income clawback, marital status) affect the net amount received.</p>
-<h3>2026 OAS Payment Amounts</h3>
-<p>In 2026, the base OAS payment is approximately:</p>
+<div class="hook"><strong>In Canada, Old Age Security (OAS) recovery tax for the 2026 income year takes 15% of net world income above $95,323.</strong> That income sets the recovery tax on OAS paid from July 2027 to June 2028. A dollar of interest, a Registered Retirement Income Fund (RRIF) payment or a pension above the line costs 15 cents of OAS. A Tax-Free Savings Account (TFSA) withdrawal costs none.</div>
+<p>This page is for people in Canada who receive Old Age Security, or who will. It sits with the other <a href="/category/retirement/">Retirement</a> guides. The dollar figures come from the Service Canada and Canada Revenue Agency pages linked under Sources. The worked example is labelled, and the arithmetic is shown.</p>
+<div class="callout">
+<strong>Key takeaways:</strong>
 <ul>
-<li><strong>Ages 65–74:</strong> approximately <strong>$727 per month</strong> ($8,724 annually)</li>
-<li><strong>Ages 75 and older:</strong> approximately <strong>$800 per month</strong> ($9,600 annually), reflecting a <strong>10% increase introduced in 2022</strong></li>
+<li>For 2026 income, the OAS recovery tax starts at $95,323 and is 15% of net world income above that line. The October to December figures for a full clawback are final: $155,320 (ages 65 to 74) and $161,320 (75 and over).</li>
+<li>October to December 2026 maximum OAS is $762.50 a month at 65 to 74 and $838.75 at 75 and over. The 10% increase at 75 has been in place since July 2022.</li>
+<li>Above the 2026 line, each extra dollar costs 20.7 cents of OAS if it is an eligible dividend, 17.25 cents if it is a non-eligible dividend, 15 cents if it is interest, an RRIF or a pension, 7.5 cents if it is a capital gain, and nothing if it is a TFSA withdrawal.</li>
+<li>The recovery tax is estimated again from each year's reported income. A high year does not end OAS for later years.</li>
+<li>The Guaranteed Income Supplement (GIS) uses a much lower income test. TFSA withdrawals do not count toward OAS or GIS.</li>
 </ul>
-<p>These amounts are indexed quarterly to inflation, so they increase slightly each quarter. The figures above are estimates for mid-2026 and will be higher by year-end. The July to September 2026 amounts, and the recovery threshold for July 2026 to June 2027, are in <a href="/blog/oas-eligibility-deferral-canada/">OAS eligibility, deferral, and the age-75 increase</a>.</p>
-<h2>The OAS Clawback: How It Works</h2>
-<p>Here's where retirement planning gets thorny. If your <strong>net income</strong> (line 23600 on your tax return) exceeds a threshold, Service Canada reclaims part of your OAS benefit. In 2026, the clawback threshold is approximately <strong>$90,997</strong>.</p>
-<h3>The Clawback Formula</h3>
-<p>For every dollar of net income above the threshold, you lose <strong>15 cents of OAS</strong>. This applies until your OAS is entirely clawed back.</p>
-<p>Let's work through an example:</p>
-<div class="example-box">
-<strong>Example: OAS Clawback Calculation</strong>
-<p>Sarah turns 65 in 2026. Her OAS entitlement is $727/month ($8,724 annually). Her net income is $110,000.</p>
-<p>Income above threshold: $110,000 - $90,997 = $19,003</p>
-<p>Clawback amount: $19,003 × 15% = $2,850</p>
-<p>OAS received: $8,724 - $2,850 = <strong>$5,874 annually</strong> ($490/month)</p>
-<p>That's a loss of $2,850 per year — effectively a 15% tax on income between $90,997 and the clawback threshold, <em>on top</em> of regular income tax.</p>
 </div>
-<h3>Full Clawback: The Point of No Return</h3>
-<p>Keep accumulating income, and you hit complete clawback. Using 2026 amounts, your OAS is fully clawed back at approximately <strong>$148,000 net income</strong>.</p>
-<p>Here's the critical part: <strong>once your income exceeds $148,000, you receive $0 OAS for that entire year</strong>. Even if income drops back below that in future years, the benefit doesn't automatically reinstate — you must apply for reinstatement.</p>
-<p>For high-income retirees, this creates a cliff: every extra dollar of income between roughly $91,000 and $148,000 faces a 50%+ marginal tax rate (15% clawback plus combined federal and provincial income tax).</p>
-<h2>Strategy 1: Withdraw from Your TFSA, Not Your RRSP</h2>
-<p>This is the most powerful clawback-minimization tool available to you. <strong>TFSA withdrawals don't count as income.</strong> They never have, and they never will. This is the whole point of the TFSA — tax-free growth with no income test for benefits.</p>
-<p>If you have $200,000 in a TFSA and $100,000 in an RRSP, prioritize drawing from the TFSA first in retirement. The TFSA withdrawal doesn't trigger OAS clawback, while the RRSP withdrawal does.</p>
-<p>Conversely, if you're in the clawback zone and need cash, liquidating your TFSA is almost always better than liquidating your RRSP or non-registered investments. No income impact, no clawback trigger.</p>
-<div class="warning-box">
-<strong>Important:</strong> Every dollar withdrawn from an RRSP is added to your net income. If you're clawing back at 15% on the OAS, plus paying marginal tax on that RRSP withdrawal, you're losing 50%+ of the withdrawn amount in taxes and benefit reductions combined.
-</div>
-<h2>Strategy 2: Spousal RRSP and Pension Income Splitting</h2>
-<p>If one spouse has substantially higher income than the other, <strong>spousal RRSP contributions</strong> and <strong>pension income splitting</strong> are powerful equalizers.</p>
-<h3>Spousal RRSP</h3>
-<p>When a high-income earner contributes to a spousal RRSP (using their own deduction limit), the contribution is added to the higher earner's income, but the withdrawal in retirement comes out in the lower-earning spouse's name. This splits income in retirement.</p>
-<p>Example: David (high earner) contributes $20,000 to a spousal RRSP in 2026. David's income is reduced by $20,000 for tax purposes. When his wife Rachel withdraws from that spousal RRSP in retirement, it's her income, not his. This shifts income from the high-earning spouse to the lower-earning spouse, reducing overall OAS clawback.</p>
-<h3>Pension Income Splitting</h3>
-<p>If you receive <strong>eligible pension income</strong> (RRIF withdrawals, annuity payments, CPP), you can split up to 50% of that income with your spouse. This is done on your tax return and reduces the income-earner's net income, lowering OAS clawback.</p>
-<p>You don't have to have been married during your earning years for pension income splitting to apply — only at the time you claim the deduction. This is powerful for second marriages where one spouse has a much larger pension.</p>
-<h2>Strategy 3: RRSP Meltdown (Managed RRSP Collapse)</h2>
-<p>This advanced strategy works when you're in low-income years and have a large RRSP balance. The idea: collapse your RRSP strategically during years when your income is low (and you're not yet receiving OAS), withdraw the funds, pay the withholding tax and income tax, and keep the cash outside the RRSP.</p>
-<p>Why? Because RRSP withdrawals in future years (when OAS is active) trigger clawback. If you can withdraw large RRSP amounts while you're 60–64 and income is temporarily low, you avoid the OAS clawback zone later.</p>
-<p>This only makes sense if you can stomach the upfront tax hit. Withdrawing $100,000 from an RRSP might incur $40,000+ in immediate taxes. But if that withdrawal would otherwise trigger $15,000+ in annual OAS clawback for 20 years, the math works.</p>
-<p>Consult a tax professional before attempting this — it requires careful timing and modeling.</p>
-<h2>Strategy 4: Capital Gains Harvesting and Tax-Loss Selling</h2>
-<p>Non-registered investment income — capital gains, interest, and dividends — all count as net income for OAS clawback purposes. But the tax treatment differs:</p>
+<nav aria-label="On this page">
 <ul>
-<li><strong>Capital gains:</strong> Only 50% of realized gains are taxable income. Recognize gains in years when you're below the clawback threshold to stay under the radar.</li>
-<li><strong>Eligible dividends:</strong> Taxed at preferential rates due to the dividend tax credit, but still count toward net income.</li>
-<li><strong>Interest income:</strong> Fully taxable, worst case for net income.</li>
+<li><a href="#threshold">2026 OAS threshold</a></li>
+<li><a href="#income-test">Income the tax uses</a></li>
+<li><a href="#extra-dollar">Cost of each extra dollar</a></li>
+<li><a href="#example">A $60,000 withdrawal, two ways</a></li>
+<li><a href="#payments">October to December 2026 payments</a></li>
+<li><a href="#full">When OAS is fully repaid</a></li>
+<li><a href="#gis">GIS, the Allowance and the survivor benefit</a></li>
+<li><a href="#lower">How to lower the income test</a></li>
+<li><a href="#year-end">Before December 31</a></li>
+<li><a href="#faq">FAQ</a></li>
 </ul>
-<p>Reposition your non-registered portfolio to generate more capital gains and fewer interest payments. Bond interest or GIC interest hits hard on the income test. Dividend-paying Canadian stocks or growth stocks (creating capital gains) are more OAS-friendly.</p>
-<p>Also, use tax-loss selling: if you have non-registered losses, realize them in high-income years to offset gains and reduce net income.</p>
-<h2>Strategy 5: Defer OAS and Increase the Benefit</h2>
-<p>You don't have to claim OAS at 65. You can defer it up to age 70, and your benefit increases by <strong>0.6% per month</strong>, or <strong>7.2% per year</strong>. At age 70, you receive a <strong>36% higher OAS payment</strong> than you would at 65.</p>
-<p>This strategy is particularly valuable if you're in the clawback zone. By deferring OAS, you reduce your income in years 65–70 (no OAS payment), potentially dropping below the clawback threshold and improving other benefits (<a href="/blog/oas-gis-income-stacking-canada/">GIS</a>, depending on circumstances). Then, at 70, you claim a much larger OAS payment.</p>
-<p>Deferral also acts as longevity insurance: the higher payment at 70 is guaranteed for life, providing better income if you live into your 80s and beyond.</p>
-<div class="tip-box">
-<strong>Pro Tip:</strong> If your income is above $148,000 (full clawback) and you're still working, deferring OAS until 70 is nearly a no-brainer. Years 65–70 you'd get zero OAS anyway due to the clawback; defer officially and take a 36% increase at 70 when your income hopefully drops after retirement.
-</div>
-<h2>Guaranteed Income Supplement (GIS): Low-Income Retirees' Secret Weapon</h2>
-<p>If your net income is low, you might qualify for the <strong>Guaranteed Income Supplement (GIS)</strong>, which tops up your OAS to a higher level. GIS is strictly <strong>income-tested</strong> — the lower your income, the more you receive. For low-income retirees, GIS is often more valuable than OAS itself.</p>
-<h3>GIS Eligibility and Amounts (2026)</h3>
-<p>You must be receiving OAS to qualify for GIS. Income thresholds are aggressive:</p>
-<ul>
-<li><strong>Single person:</strong> Maximum GIS is approximately <strong>$1,086 per month</strong> ($13,032 annually) if your net income is below approximately $20,000.</li>
-<li><strong>Married couple (both receiving OAS):</strong> Thresholds and amounts differ. Combined income limits apply.</li>
-</ul>
-<p>GIS is <strong>non-taxable income</strong>, unlike OAS. This is a critical difference: a dollar of GIS is worth more than a dollar of OAS because GIS doesn't count as taxable income.</p>
-<h3>GIS Clawback: The 50-Cent Rule</h3>
-<p>As your income rises above zero, GIS is reduced by <strong>50 cents for every dollar of income</strong>. This is steeper than OAS clawback (15%), which means higher-income seniors can lose GIS eligibility quickly.</p>
-<p>Important: <strong>TFSA withdrawals don't count as income for GIS purposes</strong>. This matters hugely. A senior with a low income but a substantial TFSA can draw from the TFSA without triggering GIS clawback — a powerful advantage.</p>
-<div class="example-box">
-<strong>Example: GIS and TFSA Strategy</strong>
-<p>Margaret is 72, receiving OAS and GIS. Her net income (from a small pension) is $18,000, allowing her to receive the maximum GIS of about $1,086/month. She has $150,000 in a TFSA.</p>
-<p>If Margaret withdrew $20,000 from an RRSP, her net income would rise to $38,000, and she'd lose significant GIS (50¢ per dollar). But if she withdraws $20,000 from her TFSA instead, her net income stays at $18,000, GIS remains unchanged, and she has the cash she needs.</p>
-</div>
-<h2>The Allowance and Allowance for the Survivor</h2>
-<p>Canadians aged 60–64 who don't yet qualify for OAS have a separate program: <strong>The Allowance</strong>. This is only available to spouses or common-law partners of OAS recipients, and it provides income support between ages 60 and 65.</p>
-<p><strong>The Allowance for the Survivor</strong> is similar but for widows and widowers aged 60–64 of deceased OAS recipients.</p>
-<p>Like GIS, the Allowance is income-tested and non-taxable. It bridges the gap for lower-income individuals until OAS kicks in at 65.</p>
-<h2>Five Strategies to Minimize OAS Clawback: Quick Reference</h2>
+</nav>
+
+<h2 id="threshold">What is the OAS clawback threshold in Canada for 2026?</h2>
+<p>For the 2026 income year in Canada, you repay 15% of Old Age Security once net world income is above $95,323. That repayment is the recovery tax on OAS paid from July 2027 to June 2028. The same page lists the two earlier income years, because the tax always follows the calendar year before the July-to-June payment period.</p>
 <table>
+<caption>OAS recovery tax thresholds, Service Canada recovery tax page, checked November 28, 2026. Amounts in Canadian dollars.</caption>
 <thead>
-<tr>
-<th>Strategy</th>
-<th>Best For</th>
-<th>Complexity</th>
-<th>Potential Savings</th>
-</tr>
+<tr><th>Income year</th><th>Recovery tax period</th><th>Minimum income</th><th>Full repayment, age 65 to 74</th><th>Full repayment, age 75 and over</th></tr>
 </thead>
 <tbody>
-<tr>
-<td>TFSA Withdrawal Priority</td>
-<td>Anyone with TFSA savings; anyone in clawback zone</td>
-<td>Low</td>
-<td>15% of withdrawals (OAS clawback only)</td>
-</tr>
-<tr>
-<td>Spousal RRSP &amp; Pension Income Splitting</td>
-<td>Couples with unequal incomes</td>
-<td>Medium</td>
-<td>$1,000–$5,000+ per year depending on income split</td>
-</tr>
-<tr>
-<td>RRSP <a href="/blog/rrsp-meltdown-strategy/">Meltdown</a></td>
-<td>Large RRSP, low income years 60–64</td>
-<td>High</td>
-<td>Avoiding 15% clawback on $50,000+ RRSP</td>
-</tr>
-<tr>
-<td>Capital Gains vs. Interest Income</td>
-<td>Non-registered portfolios; high-income retirees</td>
-<td>Medium</td>
-<td>$500–$2,000+ per year via better asset location</td>
-</tr>
-<tr>
-<td>Defer OAS to Age 70</td>
-<td>High-income retirees; those in full clawback zone; strong longevity</td>
-<td>Low</td>
-<td>36% higher benefit; escape clawback 5 years</td>
-</tr>
+<tr><td>2024</td><td>July 2025 to June 2026</td><td>$90,997</td><td>$148,451</td><td>$154,196</td></tr>
+<tr><td>2025</td><td>July 2026 to June 2027</td><td>$93,454</td><td>$152,062</td><td>$157,923</td></tr>
+<tr><td>2026</td><td>July 2027 to June 2028</td><td>$95,323</td><td>$155,320</td><td>$161,320</td></tr>
 </tbody>
 </table>
-<h2>Monitoring Your OAS: Check Your CRA Records</h2>
-<p>Service Canada determines your OAS eligibility and amount, but the CRA (Canada Revenue Agency) calculates your net income based on your tax return. Errors on either side can cost you money.</p>
-<p>Every year after you apply for OAS, Service Canada sends a <strong>Notice of Assessment (NOA)</strong> for OAS purposes. Review it carefully:</p>
-<ul>
-<li>Is the net income figure accurate? It should match your most recent tax return's line 23600.</li>
-<li>Are years of residency in Canada correctly recorded? If you immigrated, verify the date.</li>
-<li>Is the OAS amount correct given your residency and age?</li>
-</ul>
-<p>If you spot an error, contact Service Canada immediately. Also, file your tax return on time every year — if you don't file, Service Canada can't recalculate your OAS properly, and you might lose entitlements.</p>
-<h2>Action Steps for OAS and GIS Planning</h2>
-<p>Before age 65 (or whenever you plan to claim OAS):</p>
-<ul>
-<li><strong>Estimate your net income in retirement.</strong> Add up CPP, pension, investment income, and other sources. Use this estimate to see if you'll be in the clawback zone.</li>
-<li><strong>Build your TFSA strategically.</strong> If you haven't maximized TFSA room, prioritize it. Maximize TFSA before RRSP if you expect high retirement income.</li>
-<li><strong>Consider spousal income splitting if applicable.</strong> Run scenarios with a tax planner to see if spousal RRSP contributions or pension income splitting make sense for your household.</li>
-<li><strong>Assess RRSP meltdown feasibility.</strong> If you have a large RRSP and a window of low income (before OAS kicks in), talk to a tax professional about timing RRSP withdrawals.</li>
-<li><strong>Reposition non-registered investments.</strong> Replace interest-bearing assets (GICs, bonds) with dividend-paying or growth stocks if income is a concern.</li>
-<li><strong>Decide on deferral.</strong> If you're above $148,000 income or expect to be, strongly consider deferring OAS until 70.</li>
-<li><strong>Check your CRA and Service Canada records before age 65.</strong> Verify residency history, CPP and OAS eligibility, and correct any errors early.</li>
-</ul>
-<p>OAS clawback is a hidden tax that most retirees don't anticipate. But with planning and the right strategies, you can substantially reduce its bite. The five approaches above aren't mutually exclusive — many high-income retirees combine multiple strategies for maximum tax efficiency. The earlier you start thinking about OAS and GIS, the more time you have to structure your retirement income optimally.</p>
-<p>Your goal isn't to avoid income in retirement — it's to organize that income wisely so you keep more of what you earn.</p>
+<p>The 2026 full-repayment amounts carry a footnote on the recovery tax page: from January to September they are estimates, and from October to December they are final. The minimum for 2026 income is $95,323. The opening sentence of that page still quotes $93,454, which is the 2025 minimum in the table, not the 2026 line.</p>
+<p>The page's reference example uses 2025 income. Income of $100,000 in 2025 produces a repayment of $981.90 for July 2026 to June 2027:</p>
+<p>$100,000 − $93,454 = $6,546</p>
+<p>$6,546 × 0.15 = $981.90</p>
+<p>The page says that example is for reference. A resident works the repayment on the chart for line 23500 of the federal worksheet. The rate in the example is the same 15%.</p>
 
+<h2 id="income-test">Which income does the OAS recovery tax use in Canada?</h2>
+<p>The OAS recovery tax in Canada uses net income, after a short list of adjustments, not taxable income. On the CRA line 23500 page, you may have to repay OAS (line 11300) or net federal supplements (line 14600) when this result is over the year's threshold: line 23400, minus line 11700 and line 12500, plus line 21300 or a repayment of RDSP income included on line 23200 (or both).</p>
+<p>The line 23500 page, read for this update, compares that result with $93,454. That is the 2025 income-year threshold. The 2026 income-year threshold of $95,323 is the minimum on the recovery tax table above. OAS itself is taxable income. The payments page says the pension is subject to recovery tax when individual net annual income is higher than the net world income threshold for the year.</p>
+<p>Recovery tax already withheld appears in box 22 of the T4A(OAS). The CRA says to claim that box 22 amount on line 43700, not on line 23200. The repayment calculated for the year goes on line 23500. The recovery tax page says you receive a letter that sets out the recovery tax withheld from OAS payments.</p>
 
+<h2 id="extra-dollar">How much OAS does each extra $1 cost above the threshold?</h2>
+<p>Once income is already above the OAS threshold in Canada, the recovery tax takes 15% of each extra dollar that enters the income test. The cash you received is not always the dollar that enters the test. Eligible dividends are grossed up to 138%, other-than-eligible dividends to 115%, and a capital gain is generally included at one-half. A TFSA withdrawal adds nothing.</p>
+<table>
+<caption>How much OAS each extra $1 costs above the threshold. Gross-up and inclusion rates are from the CRA. The cents are those rates times the 15% recovery tax.</caption>
+<thead>
+<tr><th>Extra dollar, once you are over the line</th><th>What enters the OAS income test</th><th>OAS repaid per $1</th></tr>
+</thead>
+<tbody>
+<tr><td>Eligible dividend</td><td>138% of the cash (line 12000)</td><td>20.7 cents</td></tr>
+<tr><td>Other-than-eligible dividend</td><td>115% of the cash (lines 12000 and 12010)</td><td>17.25 cents</td></tr>
+<tr><td>Interest, RRSP or RRIF withdrawal, pension</td><td>100% of the cash</td><td>15 cents</td></tr>
+<tr><td>Capital gain</td><td>Generally one-half</td><td>7.5 cents</td></tr>
+<tr><td>TFSA withdrawal</td><td>Nothing</td><td>0 cents</td></tr>
+</tbody>
+</table>
+<p>The 20.7 cents is 1.38 × 15%. The 17.25 cents is 1.15 × 15%. The 7.5 cents is one-half × 15%. Interest, a Registered Retirement Savings Plan (RRSP) withdrawal, an RRIF payment and a pension are included in full, so they cost 15 cents. The CRA dividend page says you may claim a dividend tax credit on line 40425. That credit can reduce tax payable. The recovery tax still uses the grossed-up amount. Eligible dividends are the least friendly of these dollars for OAS, not the most. More on the gross-up is in <a href="/blog/dividends-oas-clawback-canada/">dividends and the OAS clawback</a>.</p>
+<p>The CRA capital-gains definitions page says the inclusion rate is generally one-half. The sentence on that page is written for 2025. On March 21, 2025, the government cancelled the proposed increase to two-thirds. This table uses one-half for that reason. A TFSA is the zero row: the CRA says income earned in a TFSA, and withdrawals from it, do not affect OAS, GIS or Employment Insurance.</p>
 
-    <p><strong>Related:</strong> <a href="/blog/rrif-minimum-only-mistake/">Should you only take the RRIF minimum? The tax and OAS math</a> &middot; <a href="/blog/seniors-tax-credits-canada/">Tax credits for seniors: age amount, pension amount and more</a></p>
-
-    <div class="cta-section">
-<p><strong>Ready to Build Your Complete Retirement Plan?</strong></p>
-<p>Download <em>The Canadian Retirement Guide</em> — our free 71-page ebook covering everything from CPP optimization to estate planning.</p>
-<a class="cta-button" href="https://canadianoptimizer.com/ebooks/">Get the Free Ebook →</a>
+<h2 id="example">What does one large RRSP withdrawal do to OAS in 2026?</h2>
+<p>In Canada, for the 2026 income year, taking a $60,000 RRSP withdrawal on top of $80,000 of other net income produces $140,000 and an OAS repayment of $6,701.55. The same $60,000 spread as $20,000 a year over three years produces $100,000 each year, a repayment of $701.55 a year, and $2,104.65 in total. Spreading the withdrawal keeps $4,596.90 more OAS.</p>
+<div class="example-box">
+<p><strong>Example (illustrative).</strong> One person, OAS recovery tax applying in each year, 2026 threshold held constant. Income tax is not included. Real thresholds are indexed, so holding $95,323 flat overstates the later repayments. That makes the savings figure conservative.</p>
+<p>All in one year: $80,000 + $60,000 = $140,000. ($140,000 − $95,323) × 15% = $6,701.55 repaid.</p>
+<p>Spread as $20,000 a year over three years: $80,000 + $20,000 = $100,000 each year. ($100,000 − $95,323) × 15% = $701.55 a year. Three years: $701.55 × 3 = $2,104.65.</p>
+<p>$6,701.55 − $2,104.65 = $4,596.90 more OAS kept by spreading the withdrawal.</p>
 </div>
+<p data-info-gain="true">The gap is $4,596.90 of OAS only. It is not a tax refund, and it ignores provincial tax, the federal brackets, and any change in the threshold after 2026. The point of the example is the shape: one spike is tested as one year, and three smaller years are tested three times.</p>
+
+<h2 id="payments">What is the maximum OAS payment in Canada for October to December 2026?</h2>
+<p>For October to December 2026, the maximum full OAS pension in Canada is $762.50 a month at ages 65 to 74, and $838.75 a month at 75 and over. In July 2022 the pension was permanently increased by 10% for people 75 and over. OAS is taxable income. If you lived in Canada for at least 10 years after age 18 but fewer than 40, you receive a partial pension, and the payments page says not to use the maximum table for that pension.</p>
+<p>Twelve months at the October to December 2026 rate is $9,150 at 65 to 74 ($762.50 × 12) and $10,065 at 75 and over ($838.75 × 12). A year that crosses a quarterly change will differ. OAS benefits will increase by 0.4% for January to March 2027. Payment rates are reviewed in January, April, July and October. They do not fall when the cost of living falls.</p>
+<p>You can start OAS at 65 or delay to 70. Waiting adds 0.6% for each month (7.2% a year), up to 36% at 70. The when-to-start page lists the October to December 2026 maximum at 70 as $1,037.00 a month. There is no benefit to waiting if you are eligible for GIS, or if you are already over 70. GIS and Allowance amounts do not increase when you delay OAS. If you are not receiving OAS, you cannot get GIS, and your spouse or common-law partner cannot apply for the Allowance. The start-date rules are in <a href="/blog/oas-eligibility-deferral-canada/">OAS eligibility and deferral</a>.</p>
+<table>
+<caption>Maximum full OAS if you delay, October to December 2026, from the when-to-start page. A partial pension is a fraction of these amounts.</caption>
+<thead>
+<tr><th>Age at start</th><th>Increase</th><th>Maximum monthly payment</th></tr>
+</thead>
+<tbody>
+<tr><td>65</td><td>None</td><td>$762.50</td></tr>
+<tr><td>66</td><td>7.2%</td><td>$817.40</td></tr>
+<tr><td>67</td><td>14.4%</td><td>$872.30</td></tr>
+<tr><td>68</td><td>21.6%</td><td>$927.20</td></tr>
+<tr><td>69</td><td>28.8%</td><td>$982.10</td></tr>
+<tr><td>70</td><td>36%</td><td>$1,037.00</td></tr>
+</tbody>
+</table>
+<p>A partial OAS pension equals the years you lived in Canada after age 18, divided by 40. You need at least 10 of those years if you live in Canada, and at least 20 if you live outside Canada. The page's example: 20 years after age 18 is 20 divided by 40, or 50% of the full pension. Once the pension has started, later years in Canada do not raise it.</p>
+
+<h2 id="full">At what income is OAS fully clawed back in Canada?</h2>
+<p>For 2026 income in Canada, OAS is fully repaid at $155,320 of net world income if you are 65 to 74, and at $161,320 if you are 75 or older. Those are the final October to December amounts on the recovery tax page. For 2025 income, recovered from July 2026 to June 2027, the full-repayment lines are $152,062 and $157,923. For 2024 income, recovered from July 2025 to June 2026, they are $148,451 and $154,196.</p>
+<p>The recovery tax is estimated again from the income you report for each calendar year. Reported net world income is used to estimate the repayment for the following payment period, and that amount is then divided into monthly deductions from OAS. A year above the full-repayment line means the pension is fully withheld for the July-to-June period that follows that year. The next year's income sets the next estimate. When that later income is lower, the withholding that starts the following July is lower with it.</p>
+
+<h2 id="gis">How much Guaranteed Income Supplement can you receive in Canada?</h2>
+<p>For October to December 2026, the maximum GIS in Canada is $1,138.90 a month if you are single, widowed or divorced and your income is less than $23,112. If your spouse or common-law partner receives a full OAS pension, the maximum is $685.56 a month when combined income is less than $30,528. The maximums are not a guarantee. The payment depends on income, and the payments page says to use the OAS estimator for an amount that is not the maximum.</p>
+<table>
+<caption>Maximum GIS, Allowance and Allowance for the Survivor, October to December 2026, from the OAS payments page. Income tests are annual net income.</caption>
+<thead>
+<tr><th>Benefit and situation</th><th>Income must be under</th><th>Maximum monthly payment</th></tr>
+</thead>
+<tbody>
+<tr><td>GIS, single, widowed or divorced</td><td>$23,112</td><td>$1,138.90</td></tr>
+<tr><td>GIS, spouse receives a full OAS pension</td><td>$30,528 combined</td><td>$685.56</td></tr>
+<tr><td>GIS, spouse receives the Allowance</td><td>$42,768 combined</td><td>$685.56</td></tr>
+<tr><td>GIS, spouse receives neither OAS nor the Allowance</td><td>$55,392 combined</td><td>$1,138.90</td></tr>
+<tr><td>Allowance, spouse receives GIS and full OAS</td><td>$42,768 combined</td><td>$1,448.06</td></tr>
+<tr><td>Allowance for the Survivor</td><td>$31,152</td><td>$1,726.18</td></tr>
+</tbody>
+</table>
+<p>GIS, the Allowance and the Allowance for the Survivor are not considered taxable income. For all three, the benefit is recalculated each July from net income in the previous calendar year. Payments can rise, fall or stop when that income changes. You generally need to be receiving OAS, be 65 or older, and live in Canada to receive GIS. The Allowance is for ages 60 to 64 when your spouse or common-law partner receives GIS. The Allowance for the Survivor is for a surviving spouse or common-law partner aged 60 to 64 who has not remarried or entered a new common-law relationship. Residence, citizenship and sponsorship rules are on the payments page. How to file is in <a href="/blog/how-to-apply-for-gis/">how to apply for GIS</a>. Whose income counts in a household is in <a href="/blog/oas-gis-income-stacking-canada/">OAS and GIS income stacking</a>.</p>
+
+<h2 id="lower">How do you lower the income OAS tests in Canada?</h2>
+<p>For the 2026 OAS recovery tax in Canada, the useful order is the one that keeps taxable dollars off the line, or moves them to a year or a spouse where the 15% does less harm. Start with the TFSA when you are near $95,323. Then time RRSP and RRIF withdrawals. Then, at 65 or older, split eligible pension income. Then watch the dividend gross-up in a non-registered account. Defer OAS to 70 only when income is already above the full-repayment line. Plan GIS on its own.</p>
+<ol>
+<li><strong>Use the TFSA first when you are near the line.</strong> A TFSA withdrawal is not income. The CRA says it does not affect OAS, GIS or Employment Insurance. An RRSP or RRIF withdrawal is income in full. How to hold spending money in the TFSA is in <a href="/blog/tfsa-retirement-strategy/">the TFSA retirement strategy</a>.</li>
+<li><strong>Spread and time RRSP and RRIF withdrawals.</strong> The income year is the calendar year. The illustrative example above is the whole argument: $60,000 in one year costs $6,701.55 of OAS at the 2026 threshold, and the same money over three years costs $2,104.65. A RRIF also has a minimum you cannot decline. If that minimum alone crosses $95,323, the recovery tax follows. See <a href="/blog/rrif-minimum-only-mistake/">the RRIF minimum</a> and the <a href="/blog/retirement-withdrawal-strategy/">withdrawal order</a>.</li>
+<li><strong>Split eligible pension income at 65 or older. Do not put CPP on that form.</strong> You and your spouse or common-law partner can elect, on Form T1032, to allocate up to 50% of eligible pension income. RRIF, life income fund and annuity payments qualify when the person transferring the income is 65 or older at the end of the year. A life annuity from a pension plan can qualify at any age. OAS, the Canada Pension Plan and the Quebec Pension Plan are not eligible. The allocation changes tests that use one person's net income, including the OAS repayment. It does not change a credit that uses both incomes together, such as the GST/HST credit. The form steps are in <a href="/blog/pension-income-splitting-canada/">pension income splitting</a>.</li>
+<li><strong>Watch the dividend gross-up against capital gains in a non-registered account.</strong> Above the threshold, an eligible dividend costs 20.7 cents of OAS per dollar of cash, a non-eligible dividend 17.25 cents, interest 15 cents, and a capital gain 7.5 cents. The dividend tax credit does not remove the gross-up from the OAS test.</li>
+<li><strong>Consider deferring OAS to 70 when income is already above the full-repayment line.</strong> For 2026 income that line is $155,320 (65 to 74) or $161,320 (75 and over). Deferral adds 0.6% a month, up to 36% at 70, which is a maximum of $1,037.00 a month on the October to December 2026 table. There is no benefit to delaying if you are eligible for GIS.</li>
+<li><strong>Plan GIS separately.</strong> GIS looks at a much lower income test, and TFSA withdrawals do not count. Delaying OAS does not increase GIS, and you cannot receive GIS in a year you are not receiving OAS.</li>
+</ol>
+<p>A spousal or common-law partner RRSP is a different tool from Form T1032. The contributor deducts the contribution, and it uses the contributor's RRSP deduction limit, not the annuitant's. The annuitant is the person who withdraws. If the contributor paid into any spousal RRSP in the year of the withdrawal, or in either of the two preceding calendar years, the CRA can include all or part of the withdrawal in the contributor's income. The CRA's tax tip is to leave that window clear when you want the withdrawal taxed to the annuitant. The couple reports the split on Form T2205. The contribution page's current note says contributions in 2024, 2025 or 2026 can pull a 2026 withdrawal back onto the contributor. That is the same window, applied to a 2026 withdrawal. Details are in <a href="/blog/spousal-rrsp-canada/">the spousal RRSP guide</a>.</p>
+<p>CPP pension sharing is also separate. Service Canada lets you share a CPP retirement pension with a spouse or common-law partner if you are both at least 60, you live together, and you have applied for CPP. If both of you contributed, the combined CPP does not increase. Service Canada says pension sharing is not the same as the CRA's pension income splitting. Because OAS recovery tax uses one person's net income, moving CPP from one return to the other can change each person's recovery tax. It does not take CPP out of the household.</p>
+<table>
+<caption>How each move changes the income OAS tests in Canada. No dollar "savings" column: the test result depends on the rest of the return.</caption>
+<thead>
+<tr><th>Move</th><th>How it lowers the OAS income test</th></tr>
+</thead>
+<tbody>
+<tr><td>TFSA withdrawal near the line</td><td>Adds $0 to net income. CRA says it does not affect OAS or GIS.</td></tr>
+<tr><td>Spread RRSP and RRIF withdrawals</td><td>Each calendar year is tested on its own. One spike sets one July-to-June recovery period.</td></tr>
+<tr><td>Pension income splitting at 65 or older</td><td>Up to 50% of eligible pension income can move on Form T1032. RRIF income can qualify. CPP and OAS cannot.</td></tr>
+<tr><td>Capital gains instead of dividends, in a non-registered account</td><td>A capital gain generally enters at one-half (7.5 cents of OAS). An eligible dividend enters at 138% (20.7 cents).</td></tr>
+<tr><td>Defer OAS to 70, only above the full-repayment line</td><td>The pension would be fully repaid for that income year. The later payment is up to 36% higher. GIS does not rise with the deferral.</td></tr>
+<tr><td>GIS planning</td><td>GIS uses the lower income limits in the table above and is recalculated each July. TFSA withdrawals do not count.</td></tr>
+</tbody>
+</table>
+
+<h2 id="year-end">What should you do before December 31 after a high-income year?</h2>
+<p>The OAS income year in Canada closes on December 31. A one-off spike in that calendar year, such as a large RRSP or RRIF withdrawal or a capital gain, is part of that year's net world income. The recovery tax withheld from OAS then runs from July of the following year through the next June. A spike in 2026 sets the withholding from July 2027 to June 2028, using the $95,323 threshold.</p>
+<p>If the next year's income will be substantially lower, you can ask the CRA to reduce the recovery tax withheld at source. The request is Form T1213(OAS), Request to Reduce Old Age Security Recovery Tax at Source, and it has to be in writing. The line 23500 page describes the case where income was over the threshold and the next year is expected to be substantially lower. Tax already withheld still shows in box 22 of the T4A(OAS), and the year's repayment is still calculated at line 23500. The form changes the withholding. It does not rewrite the year that already closed.</p>
+
+<h2 id="faq">FAQ</h2>
+<h3>What is the OAS clawback threshold for 2026?</h3>
+<p>In Canada, the OAS recovery tax for the 2026 income year starts at $95,323 of net world income. You repay 15% of income above that line. The repayment is taken from OAS paid from July 2027 to June 2028.</p>
+<h3>At what income is OAS fully clawed back?</h3>
+<p>For 2026 income in Canada, OAS is fully repaid at $155,320 if you are 65 to 74, and at $161,320 if you are 75 or older. Those October to December figures are final. The recovery tax is estimated again from each year's income, so a high year does not cancel OAS in later years.</p>
+<h3>Do TFSA withdrawals affect OAS?</h3>
+<p>No. The CRA says income earned in a TFSA, and withdrawals from it, do not affect Old Age Security, the Guaranteed Income Supplement or Employment Insurance in Canada.</p>
+<h3>Can I split CPP to avoid the clawback?</h3>
+<p>Form T1032 cannot move the Canada Pension Plan, the Quebec Pension Plan or OAS. Service Canada's CPP pension sharing is a separate program for spouses or common-law partners who are both at least 60 and living together. The combined CPP does not increase. Sharing can change whose return reports the CPP, and OAS recovery tax uses one person's net income, so each person's repayment can change. It does not remove the income from the household.</p>
+<h3>Do capital gains count toward the OAS clawback?</h3>
+<p>Yes, at the included half. The CRA says the capital-gains inclusion rate is generally one-half, and the proposed increase to two-thirds was cancelled. Above the 2026 OAS threshold in Canada, each dollar of capital gain costs 7.5 cents of OAS, because one-half of the gain is in the income test and the recovery tax is 15%.</p>
+<h3>How do I lower recovery tax after a one-time high-income year?</h3>
+<p>The income year closes on December 31, and that year's income sets OAS recovery tax withheld from July of the next year. If the next year will be substantially lower, ask the CRA with Form T1213(OAS) to reduce the recovery tax withheld at source. Amounts already withheld are in box 22 of the T4A(OAS), and the repayment is calculated at line 23500.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html">Service Canada: Old Age Security pension recovery tax</a>, checked November 28, 2026. Thresholds, the 15% rate, the 2025 reference example of $981.90, and the note that October to December amounts are final.</li>
+<li><a href="https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html">Service Canada: Old Age Security payment amounts</a>, checked November 28, 2026. October to December 2026 maximums, the age-75 increase, GIS, the Allowance, the Allowance for the Survivor, and the January to March 2027 increase of 0.4%.</li>
+<li><a href="https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html">Service Canada: When to start your OAS pension</a>, checked November 28, 2026. Deferral of 0.6% a month up to $1,037.00 at 70, the partial pension, and GIS.</li>
+<li><a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/pension-income-splitting/eligible-pension-income.html">CRA: Pension income splitting, eligible pension income</a>, checked November 28, 2026. Form T1032, the 50% limit, and income that does not qualify, including OAS and CPP/QPP.</li>
+<li><a href="https://www.canada.ca/en/services/benefits/publicpensions/cpp/share-cpp.html">Service Canada: CPP pension sharing</a>, checked November 28, 2026. A separate program from CRA pension income splitting.</li>
+<li><a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/what.html">CRA: What is a TFSA</a>, checked November 28, 2026. TFSA income and withdrawals do not affect OAS, GIS or EI.</li>
+<li><a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-23500-social-benefits-repayment.html">CRA: Line 23500, social benefits repayment</a>, checked November 28, 2026. The income test, T4A(OAS) box 22, and Form T1213(OAS).</li>
+<li><a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12000-taxable-amount-dividends-eligible-other-than-eligible-taxable-canadian-corporations.html">CRA: Line 12000, taxable amount of dividends</a>, checked November 28, 2026. Eligible dividends at 138%, other-than-eligible at 115%.</li>
+<li><a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/definitions-capital-gains.html">CRA: Definitions for capital gains</a>, checked November 28, 2026. Inclusion rate generally one-half.</li>
+<li><a href="https://www.pm.gc.ca/en/news/news-releases/2025/03/21/prime-minister-mark-carney-cancels-proposed-capital-gains-tax-increase">Prime Minister of Canada: cancellation of the proposed capital gains inclusion rate increase, March 21, 2025</a>, checked November 28, 2026.</li>
+<li><a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributing-your-spouse-s-common-law-partner-s-rrsps.html">CRA: Contributing to your spouse's or common-law partner's RRSPs</a>, checked November 28, 2026. The contributor deducts, using the contributor's own limit.</li>
+<li><a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/making-withdrawals/withdrawing-spousal-common-law-partner-rrsps.html">CRA: Withdrawing from spousal or common-law partner RRSPs</a>, checked November 28, 2026. Attribution in the year of withdrawal or the two preceding calendar years, and Form T2205.</li>
+</ul>
+
+<h2>Related reading</h2>
+<ul>
+<li><a href="/category/retirement/">Retirement guides</a></li>
+<li><a href="/blog/oas-eligibility-deferral-canada/">OAS eligibility and deferral</a></li>
+<li><a href="/blog/oas-gis-income-stacking-canada/">OAS and GIS income stacking</a></li>
+<li><a href="/blog/dividends-oas-clawback-canada/">Dividends and the OAS clawback</a></li>
+<li><a href="/blog/pension-income-splitting-canada/">Pension income splitting</a></li>
+<li><a href="/blog/rrif-minimum-only-mistake/">The RRIF minimum, and the OAS math</a></li>
+<li><a href="/blog/retirement-withdrawal-strategy/">Retirement withdrawal order</a></li>
+<li><a href="/blog/tfsa-retirement-strategy/">TFSA strategy in retirement</a></li>
+<li><a href="/blog/how-to-apply-for-gis/">How to apply for GIS</a></li>
+<li><a href="/blog/spousal-rrsp-canada/">Spousal RRSPs</a></li>
+<li><a href="/ebooks/retirement-guide/">The Canadian Retirement Guide</a></li>
+<li><a href="/ebooks/tax-guide/">How to Reduce Your Taxes &amp; Maximize Your Tax Refund</a></li>
+</ul>
+
+<div class="cta-section">
+<p><strong>The recovery tax is one decision inside a retirement income plan.</strong></p>
+<p><a href="/ebooks/retirement-guide/">The Canadian Retirement Guide</a> is the 2026 edition, 180 pages, $29 CAD. It covers how much you need, when to start CPP and OAS, workplace pensions, RRIF withdrawals and the order to draw your accounts.</p>
+<p>The filing side is <a href="/ebooks/tax-guide/">How to Reduce Your Taxes &amp; Maximize Your Tax Refund</a>, the 2026 tax year edition, $49 CAD.</p>
+<a class="cta-button" href="/ebooks/retirement-guide/">See the Retirement Guide</a>
+</div>
+
+    <p><strong>Related:</strong> <a href="/blog/working-while-collecting-cpp/">Working while collecting CPP: the post-retirement benefit</a></p>
 
 <div class="article-footer">
 <p><strong>Disclaimer:</strong> This guide is for informational purposes only and does not constitute financial, legal, or tax advice. Canadian retirement rules are complex and subject to change. Always consult with a qualified financial planner or tax professional before making major retirement decisions.</p>
-<p><em>Last updated: March 2026. Based on 2026 CRA and Service Canada thresholds.</em></p>
+<p><em>Last updated: November 2026. Based on 2026 income-year thresholds from CRA and Service Canada.</em></p>
+<div class="footer-note">Published: March 9, 2026 | Updated: November 28, 2026 | Category: Retirement | Author: Andrew</div>
 </div>
-</div>`
+</div>
+`
   },
   {
     title: "Defined Benefit vs Defined Contribution Pensions in Canada",
@@ -17788,13 +17891,13 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
     categorySlug: "retirement",
     author: "Andrew",
     date: "2026-03-16",
-    updated: "2026-09-26",
+    updated: "2026-11-27",
     excerpt: "How a TFSA works as retirement income in Canada: tax-free withdrawals, income-tested benefits, and when it belongs beside an RRSP.",
     image: "/images/blog/tfsa-retirement-strategy.png",
     content: `<div class="container">
 <h1>TFSA for Retirement: Why It Might Be More Powerful Than Your RRSP</h1>
 <div class="hook">
-<strong>Your TFSA room has quietly grown to $109,000 since 2009. At a conservative 7% average return, that's over $380,000 completely tax-free, invisible to OAS clawback, and untouched by income-tested benefits.</strong> While everyone obsesses over maximizing RRSPs, most Canadians are leaving a more powerful retirement tool on the table. Here's what you need to know about using TFSAs strategically for retirement.
+<strong>From January 1, 2027, TFSA room for someone eligible every year since 2009 who has never contributed is $116,500. Through 2026 that total is $109,000.</strong> Withdrawals are tax-free and do not count as income for OAS or GIS. While everyone obsesses over maximizing RRSPs, most Canadians are leaving a more powerful retirement tool on the table. Here's what you need to know about using TFSAs strategically for retirement.
   </div>
 <p>The TFSA isn't just a tax shelter. It's a benefit-protection vehicle that can be more valuable than an RRSP in the right situation. Let's look at why.</p>
 <!-- Pro Tip Box -->
@@ -17863,30 +17966,35 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
 <tr>
 <td>2016–2018</td>
 <td>$5,500</td>
-<td>$55,500</td>
+<td>$57,500</td>
 </tr>
 <tr>
 <td>2019–2022</td>
 <td>$6,000</td>
-<td>$79,500</td>
+<td>$81,500</td>
 </tr>
 <tr>
 <td>2023</td>
 <td>$6,500</td>
-<td>$86,000</td>
+<td>$88,000</td>
 </tr>
 <tr>
 <td>2024–2026</td>
 <td>$7,000</td>
 <td>$109,000</td>
 </tr>
+<tr>
+<td>2027</td>
+<td>$7,500</td>
+<td>$116,500</td>
+</tr>
 </tbody>
 </table>
 <p>
-    If you opened a TFSA in 2009 and contributed the maximum every year, your cumulative room is <strong>$109,000 as of 2026</strong>. The CRA adjusts the annual limit every five years based on inflation, rounded to the nearest $500.
+    If you opened a TFSA in 2009 and contributed the maximum every year, your cumulative room is <strong>$109,000 through 2026</strong> and <strong>$116,500 from January 1, 2027</strong>. The CRA's <a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html">indexation page</a>, reviewed November 27, 2026, sets the 2027 dollar limit at $7,500. The 2027 indexation increase is 2.6%. Footnote 5 says the limit is $5,000 indexed to inflation after 2009 and rounded to the nearest $500. It is not adjusted only once every five years.
   </p>
 <p>
-    Find your exact contribution room on CRA My Account or your Notice of Assessment. The CRA tracks every dollar. Overcontribute by more than $200, and you'll face a 1% per month penalty until you correct it.
+    Find your exact contribution room on CRA My Account. The CRA tracks every dollar. The 1% per month tax on a TFSA excess applies from the first dollar. There is no $2,000 cushion of the kind an RRSP has.
   </p>
 <h3>Contribution Room Carries Forward</h3>
 <p>
@@ -18177,7 +18285,7 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
     The TFSA's real power isn't the tax-free growth (RRSPs do that too). It's the ability to withdraw in retirement without triggering tax, OAS clawback, or GIS reduction. For Canadians with modest incomes who might qualify for benefits, the TFSA is often more valuable than an RRSP.
   </p>
 <p>
-    And here's the kicker: most Canadians are nowhere near maxing their TFSAs. Your $109,000 in available room is waiting. At 7% growth, it becomes $380,000+. That's retirement income with zero tax and zero benefit impact.
+    And here's the kicker: most Canadians are nowhere near maxing their TFSAs. Cumulative room since 2009 is $109,000 through 2026 and $116,500 from January 1, 2027, if you were eligible every year and have never contributed. That's retirement income with zero tax and zero benefit impact.
   </p>
 <p>
 <strong>Don't leave this power on the table.</strong>
@@ -18273,7 +18381,7 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
 <div class="warning-box"><strong>Two limits on this idea.</strong> You need cash or TFSA money to live on while the RRSP draws are taxed, and pulling money out early gives up years of tax-deferred growth. The RRSP meltdown is a trade, not a free lunch. Read <a href="/blog/rrsp-meltdown-strategy/">the RRSP meltdown guide</a> before you act on it.</div>
 
 <h2>Why does the TFSA belong in the high-income years?</h2>
-<p>A TFSA withdrawal is not taxable income. The CRA's TFSA guide says income earned in a TFSA, and withdrawals from it, do not reduce federal income-tested benefits such as OAS and GIS. So the TFSA is the account to use in a year when an RRSP or RRIF withdrawal would land on a 22.6% or 37.1% dollar, and for one-off costs such as a roof or a car. The 2026 annual TFSA limit is $7,000. See <a href="/blog/tfsa-retirement-strategy/">the TFSA retirement strategy guide</a> for how to build room.</p>
+<p>A TFSA withdrawal is not taxable income. The CRA's TFSA guide says income earned in a TFSA, and withdrawals from it, do not reduce federal income-tested benefits such as OAS and GIS. So the TFSA is the account to use in a year when an RRSP or RRIF withdrawal would land on a 22.6% or 37.1% dollar, and for one-off costs such as a roof or a car. The 2026 annual TFSA limit is $7,000. The 2027 limit is $7,500, effective January 1, 2027. See <a href="/blog/tfsa-retirement-strategy/">the TFSA retirement strategy guide</a> for how to build room.</p>
 
 <h2>What does the RRIF minimum force you to take?</h2>
 <p>The RRSP must be closed, converted to a RRIF or used to buy an annuity by the end of the year you turn 71, according to the CRA. A RRIF then has to pay a minimum each year: your January 1 balance times a factor. The factor is 1 divided by (90 minus your age) up to age 70, then 5.28% at 71 and 5.40% at 72.</p>
@@ -19902,6 +20010,8 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
 <a class="cta-button" href="https://canadianoptimizer.com/ebooks/">Get the Free Ebook →</a>
 </div>
 
+    <p><strong>Related:</strong> <a href="/blog/rrsp-at-death-canada/">What happens to your RRSP or RRIF when you die</a></p>
+
 <div class="article-footer">
 <p><strong>Disclaimer:</strong> This guide is for informational purposes only and does not constitute financial, legal, or tax advice. Canadian retirement rules are complex and subject to change. Always consult with a qualified financial planner or tax professional before making major retirement decisions.</p>
 <p><em>Last updated: March 2026. Based on 2026 CRA and Service Canada thresholds.</em></p>
@@ -20125,6 +20235,8 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
 <p>Download <em>The Canadian Retirement Guide</em> — our free 71-page ebook covering everything from CPP optimization to estate planning.</p>
 <a class="cta-button" href="https://canadianoptimizer.com/ebooks/">Get the Free Ebook →</a>
 </div>
+
+    <p><strong>Related:</strong> <a href="/blog/rrsp-at-death-canada/">What happens to your RRSP or RRIF when you die</a></p>
 
 <div class="article-footer">
 <p><strong>Disclaimer:</strong> This guide is for informational purposes only and does not constitute financial, legal, or tax advice. Canadian retirement rules are complex and subject to change. Always consult with a qualified financial planner or tax professional before making major retirement decisions.</p>
@@ -21501,169 +21613,418 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
     categorySlug: "real-estate",
     author: "Andrew",
     date: "2026-09-17",
-    updated: "2026-09-17",
-    excerpt: "A province-by-province map of land transfer tax, the municipal add-ons, and the other cheques due on closing day that are not the down payment.",
+    updated: "2026-11-29",
+    youtubeId: "9HORLANGbYo",
+    youtubeTitle: "How Much Land Transfer Tax Will You Pay?",
+    youtubeUploadDate: "2026-11-30T19:00:00-05:00",
+    youtubeDuration: "PT4M24S",
+    excerpt: "The same $700,000 home costs $750 to transfer in Alberta and $20,950 in Toronto. 2026 land transfer tax by province, first-time refunds and closing costs.",
     image: "/images/blog/land-transfer-tax-closing-costs-canada.png",
     content: `<div class="container">
 
     <div class="hook">
-        The down payment is the number everyone repeats. The number that surprises people is the <span class="highlight">transfer tax plus the rest of the closing statement</span>, due in the lawyer's trust account whether or not the mortgage is insured.
+        In Canada, the same $700,000 home costs <span class="highlight">$750 to transfer in Alberta and $20,950 in Toronto</span>. Toronto's bill is about 28 times Alberta's on that price. The sections below are the 2026 rates, the first-time refunds, and the other cheques on the closing statement.
     </div>
 
-    <p>Land transfer tax is provincial, and in a few places municipal on top. It is not interest, it is not deductible against your salary, and on a principal residence it is simply a cost of buying. On a rental it becomes part of the cost of the property. This article is the map of what to budget, not a calculator you should waive conditions on. Brackets, rebates, and foreign-buyer rules change. Recompute on the province's own tool, or have the lawyer do it, before you sign a firm offer. How you stack an FHSA, a TFSA, and the Home Buyers' Plan against that total is the <a href="/blog/fhsa-home-purchase-sequencing-canada/">purchase sequencing guide</a>.</p>
+    <div class="direct-answer">
+        <strong>Direct answer</strong>
+        <p>In Canada there is no single land transfer tax. On the same $700,000 resale, price equal to value, Alberta's land titles fee is $750 and Toronto's combined bill is $20,950: Ontario $10,475 plus the city's $10,475. First-time refunds lower some of those bills. They do not create one national rate. These figures were checked on November 29, 2026.</p>
+    </div>
 
     <div class="callout">
-        <strong>Resale residential is not the same tax event as a new build:</strong>
-        <p>Ordinary resales of used residential housing are generally exempt from GST/HST. New construction, many assignments, and some substantial renovations are not. A new-build budget that copies a resale friend's closing costs is missing a tax. Rebates exist and phase out as the price rises. Confirm the federal new housing rebate and any provincial rebate against the purchase price you actually have, not against a threshold you remember.</p>
+        <strong>Key takeaways:</strong>
+        <ul>
+            <li>On a $700,000 resale in 2026, the transfer tax or title fee is $20,950 in Toronto and $750 in Alberta. Toronto is about 28 times Alberta.</li>
+            <li>Ontario outside Toronto is $10,475 on that price ($275 + $1,950 + $2,250 + $6,000). A qualifying first-time buyer gets at most $4,000 back, so the net is $6,475.</li>
+            <li>Toronto matches the province up to $2 million. The city's first-time rebate is up to $4,475 if you occupy within 9 months. Both refunds leave $12,475 on a $700,000 Toronto home.</li>
+            <li>New Brunswick charges a 1% Real Property Transfer Tax. It is not a province that charges only a title fee.</li>
+            <li>British Columbia exempts a qualifying first-time buyer on the first $500,000 when the home is $835,000 or less. On $700,000 that buyer pays $4,000, not zero.</li>
+            <li>Quebec's new credit repays up to $5,875 of transfer duties through the tax return. Montreal still collects the duty up front.</li>
+        </ul>
     </div>
 
-    <h2>Transfer tax is not one Canadian number</h2>
+    <p>This page sits with the other <a href="/category/real-estate/">real estate</a> guides. How an FHSA, a TFSA, and the Home Buyers' Plan become cash in the lawyer's trust account is the <a href="/blog/fhsa-home-purchase-sequencing-canada/">purchase sequencing guide</a>. The wider first-purchase order is the <a href="/blog/first-time-home-buyer-guide-canada/">first-time home buyer guide</a>.</p>
 
-    <table>
-        <thead>
-            <tr>
-                <th>Place</th>
-                <th>What you are paying</th>
-                <th>Do not assume</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td>Ontario</td>
-                <td>A graduated provincial land transfer tax. The long-standing bands are 0.5 percent up to $55,000, 1 percent on the next slice to $250,000, 1.5 percent to $400,000, 2 percent to $2,000,000, and 2.5 percent above that. Toronto charges its own municipal land transfer tax as well.</td>
-                <td>That Toronto matches the province once the price is high. The city has added higher municipal rates on the most expensive homes. Pull the current schedule. A first-time buyer refund exists and has been capped (the provincial maximum has been $4,000). It does not wipe the tax on a typical Toronto price.</td>
-            </tr>
-            <tr>
-                <td>British Columbia</td>
-                <td>Graduated property transfer tax: 1 percent on the first $200,000, 2 percent up to $2,000,000, 3 percent above that, plus a further 2 percent on the residential portion above $3,000,000.</td>
-                <td>That a first-time or newly built exemption is automatic. Both have price caps, occupancy rules, and buyer conditions that have been revised. An additional tax has applied to certain foreign buyers in specified regional districts, not the whole province. Confirm the rate, the map, and whether a federal purchase restriction also applies.</td>
-            </tr>
-            <tr>
-                <td>Quebec</td>
-                <td>Mutation duties, the welcome tax, collected by the municipality. The general scale steps through 0.5 percent, 1 percent, and 1.5 percent on brackets that are indexed. Montreal and some other cities add higher rates on expensive properties.</td>
-                <td>A dollar threshold from an old blog. Use the current year's indexed bands for that municipality.</td>
-            </tr>
-            <tr>
-                <td>Manitoba</td>
-                <td>A graduated land transfer tax. The top rate has long been 2 percent on the portion of value above $200,000, with lower bands below that, including no tax on the first $30,000.</td>
-                <td>That any first-time program zeroes the bill. Confirm rebates separately from the brackets.</td>
-            </tr>
-            <tr>
-                <td>Alberta, Saskatchewan, Newfoundland and Labrador, New Brunswick</td>
-                <td>No Ontario-style land transfer tax. You pay land titles registration fees, which are real and much smaller than a transfer tax on a large price. Saskatchewan's transfer fee is scaled to value.</td>
-                <td>That "no land transfer tax" means a cheap closing. Legal fees, adjustments, and mortgage insurance are still on the statement.</td>
-            </tr>
-            <tr>
-                <td>Nova Scotia</td>
-                <td>A deed transfer tax set by the municipality, often in the neighbourhood of 1 to 1.5 percent. Halifax is not a rural rate.</td>
-                <td>One provincial percentage. Ask the lawyer which municipality's bylaw applies.</td>
-            </tr>
-            <tr>
-                <td>Prince Edward Island</td>
-                <td>A real property transfer tax, long set at 1 percent of the greater of the price or the assessed value, with exemptions that have included qualifying first-time buyers.</td>
-                <td>That every buyer, or every price, qualifies for the exemption.</td>
-            </tr>
-            <tr>
-                <td>Yukon, Northwest Territories, Nunavut</td>
-                <td>Land titles fees rather than a graduated provincial transfer tax of the Ontario type.</td>
-                <td>That a territorial purchase has no professional fees or adjustments.</td>
-            </tr>
-        </tbody>
-    </table>
+    <nav aria-label="On this page">
+        <strong>On this page</strong>
+        <ul>
+            <li><a href="#comparison">$700,000 in each province</a></li>
+            <li><a href="#ontario">Ontario land transfer tax</a></li>
+            <li><a href="#toronto">Toronto's municipal tax</a></li>
+            <li><a href="#first-time-ontario">Ontario and Toronto first-time refunds</a></li>
+            <li><a href="#bc">British Columbia</a></li>
+            <li><a href="#quebec">Quebec and Montreal</a></li>
+            <li><a href="#manitoba">Manitoba</a></li>
+            <li><a href="#new-brunswick">New Brunswick</a></li>
+            <li><a href="#ns-pei">Nova Scotia and Prince Edward Island</a></li>
+            <li><a href="#no-tax">Provinces with a title fee only</a></li>
+            <li><a href="#foreign">Foreign buyers</a></li>
+            <li><a href="#example-800">An $800,000 example</a></li>
+            <li><a href="#closing">The rest of the closing statement</a></li>
+            <li><a href="#before-waive">Before you waive conditions</a></li>
+            <li><a href="#faq">FAQ</a></li>
+        </ul>
+    </nav>
 
-    <p>Two overlays sit on top of that table for some buyers. Ontario has imposed a non-resident speculation tax in addition to ordinary land transfer tax. The rate has been as high as 25 percent and the map has widened. Rebates exist for some people who later become resident or who qualify under a specific exception. British Columbia's additional property transfer tax for foreign nationals and other taxable trustees is a separate overlay in specified areas. Federally, a prohibition on many purchases by non-Canadians has been in force and has been extended. If the buyer is not a citizen or permanent resident, stop and confirm the federal rule, the provincial surtax, and the exemptions before anyone drafts an offer. This is not a corner of the budget to estimate.</p>
+    <h2 id="comparison">How much is land transfer tax on a $700,000 home in each province?</h2>
+    <p>In Canada, land transfer tax on the same $700,000 resale runs from a $750 land titles fee in Alberta to $20,950 in Toronto. Toronto's bill is about 28 times Alberta's on the same price. The table is the transfer tax or the title fee only, with price equal to value, checked November 29, 2026.</p>
+    <p>Outside Toronto, Ontario's tax on that price is $10,475. The arithmetic is $275 + $1,950 + $2,250 + $6,000 = $10,475. Toronto charges the same $10,475 again. Nothing else in the country doubles the provincial bill that way.</p>
 
-    <h2>A worked transfer-tax illustration</h2>
+    <div class="table-wrapper">
+        <table>
+            <caption>Example: same $700,000 resale home, transfer tax or title fee only, price = value, checked November 29, 2026. Canadian dollars.</caption>
+            <thead>
+                <tr>
+                    <th>Place</th>
+                    <th>Tax or fee</th>
+                    <th>First-time buyer (where a program applies)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr class="highlight-row">
+                    <td>Toronto, ON</td>
+                    <td>$20,950 (Ontario $10,475 + Toronto $10,475)</td>
+                    <td>$12,475 after both refunds</td>
+                </tr>
+                <tr>
+                    <td>British Columbia</td>
+                    <td>$12,000</td>
+                    <td>$4,000 (first $500,000 exempt)</td>
+                </tr>
+                <tr>
+                    <td>Manitoba</td>
+                    <td>$11,650</td>
+                    <td>none modelled</td>
+                </tr>
+                <tr>
+                    <td>Halifax, NS</td>
+                    <td>$10,500</td>
+                    <td>none modelled</td>
+                </tr>
+                <tr>
+                    <td>Rest of Ontario</td>
+                    <td>$10,475</td>
+                    <td>$6,475 after the $4,000 refund</td>
+                </tr>
+                <tr>
+                    <td>Montreal, QC</td>
+                    <td>$9,349 (matches Montreal's own $700,000 example)</td>
+                    <td>about $3,474 after the new Quebec credit (paid through the tax return)</td>
+                </tr>
+                <tr>
+                    <td>New Brunswick</td>
+                    <td>$7,000</td>
+                    <td>no first-time exemption</td>
+                </tr>
+                <tr>
+                    <td>Prince Edward Island</td>
+                    <td>$7,000</td>
+                    <td>$0 (exempt)</td>
+                </tr>
+                <tr>
+                    <td>Saskatchewan</td>
+                    <td>$2,800 (title fee)</td>
+                    <td>n/a</td>
+                </tr>
+                <tr class="highlight-row">
+                    <td>Alberta</td>
+                    <td>$750 (title fee)</td>
+                    <td>n/a</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="did-you-know">
+        <strong>Did you know:</strong>
+        <p>Toronto's $20,950 bill on this $700,000 home is about 28 times Alberta's $750 land titles fee. The gap is the tax. It is not a difference in the house.</p>
+    </div>
+
+    <p>First-time figures assume the buyer qualifies for that place's program. Manitoba's $11,650 is the land transfer tax only. Manitoba also charges a registration fee, and this table does not price it. Saskatchewan's fee is 0.4% of the whole value once the value is above $6,300, which is $2,800 on $700,000. Legal fees, adjustments, and mortgage default insurance are extra everywhere. The next sections are the brackets behind each row.</p>
+
+    <h2 id="ontario">How does Ontario calculate land transfer tax?</h2>
+    <p>Ontario land transfer tax on a $700,000 home is $10,475. <a href="https://www.ontario.ca/document/land-transfer-tax/calculating-land-transfer-tax">Ontario's calculating page</a> sets the bands at 0.5% up to $55,000, 1% from $55,000 to $250,000, 1.5% from $250,000 to $400,000, and 2% above $400,000. A further 2.5% applies above $2,000,000 where the land has one or two single-family residences.</p>
+    <p>On $700,000, none of the price reaches the $2,000,000 band. The 2% slice is the $300,000 between $400,000 and $700,000.</p>
 
     <div class="example-box">
-        <strong>Illustration using the long-standing Ontario and BC brackets, not a live assessment</strong>
-        <p>On an $800,000 resale in Ontario, outside Toronto, the provincial bands produce: 0.5 percent of $55,000 ($275), 1 percent of the next $195,000 ($1,950), 1.5 percent of the next $150,000 ($2,250), and 2 percent of the remaining $400,000 ($8,000). Total: $12,475. A qualifying first-time buyer can claim the provincial refund, up to the statutory maximum. If that maximum is the $4,000 figure that has been in place, the net provincial tax in this picture is $8,475, not zero. The same $800,000 price inside Toronto generally adds a municipal bill. Through the ordinary bands that municipal bill has mirrored the province, which would double this illustration. If the price enters Toronto's higher luxury bands, the mirror breaks and you must use the city's current schedule. Recompute. Do not wire $12,475 because a blog did the arithmetic once.</p>
-        <p>The same $800,000 price in British Columbia, with no exemption, is 1 percent of the first $200,000 ($2,000) plus 2 percent of the remaining $600,000 ($12,000), or $14,000. The further residential rate above $3,000,000 does not apply at this price. A first-time or new-build exemption either applies in full or it does not. There is no point guessing at the margin of the price cap.</p>
+        <strong>Example:</strong>
+        <p>Ontario land transfer tax on a $700,000 purchase, outside Toronto. Price is the value the tax uses.</p>
+        <div class="example-calculation">
+            <div class="line"><span>0.5% of $55,000</span><span>$275</span></div>
+            <div class="line"><span>1% of the next $195,000</span><span>$1,950</span></div>
+            <div class="line"><span>1.5% of the next $150,000</span><span>$2,250</span></div>
+            <div class="line"><span>2% of the remaining $300,000</span><span>$6,000</span></div>
+            <div class="line total"><span>Ontario land transfer tax</span><span>$10,475</span></div>
+        </div>
+        <p>$275 + $1,950 + $2,250 + $6,000 = $10,475. Toronto, in the next section, charges this amount again.</p>
     </div>
 
-    <h2>The rest of the closing statement</h2>
+    <p>The tax is not interest, and it is not deductible against employment income. On a principal residence it is a cost of buying. On a rental it becomes part of the cost of the property. Who holds title is the <a href="/blog/primary-residence-vs-rental-property-canada/">principal residence guide</a>. Foreign buyers pay a separate 25% tax on top of these bands. That surtax is in the foreign-buyer section below.</p>
 
-    <table>
-        <thead>
-            <tr>
-                <th>Line</th>
-                <th>What it is</th>
-                <th>How to budget it</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td>Legal fees and disbursements</td>
-                <td>The lawyer or notary, title search, registration, copies, couriers</td>
-                <td>Get a quote for the purchase and, if there is a mortgage, say so. Disbursements are not the professional fee.</td>
-            </tr>
-            <tr>
-                <td>Title insurance</td>
-                <td>A policy the lender will often require, and an owner's policy you should understand separately</td>
-                <td>Ask for both premiums. A lender policy protects the lender.</td>
-            </tr>
-            <tr>
-                <td>Mortgage default insurance</td>
-                <td>If the down payment is under 20 percent and the loan is insured, a premium calculated by the insurer. Some provinces charge sales tax on that premium.</td>
-                <td>Use the insurer's current table. The premium is often added to the mortgage, which means you pay interest on it for the amortization. It is still a cost. The sequencing guide covers when it is cheaper to find the last dollars than to pay the premium.</td>
-            </tr>
-            <tr>
-                <td>Adjustments</td>
-                <td>Property tax, condo fees, and sometimes utilities, split at the closing date</td>
-                <td>If the seller has prepaid, you reimburse them. It can be a four-figure surprise in a city that bills taxes in large instalments.</td>
-            </tr>
-            <tr>
-                <td>Condo documents</td>
-                <td>A status certificate or estoppel. Some provinces cap the fee. The document is the point, not the fee.</td>
-                <td>Read the reserve fund, the special assessments, and the insurance deductibles before you waive. A cheap certificate that reveals a $40,000 assessment is the expensive version.</td>
-            </tr>
-            <tr>
-                <td>Inspection, appraisal, survey</td>
-                <td>Inspection is your risk control. Appraisal serves the lender. A survey appears when title insurance or the lender will not proceed on the old one.</td>
-                <td>Do not skip the inspection to save a number you will not remember, on a house you will remember.</td>
-            </tr>
-            <tr>
-                <td>Insurance binder</td>
-                <td>The lender will not fund a burned house it cannot insure</td>
-                <td>Bind it before closing, including condo unit insurance where the building policy has a large deductible.</td>
-            </tr>
-            <tr>
-                <td>Cash reserve</td>
-                <td>The first repair, the first vacancy if this is a rental, moving, and a month of payments</td>
-                <td>This is not optional "padding." A closing that spends the emergency fund is how people carry a new house on a credit card. Consumer debt outranks prepayments later. See the <a href="/blog/mortgage-prepayment-vs-tfsa-rrsp-canada/">priority guide</a>.</td>
-            </tr>
-        </tbody>
-    </table>
+    <h2 id="toronto">How much municipal land transfer tax does Toronto add?</h2>
+    <p>Toronto charges municipal land transfer tax on top of Ontario's tax. On a $700,000 home the city charges another $10,475, so the combined bill is $20,950. <a href="https://www.toronto.ca/services-payments/property-taxes-utilities/municipal-land-transfer-tax-mltt/municipal-land-transfer-tax-mltt-rates-and-fees/">Toronto's rates page</a> uses the same bands as the province up to $2,000,000, then 2.5% from $2,000,000 to $3,000,000.</p>
+    <p>From April 1, 2026, homes with one or two single-family residences pay higher municipal rates above $3,000,000. A $700,000 or $800,000 purchase does not enter these bands. They matter when the price does.</p>
+
+    <div class="table-wrapper">
+        <table>
+            <caption>Toronto municipal land transfer tax above $2,000,000, from the city's rates page, checked November 29, 2026. The brackets from $3,000,000 up apply from April 1, 2026 to homes with one or two single-family residences.</caption>
+            <thead>
+                <tr>
+                    <th>Portion of the price</th>
+                    <th>Municipal rate</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Up to $2,000,000</td>
+                    <td>Same bands as Ontario land transfer tax</td>
+                </tr>
+                <tr>
+                    <td>$2,000,000 to $3,000,000</td>
+                    <td>2.5%</td>
+                </tr>
+                <tr>
+                    <td>$3,000,000 to $4,000,000</td>
+                    <td>4.40%</td>
+                </tr>
+                <tr>
+                    <td>$4,000,000 to $5,000,000</td>
+                    <td>5.45%</td>
+                </tr>
+                <tr>
+                    <td>$5,000,000 to $10,000,000</td>
+                    <td>6.50%</td>
+                </tr>
+                <tr>
+                    <td>$10,000,000 to $20,000,000</td>
+                    <td>7.55%</td>
+                </tr>
+                <tr>
+                    <td>Above $20,000,000</td>
+                    <td>8.60%</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <p>The city also charges a municipal Non-Resident Speculation Tax of 10% since January 1, 2025. That 10% is on top of Ontario's 25% Non-Resident Speculation Tax. It is not part of the $20,950 example, which is a resident purchase. The first-time rebate is separate from both.</p>
+
+    <h2 id="first-time-ontario">How much land transfer tax do first-time buyers pay in Ontario and Toronto?</h2>
+    <p>A qualifying first-time buyer in Ontario pays no land transfer tax on the first $368,000, and the refund is capped at $4,000. On a $700,000 home outside Toronto the net provincial tax is $6,475, which is $10,475 minus $4,000. The refund does not wipe the tax on a typical price.</p>
+    <p><a href="https://www.ontario.ca/document/land-transfer-tax/land-transfer-tax-refunds-first-time-homebuyers">Ontario's refund page</a> requires that you never owned a home anywhere in the world. The same test applies to your spouse while you have a spouse. Passing a federal first-home test does not, by itself, prove this one. The account rules are the <a href="/blog/first-time-home-buyer-guide-canada/">first-time home buyer guide</a>.</p>
+    <p>Toronto's rebate is up to $4,475, and you must occupy the home within 9 months. <a href="https://www.toronto.ca/services-payments/property-taxes-utilities/municipal-land-transfer-tax-mltt/municipal-land-transfer-tax-mltt-rebate-opportunities/">The city's rebate page</a> is the municipal program. It does not replace Ontario's $4,000 refund. On the $700,000 example, both refunds leave $12,475: $20,950 minus $4,000 minus $4,475.</p>
+
+    <h2 id="bc">How much is property transfer tax in British Columbia?</h2>
+    <p>British Columbia property transfer tax on a $700,000 home is $12,000 if no exemption applies. <a href="https://www2.gov.bc.ca/gov/content/taxes/property-taxes/property-transfer-tax">The province's property transfer tax page</a> charges 1% up to $200,000, 2% from $200,000 to $2,000,000, and 3% above $2,000,000, plus a further 2% on the residential portion above $3,000,000.</p>
+    <p>On $700,000 the tax is 1% of $200,000 ($2,000) plus 2% of the remaining $500,000 ($10,000). The rates above $2,000,000 do not apply at this price. An additional property transfer tax applies to foreign nationals in specified areas. This page does not quote that additional rate. Confirm the area on the provincial page before you use the $12,000 figure for a foreign buyer.</p>
+    <p>A qualifying first-time buyer pays $4,000 on this $700,000 home, not zero. <a href="https://www2.gov.bc.ca/gov/content/taxes/property-taxes/property-transfer-tax/exemptions/first-time-home-buyers">The first-time exemption</a>, in place since April 1, 2024, exempts the first $500,000 when fair market value is $835,000 or less, and it is partial between $835,000 and $860,000. The buyer must move in within 92 days and live there until the first anniversary. The remaining $200,000 is taxed at 2%, which is $4,000.</p>
+
+    <h2 id="quebec">How are property transfer duties calculated in Quebec and Montreal?</h2>
+    <p>Quebec transfer duties are collected by the municipality, not as an Ontario-style provincial cheque. On a $700,000 base, Montreal's 2026 duty is $9,349. <a href="https://montreal.ca/en/articles/how-property-transfer-duties-are-calculated-9279">Montreal's calculation page</a> sets the base at the highest of the price paid, the price in the deed, or assessed value times the comparative factor. Montreal's 2026 factor is 1.00.</p>
+    <p>Montreal's 2026 brackets are 0.5% to $62,900, 1% to $315,000, 1.5% to $552,300, 2% to $1,104,700, 2.5% to $2,136,500, 3.5% to $3,113,000, and 4% above that. In 2027 the first two thresholds rise to $64,400 and $322,600. The $9,349 example uses the 2026 brackets. The 2027 thresholds are not in that total.</p>
+
+    <div class="example-box">
+        <strong>Example:</strong>
+        <p>Montreal property transfer duties on a $700,000 base, using the 2026 brackets. This is the city's own $700,000 case when the base is $700,000.</p>
+        <div class="example-calculation">
+            <div class="line"><span>0.5% of $62,900</span><span>$314.50</span></div>
+            <div class="line"><span>1% of the next $252,100</span><span>$2,521</span></div>
+            <div class="line"><span>1.5% of the next $237,300</span><span>$3,559.50</span></div>
+            <div class="line"><span>2% of the remaining $147,700</span><span>$2,954</span></div>
+            <div class="line total"><span>Montreal duty</span><span>$9,349</span></div>
+        </div>
+        <p>$314.50 + $2,521 + $3,559.50 + $2,954 = $9,349. If assessed value times the 1.00 factor is higher than the price, the duty uses that higher base.</p>
+    </div>
+
+    <p>The provincial default scale, in the <a href="https://www.legisquebec.gouv.qc.ca/en/document/cs/D-15.1">Act respecting duties on transfers of immovables</a>, is 0.5%, 1%, and 1.5%, with 2026 thresholds of $62,900 and $315,000. Cities may set higher rates above a threshold. Montreal does. On a $700,000 base the default scale, before any higher municipal rate, is $314.50 + $2,521 + $5,775 = $8,610.50. The $5,775 is 1.5% of the $385,000 above $315,000. Use the city's brackets once the city has set them.</p>
+    <p>A new refundable Quebec tax credit, announced April 17, 2026, repays 100% of the first $5,000 of transfer duties plus 25% of the next $3,500. The maximum is $5,875. <a href="https://www.quebec.ca/nouvelles/actualites/details/quebec-vient-en-aide-aux-acheteurs-dune-premiere-habitation-69816">The announcement</a> makes the credit retroactive to January 1, 2026. It is reduced when the home is worth more than $750,000 and it is nil at $1,000,000. This page does not print the reduction formula between those two prices.</p>
+    <p>On the Montreal $9,349 example the home is $700,000, so the reduction does not apply. The credit is $5,000 plus $875, which is $5,875. The duty left is $9,349 minus $5,875, or $3,474. The credit is paid through the tax return. The notary still collects the $9,349. Budget the full duty at closing, then the credit on the return.</p>
+
+    <h2 id="manitoba">How much is land transfer tax in Manitoba?</h2>
+    <p>Manitoba land transfer tax on a $700,000 home is $11,650. <a href="https://www.gov.mb.ca/finance/other/landtransfertax.html">Manitoba's land transfer tax page</a> charges nothing on the first $30,000, 0.5% on the next $60,000, 1% on the next $60,000, 1.5% on the next $50,000, and 2% above $200,000, plus a registration fee this page does not price. No first-time buyer refund is applied here.</p>
+    <p>The $11,650 is 0.5% of $60,000 ($300), plus 1% of $60,000 ($600), plus 1.5% of $50,000 ($750), plus 2% of the $500,000 above $200,000 ($10,000). The first $30,000 is $0. $300 + $600 + $750 + $10,000 = $11,650.</p>
+
+    <h2 id="new-brunswick">Does New Brunswick charge land transfer tax?</h2>
+    <p>Yes. New Brunswick charges Real Property Transfer Tax at 1% of the greater of the price or the assessed value. On a $700,000 home, when price and assessed value are both $700,000, the tax is $7,000. <a href="https://laws.gnb.ca/en/document/cs/r-2.1">The Real Property Transfer Tax Act</a> sets that 1% rate, in force since April 1, 2016.</p>
+    <p>The Act's exemptions do not include first-time buyers. New Brunswick is not a province that charges only a land titles fee. Alberta, Saskatchewan, and Newfoundland and Labrador are that group. New Brunswick is a 1% transfer-tax province.</p>
+
+    <h2 id="ns-pei">How much is deed transfer tax in Nova Scotia and Prince Edward Island?</h2>
+    <p>Halifax charges 1.5% deed transfer tax, so a $700,000 home there is $10,500. Prince Edward Island charges 1%, so the same home is $7,000, or $0 for a qualifying first-time buyer. Elsewhere in Nova Scotia the municipal rate runs from 1.0% to 1.5%.</p>
+    <p><a href="https://novascotia.ca/sns/pdf/ans-property-dtt-rates.pdf">Nova Scotia's July 2026 rate list</a> is the municipal range. <a href="https://www.halifax.ca/home-property/property-taxes/taxes-halifax">Halifax's tax page</a> is the 1.5% rate. Ask which municipality's bylaw applies before you copy the Halifax figure. This page does not model a first-time refund for Nova Scotia.</p>
+    <p>Prince Edward Island's tax is 1% of the greater of the price or the assessed value. <a href="https://www.princeedwardisland.ca/sites/default/files/publications/rpttg_101.pdf">The province's transfer-tax guide</a> exempts qualifying first-time home buyers, with no price cap since October 1, 2016. A buyer who does not qualify pays the $7,000.</p>
+
+    <h2 id="no-tax">Which provinces charge a title fee instead of land transfer tax?</h2>
+    <p>Alberta, Saskatchewan, and Newfoundland and Labrador do not charge an Ontario-style land transfer tax. Each charges a land titles or registry fee that still scales with price. Yukon, the Northwest Territories, and Nunavut also use land titles fees rather than a graduated provincial transfer tax. This page does not quote territorial fee schedules.</p>
+    <p>Alberta's land titles transfer fee is $50 plus $5 per $5,000 of value. <a href="https://www.alberta.ca/register-land-title-document-plan">Alberta's registration page</a> is the source, and the $5 levy applies since October 20, 2024. On a $700,000 transfer that is $50 plus $5 times 140, which is $750. A mortgage registration is charged on the same $5 per $5,000 scale. The $750 example is the transfer alone. It does not include a mortgage registration, and it does not include legal fees.</p>
+    <p>Saskatchewan has no transfer tax. The land titles transfer fee, effective April 15, 2026, is $25 when the value is between $500.01 and $6,300, and 0.4% of the value of the title once the value is $6,300.01 or more. <a href="https://www.saskregistries.ca/hubfs/Land-Title-Fees-Table-04-2026.pdf">The April 2026 fee table</a> is the schedule. On $700,000 the fee is 0.4% of $700,000, which is $2,800. There is no first-time transfer-tax program to apply, because there is no transfer tax.</p>
+
+    <div class="example-box">
+        <strong>Example:</strong>
+        <p>Newfoundland and Labrador charges no land transfer tax. The Registry of Deeds fee is $100 plus 40 cents per additional $100 of value over $500. <a href="https://www.gov.nl.ca/gs/files/forms-files-fees-deed.pdf">The registry fee schedule</a> is the source. On a $700,000 deed the value over $500 is $699,500, which is 6,995 units of $100. The fee is $100 plus $0.40 times 6,995, which is $100 plus $2,798, or $2,898. That fee is not in the comparison table above.</p>
+    </div>
+
+    <h2 id="foreign">What extra tax do foreign buyers pay in Ontario, Toronto, and British Columbia?</h2>
+    <p>In Ontario, the Non-Resident Speculation Tax is 25% on top of land transfer tax for foreign nationals and foreign corporations, anywhere in the province, since October 25, 2022. <a href="https://www.ontario.ca/document/land-transfer-tax/calculating-land-transfer-tax">The calculating page</a> is the ordinary tax. The 25% sits on top of it. It is not a substitute for the brackets.</p>
+    <p>Toronto adds a municipal Non-Resident Speculation Tax of 10% since January 1, 2025, on top of both the municipal land transfer tax and Ontario's 25%. A foreign buyer of a Toronto home can face the provincial tax, the municipal tax, the 25% provincial surtax, and the 10% municipal surtax. The $20,950 row in the comparison table is not that case.</p>
+    <p>British Columbia charges an additional property transfer tax for foreign nationals in specified areas. The additional rate and the map are on the <a href="https://www2.gov.bc.ca/gov/content/taxes/property-taxes/property-transfer-tax">property transfer tax page</a>. This article does not quote a percentage for that additional tax. If anyone on the offer is a foreign national or a foreign corporation, price the surtax before the offer is firm. Do not treat the resident column as the budget.</p>
+
+    <h2 id="example-800">What does an $800,000 home cost to transfer in Ontario and British Columbia?</h2>
+    <p>Outside Toronto, Ontario land transfer tax on an $800,000 home is $12,475, or $8,475 after the $4,000 first-time refund. Inside Toronto the city adds another $12,475 at that price. In British Columbia the tax with no exemption is $14,000, and a qualifying first-time buyer pays $6,000, not zero.</p>
+
+    <div class="example-box">
+        <strong>Example:</strong>
+        <p>An $800,000 resale, price equal to value, using the Ontario and British Columbia brackets checked November 29, 2026. Not an assessment of a particular house.</p>
+        <div class="example-calculation">
+            <div class="line"><span>Ontario: 0.5% of $55,000</span><span>$275</span></div>
+            <div class="line"><span>Ontario: 1% of the next $195,000</span><span>$1,950</span></div>
+            <div class="line"><span>Ontario: 1.5% of the next $150,000</span><span>$2,250</span></div>
+            <div class="line"><span>Ontario: 2% of the remaining $400,000</span><span>$8,000</span></div>
+            <div class="line total"><span>Ontario, outside Toronto</span><span>$12,475</span></div>
+            <div class="line"><span>After the $4,000 first-time refund</span><span>$8,475</span></div>
+            <div class="line"><span>Toronto municipal tax at the same bands</span><span>$12,475</span></div>
+            <div class="line total"><span>Toronto, both taxes, before refunds</span><span>$24,950</span></div>
+            <div class="line"><span>Toronto after $4,000 and $4,475 refunds</span><span>$16,475</span></div>
+            <div class="line"><span>British Columbia: 1% of $200,000 plus 2% of $600,000</span><span>$14,000</span></div>
+            <div class="line total"><span>BC first-time buyer: 2% of $300,000</span><span>$6,000</span></div>
+        </div>
+        <p>$275 + $1,950 + $2,250 + $8,000 = $12,475. Subtract the $4,000 Ontario maximum and the net outside Toronto is $8,475. Toronto's matching $12,475 brings the pre-refund total to $24,950. Subtract $4,000 and $4,475 and the Toronto net is $16,475, if both refunds apply. In British Columbia, $2,000 plus $12,000 is $14,000. The first-time exemption covers the first $500,000 because $800,000 is under the $835,000 cap, so the buyer pays 2% of the other $300,000, which is $6,000. The buyer still has to move in within 92 days and live there until the first anniversary.</p>
+    </div>
+
+    <h2 id="closing">What else is due on the closing statement?</h2>
+    <p>Land transfer tax is one line. Cash to close also includes the legal bill, title insurance, adjustments, and, when the down payment is under 20%, mortgage default insurance. A budget that stops at the down payment is short by the whole table below.</p>
+
+    <div class="table-wrapper">
+        <table>
+            <caption>Other closing-statement lines. These are categories, not a quote. Amounts depend on the file.</caption>
+            <thead>
+                <tr>
+                    <th>Line</th>
+                    <th>What it is</th>
+                    <th>How to budget it</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Legal fees and disbursements</td>
+                    <td>The lawyer or notary, plus title search, registration, and couriers</td>
+                    <td>Get a quote for the purchase. Say so if there is a mortgage. Disbursements are not the professional fee.</td>
+                </tr>
+                <tr>
+                    <td>Title insurance</td>
+                    <td>A lender policy, and an owner's policy that is a separate premium</td>
+                    <td>Ask for both premiums. A lender policy protects the lender.</td>
+                </tr>
+                <tr>
+                    <td>Mortgage default insurance</td>
+                    <td>The premium when the down payment is under 20% and the loan is insured. Some provinces charge sales tax on it.</td>
+                    <td>The premium is often added to the mortgage, so you pay interest on it. The schedule is the <a href="/blog/cmhc-mortgage-insurance-canada/">CMHC guide</a>. This page does not quote the premium rates.</td>
+                </tr>
+                <tr>
+                    <td>Adjustments</td>
+                    <td>Property tax, condo fees, and sometimes utilities, split on the closing date</td>
+                    <td>If the seller prepaid, you reimburse them. A city that bills tax in large instalments can make this a large cheque.</td>
+                </tr>
+                <tr>
+                    <td>Condo documents</td>
+                    <td>A status certificate or estoppel. The document matters more than the fee.</td>
+                    <td>Read the reserve fund, special assessments, and insurance deductibles before you waive.</td>
+                </tr>
+                <tr>
+                    <td>Inspection, appraisal, survey</td>
+                    <td>The inspection is your risk control. The appraisal serves the lender. A survey appears when the old one will not do.</td>
+                    <td>Do not skip the inspection to save a fee you will not remember, on a house you will.</td>
+                </tr>
+                <tr>
+                    <td>Insurance binder</td>
+                    <td>The lender will not fund a home it cannot insure</td>
+                    <td>Bind it before closing, including unit insurance where the building policy has a large deductible.</td>
+                </tr>
+                <tr>
+                    <td>Cash reserve</td>
+                    <td>The first repair, moving, and a month of payments. On a rental, the first vacancy as well.</td>
+                    <td>A closing that spends the emergency fund leaves the new house on a credit card. Consumer debt outranks prepayments. See the <a href="/blog/mortgage-prepayment-vs-tfsa-rrsp-canada/">priority guide</a>.</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="callout">
+        <strong>Resale and new build are different tax events:</strong>
+        <p>Land transfer tax applies to both. GST/HST is a separate question, and it is not one of the verified transfer-tax figures on this page. The first-time GST/HST rebate, where a new or substantially renovated home qualifies, is the <a href="/blog/first-time-home-buyers-gst-rebate/">GST rebate guide</a>. Ask the builder whether tax is inside the price and whether a rebate is assigned to the builder. Do not copy a resale friend's closing statement onto a new build.</p>
+    </div>
 
     <div class="tip-box">
-        <strong>Who is on title is a tax decision:</strong>
-        <p>First-time buyer rebates, the principal residence exemption, and land transfer tax on a later transfer into a spouse's name or a corporation all care who takes title on day one. Adding a parent "for the mortgage" can be a gift, a beneficial-ownership argument, or a future disposition. The principal-residence side of that choice is the <a href="/blog/primary-residence-vs-rental-property-canada/">principal residence guide</a>. Decide beneficial ownership before the lawyer drafts, not at the signing table.</p>
+        <strong>Pro tip:</strong>
+        <p>Who is on title decides the first-time rebate and the principal residence exemption. Adding a parent "for the mortgage" can be a gift, a beneficial-ownership argument, or a later disposition. Decide that before the lawyer drafts. The residence side is the <a href="/blog/primary-residence-vs-rental-property-canada/">principal residence guide</a>.</p>
     </div>
 
     <div class="warning-box">
-        <strong>Transferring a property you already own is often a second tax:</strong>
-        <p>Moving a rental into a corporation, or onto a spouse's title, can trigger both a disposition for income tax and a fresh transfer tax. Related-party exemptions are narrow and provincial. The incorporation version of this mistake is the <a href="/blog/landlord-incorporation-when-it-pays-canada/">landlord incorporation guide</a>. Get the opinion before the deed, not after.</p>
+        <strong>Watch out:</strong>
+        <p>Moving a property you already own, into a spouse's name or into a corporation, can be a second transfer tax and a disposition for income tax. Related-party exemptions are narrow and provincial. The incorporation version of that mistake is the <a href="/blog/landlord-incorporation-when-it-pays-canada/">landlord incorporation guide</a>. Get the opinion before the deed.</p>
     </div>
 
-    <h2>Before you waive conditions</h2>
-
+    <h2 id="before-waive">What should you check before you waive conditions?</h2>
+    <p>Get a cash-to-close number that includes transfer tax net of a refund you actually qualify for, then match it to money that clears in time. Waiving on the down payment alone is how the trust account comes up short.</p>
     <ol>
-        <li>Ask the lawyer for a cash-to-close estimate: down payment, transfer tax net of any rebate you actually qualify for, legal fees, disbursements, title insurance, adjustments, and the insurance premium if the mortgage is insured.</li>
-        <li>Match that total to cash that will clear in time. An FHSA withdrawal that settles after the trust deadline is a sequencing failure even if it is still a qualifying withdrawal.</li>
-        <li>If anyone on the offer is not a citizen or permanent resident, clear the federal restriction and any provincial surtax first.</li>
-        <li>On a condo, read the status certificate. On a new build, ask whether HST is included in the price or added, and what rebate is assigned to the builder.</li>
-        <li>Keep a reserve after closing. The transfer tax is painful once. A special assessment with no cash is painful monthly.</li>
+        <li>Ask the lawyer for cash to close: down payment, transfer tax net of any rebate you qualify for, legal fees, disbursements, title insurance, adjustments, and the default-insurance premium if the mortgage is insured.</li>
+        <li>Match that total to cash that clears before the trust deadline. An FHSA or Home Buyers' Plan withdrawal that arrives late fails the closing even when the withdrawal itself qualifies. The timing is the <a href="/blog/fhsa-home-purchase-sequencing-canada/">sequencing guide</a> and the <a href="/blog/home-buyers-plan-hbp-guide/">Home Buyers' Plan guide</a>.</li>
+        <li>If anyone on the offer is a foreign national or a foreign corporation, add Ontario's 25% Non-Resident Speculation Tax. In Toronto, add the city's 10% as well. In British Columbia, confirm the additional property transfer tax if the home is in a specified area.</li>
+        <li>On a condo, read the status certificate before you waive. On a new build, ask whether GST/HST is in the price and what rebate is assigned to the builder.</li>
+        <li>Keep a reserve after closing. The transfer tax is one cheque. A special assessment or a repair with no cash is the monthly problem.</li>
     </ol>
 
     <h2>Key takeaways</h2>
-
     <ul>
-        <li><strong>Budget cash to close, not just the down payment.</strong> Transfer tax, adjustments, and fees are due whether the mortgage is comfortable.</li>
-        <li><strong>Ontario and Toronto can both charge.</strong> Alberta does not charge an Ontario-style tax. Quebec's brackets are indexed. There is no national rate.</li>
-        <li><strong>First-time refunds are capped and conditional.</strong> On an expensive home they reduce the bill. They do not remove it.</li>
-        <li><strong>New builds can attract GST/HST.</strong> Ordinary resales generally do not. Rebates phase out.</li>
-        <li><strong>Non-resident buyers have a separate rulebook,</strong> federal and sometimes provincial, and it is not an estimate.</li>
-        <li><strong>Title and rebates are decided before signing,</strong> because fixing ownership later can mean paying the tax again.</li>
+        <li><strong>Budget cash to close, not just the down payment.</strong> On a $700,000 home in 2026 the transfer line alone is $750 in Alberta and $20,950 in Toronto.</li>
+        <li><strong>Ontario's $10,475 is $275 + $1,950 + $2,250 + $6,000.</strong> The first-time refund is at most $4,000, so the net outside Toronto is $6,475.</li>
+        <li><strong>New Brunswick charges 1%.</strong> It is not a no-transfer-tax province. First-time buyers are not exempt under the Act.</li>
+        <li><strong>First-time tests are local.</strong> Ontario looks at ownership anywhere in the world. British Columbia has a price cap and a 92-day move-in. Quebec's new credit is claimed on the tax return, after the municipality has already been paid.</li>
+        <li><strong>Title is a tax decision on day one.</strong> Fixing ownership later can mean paying transfer tax again.</li>
+    </ul>
+
+    <h2 id="faq">FAQ</h2>
+    <h3>How much is land transfer tax in Canada on a $700,000 home?</h3>
+    <p>In Canada there is no single land transfer tax. On the same $700,000 resale, with price equal to value, the bill checked on November 29, 2026 runs from a $750 land titles fee in Alberta to $20,950 in Toronto. The Toronto figure is Ontario's $10,475 plus Toronto's municipal $10,475. Toronto's bill is about 28 times Alberta's.</p>
+    <h3>How much is Ontario land transfer tax, and what does Toronto add?</h3>
+    <p>Ontario land transfer tax on $700,000 is $10,475, from $275 + $1,950 + $2,250 + $6,000. The bands are 0.5% up to $55,000, 1% to $250,000, 1.5% to $400,000, and 2% above $400,000, with 2.5% above $2,000,000 where the land has one or two single-family residences. Toronto charges the same $10,475 on top at this price, for $20,950 combined.</p>
+    <h3>What is the first-time homebuyer land transfer tax refund in Ontario?</h3>
+    <p>Ontario's refund is a maximum of $4,000, which removes the tax on the first $368,000. You, and your spouse while you have a spouse, must never have owned a home anywhere in the world. On a $700,000 home outside Toronto the net tax is $6,475. Toronto's separate rebate is up to $4,475 if you occupy within 9 months, and both refunds leave $12,475 in the city.</p>
+    <h3>Which provinces have no land transfer tax?</h3>
+    <p>Alberta, Saskatchewan, and Newfoundland and Labrador do not charge an Ontario-style land transfer tax. They charge a land titles or registry fee. Alberta's fee on a $700,000 transfer is $750. Saskatchewan's is 0.4% of the value ($2,800 on $700,000). The territories charge land titles fees as well. New Brunswick does charge a 1% Real Property Transfer Tax, and first-time buyers are not exempt.</p>
+    <h3>How much property transfer tax does a first-time buyer pay in British Columbia on a $700,000 home?</h3>
+    <p>A qualifying first-time buyer in British Columbia pays $4,000 on a $700,000 home. The tax with no exemption is $12,000. The exemption covers the first $500,000 when fair market value is $835,000 or less, so the buyer pays 2% on the remaining $200,000. The buyer has to move in within 92 days and live there until the first anniversary.</p>
+
+    <h2>Sources</h2>
+    <ul>
+        <li><a href="https://www.ontario.ca/document/land-transfer-tax/calculating-land-transfer-tax">Ontario: calculating land transfer tax</a>, checked November 29, 2026. Bands, the 2.5% above $2,000,000 for one or two single-family residences, and the 25% Non-Resident Speculation Tax since October 25, 2022.</li>
+        <li><a href="https://www.ontario.ca/document/land-transfer-tax/land-transfer-tax-refunds-first-time-homebuyers">Ontario: land transfer tax refunds for first-time homebuyers</a>, checked November 29, 2026. Maximum $4,000, no tax on the first $368,000, and the worldwide ownership test.</li>
+        <li><a href="https://www.toronto.ca/services-payments/property-taxes-utilities/municipal-land-transfer-tax-mltt/municipal-land-transfer-tax-mltt-rates-and-fees/">Toronto: municipal land transfer tax rates and fees</a>, checked November 29, 2026. Bands, the April 1, 2026 higher rates, and the 10% municipal Non-Resident Speculation Tax since January 1, 2025.</li>
+        <li><a href="https://www.toronto.ca/services-payments/property-taxes-utilities/municipal-land-transfer-tax-mltt/municipal-land-transfer-tax-mltt-rebate-opportunities/">Toronto: municipal land transfer tax rebates</a>, checked November 29, 2026. First-time rebate up to $4,475, occupy within 9 months.</li>
+        <li><a href="https://www2.gov.bc.ca/gov/content/taxes/property-taxes/property-transfer-tax">British Columbia: property transfer tax</a>, checked November 29, 2026. Rate bands and the additional tax for foreign nationals in specified areas.</li>
+        <li><a href="https://www2.gov.bc.ca/gov/content/taxes/property-taxes/property-transfer-tax/exemptions/first-time-home-buyers">British Columbia: first-time home buyers' exemption</a>, checked November 29, 2026. First $500,000 exempt at $835,000 or less since April 1, 2024, partial relief to $860,000, 92-day move-in.</li>
+        <li><a href="https://www.gov.mb.ca/finance/other/landtransfertax.html">Manitoba: land transfer tax</a>, checked November 29, 2026. Bands and the registration fee. No first-time refund is stated here.</li>
+        <li><a href="https://montreal.ca/en/articles/how-property-transfer-duties-are-calculated-9279">Montreal: how property transfer duties are calculated</a>, checked November 29, 2026. The 2026 brackets, the comparative factor of 1.00, and the city's $700,000 example.</li>
+        <li><a href="https://www.legisquebec.gouv.qc.ca/en/document/cs/D-15.1">Quebec: Act respecting duties on transfers of immovables</a>, checked November 29, 2026. The provincial default scale and the 2026 thresholds of $62,900 and $315,000.</li>
+        <li><a href="https://www.quebec.ca/nouvelles/actualites/details/quebec-vient-en-aide-aux-acheteurs-dune-premiere-habitation-69816">Quebec: first-home transfer-duty credit, announced April 17, 2026</a>, checked November 29, 2026. Up to $5,875, retroactive to January 1, 2026, reduced above $750,000 and nil at $1,000,000.</li>
+        <li><a href="https://laws.gnb.ca/en/document/cs/r-2.1">New Brunswick: Real Property Transfer Tax Act</a>, checked November 29, 2026. 1% of the greater of price or assessed value since April 1, 2016. Exemptions do not include first-time buyers.</li>
+        <li><a href="https://novascotia.ca/sns/pdf/ans-property-dtt-rates.pdf">Nova Scotia: municipal deed transfer tax rates (July 2026)</a>, checked November 29, 2026. Municipal rates from 1.0% to 1.5%.</li>
+        <li><a href="https://www.halifax.ca/home-property/property-taxes/taxes-halifax">Halifax: property taxes</a>, checked November 29, 2026. Deed transfer tax of 1.5%.</li>
+        <li><a href="https://www.princeedwardisland.ca/sites/default/files/publications/rpttg_101.pdf">Prince Edward Island: real property transfer tax guide</a>, checked November 29, 2026. 1% of the greater of price or assessed value. First-time exemption with no price cap since October 1, 2016.</li>
+        <li><a href="https://www.saskregistries.ca/hubfs/Land-Title-Fees-Table-04-2026.pdf">Saskatchewan: land title fees, effective April 15, 2026</a>, checked November 29, 2026. No transfer tax. Transfer fee of 0.4% of the value for titles valued at $6,300.01 or more.</li>
+        <li><a href="https://www.alberta.ca/register-land-title-document-plan">Alberta: register a land titles document</a>, checked November 29, 2026. No transfer tax. Fee of $50 plus $5 per $5,000 of value. The $5 levy applies since October 20, 2024. Mortgage registration uses the same $5 scale.</li>
+        <li><a href="https://www.gov.nl.ca/gs/files/forms-files-fees-deed.pdf">Newfoundland and Labrador: Registry of Deeds fees</a>, checked November 29, 2026. No transfer tax. Fee of $100 plus 40 cents per additional $100 of value over $500.</li>
+    </ul>
+
+    <h2>Related reading</h2>
+    <ul>
+        <li><a href="/category/real-estate/">Real estate guides</a> — mortgages, first-home accounts, and rental tax on this site.</li>
+        <li><a href="/blog/first-time-home-buyer-guide-canada/">First-time home buyer guide</a> — which first-time test applies to which program.</li>
+        <li><a href="/blog/fhsa-home-purchase-sequencing-canada/">FHSA purchase sequencing</a> — getting the down payment into the trust account on time.</li>
+        <li><a href="/blog/home-buyers-plan-hbp-guide/">Home Buyers' Plan</a> — the RRSP withdrawal beside the FHSA.</li>
+        <li><a href="/blog/cmhc-mortgage-insurance-canada/">CMHC mortgage insurance</a> — the premium when the down payment is under 20%.</li>
+        <li><a href="/blog/first-time-home-buyers-gst-rebate/">First-time home buyers' GST/HST rebate</a> — the new-build tax that land transfer tax does not cover.</li>
+        <li><a href="/blog/primary-residence-vs-rental-property-canada/">Principal residence versus rental</a> — who should be on title, and what the purchase becomes later.</li>
+        <li><a href="/blog/landlord-incorporation-when-it-pays-canada/">Landlord incorporation</a> — why moving a property into a company can mean a second transfer tax.</li>
     </ul>
 
     <div class="cta-section">
@@ -21675,11 +22036,12 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
     <p><strong>Related:</strong> <a href="/blog/land-transfer-tax-ontario/">Ontario land transfer tax: rates, Toronto tax and refunds</a> &middot; <a href="/blog/property-transfer-tax-bc/">BC property transfer tax: rates, exemptions and price cliffs</a> &middot; <a href="/blog/welcome-tax-quebec/">Quebec welcome tax: how the transfer duty is calculated</a></p>
 
     <div class="article-footer">
-        <p><strong>Disclaimer:</strong> This is general education about Canadian land transfer taxes and closing costs. It is not legal, tax, or lending advice. Brackets, municipal rates, rebates, foreign-buyer rules, and GST/HST rebates change, and several figures in this article are described as long-standing so you will recompute them. The $800,000 arithmetic is an illustration of published band structures, not an assessment. Have the closing lawyer confirm cash to close for your property and your buyers.</p>
-        <div class="footer-note">Published: September 17, 2026 | Category: Real Estate | Author: Andrew</div>
+        <p><strong>Disclaimer:</strong> This is general education about Canadian land transfer taxes and closing costs as of November 29, 2026. It is not legal, tax, or lending advice. Brackets, municipal rates, rebates, and foreign-buyer surtaxes change. The $700,000 and $800,000 figures are labelled examples using the rates linked above, with price equal to value. They are not an assessment of your home. Have the closing lawyer confirm cash to close for your property and your buyers.</p>
+        <div class="footer-note">Published: September 17, 2026 | Updated: November 29, 2026 | Category: Real Estate | Author: Andrew</div>
     </div>
 
-</div>`
+</div>
+`
   },
   {
     title: "Principal Residence vs Rental Property: The Tax Tradeoff",
@@ -23811,6 +24173,8 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/cpp-survivor-benefit-canada/">CPP survivor's pension and death benefit: who gets what</a> &middot; <a href="/blog/working-while-collecting-cpp/">Working while collecting CPP: the post-retirement benefit</a></p>
+
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about how a CPP or QPP start date interacts with other Canadian benefits. It is not tax, legal, or financial advice, and it is not a recommendation to start or delay a pension. Adjustment rates, GIS tables, survivor formulas, and administrative windows change. Dollar figures are deliberately absent. Use My Service Canada Account or Retraite Québec for your estimate, and the current GIS and OAS pages for income tests. Have a planner run the household, not a single breakeven.</p>
         <div class="footer-note">Published: September 16, 2026 | Category: Government Benefits | Author: Andrew</div>
@@ -24138,6 +24502,8 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/why-did-my-ccb-change/">Why did my CCB change? The July reset and other causes</a> &middot; <a href="/blog/maternity-parental-benefits-standard-vs-extended/">EI maternity and parental benefits: standard vs extended</a> &middot; <a href="/blog/resp-grants-cesg-clb-canada/">RESP grants explained: CESG, the Canada Learning Bond and provincial grants</a></p>
+
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about the Canada Child Benefit and the income it reads. It is not tax, family-law, or financial advice. Benefit maximums, thresholds, reduction rates, and provincial top-ups change and are not stated as current figures here. Shared-custody outcomes depend on facts. Confirm amounts in CRA My Account and on the official CCB page, and get advice before you structure custody or support around a payment.</p>
         <div class="footer-note">Published: September 18, 2026 | Category: Government Benefits | Author: Andrew</div>
@@ -24279,7 +24645,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <li><a href="/blog/government-benefits-stacking-map-canada/">Benefits stacking map</a> — where EI sits among the other tests.</li>
     </ul>
 
-        <p><strong>Related:</strong> <a href="/blog/emergency-fund-calculator-canada/">Emergency fund calculator for Canadians, with EI built in</a></p>
+        <p><strong>Related:</strong> <a href="/blog/emergency-fund-calculator-canada/">Emergency fund calculator for Canadians, with EI built in</a> &middot; <a href="/blog/maternity-parental-benefits-standard-vs-extended/">EI maternity and parental benefits: standard vs extended</a></p>
 
     <div class="cta-section">
         <p><strong>EI lands on a T4E, and then on your return.</strong></p>
@@ -24441,6 +24807,8 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <p>Transfers, prior-year adjustments, and the difference between a credit and a refund are return work. The 2026 tax guide is that work.</p>
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
+
+    <p><strong>Related:</strong> <a href="/blog/rdsp-grants-bonds-canada/">RDSP grants and bonds: how to get the most government money</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about the Disability Tax Credit and the RDSP it unlocks. It is not tax, medical, or legal advice, and it is not a statement that any condition qualifies. Form questions, therapy-hour tests, grant tables, and age cut-offs change. No grant dollar amount is stated here. Have the current T2201 completed by a qualified practitioner and confirm RDSP figures with the issuer and ESDC before you contribute or withdraw.</p>
@@ -24892,6 +25260,8 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <p>Brackets, deductions, and credits are how the binding test gets its number. The 2026 tax guide is that half of the stack.</p>
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
+
+    <p><strong>Related:</strong> <a href="/blog/canada-workers-benefit-guide/">Canada Workers Benefit: who qualifies and how much you can get</a> &middot; <a href="/blog/why-did-my-ccb-change/">Why did my CCB change? The July reset and other causes</a> &middot; <a href="/blog/rdsp-grants-bonds-canada/">RDSP grants and bonds: how to get the most government money</a> &middot; <a href="/blog/maternity-parental-benefits-standard-vs-extended/">EI maternity and parental benefits: standard vs extended</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about the order in which Canadian household benefits interact. It is not tax, legal, or financial advice, and it is not a complete list of programs or rates. Thresholds, exemptions, and eligibility rules change and are deliberately not quoted as current figures. Confirm amounts with CRA, Service Canada, and your provincial ministry, and get advice before you move income or assets to affect a benefit.</p>
@@ -25432,6 +25802,8 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <p>Deductible interest, RRSP refunds, and the marginal rate you think you are in are tax. The 2026 tax guide is that side of the comparison.</p>
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
+
+    <p><strong>Related:</strong> <a href="/blog/balance-transfer-vs-consolidation-loan-canada/">Balance transfer vs consolidation loan: which costs less?</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about comparing debt repayment with investing for Canadian residents. It is not tax, credit, or investment advice, and it is not a recommendation to borrow or to invest. Interest rates, deductibility, and brackets are specific to your contracts and your return. Every rate and percentage in the examples is illustrative. Confirm the APR on your statement, the coupon on your mortgage, and the use of any borrowed money with a CPA before you rely on a deduction.</p>
@@ -27004,6 +27376,9 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
   ...batch20261122Posts,
   ...batch20261123Posts,
   ...batch20261125Posts,
+  ...batch20261126Posts,
+  ...batch20261129Posts,
+  ...batch20261130Posts,
 
 ];
 

@@ -1,0 +1,40 @@
+{
+  "slug": "cpp-survivor-benefit-canada",
+  "title": "CPP Survivor's Pension and Death Benefit: Who Gets What",
+  "family": "core",
+  "category": "government-benefits",
+  "subcategory": "seniors-cpp-oas",
+  "targetQuery": "cpp survivor benefit",
+  "secondaryQueries": [
+    "cpp survivor pension maximum 2026",
+    "cpp death benefit",
+    "cpp children's benefit",
+    "cpp survivor and retirement combined",
+    "cpp survivor pension separated spouse"
+  ],
+  "infoGain": "A table of the January 2026 maximums and July 2026 averages for new beneficiaries, by survivor age and by whether a retirement or disability pension is already in pay, plus our check that $904.59 is 60% of the $1,507.65 retirement maximum, and a document checklist for the three applications.",
+  "money": false,
+  "offers": [],
+  "ebook": "government-benefits-guide",
+  "publishDate": "2026-11-30",
+  "agentChecks": {
+    "2a": {
+      "pass": true,
+      "by": "cloud checker 2026-11-30 c (fresh)",
+      "on": "2026-11-30",
+      "note": "the paragraph after the hook gives the 2026 amounts, and each question heading opens with the answer"
+    },
+    "4a": {
+      "pass": true,
+      "by": "cloud checker 2026-11-30 c (fresh)",
+      "on": "2026-11-30",
+      "note": "no invented quotes, experience, tests, or review claims; the $1,000 pension is labelled an illustration; the death-benefit click path quotes the page"
+    },
+    "6a": {
+      "pass": null,
+      "by": "cloud checker 2026-11-30 c (fresh)",
+      "on": "2026-11-30",
+      "note": "not a money page: no offers, no picks, no affiliate markers"
+    }
+  }
+}

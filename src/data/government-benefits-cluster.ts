@@ -242,6 +242,8 @@ export const governmentBenefitsClusterPosts: BenefitsPost[] = [
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/canada-workers-benefit-guide/">Canada Workers Benefit: who qualifies and how much you can get</a> &middot; <a href="/blog/why-did-my-ccb-change/">Why did my CCB change? The July reset and other causes</a></p>
+
     ${footer(published)}
 
 </div>`
@@ -752,6 +754,8 @@ export const governmentBenefitsClusterPosts: BenefitsPost[] = [
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/canada-workers-benefit-guide/">Canada Workers Benefit: who qualifies and how much you can get</a> &middot; <a href="/blog/why-did-my-ccb-change/">Why did my CCB change? The July reset and other causes</a></p>
+
     ${footer(published, 'October 25, 2026', 'This is general education about Canadian government benefit payment dates. It is not tax, legal, or benefits advice, and it is not a determination of what you will be paid. The dates below are from Canada.ca, CRA and Service Canada pages reviewed October 25, 2026. Payment dates change, and they depend on your return, your residence, and the notice CRA or Service Canada actually issues. The household example is an illustration of dates only, not a quote of your file. Confirm My Account, My Service Canada Account, and the current notice before you spend a payment you have not received.')}
 
 </div>`
@@ -1021,6 +1025,8 @@ export const governmentBenefitsClusterPosts: BenefitsPost[] = [
         <p>If the 2025 return is still open, the benefit is still waiting. The 2026 tax guide is the filing side.</p>
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
+
+    <p><strong>Related:</strong> <a href="/blog/canada-workers-benefit-guide/">Canada Workers Benefit: who qualifies and how much you can get</a></p>
 
     ${footer(published)}
 
@@ -1317,7 +1323,7 @@ export const governmentBenefitsClusterPosts: BenefitsPost[] = [
         <a href="/ebooks/government-benefits-guide/" class="cta-button">Get the Government Benefits Guide — $29 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/how-to-apply-for-cpp/">How to apply for CPP: steps, documents and when to submit</a> &middot; <a href="/blog/how-to-apply-for-oas/">How to apply for OAS, or confirm you are signed up automatically</a></p>
+    <p><strong>Related:</strong> <a href="/blog/how-to-apply-for-cpp/">How to apply for CPP: steps, documents and when to submit</a> &middot; <a href="/blog/how-to-apply-for-oas/">How to apply for OAS, or confirm you are signed up automatically</a> &middot; <a href="/blog/cpp-survivor-benefit-canada/">CPP survivor's pension and death benefit: who gets what</a> &middot; <a href="/blog/working-while-collecting-cpp/">Working while collecting CPP: the post-retirement benefit</a></p>
 
     ${footer(published, 'November 13, 2026', 'This is general education about the Canada Pension Plan. It is not tax, legal, or benefits advice, and it is not a determination of what you will be paid. Figures are from Canada.ca, ESDC and CRA pages checked November 13, 2026. Dollar examples marked as illustrations are arithmetic on those figures, not a quote of your file. Confirm My Service Canada Account and your statement of contributions before you choose a start date.')}
 
@@ -1563,6 +1569,8 @@ export const governmentBenefitsClusterPosts: BenefitsPost[] = [
         <p>Get the T2201 right, then file. The 2026 tax guide is the return both agencies read.</p>
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
+
+    <p><strong>Related:</strong> <a href="/blog/rdsp-grants-bonds-canada/">RDSP grants and bonds: how to get the most government money</a></p>
 
     ${footer(published)}
 

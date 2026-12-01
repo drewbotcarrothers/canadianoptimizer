@@ -1,0 +1,4438 @@
+{
+  "slug": "maternity-parental-benefits-standard-vs-extended",
+  "publishDate": "2026-11-30",
+  "figures": [
+    {
+      "id": "e0215f9520b3",
+      "value": "55%",
+      "context": "Standard pays 55% for fewer weeks.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 55% for maternity and standard parental benefits, 33% for extended",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "32feca80ba08",
+      "value": "33%",
+      "context": "Extended pays 33% for more weeks.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 55% for maternity and standard parental benefits, 33% for extended",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "0b977c7844f6",
+      "value": "$729",
+      "context": "In 2026 those rates stop at $729 and $437.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 2026 weekly maximums of $729 and $437",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "8449726a135e",
+      "value": "$437",
+      "context": "In 2026 those rates stop at $729 and $437.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 2026 weekly maximums of $729 and $437",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "2fd14dbfb2f4",
+      "value": "55%",
+      "context": "Outside Quebec, maternity benefits and standard parental benefits pay 55% of average insurable weekly earnings, and extended parental benefits pay 33%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 55% for maternity and standard parental benefits, 33% for extended",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "5bfd10dc2386",
+      "value": "33%",
+      "context": "Outside Quebec, maternity benefits and standard parental benefits pay 55% of average insurable weekly earnings, and extended parental benefits pay 33%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 55% for maternity and standard parental benefits, 33% for extended",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "8657660ae108",
+      "value": "$729",
+      "context": "Service Canada caps those 2026 rates at $729 a week and $437 a week.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 2026 weekly maximums of $729 and $437",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "462334aeb377",
+      "value": "$437",
+      "context": "Service Canada caps those 2026 rates at $729 a week and $437 a week.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 2026 weekly maximums of $729 and $437",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "37af549d6778",
+      "value": "35",
+      "context": "One parent can take 35 weeks at the higher rate or 61 weeks at the lower rate, and the choice cannot be changed once a parental week is paid.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "59ef97b7b3e4",
+      "value": "61",
+      "context": "One parent can take 35 weeks at the higher rate or 61 weeks at the lower rate, and the choice cannot be changed once a parental week is paid.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "46dcb3170e33",
+      "value": "15",
+      "context": "Maternity is up to 15 weeks at 55%, only for the person who gives birth, and it is the same rate whether parental benefits are standard or extended.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "96bcb1c85369",
+      "value": "55%",
+      "context": "Maternity is up to 15 weeks at 55%, only for the person who gives birth, and it is the same rate whether parental benefits are standard or extended.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 55% for maternity and standard parental benefits, 33% for extended",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "749542d10047",
+      "value": "35",
+      "context": "Standard parental benefits are up to 35 weeks for one parent, or 40 weeks if parents share, at 55% and a 2026 maximum of $729 a week.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "240dacea6e1e",
+      "value": "40",
+      "context": "Standard parental benefits are up to 35 weeks for one parent, or 40 weeks if parents share, at 55% and a 2026 maximum of $729 a week.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "c9dde4b3bbb6",
+      "value": "55%",
+      "context": "Standard parental benefits are up to 35 weeks for one parent, or 40 weeks if parents share, at 55% and a 2026 maximum of $729 a week.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 55% for maternity and standard parental benefits, 33% for extended",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "60bf276ff60c",
+      "value": "$729",
+      "context": "Standard parental benefits are up to 35 weeks for one parent, or 40 weeks if parents share, at 55% and a 2026 maximum of $729 a week.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 2026 weekly maximums of $729 and $437",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "d9358b3ed81a",
+      "value": "61",
+      "context": "Extended parental benefits are up to 61 weeks for one parent, or 69 weeks if parents share, at 33% and a 2026 maximum of $437 a week.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "7510e795a6b6",
+      "value": "69",
+      "context": "Extended parental benefits are up to 61 weeks for one parent, or 69 weeks if parents share, at 33% and a 2026 maximum of $437 a week.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "16d61d95e219",
+      "value": "33%",
+      "context": "Extended parental benefits are up to 61 weeks for one parent, or 69 weeks if parents share, at 33% and a 2026 maximum of $437 a week.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 55% for maternity and standard parental benefits, 33% for extended",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "90c1362bf59a",
+      "value": "$437",
+      "context": "Extended parental benefits are up to 61 weeks for one parent, or 69 weeks if parents share, at 33% and a 2026 maximum of $437 a week.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 2026 weekly maximums of $729 and $437",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "ce3ad87d1a37",
+      "value": "35",
+      "context": "At every earnings level below the maximum, extended pays less in total than a full 35 weeks of standard until about 58.33 weeks of extended have been paid.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "3a954011a72d",
+      "value": "58.33",
+      "context": "At every earnings level below the maximum, extended pays less in total than a full 35 weeks of standard until about 58.33 weeks of extended have been paid.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "35 x 0.55 / 0.33 = 58.33333333333333333333333333, printed 58.33"
+      }
+    },
+    {
+      "id": "f690f84d8b73",
+      "value": "61",
+      "context": "Taking all 61 weeks pays more in total than taking all 35, and much less each week.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "65a31e036e2a",
+      "value": "35",
+      "context": "Taking all 61 weeks pays more in total than taking all 35, and much less each week.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "8fcffb169169",
+      "value": "15",
+      "context": "Maternity, for the person giving birth Up to 15.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "7daacfc98e3e",
+      "value": "55%",
+      "context": "Cannot be shared. 55% $729",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 55% for maternity and standard parental benefits, 33% for extended",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "edc71368428a",
+      "value": "$729",
+      "context": "Cannot be shared. 55% $729",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 2026 weekly maximums of $729 and $437",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "50cf81a5b776",
+      "value": "40",
+      "context": "Standard parental Up to 40 can be shared.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "04bdce02fa73",
+      "value": "35",
+      "context": "One parent cannot receive more than 35. 55% $729",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "d180c3410896",
+      "value": "55%",
+      "context": "One parent cannot receive more than 35. 55% $729",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 55% for maternity and standard parental benefits, 33% for extended",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "12261bebde66",
+      "value": "$729",
+      "context": "One parent cannot receive more than 35. 55% $729",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 2026 weekly maximums of $729 and $437",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "c561e4b5f2f1",
+      "value": "69",
+      "context": "Extended parental Up to 69 can be shared.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "dfd6d27a4bc5",
+      "value": "61",
+      "context": "One parent cannot receive more than 61. 33% $437",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "b52215c22a61",
+      "value": "33%",
+      "context": "One parent cannot receive more than 61. 33% $437",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 55% for maternity and standard parental benefits, 33% for extended",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "8b88bf4a3fa5",
+      "value": "$437",
+      "context": "One parent cannot receive more than 61. 33% $437",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 2026 weekly maximums of $729 and $437",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "4973ba391fca",
+      "value": "52",
+      "context": "They do not all have to be consecutive, but they have to fall inside a fixed window: 52 weeks for standard, counted as 12 months on the page, and 78 weeks for extended, counted as 18 months.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: standard parental benefits are taken within 52 weeks",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "d67e2b6a50e5",
+      "value": "12",
+      "context": "They do not all have to be consecutive, but they have to fall inside a fixed window: 52 weeks for standard, counted as 12 months on the page, and 78 weeks for extended, counted as 18 months.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: the standard window is 52 weeks, described as 12 months",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "08602bbd2875",
+      "value": "78",
+      "context": "They do not all have to be consecutive, but they have to fall inside a fixed window: 52 weeks for standard, counted as 12 months on the page, and 78 weeks for extended, counted as 18 months.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "02f269dc50b6",
+      "value": "18",
+      "context": "They do not all have to be consecutive, but they have to fall inside a fixed window: 52 weeks for standard, counted as 12 months on the page, and 78 weeks for extended, counted as 18 months.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: the extended window is 78 weeks, described as 18 months",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "2ab40ce216f6",
+      "value": "55%",
+      "context": "Service Canada multiplies average insurable weekly earnings by 55% for maternity and standard parental benefits, or by 33% for extended parental benefits, and then applies the weekly maximum.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 55% for maternity and standard parental benefits, 33% for extended",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "eca3f0288a96",
+      "value": "33%",
+      "context": "Service Canada multiplies average insurable weekly earnings by 55% for maternity and standard parental benefits, or by 33% for extended parental benefits, and then applies the weekly maximum.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 55% for maternity and standard parental benefits, 33% for extended",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "89bc74219f55",
+      "value": "$729",
+      "context": "The benefit-amount page says the 2026 maximum is $729 a week at 55% and $437 a week at 33%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 2026 weekly maximums of $729 and $437",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "3436f7f862bb",
+      "value": "55%",
+      "context": "The benefit-amount page says the 2026 maximum is $729 a week at 55% and $437 a week at 33%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 55% for maternity and standard parental benefits, 33% for extended",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "6c0d8587700d",
+      "value": "$437",
+      "context": "The benefit-amount page says the 2026 maximum is $729 a week at 55% and $437 a week at 33%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 2026 weekly maximums of $729 and $437",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "d2547efb6e71",
+      "value": "33%",
+      "context": "The benefit-amount page says the 2026 maximum is $729 a week at 55% and $437 a week at 33%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 55% for maternity and standard parental benefits, 33% for extended",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "95eebe3653fb",
+      "value": "14",
+      "context": "The average comes from your best weeks: the highest-paid weeks in the period, and the number of those weeks is 14 to 22 depending on the unemployment rate where you live.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: best weeks used in the average are between 14 and 22",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "ff36c0a1cb97",
+      "value": "22",
+      "context": "The average comes from your best weeks: the highest-paid weeks in the period, and the number of those weeks is 14 to 22 depending on the unemployment rate where you live.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: best weeks used in the average are between 14 and 22",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "1a2e989c5ae7",
+      "value": "$68,900,",
+      "context": "The ceiling on those earnings for 2026 is the maximum insurable earnings of $68,900, from the CRA's EI premium rates and maximums page .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: 2026 maximum insurable earnings of $68,900",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "1c706b28e565",
+      "value": "$68,900",
+      "context": "Dividing $68,900 by 52 gives $1,325 of insurable earnings in a week at that ceiling.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: 2026 maximum insurable earnings of $68,900",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "97d0bb63597a",
+      "value": "52",
+      "context": "Dividing $68,900 by 52 gives $1,325 of insurable earnings in a week at that ceiling.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "divisor of 52: 68900/52 = 1325 exactly"
+      }
+    },
+    {
+      "id": "d161eddc3b6f",
+      "value": "$1,325",
+      "context": "Dividing $68,900 by 52 gives $1,325 of insurable earnings in a week at that ceiling.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "68900/52 = 1325"
+      }
+    },
+    {
+      "id": "36c4dc845800",
+      "value": "$1,325",
+      "context": "Fifty-five percent of $1,325 is $728.75.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "68900/52 = 1325"
+      }
+    },
+    {
+      "id": "3ec474184e1d",
+      "value": "$728.75",
+      "context": "Fifty-five percent of $1,325 is $728.75.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "0.55 x 1325 = 728.75"
+      }
+    },
+    {
+      "id": "36baca098857",
+      "value": "$1,325",
+      "context": "Thirty-three percent of $1,325 is $437.25.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "68900/52 = 1325"
+      }
+    },
+    {
+      "id": "0ce909d70a0d",
+      "value": "$437.25",
+      "context": "Thirty-three percent of $1,325 is $437.25.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "0.33 x 1325 = 437.25"
+      }
+    },
+    {
+      "id": "f853ff2e5ef7",
+      "value": "$729",
+      "context": "Service Canada states the weekly maximums claimants actually see as $729 and $437.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 2026 weekly maximums of $729 and $437",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "1467447eff22",
+      "value": "$437",
+      "context": "Service Canada states the weekly maximums claimants actually see as $729 and $437.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 2026 weekly maximums of $729 and $437",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "58833d7de7ac",
+      "value": "$729",
+      "context": "The total-dollar tables later in this page use $729 and $437 whenever the example reaches the ceiling, and they use the exact 55% and 33% when the example sits below it.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 2026 weekly maximums of $729 and $437",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "8b0ff2efa14f",
+      "value": "$437",
+      "context": "The total-dollar tables later in this page use $729 and $437 whenever the example reaches the ceiling, and they use the exact 55% and 33% when the example sits below it.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 2026 weekly maximums of $729 and $437",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "0245c77a0fce",
+      "value": "55%",
+      "context": "The total-dollar tables later in this page use $729 and $437 whenever the example reaches the ceiling, and they use the exact 55% and 33% when the example sits below it.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 55% for maternity and standard parental benefits, 33% for extended",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "6998cf108e7c",
+      "value": "33%",
+      "context": "The total-dollar tables later in this page use $729 and $437 whenever the example reaches the ceiling, and they use the exact 55% and 33% when the example sits below it.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 55% for maternity and standard parental benefits, 33% for extended",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "8f398d7d8a62",
+      "value": "$25,921",
+      "context": "A family supplement can raise the EI payment itself when annual net family income is $25,921 or less, there is at least one child under 18, and you or your spouse receive the Canada child benefit.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: family supplement if annual net family income is $25,921 or less",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "201d0e9da7c3",
+      "value": "18",
+      "context": "A family supplement can raise the EI payment itself when annual net family income is $25,921 or less, there is at least one child under 18, and you or your spouse receive the Canada child benefit.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: family supplement requires at least one child under 18",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "3f9123c3f5c3",
+      "value": "$729",
+      "context": "Service Canada adds it automatically and says the total weekly amount cannot exceed $729.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 2026 weekly maximums of $729 and $437",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "806da022e2e0",
+      "value": "$1,000",
+      "context": "At an example of $1,000 of average insurable weekly earnings, 35 weeks of standard parental benefits pay $19,250 and 61 weeks of extended parental benefits pay $20,130.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Labelled example. Not a published payment or threshold."
+      }
+    },
+    {
+      "id": "ad4d6b16623d",
+      "value": "35",
+      "context": "At an example of $1,000 of average insurable weekly earnings, 35 weeks of standard parental benefits pay $19,250 and 61 weeks of extended parental benefits pay $20,130.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "049c77035abe",
+      "value": "$19,250",
+      "context": "At an example of $1,000 of average insurable weekly earnings, 35 weeks of standard parental benefits pay $19,250 and 61 weeks of extended parental benefits pay $20,130.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "19250 = 19250"
+      }
+    },
+    {
+      "id": "363986e3c3eb",
+      "value": "61",
+      "context": "At an example of $1,000 of average insurable weekly earnings, 35 weeks of standard parental benefits pay $19,250 and 61 weeks of extended parental benefits pay $20,130.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "e5e0134aa758",
+      "value": "$20,130",
+      "context": "At an example of $1,000 of average insurable weekly earnings, 35 weeks of standard parental benefits pay $19,250 and 61 weeks of extended parental benefits pay $20,130.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "20130 = 20130"
+      }
+    },
+    {
+      "id": "90356511a27d",
+      "value": "$880",
+      "context": "Extended pays about $880 more in total if every extended week is taken, and $7,700 less if both options are taken for 35 weeks.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "880 = 880"
+      }
+    },
+    {
+      "id": "bdcd4ff5d9ba",
+      "value": "$7,700",
+      "context": "Extended pays about $880 more in total if every extended week is taken, and $7,700 less if both options are taken for 35 weeks.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "7700 = 7700"
+      }
+    },
+    {
+      "id": "019bcbfee564",
+      "value": "35",
+      "context": "Extended pays about $880 more in total if every extended week is taken, and $7,700 less if both options are taken for 35 weeks.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "3d05eebe1ba9",
+      "value": "$1,000",
+      "context": "At an example of $1,000 a week of insurable earnings, 35 weeks of standard parental benefits total $19,250 and 61 weeks of extended total $20,130.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Labelled example. Not a published payment or threshold."
+      }
+    },
+    {
+      "id": "a0fb3377868b",
+      "value": "35",
+      "context": "At an example of $1,000 a week of insurable earnings, 35 weeks of standard parental benefits total $19,250 and 61 weeks of extended total $20,130.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "4b331b2adbf2",
+      "value": "$19,250",
+      "context": "At an example of $1,000 a week of insurable earnings, 35 weeks of standard parental benefits total $19,250 and 61 weeks of extended total $20,130.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "19250 = 19250"
+      }
+    },
+    {
+      "id": "2be10b344183",
+      "value": "61",
+      "context": "At an example of $1,000 a week of insurable earnings, 35 weeks of standard parental benefits total $19,250 and 61 weeks of extended total $20,130.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "71f16cbde5c5",
+      "value": "$20,130",
+      "context": "At an example of $1,000 a week of insurable earnings, 35 weeks of standard parental benefits total $19,250 and 61 weeks of extended total $20,130.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "20130 = 20130"
+      }
+    },
+    {
+      "id": "7d955141ea71",
+      "value": "58.33",
+      "context": "Below the 2026 maximum, extended pays less in total than a full standard claim until 58.33 weeks, and taking all 61 weeks pays more in total than taking all 35, at every salary under the cap and at the published maximums.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "35 x 0.55 / 0.33 = 58.33333333333333333333333333, printed 58.33"
+      }
+    },
+    {
+      "id": "8216ceeca4ab",
+      "value": "61",
+      "context": "Below the 2026 maximum, extended pays less in total than a full standard claim until 58.33 weeks, and taking all 61 weeks pays more in total than taking all 35, at every salary under the cap and at the published maximums.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "1b39a5979f7b",
+      "value": "35",
+      "context": "Below the 2026 maximum, extended pays less in total than a full standard claim until 58.33 weeks, and taking all 61 weeks pays more in total than taking all 35, at every salary under the cap and at the published maximums.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "fcbc54c8c6d8",
+      "value": "14",
+      "context": "A real file uses 14 to 22 best weeks, so a year with uneven pay will not match a flat salary divided by 52.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: best weeks used in the average are between 14 and 22",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "54ee44e14f0c",
+      "value": "22",
+      "context": "A real file uses 14 to 22 best weeks, so a year with uneven pay will not match a flat salary divided by 52.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: best weeks used in the average are between 14 and 22",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "8f247ea65482",
+      "value": "52",
+      "context": "A real file uses 14 to 22 best weeks, so a year with uneven pay will not match a flat salary divided by 52.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "52-week year used to turn an example weekly amount into an annual amount"
+      }
+    },
+    {
+      "id": "8eb1ec127b88",
+      "value": "$800",
+      "context": "Two of the rows are examples we chose because they divide evenly. $800 a week is $41,600 over 52 weeks. $1,000 a week is $52,000 over 52 weeks.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Labelled example. Not a published payment or threshold."
+      }
+    },
+    {
+      "id": "9589906768c0",
+      "value": "$41,600",
+      "context": "Two of the rows are examples we chose because they divide evenly. $800 a week is $41,600 over 52 weeks. $1,000 a week is $52,000 over 52 weeks.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "800 x 52 = 41600"
+      }
+    },
+    {
+      "id": "bb91f8bdfefb",
+      "value": "52",
+      "context": "Two of the rows are examples we chose because they divide evenly. $800 a week is $41,600 over 52 weeks. $1,000 a week is $52,000 over 52 weeks.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "52-week year, the divisor that turns $68,900 into $1,325"
+      }
+    },
+    {
+      "id": "149e75f02388",
+      "value": "$1,000",
+      "context": "Two of the rows are examples we chose because they divide evenly. $800 a week is $41,600 over 52 weeks. $1,000 a week is $52,000 over 52 weeks.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Labelled example. Not a published payment or threshold."
+      }
+    },
+    {
+      "id": "582b490b8906",
+      "value": "$52,000",
+      "context": "Two of the rows are examples we chose because they divide evenly. $800 a week is $41,600 over 52 weeks. $1,000 a week is $52,000 over 52 weeks.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "1000 x 52 = 52000"
+      }
+    },
+    {
+      "id": "5485393f2bbd",
+      "value": "$729",
+      "context": "It is the 2026 maximum Service Canada publishes, $729 and $437, which sits on the CRA's $68,900 ceiling.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 2026 weekly maximums of $729 and $437",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "f7de3233cdbc",
+      "value": "$437,",
+      "context": "It is the 2026 maximum Service Canada publishes, $729 and $437, which sits on the CRA's $68,900 ceiling.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 2026 weekly maximums of $729 and $437",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "81337f8b3895",
+      "value": "$68,900",
+      "context": "It is the 2026 maximum Service Canada publishes, $729 and $437, which sits on the CRA's $68,900 ceiling.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: 2026 maximum insurable earnings of $68,900",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "cac66c0f2924",
+      "value": "35",
+      "context": "Average insurable weekly earnings Standard week 35 standard weeks Extended week 61 extended weeks",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "766b6f2d5dc2",
+      "value": "61",
+      "context": "Average insurable weekly earnings Standard week 35 standard weeks Extended week 61 extended weeks",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "f06c00e22d60",
+      "value": "$800",
+      "context": "$800 (example) $440 $15,400 $264 $16,104",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Labelled example. Not a published payment or threshold."
+      }
+    },
+    {
+      "id": "4212615ce94f",
+      "value": "$440",
+      "context": "$800 (example) $440 $15,400 $264 $16,104",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "440 = 440.00"
+      }
+    },
+    {
+      "id": "80a59bae1280",
+      "value": "$15,400",
+      "context": "$800 (example) $440 $15,400 $264 $16,104",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "15400 = 15400"
+      }
+    },
+    {
+      "id": "779609112df7",
+      "value": "$264",
+      "context": "$800 (example) $440 $15,400 $264 $16,104",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "264 = 264.00"
+      }
+    },
+    {
+      "id": "65643d070dcb",
+      "value": "$16,104",
+      "context": "$800 (example) $440 $15,400 $264 $16,104",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "16104 = 16104"
+      }
+    },
+    {
+      "id": "1e1a93850a05",
+      "value": "$1,000",
+      "context": "$1,000 (example) $550 $19,250 $330 $20,130",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Labelled example. Not a published payment or threshold."
+      }
+    },
+    {
+      "id": "8148986a6cbc",
+      "value": "$550",
+      "context": "$1,000 (example) $550 $19,250 $330 $20,130",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "550 = 550.00"
+      }
+    },
+    {
+      "id": "6cd551769c78",
+      "value": "$19,250",
+      "context": "$1,000 (example) $550 $19,250 $330 $20,130",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "19250 = 19250"
+      }
+    },
+    {
+      "id": "ffe5e04ccac0",
+      "value": "$330",
+      "context": "$1,000 (example) $550 $19,250 $330 $20,130",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "330 = 330.00"
+      }
+    },
+    {
+      "id": "83ea35b57c36",
+      "value": "$20,130",
+      "context": "$1,000 (example) $550 $19,250 $330 $20,130",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "20130 = 20130"
+      }
+    },
+    {
+      "id": "67f93deae8ac",
+      "value": "$729",
+      "context": "2026 maximum $729 $25,515 $437 $26,657",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 2026 weekly maximums of $729 and $437",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "d44af3a9e262",
+      "value": "$25,515",
+      "context": "2026 maximum $729 $25,515 $437 $26,657",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "25515 = 25515"
+      }
+    },
+    {
+      "id": "df2daa18c483",
+      "value": "$437",
+      "context": "2026 maximum $729 $25,515 $437 $26,657",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 2026 weekly maximums of $729 and $437",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "7c61d8937f68",
+      "value": "$26,657",
+      "context": "2026 maximum $729 $25,515 $437 $26,657",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "26657 = 26657"
+      }
+    },
+    {
+      "id": "9cffe77b0a11",
+      "value": "$800,",
+      "context": "At the example of $800, the standard week is 55% of $800, which is $440, and 35 weeks is $15,400.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Labelled example. Not a published payment or threshold."
+      }
+    },
+    {
+      "id": "dec4f4021343",
+      "value": "55%",
+      "context": "At the example of $800, the standard week is 55% of $800, which is $440, and 35 weeks is $15,400.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 55% for maternity and standard parental benefits, 33% for extended",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "737f5c76cfc9",
+      "value": "$440,",
+      "context": "At the example of $800, the standard week is 55% of $800, which is $440, and 35 weeks is $15,400.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "440 = 440.00"
+      }
+    },
+    {
+      "id": "616dfd10b848",
+      "value": "35",
+      "context": "At the example of $800, the standard week is 55% of $800, which is $440, and 35 weeks is $15,400.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "e6d9ed277c38",
+      "value": "$15,400",
+      "context": "At the example of $800, the standard week is 55% of $800, which is $440, and 35 weeks is $15,400.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "15400 = 15400"
+      }
+    },
+    {
+      "id": "6e1f08c9abca",
+      "value": "33%",
+      "context": "The extended week is 33% of $800, which is $264, and 61 weeks is $16,104.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 55% for maternity and standard parental benefits, 33% for extended",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "9d82a8703d9e",
+      "value": "$800,",
+      "context": "The extended week is 33% of $800, which is $264, and 61 weeks is $16,104.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Example earnings used in the labelled illustration. Not a Service Canada payment."
+      }
+    },
+    {
+      "id": "5b41f78aa33d",
+      "value": "$264,",
+      "context": "The extended week is 33% of $800, which is $264, and 61 weeks is $16,104.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "264 = 264.00"
+      }
+    },
+    {
+      "id": "3e8b91c21835",
+      "value": "61",
+      "context": "The extended week is 33% of $800, which is $264, and 61 weeks is $16,104.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "cce3e8f6f77e",
+      "value": "$16,104",
+      "context": "The extended week is 33% of $800, which is $264, and 61 weeks is $16,104.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "16104 = 16104"
+      }
+    },
+    {
+      "id": "3fca1599e6a5",
+      "value": "$704",
+      "context": "Extended pays $704 more if the parent uses every week.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "704 = 704"
+      }
+    },
+    {
+      "id": "cddc54dd80f3",
+      "value": "$1,000",
+      "context": "At $1,000 the same steps are $550 and $19,250 against $330 and $20,130, a difference of $880.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Example earnings used in the labelled illustration. Not a Service Canada payment."
+      }
+    },
+    {
+      "id": "a5f0f04cfce1",
+      "value": "$550",
+      "context": "At $1,000 the same steps are $550 and $19,250 against $330 and $20,130, a difference of $880.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "550 = 550.00"
+      }
+    },
+    {
+      "id": "37212c93bed9",
+      "value": "$19,250",
+      "context": "At $1,000 the same steps are $550 and $19,250 against $330 and $20,130, a difference of $880.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "19250 = 19250"
+      }
+    },
+    {
+      "id": "f38a94fa6170",
+      "value": "$330",
+      "context": "At $1,000 the same steps are $550 and $19,250 against $330 and $20,130, a difference of $880.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "330 = 330.00"
+      }
+    },
+    {
+      "id": "7fbd932f0e34",
+      "value": "$20,130,",
+      "context": "At $1,000 the same steps are $550 and $19,250 against $330 and $20,130, a difference of $880.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "20130 = 20130"
+      }
+    },
+    {
+      "id": "1c87ff85cd57",
+      "value": "$880",
+      "context": "At $1,000 the same steps are $550 and $19,250 against $330 and $20,130, a difference of $880.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "880 = 880"
+      }
+    },
+    {
+      "id": "88a11c21e851",
+      "value": "35",
+      "context": "At the published maximum, 35 weeks at $729 is $25,515 and 61 weeks at $437 is $26,657, a difference of $1,142.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "3dfef8dfa93c",
+      "value": "$729",
+      "context": "At the published maximum, 35 weeks at $729 is $25,515 and 61 weeks at $437 is $26,657, a difference of $1,142.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 2026 weekly maximums of $729 and $437",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "7fdfa977856b",
+      "value": "$25,515",
+      "context": "At the published maximum, 35 weeks at $729 is $25,515 and 61 weeks at $437 is $26,657, a difference of $1,142.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "25515 = 25515"
+      }
+    },
+    {
+      "id": "8601ffefafb6",
+      "value": "61",
+      "context": "At the published maximum, 35 weeks at $729 is $25,515 and 61 weeks at $437 is $26,657, a difference of $1,142.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "9f0b088b8439",
+      "value": "$437",
+      "context": "At the published maximum, 35 weeks at $729 is $25,515 and 61 weeks at $437 is $26,657, a difference of $1,142.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 2026 weekly maximums of $729 and $437",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "7c0c04c971d1",
+      "value": "$26,657,",
+      "context": "At the published maximum, 35 weeks at $729 is $25,515 and 61 weeks at $437 is $26,657, a difference of $1,142.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "26657 = 26657"
+      }
+    },
+    {
+      "id": "156d997149d7",
+      "value": "$1,142",
+      "context": "At the published maximum, 35 weeks at $729 is $25,515 and 61 weeks at $437 is $26,657, a difference of $1,142.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "1142 = 1142"
+      }
+    },
+    {
+      "id": "314a46e81ffa",
+      "value": "35",
+      "context": "If the leave will last 35 parental weeks either way, extended pays 33% instead of 55% for each of those weeks.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "929b40aeec52",
+      "value": "33%",
+      "context": "If the leave will last 35 parental weeks either way, extended pays 33% instead of 55% for each of those weeks.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 55% for maternity and standard parental benefits, 33% for extended",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "1d944fd8a4db",
+      "value": "55%",
+      "context": "If the leave will last 35 parental weeks either way, extended pays 33% instead of 55% for each of those weeks.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 55% for maternity and standard parental benefits, 33% for extended",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "4b8349bee919",
+      "value": "35",
+      "context": "Illustration: the same 35 parental weeks on each option (our calculation)",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "093a5e6ea99f",
+      "value": "35",
+      "context": "Average insurable weekly earnings 35 weeks standard 35 weeks extended Extended pays less by",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "1a7b6a10302a",
+      "value": "$800",
+      "context": "$800 (example) $15,400 $9,240 $6,160",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Labelled example. Not a published payment or threshold."
+      }
+    },
+    {
+      "id": "3541bfe5fe66",
+      "value": "$15,400",
+      "context": "$800 (example) $15,400 $9,240 $6,160",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "15400 = 15400"
+      }
+    },
+    {
+      "id": "659ec061d4e3",
+      "value": "$9,240",
+      "context": "$800 (example) $15,400 $9,240 $6,160",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "9240 = 9240"
+      }
+    },
+    {
+      "id": "73fd615991f1",
+      "value": "$6,160",
+      "context": "$800 (example) $15,400 $9,240 $6,160",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "6160 = 6160"
+      }
+    },
+    {
+      "id": "8c4203e80c1f",
+      "value": "$1,000",
+      "context": "$1,000 (example) $19,250 $11,550 $7,700",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Labelled example. Not a published payment or threshold."
+      }
+    },
+    {
+      "id": "3bf5b15cf5ac",
+      "value": "$19,250",
+      "context": "$1,000 (example) $19,250 $11,550 $7,700",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "19250 = 19250"
+      }
+    },
+    {
+      "id": "243179d91fe1",
+      "value": "$11,550",
+      "context": "$1,000 (example) $19,250 $11,550 $7,700",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "11550 = 11550"
+      }
+    },
+    {
+      "id": "2d43cf9c763f",
+      "value": "$7,700",
+      "context": "$1,000 (example) $19,250 $11,550 $7,700",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "7700 = 7700"
+      }
+    },
+    {
+      "id": "314e35e6a5f9",
+      "value": "$25,515",
+      "context": "2026 maximum $25,515 $15,295 $10,220",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "25515 = 25515"
+      }
+    },
+    {
+      "id": "f19b05f354de",
+      "value": "$15,295",
+      "context": "2026 maximum $25,515 $15,295 $10,220",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "15295 = 15295"
+      }
+    },
+    {
+      "id": "99be24261bcd",
+      "value": "$10,220",
+      "context": "2026 maximum $25,515 $15,295 $10,220",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "10220 = 10220"
+      }
+    },
+    {
+      "id": "90fd899b4276",
+      "value": "33%",
+      "context": "Below the ceiling, 33% divided by 55% is 60%, so 35 weeks of extended is exactly 60% of 35 weeks of standard.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 55% for maternity and standard parental benefits, 33% for extended",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "8579615f8885",
+      "value": "55%",
+      "context": "Below the ceiling, 33% divided by 55% is 60%, so 35 weeks of extended is exactly 60% of 35 weeks of standard.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 55% for maternity and standard parental benefits, 33% for extended",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "27fa6d744f71",
+      "value": "60%",
+      "context": "Below the ceiling, 33% divided by 55% is 60%, so 35 weeks of extended is exactly 60% of 35 weeks of standard.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "33/55 = 0.60"
+      }
+    },
+    {
+      "id": "69a9591eb6f6",
+      "value": "35",
+      "context": "Below the ceiling, 33% divided by 55% is 60%, so 35 weeks of extended is exactly 60% of 35 weeks of standard.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "ac445345ff13",
+      "value": "$6,160",
+      "context": "The $6,160 and $7,700 gaps are that 40% shortfall.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "6160 = 6160"
+      }
+    },
+    {
+      "id": "f84160af2092",
+      "value": "$7,700",
+      "context": "The $6,160 and $7,700 gaps are that 40% shortfall.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "7700 = 7700"
+      }
+    },
+    {
+      "id": "89ea9f577c0d",
+      "value": "40%",
+      "context": "The $6,160 and $7,700 gaps are that 40% shortfall.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/eligibility.html",
+      "sourceName": "Service Canada: regular weekly earnings must have fallen by more than 40%",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "6890cd700cd7",
+      "value": "$437",
+      "context": "At the published maximums the ratio is $437 divided by $729, which is slightly under 60%, and the gap on 35 weeks is $10,220.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 2026 weekly maximums of $729 and $437",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "fe7b14a4194f",
+      "value": "$729,",
+      "context": "At the published maximums the ratio is $437 divided by $729, which is slightly under 60%, and the gap on 35 weeks is $10,220.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 2026 weekly maximums of $729 and $437",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "4e7e9555d661",
+      "value": "60%",
+      "context": "At the published maximums the ratio is $437 divided by $729, which is slightly under 60%, and the gap on 35 weeks is $10,220.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "437/729 = 0.5994513031550068587105624143 which is under 0.60; 33/55 = 0.6"
+      }
+    },
+    {
+      "id": "43c4ca5764ed",
+      "value": "35",
+      "context": "At the published maximums the ratio is $437 divided by $729, which is slightly under 60%, and the gap on 35 weeks is $10,220.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "b626dbf439ba",
+      "value": "$10,220",
+      "context": "At the published maximums the ratio is $437 divided by $729, which is slightly under 60%, and the gap on 35 weeks is $10,220.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "10220 = 10220"
+      }
+    },
+    {
+      "id": "045648b11452",
+      "value": "35",
+      "context": "A household that will be back at work around the 35-week mark gives up that gap by choosing extended, and does not collect the later weeks that would have narrowed it.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "50be36254125",
+      "value": "35",
+      "context": "Extended pays less in total than a full 35-week standard claim until the extended weeks pass a break-even count, and that count does not depend on salary below the maximum.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "e14f01d3f0c8",
+      "value": "35",
+      "context": "Divide 35 weeks times 55% by 33%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "f252bd2cb081",
+      "value": "55%",
+      "context": "Divide 35 weeks times 55% by 33%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 55% for maternity and standard parental benefits, 33% for extended",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "d9ff7dd43f1c",
+      "value": "33%",
+      "context": "Divide 35 weeks times 55% by 33%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 55% for maternity and standard parental benefits, 33% for extended",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "8b8c766d4e80",
+      "value": "58.33",
+      "context": "The result is 58.33 weeks.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "35 x 0.55 / 0.33 = 58.33333333333333333333333333, printed 58.33"
+      }
+    },
+    {
+      "id": "326c14455bda",
+      "value": "35",
+      "context": "Our calculation is 35 \u00d7 0.55 / 0.33, which is 58.333... weeks, printed here as 58.33.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "ea92e8444aa5",
+      "value": "0.55",
+      "context": "Our calculation is 35 \u00d7 0.55 / 0.33, which is 58.333... weeks, printed here as 58.33.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "55% written as 0.55"
+      }
+    },
+    {
+      "id": "f5043552b947",
+      "value": "0.33",
+      "context": "Our calculation is 35 \u00d7 0.55 / 0.33, which is 58.333... weeks, printed here as 58.33.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "33% written as 0.33"
+      }
+    },
+    {
+      "id": "6e143835eec5",
+      "value": "58.333",
+      "context": "Our calculation is 35 \u00d7 0.55 / 0.33, which is 58.333... weeks, printed here as 58.33.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "35 x 0.55 / 0.33 = 58.33333333333333333333333333, printed 58.33"
+      }
+    },
+    {
+      "id": "393b488f0490",
+      "value": "58.33",
+      "context": "Our calculation is 35 \u00d7 0.55 / 0.33, which is 58.333... weeks, printed here as 58.33.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "35 x 0.55 / 0.33 = 58.33333333333333333333333333, printed 58.33"
+      }
+    },
+    {
+      "id": "19aa10aae191",
+      "value": "$800,",
+      "context": "At the example of $800, $15,400 divided by the $264 extended week is the same 58.33 weeks.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Labelled example. Not a published payment or threshold."
+      }
+    },
+    {
+      "id": "3017cd36fb42",
+      "value": "$15,400",
+      "context": "At the example of $800, $15,400 divided by the $264 extended week is the same 58.33 weeks.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "15400 = 15400"
+      }
+    },
+    {
+      "id": "2c0c931a3b87",
+      "value": "$264",
+      "context": "At the example of $800, $15,400 divided by the $264 extended week is the same 58.33 weeks.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "264 = 264.00"
+      }
+    },
+    {
+      "id": "8abd11385644",
+      "value": "58.33",
+      "context": "At the example of $800, $15,400 divided by the $264 extended week is the same 58.33 weeks.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "35 x 0.55 / 0.33 = 58.33333333333333333333333333, printed 58.33"
+      }
+    },
+    {
+      "id": "d9c86fc839aa",
+      "value": "$1,000,",
+      "context": "At $1,000, $19,250 divided by $330 is 58.33 weeks again.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Example earnings used in the labelled illustration. Not a Service Canada payment."
+      }
+    },
+    {
+      "id": "70723b7176cc",
+      "value": "$19,250",
+      "context": "At $1,000, $19,250 divided by $330 is 58.33 weeks again.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "19250 = 19250"
+      }
+    },
+    {
+      "id": "fa45592a380e",
+      "value": "$330",
+      "context": "At $1,000, $19,250 divided by $330 is 58.33 weeks again.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "330 = 330.00"
+      }
+    },
+    {
+      "id": "9ec451c32002",
+      "value": "58.33",
+      "context": "At $1,000, $19,250 divided by $330 is 58.33 weeks again.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "35 x 0.55 / 0.33 = 58.33333333333333333333333333, printed 58.33"
+      }
+    },
+    {
+      "id": "722eda6ae5f0",
+      "value": "55%",
+      "context": "At the published maximums the shares are no longer exactly 55% and 33% of one identical base, because Service Canada states $729 and $437 rather than the $728.75 and $437.25 our division of $68,900 produced.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 55% for maternity and standard parental benefits, 33% for extended",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "4d949a1e974d",
+      "value": "33%",
+      "context": "At the published maximums the shares are no longer exactly 55% and 33% of one identical base, because Service Canada states $729 and $437 rather than the $728.75 and $437.25 our division of $68,900 produced.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 55% for maternity and standard parental benefits, 33% for extended",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "e6ca360e031f",
+      "value": "$729",
+      "context": "At the published maximums the shares are no longer exactly 55% and 33% of one identical base, because Service Canada states $729 and $437 rather than the $728.75 and $437.25 our division of $68,900 produced.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 2026 weekly maximums of $729 and $437",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "c002e7ed9e77",
+      "value": "$437",
+      "context": "At the published maximums the shares are no longer exactly 55% and 33% of one identical base, because Service Canada states $729 and $437 rather than the $728.75 and $437.25 our division of $68,900 produced.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 2026 weekly maximums of $729 and $437",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "1618f11fc53c",
+      "value": "$728.75",
+      "context": "At the published maximums the shares are no longer exactly 55% and 33% of one identical base, because Service Canada states $729 and $437 rather than the $728.75 and $437.25 our division of $68,900 produced.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "0.55 x 1325 = 728.75"
+      }
+    },
+    {
+      "id": "48c036faf6e6",
+      "value": "$437.25",
+      "context": "At the published maximums the shares are no longer exactly 55% and 33% of one identical base, because Service Canada states $729 and $437 rather than the $728.75 and $437.25 our division of $68,900 produced.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "0.33 x 1325 = 437.25"
+      }
+    },
+    {
+      "id": "b03e73541c9a",
+      "value": "$68,900",
+      "context": "At the published maximums the shares are no longer exactly 55% and 33% of one identical base, because Service Canada states $729 and $437 rather than the $728.75 and $437.25 our division of $68,900 produced.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: 2026 maximum insurable earnings of $68,900",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "2b6dfccda96c",
+      "value": "35",
+      "context": "The break-even there is 35 times $729, divided by $437, which is 58.39 weeks when rounded to two decimals.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "f62ede78d47c",
+      "value": "$729,",
+      "context": "The break-even there is 35 times $729, divided by $437, which is 58.39 weeks when rounded to two decimals.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 2026 weekly maximums of $729 and $437",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "4ea6ff22a95c",
+      "value": "$437,",
+      "context": "The break-even there is 35 times $729, divided by $437, which is 58.39 weeks when rounded to two decimals.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 2026 weekly maximums of $729 and $437",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "f74044b3160e",
+      "value": "58.39",
+      "context": "The break-even there is 35 times $729, divided by $437, which is 58.39 weeks when rounded to two decimals.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "35 x 729 / 437 = 58.38672768878718535469107551 -> 58.39"
+      }
+    },
+    {
+      "id": "b4d400cb448f",
+      "value": "61",
+      "context": "By week 61, extended is ahead on the total in every row of the first table: by $704 at the $800 example, by $880 at the $1,000 example, and by $1,142 at the 2026 maximum.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "bab73b3026fa",
+      "value": "$704",
+      "context": "By week 61, extended is ahead on the total in every row of the first table: by $704 at the $800 example, by $880 at the $1,000 example, and by $1,142 at the 2026 maximum.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "704 = 704"
+      }
+    },
+    {
+      "id": "aba0e279c1c3",
+      "value": "$800",
+      "context": "By week 61, extended is ahead on the total in every row of the first table: by $704 at the $800 example, by $880 at the $1,000 example, and by $1,142 at the 2026 maximum.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Labelled example. Not a published payment or threshold."
+      }
+    },
+    {
+      "id": "612b73175d9a",
+      "value": "$880",
+      "context": "By week 61, extended is ahead on the total in every row of the first table: by $704 at the $800 example, by $880 at the $1,000 example, and by $1,142 at the 2026 maximum.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "880 = 880"
+      }
+    },
+    {
+      "id": "aa9300658e0b",
+      "value": "$1,000",
+      "context": "By week 61, extended is ahead on the total in every row of the first table: by $704 at the $800 example, by $880 at the $1,000 example, and by $1,142 at the 2026 maximum.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Labelled example. Not a published payment or threshold."
+      }
+    },
+    {
+      "id": "bf958eb49cb6",
+      "value": "$1,142",
+      "context": "By week 61, extended is ahead on the total in every row of the first table: by $704 at the $800 example, by $880 at the $1,000 example, and by $1,142 at the 2026 maximum.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "1142 = 1142"
+      }
+    },
+    {
+      "id": "f7752b253525",
+      "value": "58",
+      "context": "If the parent will stop parental benefits before roughly 58 weeks, standard pays more in total at every earnings level in these tables, and it pays a larger amount each week.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "whole-week bound below both break-evens 58.33 and 58.39; before 58 weeks is before either"
+      }
+    },
+    {
+      "id": "5cb9d55a1e78",
+      "value": "61",
+      "context": "If the parent will use close to 61 weeks, extended pays a bit more in total and a much smaller amount each week.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "f9f76f3049f3",
+      "value": "35",
+      "context": "Sharing raises the combined maximum by 5 weeks on standard and by 8 weeks on extended, and one parent still cannot take more than 35 or 61.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "0dbf637e5607",
+      "value": "61",
+      "context": "Sharing raises the combined maximum by 5 weeks on standard and by 8 weeks on extended, and one parent still cannot take more than 35 or 61.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "1fa0b679fcbc",
+      "value": "40",
+      "context": "Combined, standard parental benefits can cover 40 weeks and extended can cover 69.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "3cc7b2c9db42",
+      "value": "69",
+      "context": "Combined, standard parental benefits can cover 40 weeks and extended can cover 69.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "6929e0aaf5f3",
+      "value": "$1,000",
+      "context": "At the example of $1,000 a week, 40 standard weeks at $550 total $22,000 and 69 extended weeks at $330 total $22,770.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Labelled example. Not a published payment or threshold."
+      }
+    },
+    {
+      "id": "8ef0b61f43a0",
+      "value": "40",
+      "context": "At the example of $1,000 a week, 40 standard weeks at $550 total $22,000 and 69 extended weeks at $330 total $22,770.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "1a5f26efff7b",
+      "value": "$550",
+      "context": "At the example of $1,000 a week, 40 standard weeks at $550 total $22,000 and 69 extended weeks at $330 total $22,770.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "550 = 550.00"
+      }
+    },
+    {
+      "id": "92f35bc5860e",
+      "value": "$22,000",
+      "context": "At the example of $1,000 a week, 40 standard weeks at $550 total $22,000 and 69 extended weeks at $330 total $22,770.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "22000 = 22000"
+      }
+    },
+    {
+      "id": "1c5d06998555",
+      "value": "69",
+      "context": "At the example of $1,000 a week, 40 standard weeks at $550 total $22,000 and 69 extended weeks at $330 total $22,770.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "6c374182a1fb",
+      "value": "$330",
+      "context": "At the example of $1,000 a week, 40 standard weeks at $550 total $22,000 and 69 extended weeks at $330 total $22,770.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "330 = 330.00"
+      }
+    },
+    {
+      "id": "64339d9ea92d",
+      "value": "$22,770",
+      "context": "At the example of $1,000 a week, 40 standard weeks at $550 total $22,000 and 69 extended weeks at $330 total $22,770.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "22770 = 22770"
+      }
+    },
+    {
+      "id": "7dc47d874067",
+      "value": "40",
+      "context": "At the 2026 maximum, 40 weeks at $729 total $29,160 and 69 weeks at $437 total $30,153.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "278085bdca2f",
+      "value": "$729",
+      "context": "At the 2026 maximum, 40 weeks at $729 total $29,160 and 69 weeks at $437 total $30,153.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 2026 weekly maximums of $729 and $437",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "d9b8e9cb85cd",
+      "value": "$29,160",
+      "context": "At the 2026 maximum, 40 weeks at $729 total $29,160 and 69 weeks at $437 total $30,153.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "29160 = 29160"
+      }
+    },
+    {
+      "id": "d28ba3d5285c",
+      "value": "69",
+      "context": "At the 2026 maximum, 40 weeks at $729 total $29,160 and 69 weeks at $437 total $30,153.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "83456ee68677",
+      "value": "$437",
+      "context": "At the 2026 maximum, 40 weeks at $729 total $29,160 and 69 weeks at $437 total $30,153.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 2026 weekly maximums of $729 and $437",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "88c9edd950a6",
+      "value": "$30,153",
+      "context": "At the 2026 maximum, 40 weeks at $729 total $29,160 and 69 weeks at $437 total $30,153.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "30153 = 30153"
+      }
+    },
+    {
+      "id": "a52799a4021d",
+      "value": "15",
+      "context": "Maternity is up to 15 weeks at 55%, to the same $729 maximum, and it does not drop to 33% when the parents choose extended parental benefits.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "aa08d15faeaa",
+      "value": "55%",
+      "context": "Maternity is up to 15 weeks at 55%, to the same $729 maximum, and it does not drop to 33% when the parents choose extended parental benefits.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 55% for maternity and standard parental benefits, 33% for extended",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "defb85061511",
+      "value": "$729",
+      "context": "Maternity is up to 15 weeks at 55%, to the same $729 maximum, and it does not drop to 33% when the parents choose extended parental benefits.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 2026 weekly maximums of $729 and $437",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "c4d28ee26ffa",
+      "value": "33%",
+      "context": "Maternity is up to 15 weeks at 55%, to the same $729 maximum, and it does not drop to 33% when the parents choose extended parental benefits.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 55% for maternity and standard parental benefits, 33% for extended",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "d2a0c3592853",
+      "value": "$1,000",
+      "context": "At the example of $1,000 a week, 15 maternity weeks at $550 are $8,250.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Labelled example. Not a published payment or threshold."
+      }
+    },
+    {
+      "id": "ca89a84f6793",
+      "value": "15",
+      "context": "At the example of $1,000 a week, 15 maternity weeks at $550 are $8,250.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "7636edc8d4ca",
+      "value": "$550",
+      "context": "At the example of $1,000 a week, 15 maternity weeks at $550 are $8,250.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "550 = 550.00"
+      }
+    },
+    {
+      "id": "209d66300b00",
+      "value": "$8,250",
+      "context": "At the example of $1,000 a week, 15 maternity weeks at $550 are $8,250.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "8250 = 8250"
+      }
+    },
+    {
+      "id": "bf1b45fd925a",
+      "value": "35",
+      "context": "A birth parent who then takes the full 35 standard parental weeks receives $8,250 plus $19,250, which is $27,500.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "b4c925795ba6",
+      "value": "$8,250",
+      "context": "A birth parent who then takes the full 35 standard parental weeks receives $8,250 plus $19,250, which is $27,500.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "8250 = 8250"
+      }
+    },
+    {
+      "id": "c80a5083954f",
+      "value": "$19,250,",
+      "context": "A birth parent who then takes the full 35 standard parental weeks receives $8,250 plus $19,250, which is $27,500.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "19250 = 19250"
+      }
+    },
+    {
+      "id": "ef4567389e92",
+      "value": "$27,500",
+      "context": "A birth parent who then takes the full 35 standard parental weeks receives $8,250 plus $19,250, which is $27,500.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "27500 = 27500"
+      }
+    },
+    {
+      "id": "c95dae01dc48",
+      "value": "61",
+      "context": "The same parent who takes the full 61 extended parental weeks receives $8,250 plus $20,130, which is $28,380.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "ba7def03cab8",
+      "value": "$8,250",
+      "context": "The same parent who takes the full 61 extended parental weeks receives $8,250 plus $20,130, which is $28,380.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "8250 = 8250"
+      }
+    },
+    {
+      "id": "9d1abd0fdd63",
+      "value": "$20,130,",
+      "context": "The same parent who takes the full 61 extended parental weeks receives $8,250 plus $20,130, which is $28,380.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "20130 = 20130"
+      }
+    },
+    {
+      "id": "2b9dca487cfc",
+      "value": "$28,380",
+      "context": "The same parent who takes the full 61 extended parental weeks receives $8,250 plus $20,130, which is $28,380.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "28380 = 28380"
+      }
+    },
+    {
+      "id": "204e9f56aab2",
+      "value": "15",
+      "context": "At the 2026 maximum, 15 weeks at $729 is $10,935.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "354ea11c6959",
+      "value": "$729",
+      "context": "At the 2026 maximum, 15 weeks at $729 is $10,935.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 2026 weekly maximums of $729 and $437",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "b850d64501ba",
+      "value": "$10,935",
+      "context": "At the 2026 maximum, 15 weeks at $729 is $10,935.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "10935 = 10935"
+      }
+    },
+    {
+      "id": "5cf1a93aeafc",
+      "value": "35",
+      "context": "Added to 35 standard weeks that is $36,450.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "f7419a765131",
+      "value": "$36,450",
+      "context": "Added to 35 standard weeks that is $36,450.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "36450 = 36450"
+      }
+    },
+    {
+      "id": "1165b971a0e6",
+      "value": "61",
+      "context": "Added to 61 extended weeks that is $37,592.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "4e8adc045b30",
+      "value": "$37,592",
+      "context": "Added to 61 extended weeks that is $37,592.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "37592 = 37592"
+      }
+    },
+    {
+      "id": "5fdead72d995",
+      "value": "12",
+      "context": "Maternity can start as early as 12 weeks before the due date or the birth.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/eligibility.html",
+      "sourceName": "Service Canada: maternity benefits can start as early as 12 weeks before the due date or birth",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "1b8a740bf75a",
+      "value": "17",
+      "context": "It cannot be paid more than 17 weeks after the due date or the birth, whichever is later.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/eligibility.html",
+      "sourceName": "Service Canada: maternity benefits cannot be paid more than 17 weeks after the due date or birth",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "8888354e4061",
+      "value": "15",
+      "context": "The maximum remains 15 weeks inside that window.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "4b422f00a652",
+      "value": "28",
+      "context": "The first payment arrives about 28 days after you apply, if you are eligible and the file is complete.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/after-applying.html",
+      "sourceName": "Service Canada: first payment about 28 days after you apply",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "20d4691fb10b",
+      "value": "55%",
+      "context": "That is a different decision from flipping 55% to 33% after the first deposit.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 55% for maternity and standard parental benefits, 33% for extended",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "713909824444",
+      "value": "33%",
+      "context": "That is a different decision from flipping 55% to 33% after the first deposit.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 55% for maternity and standard parental benefits, 33% for extended",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "18524a51ca83",
+      "value": "600",
+      "context": "You need 600 insured hours in the 52 weeks before the claim, or since the last claim if that is shorter, and your regular weekly earnings have to have fallen by more than 40% for at least one week.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/eligibility.html",
+      "sourceName": "Service Canada: 600 insured hours to qualify",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "5440eb6a8026",
+      "value": "52",
+      "context": "You need 600 insured hours in the 52 weeks before the claim, or since the last claim if that is shorter, and your regular weekly earnings have to have fallen by more than 40% for at least one week.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/eligibility.html",
+      "sourceName": "Service Canada: 600 insured hours in the 52 weeks before the claim",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "52ad86f1d9cd",
+      "value": "40%",
+      "context": "You need 600 insured hours in the 52 weeks before the claim, or since the last claim if that is shorter, and your regular weekly earnings have to have fallen by more than 40% for at least one week.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/eligibility.html",
+      "sourceName": "Service Canada: regular weekly earnings must have fallen by more than 40%",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "8c491d117133",
+      "value": "52",
+      "context": "It also says a claim in the past 52 weeks may mean you cannot receive the full number of weeks, and that enough new hours can start a fresh claim.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/eligibility.html",
+      "sourceName": "Service Canada: 600 insured hours in the 52 weeks before the claim",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "292c9feb8cea",
+      "value": "52",
+      "context": "Parental weeks, standard or extended, must be taken inside the 52-week or 78-week window already described.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: standard parental benefits are taken within 52 weeks",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "91ee58f5e702",
+      "value": "78",
+      "context": "Parental weeks, standard or extended, must be taken inside the 52-week or 78-week window already described.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "0c4f350508c5",
+      "value": "20",
+      "context": "If a pregnancy ends before week 20, sickness benefits could be available.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/special-circumstances.html",
+      "sourceName": "Service Canada: EI maternity and parental benefits, special circumstances",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "00823cd22a6c",
+      "value": "20",
+      "context": "If it ends in week 20 or later, maternity benefits could be available.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/special-circumstances.html",
+      "sourceName": "Service Canada: EI maternity and parental benefits, special circumstances",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "c79945987f9c",
+      "value": "15",
+      "context": "If a child dies, maternity of up to 15 weeks can still be paid, and parental benefits are not available.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/special-circumstances.html",
+      "sourceName": "Service Canada: EI maternity and parental benefits, special circumstances",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "e7c966b54486",
+      "value": "$1,000",
+      "context": "At an example of $1,000 a week, 61 extended weeks pay $20,130 and 35 standard weeks pay $19,250.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Labelled example. Not a published payment or threshold."
+      }
+    },
+    {
+      "id": "aff64af11646",
+      "value": "61",
+      "context": "At an example of $1,000 a week, 61 extended weeks pay $20,130 and 35 standard weeks pay $19,250.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "d9fb636056ef",
+      "value": "$20,130",
+      "context": "At an example of $1,000 a week, 61 extended weeks pay $20,130 and 35 standard weeks pay $19,250.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "20130 = 20130"
+      }
+    },
+    {
+      "id": "edfe2fb284a4",
+      "value": "35",
+      "context": "At an example of $1,000 a week, 61 extended weeks pay $20,130 and 35 standard weeks pay $19,250.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "4e64d87f358d",
+      "value": "$19,250",
+      "context": "At an example of $1,000 a week, 61 extended weeks pay $20,130 and 35 standard weeks pay $19,250.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "19250 = 19250"
+      }
+    },
+    {
+      "id": "f13c2960df7d",
+      "value": "35",
+      "context": "The same 35 weeks on extended pay $11,550.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "4d328c25be23",
+      "value": "$11,550",
+      "context": "The same 35 weeks on extended pay $11,550.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "11550 = 11550"
+      }
+    },
+    {
+      "id": "f887538c6a79",
+      "value": "58.33",
+      "context": "Below the 2026 maximum, extended pays less in total than a full standard claim until 58.33 weeks.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "35 x 0.55 / 0.33 = 58.33333333333333333333333333, printed 58.33"
+      }
+    },
+    {
+      "id": "32a3f0a66a2c",
+      "value": "$729",
+      "context": "Service Canada states $729 a week for maternity and standard parental benefits, and $437 a week for extended parental benefits.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 2026 weekly maximums of $729 and $437",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "ed377382ec6e",
+      "value": "$437",
+      "context": "Service Canada states $729 a week for maternity and standard parental benefits, and $437 a week for extended parental benefits.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 2026 weekly maximums of $729 and $437",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "d376e9d7319e",
+      "value": "$68,900",
+      "context": "The CRA's maximum insurable earnings for 2026 are $68,900.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: 2026 maximum insurable earnings of $68,900",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "7220b9529d4d",
+      "value": "52",
+      "context": "Dividing that ceiling by 52 gives $1,325, and 55% and 33% of $1,325 are $728.75 and $437.25, which are our figures.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "52-week year, the divisor that turns $68,900 into $1,325"
+      }
+    },
+    {
+      "id": "4b2a8cd3dc00",
+      "value": "$1,325,",
+      "context": "Dividing that ceiling by 52 gives $1,325, and 55% and 33% of $1,325 are $728.75 and $437.25, which are our figures.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "68900/52 = 1325"
+      }
+    },
+    {
+      "id": "43e8fc43aa24",
+      "value": "55%",
+      "context": "Dividing that ceiling by 52 gives $1,325, and 55% and 33% of $1,325 are $728.75 and $437.25, which are our figures.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 55% for maternity and standard parental benefits, 33% for extended",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "588f22db398f",
+      "value": "33%",
+      "context": "Dividing that ceiling by 52 gives $1,325, and 55% and 33% of $1,325 are $728.75 and $437.25, which are our figures.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 55% for maternity and standard parental benefits, 33% for extended",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "993ad23139c2",
+      "value": "$1,325",
+      "context": "Dividing that ceiling by 52 gives $1,325, and 55% and 33% of $1,325 are $728.75 and $437.25, which are our figures.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "68900/52 = 1325"
+      }
+    },
+    {
+      "id": "0913eda95586",
+      "value": "$728.75",
+      "context": "Dividing that ceiling by 52 gives $1,325, and 55% and 33% of $1,325 are $728.75 and $437.25, which are our figures.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "0.55 x 1325 = 728.75"
+      }
+    },
+    {
+      "id": "cd594cbdfaff",
+      "value": "$437.25",
+      "context": "Dividing that ceiling by 52 gives $1,325, and 55% and 33% of $1,325 are $728.75 and $437.25, which are our figures.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "0.33 x 1325 = 437.25"
+      }
+    },
+    {
+      "id": "01aa9385dd7b",
+      "value": "$729",
+      "context": "The amounts Service Canada pays at the ceiling are the $729 and $437 it prints.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 2026 weekly maximums of $729 and $437",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "5c547ddfb6f5",
+      "value": "$437",
+      "context": "The amounts Service Canada pays at the ceiling are the $729 and $437 it prints.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 2026 weekly maximums of $729 and $437",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "03583ecc5e46",
+      "value": "35",
+      "context": "One parent cannot receive more than 35 weeks of standard or 61 weeks of extended.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "b9a37802c175",
+      "value": "61",
+      "context": "One parent cannot receive more than 35 weeks of standard or 61 weeks of extended.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "16d5b8fcbdac",
+      "value": "15",
+      "context": "Maternity stays at up to 15 weeks and at 55%, with the $729 maximum, whether the parental benefits that follow are standard or extended.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "sourceName": "Service Canada: maternity and parental week limits and the 52- and 78-week windows",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "24f70c8a76cd",
+      "value": "55%",
+      "context": "Maternity stays at up to 15 weeks and at 55%, with the $729 maximum, whether the parental benefits that follow are standard or extended.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 55% for maternity and standard parental benefits, 33% for extended",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    },
+    {
+      "id": "81022a2b4613",
+      "value": "$729",
+      "context": "Maternity stays at up to 15 weeks and at 55%, with the $729 maximum, whether the parental benefits that follow are standard or extended.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",
+      "sourceName": "Service Canada: 2026 weekly maximums of $729 and $437",
+      "asOf": "2026-11-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-11-30",
+        "verifier": "cloud checker 2026-11-30 b (fresh, not the drafter)",
+        "note": "Page read 2026-11-30 states this value for the same fact in this sentence."
+      }
+    }
+  ]
+}

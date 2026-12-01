@@ -511,8 +511,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the DIY ETF portfolio guide, then compare all-in-one ETFs against building your own. The guides cover asset location across the TFSA, RRSP, FHSA and taxable accounts, rebalancing, and how to stay invested when markets fall. Fund facts come from the providers' own pages with the date they were checked.",
       "Choosing a brokerage and the accounts themselves are covered in their own hubs; read them alongside this one.",
     ],
-    decisions: ["Which all-in-one ETF matches my risk level?", "Should I hold one fund or build my own mix?", "Which ETF goes in which account?", "How and when should I rebalance?"],
-    startHere: [],
+    decisions: ["Which all-in-one ETF matches my risk level?", "VGRO or XGRO for an 80/20 mix?", "Should I hold one fund or build my own mix?", "Which ETF goes in which account?", "How and when should I rebalance?"],
+    startHere: ["best-all-in-one-etfs-canada", "vgro-vs-xgro-canada"],
   },
   "investing/dividend-investing": {
     intro: [
@@ -637,8 +637,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the deadlines and the tax calendar, then pick filing software. The record-keeping and audit guides explain what the CRA can ask for and how long to keep it, and the year-end checklist lists the moves that must happen by December 31. Each date is tied to the CRA page for the year named.",
       "If something on a filed return was wrong, the guides on changing a return and working with a tax professional explain your options before interest builds.",
     ],
-    decisions: ["When is my return due, and when is the balance due?", "Which tax software fits my return?", "What records do I keep, and for how long?", "What should I do if the CRA reviews or audits me?"],
-    startHere: ["cra-deadlines", "tax-planning-calendar", "best-tax-software", "tax-record-keeping", "cra-audit-guide"],
+    decisions: ["When is my return due, and when is the balance due?", "Which tax software fits my return?", "What records do I keep, and for how long?", "What should I do if the CRA reviews or audits me?", "How do I register for and use my CRA account?", "How do I fix a return the CRA has already assessed?", "How do I object to an assessment, and how is a late-filing penalty calculated?"],
+    startHere: ["cra-notice-of-objection", "late-filing-penalty-canada", "cra-taxpayer-relief-penalties-interest", "cra-deadlines", "tax-planning-calendar", "best-tax-software", "cra-my-account-guide", "change-tax-return-refile-t1-adj", "tax-record-keeping", "cra-audit-guide"],
   },
   "taxes/forms-slips": {
     intro: [
@@ -755,7 +755,7 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "For a full payoff plan, including consolidation loans and consumer proposals, see the debt payoff hub in Budgeting & Saving.",
     ],
     decisions: ["Will a balance transfer actually save me money?", "What does the transfer fee cost?", "What happens when the promotional rate ends?", "Is a low-interest card or a loan cheaper?"],
-    startHere: ["best-balance-transfer-credit-cards-canada"],
+    startHere: ["best-balance-transfer-credit-cards-canada", "balance-transfer-vs-consolidation-loan-canada"],
   },
   "credit-cards/card-strategy": {
     intro: [
@@ -799,8 +799,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the CPP timing guide, then the OAS clawback and GIS guide. The guides show how timing interacts with your RRSP and RRIF withdrawals and with income-tested benefits, using the adjustment rules and thresholds published on Canada.ca for the year named.",
       "Applying for CPP, OAS and GIS step by step is covered in the Government Benefits hub for seniors.",
     ],
-    decisions: ["When should I start CPP?", "Should I defer OAS?", "Will the OAS clawback affect me?", "How does timing change my withdrawals?"],
-    startHere: ["cpp-when-to-take-canada", "oas-gis-clawback-canada"],
+    decisions: ["When should I start CPP?", "Should I defer OAS?", "Will the OAS clawback affect me?", "What if I work while collecting CPP?"],
+    startHere: ["cpp-when-to-take-canada", "oas-gis-clawback-canada", "working-while-collecting-cpp"],
   },
   "retirement/estate-legacy": {
     intro: [
@@ -808,8 +808,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with wills and powers of attorney, then probate fees by province and tax-efficient wealth transfer. The guides explain beneficiary and successor designations, what happens to registered accounts at death, and the digital assets people forget. Probate rules link to each province's own page.",
       "Estate law is provincial and personal, so each guide says when to see a lawyer or notary for your own will.",
     ],
-    decisions: ["Do I have the right will and powers of attorney?", "How much probate will my estate pay?", "Who should I name as beneficiary or successor?", "How do I pass on wealth tax-efficiently?"],
-    startHere: ["estate-planning-wills-poa", "probate-fees-by-province-canada", "tax-efficient-wealth-transfer", "retirement-legacy-digital-assets"],
+    decisions: ["Do I have the right will and powers of attorney?", "How much probate will my estate pay?", "What happens to my RRSP or RRIF when I die?", "How do I pass on wealth tax-efficiently?"],
+    startHere: ["estate-planning-wills-poa", "rrsp-at-death-canada", "probate-fees-by-province-canada", "tax-efficient-wealth-transfer", "retirement-legacy-digital-assets"],
   },
   "retirement/early-retirement": {
     intro: [
@@ -970,8 +970,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the Canada Child Benefit guide, which explains adjusted family net income and the July payment-period reset. Every amount and threshold links to the CRA page for the benefit year named, and examples use labelled illustration incomes.",
       "Both parents need to file a return every year to keep benefits flowing, even with little or no income.",
     ],
-    decisions: ["How much Canada Child Benefit will I get?", "Why did my payment change in July?", "What income counts toward the test?", "What do I need to file to keep it?"],
-    startHere: ["canada-child-benefit-optimization-canada"],
+    decisions: ["How much Canada Child Benefit will I get?", "Why did my payment change in July?", "Why did my payment go down or stop?", "How much CESG and Canada Learning Bond can a family collect?", "What income counts toward the test?", "What do I need to file to keep it?"],
+    startHere: ["canada-child-benefit-optimization-canada", "why-did-my-ccb-change", "resp-grants-cesg-clb-canada"],
   },
   "government-benefits/seniors-cpp-oas": {
     intro: [
@@ -979,8 +979,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with how much CPP you'll get and OAS eligibility and deferral, then the stacking guides that show how other income affects OAS and GIS. Amounts and thresholds link to Canada.ca for the period named, because OAS and GIS amounts are adjusted during the year.",
       "When to start CPP and OAS is a retirement strategy question; see the CPP and OAS timing hub in Retirement.",
     ],
-    decisions: ["How much CPP will I get?", "How and when do I apply for CPP, OAS and GIS?", "Am I eligible for OAS, and should I defer it?", "Do I qualify for GIS?", "How does my other income affect these benefits?"],
-    startHere: ["how-much-cpp-will-i-get", "how-to-apply-for-cpp", "oas-eligibility-deferral-canada", "how-to-apply-for-oas", "how-to-apply-for-gis", "cpp-timing-benefits-stacking-canada", "oas-gis-income-stacking-canada"],
+    decisions: ["How much CPP will I get?", "How and when do I apply for CPP, OAS and GIS?", "Who gets the CPP survivor's pension and the death benefit?", "Am I eligible for OAS, and should I defer it?", "Do I qualify for GIS?", "How does my other income affect these benefits?"],
+    startHere: ["how-much-cpp-will-i-get", "how-to-apply-for-cpp", "cpp-survivor-benefit-canada", "oas-eligibility-deferral-canada", "how-to-apply-for-oas", "how-to-apply-for-gis", "cpp-timing-benefits-stacking-canada", "oas-gis-income-stacking-canada"],
   },
   "government-benefits/disability": {
     intro: [
@@ -988,8 +988,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the disability tax credit guide, which explains Form T2201 and transfers, then the Canada Disability Benefit guide. Eligibility rules and amounts link to Canada.ca for the period named.",
       "Disability insurance through work or privately is covered in the Insurance hub for disability and critical illness.",
     ],
-    decisions: ["Do I qualify for the disability tax credit?", "How do I complete Form T2201?", "Am I eligible for the Canada Disability Benefit?", "Should I open an RDSP?"],
-    startHere: ["disability-tax-credit-canada-guide", "canada-disability-benefit-guide"],
+    decisions: ["Do I qualify for the disability tax credit?", "How do I complete Form T2201?", "Am I eligible for the Canada Disability Benefit?", "How much RDSP grant and bond can I get?"],
+    startHere: ["disability-tax-credit-canada-guide", "canada-disability-benefit-guide", "rdsp-grants-bonds-canada"],
   },
   "government-benefits/employment-insurance": {
     intro: [
@@ -997,8 +997,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the EI benefits guide, which covers regular and special benefits and how other income is treated. Maximum insurable earnings, benefit rates and waiting periods link to Canada.ca for the year named.",
       "Self-employed Canadians can opt in to EI special benefits; the Earning More entrepreneur hub covers that choice.",
     ],
-    decisions: ["Do I qualify for EI?", "How much will EI pay, and for how long?", "What happens if I work while on claim?", "Which special benefits apply to me?"],
-    startHere: ["employment-insurance-benefits-canada"],
+    decisions: ["Do I qualify for EI?", "How much will EI pay, and for how long?", "Should I take standard or extended parental benefits?", "What happens if I work while on claim?"],
+    startHere: ["employment-insurance-benefits-canada", "maternity-parental-benefits-standard-vs-extended"],
   },
   "government-benefits/credits-low-income": {
     intro: [
@@ -1006,8 +1006,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the benefits stacking map, then the guides to individual programs and the benefit payment dates. Amounts, income thresholds and dates link to the CRA or Canada.ca for the benefit year named, and the stacking map shows the order in which household income affects each program.",
       "Filing on time every year, even with no income, is the step that unlocks most of these benefits.",
     ],
-    decisions: ["Which benefits do I qualify for?", "When are payments made?", "How does my income change each benefit?", "Do I qualify for the dental care plan?"],
-    startHere: ["government-benefits-stacking-map-canada", "canada-benefit-payment-dates", "gst-hst-credit-groceries-essentials-benefit", "canadian-dental-care-plan-eligibility"],
+    decisions: ["Which benefits do I qualify for?", "Do I qualify for the Canada Workers Benefit, and how much is it?", "When are payments made?", "How does my income change each benefit?", "Do I qualify for the dental care plan?"],
+    startHere: ["government-benefits-stacking-map-canada", "canada-workers-benefit-guide", "canada-benefit-payment-dates", "gst-hst-credit-groceries-essentials-benefit", "canadian-dental-care-plan-eligibility"],
   },
   "government-benefits/provincial-programs": {
     intro: [
