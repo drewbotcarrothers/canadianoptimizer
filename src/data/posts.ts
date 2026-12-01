@@ -26,6 +26,7 @@ import { batch20261123Posts } from './nov2026/batch-2026-11-23';
 import { batch20261126Posts } from './nov2026/batch-2026-11-26';
 import { batch20261129Posts } from './nov2026/batch-2026-11-29';
 import { batch20261130Posts } from './nov2026/batch-2026-11-30';
+import { batch20261201APosts } from './nov2026/batch-2026-12-01-a';
 
 const allPosts: BlogPostRecord[] = [
   {
@@ -9510,7 +9511,7 @@ const allPosts: BlogPostRecord[] = [
 <li><strong>Get professional help:</strong> A tax accountant costs $200–$500 but finds $2,000–$5,000 in missed credits for most people.</li>
 </ol>
 
-        <p><strong>Related:</strong> <a href="/blog/seniors-tax-credits-canada/">Tax credits for seniors: age amount, pension amount and more</a></p>
+        <p><strong>Related:</strong> <a href="/blog/seniors-tax-credits-canada/">Tax credits for seniors: age amount, pension amount and more</a> &middot; <a href="/blog/canada-caregiver-credit-canada/">Canada caregiver credit: who qualifies and how much you can claim</a> &middot; <a href="/blog/child-care-expense-deduction-canada/">Child care expense deduction: limits, who claims and what counts</a></p>
 
     <div class="cta-section">
             <p><strong>Don't Leave Money on the Table</strong></p>
@@ -11562,7 +11563,9 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
             <a href="https://canadianoptimizer.com/ebooks/" class="cta-button">Download Free eBook</a>
         </div>
 
-    <div class="article-footer">
+        <p><strong>Related:</strong> <a href="/blog/canada-caregiver-credit-canada/">Canada caregiver credit: who qualifies and how much you can claim</a> &middot; <a href="/blog/child-care-expense-deduction-canada/">Child care expense deduction: limits, who claims and what counts</a></p>
+
+<div class="article-footer">
         <p>This article is for informational purposes only and does not constitute tax or financial advice. Please consult with a qualified tax professional or financial advisor before implementing any tax strategy. All figures and thresholds are accurate as of April 2026 and are subject to change. Canadian Optimizer and Andrew assume no liability for errors or omissions.</p>
     </div>
 
@@ -15346,7 +15349,9 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
             <a href="https://canadianoptimizer.com/ebooks/" class="cta-button">Get the Full Playbook →</a>
         </div>
 
-    <div class="article-footer">
+        <p><strong>Related:</strong> <a href="/blog/canada-caregiver-credit-canada/">Canada caregiver credit: who qualifies and how much you can claim</a> &middot; <a href="/blog/child-care-expense-deduction-canada/">Child care expense deduction: limits, who claims and what counts</a></p>
+
+<div class="article-footer">
         <p><strong>Related Articles:</strong>
 <a href="/blog/rrsp-playbook/">RRSP Playbook</a> |
             <a href="/blog/tfsa-strategies/">TFSA Strategies</a> |
@@ -24803,7 +24808,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/rdsp-grants-bonds-canada/">RDSP grants and bonds: how to get the most government money</a></p>
+    <p><strong>Related:</strong> <a href="/blog/rdsp-grants-bonds-canada/">RDSP grants and bonds: how to get the most government money</a> &middot; <a href="/blog/canada-caregiver-credit-canada/">Canada caregiver credit: who qualifies and how much you can claim</a> &middot; <a href="/blog/child-care-expense-deduction-canada/">Child care expense deduction: limits, who claims and what counts</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about the Disability Tax Credit and the RDSP it unlocks. It is not tax, medical, or legal advice, and it is not a statement that any condition qualifies. Form questions, therapy-hour tests, grant tables, and age cut-offs change. No grant dollar amount is stated here. Have the current T2201 completed by a qualified practitioner and confirm RDSP figures with the issuer and ESDC before you contribute or withdraw.</p>
@@ -27373,6 +27378,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
   ...batch20261126Posts,
   ...batch20261129Posts,
   ...batch20261130Posts,
+  ...batch20261201APosts,
 
 ];
 
