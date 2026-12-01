@@ -9,17 +9,18 @@ const APPLY = 'https://www.canada.ca/en/services/benefits/ei/ei-maternity-parent
 const AFTER = 'https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/after-applying.html';
 const SPECIAL = 'https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/special-circumstances.html';
 const MIE = 'https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html';
+const MAX2027 = 'https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/ei-employers/premium-reduction-program/2027-maximum-insurable-earnings.html';
 const QPIP = 'https://www.quebec.ca/en/family-and-support-for-individuals/pregnancy-parenthood/financial-support-pregnant-women-families/quebec-parental-insurance-plan';
 
-const disclaimer = `General education, not tax, employment or benefits advice. Rates, week limits, the 2026 maximum insurable earnings and the waiting-period rules come from Service Canada and the Canada Revenue Agency, read on November 30, 2026. The dollar tables use labelled example weekly earnings, and they assume those earnings are the average insurable weekly earnings Service Canada would use. A real claim uses your best weeks and your record of employment. Quebec parental benefits are a different program; this page does not state Quebec amounts. Confirm the choice with Service Canada before a week of parental benefits is paid, because the option cannot be switched after that.`;
+const disclaimer = `General education, not tax, employment or benefits advice. Rates, week limits, the 2026 and 2027 maximum insurable earnings, the 2027 weekly maximums and the waiting-period rules come from Service Canada, Employment and Social Development Canada and the Canada Revenue Agency, read on November 30, 2026. The dollar tables use labelled example weekly earnings, and they assume those earnings are the average insurable weekly earnings Service Canada would use. A real claim uses your best weeks and your record of employment. Quebec parental benefits are a different program; this page does not state Quebec amounts. Confirm the choice with Service Canada before a week of parental benefits is paid, because the option cannot be switched after that.`;
 
 const content = `<div class="container">
 
     <div class="hook">
-        The parental-benefit choice is a weekly amount and a number of weeks, and the longer option is not a larger cheque stretched out. <span class="highlight">Standard pays 55% for fewer weeks. Extended pays 33% for more weeks. In 2026 those rates stop at $729 and $437.</span> This comparison, in our <a href="${HUB}">employment insurance hub</a>, puts both options in total dollars at the same earnings.
+        The parental-benefit choice is a weekly amount and a number of weeks, and the longer option is not a larger cheque stretched out. <span class="highlight">Standard pays 55% for fewer weeks. Extended pays 33% for more weeks. In 2026 those rates stop at $729 and $437. For claims that start on or after December 27, 2026, the caps rise to $749 and $449.</span> This comparison, in our <a href="${HUB}">employment insurance hub</a>, puts both options in total dollars at the same earnings.
     </div>
 
-    <p>Outside Quebec, maternity benefits and standard parental benefits pay 55% of average insurable weekly earnings, and extended parental benefits pay 33%. Service Canada caps those 2026 rates at $729 a week and $437 a week. One parent can take 35 weeks at the higher rate or 61 weeks at the lower rate, and the choice cannot be changed once a parental week is paid.</p>
+    <p>Outside Quebec, maternity benefits and standard parental benefits pay 55% of average insurable weekly earnings, and extended parental benefits pay 33%. Service Canada caps those 2026 rates at $729 a week and $437 a week, and claims that begin on or after December 27, 2026 get the new maximums of $749 and $449. One parent can take 35 weeks at the higher rate or 61 weeks at the lower rate, and the choice cannot be changed once a parental week is paid.</p>
 
     <div class="callout">
         <strong>Key takeaways:</strong>
@@ -28,6 +29,7 @@ const content = `<div class="container">
             <li>Standard parental benefits are up to 35 weeks for one parent, or 40 weeks if parents share, at 55% and a 2026 maximum of $729 a week.</li>
             <li>Extended parental benefits are up to 61 weeks for one parent, or 69 weeks if parents share, at 33% and a 2026 maximum of $437 a week.</li>
             <li>At every earnings level below the maximum, extended pays less in total than a full 35 weeks of standard until about 58.33 weeks of extended have been paid. Taking all 61 weeks pays more in total than taking all 35, and much less each week.</li>
+            <li>For claims beginning on or after December 27, 2026, the weekly maximums rise to $749 for maternity and standard parental benefits and $449 for extended, because the 2027 maximum insurable earnings are $70,800.</li>
             <li>Parents who share must pick the same option. The extra 5 standard weeks, or 8 extended weeks, are for the other parent. Quebec residents claim the Québec Parental Insurance Plan instead of these EI benefits.</li>
         </ul>
     </div>
@@ -36,6 +38,7 @@ const content = `<div class="container">
         <ul>
             <li><a href="#difference">The two options</a></li>
             <li><a href="#weekly">The 2026 weekly amount</a></li>
+            <li><a href="#max-2027">The 2027 maximums</a></li>
             <li><a href="#totals">Total dollars at example earnings</a></li>
             <li><a href="#breakeven">When extended pays less</a></li>
             <li><a href="#share">Sharing weeks</a></li>
@@ -70,6 +73,23 @@ const content = `<div class="container">
     <p>The ceiling on those earnings for 2026 is the maximum insurable earnings of $68,900, from the <a href="${MIE}">CRA's EI premium rates and maximums page</a>. Dividing $68,900 by 52 gives $1,325 of insurable earnings in a week at that ceiling. Fifty-five percent of $1,325 is $728.75. Thirty-three percent of $1,325 is $437.25. Those two products are our arithmetic. Service Canada states the weekly maximums claimants actually see as $729 and $437. The total-dollar tables later in this page use $729 and $437 whenever the example reaches the ceiling, and they use the exact 55% and 33% when the example sits below it.</p>
     <p>An employer top-up is extra money from the employer, not from EI. The benefit-amount page says to ask the employer whether one exists. This page does not assign a top-up percentage, because Service Canada does not publish one. A family supplement can raise the EI payment itself when annual net family income is $25,921 or less, there is at least one child under 18, and you or your spouse receive the Canada child benefit. Service Canada adds it automatically and says the total weekly amount cannot exceed $729. The supplement's own dollar formula is not printed on that page, so it is not estimated here.</p>
 
+    <h2 id="max-2027">What changes for claims that start on or after December 27, 2026?</h2>
+    <p>The weekly caps go up. <a href="${MAX2027}">Employment and Social Development Canada's notice on 2027 maximum insurable earnings</a> says that for claims beginning on or after December 27, 2026, the maximum weekly benefit is $749, up from $729, and the extended parental maximum is $449, up from $437. The rates themselves stay at 55% and 33%. Only parents whose earnings reach the ceiling see a bigger cheque.</p>
+    <div class="table-wrapper">
+        <table>
+            <caption>Weekly maximums by claim start date (ESDC and Service Canada)</caption>
+            <thead>
+                <tr><th></th><th>Claims starting in 2026</th><th>Claims starting on or after December 27, 2026</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>Maximum insurable earnings</td><td>$68,900</td><td>$70,800</td></tr>
+                <tr><td>Maternity and standard parental, 55%</td><td>$729</td><td>$749</td></tr>
+                <tr><td>Extended parental, 33%</td><td>$437</td><td>$449</td></tr>
+            </tbody>
+        </table>
+    </div>
+    <p>To reach the new cap, average insurable weekly earnings have to be about $1,361.54, which is $70,800 divided by 52 (our division). At the 2027 maximums, 35 standard weeks total $26,215 and 61 extended weeks total $27,389, so using every extended week pays $1,174 more. The same 35 weeks on extended pay $15,715, which is $10,500 less than standard. Fifteen maternity weeks at $749 are $11,235. Those totals are our multiplication of the published maximums. The break-even is 35 times $749, divided by $449, which is 58.39 weeks, the same answer as in 2026 to within a day. A parent who is under the cap gets the same weekly amount on either side of the date, because the benefit is still 55% or 33% of their own average earnings.</p>
+
     <h2 id="totals">What do the two options pay in total at example earnings?</h2>
     <p>At an example of $1,000 of average insurable weekly earnings, 35 weeks of standard parental benefits pay $19,250 and 61 weeks of extended parental benefits pay $20,130. Extended pays about $880 more in total if every extended week is taken, and $7,700 less if both options are taken for 35 weeks. The weekly earnings below are examples. The totals are our multiplication of the published rates and week limits.</p>
     <p class="did-you-know" data-info-gain>At an example of $1,000 a week of insurable earnings, 35 weeks of standard parental benefits total $19,250 and 61 weeks of extended total $20,130. Below the 2026 maximum, extended pays less in total than a full standard claim until 58.33 weeks, and taking all 61 weeks pays more in total than taking all 35, at every salary under the cap and at the published maximums.</p>
@@ -84,6 +104,7 @@ const content = `<div class="container">
                 <tr><td>$800 (example)</td><td>$440</td><td>$15,400</td><td>$264</td><td>$16,104</td></tr>
                 <tr class="highlight-row"><td>$1,000 (example)</td><td>$550</td><td>$19,250</td><td>$330</td><td>$20,130</td></tr>
                 <tr><td>2026 maximum</td><td>$729</td><td>$25,515</td><td>$437</td><td>$26,657</td></tr>
+                <tr><td>2027 maximum (claims from December 27, 2026)</td><td>$749</td><td>$26,215</td><td>$449</td><td>$27,389</td></tr>
             </tbody>
         </table>
     </div>
@@ -107,7 +128,7 @@ const content = `<div class="container">
     <h2 id="breakeven">When does extended pay less in total?</h2>
     <p>Extended pays less in total than a full 35-week standard claim until the extended weeks pass a break-even count, and that count does not depend on salary below the maximum. Divide 35 weeks times 55% by 33%. The result is 58.33 weeks. Our calculation is 35 × 0.55 / 0.33, which is 58.333... weeks, printed here as 58.33. At the example of $800, $15,400 divided by the $264 extended week is the same 58.33 weeks. At $1,000, $19,250 divided by $330 is 58.33 weeks again. Every salary under the cap has the same break-even week because both options are a fixed share of the same earnings.</p>
     <p>At the published maximums the shares are no longer exactly 55% and 33% of one identical base, because Service Canada states $729 and $437 rather than the $728.75 and $437.25 our division of $68,900 produced. The break-even there is 35 times $729, divided by $437, which is 58.39 weeks when rounded to two decimals. Past that week, each additional extended week is money the standard option has already stopped paying. By week 61, extended is ahead on the total in every row of the first table: by $704 at the $800 example, by $880 at the $1,000 example, and by $1,142 at the 2026 maximum.</p>
-    <p>That is the decision in one sentence. If the parent will stop parental benefits before roughly 58 weeks, standard pays more in total at every earnings level in these tables, and it pays a larger amount each week. If the parent will use close to 61 weeks, extended pays a bit more in total and a much smaller amount each week. The right column is the household's bills during the leave. The total is what the claim pays before the parent is back at full earnings. An emergency fund sized to the smaller weekly amount is a different problem from an emergency fund sized to a layoff. The calculator that uses EI as an input is the <a href="/blog/emergency-fund-calculator-canada/">emergency fund calculator</a>.</p>
+    <p>That is the decision in one sentence. If the parent will stop parental benefits before roughly 58 weeks, standard pays more in total at every earnings level in these tables, and it pays a larger amount each week. If the parent will use close to 61 weeks, extended pays a bit more in total and a much smaller amount each week. The weekly amount is what has to cover the household's bills during the leave. The total is what the claim pays before the parent is back at full earnings. An emergency fund sized to the smaller weekly amount is a different problem from an emergency fund sized to a layoff. The calculator that uses EI as an input is the <a href="/blog/emergency-fund-calculator-canada/">emergency fund calculator</a>.</p>
 
     <h2 id="share">How do parents share the weeks?</h2>
     <p>Sharing raises the combined maximum by 5 weeks on standard and by 8 weeks on extended, and one parent still cannot take more than 35 or 61. <a href="${APPLY}">The application page</a> calls the extra weeks use-it-or-lose-it: if they are taken, only the other parent can take them. Combined, standard parental benefits can cover 40 weeks and extended can cover 69. Each parent files their own application, and both must select the same option. They may be paid in the same weeks or in sequence.</p>
@@ -127,7 +148,7 @@ const content = `<div class="container">
     <p>The practical consequence is to run the totals before anyone in the household is paid a parental week. A birth parent who starts maternity has not yet locked the parental option. The lock happens when a parental week is paid. If two parents will share, they need the same choice on both applications before that first parental payment, because a payment to either parent locks both. If the two applications name different options, the <a href="${APPLY}">apply page</a> says the choice on the first application received is the one used for every parent.</p>
 
     <h2 id="qualify">Who qualifies, and when do the weeks have to be used?</h2>
-    <p>You need 600 insured hours in the 52 weeks before the claim, or since the last claim if that is shorter, and your regular weekly earnings have to have fallen by more than 40% for at least one week. The <a href="${ELIG}">eligibility page</a> lists those tests, plus the obvious ones: pregnancy or a recent birth for maternity, and caring for a newborn or a newly adopted child for parental benefits. The page says to apply and let Service Canada decide. It also says a claim in the past 52 weeks may mean you cannot receive the full number of weeks, and that enough new hours can start a fresh claim.</p>
+    <p>You need 600 insured hours in the 52 weeks before the claim, or since the last claim if that is shorter, and your regular weekly earnings have to have fallen by more than 40% for at least one week. The <a href="${ELIG}">eligibility page</a> lists those tests, along with pregnancy or a recent birth for maternity, and caring for a newborn or a newly adopted child for parental benefits. The page says to apply and let Service Canada decide. It also says a claim in the past 52 weeks may mean you cannot receive the full number of weeks, and that enough new hours can start a fresh claim.</p>
     <p>Apply as soon as you stop working. The <a href="${APPLY}">application page</a> says that waiting more than 4 weeks after your last day may cost you benefits. You do not need every document in hand to submit. The record of employment can follow. Parental weeks, standard or extended, must be taken inside the 52-week or 78-week window already described. The pages do not say that unused standard weeks convert into extended weeks. Each option stays inside its own window, and the option is fixed once a parental week is paid.</p>
     <p>A few situations change what is available, and they are easy to get wrong. The <a href="${SPECIAL}">special-circumstances page</a> says a multiple birth or adopting more than one child at the same time does not add weeks. A surrogate can receive maternity benefits and cannot receive parental benefits. If a pregnancy ends before week 20, sickness benefits could be available. If it ends in week 20 or later, maternity benefits could be available. Parental benefits are not available in either case. If a child dies, maternity of up to 15 weeks can still be paid, and parental benefits are not available. If parental benefits were already being paid, they stop as of the week following the death. None of those outcomes is something to calculate from this table. They are reasons to call Service Canada and, where the page itself says so, to tell them promptly so the file can be adjusted.</p>
     <p>EI paid during a parental year is income on the return that follows, and a lower income year often changes the next Canada child benefit payment. This page does not estimate that tax or that benefit. The interaction is the point of the <a href="/blog/canada-child-benefit-optimization-canada/">Canada Child Benefit guide</a> and of <a href="/blog/why-did-my-ccb-change/">why a payment changes in July</a>. Family credits in a year when one salary has been replaced by benefits are covered in <a href="/blog/tax-tips-families/">family tax tips</a>. Where EI sits among the other federal tests is the <a href="/blog/government-benefits-stacking-map-canada/">benefits stacking map</a>.</p>
@@ -140,6 +161,8 @@ const content = `<div class="container">
     <p>Only if most of the extra weeks are actually taken. At an example of $1,000 a week, 61 extended weeks pay $20,130 and 35 standard weeks pay $19,250. The same 35 weeks on extended pay $11,550. Below the 2026 maximum, extended pays less in total than a full standard claim until 58.33 weeks.</p>
     <h3>What is the weekly maximum in 2026?</h3>
     <p>Service Canada states $729 a week for maternity and standard parental benefits, and $437 a week for extended parental benefits. The CRA's maximum insurable earnings for 2026 are $68,900. Dividing that ceiling by 52 gives $1,325, and 55% and 33% of $1,325 are $728.75 and $437.25, which are our figures. The amounts Service Canada pays at the ceiling are the $729 and $437 it prints.</p>
+    <h3>What is the maximum weekly amount for 2027?</h3>
+    <p>For claims beginning on or after December 27, 2026, Employment and Social Development Canada sets the maximum at $749 a week for maternity and standard parental benefits and $449 a week for extended parental benefits. The 2027 maximum insurable earnings are $70,800.</p>
     <h3>Can one parent take all the shared weeks?</h3>
     <p>No. One parent cannot receive more than 35 weeks of standard or 61 weeks of extended. The other 5 standard weeks, or 8 extended weeks, can only be taken by another parent. If nobody takes them, they are not paid.</p>
     <h3>Does choosing extended reduce the maternity weeks?</h3>
@@ -157,7 +180,8 @@ const content = `<div class="container">
         <li><a href="${APPLY}">Service Canada: EI maternity and parental benefits, apply</a>, reviewed November 30, 2026</li>
         <li><a href="${AFTER}">Service Canada: EI maternity and parental benefits, after you apply</a>, reviewed November 30, 2026</li>
         <li><a href="${SPECIAL}">Service Canada: EI maternity and parental benefits, special circumstances</a>, reviewed November 30, 2026</li>
-        <li><a href="${MIE}">Canada Revenue Agency: EI premium rates and maximums, including 2026 maximum insurable earnings</a>, reviewed November 30, 2026</li>
+        <li><a href="${MIE}">Canada Revenue Agency: EI premium rates and maximums, including 2026 and 2027 maximum insurable earnings</a>, reviewed November 30, 2026</li>
+        <li><a href="${MAX2027}">Employment and Social Development Canada: important notice about maximum insurable earnings for 2027 ($749 and $449 for claims beginning on or after December 27, 2026)</a>, reviewed November 30, 2026</li>
         <li><a href="${QPIP}">Gouvernement du Québec: Québec Parental Insurance Plan overview</a>, reviewed November 30, 2026</li>
     </ul>
 
@@ -189,6 +213,6 @@ export const maternityParentalBenefitsStandardVsExtendedPost = batchPost({
   slug: 'maternity-parental-benefits-standard-vs-extended',
   title: 'EI Maternity and Parental Benefits: Standard vs Extended',
   excerpt:
-    'Standard parental benefits pay 55% for up to 35 weeks. Extended pays 33% for up to 61. The 2026 weekly maximums are $729 and $437, and a worked table shows which option pays more in total.',
+    'Standard parental benefits pay 55% for up to 35 weeks; extended pays 33% for up to 61. The weekly caps are $729 and $437 in 2026 and $749 and $449 for claims from December 27, 2026. Worked totals show which pays more.',
   content,
 });
