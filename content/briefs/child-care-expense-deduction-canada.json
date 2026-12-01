@@ -17,8 +17,8 @@
   "ebook": "tax-guide",
   "publishDate": "2026-12-01",
   "agentChecks": {
-    "2a": { "pass": true, "by": "drafter a", "on": "2026-12-01", "note": "The opening paragraph and each question heading answer the question in the first sentence." },
-    "4a": { "pass": true, "by": "drafter a", "on": "2026-12-01", "note": "No invented quotes, experience, tests, or review claims. The household table is labelled as an illustration." },
-    "6a": { "pass": null, "by": "", "on": "", "note": "money pages only: picks by buyer type, one CTA per pick, non-affiliate option shown" }
+    "2a": { "pass": true, "by": "cloud checker 2026-12-01 a (fresh)", "on": "2026-12-01", "note": "The opening paragraph states the 2025 caps, the two-thirds test, and who has to claim. Each question heading, including the FAQ, opens with the direct answer." },
+    "4a": { "pass": true, "by": "cloud checker 2026-12-01 a (fresh)", "on": "2026-12-01", "note": "No first-person experience, invented quotes, tests, or review claims. The two-earner household is labelled as an illustration. The 14-year-old is the CRA page's own example." },
+    "6a": { "pass": true, "by": "cloud checker 2026-12-01 a (fresh)", "on": "2026-12-01", "note": "Not a money page. No offers and no product picks." }
   }
 }
