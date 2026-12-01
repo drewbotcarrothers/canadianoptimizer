@@ -655,8 +655,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the first-time buyer guide, then the FHSA sequencing and HBP guides. The rent versus buy calculator and decision guide help you test whether buying makes sense at all at today's prices. Each program is linked to the CRA, CMHC or provincial page that sets it, with the year named.",
       "Closing costs and land transfer tax have their own hub, and mortgages have theirs.",
     ],
-    decisions: ["Should I use the FHSA, the HBP or both?", "What order do I save, qualify and buy in?", "Which first-time buyer rebates apply to me?", "Does buying beat renting for me?"],
-    startHere: ["first-time-home-buyer-guide-canada", "fhsa-home-purchase-sequencing-canada", "home-buyers-plan-hbp-guide", "rent-vs-buy-decision-canada", "first-time-home-buyers-gst-rebate"],
+    decisions: ["Should I use the FHSA, the HBP or both?", "What order do I save, qualify and buy in?", "Which first-time buyer rebates apply to me?", "Does buying beat renting for me?", "How much house can I afford on my income?"],
+    startHere: ["first-time-home-buyer-guide-canada", "how-much-house-can-i-afford-canada", "fhsa-home-purchase-sequencing-canada", "home-buyers-plan-hbp-guide", "rent-vs-buy-decision-canada", "first-time-home-buyers-gst-rebate"],
   },
   "real-estate/mortgages-renewal": {
     intro: [
@@ -664,8 +664,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the mortgage guide, then the decision you face now: the stress test if you're qualifying, fixed versus variable if you're choosing, the renewal guide if your term is ending, or prepayment versus investing if you have extra cash. Rules come from OSFI, CMHC and the Financial Consumer Agency of Canada, and calculators show the math on your own numbers.",
       "Mortgage rates change constantly, so guides show the method and label any rate used as a scenario, not an offer.",
     ],
-    decisions: ["Fixed or variable?", "How much do I qualify for under the stress test?", "Should I prepay or invest extra cash?", "Should I renew or switch lenders?"],
-    startHere: ["mortgage-stress-test-canada", "fixed-vs-variable-mortgage-canada", "mortgage-renewal-strategy-canada", "mortgage-prepayment-calculator"],
+    decisions: ["Fixed or variable?", "Is a 30-year amortization worth it?", "How much do I qualify for under the stress test?", "Should I prepay or invest extra cash?", "Should I renew or switch lenders?"],
+    startHere: ["mortgage-stress-test-canada", "fixed-vs-variable-mortgage-canada", "mortgage-renewal-strategy-canada", "mortgage-prepayment-calculator", "30-year-amortization-canada"],
   },
   "real-estate/heloc-smith-manoeuvre": {
     intro: [
@@ -682,8 +682,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the national guide to land transfer tax and closing costs, which compares the provinces. Province pages are added where each province's own rules and numbers justify a separate page, each with a worked example from the province's own rates.",
       "Budget closing costs before you make an offer; the first-time buyers hub shows where they fit in the order of operations.",
     ],
-    decisions: ["How much land transfer tax will I pay?", "Do I qualify for a first-time buyer rebate?", "Does my city add its own tax?", "What other closing costs should I budget?"],
-    startHere: ["land-transfer-tax-closing-costs-canada"],
+    decisions: ["How much land transfer tax will I pay?", "How much is Ontario and Toronto land transfer tax?", "What does BC's property transfer tax cost, and what exemptions apply?", "How is the welcome tax in Quebec calculated?", "Do I qualify for a first-time buyer rebate?", "Does my city add its own tax?", "What other closing costs should I budget?"],
+    startHere: ["land-transfer-tax-closing-costs-canada", "land-transfer-tax-ontario", "property-transfer-tax-bc", "welcome-tax-quebec"],
   },
   "real-estate/landlords-rental": {
     intro: [
@@ -925,8 +925,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the disability insurance guide, which explains own-occupation definitions, waiting periods and group plan traps, then critical illness insurance and the self-employed guide. Policy terms come from insurers' own documents with the date checked.",
       "Government disability programs are covered in the Government Benefits disability hub.",
     ],
-    decisions: ["How would I pay the bills if I couldn't work?", "Is my group disability plan enough?", "Do I need critical illness insurance?", "What can I get if I'm self-employed?"],
-    startHere: ["disability-insurance-canada-guide", "critical-illness-insurance-canada", "disability-insurance-self-employed-canada"],
+    decisions: ["How would I pay the bills if I couldn't work?", "Is my group disability plan enough?", "Do I need critical illness insurance?", "Which is the bigger gap, lost income or a lump-sum need?", "What can I get if I'm self-employed?"],
+    startHere: ["disability-insurance-canada-guide", "critical-illness-insurance-canada", "critical-illness-vs-disability-insurance-canada", "disability-insurance-self-employed-canada"],
   },
   "insurance/health-dental": {
     intro: [

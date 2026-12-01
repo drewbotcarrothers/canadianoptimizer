@@ -439,6 +439,8 @@ export const realEstateClusterPosts: EstatePost[] = [
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/30-year-amortization-canada/">25 vs 30-year mortgage amortization: the real cost</a></p>
+
     ${footer(published)}
 
 </div>`
@@ -1065,6 +1067,8 @@ export const realEstateClusterPosts: EstatePost[] = [
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/30-year-amortization-canada/">25 vs 30-year mortgage amortization: the real cost</a> &middot; <a href="/blog/30-year-amortization-canada/">25 vs 30-year mortgage amortization: the real cost</a></p>
+
     ${footer(published)}
 
 </div>`
@@ -1325,6 +1329,8 @@ export const realEstateClusterPosts: EstatePost[] = [
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/land-transfer-tax-ontario/">Ontario land transfer tax: rates, Toronto tax and refunds</a> &middot; <a href="/blog/property-transfer-tax-bc/">BC property transfer tax: rates, exemptions and price cliffs</a> &middot; <a href="/blog/welcome-tax-quebec/">Quebec welcome tax: how the transfer duty is calculated</a> &middot; <a href="/blog/30-year-amortization-canada/">25 vs 30-year mortgage amortization: the real cost</a></p>
+
     ${footer(published)}
 
 </div>`
@@ -1451,6 +1457,8 @@ export const realEstateClusterPosts: EstatePost[] = [
         <p>Schedule 7 is where that promise is kept or broken. The 2026 tax guide is the filing side of an HBP, an FHSA, and the home buyers' amount.</p>
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
+
+    <p><strong>Related:</strong> <a href="/blog/land-transfer-tax-ontario/">Ontario land transfer tax: rates, Toronto tax and refunds</a> &middot; <a href="/blog/property-transfer-tax-bc/">BC property transfer tax: rates, exemptions and price cliffs</a> &middot; <a href="/blog/welcome-tax-quebec/">Quebec welcome tax: how the transfer duty is calculated</a></p>
 
     ${footer(published)}
 
@@ -1734,6 +1742,8 @@ export const realEstateClusterPosts: EstatePost[] = [
         <p>Default insurance is not mortgage life insurance, and it is not a deduction on the home you live in. The 2026 tax guide is the filing side of a purchase.</p>
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
+
+    <p><strong>Related:</strong> <a href="/blog/how-much-house-can-i-afford-canada/">How much house can I afford in Canada? Income, down payment and rate</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about CMHC mortgage loan insurance as of October 2026. It is not a mortgage offer, a premium quote, or lending, tax, or insurance advice. Schedules, the price cap, and sales tax change. The $600,000 example is arithmetic on CMHC's published equity rule and premium bands, not a payment and not a house. Confirm the commitment and the premium on the lender's disclosure before you waive a condition.</p>
