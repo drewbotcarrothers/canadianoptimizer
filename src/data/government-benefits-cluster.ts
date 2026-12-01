@@ -1445,7 +1445,7 @@ export const governmentBenefitsClusterPosts: BenefitsPost[] = [
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/how-to-apply-for-oas/">How to apply for OAS, or confirm you are signed up automatically</a> &middot; <a href="/blog/how-to-apply-for-gis/">How to apply for the GIS and keep it coming every July</a></p>
+    <p><strong>Related:</strong> <a href="/blog/how-to-apply-for-oas/">How to apply for OAS, or confirm you are signed up automatically</a> &middot; <a href="/blog/how-to-apply-for-gis/">How to apply for the GIS and keep it coming every July</a> &middot; <a href="/blog/oas-allowance-60-64-canada/">The Allowance and the Allowance for the Survivor at 60 to 64</a></p>
 
     ${footer(published)}
 
@@ -1570,7 +1570,7 @@ export const governmentBenefitsClusterPosts: BenefitsPost[] = [
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/rdsp-grants-bonds-canada/">RDSP grants and bonds: how to get the most government money</a></p>
+    <p><strong>Related:</strong> <a href="/blog/rdsp-grants-bonds-canada/">RDSP grants and bonds: how to get the most government money</a> &middot; <a href="/blog/ei-sickness-benefits-canada/">EI sickness benefits: eligibility, weeks and how to apply</a> &middot; <a href="/blog/ei-caregiving-benefits-canada/">EI caregiving benefits: compassionate care vs family caregiver</a> &middot; <a href="/blog/cpp-disability-benefit-canada/">CPP disability benefit: who qualifies, how much and how to apply</a></p>
 
     ${footer(published)}
 

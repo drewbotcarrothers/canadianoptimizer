@@ -592,8 +592,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "The guides cover employee deductions, the credits people most often miss, medical expenses, charitable donations (including donating securities), family credits, and the income-splitting tools that are still allowed between spouses. Each one names the tax year, links the CRA page that sets the rule, and shows a worked example so you can see the dollar effect before you file.",
       "If you are filing for a family or a retiree, read the credits guides together: several claims can be transferred or pooled, and the order you claim them in changes the total.",
     ],
-    decisions: ["Which deductions and credits can I claim this year?", "Is a deduction or a credit worth more to me?", "Should my spouse or I claim medical expenses and donations?", "Which income-splitting moves are still allowed?"],
-    startHere: ["missed-tax-credits", "tax-deductions-employees", "tax-deduction-checklist", "medical-expense-tax-credit-canada", "charitable-donation-tax-credit-canada", "seniors-tax-credits-canada"],
+    decisions: ["Which deductions and credits can I claim this year?", "Is a deduction or a credit worth more to me?", "Can I deduct a move, or a required home office, and what is the claim limited to?", "Should my spouse or I claim medical expenses and donations?", "Which income-splitting moves are still allowed?", "Who can I claim the Canada caregiver credit for, and which line is it?", "Who has to claim the child care expense deduction?", "Should I claim, transfer, or carry forward a tuition credit?"],
+    startHere: ["canada-caregiver-credit-canada", "child-care-expense-deduction-canada", "moving-expenses-deduction-canada", "home-office-expenses-employees-canada", "tuition-tax-credit-canada", "missed-tax-credits", "tax-deductions-employees", "tax-deduction-checklist", "medical-expense-tax-credit-canada", "charitable-donation-tax-credit-canada", "seniors-tax-credits-canada"],
   },
   "taxes/registered-accounts-tax": {
     intro: [
@@ -871,8 +871,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "The guides cover asking for a raise with real benchmarks, negotiating a job offer, pay transparency, severance, overtime and statutory holiday pay, remote work for employers outside Canada, and career switches. Survey figures are quoted with the publisher, sample and date, and employment standards link to the province's own pages.",
       "Read the Earning More pillar guide first if you're still choosing between a raise, a business and a side hustle.",
     ],
-    decisions: ["How much of a raise should I ask for?", "How do I negotiate a job offer?", "Is my severance offer fair?", "Should I switch jobs or stay?"],
-    startHere: [],
+    decisions: ["How much of a raise should I ask for?", "How do I negotiate a job offer?", "Is my severance offer fair?", "Should I switch jobs or stay?", "Can the Canada training credit lower the cost of a course that supports a raise?"],
+    startHere: ["canada-training-credit-canada"],
   },
   "earning-more/entrepreneur": {
     intro: [
@@ -979,8 +979,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with how much CPP you'll get and OAS eligibility and deferral, then the stacking guides that show how other income affects OAS and GIS. Amounts and thresholds link to Canada.ca for the period named, because OAS and GIS amounts are adjusted during the year.",
       "When to start CPP and OAS is a retirement strategy question; see the CPP and OAS timing hub in Retirement.",
     ],
-    decisions: ["How much CPP will I get?", "How and when do I apply for CPP, OAS and GIS?", "Who gets the CPP survivor's pension and the death benefit?", "Am I eligible for OAS, and should I defer it?", "Do I qualify for GIS?", "How does my other income affect these benefits?"],
-    startHere: ["how-much-cpp-will-i-get", "how-to-apply-for-cpp", "cpp-survivor-benefit-canada", "oas-eligibility-deferral-canada", "how-to-apply-for-oas", "how-to-apply-for-gis", "cpp-timing-benefits-stacking-canada", "oas-gis-income-stacking-canada"],
+    decisions: ["How much CPP will I get?", "How and when do I apply for CPP, OAS and GIS?", "Who gets the CPP survivor's pension and the death benefit?", "Am I eligible for OAS, and should I defer it?", "Do I qualify for GIS?", "What is the Allowance for the Survivor at 60 to 64?", "How does my other income affect these benefits?"],
+    startHere: ["oas-allowance-60-64-canada", "how-much-cpp-will-i-get", "how-to-apply-for-cpp", "cpp-survivor-benefit-canada", "oas-eligibility-deferral-canada", "how-to-apply-for-oas", "how-to-apply-for-gis", "cpp-timing-benefits-stacking-canada", "oas-gis-income-stacking-canada"],
   },
   "government-benefits/disability": {
     intro: [
@@ -988,8 +988,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the disability tax credit guide, which explains Form T2201 and transfers, then the Canada Disability Benefit guide. Eligibility rules and amounts link to Canada.ca for the period named.",
       "Disability insurance through work or privately is covered in the Insurance hub for disability and critical illness.",
     ],
-    decisions: ["Do I qualify for the disability tax credit?", "How do I complete Form T2201?", "Am I eligible for the Canada Disability Benefit?", "How much RDSP grant and bond can I get?"],
-    startHere: ["disability-tax-credit-canada-guide", "canada-disability-benefit-guide", "rdsp-grants-bonds-canada"],
+    decisions: ["Do I qualify for the disability tax credit?", "How do I complete Form T2201?", "Am I eligible for the Canada Disability Benefit?", "Who qualifies for the CPP disability benefit, and how much is it?", "How much RDSP grant and bond can I get?"],
+    startHere: ["cpp-disability-benefit-canada", "disability-tax-credit-canada-guide", "canada-disability-benefit-guide", "rdsp-grants-bonds-canada"],
   },
   "government-benefits/employment-insurance": {
     intro: [
@@ -997,8 +997,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the EI benefits guide, which covers regular and special benefits and how other income is treated. Maximum insurable earnings, benefit rates and waiting periods link to Canada.ca for the year named.",
       "Self-employed Canadians can opt in to EI special benefits; the Earning More entrepreneur hub covers that choice.",
     ],
-    decisions: ["Do I qualify for EI?", "How much will EI pay, and for how long?", "Should I take standard or extended parental benefits?", "What happens if I work while on claim?"],
-    startHere: ["employment-insurance-benefits-canada", "maternity-parental-benefits-standard-vs-extended"],
+    decisions: ["Do I qualify for EI?", "How much will EI pay, and for how long?", "Should I take standard or extended parental benefits?", "How many weeks of EI sickness benefits can I get, and who pays first?", "Which EI caregiving benefit applies, and can weeks be shared?", "What happens if I work while on claim?"],
+    startHere: ["employment-insurance-benefits-canada", "maternity-parental-benefits-standard-vs-extended", "ei-sickness-benefits-canada", "ei-caregiving-benefits-canada"],
   },
   "government-benefits/credits-low-income": {
     intro: [

@@ -1,0 +1,24 @@
+{
+  "slug": "canada-caregiver-credit-canada",
+  "title": "Canada Caregiver Credit: Who Qualifies and How Much You Can Claim",
+  "family": "core",
+  "category": "taxes",
+  "subcategory": "credits-deductions",
+  "targetQuery": "canada caregiver credit",
+  "secondaryQueries": [
+    "line 30450 canada caregiver amount",
+    "line 30500 infirm child",
+    "line 30425 caregiver spouse",
+    "canada caregiver credit income limit"
+  ],
+  "infoGain": "A 2025 table that maps who you support to the line, the maximum, and the dependant's net income where the amount starts to shrink and where it reaches zero, using the CRA's indexed figures, plus illustration claims at several dependant incomes.",
+  "money": false,
+  "offers": [],
+  "ebook": "tax-guide",
+  "publishDate": "2026-12-01",
+  "agentChecks": {
+    "2a": { "pass": true, "by": "cloud checker 2026-12-01 a (fresh)", "on": "2026-12-01", "note": "The opening paragraph states the 2025 lines and the income tests. Each question heading, including the FAQ, opens with the direct answer." },
+    "4a": { "pass": true, "by": "cloud checker 2026-12-01 a (fresh)", "on": "2026-12-01", "note": "No first-person experience, invented quotes, tests, or review claims. The income rows are labelled as illustrations." },
+    "6a": { "pass": true, "by": "cloud checker 2026-12-01 a (fresh)", "on": "2026-12-01", "note": "Not a money page. No offers and no product picks." }
+  }
+}

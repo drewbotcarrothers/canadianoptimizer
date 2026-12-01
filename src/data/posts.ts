@@ -28,6 +28,7 @@ import { batch20261126Posts } from './nov2026/batch-2026-11-26';
 import { batch20261127Posts } from './nov2026/batch-2026-11-27';
 import { batch20261129Posts } from './nov2026/batch-2026-11-29';
 import { batch20261130Posts } from './nov2026/batch-2026-11-30';
+import { batch20261201Posts } from './nov2026/batch-2026-12-01';
 
 const allPosts: BlogPostRecord[] = [
   {
@@ -9189,6 +9190,8 @@ const allPosts: BlogPostRecord[] = [
             <a href="https://canadianoptimizer.com/ebooks/" class="cta-button">Download Your Free eBook</a>
         </div>
 
+    <p><strong>Related:</strong> <a href="/blog/moving-expenses-deduction-canada/">Moving expenses deduction in Canada: the 40 km rule</a> &middot; <a href="/blog/home-office-expenses-employees-canada/">Home office expenses for employees: how to claim with Form T777</a> &middot; <a href="/blog/tuition-tax-credit-canada/">Tuition tax credit: claim, transfer, or carry forward</a></p>
+
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This article is for informational purposes only and does not constitute professional tax advice. Consult a qualified tax professional for advice specific to your situation.</p>
         <p><em>Last updated: April 2026. Based on CRA rules and rates for the 2026 tax year.</em></p>
@@ -9512,7 +9515,7 @@ const allPosts: BlogPostRecord[] = [
 <li><strong>Get professional help:</strong> A tax accountant costs $200–$500 but finds $2,000–$5,000 in missed credits for most people.</li>
 </ol>
 
-        <p><strong>Related:</strong> <a href="/blog/seniors-tax-credits-canada/">Tax credits for seniors: age amount, pension amount and more</a></p>
+        <p><strong>Related:</strong> <a href="/blog/seniors-tax-credits-canada/">Tax credits for seniors: age amount, pension amount and more</a> &middot; <a href="/blog/canada-caregiver-credit-canada/">Canada caregiver credit: who qualifies and how much you can claim</a> &middot; <a href="/blog/child-care-expense-deduction-canada/">Child care expense deduction: limits, who claims and what counts</a> &middot; <a href="/blog/moving-expenses-deduction-canada/">Moving expenses deduction in Canada: the 40 km rule</a> &middot; <a href="/blog/home-office-expenses-employees-canada/">Home office expenses for employees: how to claim with Form T777</a> &middot; <a href="/blog/tuition-tax-credit-canada/">Tuition tax credit: claim, transfer, or carry forward</a> &middot; <a href="/blog/canada-training-credit-canada/">Canada training credit: how the yearly room works</a></p>
 
     <div class="cta-section">
             <p><strong>Don't Leave Money on the Table</strong></p>
@@ -11563,6 +11566,8 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
             <p>Download our free eBook: "Canadian Family Tax Optimization — 2026 Edition." Learn the exact strategies used by high-income families to reduce their tax burden and maximize benefits.</p>
             <a href="https://canadianoptimizer.com/ebooks/" class="cta-button">Download Free eBook</a>
         </div>
+
+        <p><strong>Related:</strong> <a href="/blog/canada-caregiver-credit-canada/">Canada caregiver credit: who qualifies and how much you can claim</a> &middot; <a href="/blog/child-care-expense-deduction-canada/">Child care expense deduction: limits, who claims and what counts</a> &middot; <a href="/blog/moving-expenses-deduction-canada/">Moving expenses deduction in Canada: the 40 km rule</a> &middot; <a href="/blog/home-office-expenses-employees-canada/">Home office expenses for employees: how to claim with Form T777</a> &middot; <a href="/blog/tuition-tax-credit-canada/">Tuition tax credit: claim, transfer, or carry forward</a></p>
 
     <div class="article-footer">
         <p>This article is for informational purposes only and does not constitute tax or financial advice. Please consult with a qualified tax professional or financial advisor before implementing any tax strategy. All figures and thresholds are accurate as of April 2026 and are subject to change. Canadian Optimizer and Andrew assume no liability for errors or omissions.</p>
@@ -15347,6 +15352,8 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
             <p><em>This checklist is adapted from <strong>How To Reduce Your Taxes & Maximize Your Tax Refund — 2026 Edition</strong>, a comprehensive 100+ page guide that includes detailed explanations, examples, and case studies for every item on this list and more.</em></p>
             <a href="https://canadianoptimizer.com/ebooks/" class="cta-button">Get the Full Playbook →</a>
         </div>
+
+        <p><strong>Related:</strong> <a href="/blog/canada-caregiver-credit-canada/">Canada caregiver credit: who qualifies and how much you can claim</a> &middot; <a href="/blog/child-care-expense-deduction-canada/">Child care expense deduction: limits, who claims and what counts</a> &middot; <a href="/blog/moving-expenses-deduction-canada/">Moving expenses deduction in Canada: the 40 km rule</a> &middot; <a href="/blog/home-office-expenses-employees-canada/">Home office expenses for employees: how to claim with Form T777</a> &middot; <a href="/blog/tuition-tax-credit-canada/">Tuition tax credit: claim, transfer, or carry forward</a> &middot; <a href="/blog/canada-training-credit-canada/">Canada training credit: how the yearly room works</a></p>
 
     <div class="article-footer">
         <p><strong>Related Articles:</strong>
@@ -23190,7 +23197,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/critical-illness-vs-disability-insurance-canada/">Critical illness vs disability insurance: which gap is bigger?</a></p>
+    <p><strong>Related:</strong> <a href="/blog/ei-sickness-benefits-canada/">EI sickness benefits: eligibility, weeks and how to apply</a> &middot; <a href="/blog/cpp-disability-benefit-canada/">CPP disability benefit: who qualifies, how much and how to apply</a> &middot; <a href="/blog/critical-illness-vs-disability-insurance-canada/">Critical illness vs disability insurance: which gap is bigger?</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about disability insurance in Canada. It is not insurance, tax, medical, or employment advice, and it is not a recommendation to buy a policy or to change who pays a group premium. Definitions, tax treatment, EI and CPP rules, and issue limits change and depend on the contract and your facts. Dollar examples are illustrative. They are not your spending, not a benefit quote, and not a premium. Read the specimen contract and have a licensed advisor and a tax professional confirm the taxable-benefit treatment before you rely on it.</p>
@@ -23312,7 +23319,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/critical-illness-vs-disability-insurance-canada/">Critical illness vs disability insurance: which gap is bigger?</a></p>
+    <p><strong>Related:</strong> <a href="/blog/ei-caregiving-benefits-canada/">EI caregiving benefits: compassionate care vs family caregiver</a> &middot; <a href="/blog/critical-illness-vs-disability-insurance-canada/">Critical illness vs disability insurance: which gap is bigger?</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about critical illness insurance in Canada. It is not insurance, tax, or medical advice, and it is not a recommendation to buy or skip a policy. Definitions, survival periods, partial benefits, and tax treatment depend on the contract and on who pays the premium. Every dollar figure is illustrative. It is not a face amount, a premium, or a typical claim. Read the specimen contract and the list of covered conditions before you apply.</p>
@@ -24353,7 +24360,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/how-to-apply-for-gis/">How to apply for the GIS and keep it coming every July</a> &middot; <a href="/blog/how-to-apply-for-cpp/">How to apply for CPP: steps, documents and when to submit</a></p>
+    <p><strong>Related:</strong> <a href="/blog/how-to-apply-for-gis/">How to apply for the GIS and keep it coming every July</a> &middot; <a href="/blog/how-to-apply-for-cpp/">How to apply for CPP: steps, documents and when to submit</a> &middot; <a href="/blog/oas-allowance-60-64-canada/">The Allowance and the Allowance for the Survivor at 60 to 64</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about how Canadian seniors' benefits read household income. It is not tax, legal, or financial advice and not a recommendation to withdraw from any account. OAS recovery thresholds, GIS tables, earnings exemptions, and line numbers change. No current payment amount is stated here. Confirm figures on Canada.ca and in CRA My Account, and have a planner model your marital status before you move income between spouses.</p>
@@ -24654,7 +24661,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <li><a href="/blog/government-benefits-stacking-map-canada/">Benefits stacking map</a> — where EI sits among the other tests.</li>
     </ul>
 
-        <p><strong>Related:</strong> <a href="/blog/emergency-fund-calculator-canada/">Emergency fund calculator for Canadians, with EI built in</a> &middot; <a href="/blog/maternity-parental-benefits-standard-vs-extended/">EI maternity and parental benefits: standard vs extended</a></p>
+        <p><strong>Related:</strong> <a href="/blog/emergency-fund-calculator-canada/">Emergency fund calculator for Canadians, with EI built in</a> &middot; <a href="/blog/maternity-parental-benefits-standard-vs-extended/">EI maternity and parental benefits: standard vs extended</a> &middot; <a href="/blog/ei-sickness-benefits-canada/">EI sickness benefits: eligibility, weeks and how to apply</a> &middot; <a href="/blog/ei-caregiving-benefits-canada/">EI caregiving benefits: compassionate care vs family caregiver</a> &middot; <a href="/blog/cpp-disability-benefit-canada/">CPP disability benefit: who qualifies, how much and how to apply</a></p>
 
     <div class="cta-section">
         <p><strong>EI lands on a T4E, and then on your return.</strong></p>
@@ -24819,7 +24826,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/rdsp-grants-bonds-canada/">RDSP grants and bonds: how to get the most government money</a></p>
+    <p><strong>Related:</strong> <a href="/blog/rdsp-grants-bonds-canada/">RDSP grants and bonds: how to get the most government money</a> &middot; <a href="/blog/canada-caregiver-credit-canada/">Canada caregiver credit: who qualifies and how much you can claim</a> &middot; <a href="/blog/child-care-expense-deduction-canada/">Child care expense deduction: limits, who claims and what counts</a> &middot; <a href="/blog/ei-caregiving-benefits-canada/">EI caregiving benefits: compassionate care vs family caregiver</a> &middot; <a href="/blog/cpp-disability-benefit-canada/">CPP disability benefit: who qualifies, how much and how to apply</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about the Disability Tax Credit and the RDSP it unlocks. It is not tax, medical, or legal advice, and it is not a statement that any condition qualifies. Form questions, therapy-hour tests, grant tables, and age cut-offs change. No grant dollar amount is stated here. Have the current T2201 completed by a qualified practitioner and confirm RDSP figures with the issuer and ESDC before you contribute or withdraw.</p>
@@ -27358,6 +27365,8 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/canada-training-credit-canada/">Canada training credit: how the yearly room works</a> &middot; <a href="/blog/tuition-tax-credit-canada/">Tuition tax credit: claim, transfer, or carry forward</a></p>
+
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about comparing career paths on after-tax cash flows in Canada. It is not tax, career, or lending advice. Tuition-credit rates, training credits, Lifelong Learning Plan limits, student-loan interest, and pension commuted values change and are specific to your file. The wages, tuition, and 5 percent discount in the example are an illustration of a method, not a forecast and not a recommended rate. Confirm loan terms with the lender, LLP rules with CRA, and pension options with the plan administrator before you resign or enrol.</p>
         <div class="footer-note">Published: September 24, 2026 | Updated: October 15, 2026 | Category: Earning More | Author: Andrew</div>
@@ -27393,6 +27402,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
   ...batch20261127Posts,
   ...batch20261129Posts,
   ...batch20261130Posts,
+  ...batch20261201Posts,
 
 ];
 

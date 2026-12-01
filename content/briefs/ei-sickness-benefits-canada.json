@@ -1,0 +1,39 @@
+{
+  "slug": "ei-sickness-benefits-canada",
+  "title": "EI Sickness Benefits: Eligibility, Weeks and How to Apply",
+  "family": "core",
+  "category": "government-benefits",
+  "subcategory": "employment-insurance",
+  "targetQuery": "ei sickness benefits",
+  "secondaryQueries": [
+    "ei sickness benefits weeks",
+    "ei sickness benefits eligibility",
+    "how to apply for ei sickness benefits",
+    "ei sickness maximum 2026"
+  ],
+  "infoGain": "Labelled timeline at $900 of example weekly insurable earnings: the week is $495 and 26 weeks total $12,870, a $200 sick-pay week cuts EI by $100 outside the Premium Reduction Program and by the full $200 inside it, and a claim starting now has the waiting week waived through October 9, 2027. Plus a who-pays-first table for paid sick leave, a PRP wage-loss plan, a registered SUB plan, and EI sickness.",
+  "money": false,
+  "offers": [],
+  "ebook": "government-benefits-guide",
+  "publishDate": "2026-12-01",
+  "agentChecks": {
+    "2a": {
+      "pass": true,
+      "by": "cloud checker 2026-12-01 d (fresh)",
+      "on": "2026-12-01",
+      "note": "Opening answer is 73 words and states 26 weeks, 55%, the 2026 cap, the 600-hour and 40% tests, and the waiting-week waiver. Each question H2 opens with the direct answer. The FAQ H2 is a label, and each question under it opens with the answer."
+    },
+    "4a": {
+      "pass": true,
+      "by": "cloud checker 2026-12-01 d (fresh)",
+      "on": "2026-12-01",
+      "note": "No invented quotes, tests, or first-person experience. The $900 earnings and $200 sick-pay week are labelled illustrations. Named dollar examples on the Premium Reduction page are not reused. Wording that outran a page (report timing, waiting-week examples, paid-leave accrual, one benefit type at a time) was narrowed to the page."
+    },
+    "6a": {
+      "pass": null,
+      "by": "cloud checker 2026-12-01 d (fresh)",
+      "on": "2026-12-01",
+      "note": "Not a money page. No offer markers, no picks, no affiliate links. N/A."
+    }
+  }
+}

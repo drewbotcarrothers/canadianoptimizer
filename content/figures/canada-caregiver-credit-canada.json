@@ -1,0 +1,2982 @@
+{
+  "slug": "canada-caregiver-credit-canada",
+  "publishDate": "2026-12-01",
+  "figures": [
+    {
+      "id": "c280d7e4dae7",
+      "value": "18",
+      "context": "An infirm child under 18 is $2,687 on line 30500.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30499-30500-canada-caregiver-infirm-children-under-18-years.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints 18"
+      }
+    },
+    {
+      "id": "b2897710741c",
+      "value": "$2,687",
+      "context": "An infirm child under 18 is $2,687 on line 30500.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30499-30500-canada-caregiver-infirm-children-under-18-years.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $2,687"
+      }
+    },
+    {
+      "id": "8fe17ac9b0b8",
+      "value": "18",
+      "context": "Another infirm dependant 18 or older is up to $8,601 on line 30450, unavailable once net income reaches $28,798.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30450-caregiver-infirm-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints 18"
+      }
+    },
+    {
+      "id": "c79af7bc53d3",
+      "value": "$8,601",
+      "context": "Another infirm dependant 18 or older is up to $8,601 on line 30450, unavailable once net income reaches $28,798.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30450-caregiver-infirm-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $8,601"
+      }
+    },
+    {
+      "id": "0239c76f1fb0",
+      "value": "$28,798",
+      "context": "Another infirm dependant 18 or older is up to $8,601 on line 30450, unavailable once net income reaches $28,798.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30450-caregiver-infirm-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $28,798"
+      }
+    },
+    {
+      "id": "c8c8d1a87401",
+      "value": "$8,624",
+      "context": "Line 30425 applies only when a spouse or eligible dependant has 2025 net income between $8,624 and $28,798.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30425-caregiver-spouse-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $8,624"
+      }
+    },
+    {
+      "id": "f200c8fbbfee",
+      "value": "$28,798",
+      "context": "Line 30425 applies only when a spouse or eligible dependant has 2025 net income between $8,624 and $28,798.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30425-caregiver-spouse-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $28,798"
+      }
+    },
+    {
+      "id": "09c89fc8a9bc",
+      "value": "$2,687",
+      "context": "Line 30500 is a flat $2,687 for 2025 for each infirm child under 18 at year-end.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30499-30500-canada-caregiver-infirm-children-under-18-years.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $2,687"
+      }
+    },
+    {
+      "id": "6a12e440c9f4",
+      "value": "18",
+      "context": "Line 30500 is a flat $2,687 for 2025 for each infirm child under 18 at year-end.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30499-30500-canada-caregiver-infirm-children-under-18-years.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints 18"
+      }
+    },
+    {
+      "id": "2a0f5e00970c",
+      "value": "$8,601",
+      "context": "Line 30450 is up to $8,601 for 2025 for each other infirm dependant 18 or older.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30450-caregiver-infirm-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $8,601"
+      }
+    },
+    {
+      "id": "f55440abb05d",
+      "value": "18",
+      "context": "Line 30450 is up to $8,601 for 2025 for each other infirm dependant 18 or older.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30450-caregiver-infirm-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints 18"
+      }
+    },
+    {
+      "id": "d9817ef7f04c",
+      "value": "$28,798",
+      "context": "It is reduced as their net income rises, and the line page requires net income under $28,798.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30450-caregiver-infirm-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $28,798"
+      }
+    },
+    {
+      "id": "771e035c5902",
+      "value": "30400",
+      "context": "A spouse or an eligible dependant is lines 30300 or 30400.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30400-amount-eligible-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints 30400"
+      }
+    },
+    {
+      "id": "e3c84007ef89",
+      "value": "$2,687",
+      "context": "The infirmity raises the income ceiling by $2,687 for 2025.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30300-spouse-common-law-partner-amount.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $2,687"
+      }
+    },
+    {
+      "id": "4fc0e60a38ee",
+      "value": "18",
+      "context": "Children under 18",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30499-30500-canada-caregiver-infirm-children-under-18-years.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints 18"
+      }
+    },
+    {
+      "id": "8d6cbf434272",
+      "value": "18",
+      "context": "Other dependants 18 or older",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30450-caregiver-infirm-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints 18"
+      }
+    },
+    {
+      "id": "196a46674042",
+      "value": "14.5 percent",
+      "context": "The credit is non-refundable: it reduces federal tax at the lowest rate, which the CRA's 2025 rates page sets at 14.5 percent, and it does not by itself create a refund.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/last-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints 14.5%"
+      }
+    },
+    {
+      "id": "26817935407e",
+      "value": "18",
+      "context": "Your or your spouse's or common-law partner's infirm child under 18 at year-end 30500 $2,687 The line 30500 page states a flat amount.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30499-30500-canada-caregiver-infirm-children-under-18-years.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints 18"
+      }
+    },
+    {
+      "id": "59fc60cdd471",
+      "value": "30500",
+      "context": "Your or your spouse's or common-law partner's infirm child under 18 at year-end 30500 $2,687 The line 30500 page states a flat amount.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30499-30500-canada-caregiver-infirm-children-under-18-years.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints 30500"
+      }
+    },
+    {
+      "id": "73379028e6b3",
+      "value": "$2,687",
+      "context": "Your or your spouse's or common-law partner's infirm child under 18 at year-end 30500 $2,687 The line 30500 page states a flat amount.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30499-30500-canada-caregiver-infirm-children-under-18-years.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $2,687"
+      }
+    },
+    {
+      "id": "087d4caae8da",
+      "value": "$2,687",
+      "context": "The full $2,687 is also allowed in the year of birth, death, or adoption.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $2,687"
+      }
+    },
+    {
+      "id": "c4bb07a13e32",
+      "value": "18",
+      "context": "Infirm dependant 18 or older who is not your spouse and not an eligible dependant on line 30300 or 30400 30450 $8,601 The indexation table names a net income threshold of $20,197.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30450-caregiver-infirm-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints 18"
+      }
+    },
+    {
+      "id": "7ee9bdd25ae1",
+      "value": "30400",
+      "context": "Infirm dependant 18 or older who is not your spouse and not an eligible dependant on line 30300 or 30400 30450 $8,601 The indexation table names a net income threshold of $20,197.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30400-amount-eligible-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints 30400"
+      }
+    },
+    {
+      "id": "12301ebed2c2",
+      "value": "30450",
+      "context": "Infirm dependant 18 or older who is not your spouse and not an eligible dependant on line 30300 or 30400 30450 $8,601 The indexation table names a net income threshold of $20,197.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30450-caregiver-infirm-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints 30450"
+      }
+    },
+    {
+      "id": "cf76bd015c18",
+      "value": "$8,601",
+      "context": "Infirm dependant 18 or older who is not your spouse and not an eligible dependant on line 30300 or 30400 30450 $8,601 The indexation table names a net income threshold of $20,197.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30450-caregiver-infirm-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $8,601"
+      }
+    },
+    {
+      "id": "8123aab0c89c",
+      "value": "$20,197",
+      "context": "Infirm dependant 18 or older who is not your spouse and not an eligible dependant on line 30300 or 30400 30450 $8,601 The indexation table names a net income threshold of $20,197.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $20,197"
+      }
+    },
+    {
+      "id": "4a7a8f1fb67e",
+      "value": "$28,798",
+      "context": "The line 30450 page requires net income under $28,798.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30450-caregiver-infirm-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $28,798"
+      }
+    },
+    {
+      "id": "d2ce1d1c64a0",
+      "value": "$20,197",
+      "context": "That ceiling equals $20,197 plus $8,601.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $20,197"
+      }
+    },
+    {
+      "id": "8fb0b06e5595",
+      "value": "$8,601",
+      "context": "That ceiling equals $20,197 plus $8,601.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30450-caregiver-infirm-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $8,601"
+      }
+    },
+    {
+      "id": "c8bcb002e3d4",
+      "value": "18",
+      "context": "Spouse, common-law partner, or eligible dependant 18 or older with an infirmity, when you claim them on line 30300 or 30400 30300 or 30400, and 30425 if the income window is met The income ceiling rises by $2,687.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30450-caregiver-infirm-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints 18"
+      }
+    },
+    {
+      "id": "e6f049e1d8f9",
+      "value": "30400",
+      "context": "Spouse, common-law partner, or eligible dependant 18 or older with an infirmity, when you claim them on line 30300 or 30400 30300 or 30400, and 30425 if the income window is met The income ceiling rises by $2,687.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30400-amount-eligible-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints 30400"
+      }
+    },
+    {
+      "id": "431eff3bebc3",
+      "value": "30300",
+      "context": "Spouse, common-law partner, or eligible dependant 18 or older with an infirmity, when you claim them on line 30300 or 30400 30300 or 30400, and 30425 if the income window is met The income ceiling rises by $2,687.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30300-spouse-common-law-partner-amount.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints 30300"
+      }
+    },
+    {
+      "id": "a7b1d09585df",
+      "value": "30425",
+      "context": "Spouse, common-law partner, or eligible dependant 18 or older with an infirmity, when you claim them on line 30300 or 30400 30300 or 30400, and 30425 if the income window is met The income ceiling rises by $2,687.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30425-caregiver-spouse-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints 30425"
+      }
+    },
+    {
+      "id": "6ea71ef22ebd",
+      "value": "$2,687",
+      "context": "Spouse, common-law partner, or eligible dependant 18 or older with an infirmity, when you claim them on line 30300 or 30400 30300 or 30400, and 30425 if the income window is met The income ceiling rises by $2,687.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30300-spouse-common-law-partner-amount.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $2,687"
+      }
+    },
+    {
+      "id": "b29f4097a364",
+      "value": "$8,601",
+      "context": "The overview page says up to $8,601 on line 30425; the September 2026 line page does not repeat that dollar.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/canada-caregiver-amount.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "re-pointed to the Canada caregiver credit overview, which is the page that lists the amount that way. page prints $8,601"
+      }
+    },
+    {
+      "id": "9f61b7e3a714",
+      "value": "$8,624",
+      "context": "Line 30425 applies when 2025 net income is between $8,624 and $28,798.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30425-caregiver-spouse-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $8,624"
+      }
+    },
+    {
+      "id": "6e0991c500be",
+      "value": "$28,798",
+      "context": "Line 30425 applies when 2025 net income is between $8,624 and $28,798.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30425-caregiver-spouse-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $28,798"
+      }
+    },
+    {
+      "id": "63a8959427e9",
+      "value": "$8,624",
+      "context": "Below $8,624 the line 30425 page's window is not met.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30425-caregiver-spouse-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $8,624"
+      }
+    },
+    {
+      "id": "d608907bb451",
+      "value": "30400",
+      "context": "Above the line 30300 or 30400 ceiling there is no spouse or eligible-dependant amount.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30400-amount-eligible-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints 30400"
+      }
+    },
+    {
+      "id": "9559786cb569",
+      "value": "$28,798",
+      "context": "The line 30450-style claim is unavailable at $28,798.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30450-caregiver-infirm-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $28,798"
+      }
+    },
+    {
+      "id": "42f9c32ad07b",
+      "value": "33 percent",
+      "context": "For 2025 the indexation table's spouse-or-eligible-dependant maximum, when you are eligible for the caregiver amount and your own income is at or above the start of the 33 percent bracket, is $17,225.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints 33%"
+      }
+    },
+    {
+      "id": "22b82ae16191",
+      "value": "$17,225",
+      "context": "For 2025 the indexation table's spouse-or-eligible-dependant maximum, when you are eligible for the caregiver amount and your own income is at or above the start of the 33 percent bracket, is $17,225.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $17,225"
+      }
+    },
+    {
+      "id": "73265a3f12c2",
+      "value": "$14,538",
+      "context": "That equals the minimum basic personal amount of $14,538 plus the $2,687 caregiver amount.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $14,538"
+      }
+    },
+    {
+      "id": "35003204c935",
+      "value": "$2,687",
+      "context": "That equals the minimum basic personal amount of $14,538 plus the $2,687 caregiver amount.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $2,687"
+      }
+    },
+    {
+      "id": "c1ff554f30e4",
+      "value": "$8,601",
+      "context": "Subtract the other-infirm maximum of $8,601 and the remainder is $8,624, which is the bottom of the window on the line 30425 page .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30450-caregiver-infirm-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $8,601"
+      }
+    },
+    {
+      "id": "0f7f548a2a85",
+      "value": "$8,624,",
+      "context": "Subtract the other-infirm maximum of $8,601 and the remainder is $8,624, which is the bottom of the window on the line 30425 page .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30425-caregiver-spouse-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $8,624"
+      }
+    },
+    {
+      "id": "15e2650ab8f6",
+      "value": "$20,197",
+      "context": "Add the threshold of $20,197 to $8,601 and the sum is $28,798, which is the ceiling on the line 30450 page .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $20,197"
+      }
+    },
+    {
+      "id": "c88ee509b2d5",
+      "value": "$8,601",
+      "context": "Add the threshold of $20,197 to $8,601 and the sum is $28,798, which is the ceiling on the line 30450 page .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30450-caregiver-infirm-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $8,601"
+      }
+    },
+    {
+      "id": "43ee4a1bdf3c",
+      "value": "$28,798,",
+      "context": "Add the threshold of $20,197 to $8,601 and the sum is $28,798, which is the ceiling on the line 30450 page .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30450-caregiver-infirm-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $28,798"
+      }
+    },
+    {
+      "id": "33881dc5764f",
+      "value": "19",
+      "context": "A parent, on the line 30450 page, includes someone you were completely dependent on, and who had custody and control of you, when you were under 19.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30450-caregiver-infirm-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints 19"
+      }
+    },
+    {
+      "id": "a6e84e28fd1b",
+      "value": "18",
+      "context": "What can you claim for an infirm child under 18?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30499-30500-canada-caregiver-infirm-children-under-18-years.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints 18"
+      }
+    },
+    {
+      "id": "9135c8edc55d",
+      "value": "$2,687",
+      "context": "$2,687 for each eligible child on line 30500 for the 2025 tax year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30499-30500-canada-caregiver-infirm-children-under-18-years.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $2,687"
+      }
+    },
+    {
+      "id": "5cc26505e78b",
+      "value": "18",
+      "context": "The child has to be under 18 at the end of the year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30499-30500-canada-caregiver-infirm-children-under-18-years.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints 18"
+      }
+    },
+    {
+      "id": "319ad7fea537",
+      "value": "18",
+      "context": "The line 30500 page says Yukon is the only province or territory with its own caregiver amount for an infirm child under 18: residents of Yukon at year-end enter the federal line 30500 amount on line 58189 of Form YT428.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30499-30500-canada-caregiver-infirm-children-under-18-years.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints 18"
+      }
+    },
+    {
+      "id": "c341768a5a3d",
+      "value": "30400",
+      "context": "How do lines 30300, 30400, and 30425 fit together?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30400-amount-eligible-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints 30400"
+      }
+    },
+    {
+      "id": "e9cce77e1b4c",
+      "value": "30425",
+      "context": "How do lines 30300, 30400, and 30425 fit together?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30425-caregiver-spouse-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints 30425"
+      }
+    },
+    {
+      "id": "9e79e4dbc206",
+      "value": "30400",
+      "context": "Lines 30300 and 30400 are the spouse amount and the amount for an eligible dependant.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30400-amount-eligible-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints 30400"
+      }
+    },
+    {
+      "id": "b7e053120803",
+      "value": "$2,687",
+      "context": "The caregiver figure of $2,687 for 2025 raises the income ceiling on those lines.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30300-spouse-common-law-partner-amount.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $2,687"
+      }
+    },
+    {
+      "id": "1dc4fb950256",
+      "value": "$2,687",
+      "context": "The line 30300 page says you can claim the spouse or common-law partner amount if you supported them at any time in 2025 and their net income was less than your basic personal amount, or less than your basic personal amount plus $2,687 if they were dependent on you because of a mental or physical infirmity.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30300-spouse-common-law-partner-amount.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $2,687"
+      }
+    },
+    {
+      "id": "c058b49fee04",
+      "value": "$16,129",
+      "context": "For 2025 the indexation table sets the basic personal amount at $16,129 if your net income is at or below the start of the 29 percent bracket, and at $14,538 if your net income is at or above the start of the 33 percent bracket.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $16,129"
+      }
+    },
+    {
+      "id": "cc2fdf0afb30",
+      "value": "29 percent",
+      "context": "For 2025 the indexation table sets the basic personal amount at $16,129 if your net income is at or below the start of the 29 percent bracket, and at $14,538 if your net income is at or above the start of the 33 percent bracket.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints 29%"
+      }
+    },
+    {
+      "id": "96451cd6c4d3",
+      "value": "$14,538",
+      "context": "For 2025 the indexation table sets the basic personal amount at $16,129 if your net income is at or below the start of the 29 percent bracket, and at $14,538 if your net income is at or above the start of the 33 percent bracket.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $14,538"
+      }
+    },
+    {
+      "id": "43352141fab3",
+      "value": "33 percent",
+      "context": "For 2025 the indexation table sets the basic personal amount at $16,129 if your net income is at or below the start of the 29 percent bracket, and at $14,538 if your net income is at or above the start of the 33 percent bracket.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints 33%"
+      }
+    },
+    {
+      "id": "61a46ef2206b",
+      "value": "29 percent",
+      "context": "The 2025 rates page puts the 29 percent bracket at taxable income over $177,882 and the 33 percent bracket at taxable income over $253,414.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/last-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints 29%"
+      }
+    },
+    {
+      "id": "ce816f966b9d",
+      "value": "$177,882",
+      "context": "The 2025 rates page puts the 29 percent bracket at taxable income over $177,882 and the 33 percent bracket at taxable income over $253,414.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/last-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $177,882"
+      }
+    },
+    {
+      "id": "562e18ce9d69",
+      "value": "33 percent",
+      "context": "The 2025 rates page puts the 29 percent bracket at taxable income over $177,882 and the 33 percent bracket at taxable income over $253,414.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/last-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints 33%"
+      }
+    },
+    {
+      "id": "06eb7baeef53",
+      "value": "$253,414",
+      "context": "The 2025 rates page puts the 29 percent bracket at taxable income over $177,882 and the 33 percent bracket at taxable income over $253,414.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/last-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $253,414"
+      }
+    },
+    {
+      "id": "4eae8bf54d4e",
+      "value": "$18,816",
+      "context": "With the infirmity add-on, the indexation table's maximum is $18,816 at the low end and $17,225 at the high end.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $18,816"
+      }
+    },
+    {
+      "id": "87302f69a806",
+      "value": "$17,225",
+      "context": "With the infirmity add-on, the indexation table's maximum is $18,816 at the low end and $17,225 at the high end.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $17,225"
+      }
+    },
+    {
+      "id": "7bc8d2232fa7",
+      "value": "$16,129",
+      "context": "Those are $16,129 plus $2,687, and $14,538 plus $2,687.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $16,129"
+      }
+    },
+    {
+      "id": "c404221dc7a0",
+      "value": "$2,687,",
+      "context": "Those are $16,129 plus $2,687, and $14,538 plus $2,687.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $2,687"
+      }
+    },
+    {
+      "id": "50ce9ff05322",
+      "value": "$14,538",
+      "context": "Those are $16,129 plus $2,687, and $14,538 plus $2,687.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $14,538"
+      }
+    },
+    {
+      "id": "6b93c325226d",
+      "value": "$2,687",
+      "context": "Those are $16,129 plus $2,687, and $14,538 plus $2,687.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $2,687"
+      }
+    },
+    {
+      "id": "74585e3d503e",
+      "value": "18",
+      "context": "The dependant has to be your parent or grandparent, or your child, grandchild, brother, or sister who is under 18 or who has an impairment, and you have to have lived together in a home you maintained.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30499-30500-canada-caregiver-infirm-children-under-18-years.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints 18"
+      }
+    },
+    {
+      "id": "9bbdad8429ba",
+      "value": "September 18, 2026",
+      "context": "The line 30425 page , updated September 18, 2026, says you can claim it only if you can claim that person on line 30300 or line 30400, they are 18 or older, they have a mental or physical infirmity, and their 2025 net income was between $8,624 and $28,798.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30425-caregiver-spouse-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page date-modified is 2026-09-18, which is September 18, 2026"
+      }
+    },
+    {
+      "id": "af50b3aa20e0",
+      "value": "18",
+      "context": "The line 30425 page , updated September 18, 2026, says you can claim it only if you can claim that person on line 30300 or line 30400, they are 18 or older, they have a mental or physical infirmity, and their 2025 net income was between $8,624 and $28,798.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30425-caregiver-spouse-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "re-pointed to the line 30425 page, which says the person is 18 or older. page prints 18"
+      }
+    },
+    {
+      "id": "182d8e32cd5a",
+      "value": "$8,624",
+      "context": "The line 30425 page , updated September 18, 2026, says you can claim it only if you can claim that person on line 30300 or line 30400, they are 18 or older, they have a mental or physical infirmity, and their 2025 net income was between $8,624 and $28,798.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30425-caregiver-spouse-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $8,624"
+      }
+    },
+    {
+      "id": "897c44eec6ec",
+      "value": "$28,798",
+      "context": "The line 30425 page , updated September 18, 2026, says you can claim it only if you can claim that person on line 30300 or line 30400, they are 18 or older, they have a mental or physical infirmity, and their 2025 net income was between $8,624 and $28,798.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30425-caregiver-spouse-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $28,798"
+      }
+    },
+    {
+      "id": "32ce8ee1e91d",
+      "value": "January 20, 2026",
+      "context": "The overview page, which shows a modified date of January 20, 2026, lists \"$2,687 on line 30300\" and \"up to $8,601 on line 30425\" for a spouse, and the same pair for an eligible dependant 18 or older.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/canada-caregiver-amount.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page date-modified is 2026-01-20, which is January 20, 2026"
+      }
+    },
+    {
+      "id": "653f06ab1121",
+      "value": "$2,687",
+      "context": "The overview page, which shows a modified date of January 20, 2026, lists \"$2,687 on line 30300\" and \"up to $8,601 on line 30425\" for a spouse, and the same pair for an eligible dependant 18 or older.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/canada-caregiver-amount.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "re-pointed to the Canada caregiver credit overview, which is the page that lists the amount that way. page prints $2,687"
+      }
+    },
+    {
+      "id": "8185b1991989",
+      "value": "$8,601",
+      "context": "The overview page, which shows a modified date of January 20, 2026, lists \"$2,687 on line 30300\" and \"up to $8,601 on line 30425\" for a spouse, and the same pair for an eligible dependant 18 or older.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/canada-caregiver-amount.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "re-pointed to the Canada caregiver credit overview, which is the page that lists the amount that way. page prints $8,601"
+      }
+    },
+    {
+      "id": "cb9cff5b37ab",
+      "value": "18",
+      "context": "The overview page, which shows a modified date of January 20, 2026, lists \"$2,687 on line 30300\" and \"up to $8,601 on line 30425\" for a spouse, and the same pair for an eligible dependant 18 or older.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/canada-caregiver-amount.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "re-pointed to the Canada caregiver credit overview, which is the page that lists the amount that way. page prints 18"
+      }
+    },
+    {
+      "id": "c39fb88eacd3",
+      "value": "$2,687",
+      "context": "Read beside the later line pages, the $2,687 is the add-on to the income ceiling, not a flat amount you type on line 30300.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30300-spouse-common-law-partner-amount.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $2,687"
+      }
+    },
+    {
+      "id": "0d204e40ed1a",
+      "value": "$8,601",
+      "context": "The $8,601 matches the line 30450 maximum and the indexation row for other infirm dependants, not the $2,687 row the indexation table labels for a dependant spouse or eligible dependant.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30450-caregiver-infirm-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $8,601"
+      }
+    },
+    {
+      "id": "360e393ccf51",
+      "value": "$2,687",
+      "context": "The $8,601 matches the line 30450 maximum and the indexation row for other infirm dependants, not the $2,687 row the indexation table labels for a dependant spouse or eligible dependant.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30300-spouse-common-law-partner-amount.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $2,687"
+      }
+    },
+    {
+      "id": "02d5bf5ee8a6",
+      "value": "118",
+      "context": "Paragraph 118(1)(d) is a caregiver amount for a spouse or for a dependant who is 18 or older and who is dependent because of an infirmity: a dollar maximum minus the dependant's income above a threshold.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.html",
+      "sourceName": "Justice Laws",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints 118"
+      }
+    },
+    {
+      "id": "1b44fd32673b",
+      "value": "18",
+      "context": "Paragraph 118(1)(d) is a caregiver amount for a spouse or for a dependant who is 18 or older and who is dependent because of an infirmity: a dollar maximum minus the dependant's income above a threshold.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.html",
+      "sourceName": "Justice Laws",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "re-pointed to Income Tax Act section 118, which says the dependant has attained 18 years. page prints 18"
+      }
+    },
+    {
+      "id": "0a7c5ac7815a",
+      "value": "118",
+      "context": "Paragraph 118(1)(e) is an additional amount when you already claim that person under the spouse or eligible-dependant paragraph: the excess of the paragraph (d) amount over the spouse or eligible-dependant amount.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.html",
+      "sourceName": "Justice Laws",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints 118"
+      }
+    },
+    {
+      "id": "2c3f63a6db50",
+      "value": "$8,601",
+      "context": "You can claim up to $8,601 for each qualifying dependant for 2025, and the allowable amount is reduced based on that dependant's net income.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30450-caregiver-infirm-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $8,601"
+      }
+    },
+    {
+      "id": "40d4dd675fbd",
+      "value": "$28,798,",
+      "context": "The line 30450 page says their net income, line 23600 or an estimate if they do not file, must be less than $28,798, and that nobody else is claiming them on line 30300 or line 30400.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30450-caregiver-infirm-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $28,798"
+      }
+    },
+    {
+      "id": "66d46530a116",
+      "value": "18",
+      "context": "The dependant has to be 18 or older and dependent on you because of the infirmity.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30450-caregiver-infirm-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints 18"
+      }
+    },
+    {
+      "id": "86b43dfc2e6d",
+      "value": "$8,601",
+      "context": "The maximum is $8,601.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30450-caregiver-infirm-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $8,601"
+      }
+    },
+    {
+      "id": "98e8b111d0d0",
+      "value": "$20,197",
+      "context": "The indexation table's net income threshold for the Canada caregiver amount is $20,197 for 2025.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $20,197"
+      }
+    },
+    {
+      "id": "57e1f49c5d5d",
+      "value": "$28,798",
+      "context": "Income of $28,798 is $20,197 plus $8,601, so the formula is zero there, which matches the line page's rule that net income must be under $28,798.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30450-caregiver-infirm-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $28,798"
+      }
+    },
+    {
+      "id": "fc27a81b9b7a",
+      "value": "$20,197",
+      "context": "Income of $28,798 is $20,197 plus $8,601, so the formula is zero there, which matches the line page's rule that net income must be under $28,798.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $20,197"
+      }
+    },
+    {
+      "id": "ad6e6e01bc96",
+      "value": "$8,601,",
+      "context": "Income of $28,798 is $20,197 plus $8,601, so the formula is zero there, which matches the line page's rule that net income must be under $28,798.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30450-caregiver-infirm-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $8,601"
+      }
+    },
+    {
+      "id": "42ebd9077bc4",
+      "value": "$8,601",
+      "context": "Each row uses the 2025 line 30450 formula: $8,601 minus the amount by which the illustration net income exceeds $20,197, and not below zero.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30450-caregiver-infirm-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $8,601"
+      }
+    },
+    {
+      "id": "95aa7dbdb8c7",
+      "value": "$20,197,",
+      "context": "Each row uses the 2025 line 30450 formula: $8,601 minus the amount by which the illustration net income exceeds $20,197, and not below zero.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $20,197"
+      }
+    },
+    {
+      "id": "7711489df149",
+      "value": "$2,687",
+      "context": "Line 30500 stays $2,687 at every one of these incomes, because that page does not reduce the child's amount.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30499-30500-canada-caregiver-infirm-children-under-18-years.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $2,687"
+      }
+    },
+    {
+      "id": "84763ccb5350",
+      "value": "18",
+      "context": "Illustration net income Line 30500, infirm child under 18 Line 30450, other infirm dependant 18 or older Line 30425 window",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30499-30500-canada-caregiver-infirm-children-under-18-years.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints 18"
+      }
+    },
+    {
+      "id": "3e667d1fb73f",
+      "value": "$18,000",
+      "context": "$18,000 $2,687 $8,601.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "Illustration amount. The post labels the table or paragraph as an illustration, not a CRA figure."
+      }
+    },
+    {
+      "id": "77342983212f",
+      "value": "$2,687",
+      "context": "$18,000 $2,687 $8,601.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $2,687"
+      }
+    },
+    {
+      "id": "d586c613b0c1",
+      "value": "$8,601",
+      "context": "$18,000 $2,687 $8,601.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30450-caregiver-infirm-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $8,601"
+      }
+    },
+    {
+      "id": "8a7b7e8b3620",
+      "value": "$20,197",
+      "context": "Income is under the $20,197 threshold, so the excess is zero.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $20,197"
+      }
+    },
+    {
+      "id": "90dd0ac3a61c",
+      "value": "$18,000",
+      "context": "Met. $18,000 is between $8,624 and $28,798.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "Illustration amount. The post labels the table or paragraph as an illustration, not a CRA figure."
+      }
+    },
+    {
+      "id": "df8ab855c335",
+      "value": "$8,624",
+      "context": "Met. $18,000 is between $8,624 and $28,798.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30425-caregiver-spouse-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $8,624"
+      }
+    },
+    {
+      "id": "dc9e6c2894c7",
+      "value": "$28,798",
+      "context": "Met. $18,000 is between $8,624 and $28,798.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30425-caregiver-spouse-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $28,798"
+      }
+    },
+    {
+      "id": "4e2000a9ef79",
+      "value": "$24,000",
+      "context": "$24,000 $2,687 $4,798.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "Illustration amount. The post labels the table or paragraph as an illustration, not a CRA figure."
+      }
+    },
+    {
+      "id": "3e8650dd4031",
+      "value": "$2,687",
+      "context": "$24,000 $2,687 $4,798.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $2,687"
+      }
+    },
+    {
+      "id": "73ca27268d4d",
+      "value": "$4,798",
+      "context": "$24,000 $2,687 $4,798.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "Recomputed 2026-12-01: 8601 - (24000 - 20197) = 4798"
+      }
+    },
+    {
+      "id": "722f7a3bcd09",
+      "value": "$20,197",
+      "context": "The excess over $20,197 is $3,803, and $8,601 minus $3,803 is $4,798.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $20,197"
+      }
+    },
+    {
+      "id": "b9a0bb3ad9b1",
+      "value": "$3,803,",
+      "context": "The excess over $20,197 is $3,803, and $8,601 minus $3,803 is $4,798.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "Recomputed 2026-12-01: 24000 - 20197 = 3803"
+      }
+    },
+    {
+      "id": "c92bf6b30626",
+      "value": "$8,601",
+      "context": "The excess over $20,197 is $3,803, and $8,601 minus $3,803 is $4,798.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30450-caregiver-infirm-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $8,601"
+      }
+    },
+    {
+      "id": "196856a49b38",
+      "value": "$3,803",
+      "context": "The excess over $20,197 is $3,803, and $8,601 minus $3,803 is $4,798.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "Recomputed 2026-12-01: 24000 - 20197 = 3803"
+      }
+    },
+    {
+      "id": "bdcd730cab96",
+      "value": "$4,798",
+      "context": "The excess over $20,197 is $3,803, and $8,601 minus $3,803 is $4,798.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "Recomputed 2026-12-01: 8601 - (24000 - 20197) = 4798"
+      }
+    },
+    {
+      "id": "30d67b677fb8",
+      "value": "$28,000",
+      "context": "$28,000 $2,687 $798.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "Illustration amount. The post labels the table or paragraph as an illustration, not a CRA figure."
+      }
+    },
+    {
+      "id": "f53c080b2241",
+      "value": "$2,687",
+      "context": "$28,000 $2,687 $798.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $2,687"
+      }
+    },
+    {
+      "id": "bbf55ac73369",
+      "value": "$798",
+      "context": "$28,000 $2,687 $798.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "Recomputed 2026-12-01: 8601 - (28000 - 20197) = 798"
+      }
+    },
+    {
+      "id": "51d6fb1d3a72",
+      "value": "$7,803,",
+      "context": "The excess is $7,803, and $8,601 minus $7,803 is $798.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "Recomputed 2026-12-01: 28000 - 20197 = 7803"
+      }
+    },
+    {
+      "id": "7c25d4970c4e",
+      "value": "$8,601",
+      "context": "The excess is $7,803, and $8,601 minus $7,803 is $798.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30450-caregiver-infirm-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $8,601"
+      }
+    },
+    {
+      "id": "2c24b324795e",
+      "value": "$7,803",
+      "context": "The excess is $7,803, and $8,601 minus $7,803 is $798.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "Recomputed 2026-12-01: 28000 - 20197 = 7803"
+      }
+    },
+    {
+      "id": "efd9730d2896",
+      "value": "$798",
+      "context": "The excess is $7,803, and $8,601 minus $7,803 is $798.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "Recomputed 2026-12-01: 8601 - (28000 - 20197) = 798"
+      }
+    },
+    {
+      "id": "e129dfe1c14f",
+      "value": "$28,798",
+      "context": "Still under $28,798.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30450-caregiver-infirm-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $28,798"
+      }
+    },
+    {
+      "id": "0c23db0c64c6",
+      "value": "$28,798",
+      "context": "$28,798 $2,687 $0.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30450-caregiver-infirm-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $28,798"
+      }
+    },
+    {
+      "id": "ad4587ae9529",
+      "value": "$2,687",
+      "context": "$28,798 $2,687 $0.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $2,687"
+      }
+    },
+    {
+      "id": "afea4952fe0a",
+      "value": "$0",
+      "context": "$28,798 $2,687 $0.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "Recomputed 2026-12-01: 8601 - (28798 - 20197) = 0"
+      }
+    },
+    {
+      "id": "39d983a0d4f7",
+      "value": "$28,798,",
+      "context": "The line 30450 page requires income under $28,798, so this income does not qualify there.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30450-caregiver-infirm-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $28,798"
+      }
+    },
+    {
+      "id": "dafa4c3745f6",
+      "value": "$32,000",
+      "context": "$32,000 $2,687 Not available.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "Illustration amount. The post labels the table or paragraph as an illustration, not a CRA figure."
+      }
+    },
+    {
+      "id": "c3d13bf972f0",
+      "value": "$2,687",
+      "context": "$32,000 $2,687 Not available.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $2,687"
+      }
+    },
+    {
+      "id": "8e46cedf5a1e",
+      "value": "$28,798",
+      "context": "Income is not under $28,798.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30450-caregiver-infirm-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $28,798"
+      }
+    },
+    {
+      "id": "483d7456ec9a",
+      "value": "$24,000",
+      "context": "The same illustration income of $24,000 against the 2026 indexed figures is a different claim.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "Illustration amount. The post labels the table or paragraph as an illustration, not a CRA figure."
+      }
+    },
+    {
+      "id": "6a1193f6315e",
+      "value": "$20,601",
+      "context": "The 2026 threshold is $20,601 and the 2026 maximum for other infirm dependants is $8,773, so the excess is $3,399 and the result is $5,374.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $20,601"
+      }
+    },
+    {
+      "id": "727243822c7d",
+      "value": "$8,773,",
+      "context": "The 2026 threshold is $20,601 and the 2026 maximum for other infirm dependants is $8,773, so the excess is $3,399 and the result is $5,374.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $8,773"
+      }
+    },
+    {
+      "id": "091deec5256a",
+      "value": "$3,399",
+      "context": "The 2026 threshold is $20,601 and the 2026 maximum for other infirm dependants is $8,773, so the excess is $3,399 and the result is $5,374.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "Recomputed 2026-12-01: 24000 - 20601 = 3399"
+      }
+    },
+    {
+      "id": "b1bb07615c04",
+      "value": "$5,374",
+      "context": "The 2026 threshold is $20,601 and the 2026 maximum for other infirm dependants is $8,773, so the excess is $3,399 and the result is $5,374.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "Recomputed 2026-12-01: 8773 - (24000 - 20601) = 5374"
+      }
+    },
+    {
+      "id": "1ecdb26765ab",
+      "value": "$260,000",
+      "context": "Take an illustration claimant with taxable income of $260,000 in 2025, which is over the $253,414 start of the 33 percent bracket, so the basic personal amount is the minimum $14,538.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "Illustration amount. The post labels the table or paragraph as an illustration, not a CRA figure."
+      }
+    },
+    {
+      "id": "fd0ca8f4a92d",
+      "value": "$253,414",
+      "context": "Take an illustration claimant with taxable income of $260,000 in 2025, which is over the $253,414 start of the 33 percent bracket, so the basic personal amount is the minimum $14,538.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/last-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $253,414"
+      }
+    },
+    {
+      "id": "7e925ea9c560",
+      "value": "33 percent",
+      "context": "Take an illustration claimant with taxable income of $260,000 in 2025, which is over the $253,414 start of the 33 percent bracket, so the basic personal amount is the minimum $14,538.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/last-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints 33%"
+      }
+    },
+    {
+      "id": "4f69fbd6b455",
+      "value": "$14,538",
+      "context": "Take an illustration claimant with taxable income of $260,000 in 2025, which is over the $253,414 start of the 33 percent bracket, so the basic personal amount is the minimum $14,538.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $14,538"
+      }
+    },
+    {
+      "id": "1348f40d4452",
+      "value": "$14,538",
+      "context": "The infirmity ceiling for line 30300 is $14,538 plus $2,687, which is $17,225.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $14,538"
+      }
+    },
+    {
+      "id": "a47b6e76cbcf",
+      "value": "$2,687,",
+      "context": "The infirmity ceiling for line 30300 is $14,538 plus $2,687, which is $17,225.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30300-spouse-common-law-partner-amount.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $2,687"
+      }
+    },
+    {
+      "id": "5549335412ec",
+      "value": "$17,225",
+      "context": "The infirmity ceiling for line 30300 is $14,538 plus $2,687, which is $17,225.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $17,225"
+      }
+    },
+    {
+      "id": "91b6c17c747f",
+      "value": "$24,000",
+      "context": "An illustration spouse with net income of $24,000 is over that ceiling, so line 30300 is not available on the line 30300 income test.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "Illustration amount. The post labels the table or paragraph as an illustration, not a CRA figure."
+      }
+    },
+    {
+      "id": "af9a0b00ff1f",
+      "value": "$24,000",
+      "context": "The same $24,000 is inside the line 30425 window, but the line 30425 page also requires that you be eligible to claim the person on line 30300 or 30400.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "Illustration amount. The post labels the table or paragraph as an illustration, not a CRA figure."
+      }
+    },
+    {
+      "id": "39df0d99af21",
+      "value": "30400",
+      "context": "The same $24,000 is inside the line 30425 window, but the line 30425 page also requires that you be eligible to claim the person on line 30300 or 30400.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30400-amount-eligible-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints 30400"
+      }
+    },
+    {
+      "id": "c4753e78f94b",
+      "value": "30400",
+      "context": "The person is then a line 30450 dependant only if they are not your spouse and nobody claims them on line 30300 or 30400.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30400-amount-eligible-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints 30400"
+      }
+    },
+    {
+      "id": "0113f3493e31",
+      "value": "18",
+      "context": "For a child under 18 the statement also has to confirm that the child is, and will likely continue to be, dependent on others for a long and continuous period of indefinite duration because of the infirmity, and that the child needs much more help with personal needs and care than other children of the same age.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30499-30500-canada-caregiver-infirm-children-under-18-years.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints 18"
+      }
+    },
+    {
+      "id": "2a5ac36f0378",
+      "value": "$4,798,",
+      "context": "On the illustration row where the 2025 result is $4,798, a split still has to add to no more than $4,798, not to $8,601.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "Recomputed 2026-12-01: 8601 - (24000 - 20197) = 4798"
+      }
+    },
+    {
+      "id": "af223a2c46e9",
+      "value": "$8,601",
+      "context": "On the illustration row where the 2025 result is $4,798, a split still has to add to no more than $4,798, not to $8,601.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30450-caregiver-infirm-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $8,601"
+      }
+    },
+    {
+      "id": "7d462a26271f",
+      "value": "18",
+      "context": "The eligible-dependant amount is line 30400, and it is what makes an impaired dependant 18 or older eligible for the line 30425 add-on.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30425-caregiver-spouse-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "re-pointed to the line 30425 page, which states the age for that amount. page prints 18"
+      }
+    },
+    {
+      "id": "9341245fc55b",
+      "value": "$26,562",
+      "context": "The CRA's 2025 Ontario tax instructions say you may claim the Ontario caregiver amount for an eligible relative who was dependent on you because of a mental or physical impairment at any time in the year, and that the dependant's net income must be less than $26,562.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/tax-packages-years/general-income-tax-benefit-package/ontario/5006-pc.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $26,562"
+      }
+    },
+    {
+      "id": "864b4f1d6192",
+      "value": "18",
+      "context": "An eligible relative is a dependant 18 or older before the end of the year who is your or your spouse's or common-law partner's child or grandchild, or a parent, grandparent, brother, sister, aunt, uncle, niece, or nephew who was resident in Canada at any time in the year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/tax-packages-years/general-income-tax-benefit-package/ontario/5006-pc.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "re-pointed to the 2025 Ontario instructions, which define an eligible relative as 18 or older. page prints 18"
+      }
+    },
+    {
+      "id": "9d100b709735",
+      "value": "18",
+      "context": "You can claim it if the federal rules are met for line 30400 for an impaired dependant 18 or older, or for line 30450.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/tax-packages-years/general-income-tax-benefit-package/ontario/5006-pc.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "re-pointed to the 2025 Ontario instructions, which state that age for the provincial test. page prints 18"
+      }
+    },
+    {
+      "id": "a9f8f24f91f0",
+      "value": "18",
+      "context": "Canada caregiver amount for a child under 18, a dependant spouse, or an eligible dependant $2,687 $2,740 $2,812",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30499-30500-canada-caregiver-infirm-children-under-18-years.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints 18"
+      }
+    },
+    {
+      "id": "616a791cf76d",
+      "value": "$2,687",
+      "context": "Canada caregiver amount for a child under 18, a dependant spouse, or an eligible dependant $2,687 $2,740 $2,812",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30499-30500-canada-caregiver-infirm-children-under-18-years.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $2,687"
+      }
+    },
+    {
+      "id": "f333fc753034",
+      "value": "$2,740",
+      "context": "Canada caregiver amount for a child under 18, a dependant spouse, or an eligible dependant $2,687 $2,740 $2,812",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $2,740"
+      }
+    },
+    {
+      "id": "18af350f4bd4",
+      "value": "$2,812",
+      "context": "Canada caregiver amount for a child under 18, a dependant spouse, or an eligible dependant $2,687 $2,740 $2,812",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $2,812"
+      }
+    },
+    {
+      "id": "8ba0b1dc35fb",
+      "value": "18",
+      "context": "Maximum for other infirm dependants age 18 or older $8,601 $8,773 $9,001",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30450-caregiver-infirm-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints 18"
+      }
+    },
+    {
+      "id": "fd195c32810d",
+      "value": "$8,601",
+      "context": "Maximum for other infirm dependants age 18 or older $8,601 $8,773 $9,001",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30450-caregiver-infirm-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $8,601"
+      }
+    },
+    {
+      "id": "967eb5297d3c",
+      "value": "$8,773",
+      "context": "Maximum for other infirm dependants age 18 or older $8,601 $8,773 $9,001",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $8,773"
+      }
+    },
+    {
+      "id": "fe28f220edf6",
+      "value": "$9,001",
+      "context": "Maximum for other infirm dependants age 18 or older $8,601 $8,773 $9,001",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $9,001"
+      }
+    },
+    {
+      "id": "cf6fe6ca4454",
+      "value": "$20,197",
+      "context": "Net income threshold $20,197 $20,601 $21,136",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $20,197"
+      }
+    },
+    {
+      "id": "fbd9ca14f6b4",
+      "value": "$20,601",
+      "context": "Net income threshold $20,197 $20,601 $21,136",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $20,601"
+      }
+    },
+    {
+      "id": "813fd7d8ee20",
+      "value": "$21,136",
+      "context": "Net income threshold $20,197 $20,601 $21,136",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $21,136"
+      }
+    },
+    {
+      "id": "622ff25db5d2",
+      "value": "$28,798",
+      "context": "Income where the other-infirm maximum reaches zero (threshold plus maximum) $28,798 $29,374 $30,137",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30450-caregiver-infirm-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $28,798"
+      }
+    },
+    {
+      "id": "b0aeeb7b70cb",
+      "value": "$29,374",
+      "context": "Income where the other-infirm maximum reaches zero (threshold plus maximum) $28,798 $29,374 $30,137",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "Recomputed 2026-12-01: 20601 + 8773 = 29374"
+      }
+    },
+    {
+      "id": "17bdce97cffe",
+      "value": "$30,137",
+      "context": "Income where the other-infirm maximum reaches zero (threshold plus maximum) $28,798 $29,374 $30,137",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "Recomputed 2026-12-01: 21136 + 9001 = 30137"
+      }
+    },
+    {
+      "id": "e3ee31ea4118",
+      "value": "29 percent",
+      "context": "Basic personal amount, maximum, income at or below the 29 percent bracket $16,129 $16,452 $16,879",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints 29%"
+      }
+    },
+    {
+      "id": "c3ec8db5a560",
+      "value": "$16,129",
+      "context": "Basic personal amount, maximum, income at or below the 29 percent bracket $16,129 $16,452 $16,879",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $16,129"
+      }
+    },
+    {
+      "id": "7d0b857fafca",
+      "value": "$16,452",
+      "context": "Basic personal amount, maximum, income at or below the 29 percent bracket $16,129 $16,452 $16,879",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $16,452"
+      }
+    },
+    {
+      "id": "04c2a7d527f2",
+      "value": "$16,879",
+      "context": "Basic personal amount, maximum, income at or below the 29 percent bracket $16,129 $16,452 $16,879",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $16,879"
+      }
+    },
+    {
+      "id": "803147975927",
+      "value": "33 percent",
+      "context": "Basic personal amount, minimum, income at or above the 33 percent bracket $14,538 $14,829 $15,214",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints 33%"
+      }
+    },
+    {
+      "id": "2079d088f344",
+      "value": "$14,538",
+      "context": "Basic personal amount, minimum, income at or above the 33 percent bracket $14,538 $14,829 $15,214",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $14,538"
+      }
+    },
+    {
+      "id": "29292123db37",
+      "value": "$14,829",
+      "context": "Basic personal amount, minimum, income at or above the 33 percent bracket $14,538 $14,829 $15,214",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $14,829"
+      }
+    },
+    {
+      "id": "9a3271dd3c39",
+      "value": "$15,214",
+      "context": "Basic personal amount, minimum, income at or above the 33 percent bracket $14,538 $14,829 $15,214",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $15,214"
+      }
+    },
+    {
+      "id": "9901fc946fd7",
+      "value": "$18,816",
+      "context": "Spouse or eligible dependant maximum if eligible for the caregiver amount, low end $18,816 $19,192 $19,691",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $18,816"
+      }
+    },
+    {
+      "id": "7744178f8190",
+      "value": "$19,192",
+      "context": "Spouse or eligible dependant maximum if eligible for the caregiver amount, low end $18,816 $19,192 $19,691",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $19,192"
+      }
+    },
+    {
+      "id": "4ad9238ee622",
+      "value": "$19,691",
+      "context": "Spouse or eligible dependant maximum if eligible for the caregiver amount, low end $18,816 $19,192 $19,691",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $19,691"
+      }
+    },
+    {
+      "id": "e752fd9d39b5",
+      "value": "33 percent",
+      "context": "Same maximum at the 33 percent bracket $17,225 $17,569 $18,026",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints 33%"
+      }
+    },
+    {
+      "id": "116e95cfd550",
+      "value": "$17,225",
+      "context": "Same maximum at the 33 percent bracket $17,225 $17,569 $18,026",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $17,225"
+      }
+    },
+    {
+      "id": "5645b62895d5",
+      "value": "$17,569",
+      "context": "Same maximum at the 33 percent bracket $17,225 $17,569 $18,026",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $17,569"
+      }
+    },
+    {
+      "id": "581145860dac",
+      "value": "$18,026",
+      "context": "Same maximum at the 33 percent bracket $17,225 $17,569 $18,026",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $18,026"
+      }
+    },
+    {
+      "id": "80cb8eb7cdba",
+      "value": "$28,798",
+      "context": "The 2025 zero of $28,798 is also that sum, and it is the figure the line 30450 page prints.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30450-caregiver-infirm-dependant.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $28,798"
+      }
+    },
+    {
+      "id": "77beee1cbcf3",
+      "value": "$2,687",
+      "context": "The low-end spouse maximums equal that year's maximum basic personal amount plus that year's $2,687-style caregiver amount.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30300-spouse-common-law-partner-amount.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints $2,687"
+      }
+    },
+    {
+      "id": "fb28ca8784d8",
+      "value": "14 percent",
+      "context": "The 2026 federal credit, when there is tax to absorb it, uses the lowest rate on the 2026 rates page , which is 14 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints 14%"
+      }
+    },
+    {
+      "id": "1b403249a6b2",
+      "value": "14.5 percent",
+      "context": "The 2025 credit uses 14.5 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/last-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 a (fresh, not the drafter)",
+        "note": "page prints 14.5%"
+      }
+    }
+  ]
+}

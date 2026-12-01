@@ -1103,7 +1103,7 @@ export const taxesClusterPosts: TaxPost[] = [
         <li><a href="https://www.canada.ca/en/department-finance/services/publications/report-impact-reducing-lowest-marginal-personal-income-tax-rate-non-refundable-tax-credits.html">Department of Finance, June 2026: lowest rate of 14 percent on non-refundable credits</a></li>
     </ul>
 
-        <p><strong>Related:</strong> <a href="/blog/seniors-tax-credits-canada/">Tax credits for seniors: age amount, pension amount and more</a></p>
+        <p><strong>Related:</strong> <a href="/blog/seniors-tax-credits-canada/">Tax credits for seniors: age amount, pension amount and more</a> &middot; <a href="/blog/canada-caregiver-credit-canada/">Canada caregiver credit: who qualifies and how much you can claim</a> &middot; <a href="/blog/child-care-expense-deduction-canada/">Child care expense deduction: limits, who claims and what counts</a></p>
 
     <div class="cta-section">
         <p><strong>The credit is 14 percent of what clears the threshold, not the receipt total.</strong></p>

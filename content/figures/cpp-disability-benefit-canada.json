@@ -1,0 +1,1590 @@
+{
+  "slug": "cpp-disability-benefit-canada",
+  "publishDate": "2026-12-01",
+  "figures": [
+    {
+      "id": "c4cd03016e39",
+      "value": "$1,741.20",
+      "context": "For 2026 the maximum is $1,741.20 a month.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Service Canada: CPP monthly payment amounts",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Payment-amounts table: 2026 disability maximum $1,741.20. The amount page and the overview print the same 2026 maximum."
+      }
+    },
+    {
+      "id": "9d2f8f61541c",
+      "value": "18",
+      "context": "You qualify if you are between 18 and 65, the disability is severe and prolonged, and your Canada Pension Plan contributions meet the test Service Canada applies to the years before work stopped.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/eligibility.html",
+      "sourceName": "Service Canada: CPP disability eligibility",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Eligibility page: you must be between 18 and 65. A person who recently turned 65 is still encouraged to apply."
+      }
+    },
+    {
+      "id": "4c0b6a67919a",
+      "value": "65",
+      "context": "You qualify if you are between 18 and 65, the disability is severe and prolonged, and your Canada Pension Plan contributions meet the test Service Canada applies to the years before work stopped.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/eligibility.html",
+      "sourceName": "Service Canada: CPP disability eligibility",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Eligibility page: you must be between 18 and 65. A person who recently turned 65 is still encouraged to apply."
+      }
+    },
+    {
+      "id": "322fe68cac4a",
+      "value": "$1,236.32",
+      "context": "The average for new beneficiaries in July 2026 is $1,236.32, on the payment-amounts page .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Service Canada: CPP monthly payment amounts",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Payment-amounts table: average amount for new beneficiaries (July 2026) $1,236.32. The overview uses the same July 2026 label. The amount page still says October 2025 for this dollar."
+      }
+    },
+    {
+      "id": "1aed4baac5ec",
+      "value": "25",
+      "context": "The usual contribution test, on the toolkit , is 4 of the last 6 years, or 3 of those 6 years with at least 25 years of contributions in total.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/pension-plan-disability-benefits/reports/toolkit.html",
+      "sourceName": "ESDC: CPP disability toolkit",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Toolkit: enough contributions include at least 25 years, with 3 of the last 6 years."
+      }
+    },
+    {
+      "id": "1cc29998a33e",
+      "value": "$610.46",
+      "context": "The 2026 payment is a flat $610.46, on the amount page , plus an amount tied to contributions.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/benefit-amount.html",
+      "sourceName": "Service Canada: CPP disability benefit amount",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Amount page: basic monthly amount (2026) $610.46."
+      }
+    },
+    {
+      "id": "4968ca972588",
+      "value": "$1,130.74",
+      "context": "At the maximum, that second piece is $1,130.74, our subtraction.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Independent arithmetic: 1741.20 - 610.46 = 1130.74. Not a third figure Service Canada prints. Checker recomputed on 2026-12-01: recomputed 1130.74."
+      }
+    },
+    {
+      "id": "aa67d60f80fd",
+      "value": "120",
+      "context": "Other files are aimed at 120 calendar days.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/apply.html",
+      "sourceName": "Service Canada: CPP disability apply",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Apply page: a decision within 120 calendar days, also called 4 months."
+      }
+    },
+    {
+      "id": "e78945309d5c",
+      "value": "65",
+      "context": "At 65 the disability benefit becomes a retirement pension on its own.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/receive-benefits.html",
+      "sourceName": "Service Canada: CPP disability, receiving",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Receiving page: at age 65 the disability benefit automatically changes to a retirement pension, and that pension is less."
+      }
+    },
+    {
+      "id": "e84e6c9d1afd",
+      "value": "90",
+      "context": "You ask for a reconsideration within 90 days of receiving the decision, on the reconsideration page , then appeal to the Social Security Tribunal within 90 days of the new decision.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/request-reconsideration.html",
+      "sourceName": "Service Canada: CPP reconsideration",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Reconsideration page: 90 days to appeal the new decision to the Social Security Tribunal, which is independent of Service Canada."
+      }
+    },
+    {
+      "id": "70d0c0d315bb",
+      "value": "18",
+      "context": "The age band on that page is between 18 and 65.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/eligibility.html",
+      "sourceName": "Service Canada: CPP disability eligibility",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Eligibility page: you must be between 18 and 65. A person who recently turned 65 is still encouraged to apply."
+      }
+    },
+    {
+      "id": "d9be446990e7",
+      "value": "65",
+      "context": "The age band on that page is between 18 and 65.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/eligibility.html",
+      "sourceName": "Service Canada: CPP disability eligibility",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Eligibility page: you must be between 18 and 65. A person who recently turned 65 is still encouraged to apply."
+      }
+    },
+    {
+      "id": "78e382bf4cdf",
+      "value": "18",
+      "context": "The overview says the payment is for someone over 18 and under 65 who is unable to work because of a disability.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit.html",
+      "sourceName": "Service Canada: CPP disability overview",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Overview: a monthly payment if you are over 18 and under 65 and unable to work because of a disability."
+      }
+    },
+    {
+      "id": "4ffc7a39ce39",
+      "value": "65",
+      "context": "The overview says the payment is for someone over 18 and under 65 who is unable to work because of a disability.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit.html",
+      "sourceName": "Service Canada: CPP disability overview",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Overview: a monthly payment if you are over 18 and under 65 and unable to work because of a disability."
+      }
+    },
+    {
+      "id": "c69ea685df13",
+      "value": "65",
+      "context": "A person who recently turned 65 is still encouraged to apply, because a retroactive payment may remain.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/eligibility.html",
+      "sourceName": "Service Canada: CPP disability eligibility",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Eligibility page: you must be between 18 and 65. A person who recently turned 65 is still encouraged to apply."
+      }
+    },
+    {
+      "id": "51169de60d5c",
+      "value": "15",
+      "context": "Someone already on a CPP retirement pension for less than 15 months may still qualify for this benefit.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/eligibility.html",
+      "sourceName": "Service Canada: CPP disability eligibility",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Eligibility page: a CPP retirement pension received for less than 15 months can still be tested for this benefit. More than 15 months is pointed to the post-retirement disability benefit."
+      }
+    },
+    {
+      "id": "d58fd3c18a24",
+      "value": "15",
+      "context": "Someone who has been on that pension for more than 15 months is pointed to the post-retirement disability benefit, and an application for the disability benefit is also considered for that other payment.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/eligibility.html",
+      "sourceName": "Service Canada: CPP disability eligibility",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Eligibility page: a CPP retirement pension received for less than 15 months can still be tested for this benefit. More than 15 months is pointed to the post-retirement disability benefit."
+      }
+    },
+    {
+      "id": "74963abc65bf",
+      "value": "$20,971.45",
+      "context": "It says a substantially gainful job is work where a person earns, or is capable of earning, an amount equal to or more than the maximum annual CPP disability pension, and for 2026 it prints $20,971.45.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/pension-plan-disability-benefits/reports/toolkit.html",
+      "sourceName": "ESDC: CPP disability toolkit",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Toolkit eligibility text: for 2026 a substantially gainful job is earnings equal to or more than the maximum annual CPP disability pension, printed as $20,971.45. The glossary's 12-times formula is not multiplied out on the page."
+      }
+    },
+    {
+      "id": "137edf8402f0",
+      "value": "12",
+      "context": "The glossary on the same page describes the test as more than 12 times the maximum monthly amount and does not multiply that out.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/pension-plan-disability-benefits/reports/toolkit.html",
+      "sourceName": "ESDC: CPP disability toolkit",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Toolkit glossary: substantially gainful if earnings are more than 12 times the maximum monthly amount. The glossary does not print the product."
+      }
+    },
+    {
+      "id": "36144f52718c",
+      "value": "$20,971.45",
+      "context": "That product is not stated as $20,971.45, and this article does not treat twelve times the January monthly maximum as the toolkit's line.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/pension-plan-disability-benefits/reports/toolkit.html",
+      "sourceName": "ESDC: CPP disability toolkit",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Toolkit eligibility text: for 2026 a substantially gainful job is earnings equal to or more than the maximum annual CPP disability pension, printed as $20,971.45. The glossary's 12-times formula is not multiplied out on the page."
+      }
+    },
+    {
+      "id": "eb0e38ccf855",
+      "value": "25",
+      "context": "The CPP disability toolkit says you have enough if you contributed in 4 of the last 6 years, or for at least 25 years including 3 of the last 6 years, or you received CPP disability benefits in the past, are reapplying, and contributed every year since that benefit ended.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/pension-plan-disability-benefits/reports/toolkit.html",
+      "sourceName": "ESDC: CPP disability toolkit",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Toolkit: enough contributions include at least 25 years, with 3 of the last 6 years."
+      }
+    },
+    {
+      "id": "cea1e506bf64",
+      "value": "65",
+      "context": "How to file for that pension, including the automatic change at 65 from a disability benefit, is how to apply for CPP .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/receive-benefits.html",
+      "sourceName": "Service Canada: CPP disability, receiving",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Receiving page: at age 65 the disability benefit automatically changes to a retirement pension, and that pension is less."
+      }
+    },
+    {
+      "id": "a3041c006b97",
+      "value": "$610.46",
+      "context": "Two parts, on the amount page : a basic monthly amount of $610.46 for 2026, plus an additional amount based on how much you contributed.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/benefit-amount.html",
+      "sourceName": "Service Canada: CPP disability benefit amount",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Amount page: basic monthly amount (2026) $610.46."
+      }
+    },
+    {
+      "id": "de165d13ccff",
+      "value": "$1,741.20",
+      "context": "The maximum monthly payment for 2026 is $1,741.20.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Service Canada: CPP monthly payment amounts",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Payment-amounts table: 2026 disability maximum $1,741.20. The amount page and the overview print the same 2026 maximum."
+      }
+    },
+    {
+      "id": "275549deafe0",
+      "value": "$1,236.32",
+      "context": "The same page lists an average monthly amount for new beneficiaries, as of October 2025, of $1,236.32, and it says neither the maximum nor the average is guaranteed.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/benefit-amount.html",
+      "sourceName": "Service Canada: CPP disability benefit amount",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Amount page: average for new beneficiaries $1,236.32, labelled as of October 2025. The July 2026 label is on the payment-amounts page and the overview, not here."
+      }
+    },
+    {
+      "id": "27fdb75415a6",
+      "value": "$1,236.32",
+      "context": "The CPP payment-amounts page , which is the table this article treats as the current published pair, labels the average for new beneficiaries as July 2026 and prints $1,236.32, with a 2026 maximum of $1,741.20.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Service Canada: CPP monthly payment amounts",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Payment-amounts table: average amount for new beneficiaries (July 2026) $1,236.32. The overview uses the same July 2026 label. The amount page still says October 2025 for this dollar."
+      }
+    },
+    {
+      "id": "491c0e7d1e08",
+      "value": "$1,741.20",
+      "context": "The CPP payment-amounts page , which is the table this article treats as the current published pair, labels the average for new beneficiaries as July 2026 and prints $1,236.32, with a 2026 maximum of $1,741.20.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Service Canada: CPP monthly payment amounts",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Payment-amounts table: 2026 disability maximum $1,741.20. The amount page and the overview print the same 2026 maximum."
+      }
+    },
+    {
+      "id": "502d2cd6df4f",
+      "value": "December 22, 2026",
+      "context": "The next payment date on the overview is December 22, 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit.html",
+      "sourceName": "Service Canada: CPP disability overview",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Overview: next payment date December 22, 2026."
+      }
+    },
+    {
+      "id": "8ab8159e9afb",
+      "value": "$610.46",
+      "context": "Subtracting the flat $610.46 from the $1,741.20 maximum leaves $1,130.74.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/benefit-amount.html",
+      "sourceName": "Service Canada: CPP disability benefit amount",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Amount page: basic monthly amount (2026) $610.46."
+      }
+    },
+    {
+      "id": "c9940987682a",
+      "value": "$1,741.20",
+      "context": "Subtracting the flat $610.46 from the $1,741.20 maximum leaves $1,130.74.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Service Canada: CPP monthly payment amounts",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Payment-amounts table: 2026 disability maximum $1,741.20. The amount page and the overview print the same 2026 maximum."
+      }
+    },
+    {
+      "id": "4f74d47cb705",
+      "value": "$1,130.74",
+      "context": "Subtracting the flat $610.46 from the $1,741.20 maximum leaves $1,130.74.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Independent arithmetic: 1741.20 - 610.46 = 1130.74. Not a third figure Service Canada prints. Checker recomputed on 2026-12-01: recomputed 1130.74."
+      }
+    },
+    {
+      "id": "b9c45d8c3e67",
+      "value": "$1,741.20",
+      "context": "Twelve times $1,741.20 is $20,894.40, also our multiplication, for a year at the maximum.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Service Canada: CPP monthly payment amounts",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Payment-amounts table: 2026 disability maximum $1,741.20. The amount page and the overview print the same 2026 maximum."
+      }
+    },
+    {
+      "id": "71f054e62eae",
+      "value": "$20,894.40",
+      "context": "Twelve times $1,741.20 is $20,894.40, also our multiplication, for a year at the maximum.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Independent arithmetic: 1741.20 x 12 = 20894.40, a year at the January 2026 monthly maximum. Checker recomputed on 2026-12-01: recomputed 20894.40."
+      }
+    },
+    {
+      "id": "0e75c0a1476f",
+      "value": "$1,756.14",
+      "context": "The amount page states a maximum of $1,756.14 as of January 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/benefit-amount.html",
+      "sourceName": "Service Canada: CPP disability benefit amount",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Amount page: combined disability benefit and survivor's pension maximum $1,756.14 as of January 2026."
+      }
+    },
+    {
+      "id": "19cadc5aa055",
+      "value": "$1,756.14",
+      "context": "The payment-amounts table shows the same $1,756.14 as the 2026 maximum for a combined survivor's pension and disability benefit.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Service Canada: CPP monthly payment amounts",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Payment-amounts table: 2026 maximum for a combined survivor's pension and disability benefit is $1,756.14."
+      }
+    },
+    {
+      "id": "a6457296b965",
+      "value": "$1,741.20",
+      "context": "At the 2026 CPP disability maximum, $1,741.20 is the flat $610.46 plus $1,130.74 from contributions, our subtraction, or $20,894.40 over 12 months.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Service Canada: CPP monthly payment amounts",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Payment-amounts table: 2026 disability maximum $1,741.20. The amount page and the overview print the same 2026 maximum."
+      }
+    },
+    {
+      "id": "2da904888c33",
+      "value": "$610.46",
+      "context": "At the 2026 CPP disability maximum, $1,741.20 is the flat $610.46 plus $1,130.74 from contributions, our subtraction, or $20,894.40 over 12 months.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/benefit-amount.html",
+      "sourceName": "Service Canada: CPP disability benefit amount",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Amount page: basic monthly amount (2026) $610.46."
+      }
+    },
+    {
+      "id": "83bac455f113",
+      "value": "$1,130.74",
+      "context": "At the 2026 CPP disability maximum, $1,741.20 is the flat $610.46 plus $1,130.74 from contributions, our subtraction, or $20,894.40 over 12 months.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Independent arithmetic: 1741.20 - 610.46 = 1130.74. Not a third figure Service Canada prints. Checker recomputed on 2026-12-01: recomputed 1130.74."
+      }
+    },
+    {
+      "id": "5aeda14790a6",
+      "value": "$20,894.40",
+      "context": "At the 2026 CPP disability maximum, $1,741.20 is the flat $610.46 plus $1,130.74 from contributions, our subtraction, or $20,894.40 over 12 months.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Independent arithmetic: 1741.20 x 12 = 20894.40, a year at the January 2026 monthly maximum. Checker recomputed on 2026-12-01: recomputed 20894.40."
+      }
+    },
+    {
+      "id": "9d92d0fb1503",
+      "value": "12",
+      "context": "At the 2026 CPP disability maximum, $1,741.20 is the flat $610.46 plus $1,130.74 from contributions, our subtraction, or $20,894.40 over 12 months.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "The 12 is the number of months used to turn the monthly maximum into a year. 1741.20 x 12 = 20894.40. Checker recomputed on 2026-12-01: month count."
+      }
+    },
+    {
+      "id": "4d9a1e0460c8",
+      "value": "$204.20",
+      "context": "The Canada Disability Benefit maximum for July 2026 to June 2027 is $204.20 a month and is not taxable.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/disability/canada-disability-benefit/amount.html",
+      "sourceName": "Service Canada: Canada Disability Benefit amount",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Canada Disability Benefit amount page: maximum $204.20 a month for July 2026 to June 2027, from 2025 family net income."
+      }
+    },
+    {
+      "id": "31fc30ab6e43",
+      "value": "18",
+      "context": "Between 18 and 65. 2026 maximum $1,741.20 a month.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/eligibility.html",
+      "sourceName": "Service Canada: CPP disability eligibility",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Eligibility page: you must be between 18 and 65. A person who recently turned 65 is still encouraged to apply."
+      }
+    },
+    {
+      "id": "c311c6d4af4b",
+      "value": "65",
+      "context": "Between 18 and 65. 2026 maximum $1,741.20 a month.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/eligibility.html",
+      "sourceName": "Service Canada: CPP disability eligibility",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Eligibility page: you must be between 18 and 65. A person who recently turned 65 is still encouraged to apply."
+      }
+    },
+    {
+      "id": "21bec712bc3e",
+      "value": "$1,741.20",
+      "context": "Between 18 and 65. 2026 maximum $1,741.20 a month.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Service Canada: CPP monthly payment amounts",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Payment-amounts table: 2026 disability maximum $1,741.20. The amount page and the overview print the same 2026 maximum."
+      }
+    },
+    {
+      "id": "5c3c848bbb3e",
+      "value": "$1,236.32",
+      "context": "July 2026 average for new beneficiaries $1,236.32.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Service Canada: CPP monthly payment amounts",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Payment-amounts table: average amount for new beneficiaries (July 2026) $1,236.32. The overview uses the same July 2026 label. The amount page still says October 2025 for this dollar."
+      }
+    },
+    {
+      "id": "e5639541352b",
+      "value": "$610.46",
+      "context": "Flat piece $610.46.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/benefit-amount.html",
+      "sourceName": "Service Canada: CPP disability benefit amount",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Amount page: basic monthly amount (2026) $610.46."
+      }
+    },
+    {
+      "id": "674b257e5e64",
+      "value": "$204.20",
+      "context": "Maximum $204.20 a month for July 2026 to June 2027, from 2025 family net income.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/disability/canada-disability-benefit/amount.html",
+      "sourceName": "Service Canada: Canada Disability Benefit amount",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Canada Disability Benefit amount page: maximum $204.20 a month for July 2026 to June 2027, from 2025 family net income."
+      }
+    },
+    {
+      "id": "9e502ee02acc",
+      "value": "$204.20",
+      "context": "The Canada Disability Benefit figures are on the amount page : $204.20 a month for July 2026 to June 2027, calculated from the 2025 return.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/disability/canada-disability-benefit/amount.html",
+      "sourceName": "Service Canada: Canada Disability Benefit amount",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Canada Disability Benefit amount page: maximum $204.20 a month for July 2026 to June 2027, from 2025 family net income."
+      }
+    },
+    {
+      "id": "a51f92afc069",
+      "value": "65",
+      "context": "Service Canada's post-retirement disability page says it is for someone under 65 who is already receiving the CPP retirement pension and then becomes disabled, and that the other eligibility criteria match the disability pension.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-post-retirement-disability-benefit.html",
+      "sourceName": "Service Canada: post-retirement disability benefit",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Post-retirement disability page: under 65, already on the retirement pension, flat rate $610.46 for 2026, paid until 65."
+      }
+    },
+    {
+      "id": "5c4540cd9000",
+      "value": "$610.46",
+      "context": "For 2026 the amount is $610.46.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/benefit-amount.html",
+      "sourceName": "Service Canada: CPP disability benefit amount",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Amount page: basic monthly amount (2026) $610.46."
+      }
+    },
+    {
+      "id": "b3bc017001e9",
+      "value": "65",
+      "context": "It is paid on top of the retirement pension until 65.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-post-retirement-disability-benefit.html",
+      "sourceName": "Service Canada: post-retirement disability benefit",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Post-retirement disability page: the flat rate is paid in addition to the retirement pension until age 65."
+      }
+    },
+    {
+      "id": "fef118722ab1",
+      "value": "65",
+      "context": "At 65 the post-retirement disability payment stops and the retirement pension continues.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-post-retirement-disability-benefit.html",
+      "sourceName": "Service Canada: post-retirement disability benefit",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Post-retirement disability page: under 65, already on the retirement pension, flat rate $610.46 for 2026, paid until 65."
+      }
+    },
+    {
+      "id": "d4cea6b64cf1",
+      "value": "60",
+      "context": "Ages 60 to 64 on the Allowance are the Allowance and the Allowance for the Survivor .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/receive-benefits.html",
+      "sourceName": "Service Canada: CPP disability, receiving",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Receiving page: a spouse or common-law partner may be eligible for the Allowance if they are 60 to 64."
+      }
+    },
+    {
+      "id": "655c8f091fbb",
+      "value": "64",
+      "context": "Ages 60 to 64 on the Allowance are the Allowance and the Allowance for the Survivor .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/receive-benefits.html",
+      "sourceName": "Service Canada: CPP disability, receiving",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Receiving page: a spouse or common-law partner may be eligible for the Allowance if they are 60 to 64."
+      }
+    },
+    {
+      "id": "bec409875e9c",
+      "value": "$307.81",
+      "context": "For 2026 the maximum is $307.81 a month under 18, $307.81 for a student aged 18 to 25 in school full time, and $153.91 for a student in that age range attending part time.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-childrens-benefit.html",
+      "sourceName": "Service Canada: CPP children's benefit",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Children's benefit page: 2026 maximum $307.81 under 18 and for a full-time student 18 to 25, and $153.91 part time. Payment-amounts table shows the same dollars as average and maximum."
+      }
+    },
+    {
+      "id": "7b8c4b983a39",
+      "value": "18",
+      "context": "For 2026 the maximum is $307.81 a month under 18, $307.81 for a student aged 18 to 25 in school full time, and $153.91 for a student in that age range attending part time.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-childrens-benefit.html",
+      "sourceName": "Service Canada: CPP children's benefit",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Children's benefit page: under 18 the person with decision-making responsibility applies; a student 18 to 25 applies and files ISP-1402."
+      }
+    },
+    {
+      "id": "283bc20719eb",
+      "value": "25",
+      "context": "For 2026 the maximum is $307.81 a month under 18, $307.81 for a student aged 18 to 25 in school full time, and $153.91 for a student in that age range attending part time.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-childrens-benefit.html",
+      "sourceName": "Service Canada: CPP children's benefit",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Children's benefit page: under 18 the person with decision-making responsibility applies; a student 18 to 25 applies and files ISP-1402."
+      }
+    },
+    {
+      "id": "9ab0cb17a2b6",
+      "value": "$153.91",
+      "context": "For 2026 the maximum is $307.81 a month under 18, $307.81 for a student aged 18 to 25 in school full time, and $153.91 for a student in that age range attending part time.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-childrens-benefit.html",
+      "sourceName": "Service Canada: CPP children's benefit",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Children's benefit page: 2026 maximum $307.81 under 18 and for a full-time student 18 to 25, and $153.91 part time. Payment-amounts table shows the same dollars as average and maximum."
+      }
+    },
+    {
+      "id": "d3890a92b55e",
+      "value": "18",
+      "context": "Under 18, the person with decision-making responsibility applies, using the form for children of a disabled contributor, ISP-1152, or the online path inside the disability application.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-childrens-benefit.html",
+      "sourceName": "Service Canada: CPP children's benefit",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Children's benefit page: under 18 the person with decision-making responsibility applies; a student 18 to 25 applies and files ISP-1402."
+      }
+    },
+    {
+      "id": "7d267811b83d",
+      "value": "18",
+      "context": "From 18 to 25 the student applies and files school attendance on ISP-1402.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-childrens-benefit.html",
+      "sourceName": "Service Canada: CPP children's benefit",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Children's benefit page: under 18 the person with decision-making responsibility applies; a student 18 to 25 applies and files ISP-1402."
+      }
+    },
+    {
+      "id": "33011feed4ce",
+      "value": "25",
+      "context": "From 18 to 25 the student applies and files school attendance on ISP-1402.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-childrens-benefit.html",
+      "sourceName": "Service Canada: CPP children's benefit",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Children's benefit page: under 18 the person with decision-making responsibility applies; a student 18 to 25 applies and files ISP-1402."
+      }
+    },
+    {
+      "id": "e3087162ea8d",
+      "value": "18",
+      "context": "The payment goes to the disabled contributor for a child under 18 who lives with them, and directly to the student from 18 to 25.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-childrens-benefit.html",
+      "sourceName": "Service Canada: CPP children's benefit",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Children's benefit page: under 18 the person with decision-making responsibility applies; a student 18 to 25 applies and files ISP-1402."
+      }
+    },
+    {
+      "id": "3f778b760e9e",
+      "value": "25",
+      "context": "The payment goes to the disabled contributor for a child under 18 who lives with them, and directly to the student from 18 to 25.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-childrens-benefit.html",
+      "sourceName": "Service Canada: CPP children's benefit",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Children's benefit page: under 18 the person with decision-making responsibility applies; a student 18 to 25 applies and files ISP-1402."
+      }
+    },
+    {
+      "id": "9c7ad4b1a94a",
+      "value": "65",
+      "context": "If the disability benefit stops, the child's payment can stop too, with one exception the receiving page states: if you turn 65 and the child's benefit is still active when the disability benefit converts to a retirement pension, it may continue while the child remains eligible.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/receive-benefits.html",
+      "sourceName": "Service Canada: CPP disability, receiving",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Receiving page: if the benefit converts at 65, a child's benefit that is still active may continue while the child remains eligible."
+      }
+    },
+    {
+      "id": "5e3ccca5c2f8",
+      "value": "11",
+      "context": "The receiving page says that if you qualify, the benefit starts 4 months after the disability was found to be severe and prolonged, and that you may receive up to 11 months of payments retroactively from the date the application was received.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/receive-benefits.html",
+      "sourceName": "Service Canada: CPP disability, receiving",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Receiving page: up to 11 months of payments retroactively from the date the application was received."
+      }
+    },
+    {
+      "id": "8ed2e7dd9b04",
+      "value": "$175",
+      "context": "Service Canada pays up to $175 to the practitioner for the medical form.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/apply.html",
+      "sourceName": "Service Canada: CPP disability apply",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Apply page: Service Canada pays up to $175 to the practitioner for the medical form."
+      }
+    },
+    {
+      "id": "082b39e033ea",
+      "value": "$175",
+      "context": "Anything above $175 is yours to pay.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/apply.html",
+      "sourceName": "Service Canada: CPP disability apply",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Apply page: Service Canada pays up to $175 to the practitioner for the medical form."
+      }
+    },
+    {
+      "id": "a4bb6a25e7b0",
+      "value": "120",
+      "context": "Service Canada aims to decide within 120 calendar days, which the apply page also calls 4 months.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/apply.html",
+      "sourceName": "Service Canada: CPP disability apply",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Apply page: a decision within 120 calendar days, also called 4 months."
+      }
+    },
+    {
+      "id": "a99c2302790e",
+      "value": "30",
+      "context": "A grave condition, described as a rapidly progressive medical condition with a high probability of meeting the eligibility criteria, is aimed at 30 calendar days.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/apply.html",
+      "sourceName": "Service Canada: CPP disability apply",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Apply page: a confirmed grave condition is aimed at 30 calendar days."
+      }
+    },
+    {
+      "id": "902c84e87b6c",
+      "value": "120",
+      "context": "The after-you-apply page summarizes the same three tracks as 120 days, 5 days for a terminal illness, and 30 days for a grave condition, and it says priority processing is only for files that are eligible.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/after-apply.html",
+      "sourceName": "Service Canada: CPP disability after you apply",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "After-you-apply page: regular processing 120 days."
+      }
+    },
+    {
+      "id": "47c91736879a",
+      "value": "30",
+      "context": "The after-you-apply page summarizes the same three tracks as 120 days, 5 days for a terminal illness, and 30 days for a grave condition, and it says priority processing is only for files that are eligible.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/after-apply.html",
+      "sourceName": "Service Canada: CPP disability after you apply",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "After-you-apply page: grave condition, 30 days. Priority processing is for eligible files only."
+      }
+    },
+    {
+      "id": "949bf300b326",
+      "value": "60",
+      "context": "Alzheimer's disease with early onset under 60, amyotrophic lateral sclerosis, frontotemporal dementia, Huntington disease, muscular dystrophy with adult onset, Parkinson's disease, primary cerebellar degeneration, progressive polyneuropathy, quadriplegia and quadriparesis, schizophrenia, vascular dementia.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/apply.html",
+      "sourceName": "Service Canada: CPP disability apply",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Apply page grave-condition list: Alzheimer's disease (early onset, less than age 60)."
+      }
+    },
+    {
+      "id": "d76b1d59243a",
+      "value": "90",
+      "context": "You have 90 days from the date you receive the decision letter to ask for a reconsideration.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/after-apply.html",
+      "sourceName": "Service Canada: CPP disability after you apply",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "After-you-apply page: 90 days from the date you receive the decision letter to ask for a reconsideration."
+      }
+    },
+    {
+      "id": "f22da98de4f6",
+      "value": "90",
+      "context": "If you disagree with that new decision, you have 90 days to appeal to the Social Security Tribunal .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/request-reconsideration.html",
+      "sourceName": "Service Canada: CPP reconsideration",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Reconsideration page: 90 days to appeal the new decision to the Social Security Tribunal, which is independent of Service Canada."
+      }
+    },
+    {
+      "id": "78cdc89f6044",
+      "value": "20",
+      "context": "Box 20 is total CPP or QPP benefits and goes on line 11400 of the 2025 return.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-11400-cpp-qpp-benefits.html",
+      "sourceName": "CRA: line 11400, CPP or QPP benefits",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "CRA line 11400, benefits received in 2025: box 16 and box 17 are included in box 20. Box 16 goes on line 11410 and is not added to line 11400 again."
+      }
+    },
+    {
+      "id": "ecf3ea39f606",
+      "value": "16",
+      "context": "Box 16 is the disability benefit, it is already inside box 20, and it goes on line 11410.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-11400-cpp-qpp-benefits.html",
+      "sourceName": "CRA: line 11400, CPP or QPP benefits",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "CRA line 11400, benefits received in 2025: box 16 and box 17 are included in box 20. Box 16 goes on line 11410 and is not added to line 11400 again."
+      }
+    },
+    {
+      "id": "ab212254c03d",
+      "value": "20",
+      "context": "Box 16 is the disability benefit, it is already inside box 20, and it goes on line 11410.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-11400-cpp-qpp-benefits.html",
+      "sourceName": "CRA: line 11400, CPP or QPP benefits",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "CRA line 11400, benefits received in 2025: box 16 and box 17 are included in box 20. Box 16 goes on line 11410 and is not added to line 11400 again."
+      }
+    },
+    {
+      "id": "1427ceb8063c",
+      "value": "16",
+      "context": "The page says not to add box 16 into line 11400 a second time.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-11400-cpp-qpp-benefits.html",
+      "sourceName": "CRA: line 11400, CPP or QPP benefits",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "CRA line 11400, benefits received in 2025: box 16 and box 17 are included in box 20. Box 16 goes on line 11410 and is not added to line 11400 again."
+      }
+    },
+    {
+      "id": "7ca9c21b17da",
+      "value": "17",
+      "context": "Box 17 is the child benefit and is also inside box 20.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-11400-cpp-qpp-benefits.html",
+      "sourceName": "CRA: line 11400, CPP or QPP benefits",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "CRA line 11400, benefits received in 2025: box 16 and box 17 are included in box 20. Box 16 goes on line 11410 and is not added to line 11400 again."
+      }
+    },
+    {
+      "id": "d7f16f487420",
+      "value": "20",
+      "context": "Box 17 is the child benefit and is also inside box 20.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-11400-cpp-qpp-benefits.html",
+      "sourceName": "CRA: line 11400, CPP or QPP benefits",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "CRA line 11400, benefits received in 2025: box 16 and box 17 are included in box 20. Box 16 goes on line 11410 and is not added to line 11400 again."
+      }
+    },
+    {
+      "id": "61e8f9fbbc16",
+      "value": "65",
+      "context": "What happens if you work, go to school, or turn 65?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/receive-benefits.html",
+      "sourceName": "Service Canada: CPP disability, receiving",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Receiving page: at age 65 the disability benefit automatically changes to a retirement pension, and that pension is less."
+      }
+    },
+    {
+      "id": "7b51b0c6e958",
+      "value": "$7,400",
+      "context": "The receiving page says to contact Service Canada when you return to work and earn over $7,400 before tax in 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/receive-benefits.html",
+      "sourceName": "Service Canada: CPP disability, receiving",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Receiving page 2026 earnings table. The middle cell is printed as $7,400-$20,971.54.09. The next row is $20,971.45 or above. The malformed cell is quoted, not repaired."
+      }
+    },
+    {
+      "id": "b6a334b9d101",
+      "value": "$7,400",
+      "context": "Below $7,400 there is no impact.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/receive-benefits.html",
+      "sourceName": "Service Canada: CPP disability, receiving",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Receiving page 2026 earnings table. The middle cell is printed as $7,400-$20,971.54.09. The next row is $20,971.45 or above. The malformed cell is quoted, not repaired."
+      }
+    },
+    {
+      "id": "3a54efeaea8e",
+      "value": "$20,971.45",
+      "context": "At $20,971.45 or above you are likely no longer eligible, because that level shows a capacity to work regularly.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/receive-benefits.html",
+      "sourceName": "Service Canada: CPP disability, receiving",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Receiving page 2026 earnings table. The middle cell is printed as $7,400-$20,971.54.09. The next row is $20,971.45 or above. The malformed cell is quoted, not repaired."
+      }
+    },
+    {
+      "id": "bf016e6fa5db",
+      "value": "$7,400",
+      "context": "The middle row is printed in the page source as the characters \"$7,400-$20,971.54.09\" and is described as a range that may affect benefits.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/receive-benefits.html",
+      "sourceName": "Service Canada: CPP disability, receiving",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Receiving page 2026 earnings table. The middle cell is printed as $7,400-$20,971.54.09. The next row is $20,971.45 or above. The malformed cell is quoted, not repaired."
+      }
+    },
+    {
+      "id": "30082ce1ec1c",
+      "value": "$20,971.54",
+      "context": "The middle row is printed in the page source as the characters \"$7,400-$20,971.54.09\" and is described as a range that may affect benefits.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/receive-benefits.html",
+      "sourceName": "Service Canada: CPP disability, receiving",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Receiving page 2026 earnings table. The middle cell is printed as $7,400-$20,971.54.09. The next row is $20,971.45 or above. The malformed cell is quoted, not repaired."
+      }
+    },
+    {
+      "id": "bd5624f1fdd9",
+      "value": "09",
+      "context": "The middle row is printed in the page source as the characters \"$7,400-$20,971.54.09\" and is described as a range that may affect benefits.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/receive-benefits.html",
+      "sourceName": "Service Canada: CPP disability, receiving",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Receiving page 2026 earnings table. The middle cell is printed as $7,400-$20,971.54.09. The next row is $20,971.45 or above. The malformed cell is quoted, not repaired."
+      }
+    },
+    {
+      "id": "bb46658b7a72",
+      "value": "15",
+      "context": "Volunteering or school of more than 15 hours a week for 4 months or longer has to be reported, including study time.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/receive-benefits.html",
+      "sourceName": "Service Canada: CPP disability, receiving",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Receiving page: contact Service Canada if volunteering or school is more than 15 hours a week for 4 months or longer. Under 15 hours a week is not reportable on that page."
+      }
+    },
+    {
+      "id": "75437fd26489",
+      "value": "15",
+      "context": "Under 15 hours a week does not, on that page, even if it lasts longer than 4 months.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/receive-benefits.html",
+      "sourceName": "Service Canada: CPP disability, receiving",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Receiving page: contact Service Canada if volunteering or school is more than 15 hours a week for 4 months or longer. Under 15 hours a week is not reportable on that page."
+      }
+    },
+    {
+      "id": "46cf8c5bb6d7",
+      "value": "65",
+      "context": "The benefit stops if you can work or study or volunteer on a regular basis, if you no longer meet the severe-and-prolonged test, or when you turn 65.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/receive-benefits.html",
+      "sourceName": "Service Canada: CPP disability, receiving",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Receiving page: at age 65 the disability benefit automatically changes to a retirement pension, and that pension is less."
+      }
+    },
+    {
+      "id": "488342ace458",
+      "value": "65",
+      "context": "At 65 it changes to a CPP retirement pension automatically, and that pension will be less than the disability benefit.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/receive-benefits.html",
+      "sourceName": "Service Canada: CPP disability, receiving",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Receiving page: at age 65 the disability benefit automatically changes to a retirement pension, and that pension is less."
+      }
+    },
+    {
+      "id": "7f49c6566940",
+      "value": "65",
+      "context": "The post-retirement disability benefit stops at 65 and the retirement pension continues.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-post-retirement-disability-benefit.html",
+      "sourceName": "Service Canada: post-retirement disability benefit",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Post-retirement disability page: under 65, already on the retirement pension, flat rate $610.46 for 2026, paid until 65."
+      }
+    },
+    {
+      "id": "11041e6d6997",
+      "value": "12",
+      "context": "You can cancel the disability benefit up to 12 months after the first payment, by a signed letter.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/receive-benefits.html",
+      "sourceName": "Service Canada: CPP disability, receiving",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Receiving page: you can cancel the CPP disability pension up to 12 months after the first payment."
+      }
+    },
+    {
+      "id": "c57f44e6cfca",
+      "value": "$204.20",
+      "context": "The Canada Disability Benefit uses the disability tax credit as its gate and pays a maximum of $204.20 a month for July 2026 to June 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/disability/canada-disability-benefit/amount.html",
+      "sourceName": "Service Canada: Canada Disability Benefit amount",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Canada Disability Benefit amount page: maximum $204.20 a month for July 2026 to June 2027, from 2025 family net income."
+      }
+    },
+    {
+      "id": "faaf8e7e5a63",
+      "value": "$1,741.20",
+      "context": "CPP disability uses the work test and the contribution test and pays up to $1,741.20 a month in 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Service Canada: CPP monthly payment amounts",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Payment-amounts table: 2026 disability maximum $1,741.20. The amount page and the overview print the same 2026 maximum."
+      }
+    },
+    {
+      "id": "e73ce2da81b4",
+      "value": "$610.46",
+      "context": "The amount page says your payment is the $610.46 flat amount plus an additional amount from your own contributions, and that $1,741.20 is the 2026 ceiling, not a promise.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/benefit-amount.html",
+      "sourceName": "Service Canada: CPP disability benefit amount",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Amount page: basic monthly amount (2026) $610.46."
+      }
+    },
+    {
+      "id": "0af3fb6b9fb3",
+      "value": "$1,741.20",
+      "context": "The amount page says your payment is the $610.46 flat amount plus an additional amount from your own contributions, and that $1,741.20 is the 2026 ceiling, not a promise.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/benefit-amount.html",
+      "sourceName": "Service Canada: CPP disability benefit amount",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Amount page: maximum monthly payment amount (2026) $1,741.20."
+      }
+    },
+    {
+      "id": "61b85f0ed6b7",
+      "value": "11",
+      "context": "The date the application is received still affects when payments start, including the limit of 11 months of retroactive payments.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/receive-benefits.html",
+      "sourceName": "Service Canada: CPP disability, receiving",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Receiving page: up to 11 months of payments retroactively from the date the application was received."
+      }
+    },
+    {
+      "id": "e4f901e46ed9",
+      "value": "65",
+      "context": "What happens at 65?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/receive-benefits.html",
+      "sourceName": "Service Canada: CPP disability, receiving",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Receiving page: at age 65 the disability benefit automatically changes to a retirement pension, and that pension is less."
+      }
+    }
+  ]
+}
