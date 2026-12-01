@@ -1,0 +1,24 @@
+{
+  "slug": "cpp-disability-benefit-canada",
+  "title": "CPP Disability Benefit: Who Qualifies, How Much and How to Apply",
+  "family": "core",
+  "category": "government-benefits",
+  "subcategory": "disability",
+  "targetQuery": "cpp disability benefit",
+  "secondaryQueries": [
+    "cpp disability eligibility",
+    "cpp disability amount 2026",
+    "cpp disability terminal illness",
+    "post-retirement disability benefit"
+  ],
+  "infoGain": "At the 2026 CPP disability maximum, $1,741.20 is the flat $610.46 plus $1,130.74 from contributions, our subtraction, or $20,894.40 over 12 months. The Canada Disability Benefit maximum for July 2026 to June 2027 is $204.20 a month and is not taxable. The disability tax credit is a non-refundable credit, not a monthly pension. A group LTD payment is set by the contract, which may drop once CPP disability is approved.",
+  "money": false,
+  "offers": [],
+  "ebook": "government-benefits-guide",
+  "publishDate": "2026-12-01",
+  "agentChecks": {
+    "2a": { "pass": true, "by": "cloud checker 2026-12-01 e (fresh)", "on": "2026-12-01", "note": "The paragraph under the hook states who qualifies, the 2026 maximum and the July 2026 average. Each question H2 and each FAQ heading is followed by a direct answer." },
+    "4a": { "pass": true, "by": "cloud checker 2026-12-01 e (fresh)", "on": "2026-12-01", "note": "No first-person experience, invented quotes, tests or review claims. The toolkit's named examples were not retold. The claim that people are approved and refused in both directions was removed. The incapacity time limit and form name were removed because the toolkit glossary read today does not print them." },
+    "6a": { "pass": null, "by": "cloud checker 2026-12-01 e (fresh)", "on": "2026-12-01", "note": "Not a money page. No offer markers and no how-we-picked section." }
+  }
+}
