@@ -8,14 +8,14 @@
       "context": "For October to December 2026 it is up to $1,448.06 a month.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
-      "sourceName": "Service Canada OAS payment amounts",
+      "sourceName": "Service Canada: OAS payment amounts, October to December 2026",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "OAS payment page, October to December 2026 maximums. Tables are maximums only. Partial OAS pensions are told not to use the tables."
       }
     },
     {
@@ -28,10 +28,10 @@
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "OAS payment page: Allowance and Allowance for the Survivor are for ages 60 to 64 in the October to December 2026 tables."
       }
     },
     {
@@ -44,10 +44,10 @@
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "OAS payment page: Allowance and Allowance for the Survivor are for ages 60 to 64 in the October to December 2026 tables."
       }
     },
     {
@@ -60,10 +60,10 @@
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "OAS payment page states the 10-year residence test since age 18 for the Allowance and the Allowance for the Survivor."
       }
     },
     {
@@ -76,10 +76,10 @@
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "OAS payment page states the 10-year residence test since age 18 for the Allowance and the Allowance for the Survivor."
       }
     },
     {
@@ -92,10 +92,10 @@
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "OAS payment page, October to December 2026 maximums. Tables are maximums only. Partial OAS pensions are told not to use the tables."
       }
     },
     {
@@ -108,10 +108,10 @@
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "OAS payment page, October to December 2026 maximums. Tables are maximums only. Partial OAS pensions are told not to use the tables."
       }
     },
     {
@@ -124,10 +124,10 @@
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "OAS payment page, October to December 2026 maximums. Tables are maximums only. Partial OAS pensions are told not to use the tables."
       }
     },
     {
@@ -140,74 +140,74 @@
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "OAS payment page, October to December 2026 maximums. Tables are maximums only. Partial OAS pensions are told not to use the tables."
       }
     },
     {
-      "id": "b683d224ee6e",
+      "id": "ea9875105287",
       "value": "60",
-      "context": "Both require age 60 to 64, Canadian citizenship or legal residence, and 10 years in Canada after age 18, unless a social security agreement fills a shorter residence record.",
+      "context": "Both require age 60 to 64 and 10 years in Canada after age 18, unless a social security agreement fills a shorter residence record.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/guaranteed-income-supplement/allowance/eligibility.html",
-      "sourceName": "Service Canada Allowance eligibility",
+      "sourceName": "Service Canada: Allowance eligibility",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Allowance eligibility page: you are 60 to 64."
       }
     },
     {
-      "id": "420aa071b113",
+      "id": "53d3c9b779fa",
       "value": "64",
-      "context": "Both require age 60 to 64, Canadian citizenship or legal residence, and 10 years in Canada after age 18, unless a social security agreement fills a shorter residence record.",
+      "context": "Both require age 60 to 64 and 10 years in Canada after age 18, unless a social security agreement fills a shorter residence record.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/guaranteed-income-supplement/allowance/eligibility.html",
-      "sourceName": "Service Canada Allowance eligibility",
+      "sourceName": "Service Canada: Allowance eligibility",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Allowance eligibility page: you are 60 to 64."
       }
     },
     {
-      "id": "01efacbb1789",
+      "id": "cae120550b74",
       "value": "10",
-      "context": "Both require age 60 to 64, Canadian citizenship or legal residence, and 10 years in Canada after age 18, unless a social security agreement fills a shorter residence record.",
+      "context": "Both require age 60 to 64 and 10 years in Canada after age 18, unless a social security agreement fills a shorter residence record.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/guaranteed-income-supplement/allowance/eligibility.html",
-      "sourceName": "Service Canada Allowance eligibility",
+      "sourceName": "Service Canada: Allowance eligibility",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Allowance eligibility page: fewer than 10 years since age 18 can still produce a partial benefit under a social security agreement. The page does not print that partial amount."
       }
     },
     {
-      "id": "90a1f3aec4a2",
+      "id": "79dc22a29d03",
       "value": "18",
-      "context": "Both require age 60 to 64, Canadian citizenship or legal residence, and 10 years in Canada after age 18, unless a social security agreement fills a shorter residence record.",
+      "context": "Both require age 60 to 64 and 10 years in Canada after age 18, unless a social security agreement fills a shorter residence record.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/guaranteed-income-supplement/allowance/eligibility.html",
-      "sourceName": "Service Canada Allowance eligibility",
+      "sourceName": "Service Canada: Allowance eligibility",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Allowance eligibility page: fewer than 10 years since age 18 can still produce a partial benefit under a social security agreement. The page does not print that partial amount."
       }
     },
     {
@@ -216,14 +216,14 @@
       "context": "The page does say benefits will rise 0.4% that quarter.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
-      "sourceName": "Service Canada OAS payment amounts",
+      "sourceName": "Service Canada: OAS payment amounts, October to December 2026",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "OAS payment page: benefits increased 1.4% for October to December 2026 (3.0% from October 2025 to October 2026) and will increase 0.4% for January to March 2027 (3.1% from January 2026 to January 2027). January to March 2027 dollar maximums are not printed."
       }
     },
     {
@@ -232,14 +232,14 @@
       "context": "File a return by April 30.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/guaranteed-income-supplement/allowance/while-receiving.html",
-      "sourceName": "Service Canada Allowance receiving",
+      "sourceName": "Service Canada: Allowance, receiving",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Allowance receiving page: file taxes by April 30 every year. The survivor receiving page says the same."
       }
     },
     {
@@ -247,15 +247,15 @@
       "value": "65",
       "context": "What happens at 65",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/eligibility.html",
-      "sourceName": "Service Canada CPP disability eligibility",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/guaranteed-income-supplement/allowance.html",
+      "sourceName": "Service Canada: Allowance overview",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Allowance overview: a person 65 or older is pointed to Old Age Security, including someone who never worked."
       }
     },
     {
@@ -268,10 +268,10 @@
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Allowance eligibility page: you are 60 to 64."
       }
     },
     {
@@ -284,10 +284,10 @@
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Allowance eligibility page: you are 60 to 64."
       }
     },
     {
@@ -300,10 +300,10 @@
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Allowance eligibility page, sponsorship rules effective October 1, 2025: parent and grandparent sponsorships extended from 10 to 20 years in every province except Quebec. The survivor eligibility page prints the same rule."
       }
     },
     {
@@ -316,10 +316,10 @@
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Allowance eligibility page: at least 10 years in Canada since age 18."
       }
     },
     {
@@ -327,15 +327,15 @@
       "value": "11",
       "context": "The overview shortens the partner test to someone who receives Old Age Security and is eligible for the supplement, and it says to apply 6 to 11 months before you turn 60, or as soon as possible if you are already in that age band.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
-      "sourceName": "Service Canada: CPP monthly payment amounts",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/guaranteed-income-supplement/allowance.html",
+      "sourceName": "Service Canada: Allowance overview",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Allowance overview: apply 6 to 11 months before you turn 60."
       }
     },
     {
@@ -348,10 +348,10 @@
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Allowance eligibility page: 60 to 64."
       }
     },
     {
@@ -364,10 +364,10 @@
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Survivor eligibility page: age 60 to 64, live in Canada, 10 years since age 18, income less than $31,152."
       }
     },
     {
@@ -380,10 +380,10 @@
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Survivor eligibility page: age 60 to 64, live in Canada, 10 years since age 18, income less than $31,152."
       }
     },
     {
@@ -391,15 +391,15 @@
       "value": "10",
       "context": "Its eligibility page requires that your spouse or common-law partner has died and you have not remarried or entered a new common-law relationship, that you are 60 to 64, that you are a Canadian citizen or a legal resident, that you have lived in Canada at least 10 years since age 18, that you are not under a sponsorship agreement, and that your annual income is less than $31,152.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/guaranteed-income-supplement/allowance-survivor/eligibility.html",
-      "sourceName": "Service Canada: Allowance for the Survivor eligibility",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/guaranteed-income-supplement/allowance/eligibility.html",
+      "sourceName": "Service Canada: Allowance eligibility",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Allowance eligibility page, sponsorship rules effective October 1, 2025: parent and grandparent sponsorships extended from 10 to 20 years in every province except Quebec. The survivor eligibility page prints the same rule."
       }
     },
     {
@@ -412,10 +412,10 @@
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Survivor eligibility page: lived in Canada at least 10 years since age 18, and you live in Canada."
       }
     },
     {
@@ -423,15 +423,15 @@
       "value": "$31,152",
       "context": "Its eligibility page requires that your spouse or common-law partner has died and you have not remarried or entered a new common-law relationship, that you are 60 to 64, that you are a Canadian citizen or a legal resident, that you have lived in Canada at least 10 years since age 18, that you are not under a sponsorship agreement, and that your annual income is less than $31,152.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/guaranteed-income-supplement/allowance-survivor/eligibility.html",
-      "sourceName": "Service Canada: Allowance for the Survivor eligibility",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts, October to December 2026",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "OAS payment page, October to December 2026 maximums. Tables are maximums only. Partial OAS pensions are told not to use the tables."
       }
     },
     {
@@ -439,15 +439,15 @@
       "value": "11",
       "context": "The overview says you have to apply, and that the application cannot be sent earlier than 11 months before your 60th birthday.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/guaranteed-income-supplement/allowance-survivor/eligibility.html",
-      "sourceName": "Service Canada: Allowance for the Survivor eligibility",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/guaranteed-income-supplement/allowance-survivor.html",
+      "sourceName": "Service Canada: Allowance for the Survivor overview",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Survivor overview: the application cannot be sent earlier than 11 months before the 60th birthday."
       }
     },
     {
@@ -455,15 +455,15 @@
       "value": "October 1, 2025",
       "context": "The eligibility page says that since October 1, 2025, parent and grandparent sponsorships run 20 years rather than 10 in every province except Quebec.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/guaranteed-income-supplement/allowance-survivor/eligibility.html",
-      "sourceName": "Service Canada: Allowance for the Survivor eligibility",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/guaranteed-income-supplement/allowance/eligibility.html",
+      "sourceName": "Service Canada: Allowance eligibility",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Allowance eligibility page, sponsorship rules effective October 1, 2025: parent and grandparent sponsorships extended from 10 to 20 years in every province except Quebec. The survivor eligibility page prints the same rule."
       }
     },
     {
@@ -471,15 +471,15 @@
       "value": "20",
       "context": "The eligibility page says that since October 1, 2025, parent and grandparent sponsorships run 20 years rather than 10 in every province except Quebec.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/benefit-amount.html",
-      "sourceName": "Service Canada: CPP disability benefit amount",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/guaranteed-income-supplement/allowance/eligibility.html",
+      "sourceName": "Service Canada: Allowance eligibility",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Allowance eligibility page, sponsorship rules effective October 1, 2025: parent and grandparent sponsorships extended from 10 to 20 years in every province except Quebec. The survivor eligibility page prints the same rule."
       }
     },
     {
@@ -487,15 +487,15 @@
       "value": "10",
       "context": "The eligibility page says that since October 1, 2025, parent and grandparent sponsorships run 20 years rather than 10 in every province except Quebec.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/benefit-amount.html",
-      "sourceName": "Service Canada: CPP disability benefit amount",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/guaranteed-income-supplement/allowance/eligibility.html",
+      "sourceName": "Service Canada: Allowance eligibility",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Allowance eligibility page, sponsorship rules effective October 1, 2025: parent and grandparent sponsorships extended from 10 to 20 years in every province except Quebec. The survivor eligibility page prints the same rule."
       }
     },
     {
@@ -503,15 +503,15 @@
       "value": "10",
       "context": "Fewer than 10 years of residence since age 18 can still produce a partial benefit if you lived or worked in a country that has a social security agreement with Canada.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/guaranteed-income-supplement/allowance/eligibility.html",
-      "sourceName": "Service Canada Allowance eligibility",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts, October to December 2026",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "OAS payment page: a partial pension is at least 10 years and less than 40 years in Canada after age 18. Do not use the maximum tables for a partial pension."
       }
     },
     {
@@ -519,15 +519,15 @@
       "value": "18",
       "context": "Fewer than 10 years of residence since age 18 can still produce a partial benefit if you lived or worked in a country that has a social security agreement with Canada.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/guaranteed-income-supplement/allowance/eligibility.html",
-      "sourceName": "Service Canada Allowance eligibility",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts, October to December 2026",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "OAS payment page: a partial pension is at least 10 years and less than 40 years in Canada after age 18. Do not use the maximum tables for a partial pension."
       }
     },
     {
@@ -540,10 +540,10 @@
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "OAS payment page: a partial pension is at least 10 years and less than 40 years in Canada after age 18. Do not use the maximum tables for a partial pension."
       }
     },
     {
@@ -556,10 +556,10 @@
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "OAS payment page: a partial pension is at least 10 years and less than 40 years in Canada after age 18. Do not use the maximum tables for a partial pension."
       }
     },
     {
@@ -572,10 +572,10 @@
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "OAS payment page: a partial pension is at least 10 years and less than 40 years in Canada after age 18. Do not use the maximum tables for a partial pension."
       }
     },
     {
@@ -584,14 +584,14 @@
       "context": "Less than $42,768, combined Up to $1,448.06",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
-      "sourceName": "Service Canada OAS payment amounts",
+      "sourceName": "Service Canada: OAS payment amounts, October to December 2026",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "OAS payment page, October to December 2026 maximums. Tables are maximums only. Partial OAS pensions are told not to use the tables."
       }
     },
     {
@@ -600,14 +600,14 @@
       "context": "Less than $42,768, combined Up to $1,448.06",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
-      "sourceName": "Service Canada OAS payment amounts",
+      "sourceName": "Service Canada: OAS payment amounts, October to December 2026",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "OAS payment page, October to December 2026 maximums. Tables are maximums only. Partial OAS pensions are told not to use the tables."
       }
     },
     {
@@ -616,14 +616,14 @@
       "context": "GIS for the partner in that same couple Less than $42,768, combined Up to $685.56",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
-      "sourceName": "Service Canada OAS payment amounts",
+      "sourceName": "Service Canada: OAS payment amounts, October to December 2026",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "OAS payment page, October to December 2026 maximums. Tables are maximums only. Partial OAS pensions are told not to use the tables."
       }
     },
     {
@@ -632,14 +632,14 @@
       "context": "GIS for the partner in that same couple Less than $42,768, combined Up to $685.56",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
-      "sourceName": "Service Canada OAS payment amounts",
+      "sourceName": "Service Canada: OAS payment amounts, October to December 2026",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "OAS payment page, October to December 2026 maximums. Tables are maximums only. Partial OAS pensions are told not to use the tables."
       }
     },
     {
@@ -648,14 +648,14 @@
       "context": "Allowance for the Survivor Less than $31,152, the survivor's own income Up to $1,726.18",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
-      "sourceName": "Service Canada OAS payment amounts",
+      "sourceName": "Service Canada: OAS payment amounts, October to December 2026",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "OAS payment page, October to December 2026 maximums. Tables are maximums only. Partial OAS pensions are told not to use the tables."
       }
     },
     {
@@ -664,14 +664,14 @@
       "context": "Allowance for the Survivor Less than $31,152, the survivor's own income Up to $1,726.18",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
-      "sourceName": "Service Canada OAS payment amounts",
+      "sourceName": "Service Canada: OAS payment amounts, October to December 2026",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "OAS payment page, October to December 2026 maximums. Tables are maximums only. Partial OAS pensions are told not to use the tables."
       }
     },
     {
@@ -680,14 +680,14 @@
       "context": "GIS, single, widowed or divorced, for comparison once someone is 65 Less than $23,112 Up to $1,138.90",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
-      "sourceName": "Service Canada OAS payment amounts",
+      "sourceName": "Service Canada: OAS payment amounts, October to December 2026",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "OAS payment page: single, widowed or divorced GIS, for someone 65 or older, less than $23,112, up to $1,138.90 for October to December 2026."
       }
     },
     {
@@ -696,14 +696,14 @@
       "context": "GIS, single, widowed or divorced, for comparison once someone is 65 Less than $23,112 Up to $1,138.90",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
-      "sourceName": "Service Canada OAS payment amounts",
+      "sourceName": "Service Canada: OAS payment amounts, October to December 2026",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "OAS payment page, October to December 2026 maximums. Tables are maximums only. Partial OAS pensions are told not to use the tables."
       }
     },
     {
@@ -712,14 +712,14 @@
       "context": "GIS, single, widowed or divorced, for comparison once someone is 65 Less than $23,112 Up to $1,138.90",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
-      "sourceName": "Service Canada OAS payment amounts",
+      "sourceName": "Service Canada: OAS payment amounts, October to December 2026",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "OAS payment page, October to December 2026 maximums. Tables are maximums only. Partial OAS pensions are told not to use the tables."
       }
     },
     {
@@ -732,10 +732,10 @@
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Allowance amount page, October to December 2026: combined income less than $42,768, up to $1,448.06. The maximum is not guaranteed."
       }
     },
     {
@@ -748,10 +748,10 @@
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Allowance amount page, October to December 2026: combined income less than $42,768, up to $1,448.06. The maximum is not guaranteed."
       }
     },
     {
@@ -759,15 +759,15 @@
       "value": "$1,448.06",
       "context": "The Allowance overview prints \"up to $1,448.06/month\" where the partner receives the supplement and full Old Age Security.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/guaranteed-income-supplement/allowance/benefit-amount.html",
-      "sourceName": "Service Canada: Allowance amount",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/guaranteed-income-supplement/allowance.html",
+      "sourceName": "Service Canada: Allowance overview",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Allowance overview: up to $1,448.06 a month where the partner receives the supplement and full Old Age Security."
       }
     },
     {
@@ -775,15 +775,15 @@
       "value": "$1,726.18",
       "context": "The survivor overview prints \"up to $1,726.18/month.\" Both overviews list the next payment date as December 22, 2026.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
-      "sourceName": "Service Canada: OAS payment amounts, October to December 2026",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/guaranteed-income-supplement/allowance-survivor.html",
+      "sourceName": "Service Canada: Allowance for the Survivor overview",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Survivor overview: up to $1,726.18 a month."
       }
     },
     {
@@ -791,15 +791,15 @@
       "value": "December 22, 2026",
       "context": "The survivor overview prints \"up to $1,726.18/month.\" Both overviews list the next payment date as December 22, 2026.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit.html",
-      "sourceName": "Service Canada: CPP disability overview",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/guaranteed-income-supplement/allowance.html",
+      "sourceName": "Service Canada: Allowance overview",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Allowance overview: next payment date December 22, 2026. The survivor overview prints the same date."
       }
     },
     {
@@ -808,14 +808,14 @@
       "context": "The payment page says Old Age Security benefits increased by 1.4% for October to December 2026, which is 3.0% from October 2025 to October 2026.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
-      "sourceName": "Service Canada OAS payment amounts",
+      "sourceName": "Service Canada: OAS payment amounts, October to December 2026",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "OAS payment page: benefits increased 1.4% for October to December 2026 (3.0% from October 2025 to October 2026) and will increase 0.4% for January to March 2027 (3.1% from January 2026 to January 2027). January to March 2027 dollar maximums are not printed."
       }
     },
     {
@@ -824,14 +824,14 @@
       "context": "The payment page says Old Age Security benefits increased by 1.4% for October to December 2026, which is 3.0% from October 2025 to October 2026.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
-      "sourceName": "Service Canada OAS payment amounts",
+      "sourceName": "Service Canada: OAS payment amounts, October to December 2026",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "OAS payment page: benefits increased 1.4% for October to December 2026 (3.0% from October 2025 to October 2026) and will increase 0.4% for January to March 2027 (3.1% from January 2026 to January 2027). January to March 2027 dollar maximums are not printed."
       }
     },
     {
@@ -840,14 +840,14 @@
       "context": "It says they will increase by 0.4% for January to March 2027, which is 3.1% from January 2026 to January 2027.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
-      "sourceName": "Service Canada OAS payment amounts",
+      "sourceName": "Service Canada: OAS payment amounts, October to December 2026",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "OAS payment page: benefits increased 1.4% for October to December 2026 (3.0% from October 2025 to October 2026) and will increase 0.4% for January to March 2027 (3.1% from January 2026 to January 2027). January to March 2027 dollar maximums are not printed."
       }
     },
     {
@@ -856,14 +856,14 @@
       "context": "It says they will increase by 0.4% for January to March 2027, which is 3.1% from January 2026 to January 2027.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
-      "sourceName": "Service Canada OAS payment amounts",
+      "sourceName": "Service Canada: OAS payment amounts, October to December 2026",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "OAS payment page: benefits increased 1.4% for October to December 2026 (3.0% from October 2025 to October 2026) and will increase 0.4% for January to March 2027 (3.1% from January 2026 to January 2027). January to March 2027 dollar maximums are not printed."
       }
     },
     {
@@ -872,14 +872,14 @@
       "context": "For October to December 2026 the Allowance ceiling is $1,448.06 a month under $42,768 of combined income, and the partner's GIS ceiling on that same row is $685.56.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
-      "sourceName": "Service Canada OAS payment amounts",
+      "sourceName": "Service Canada: OAS payment amounts, October to December 2026",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "OAS payment page, October to December 2026 maximums. Tables are maximums only. Partial OAS pensions are told not to use the tables."
       }
     },
     {
@@ -888,14 +888,14 @@
       "context": "For October to December 2026 the Allowance ceiling is $1,448.06 a month under $42,768 of combined income, and the partner's GIS ceiling on that same row is $685.56.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
-      "sourceName": "Service Canada OAS payment amounts",
+      "sourceName": "Service Canada: OAS payment amounts, October to December 2026",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "OAS payment page, October to December 2026 maximums. Tables are maximums only. Partial OAS pensions are told not to use the tables."
       }
     },
     {
@@ -904,14 +904,14 @@
       "context": "For October to December 2026 the Allowance ceiling is $1,448.06 a month under $42,768 of combined income, and the partner's GIS ceiling on that same row is $685.56.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
-      "sourceName": "Service Canada OAS payment amounts",
+      "sourceName": "Service Canada: OAS payment amounts, October to December 2026",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "OAS payment page, October to December 2026 maximums. Tables are maximums only. Partial OAS pensions are told not to use the tables."
       }
     },
     {
@@ -924,10 +924,10 @@
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "1448.06 + 685.56 = 2133.62. model.py combined_monthly."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Independent arithmetic: 1448.06 + 685.56 = 2133.62. The sum of two published ceilings, not a combined benefit Service Canada prints. Checker recomputed on 2026-12-01: recomputed 2133.62."
       }
     },
     {
@@ -940,10 +940,10 @@
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2133.62 * 12 = 25603.44. model.py combined_annual."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Independent arithmetic: 2133.62 x 12 = 25603.44. A year in which every month paid the October to December 2026 ceilings. Checker recomputed on 2026-12-01: recomputed 25603.44."
       }
     },
     {
@@ -952,14 +952,14 @@
       "context": "The Allowance for the Survivor ceiling is $1,726.18 a month under $31,152, or $20,714.16 a year.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
-      "sourceName": "Service Canada OAS payment amounts",
+      "sourceName": "Service Canada: OAS payment amounts, October to December 2026",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "OAS payment page, October to December 2026 maximums. Tables are maximums only. Partial OAS pensions are told not to use the tables."
       }
     },
     {
@@ -968,14 +968,14 @@
       "context": "The Allowance for the Survivor ceiling is $1,726.18 a month under $31,152, or $20,714.16 a year.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
-      "sourceName": "Service Canada OAS payment amounts",
+      "sourceName": "Service Canada: OAS payment amounts, October to December 2026",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "OAS payment page, October to December 2026 maximums. Tables are maximums only. Partial OAS pensions are told not to use the tables."
       }
     },
     {
@@ -988,10 +988,10 @@
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "1726.18 * 12 = 20714.16. model.py survivor_annual."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Independent arithmetic: 1726.18 x 12 = 20714.16. Not the payment at a lower income. Checker recomputed on 2026-12-01: recomputed 20714.16."
       }
     },
     {
@@ -1001,13 +1001,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled example amount or age chosen for this page, not a published case."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Invented illustration in the post. The payment page does not print an award at this age or income."
       }
     },
     {
@@ -1017,13 +1017,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled example amount or age chosen for this page, not a published case."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Invented illustration in the post. The payment page does not print an award at this age or income."
       }
     },
     {
@@ -1033,13 +1033,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled example amount or age chosen for this page, not a published case."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Invented illustration in the post. The payment page does not print an award at this age or income."
       }
     },
     {
@@ -1049,13 +1049,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled example amount or age chosen for this page, not a published case."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Invented illustration in the post. The payment page does not print an award at this age or income."
       }
     },
     {
@@ -1065,13 +1065,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled example amount or age chosen for this page, not a published case."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Invented illustration in the post. The payment page does not print an award at this age or income."
       }
     },
     {
@@ -1080,14 +1080,14 @@
       "context": "That figure is under $42,768, so the October to December 2026 income test for the Allowance is met, and the GIS row for a partner who receives the Allowance uses the same combined cut-off.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
-      "sourceName": "Service Canada OAS payment amounts",
+      "sourceName": "Service Canada: OAS payment amounts, October to December 2026",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "OAS payment page, October to December 2026 maximums. Tables are maximums only. Partial OAS pensions are told not to use the tables."
       }
     },
     {
@@ -1096,14 +1096,14 @@
       "context": "The published ceilings are $1,448.06 and $685.56.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
-      "sourceName": "Service Canada OAS payment amounts",
+      "sourceName": "Service Canada: OAS payment amounts, October to December 2026",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "OAS payment page, October to December 2026 maximums. Tables are maximums only. Partial OAS pensions are told not to use the tables."
       }
     },
     {
@@ -1112,14 +1112,14 @@
       "context": "The published ceilings are $1,448.06 and $685.56.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
-      "sourceName": "Service Canada OAS payment amounts",
+      "sourceName": "Service Canada: OAS payment amounts, October to December 2026",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "OAS payment page, October to December 2026 maximums. Tables are maximums only. Partial OAS pensions are told not to use the tables."
       }
     },
     {
@@ -1129,13 +1129,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled example amount or age chosen for this page, not a published case."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Invented illustration in the post. The payment page does not print an award at this age or income."
       }
     },
     {
@@ -1144,14 +1144,14 @@
       "context": "If the same couple's combined income were $42,768, the test on the page is \"less than $42,768,\" so that row would not apply.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
-      "sourceName": "Service Canada OAS payment amounts",
+      "sourceName": "Service Canada: OAS payment amounts, October to December 2026",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "OAS payment page, October to December 2026 maximums. Tables are maximums only. Partial OAS pensions are told not to use the tables."
       }
     },
     {
@@ -1161,13 +1161,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled example amount or age chosen for this page, not a published case."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Invented illustration in the post. The payment page does not print an award at this age or income."
       }
     },
     {
@@ -1177,13 +1177,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled example amount or age chosen for this page, not a published case."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Invented illustration in the post. The payment page does not print an award at this age or income."
       }
     },
     {
@@ -1193,13 +1193,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled example amount or age chosen for this page, not a published case."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Invented illustration in the post. The payment page does not print an award at this age or income."
       }
     },
     {
@@ -1208,14 +1208,14 @@
       "context": "Sam's annual net income in this example is $18,000, which is under $31,152, so the Allowance for the Survivor income test is met for October to December 2026.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
-      "sourceName": "Service Canada OAS payment amounts",
+      "sourceName": "Service Canada: OAS payment amounts, October to December 2026",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "OAS payment page, October to December 2026 maximums. Tables are maximums only. Partial OAS pensions are told not to use the tables."
       }
     },
     {
@@ -1224,14 +1224,14 @@
       "context": "The ceiling is $1,726.18 a month.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
-      "sourceName": "Service Canada OAS payment amounts",
+      "sourceName": "Service Canada: OAS payment amounts, October to December 2026",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "OAS payment page, October to December 2026 maximums. Tables are maximums only. Partial OAS pensions are told not to use the tables."
       }
     },
     {
@@ -1244,10 +1244,10 @@
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "1726.18 * 12 = 20714.16. model.py survivor_annual."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Independent arithmetic: 1726.18 x 12 = 20714.16. Not the payment at a lower income. Checker recomputed on 2026-12-01: recomputed 20714.16."
       }
     },
     {
@@ -1257,13 +1257,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled example amount or age chosen for this page, not a published case."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Invented illustration in the post. The payment page does not print an award at this age or income."
       }
     },
     {
@@ -1272,14 +1272,14 @@
       "context": "Twelve times $1,448.06 is $17,376.72.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
-      "sourceName": "Service Canada OAS payment amounts",
+      "sourceName": "Service Canada: OAS payment amounts, October to December 2026",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "OAS payment page, October to December 2026 maximums. Tables are maximums only. Partial OAS pensions are told not to use the tables."
       }
     },
     {
@@ -1292,10 +1292,10 @@
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "1448.06 * 12 = 17376.72. model.py allowance_annual."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Independent arithmetic: 1448.06 x 12 = 17376.72. Checker recomputed on 2026-12-01: recomputed 17376.72."
       }
     },
     {
@@ -1304,14 +1304,14 @@
       "context": "Twelve times $685.56 is $8,226.72.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
-      "sourceName": "Service Canada OAS payment amounts",
+      "sourceName": "Service Canada: OAS payment amounts, October to December 2026",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "OAS payment page, October to December 2026 maximums. Tables are maximums only. Partial OAS pensions are told not to use the tables."
       }
     },
     {
@@ -1324,10 +1324,10 @@
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "685.56 * 12 = 8226.72. model.py gis_annual."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Independent arithmetic: 685.56 x 12 = 8226.72. Checker recomputed on 2026-12-01: recomputed 8226.72."
       }
     },
     {
@@ -1340,10 +1340,10 @@
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2133.62 * 12 = 25603.44. model.py combined_annual."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Independent arithmetic: 2133.62 x 12 = 25603.44. A year in which every month paid the October to December 2026 ceilings. Checker recomputed on 2026-12-01: recomputed 25603.44."
       }
     },
     {
@@ -1356,10 +1356,10 @@
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Allowance apply page: earn up to $5,000 and still receive the full benefit. Between $5,000 and $15,000 the benefit is reduced by 50 cents per dollar. No worked example is printed."
       }
     },
     {
@@ -1372,10 +1372,10 @@
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Allowance apply page: earn up to $5,000 and still receive the full benefit. Between $5,000 and $15,000 the benefit is reduced by 50 cents per dollar. No worked example is printed."
       }
     },
     {
@@ -1388,10 +1388,10 @@
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Allowance apply page: earn up to $5,000 and still receive the full benefit. Between $5,000 and $15,000 the benefit is reduced by 50 cents per dollar. No worked example is printed."
       }
     },
     {
@@ -1404,10 +1404,10 @@
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Allowance apply page: earn up to $5,000 and still receive the full benefit. Between $5,000 and $15,000 the benefit is reduced by 50 cents per dollar. No worked example is printed."
       }
     },
     {
@@ -1420,10 +1420,10 @@
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Allowance apply page: earn up to $5,000 and still receive the full benefit. Between $5,000 and $15,000 the benefit is reduced by 50 cents per dollar. No worked example is printed."
       }
     },
     {
@@ -1436,10 +1436,10 @@
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Allowance apply page: earn up to $5,000 and still receive the full benefit. Between $5,000 and $15,000 the benefit is reduced by 50 cents per dollar. No worked example is printed."
       }
     },
     {
@@ -1449,13 +1449,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled example amount or age chosen for this page, not a published case."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Invented illustration in the post. The payment page does not print an award at this age or income."
       }
     },
     {
@@ -1465,13 +1465,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled example amount or age chosen for this page, not a published case."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Invented illustration in the post. The payment page does not print an award at this age or income."
       }
     },
     {
@@ -1480,14 +1480,14 @@
       "context": "The first $5,000 is inside the amount that still leaves the full benefit.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/guaranteed-income-supplement/allowance/apply.html",
-      "sourceName": "Service Canada Allowance apply",
+      "sourceName": "Service Canada: Allowance apply",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Allowance apply page: earn up to $5,000 and still receive the full benefit. Between $5,000 and $15,000 the benefit is reduced by 50 cents per dollar. No worked example is printed."
       }
     },
     {
@@ -1500,10 +1500,10 @@
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "8000 - 5000 = 3000, the part of the labelled $8,000 earnings inside the $5,000 to $15,000 band. model.py in_band."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Independent arithmetic on the labelled $8,000 example: 8000 - 5000 = 3000, the slice inside the published $5,000 to $15,000 band. Checker recomputed on 2026-12-01: recomputed 3000.00."
       }
     },
     {
@@ -1512,14 +1512,14 @@
       "context": "The remaining $3,000 sits between $5,000 and $15,000.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/guaranteed-income-supplement/allowance/apply.html",
-      "sourceName": "Service Canada Allowance apply",
+      "sourceName": "Service Canada: Allowance apply",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Allowance apply page: earn up to $5,000 and still receive the full benefit. Between $5,000 and $15,000 the benefit is reduced by 50 cents per dollar. No worked example is printed."
       }
     },
     {
@@ -1528,14 +1528,14 @@
       "context": "The remaining $3,000 sits between $5,000 and $15,000.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/guaranteed-income-supplement/allowance/apply.html",
-      "sourceName": "Service Canada Allowance apply",
+      "sourceName": "Service Canada: Allowance apply",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Allowance apply page: earn up to $5,000 and still receive the full benefit. Between $5,000 and $15,000 the benefit is reduced by 50 cents per dollar. No worked example is printed."
       }
     },
     {
@@ -1548,10 +1548,10 @@
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "8000 - 5000 = 3000, labelled example earnings inside the published band. model.py in_band."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Independent arithmetic on the labelled $8,000 example: 8000 - 5000 = 3000, the slice inside the published $5,000 to $15,000 band. Checker recomputed on 2026-12-01: recomputed 3000.00."
       }
     },
     {
@@ -1564,10 +1564,10 @@
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "3000 * 0.50 = 1500. model.py reduction_year."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Independent arithmetic: 3000 x 0.50 = 1500 for the year. The apply page states 50 cents per dollar and does not print this product. Checker recomputed on 2026-12-01: recomputed 1500.00."
       }
     },
     {
@@ -1580,10 +1580,10 @@
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "1500 / 12 = 125. model.py reduction_month."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Independent arithmetic: 1500 / 12 = 125 a month. Not a published monthly reduction. Checker recomputed on 2026-12-01: recomputed 125.00."
       }
     },
     {
@@ -1596,10 +1596,10 @@
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "8000 - 5000 = 3000. model.py in_band."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Independent arithmetic on the labelled $8,000 example: 8000 - 5000 = 3000, the slice inside the published $5,000 to $15,000 band. Checker recomputed on 2026-12-01: recomputed 3000.00."
       }
     },
     {
@@ -1612,10 +1612,10 @@
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "3000 * 0.50 = 1500. model.py reduction_year."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Independent arithmetic: 3000 x 0.50 = 1500 for the year. The apply page states 50 cents per dollar and does not print this product. Checker recomputed on 2026-12-01: recomputed 1500.00."
       }
     },
     {
@@ -1628,10 +1628,10 @@
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "1500 / 12 = 125. model.py reduction_month."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Independent arithmetic: 1500 / 12 = 125 a month. Not a published monthly reduction. Checker recomputed on 2026-12-01: recomputed 125.00."
       }
     },
     {
@@ -1639,15 +1639,15 @@
       "value": "65",
       "context": "How to file for the supplement once someone is 65 is how to apply for the GIS .",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/eligibility.html",
-      "sourceName": "Service Canada CPP disability eligibility",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts, October to December 2026",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "OAS payment page: single, widowed or divorced GIS, for someone 65 or older, less than $23,112, up to $1,138.90 for October to December 2026."
       }
     },
     {
@@ -1660,10 +1660,10 @@
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Allowance overview: the age band is 60 to 64. A person 65 or older is pointed to Old Age Security."
       }
     },
     {
@@ -1676,10 +1676,10 @@
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Allowance overview: the age band is 60 to 64. A person 65 or older is pointed to Old Age Security."
       }
     },
     {
@@ -1692,10 +1692,10 @@
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Allowance overview: a person 65 or older is pointed to Old Age Security, including someone who never worked."
       }
     },
     {
@@ -1708,26 +1708,42 @@
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Allowance overview: the age band is 60 to 64. A person 65 or older is pointed to Old Age Security."
       }
     },
     {
-      "id": "57eaaed78baa",
-      "value": "65",
-      "context": "At 65 the survivor benefit's age test ends as well.",
+      "id": "a12828760c6c",
+      "value": "60",
+      "context": "The survivor eligibility page uses the same 60 to 64 age test.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/eligibility.html",
-      "sourceName": "Service Canada CPP disability eligibility",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/guaranteed-income-supplement/allowance-survivor/eligibility.html",
+      "sourceName": "Service Canada: Allowance for the Survivor eligibility",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Survivor eligibility page: you are 60 to 64 years old. The page does not say the payment converts to OAS at 65."
+      }
+    },
+    {
+      "id": "1dd04ea31eee",
+      "value": "64",
+      "context": "The survivor eligibility page uses the same 60 to 64 age test.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/guaranteed-income-supplement/allowance-survivor/eligibility.html",
+      "sourceName": "Service Canada: Allowance for the Survivor eligibility",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Survivor eligibility page: you are 60 to 64 years old. The page does not say the payment converts to OAS at 65."
       }
     },
     {
@@ -1736,14 +1752,14 @@
       "context": "The single GIS row in the table above, less than $23,112 and up to $1,138.90 for October to December 2026, is the comparison once a widowed person is an Old Age Security pensioner.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
-      "sourceName": "Service Canada OAS payment amounts",
+      "sourceName": "Service Canada: OAS payment amounts, October to December 2026",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "OAS payment page, October to December 2026 maximums. Tables are maximums only. Partial OAS pensions are told not to use the tables."
       }
     },
     {
@@ -1752,14 +1768,14 @@
       "context": "The single GIS row in the table above, less than $23,112 and up to $1,138.90 for October to December 2026, is the comparison once a widowed person is an Old Age Security pensioner.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
-      "sourceName": "Service Canada OAS payment amounts",
+      "sourceName": "Service Canada: OAS payment amounts, October to December 2026",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "OAS payment page, October to December 2026 maximums. Tables are maximums only. Partial OAS pensions are told not to use the tables."
       }
     },
     {
@@ -1768,30 +1784,62 @@
       "context": "The payment page says it is subject to a recovery tax when individual net world income is higher than the threshold for the year, and it prints $93,454 for 2025.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
-      "sourceName": "Service Canada OAS payment amounts",
+      "sourceName": "Service Canada: OAS payment amounts, October to December 2026",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "OAS payment page: recovery tax threshold $93,454 for 2025. The line 14600 page prints the same dollar and does not label the year."
       }
     },
     {
-      "id": "f789364e7272",
+      "id": "6e36f6de00d7",
       "value": "65",
-      "context": "Moving from one to the other at 65 changes both the age test and the tax character.",
+      "context": "The same page places that pension at 65 or older.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/eligibility.html",
-      "sourceName": "Service Canada CPP disability eligibility",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts, October to December 2026",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "OAS payment page: the pension is for age 65 or older. The Allowance and Allowance for the Survivor rows are 60 to 64."
+      }
+    },
+    {
+      "id": "00775c7cc8ae",
+      "value": "60",
+      "context": "The Allowance and the Allowance for the Survivor are in the group it calls not taxable, and it places them at 60 to 64.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts, October to December 2026",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "OAS payment page: Allowance and Allowance for the Survivor are for ages 60 to 64 in the October to December 2026 tables."
+      }
+    },
+    {
+      "id": "d75fcb38d08b",
+      "value": "64",
+      "context": "The Allowance and the Allowance for the Survivor are in the group it calls not taxable, and it places them at 60 to 64.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts, October to December 2026",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "OAS payment page: Allowance and Allowance for the Survivor are for ages 60 to 64 in the October to December 2026 tables."
       }
     },
     {
@@ -1804,10 +1852,10 @@
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Allowance apply page: report the countries lived in since age 18."
       }
     },
     {
@@ -1820,10 +1868,10 @@
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Allowance receiving page: first payment the month you turn 60 or the date on the decision letter. The survivor receiving page says the same."
       }
     },
     {
@@ -1836,10 +1884,10 @@
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Allowance receiving page: file taxes by April 30 every year. The survivor receiving page says the same."
       }
     },
     {
@@ -1852,10 +1900,10 @@
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "CRA line 14600: GIS and the net amount of a spouse's allowance are in box 21. The page says spouse's allowance, not Allowance for the Survivor."
       }
     },
     {
@@ -1868,10 +1916,10 @@
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "CRA line 14600: GIS and the net amount of a spouse's allowance are in box 21. The page says spouse's allowance, not Allowance for the Survivor."
       }
     },
     {
@@ -1884,10 +1932,10 @@
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "CRA line 14600: if line 23400 is $93,454 or less, deduct the line 14600 amount on line 25000. The page does not name the Allowance for the Survivor."
       }
     },
     {
@@ -1900,10 +1948,10 @@
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "CRA line 14600: if line 23400 is $93,454 or less, deduct the line 14600 amount on line 25000. The page does not name the Allowance for the Survivor."
       }
     },
     {
@@ -1911,15 +1959,15 @@
       "value": "$93,454",
       "context": "The $93,454 figure matches the 2025 recovery threshold the Old Age Security payment page prints for the pension.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-14600-net-federal-supplements.html",
-      "sourceName": "CRA: line 14600, net federal supplements",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts, October to December 2026",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "OAS payment page: recovery tax threshold $93,454 for 2025. The line 14600 page prints the same dollar and does not label the year."
       }
     },
     {
@@ -1928,14 +1976,14 @@
       "context": "If you were not on the Allowance, you apply, and not earlier than 11 months before your 60th birthday.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/guaranteed-income-supplement/allowance-survivor.html",
-      "sourceName": "Service Canada Allowance for the Survivor overview",
+      "sourceName": "Service Canada: Allowance for the Survivor overview",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Survivor overview: the application cannot be sent earlier than 11 months before the 60th birthday."
       }
     },
     {
@@ -1944,14 +1992,14 @@
       "context": "Up to $1,448.06 a month for the Allowance when combined income is under $42,768, and up to $1,726.18 a month for the Allowance for the Survivor when income is under $31,152.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
-      "sourceName": "Service Canada OAS payment amounts",
+      "sourceName": "Service Canada: OAS payment amounts, October to December 2026",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "OAS payment page, October to December 2026 maximums. Tables are maximums only. Partial OAS pensions are told not to use the tables."
       }
     },
     {
@@ -1960,14 +2008,14 @@
       "context": "Up to $1,448.06 a month for the Allowance when combined income is under $42,768, and up to $1,726.18 a month for the Allowance for the Survivor when income is under $31,152.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
-      "sourceName": "Service Canada OAS payment amounts",
+      "sourceName": "Service Canada: OAS payment amounts, October to December 2026",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "OAS payment page, October to December 2026 maximums. Tables are maximums only. Partial OAS pensions are told not to use the tables."
       }
     },
     {
@@ -1976,14 +2024,14 @@
       "context": "Up to $1,448.06 a month for the Allowance when combined income is under $42,768, and up to $1,726.18 a month for the Allowance for the Survivor when income is under $31,152.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
-      "sourceName": "Service Canada OAS payment amounts",
+      "sourceName": "Service Canada: OAS payment amounts, October to December 2026",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "OAS payment page, October to December 2026 maximums. Tables are maximums only. Partial OAS pensions are told not to use the tables."
       }
     },
     {
@@ -1992,14 +2040,14 @@
       "context": "Up to $1,448.06 a month for the Allowance when combined income is under $42,768, and up to $1,726.18 a month for the Allowance for the Survivor when income is under $31,152.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
-      "sourceName": "Service Canada OAS payment amounts",
+      "sourceName": "Service Canada: OAS payment amounts, October to December 2026",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "OAS payment page, October to December 2026 maximums. Tables are maximums only. Partial OAS pensions are told not to use the tables."
       }
     },
     {
@@ -2008,14 +2056,14 @@
       "context": "The January to March 2027 dollar amounts are not published on the page that announced a 0.4% increase.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
-      "sourceName": "Service Canada OAS payment amounts",
+      "sourceName": "Service Canada: OAS payment amounts, October to December 2026",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "OAS payment page: benefits increased 1.4% for October to December 2026 (3.0% from October 2025 to October 2026) and will increase 0.4% for January to March 2027 (3.1% from January 2026 to January 2027). January to March 2027 dollar maximums are not printed."
       }
     },
     {
@@ -2024,14 +2072,14 @@
       "context": "You file a tax return by April 30.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/guaranteed-income-supplement/allowance/while-receiving.html",
-      "sourceName": "Service Canada Allowance receiving",
+      "sourceName": "Service Canada: Allowance, receiving",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Allowance receiving page: file taxes by April 30 every year. The survivor receiving page says the same."
       }
     },
     {
@@ -2040,14 +2088,14 @@
       "context": "The employment exemption of $5,000, and the 50-cent reduction up to $15,000, is described for employment and self-employment earnings, not for a CPP pension.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/guaranteed-income-supplement/allowance/apply.html",
-      "sourceName": "Service Canada Allowance apply",
+      "sourceName": "Service Canada: Allowance apply",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Allowance apply page: earn up to $5,000 and still receive the full benefit. Between $5,000 and $15,000 the benefit is reduced by 50 cents per dollar. No worked example is printed."
       }
     },
     {
@@ -2056,14 +2104,14 @@
       "context": "The employment exemption of $5,000, and the 50-cent reduction up to $15,000, is described for employment and self-employment earnings, not for a CPP pension.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/guaranteed-income-supplement/allowance/apply.html",
-      "sourceName": "Service Canada Allowance apply",
+      "sourceName": "Service Canada: Allowance apply",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Allowance apply page: earn up to $5,000 and still receive the full benefit. Between $5,000 and $15,000 the benefit is reduced by 50 cents per dollar. No worked example is printed."
       }
     },
     {
@@ -2072,14 +2120,14 @@
       "context": "The employment exemption of $5,000, and the 50-cent reduction up to $15,000, is described for employment and self-employment earnings, not for a CPP pension.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/guaranteed-income-supplement/allowance/apply.html",
-      "sourceName": "Service Canada Allowance apply",
+      "sourceName": "Service Canada: Allowance apply",
       "asOf": "2026-12-01",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Drafter read the source on 2026-12-01. Checker stamps match."
+        "status": "match",
+        "checkedOn": "2026-12-01",
+        "verifier": "cloud checker 2026-12-01 e (fresh, not the drafter)",
+        "note": "Allowance apply page: earn up to $5,000 and still receive the full benefit. Between $5,000 and $15,000 the benefit is reduced by 50 cents per dollar. No worked example is printed."
       }
     }
   ]
