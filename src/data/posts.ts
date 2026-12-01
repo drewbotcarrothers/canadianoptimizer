@@ -9188,6 +9188,8 @@ const allPosts: BlogPostRecord[] = [
             <a href="https://canadianoptimizer.com/ebooks/" class="cta-button">Download Your Free eBook</a>
         </div>
 
+    <p><strong>Related:</strong> <a href="/blog/moving-expenses-deduction-canada/">Moving expenses deduction in Canada: the 40 km rule</a> &middot; <a href="/blog/home-office-expenses-employees-canada/">Home office expenses for employees: how to claim with Form T777</a></p>
+
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This article is for informational purposes only and does not constitute professional tax advice. Consult a qualified tax professional for advice specific to your situation.</p>
         <p><em>Last updated: April 2026. Based on CRA rules and rates for the 2026 tax year.</em></p>
@@ -9511,7 +9513,7 @@ const allPosts: BlogPostRecord[] = [
 <li><strong>Get professional help:</strong> A tax accountant costs $200–$500 but finds $2,000–$5,000 in missed credits for most people.</li>
 </ol>
 
-        <p><strong>Related:</strong> <a href="/blog/seniors-tax-credits-canada/">Tax credits for seniors: age amount, pension amount and more</a> &middot; <a href="/blog/canada-caregiver-credit-canada/">Canada caregiver credit: who qualifies and how much you can claim</a> &middot; <a href="/blog/child-care-expense-deduction-canada/">Child care expense deduction: limits, who claims and what counts</a></p>
+        <p><strong>Related:</strong> <a href="/blog/seniors-tax-credits-canada/">Tax credits for seniors: age amount, pension amount and more</a> &middot; <a href="/blog/canada-caregiver-credit-canada/">Canada caregiver credit: who qualifies and how much you can claim</a> &middot; <a href="/blog/child-care-expense-deduction-canada/">Child care expense deduction: limits, who claims and what counts</a> &middot; <a href="/blog/moving-expenses-deduction-canada/">Moving expenses deduction in Canada: the 40 km rule</a> &middot; <a href="/blog/home-office-expenses-employees-canada/">Home office expenses for employees: how to claim with Form T777</a></p>
 
     <div class="cta-section">
             <p><strong>Don't Leave Money on the Table</strong></p>
@@ -11563,9 +11565,9 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
             <a href="https://canadianoptimizer.com/ebooks/" class="cta-button">Download Free eBook</a>
         </div>
 
-        <p><strong>Related:</strong> <a href="/blog/canada-caregiver-credit-canada/">Canada caregiver credit: who qualifies and how much you can claim</a> &middot; <a href="/blog/child-care-expense-deduction-canada/">Child care expense deduction: limits, who claims and what counts</a></p>
+        <p><strong>Related:</strong> <a href="/blog/canada-caregiver-credit-canada/">Canada caregiver credit: who qualifies and how much you can claim</a> &middot; <a href="/blog/child-care-expense-deduction-canada/">Child care expense deduction: limits, who claims and what counts</a> &middot; <a href="/blog/moving-expenses-deduction-canada/">Moving expenses deduction in Canada: the 40 km rule</a> &middot; <a href="/blog/home-office-expenses-employees-canada/">Home office expenses for employees: how to claim with Form T777</a></p>
 
-<div class="article-footer">
+    <div class="article-footer">
         <p>This article is for informational purposes only and does not constitute tax or financial advice. Please consult with a qualified tax professional or financial advisor before implementing any tax strategy. All figures and thresholds are accurate as of April 2026 and are subject to change. Canadian Optimizer and Andrew assume no liability for errors or omissions.</p>
     </div>
 
@@ -15349,9 +15351,9 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
             <a href="https://canadianoptimizer.com/ebooks/" class="cta-button">Get the Full Playbook →</a>
         </div>
 
-        <p><strong>Related:</strong> <a href="/blog/canada-caregiver-credit-canada/">Canada caregiver credit: who qualifies and how much you can claim</a> &middot; <a href="/blog/child-care-expense-deduction-canada/">Child care expense deduction: limits, who claims and what counts</a></p>
+        <p><strong>Related:</strong> <a href="/blog/canada-caregiver-credit-canada/">Canada caregiver credit: who qualifies and how much you can claim</a> &middot; <a href="/blog/child-care-expense-deduction-canada/">Child care expense deduction: limits, who claims and what counts</a> &middot; <a href="/blog/moving-expenses-deduction-canada/">Moving expenses deduction in Canada: the 40 km rule</a> &middot; <a href="/blog/home-office-expenses-employees-canada/">Home office expenses for employees: how to claim with Form T777</a></p>
 
-<div class="article-footer">
+    <div class="article-footer">
         <p><strong>Related Articles:</strong>
 <a href="/blog/rrsp-playbook/">RRSP Playbook</a> |
             <a href="/blog/tfsa-strategies/">TFSA Strategies</a> |
