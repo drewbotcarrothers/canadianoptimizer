@@ -1,0 +1,5 @@
+url: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-22900-other-employment-expenses/work-space-home-expenses/how-claim.html
+http_status: uncaptured (curl timeout, 0 bytes)
+fetch_method: WebFetch
+fetched_utc: 2026-12-01T13:40:00Z
+fetch_method: cursor WebFetch (markdown/text of the live page). curl --http1.1 to www.canada.ca timed out after 25s with 0 bytes (exit 28); headless Chrome dump-dom also timed out. http_status: not captured from a raw response line because curl received no bytes. WebFetch returned the page body, which is saved here.
