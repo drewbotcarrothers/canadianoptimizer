@@ -26,10 +26,7 @@ import { batch20261123Posts } from './nov2026/batch-2026-11-23';
 import { batch20261126Posts } from './nov2026/batch-2026-11-26';
 import { batch20261129Posts } from './nov2026/batch-2026-11-29';
 import { batch20261130Posts } from './nov2026/batch-2026-11-30';
-import { batch20261201APosts } from './nov2026/batch-2026-12-01-a';
-import { batch20261201CPosts } from './nov2026/batch-2026-12-01-c';
-import { batch20261201DPosts } from './nov2026/batch-2026-12-01-d';
-import { batch20261201EPosts } from './nov2026/batch-2026-12-01-e';
+import { batch20261201Posts } from './nov2026/batch-2026-12-01';
 
 const allPosts: BlogPostRecord[] = [
   {
@@ -27389,10 +27386,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
   ...batch20261126Posts,
   ...batch20261129Posts,
   ...batch20261130Posts,
-  ...batch20261201APosts,
-  ...batch20261201CPosts,
-  ...batch20261201DPosts,
-  ...batch20261201EPosts,
+  ...batch20261201Posts,
 
 ];
 
