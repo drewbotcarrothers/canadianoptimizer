@@ -979,8 +979,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with how much CPP you'll get and OAS eligibility and deferral, then the stacking guides that show how other income affects OAS and GIS. Amounts and thresholds link to Canada.ca for the period named, because OAS and GIS amounts are adjusted during the year.",
       "When to start CPP and OAS is a retirement strategy question; see the CPP and OAS timing hub in Retirement.",
     ],
-    decisions: ["How much CPP will I get?", "How and when do I apply for CPP, OAS and GIS?", "Who gets the CPP survivor's pension and the death benefit?", "Am I eligible for OAS, and should I defer it?", "Do I qualify for GIS?", "How does my other income affect these benefits?"],
-    startHere: ["how-much-cpp-will-i-get", "how-to-apply-for-cpp", "cpp-survivor-benefit-canada", "oas-eligibility-deferral-canada", "how-to-apply-for-oas", "how-to-apply-for-gis", "cpp-timing-benefits-stacking-canada", "oas-gis-income-stacking-canada"],
+    decisions: ["How much CPP will I get?", "How and when do I apply for CPP, OAS and GIS?", "Who gets the CPP survivor's pension and the death benefit?", "Am I eligible for OAS, and should I defer it?", "Do I qualify for GIS?", "What is the Allowance for the Survivor at 60 to 64?", "How does my other income affect these benefits?"],
+    startHere: ["oas-allowance-60-64-canada", "how-much-cpp-will-i-get", "how-to-apply-for-cpp", "cpp-survivor-benefit-canada", "oas-eligibility-deferral-canada", "how-to-apply-for-oas", "how-to-apply-for-gis", "cpp-timing-benefits-stacking-canada", "oas-gis-income-stacking-canada"],
   },
   "government-benefits/disability": {
     intro: [
@@ -988,8 +988,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the disability tax credit guide, which explains Form T2201 and transfers, then the Canada Disability Benefit guide. Eligibility rules and amounts link to Canada.ca for the period named.",
       "Disability insurance through work or privately is covered in the Insurance hub for disability and critical illness.",
     ],
-    decisions: ["Do I qualify for the disability tax credit?", "How do I complete Form T2201?", "Am I eligible for the Canada Disability Benefit?", "How much RDSP grant and bond can I get?"],
-    startHere: ["disability-tax-credit-canada-guide", "canada-disability-benefit-guide", "rdsp-grants-bonds-canada"],
+    decisions: ["Do I qualify for the disability tax credit?", "How do I complete Form T2201?", "Am I eligible for the Canada Disability Benefit?", "Who qualifies for the CPP disability benefit, and how much is it?", "How much RDSP grant and bond can I get?"],
+    startHere: ["cpp-disability-benefit-canada", "disability-tax-credit-canada-guide", "canada-disability-benefit-guide", "rdsp-grants-bonds-canada"],
   },
   "government-benefits/employment-insurance": {
     intro: [
