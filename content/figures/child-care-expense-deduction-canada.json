@@ -1299,41 +1299,9 @@
       }
     },
     {
-      "id": "6a86e5f96ae9",
+      "id": "cd61eb9c97b7",
       "value": "10",
-      "context": "The situations are: enrolled in an educational program that lasts at least three consecutive weeks, either full-time at 10 hours a week or part-time at 12 hours in a month; incapable of caring for children because of a mental or physical infirmity and confined for at least two weeks to a bed, a wheelchair, or a hospital or similar institution; incapable of caring for children because of an infirmi\u2026",
-      "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-21400-child-care-expenses/who-eligible.html",
-      "sourceName": "Canada Revenue Agency",
-      "asOf": "2026-12-01",
-      "derivedFrom": [],
-      "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
-      }
-    },
-    {
-      "id": "e146c07bfc32",
-      "value": "12",
-      "context": "The situations are: enrolled in an educational program that lasts at least three consecutive weeks, either full-time at 10 hours a week or part-time at 12 hours in a month; incapable of caring for children because of a mental or physical infirmity and confined for at least two weeks to a bed, a wheelchair, or a hospital or similar institution; incapable of caring for children because of an infirmi\u2026",
-      "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-21400-child-care-expenses/who-eligible.html",
-      "sourceName": "Canada Revenue Agency",
-      "asOf": "2026-12-01",
-      "derivedFrom": [],
-      "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
-      }
-    },
-    {
-      "id": "a4c298df443c",
-      "value": "90",
-      "context": "The situations are: enrolled in an educational program that lasts at least three consecutive weeks, either full-time at 10 hours a week or part-time at 12 hours in a month; incapable of caring for children because of a mental or physical infirmity and confined for at least two weeks to a bed, a wheelchair, or a hospital or similar institution; incapable of caring for children because of an infirmi\u2026",
+      "context": "The situations are: taking an educational program that lasts at least three consecutive weeks, either full-time at 10 hours a week or part-time at 12 hours in a month; incapable of caring for children because of a mental or physical infirmity and confined for at least two weeks to a bed, a wheelchair, or a hospital or similar institution; incapable of caring for children because of an infirmity th\u2026",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-21400-child-care-expenses/who-claim-deduction.html",
       "sourceName": "Canada Revenue Agency",
@@ -1347,11 +1315,43 @@
       }
     },
     {
-      "id": "3ab6b0003029",
-      "value": "60",
-      "context": "The situations are: enrolled in an educational program that lasts at least three consecutive weeks, either full-time at 10 hours a week or part-time at 12 hours in a month; incapable of caring for children because of a mental or physical infirmity and confined for at least two weeks to a bed, a wheelchair, or a hospital or similar institution; incapable of caring for children because of an infirmi\u2026",
+      "id": "6be14d282a42",
+      "value": "12",
+      "context": "The situations are: taking an educational program that lasts at least three consecutive weeks, either full-time at 10 hours a week or part-time at 12 hours in a month; incapable of caring for children because of a mental or physical infirmity and confined for at least two weeks to a bed, a wheelchair, or a hospital or similar institution; incapable of caring for children because of an infirmity th\u2026",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-21400-child-care-expenses/who-eligible.html",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-21400-child-care-expenses/who-claim-deduction.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "87a38dd63933",
+      "value": "90",
+      "context": "The situations are: taking an educational program that lasts at least three consecutive weeks, either full-time at 10 hours a week or part-time at 12 hours in a month; incapable of caring for children because of a mental or physical infirmity and confined for at least two weeks to a bed, a wheelchair, or a hospital or similar institution; incapable of caring for children because of an infirmity th\u2026",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-21400-child-care-expenses/who-claim-deduction.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "0a19321c993a",
+      "value": "60",
+      "context": "The situations are: taking an educational program that lasts at least three consecutive weeks, either full-time at 10 hours a week or part-time at 12 hours in a month; incapable of caring for children because of a mental or physical infirmity and confined for at least two weeks to a bed, a wheelchair, or a hospital or similar institution; incapable of caring for children because of an infirmity th\u2026",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-21400-child-care-expenses/who-claim-deduction.html",
       "sourceName": "Canada Revenue Agency",
       "asOf": "2026-12-01",
       "derivedFrom": [],
