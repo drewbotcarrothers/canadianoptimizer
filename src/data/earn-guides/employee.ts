@@ -186,5 +186,7 @@ export const raiseContent = `<div class="container">
 
     ${cta('Next step: put the base you just asked for into the income tax calculator so you know the take-home before you accept a bonus instead. The 2026 tax guide is the longer walkthrough of the year the raise shows up on a T4.')}
 
+    <p><strong>Related:</strong> <a href="/blog/canada-training-credit-canada/">Canada training credit: how the yearly room works</a></p>
+
     ${footer}
 </div>`;

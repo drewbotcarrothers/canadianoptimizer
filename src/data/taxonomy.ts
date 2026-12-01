@@ -592,8 +592,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "The guides cover employee deductions, the credits people most often miss, medical expenses, charitable donations (including donating securities), family credits, and the income-splitting tools that are still allowed between spouses. Each one names the tax year, links the CRA page that sets the rule, and shows a worked example so you can see the dollar effect before you file.",
       "If you are filing for a family or a retiree, read the credits guides together: several claims can be transferred or pooled, and the order you claim them in changes the total.",
     ],
-    decisions: ["Which deductions and credits can I claim this year?", "Is a deduction or a credit worth more to me?", "Should my spouse or I claim medical expenses and donations?", "Which income-splitting moves are still allowed?"],
-    startHere: ["missed-tax-credits", "tax-deductions-employees", "tax-deduction-checklist", "medical-expense-tax-credit-canada", "charitable-donation-tax-credit-canada", "seniors-tax-credits-canada"],
+    decisions: ["Which deductions and credits can I claim this year?", "Is a deduction or a credit worth more to me?", "Should my spouse or I claim medical expenses and donations?", "Which income-splitting moves are still allowed?", "Should I claim, transfer, or carry forward a tuition credit?"],
+    startHere: ["tuition-tax-credit-canada", "missed-tax-credits", "tax-deductions-employees", "tax-deduction-checklist", "medical-expense-tax-credit-canada", "charitable-donation-tax-credit-canada", "seniors-tax-credits-canada"],
   },
   "taxes/registered-accounts-tax": {
     intro: [
@@ -871,8 +871,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "The guides cover asking for a raise with real benchmarks, negotiating a job offer, pay transparency, severance, overtime and statutory holiday pay, remote work for employers outside Canada, and career switches. Survey figures are quoted with the publisher, sample and date, and employment standards link to the province's own pages.",
       "Read the Earning More pillar guide first if you're still choosing between a raise, a business and a side hustle.",
     ],
-    decisions: ["How much of a raise should I ask for?", "How do I negotiate a job offer?", "Is my severance offer fair?", "Should I switch jobs or stay?"],
-    startHere: [],
+    decisions: ["How much of a raise should I ask for?", "How do I negotiate a job offer?", "Is my severance offer fair?", "Should I switch jobs or stay?", "Can the Canada training credit lower the cost of a course that supports a raise?"],
+    startHere: ["canada-training-credit-canada"],
   },
   "earning-more/entrepreneur": {
     intro: [

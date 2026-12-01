@@ -26,6 +26,9 @@ import { batch20261123Posts } from './nov2026/batch-2026-11-23';
 import { batch20261126Posts } from './nov2026/batch-2026-11-26';
 import { batch20261129Posts } from './nov2026/batch-2026-11-29';
 import { batch20261130Posts } from './nov2026/batch-2026-11-30';
+// Drafter C, 2026-12-01: direct import so this branch builds and the checklist can see the posts.
+// Drop this import when batch-2026-12-01.ts spreads batch20261201CPosts, or the slugs will duplicate.
+import { batch20261201CPosts } from './nov2026/batch-2026-12-01-c';
 
 const allPosts: BlogPostRecord[] = [
   {
@@ -9187,6 +9190,8 @@ const allPosts: BlogPostRecord[] = [
             <a href="https://canadianoptimizer.com/ebooks/" class="cta-button">Download Your Free eBook</a>
         </div>
 
+    <p><strong>Related:</strong> <a href="/blog/tuition-tax-credit-canada/">Tuition tax credit: claim, transfer, or carry forward</a></p>
+
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This article is for informational purposes only and does not constitute professional tax advice. Consult a qualified tax professional for advice specific to your situation.</p>
         <p><em>Last updated: April 2026. Based on CRA rules and rates for the 2026 tax year.</em></p>
@@ -9511,6 +9516,7 @@ const allPosts: BlogPostRecord[] = [
 </ol>
 
         <p><strong>Related:</strong> <a href="/blog/seniors-tax-credits-canada/">Tax credits for seniors: age amount, pension amount and more</a></p>
+        <p><strong>Related:</strong> <a href="/blog/tuition-tax-credit-canada/">Tuition tax credit: claim, transfer, or carry forward</a> &middot; <a href="/blog/canada-training-credit-canada/">Canada training credit: how the yearly room works</a></p>
 
     <div class="cta-section">
             <p><strong>Don't Leave Money on the Table</strong></p>
@@ -11561,6 +11567,8 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
             <p>Download our free eBook: "Canadian Family Tax Optimization — 2026 Edition." Learn the exact strategies used by high-income families to reduce their tax burden and maximize benefits.</p>
             <a href="https://canadianoptimizer.com/ebooks/" class="cta-button">Download Free eBook</a>
         </div>
+
+    <p><strong>Related:</strong> <a href="/blog/tuition-tax-credit-canada/">Tuition tax credit: claim, transfer, or carry forward</a></p>
 
     <div class="article-footer">
         <p>This article is for informational purposes only and does not constitute tax or financial advice. Please consult with a qualified tax professional or financial advisor before implementing any tax strategy. All figures and thresholds are accurate as of April 2026 and are subject to change. Canadian Optimizer and Andrew assume no liability for errors or omissions.</p>
@@ -15345,6 +15353,8 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
             <p><em>This checklist is adapted from <strong>How To Reduce Your Taxes & Maximize Your Tax Refund — 2026 Edition</strong>, a comprehensive 100+ page guide that includes detailed explanations, examples, and case studies for every item on this list and more.</em></p>
             <a href="https://canadianoptimizer.com/ebooks/" class="cta-button">Get the Full Playbook →</a>
         </div>
+
+    <p><strong>Related:</strong> <a href="/blog/tuition-tax-credit-canada/">Tuition tax credit: claim, transfer, or carry forward</a> &middot; <a href="/blog/canada-training-credit-canada/">Canada training credit: how the yearly room works</a></p>
 
     <div class="article-footer">
         <p><strong>Related Articles:</strong>
@@ -27340,6 +27350,8 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/canada-training-credit-canada/">Canada training credit: how the yearly room works</a> &middot; <a href="/blog/tuition-tax-credit-canada/">Tuition tax credit: claim, transfer, or carry forward</a></p>
+
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about comparing career paths on after-tax cash flows in Canada. It is not tax, career, or lending advice. Tuition-credit rates, training credits, Lifelong Learning Plan limits, student-loan interest, and pension commuted values change and are specific to your file. The wages, tuition, and 5 percent discount in the example are an illustration of a method, not a forecast and not a recommended rate. Confirm loan terms with the lender, LLP rules with CRA, and pension options with the plan administrator before you resign or enrol.</p>
         <div class="footer-note">Published: September 24, 2026 | Updated: October 15, 2026 | Category: Earning More | Author: Andrew</div>
@@ -27373,6 +27385,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
   ...batch20261126Posts,
   ...batch20261129Posts,
   ...batch20261130Posts,
+  ...batch20261201CPosts,
 
 ];
 
