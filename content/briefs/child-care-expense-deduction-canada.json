@@ -1,0 +1,24 @@
+{
+  "slug": "child-care-expense-deduction-canada",
+  "title": "Child Care Expense Deduction: Limits, Who Claims and What Counts",
+  "family": "core",
+  "category": "taxes",
+  "subcategory": "credits-deductions",
+  "targetQuery": "child care expense deduction",
+  "secondaryQueries": [
+    "line 21400 child care expenses",
+    "form T778 who claims",
+    "child care expense limit canada",
+    "child care deduction lower income spouse"
+  ],
+  "infoGain": "An illustration two-earner household for 2025 showing which spouse must claim and which limit binds, the fees, two-thirds of earned income, or the total of the annual caps.",
+  "money": false,
+  "offers": [],
+  "ebook": "tax-guide",
+  "publishDate": "2026-12-01",
+  "agentChecks": {
+    "2a": { "pass": true, "by": "drafter a", "on": "2026-12-01", "note": "The opening paragraph and each question heading answer the question in the first sentence." },
+    "4a": { "pass": true, "by": "drafter a", "on": "2026-12-01", "note": "No invented quotes, experience, tests, or review claims. The household table is labelled as an illustration." },
+    "6a": { "pass": null, "by": "", "on": "", "note": "money pages only: picks by buyer type, one CTA per pick, non-affiliate option shown" }
+  }
+}
