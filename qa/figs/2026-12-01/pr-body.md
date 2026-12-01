@@ -62,6 +62,6 @@ Hub `startHere` and decision lines were updated on the five hubs listed above (t
 
 ## Backlog
 
-**#130 (Nov 25 batch) and #134 (Nov 27 batch) are still open and waiting for Andrew's go.** This PR doesn't touch their slugs.
+**#130 (Nov 25 batch) and #134 (Nov 27 batch) are still open and waiting for Andrew's go.** This PR doesn't touch their slugs. #145 (EI maternity/parental video refresh) is also open; this PR adds one Related line to that post, and a test merge shows no conflict.
 
 **Please don't merge without Andrew's explicit go.**
