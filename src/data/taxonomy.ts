@@ -970,8 +970,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the Canada Child Benefit guide, which explains adjusted family net income and the July payment-period reset. Every amount and threshold links to the CRA page for the benefit year named, and examples use labelled illustration incomes.",
       "Both parents need to file a return every year to keep benefits flowing, even with little or no income.",
     ],
-    decisions: ["How much Canada Child Benefit will I get?", "Why did my payment change in July?", "Why did my payment go down or stop?", "How much CESG and Canada Learning Bond can a family collect?", "What income counts toward the test?", "What do I need to file to keep it?"],
-    startHere: ["canada-child-benefit-optimization-canada", "why-did-my-ccb-change", "resp-grants-cesg-clb-canada"],
+    decisions: ["How much Canada Child Benefit will I get?", "Why did my payment change in July?", "Why did my payment go down or stop?", "How much is the child disability benefit?", "How much CESG and Canada Learning Bond can a family collect?", "What income counts toward the test?", "What do I need to file to keep it?"],
+    startHere: ["canada-child-benefit-optimization-canada", "child-disability-benefit-canada", "why-did-my-ccb-change", "resp-grants-cesg-clb-canada"],
   },
   "government-benefits/seniors-cpp-oas": {
     intro: [
@@ -1015,8 +1015,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the provincial benefits map, which explains how the tests work rather than listing every program. Province pages are added where each province's own programs and amounts justify a separate page, each linked to the province's own site.",
       "First-home programs beyond the FHSA are covered here because most of them are provincial.",
     ],
-    decisions: ["Which provincial programs apply to me?", "How do provincial income tests work?", "Are there first-home programs in my province?", "How do provincial and federal benefits stack?"],
-    startHere: ["provincial-benefits-programs-canada", "first-home-buyer-grants-beyond-fhsa-canada"],
+    decisions: ["Which provincial programs apply to me?", "How much is the Ontario Trillium Benefit?", "How do provincial income tests work?", "Are there first-home programs in my province?", "How do provincial and federal benefits stack?"],
+    startHere: ["provincial-benefits-programs-canada", "ontario-trillium-benefit-guide", "first-home-buyer-grants-beyond-fhsa-canada"],
   },
 };
 

@@ -1,0 +1,1638 @@
+{
+  "slug": "child-disability-benefit-canada",
+  "publishDate": "2026-12-02",
+  "figures": [
+    {
+      "id": "7e643b359b7c",
+      "value": "18",
+      "context": "The child disability benefit is a tax-free payment the Canada Revenue Agency adds to the Canada child benefit for a child under 18 who is approved for the disability tax credit.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/child-disability-benefit.html",
+      "sourceName": "CRA: child disability benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "The child disability benefit page says the payment is for a child under 18. rview  The child disability benefit (CDB) is a tax-free monthly payment made to families who care for a child under age 18 with a severe and prolonged impairment in physical or mental functions.  Eligibility  To get the CDB:  You must be el"
+      }
+    },
+    {
+      "id": "7eb1e22bb1cb",
+      "value": "$3,480",
+      "context": "For July 2026 to June 2027 the maximum is $3,480 a year, or $290.00 a month, for each eligible child.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/child-disability-benefit.html",
+      "sourceName": "CRA: child disability benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Printed on the CRA child disability benefit page for July 2026 to June 2027. Guide T4114 states the same maximum and rates. r adjusted family net income from your 2024 tax return.  For the period of July 2026 to June 2027, you could get up to $3,480 ($290.00 per month) for each child who is eligible for the DTC.  The benefit starts being reduced when the adjuste"
+      }
+    },
+    {
+      "id": "6177bb58e662",
+      "value": "$290.00",
+      "context": "For July 2026 to June 2027 the maximum is $3,480 a year, or $290.00 a month, for each eligible child.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/cdb-table-july-2026.html",
+      "sourceName": "CRA: child disability benefit guideline table, July 2026 to June 2027",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Monthly amount printed on the July 2026 to June 2027 guideline table. The $290.00 maximum is also on the child disability benefit page. )\tOne eligible dependant ($/month)\tTwo eligible dependants ($/month)\tThree eligible dependants ($/month) Under $82,847\t$290.00\t$580.00\t$870.00 $85,000\t$284.25\t$569.77\t$859.77 $90,000\t$270.92\t$546.02\t$836.02 $95,000\t$257.59\t$522.27\t$812.27 $"
+      }
+    },
+    {
+      "id": "f2ce38787412",
+      "value": "$82,847",
+      "context": "It starts to fall when adjusted family net income is over $82,847.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/child-disability-benefit.html",
+      "sourceName": "CRA: child disability benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Printed on the CRA child disability benefit page for July 2026 to June 2027. Guide T4114 states the same maximum and rates. ild who is eligible for the DTC.  The benefit starts being reduced when the adjusted family net income is greater than $82,847. The reduction is calculated as follows:  For families with one child eligible for the benefit, the reduction is "
+      }
+    },
+    {
+      "id": "a69e21e56e49",
+      "value": "$3,480",
+      "context": "For July 2026 to June 2027 the ceiling is $3,480 a year per eligible child.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/child-disability-benefit.html",
+      "sourceName": "CRA: child disability benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Printed on the CRA child disability benefit page for July 2026 to June 2027. Guide T4114 states the same maximum and rates. r adjusted family net income from your 2024 tax return.  For the period of July 2026 to June 2027, you could get up to $3,480 ($290.00 per month) for each child who is eligible for the DTC.  The benefit starts being reduced when the adjuste"
+      }
+    },
+    {
+      "id": "ccd208c40133",
+      "value": "3.2%",
+      "context": "The reduction is 3.2% of income over $82,847 with one eligible child, and 5.7% with two or more.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/child-disability-benefit.html",
+      "sourceName": "CRA: child disability benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Printed on the CRA child disability benefit page for July 2026 to June 2027. Guide T4114 states the same maximum and rates. 82,847. The reduction is calculated as follows:  For families with one child eligible for the benefit, the reduction is 3.2% of the amount of adjusted family net income greater than $82,847. For families with two or more children eligible f"
+      }
+    },
+    {
+      "id": "907569966401",
+      "value": "$82,847",
+      "context": "The reduction is 3.2% of income over $82,847 with one eligible child, and 5.7% with two or more.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/child-disability-benefit.html",
+      "sourceName": "CRA: child disability benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Printed on the CRA child disability benefit page for July 2026 to June 2027. Guide T4114 states the same maximum and rates. ild who is eligible for the DTC.  The benefit starts being reduced when the adjusted family net income is greater than $82,847. The reduction is calculated as follows:  For families with one child eligible for the benefit, the reduction is "
+      }
+    },
+    {
+      "id": "1ae7e09caa29",
+      "value": "5.7%",
+      "context": "The reduction is 3.2% of income over $82,847 with one eligible child, and 5.7% with two or more.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/child-disability-benefit.html",
+      "sourceName": "CRA: child disability benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Printed on the CRA child disability benefit page for July 2026 to June 2027. Guide T4114 states the same maximum and rates. mily net income greater than $82,847. For families with two or more children eligible for the benefit, the reduction is 5.7% of the amount of adjusted family net income greater than $82,847.       You can use the child and family benefits c"
+      }
+    },
+    {
+      "id": "9da9588acc2d",
+      "value": "50%",
+      "context": "Shared custody, in guide T4114, pays each parent 50% of what they would have received if the child lived with them all the time, when the child lives with them 40% to 60% of the time.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "CRA: guide T4114, Canada child benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Figure is in guide T4114 (shared custody, death extension, or the 90-day separation rule). ered primarily responsible for the child\u2019s care and upbringing when the child lives with them. Each individual will get 50% of the payment they would have received if the child lived with them 100% of the time.  Note  Due to illness or summ"
+      }
+    },
+    {
+      "id": "42abbd0935c0",
+      "value": "40%",
+      "context": "Shared custody, in guide T4114, pays each parent 50% of what they would have received if the child lived with them all the time, when the child lives with them 40% to 60% of the time.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "CRA: guide T4114, Canada child benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Figure is in guide T4114 (shared custody, death extension, or the 90-day separation rule). s, on a more or less equal basis. The CRA considers you to be in a shared custody situation if the child lives with you 40% to 60% of the time. For example, the child lives with you one week and with the other individual one week, or with y"
+      }
+    },
+    {
+      "id": "e0ad8fea517a",
+      "value": "60%",
+      "context": "Shared custody, in guide T4114, pays each parent 50% of what they would have received if the child lived with them all the time, when the child lives with them 40% to 60% of the time.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "CRA: guide T4114, Canada child benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Figure is in guide T4114 (shared custody, death extension, or the 90-day separation rule).  more or less equal basis. The CRA considers you to be in a shared custody situation if the child lives with you 40% to 60% of the time. For example, the child lives with you one week and with the other individual one week, or with you 4 da"
+      }
+    },
+    {
+      "id": "793b9f7414e8",
+      "value": "18",
+      "context": "The page describes the payment as tax-free and monthly, for a family caring for a child under 18 who has a severe and prolonged impairment in physical or mental functions.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/child-disability-benefit.html",
+      "sourceName": "CRA: child disability benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "The child disability benefit page says the payment is for a child under 18. rview  The child disability benefit (CDB) is a tax-free monthly payment made to families who care for a child under age 18 with a severe and prolonged impairment in physical or mental functions.  Eligibility  To get the CDB:  You must be el"
+      }
+    },
+    {
+      "id": "8cf9d1486ba0",
+      "value": "$3,480",
+      "context": "Up to $3,480 a year, which the CRA also writes as $290.00 a month, for each child who is eligible for the disability tax credit.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/child-disability-benefit.html",
+      "sourceName": "CRA: child disability benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Printed on the CRA child disability benefit page for July 2026 to June 2027. Guide T4114 states the same maximum and rates. r adjusted family net income from your 2024 tax return.  For the period of July 2026 to June 2027, you could get up to $3,480 ($290.00 per month) for each child who is eligible for the DTC.  The benefit starts being reduced when the adjuste"
+      }
+    },
+    {
+      "id": "176479121009",
+      "value": "$290.00",
+      "context": "Up to $3,480 a year, which the CRA also writes as $290.00 a month, for each child who is eligible for the disability tax credit.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/cdb-table-july-2026.html",
+      "sourceName": "CRA: child disability benefit guideline table, July 2026 to June 2027",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Monthly amount printed on the July 2026 to June 2027 guideline table. The $290.00 maximum is also on the child disability benefit page. )\tOne eligible dependant ($/month)\tTwo eligible dependants ($/month)\tThree eligible dependants ($/month) Under $82,847\t$290.00\t$580.00\t$870.00 $85,000\t$284.25\t$569.77\t$859.77 $90,000\t$270.92\t$546.02\t$836.02 $95,000\t$257.59\t$522.27\t$812.27 $"
+      }
+    },
+    {
+      "id": "b83a05ec71df",
+      "value": "$82,847",
+      "context": "The benefit starts being reduced when adjusted family net income is greater than $82,847.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/child-disability-benefit.html",
+      "sourceName": "CRA: child disability benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Printed on the CRA child disability benefit page for July 2026 to June 2027. Guide T4114 states the same maximum and rates. ild who is eligible for the DTC.  The benefit starts being reduced when the adjusted family net income is greater than $82,847. The reduction is calculated as follows:  For families with one child eligible for the benefit, the reduction is "
+      }
+    },
+    {
+      "id": "d4c9d52c00dd",
+      "value": "3.2%",
+      "context": "For a family with one child eligible for the benefit, the reduction is 3.2% of the amount of adjusted family net income greater than $82,847.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/child-disability-benefit.html",
+      "sourceName": "CRA: child disability benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Printed on the CRA child disability benefit page for July 2026 to June 2027. Guide T4114 states the same maximum and rates. 82,847. The reduction is calculated as follows:  For families with one child eligible for the benefit, the reduction is 3.2% of the amount of adjusted family net income greater than $82,847. For families with two or more children eligible f"
+      }
+    },
+    {
+      "id": "7fe72218a81b",
+      "value": "$82,847",
+      "context": "For a family with one child eligible for the benefit, the reduction is 3.2% of the amount of adjusted family net income greater than $82,847.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/child-disability-benefit.html",
+      "sourceName": "CRA: child disability benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Printed on the CRA child disability benefit page for July 2026 to June 2027. Guide T4114 states the same maximum and rates. ild who is eligible for the DTC.  The benefit starts being reduced when the adjusted family net income is greater than $82,847. The reduction is calculated as follows:  For families with one child eligible for the benefit, the reduction is "
+      }
+    },
+    {
+      "id": "3f85b8dee48f",
+      "value": "5.7%",
+      "context": "For a family with two or more children eligible for the benefit, the reduction is 5.7% of that same excess.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/child-disability-benefit.html",
+      "sourceName": "CRA: child disability benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Printed on the CRA child disability benefit page for July 2026 to June 2027. Guide T4114 states the same maximum and rates. mily net income greater than $82,847. For families with two or more children eligible for the benefit, the reduction is 5.7% of the amount of adjusted family net income greater than $82,847.       You can use the child and family benefits c"
+      }
+    },
+    {
+      "id": "a7045bae79d9",
+      "value": "5.7%",
+      "context": "The 5.7% rate already covers two or more.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/child-disability-benefit.html",
+      "sourceName": "CRA: child disability benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Printed on the CRA child disability benefit page for July 2026 to June 2027. Guide T4114 states the same maximum and rates. mily net income greater than $82,847. For families with two or more children eligible for the benefit, the reduction is 5.7% of the amount of adjusted family net income greater than $82,847.       You can use the child and family benefits c"
+      }
+    },
+    {
+      "id": "8195df4976a9",
+      "value": "$3,480",
+      "context": "What changes with a third child is the starting maximum, because the $3,480 ceiling is per eligible child, before that one reduction is subtracted.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/child-disability-benefit.html",
+      "sourceName": "CRA: child disability benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Printed on the CRA child disability benefit page for July 2026 to June 2027. Guide T4114 states the same maximum and rates. r adjusted family net income from your 2024 tax return.  For the period of July 2026 to June 2027, you could get up to $3,480 ($290.00 per month) for each child who is eligible for the DTC.  The benefit starts being reduced when the adjuste"
+      }
+    },
+    {
+      "id": "9a9c2549a6c1",
+      "value": "3.2%",
+      "context": "A household with three children and one DTC approval uses the 3.2% rate.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/child-disability-benefit.html",
+      "sourceName": "CRA: child disability benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Printed on the CRA child disability benefit page for July 2026 to June 2027. Guide T4114 states the same maximum and rates. 82,847. The reduction is calculated as follows:  For families with one child eligible for the benefit, the reduction is 3.2% of the amount of adjusted family net income greater than $82,847. For families with two or more children eligible f"
+      }
+    },
+    {
+      "id": "b36e57da30ef",
+      "value": "5.7%",
+      "context": "A household with two DTC approvals uses 5.7%, even if other children in the home are not approved.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/child-disability-benefit.html",
+      "sourceName": "CRA: child disability benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Printed on the CRA child disability benefit page for July 2026 to June 2027. Guide T4114 states the same maximum and rates. mily net income greater than $82,847. For families with two or more children eligible for the benefit, the reduction is 5.7% of the amount of adjusted family net income greater than $82,847.       You can use the child and family benefits c"
+      }
+    },
+    {
+      "id": "fee46a836953",
+      "value": "$82,847",
+      "context": "Incomes under $82,847 keep the full monthly maximum the table shows: $290.00, $580.00 or $870.00.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/child-disability-benefit.html",
+      "sourceName": "CRA: child disability benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Printed on the CRA child disability benefit page for July 2026 to June 2027. Guide T4114 states the same maximum and rates. ild who is eligible for the DTC.  The benefit starts being reduced when the adjusted family net income is greater than $82,847. The reduction is calculated as follows:  For families with one child eligible for the benefit, the reduction is "
+      }
+    },
+    {
+      "id": "8c986f5bcfbd",
+      "value": "$290.00",
+      "context": "Incomes under $82,847 keep the full monthly maximum the table shows: $290.00, $580.00 or $870.00.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/cdb-table-july-2026.html",
+      "sourceName": "CRA: child disability benefit guideline table, July 2026 to June 2027",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Monthly amount printed on the July 2026 to June 2027 guideline table. The $290.00 maximum is also on the child disability benefit page. )\tOne eligible dependant ($/month)\tTwo eligible dependants ($/month)\tThree eligible dependants ($/month) Under $82,847\t$290.00\t$580.00\t$870.00 $85,000\t$284.25\t$569.77\t$859.77 $90,000\t$270.92\t$546.02\t$836.02 $95,000\t$257.59\t$522.27\t$812.27 $"
+      }
+    },
+    {
+      "id": "6d23a77904f0",
+      "value": "$580.00",
+      "context": "Incomes under $82,847 keep the full monthly maximum the table shows: $290.00, $580.00 or $870.00.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/cdb-table-july-2026.html",
+      "sourceName": "CRA: child disability benefit guideline table, July 2026 to June 2027",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Monthly amount printed on the July 2026 to June 2027 guideline table. The $290.00 maximum is also on the child disability benefit page. igible dependant ($/month)\tTwo eligible dependants ($/month)\tThree eligible dependants ($/month) Under $82,847\t$290.00\t$580.00\t$870.00 $85,000\t$284.25\t$569.77\t$859.77 $90,000\t$270.92\t$546.02\t$836.02 $95,000\t$257.59\t$522.27\t$812.27 $100,000\t"
+      }
+    },
+    {
+      "id": "588bc68076cf",
+      "value": "$870.00",
+      "context": "Incomes under $82,847 keep the full monthly maximum the table shows: $290.00, $580.00 or $870.00.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/cdb-table-july-2026.html",
+      "sourceName": "CRA: child disability benefit guideline table, July 2026 to June 2027",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Monthly amount printed on the July 2026 to June 2027 guideline table. The $290.00 maximum is also on the child disability benefit page. ependant ($/month)\tTwo eligible dependants ($/month)\tThree eligible dependants ($/month) Under $82,847\t$290.00\t$580.00\t$870.00 $85,000\t$284.25\t$569.77\t$859.77 $90,000\t$270.92\t$546.02\t$836.02 $95,000\t$257.59\t$522.27\t$812.27 $100,000\t$244.25\t"
+      }
+    },
+    {
+      "id": "69379be7dd69",
+      "value": "$100,000",
+      "context": "At the incomes on the CRA's July 2026 to June 2027 guideline table, one eligible child at $100,000 of adjusted family net income is $244.25 a month, which is $2,931.00 a year when that monthly figure is multiplied by twelve.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/cdb-table-july-2026.html",
+      "sourceName": "CRA: child disability benefit guideline table, July 2026 to June 2027",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Income row printed on the July 2026 to June 2027 guideline table. 290.00\t$580.00\t$870.00 $85,000\t$284.25\t$569.77\t$859.77 $90,000\t$270.92\t$546.02\t$836.02 $95,000\t$257.59\t$522.27\t$812.27 $100,000\t$244.25\t$498.52\t$788.52 $105,000\t$230.92\t$474.77\t$764.77 $115,000\t$204.25\t$427.27\t$717.27 $125,000\t$177.59\t$379."
+      }
+    },
+    {
+      "id": "9bb2e4aca2af",
+      "value": "$244.25",
+      "context": "At the incomes on the CRA's July 2026 to June 2027 guideline table, one eligible child at $100,000 of adjusted family net income is $244.25 a month, which is $2,931.00 a year when that monthly figure is multiplied by twelve.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/cdb-table-july-2026.html",
+      "sourceName": "CRA: child disability benefit guideline table, July 2026 to June 2027",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Monthly amount printed on the July 2026 to June 2027 guideline table. The $290.00 maximum is also on the child disability benefit page. 80.00\t$870.00 $85,000\t$284.25\t$569.77\t$859.77 $90,000\t$270.92\t$546.02\t$836.02 $95,000\t$257.59\t$522.27\t$812.27 $100,000\t$244.25\t$498.52\t$788.52 $105,000\t$230.92\t$474.77\t$764.77 $115,000\t$204.25\t$427.27\t$717.27 $125,000\t$177.59\t$379.77\t$669.7"
+      }
+    },
+    {
+      "id": "5082b635c719",
+      "value": "$2,931.00",
+      "context": "At the incomes on the CRA's July 2026 to June 2027 guideline table, one eligible child at $100,000 of adjusted family net income is $244.25 a month, which is $2,931.00 a year when that monthly figure is multiplied by twelve.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "recomputed 2931.00"
+      }
+    },
+    {
+      "id": "3da20ea16d81",
+      "value": "$498.52",
+      "context": "Two eligible children at the same income are $498.52 a month, or $5,982.24 a year on the same multiplication.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/cdb-table-july-2026.html",
+      "sourceName": "CRA: child disability benefit guideline table, July 2026 to June 2027",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Monthly amount printed on the July 2026 to June 2027 guideline table. The $290.00 maximum is also on the child disability benefit page. 70.00 $85,000\t$284.25\t$569.77\t$859.77 $90,000\t$270.92\t$546.02\t$836.02 $95,000\t$257.59\t$522.27\t$812.27 $100,000\t$244.25\t$498.52\t$788.52 $105,000\t$230.92\t$474.77\t$764.77 $115,000\t$204.25\t$427.27\t$717.27 $125,000\t$177.59\t$379.77\t$669.77 $135,0"
+      }
+    },
+    {
+      "id": "b9d45b31f90d",
+      "value": "$5,982.24",
+      "context": "Two eligible children at the same income are $498.52 a month, or $5,982.24 a year on the same multiplication.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "$5,982.24 is twelve times the guideline-table monthly amount on the same row. Recomputed in recheck.py. The $3,480 figure is also the maximum on the child disability benefit page. recomputed 5982.24"
+      }
+    },
+    {
+      "id": "c7f541b8ba33",
+      "value": "$82,847",
+      "context": "Under $82,847 $290.00 $3,480 $580.00 $6,960",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/child-disability-benefit.html",
+      "sourceName": "CRA: child disability benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Printed on the CRA child disability benefit page for July 2026 to June 2027. Guide T4114 states the same maximum and rates. ild who is eligible for the DTC.  The benefit starts being reduced when the adjusted family net income is greater than $82,847. The reduction is calculated as follows:  For families with one child eligible for the benefit, the reduction is "
+      }
+    },
+    {
+      "id": "1ddf1f1cdc14",
+      "value": "$290.00",
+      "context": "Under $82,847 $290.00 $3,480 $580.00 $6,960",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/cdb-table-july-2026.html",
+      "sourceName": "CRA: child disability benefit guideline table, July 2026 to June 2027",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Monthly amount printed on the July 2026 to June 2027 guideline table. The $290.00 maximum is also on the child disability benefit page. )\tOne eligible dependant ($/month)\tTwo eligible dependants ($/month)\tThree eligible dependants ($/month) Under $82,847\t$290.00\t$580.00\t$870.00 $85,000\t$284.25\t$569.77\t$859.77 $90,000\t$270.92\t$546.02\t$836.02 $95,000\t$257.59\t$522.27\t$812.27 $"
+      }
+    },
+    {
+      "id": "ba2a634e3724",
+      "value": "$3,480",
+      "context": "Under $82,847 $290.00 $3,480 $580.00 $6,960",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "$3,480 is twelve times the guideline-table monthly amount on the same row. Recomputed in recheck.py. The $3,480 figure is also the maximum on the child disability benefit page. recomputed 3480"
+      }
+    },
+    {
+      "id": "7778f69f3e1c",
+      "value": "$580.00",
+      "context": "Under $82,847 $290.00 $3,480 $580.00 $6,960",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/cdb-table-july-2026.html",
+      "sourceName": "CRA: child disability benefit guideline table, July 2026 to June 2027",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Monthly amount printed on the July 2026 to June 2027 guideline table. The $290.00 maximum is also on the child disability benefit page. igible dependant ($/month)\tTwo eligible dependants ($/month)\tThree eligible dependants ($/month) Under $82,847\t$290.00\t$580.00\t$870.00 $85,000\t$284.25\t$569.77\t$859.77 $90,000\t$270.92\t$546.02\t$836.02 $95,000\t$257.59\t$522.27\t$812.27 $100,000\t"
+      }
+    },
+    {
+      "id": "5530fbe17971",
+      "value": "$6,960",
+      "context": "Under $82,847 $290.00 $3,480 $580.00 $6,960",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "$6,960 is twelve times the guideline-table monthly amount on the same row. Recomputed in recheck.py. The $3,480 figure is also the maximum on the child disability benefit page. recomputed 6960"
+      }
+    },
+    {
+      "id": "94f990859cdf",
+      "value": "$100,000",
+      "context": "$100,000 $244.25 $2,931.00 $498.52 $5,982.24",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/cdb-table-july-2026.html",
+      "sourceName": "CRA: child disability benefit guideline table, July 2026 to June 2027",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Income row printed on the July 2026 to June 2027 guideline table. 290.00\t$580.00\t$870.00 $85,000\t$284.25\t$569.77\t$859.77 $90,000\t$270.92\t$546.02\t$836.02 $95,000\t$257.59\t$522.27\t$812.27 $100,000\t$244.25\t$498.52\t$788.52 $105,000\t$230.92\t$474.77\t$764.77 $115,000\t$204.25\t$427.27\t$717.27 $125,000\t$177.59\t$379."
+      }
+    },
+    {
+      "id": "eab18c71fdee",
+      "value": "$244.25",
+      "context": "$100,000 $244.25 $2,931.00 $498.52 $5,982.24",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/cdb-table-july-2026.html",
+      "sourceName": "CRA: child disability benefit guideline table, July 2026 to June 2027",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Monthly amount printed on the July 2026 to June 2027 guideline table. The $290.00 maximum is also on the child disability benefit page. 80.00\t$870.00 $85,000\t$284.25\t$569.77\t$859.77 $90,000\t$270.92\t$546.02\t$836.02 $95,000\t$257.59\t$522.27\t$812.27 $100,000\t$244.25\t$498.52\t$788.52 $105,000\t$230.92\t$474.77\t$764.77 $115,000\t$204.25\t$427.27\t$717.27 $125,000\t$177.59\t$379.77\t$669.7"
+      }
+    },
+    {
+      "id": "169ce0154a45",
+      "value": "$2,931.00",
+      "context": "$100,000 $244.25 $2,931.00 $498.52 $5,982.24",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "recomputed 2931.00"
+      }
+    },
+    {
+      "id": "88b4f462e317",
+      "value": "$498.52",
+      "context": "$100,000 $244.25 $2,931.00 $498.52 $5,982.24",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/cdb-table-july-2026.html",
+      "sourceName": "CRA: child disability benefit guideline table, July 2026 to June 2027",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Monthly amount printed on the July 2026 to June 2027 guideline table. The $290.00 maximum is also on the child disability benefit page. 70.00 $85,000\t$284.25\t$569.77\t$859.77 $90,000\t$270.92\t$546.02\t$836.02 $95,000\t$257.59\t$522.27\t$812.27 $100,000\t$244.25\t$498.52\t$788.52 $105,000\t$230.92\t$474.77\t$764.77 $115,000\t$204.25\t$427.27\t$717.27 $125,000\t$177.59\t$379.77\t$669.77 $135,0"
+      }
+    },
+    {
+      "id": "b0d2d90ca2db",
+      "value": "$5,982.24",
+      "context": "$100,000 $244.25 $2,931.00 $498.52 $5,982.24",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "$5,982.24 is twelve times the guideline-table monthly amount on the same row. Recomputed in recheck.py. The $3,480 figure is also the maximum on the child disability benefit page. recomputed 5982.24"
+      }
+    },
+    {
+      "id": "226379162b52",
+      "value": "$145,000",
+      "context": "$145,000 $124.25 $1,491.00 $284.77 $3,417.24",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/cdb-table-july-2026.html",
+      "sourceName": "CRA: child disability benefit guideline table, July 2026 to June 2027",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Income row printed on the July 2026 to June 2027 guideline table. .92\t$474.77\t$764.77 $115,000\t$204.25\t$427.27\t$717.27 $125,000\t$177.59\t$379.77\t$669.77 $135,000\t$150.92\t$332.27\t$622.27 $145,000\t$124.25\t$284.77\t$574.77 $155,000\t$97.59\t$237.27\t$527.27 $165,000\t$70.92\t$189.77\t$479.77 $175,000\t$44.25\t$142.27\t"
+      }
+    },
+    {
+      "id": "65118e89c299",
+      "value": "$124.25",
+      "context": "$145,000 $124.25 $1,491.00 $284.77 $3,417.24",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/cdb-table-july-2026.html",
+      "sourceName": "CRA: child disability benefit guideline table, July 2026 to June 2027",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Monthly amount printed on the July 2026 to June 2027 guideline table. The $290.00 maximum is also on the child disability benefit page. 77\t$764.77 $115,000\t$204.25\t$427.27\t$717.27 $125,000\t$177.59\t$379.77\t$669.77 $135,000\t$150.92\t$332.27\t$622.27 $145,000\t$124.25\t$284.77\t$574.77 $155,000\t$97.59\t$237.27\t$527.27 $165,000\t$70.92\t$189.77\t$479.77 $175,000\t$44.25\t$142.27\t$432.27 $"
+      }
+    },
+    {
+      "id": "72cdda8ec4ba",
+      "value": "$1,491.00",
+      "context": "$145,000 $124.25 $1,491.00 $284.77 $3,417.24",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "recomputed 1491.00"
+      }
+    },
+    {
+      "id": "eae6e59ce026",
+      "value": "$284.77",
+      "context": "$145,000 $124.25 $1,491.00 $284.77 $3,417.24",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/cdb-table-july-2026.html",
+      "sourceName": "CRA: child disability benefit guideline table, July 2026 to June 2027",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Monthly amount printed on the July 2026 to June 2027 guideline table. The $290.00 maximum is also on the child disability benefit page. 77 $115,000\t$204.25\t$427.27\t$717.27 $125,000\t$177.59\t$379.77\t$669.77 $135,000\t$150.92\t$332.27\t$622.27 $145,000\t$124.25\t$284.77\t$574.77 $155,000\t$97.59\t$237.27\t$527.27 $165,000\t$70.92\t$189.77\t$479.77 $175,000\t$44.25\t$142.27\t$432.27 $185,000\t"
+      }
+    },
+    {
+      "id": "9b699d473938",
+      "value": "$3,417.24",
+      "context": "$145,000 $124.25 $1,491.00 $284.77 $3,417.24",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "$3,417.24 is twelve times the guideline-table monthly amount on the same row. Recomputed in recheck.py. The $3,480 figure is also the maximum on the child disability benefit page. recomputed 3417.24"
+      }
+    },
+    {
+      "id": "8e07fe68e8ee",
+      "value": "$195,000",
+      "context": "$195,000 $0.00 $0.00 $47.27 $567.24",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/cdb-table-july-2026.html",
+      "sourceName": "CRA: child disability benefit guideline table, July 2026 to June 2027",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Income row printed on the July 2026 to June 2027 guideline table. $97.59\t$237.27\t$527.27 $165,000\t$70.92\t$189.77\t$479.77 $175,000\t$44.25\t$142.27\t$432.27 $185,000\t$17.591\t$94.77\t$384.77 $195,000\t$0.00\t$47.27\t$337.27 $205,000\t$0.00\t$0.00\t$289.77 $215,000\t$0.00\t$0.00\t$242.27 $225,000\t$0.00\t$0.00\t$194.77 $235"
+      }
+    },
+    {
+      "id": "22e12a78e643",
+      "value": "$0.00",
+      "context": "$195,000 $0.00 $0.00 $47.27 $567.24",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/cdb-table-july-2026.html",
+      "sourceName": "CRA: child disability benefit guideline table, July 2026 to June 2027",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Monthly amount printed on the July 2026 to June 2027 guideline table. The $290.00 maximum is also on the child disability benefit page. 37.27\t$527.27 $165,000\t$70.92\t$189.77\t$479.77 $175,000\t$44.25\t$142.27\t$432.27 $185,000\t$17.591\t$94.77\t$384.77 $195,000\t$0.00\t$47.27\t$337.27 $205,000\t$0.00\t$0.00\t$289.77 $215,000\t$0.00\t$0.00\t$242.27 $225,000\t$0.00\t$0.00\t$194.77 $235,000\t$0.0"
+      }
+    },
+    {
+      "id": "2775e8f12458",
+      "value": "$47.27",
+      "context": "$195,000 $0.00 $0.00 $47.27 $567.24",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/cdb-table-july-2026.html",
+      "sourceName": "CRA: child disability benefit guideline table, July 2026 to June 2027",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Monthly amount printed on the July 2026 to June 2027 guideline table. The $290.00 maximum is also on the child disability benefit page. $527.27 $165,000\t$70.92\t$189.77\t$479.77 $175,000\t$44.25\t$142.27\t$432.27 $185,000\t$17.591\t$94.77\t$384.77 $195,000\t$0.00\t$47.27\t$337.27 $205,000\t$0.00\t$0.00\t$289.77 $215,000\t$0.00\t$0.00\t$242.27 $225,000\t$0.00\t$0.00\t$194.77 $235,000\t$0.00\t$0.0"
+      }
+    },
+    {
+      "id": "2b8a8774ca44",
+      "value": "$567.24",
+      "context": "$195,000 $0.00 $0.00 $47.27 $567.24",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "$567.24 is twelve times the guideline-table monthly amount on the same row. Recomputed in recheck.py. The $3,480 figure is also the maximum on the child disability benefit page. recomputed 567.24"
+      }
+    },
+    {
+      "id": "8dbb7a09a2d5",
+      "value": "$100,000",
+      "context": "The $100,000 row is the one worth doing by hand, because it shows how the percentage becomes the table.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/cdb-table-july-2026.html",
+      "sourceName": "CRA: child disability benefit guideline table, July 2026 to June 2027",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Income row printed on the July 2026 to June 2027 guideline table. 290.00\t$580.00\t$870.00 $85,000\t$284.25\t$569.77\t$859.77 $90,000\t$270.92\t$546.02\t$836.02 $95,000\t$257.59\t$522.27\t$812.27 $100,000\t$244.25\t$498.52\t$788.52 $105,000\t$230.92\t$474.77\t$764.77 $115,000\t$204.25\t$427.27\t$717.27 $125,000\t$177.59\t$379."
+      }
+    },
+    {
+      "id": "6ecdc01b56ec",
+      "value": "$82,847",
+      "context": "Income above $82,847 is $17,153.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/child-disability-benefit.html",
+      "sourceName": "CRA: child disability benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Printed on the CRA child disability benefit page for July 2026 to June 2027. Guide T4114 states the same maximum and rates. ild who is eligible for the DTC.  The benefit starts being reduced when the adjusted family net income is greater than $82,847. The reduction is calculated as follows:  For families with one child eligible for the benefit, the reduction is "
+      }
+    },
+    {
+      "id": "b04ce31d57cc",
+      "value": "$17,153",
+      "context": "Income above $82,847 is $17,153.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "100000 - 82847. Both figures are on the CRA child disability benefit page. recomputed 17153"
+      }
+    },
+    {
+      "id": "b0d3d3e71f0b",
+      "value": "3.2%",
+      "context": "At 3.2%, that excess is $548.896.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/child-disability-benefit.html",
+      "sourceName": "CRA: child disability benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Printed on the CRA child disability benefit page for July 2026 to June 2027. Guide T4114 states the same maximum and rates. 82,847. The reduction is calculated as follows:  For families with one child eligible for the benefit, the reduction is 3.2% of the amount of adjusted family net income greater than $82,847. For families with two or more children eligible f"
+      }
+    },
+    {
+      "id": "bd385b243e4e",
+      "value": "$548.896",
+      "context": "At 3.2%, that excess is $548.896.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "17153 * 0.032. The 3.2% rate is on the child disability benefit page. recomputed 548.896"
+      }
+    },
+    {
+      "id": "26a0fde40bb9",
+      "value": "$3,480",
+      "context": "Subtracting it from the $3,480 maximum leaves $2,931.104 for the year before the payment is turned into a month.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/child-disability-benefit.html",
+      "sourceName": "CRA: child disability benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Printed on the CRA child disability benefit page for July 2026 to June 2027. Guide T4114 states the same maximum and rates. r adjusted family net income from your 2024 tax return.  For the period of July 2026 to June 2027, you could get up to $3,480 ($290.00 per month) for each child who is eligible for the DTC.  The benefit starts being reduced when the adjuste"
+      }
+    },
+    {
+      "id": "8055cce4dff0",
+      "value": "$2,931.104",
+      "context": "Subtracting it from the $3,480 maximum leaves $2,931.104 for the year before the payment is turned into a month.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "3480 - 548.896. Unrounded annual before the guideline table monthly amount. recomputed 2931.104"
+      }
+    },
+    {
+      "id": "f84904c65050",
+      "value": "$244.25",
+      "context": "The guideline table prints $244.25 a month at that income.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/cdb-table-july-2026.html",
+      "sourceName": "CRA: child disability benefit guideline table, July 2026 to June 2027",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Monthly amount printed on the July 2026 to June 2027 guideline table. The $290.00 maximum is also on the child disability benefit page. 80.00\t$870.00 $85,000\t$284.25\t$569.77\t$859.77 $90,000\t$270.92\t$546.02\t$836.02 $95,000\t$257.59\t$522.27\t$812.27 $100,000\t$244.25\t$498.52\t$788.52 $105,000\t$230.92\t$474.77\t$764.77 $115,000\t$204.25\t$427.27\t$717.27 $125,000\t$177.59\t$379.77\t$669.7"
+      }
+    },
+    {
+      "id": "9664bb83ab74",
+      "value": "$244.25",
+      "context": "Twelve times $244.25 is $2,931.00.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/cdb-table-july-2026.html",
+      "sourceName": "CRA: child disability benefit guideline table, July 2026 to June 2027",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Monthly amount printed on the July 2026 to June 2027 guideline table. The $290.00 maximum is also on the child disability benefit page. 80.00\t$870.00 $85,000\t$284.25\t$569.77\t$859.77 $90,000\t$270.92\t$546.02\t$836.02 $95,000\t$257.59\t$522.27\t$812.27 $100,000\t$244.25\t$498.52\t$788.52 $105,000\t$230.92\t$474.77\t$764.77 $115,000\t$204.25\t$427.27\t$717.27 $125,000\t$177.59\t$379.77\t$669.7"
+      }
+    },
+    {
+      "id": "923bba1b372a",
+      "value": "$2,931.00",
+      "context": "Twelve times $244.25 is $2,931.00.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "recomputed 2931.00"
+      }
+    },
+    {
+      "id": "8b8a9c6785de",
+      "value": "$0.104",
+      "context": "That is $0.104 less than the unrounded $2,931.104.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "2931.104 - 2931.00. The unrounded annual amount minus twelve times the guideline table monthly amount of $244.25. recomputed 0.104"
+      }
+    },
+    {
+      "id": "1a9f10b52a1a",
+      "value": "$2,931.104",
+      "context": "That is $0.104 less than the unrounded $2,931.104.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "3480 - 548.896. Unrounded annual before the guideline table monthly amount. recomputed 2931.104"
+      }
+    },
+    {
+      "id": "ac54962a558f",
+      "value": "$195,000",
+      "context": "At $195,000 the one-child column is $0.00.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/cdb-table-july-2026.html",
+      "sourceName": "CRA: child disability benefit guideline table, July 2026 to June 2027",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Income row printed on the July 2026 to June 2027 guideline table. $97.59\t$237.27\t$527.27 $165,000\t$70.92\t$189.77\t$479.77 $175,000\t$44.25\t$142.27\t$432.27 $185,000\t$17.591\t$94.77\t$384.77 $195,000\t$0.00\t$47.27\t$337.27 $205,000\t$0.00\t$0.00\t$289.77 $215,000\t$0.00\t$0.00\t$242.27 $225,000\t$0.00\t$0.00\t$194.77 $235"
+      }
+    },
+    {
+      "id": "253456c07090",
+      "value": "$0.00",
+      "context": "At $195,000 the one-child column is $0.00.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/cdb-table-july-2026.html",
+      "sourceName": "CRA: child disability benefit guideline table, July 2026 to June 2027",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Monthly amount printed on the July 2026 to June 2027 guideline table. The $290.00 maximum is also on the child disability benefit page. 37.27\t$527.27 $165,000\t$70.92\t$189.77\t$479.77 $175,000\t$44.25\t$142.27\t$432.27 $185,000\t$17.591\t$94.77\t$384.77 $195,000\t$0.00\t$47.27\t$337.27 $205,000\t$0.00\t$0.00\t$289.77 $215,000\t$0.00\t$0.00\t$242.27 $225,000\t$0.00\t$0.00\t$194.77 $235,000\t$0.0"
+      }
+    },
+    {
+      "id": "b0cf955fb78c",
+      "value": "3.2%",
+      "context": "The 3.2% reduction on the excess over $82,847 is larger than the $3,480 maximum, and the table does not print a negative payment.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/child-disability-benefit.html",
+      "sourceName": "CRA: child disability benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Printed on the CRA child disability benefit page for July 2026 to June 2027. Guide T4114 states the same maximum and rates. 82,847. The reduction is calculated as follows:  For families with one child eligible for the benefit, the reduction is 3.2% of the amount of adjusted family net income greater than $82,847. For families with two or more children eligible f"
+      }
+    },
+    {
+      "id": "141dc587381f",
+      "value": "$82,847",
+      "context": "The 3.2% reduction on the excess over $82,847 is larger than the $3,480 maximum, and the table does not print a negative payment.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/child-disability-benefit.html",
+      "sourceName": "CRA: child disability benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Printed on the CRA child disability benefit page for July 2026 to June 2027. Guide T4114 states the same maximum and rates. ild who is eligible for the DTC.  The benefit starts being reduced when the adjusted family net income is greater than $82,847. The reduction is calculated as follows:  For families with one child eligible for the benefit, the reduction is "
+      }
+    },
+    {
+      "id": "25fd1ce9af6c",
+      "value": "$3,480",
+      "context": "The 3.2% reduction on the excess over $82,847 is larger than the $3,480 maximum, and the table does not print a negative payment.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/child-disability-benefit.html",
+      "sourceName": "CRA: child disability benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Printed on the CRA child disability benefit page for July 2026 to June 2027. Guide T4114 states the same maximum and rates. r adjusted family net income from your 2024 tax return.  For the period of July 2026 to June 2027, you could get up to $3,480 ($290.00 per month) for each child who is eligible for the DTC.  The benefit starts being reduced when the adjuste"
+      }
+    },
+    {
+      "id": "8b4e60d38135",
+      "value": "$47.27",
+      "context": "Two children at that same income are still $47.27 a month on the table, because the higher starting maximum has not yet been used up by the 5.7% rate.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/cdb-table-july-2026.html",
+      "sourceName": "CRA: child disability benefit guideline table, July 2026 to June 2027",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Monthly amount printed on the July 2026 to June 2027 guideline table. The $290.00 maximum is also on the child disability benefit page. $527.27 $165,000\t$70.92\t$189.77\t$479.77 $175,000\t$44.25\t$142.27\t$432.27 $185,000\t$17.591\t$94.77\t$384.77 $195,000\t$0.00\t$47.27\t$337.27 $205,000\t$0.00\t$0.00\t$289.77 $215,000\t$0.00\t$0.00\t$242.27 $225,000\t$0.00\t$0.00\t$194.77 $235,000\t$0.00\t$0.0"
+      }
+    },
+    {
+      "id": "8087543bb8d9",
+      "value": "5.7%",
+      "context": "Two children at that same income are still $47.27 a month on the table, because the higher starting maximum has not yet been used up by the 5.7% rate.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/child-disability-benefit.html",
+      "sourceName": "CRA: child disability benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Printed on the CRA child disability benefit page for July 2026 to June 2027. Guide T4114 states the same maximum and rates. mily net income greater than $82,847. For families with two or more children eligible for the benefit, the reduction is 5.7% of the amount of adjusted family net income greater than $82,847.       You can use the child and family benefits c"
+      }
+    },
+    {
+      "id": "79b2cdadee3c",
+      "value": "January 1, 2026",
+      "context": "If you were the eligible Canada child benefit recipient for a child who passed away on or after January 1, 2026, you may remain eligible for Canada child benefit payments for six additional months, or until the date the child would have turned 18.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "CRA: guide T4114, Canada child benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Figure is in guide T4114 (shared custody, death extension, or the 90-day separation rule). u must tell the CRA as soon as possible. If you were the eligible CCB recipient for a child who passed away on or after January 1, 2026, you may remain eligible to receive CCB payments for 6 additional months, or until the date the child wo"
+      }
+    },
+    {
+      "id": "a4d75f215a93",
+      "value": "18",
+      "context": "If you were the eligible Canada child benefit recipient for a child who passed away on or after January 1, 2026, you may remain eligible for Canada child benefit payments for six additional months, or until the date the child would have turned 18.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "CRA: guide T4114, Canada child benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Figure is in guide T4114 (shared custody, death extension, or the 90-day separation rule). benefit  The CCB is a non\u2011taxable amount paid monthly to help eligible families with the cost of raising children under 18 years of age. The CCB may include an additional amount for the child disability benefit.  By applying for the CCB, yo"
+      }
+    },
+    {
+      "id": "6db22ca6af3b",
+      "value": "$20",
+      "context": "If the monthly amount is less than $20 you get one lump-sum payment on July 20, 2026, or at a later date, covering the whole period from July 2026 to June 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "CRA: guide T4114, Canada child benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Guide T4114: a monthly amount less than $20 is paid as one lump sum on July 20, 2026. n eligible individual. For more information, refer to Eligibility criteria.  The CRA generally pays your benefit on the 20th of each month. However, if your monthly amount is less than $20, you will get one lump-sum payment on July 20, 2026"
+      }
+    },
+    {
+      "id": "bf1988e3eddd",
+      "value": "July 20, 2026",
+      "context": "If the monthly amount is less than $20, you get one lump-sum payment on July 20, 2026, or at a later date, covering the whole period from July 2026 to June 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "CRA: guide T4114, Canada child benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Guide T4114 payment section: lump sum on July 20, 2026 when the monthly amount is under $20. nefit on the 20th of each month. However, if your monthly amount is less than $20, you will get one lump-sum payment on July 20, 2026 or at a later date, to cover the entire payment period from July 2026 to June 2027.  Note  When the 20th f"
+      }
+    },
+    {
+      "id": "f2d852cbfde8",
+      "value": "50%",
+      "context": "Each parent gets 50% of the payment they would have received if the child lived with them all the time, when guide T4114 treats the arrangement as shared custody.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "CRA: guide T4114, Canada child benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Figure is in guide T4114 (shared custody, death extension, or the 90-day separation rule). ered primarily responsible for the child\u2019s care and upbringing when the child lives with them. Each individual will get 50% of the payment they would have received if the child lived with them 100% of the time.  Note  Due to illness or summ"
+      }
+    },
+    {
+      "id": "53c4c83686a8",
+      "value": "50%",
+      "context": "The guide calls the child disability benefit an additional monthly benefit included in the Canada child benefit, and it states that 50% split for the payment rather than as a separate percentage under the child disability benefit heading.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "CRA: guide T4114, Canada child benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Figure is in guide T4114 (shared custody, death extension, or the 90-day separation rule). ered primarily responsible for the child\u2019s care and upbringing when the child lives with them. Each individual will get 50% of the payment they would have received if the child lived with them 100% of the time.  Note  Due to illness or summ"
+      }
+    },
+    {
+      "id": "280afd3ba69f",
+      "value": "40%",
+      "context": "The CRA considers it shared custody if the child lives with you 40% to 60% of the time.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "CRA: guide T4114, Canada child benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Figure is in guide T4114 (shared custody, death extension, or the 90-day separation rule). s, on a more or less equal basis. The CRA considers you to be in a shared custody situation if the child lives with you 40% to 60% of the time. For example, the child lives with you one week and with the other individual one week, or with y"
+      }
+    },
+    {
+      "id": "e5a06391c1db",
+      "value": "60%",
+      "context": "The CRA considers it shared custody if the child lives with you 40% to 60% of the time.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "CRA: guide T4114, Canada child benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Figure is in guide T4114 (shared custody, death extension, or the 90-day separation rule).  more or less equal basis. The CRA considers you to be in a shared custody situation if the child lives with you 40% to 60% of the time. For example, the child lives with you one week and with the other individual one week, or with you 4 da"
+      }
+    },
+    {
+      "id": "48b384e2619e",
+      "value": "38%",
+      "context": "A note on the same page says that, because of illness or summer vacation, the split may be 38% to 62% in a particular month.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "CRA: guide T4114, Canada child benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Figure is in guide T4114 (shared custody, death extension, or the 90-day separation rule). ved if the child lived with them 100% of the time.  Note  Due to illness or summer vacation schedules, the split may be 38% to 62% in a particular month.  In situations where you received 100% of the payment because the other shared-custody"
+      }
+    },
+    {
+      "id": "48d2d12e77df",
+      "value": "62%",
+      "context": "A note on the same page says that, because of illness or summer vacation, the split may be 38% to 62% in a particular month.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "CRA: guide T4114, Canada child benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Figure is in guide T4114 (shared custody, death extension, or the 90-day separation rule). the child lived with them 100% of the time.  Note  Due to illness or summer vacation schedules, the split may be 38% to 62% in a particular month.  In situations where you received 100% of the payment because the other shared-custody parent"
+      }
+    },
+    {
+      "id": "47a293e2530d",
+      "value": "50%",
+      "context": "The guide does not describe a split other than that 50%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "CRA: guide T4114, Canada child benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Figure is in guide T4114 (shared custody, death extension, or the 90-day separation rule). ered primarily responsible for the child\u2019s care and upbringing when the child lives with them. Each individual will get 50% of the payment they would have received if the child lived with them 100% of the time.  Note  Due to illness or summ"
+      }
+    },
+    {
+      "id": "2ddf4143228e",
+      "value": "50%",
+      "context": "If you received the full payment only because the other parent chose not to apply, the guide says you may have to repay 50% of the child benefit payments you received, retroactively, if the other parent applies.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "CRA: guide T4114, Canada child benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Figure is in guide T4114 (shared custody, death extension, or the 90-day separation rule). ered primarily responsible for the child\u2019s care and upbringing when the child lives with them. Each individual will get 50% of the payment they would have received if the child lived with them 100% of the time.  Note  Due to illness or summ"
+      }
+    },
+    {
+      "id": "82aac4a61005",
+      "value": "40%",
+      "context": "A child who lives with you every second weekend, which the guide calls less than 40% of the time, does not make you eligible for the child and family benefits for that child.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "CRA: guide T4114, Canada child benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Figure is in guide T4114 (shared custody, death extension, or the 90-day separation rule). s, on a more or less equal basis. The CRA considers you to be in a shared custody situation if the child lives with you 40% to 60% of the time. For example, the child lives with you one week and with the other individual one week, or with y"
+      }
+    },
+    {
+      "id": "dac595eb82c8",
+      "value": "90",
+      "context": "Guide T4114 says to tell the CRA by the end of the month following the month a marital status changes, and not to report a separation until you have been separated for more than 90 consecutive days.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "CRA: guide T4114, Canada child benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Figure is in guide T4114 (shared custody, death extension, or the 90-day separation rule). 12 continuous months Note In this definition, 12 continuous months includes any period you were separated for less than 90 days because of a breakdown in the relationship. This person is the parent of your child by birth or adoption This pe"
+      }
+    },
+    {
+      "id": "09c1ec0883be",
+      "value": "18",
+      "context": "The child disability benefit is paid to the family, with the Canada child benefit, for a child under 18.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/child-disability-benefit.html",
+      "sourceName": "CRA: child disability benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "The child disability benefit page says the payment is for a child under 18. rview  The child disability benefit (CDB) is a tax-free monthly payment made to families who care for a child under age 18 with a severe and prolonged impairment in physical or mental functions.  Eligibility  To get the CDB:  You must be el"
+      }
+    },
+    {
+      "id": "8ff5ce778244",
+      "value": "18",
+      "context": "An approval that puts a child on this supplement does not enrol the child in the adult benefit, and an adult benefit does not replace this one while the child is under 18.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/child-disability-benefit.html",
+      "sourceName": "CRA: child disability benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "The child disability benefit page says the payment is for a child under 18. rview  The child disability benefit (CDB) is a tax-free monthly payment made to families who care for a child under age 18 with a severe and prolonged impairment in physical or mental functions.  Eligibility  To get the CDB:  You must be el"
+      }
+    },
+    {
+      "id": "b1162237d5da",
+      "value": "$3,480",
+      "context": "It does not deposit the $3,480.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/child-disability-benefit.html",
+      "sourceName": "CRA: child disability benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Printed on the CRA child disability benefit page for July 2026 to June 2027. Guide T4114 states the same maximum and rates. r adjusted family net income from your 2024 tax return.  For the period of July 2026 to June 2027, you could get up to $3,480 ($290.00 per month) for each child who is eligible for the DTC.  The benefit starts being reduced when the adjuste"
+      }
+    },
+    {
+      "id": "9494a8c564b9",
+      "value": "50%",
+      "context": "Guide T4114 says the CRA uses the Canada child benefit application for several provincial and territorial child benefits, so you do not apply to the province separately for those, and that shared custody pays 50% of the provincial or territorial amount you would have received if the child lived with you all the time.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "CRA: guide T4114, Canada child benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Figure is in guide T4114 (shared custody, death extension, or the 90-day separation rule). ered primarily responsible for the child\u2019s care and upbringing when the child lives with them. Each individual will get 50% of the payment they would have received if the child lived with them 100% of the time.  Note  Due to illness or summ"
+      }
+    },
+    {
+      "id": "50ca5ffcbe06",
+      "value": "$3,480",
+      "context": "For July 2026 to June 2027, up to $3,480 a year, or $290.00 a month, for each eligible child, if adjusted family net income is not over $82,847.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/child-disability-benefit.html",
+      "sourceName": "CRA: child disability benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Printed on the CRA child disability benefit page for July 2026 to June 2027. Guide T4114 states the same maximum and rates. r adjusted family net income from your 2024 tax return.  For the period of July 2026 to June 2027, you could get up to $3,480 ($290.00 per month) for each child who is eligible for the DTC.  The benefit starts being reduced when the adjuste"
+      }
+    },
+    {
+      "id": "df11c04ff0f2",
+      "value": "$290.00",
+      "context": "For July 2026 to June 2027, up to $3,480 a year, or $290.00 a month, for each eligible child, if adjusted family net income is not over $82,847.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/cdb-table-july-2026.html",
+      "sourceName": "CRA: child disability benefit guideline table, July 2026 to June 2027",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Monthly amount printed on the July 2026 to June 2027 guideline table. The $290.00 maximum is also on the child disability benefit page. )\tOne eligible dependant ($/month)\tTwo eligible dependants ($/month)\tThree eligible dependants ($/month) Under $82,847\t$290.00\t$580.00\t$870.00 $85,000\t$284.25\t$569.77\t$859.77 $90,000\t$270.92\t$546.02\t$836.02 $95,000\t$257.59\t$522.27\t$812.27 $"
+      }
+    },
+    {
+      "id": "581565348178",
+      "value": "$82,847",
+      "context": "For July 2026 to June 2027, up to $3,480 a year, or $290.00 a month, for each eligible child, if adjusted family net income is not over $82,847.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/child-disability-benefit.html",
+      "sourceName": "CRA: child disability benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Printed on the CRA child disability benefit page for July 2026 to June 2027. Guide T4114 states the same maximum and rates. ild who is eligible for the DTC.  The benefit starts being reduced when the adjusted family net income is greater than $82,847. The reduction is calculated as follows:  For families with one child eligible for the benefit, the reduction is "
+      }
+    },
+    {
+      "id": "f357af5f5b48",
+      "value": "$290.00",
+      "context": "The CRA's guideline table prints $290.00, $580.00 and $870.00 a month for one, two and three eligible children under that income.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/cdb-table-july-2026.html",
+      "sourceName": "CRA: child disability benefit guideline table, July 2026 to June 2027",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Monthly amount printed on the July 2026 to June 2027 guideline table. The $290.00 maximum is also on the child disability benefit page. )\tOne eligible dependant ($/month)\tTwo eligible dependants ($/month)\tThree eligible dependants ($/month) Under $82,847\t$290.00\t$580.00\t$870.00 $85,000\t$284.25\t$569.77\t$859.77 $90,000\t$270.92\t$546.02\t$836.02 $95,000\t$257.59\t$522.27\t$812.27 $"
+      }
+    },
+    {
+      "id": "98a93d13c859",
+      "value": "$580.00",
+      "context": "The CRA's guideline table prints $290.00, $580.00 and $870.00 a month for one, two and three eligible children under that income.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/cdb-table-july-2026.html",
+      "sourceName": "CRA: child disability benefit guideline table, July 2026 to June 2027",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Monthly amount printed on the July 2026 to June 2027 guideline table. The $290.00 maximum is also on the child disability benefit page. igible dependant ($/month)\tTwo eligible dependants ($/month)\tThree eligible dependants ($/month) Under $82,847\t$290.00\t$580.00\t$870.00 $85,000\t$284.25\t$569.77\t$859.77 $90,000\t$270.92\t$546.02\t$836.02 $95,000\t$257.59\t$522.27\t$812.27 $100,000\t"
+      }
+    },
+    {
+      "id": "eb5f9cad2385",
+      "value": "$870.00",
+      "context": "The CRA's guideline table prints $290.00, $580.00 and $870.00 a month for one, two and three eligible children under that income.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/cdb-table-july-2026.html",
+      "sourceName": "CRA: child disability benefit guideline table, July 2026 to June 2027",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Monthly amount printed on the July 2026 to June 2027 guideline table. The $290.00 maximum is also on the child disability benefit page. ependant ($/month)\tTwo eligible dependants ($/month)\tThree eligible dependants ($/month) Under $82,847\t$290.00\t$580.00\t$870.00 $85,000\t$284.25\t$569.77\t$859.77 $90,000\t$270.92\t$546.02\t$836.02 $95,000\t$257.59\t$522.27\t$812.27 $100,000\t$244.25\t"
+      }
+    },
+    {
+      "id": "e09ee302daf9",
+      "value": "$82,847",
+      "context": "When adjusted family net income is greater than $82,847.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/child-disability-benefit.html",
+      "sourceName": "CRA: child disability benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Printed on the CRA child disability benefit page for July 2026 to June 2027. Guide T4114 states the same maximum and rates. ild who is eligible for the DTC.  The benefit starts being reduced when the adjusted family net income is greater than $82,847. The reduction is calculated as follows:  For families with one child eligible for the benefit, the reduction is "
+      }
+    },
+    {
+      "id": "ff2a0d0fabcc",
+      "value": "3.2%",
+      "context": "The reduction is 3.2% of the excess with one eligible child and 5.7% of the excess with two or more eligible children.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/child-disability-benefit.html",
+      "sourceName": "CRA: child disability benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Printed on the CRA child disability benefit page for July 2026 to June 2027. Guide T4114 states the same maximum and rates. 82,847. The reduction is calculated as follows:  For families with one child eligible for the benefit, the reduction is 3.2% of the amount of adjusted family net income greater than $82,847. For families with two or more children eligible f"
+      }
+    },
+    {
+      "id": "0c445c57fe83",
+      "value": "5.7%",
+      "context": "The reduction is 3.2% of the excess with one eligible child and 5.7% of the excess with two or more eligible children.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/child-disability-benefit.html",
+      "sourceName": "CRA: child disability benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Printed on the CRA child disability benefit page for July 2026 to June 2027. Guide T4114 states the same maximum and rates. mily net income greater than $82,847. For families with two or more children eligible for the benefit, the reduction is 5.7% of the amount of adjusted family net income greater than $82,847.       You can use the child and family benefits c"
+      }
+    },
+    {
+      "id": "3a0d793e2beb",
+      "value": "50%",
+      "context": "Each parent gets 50% of the payment they would have received if the child lived with them all the time, calculated on that parent's own adjusted family net income, when the CRA treats the arrangement as shared custody.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "CRA: guide T4114, Canada child benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Figure is in guide T4114 (shared custody, death extension, or the 90-day separation rule). ered primarily responsible for the child\u2019s care and upbringing when the child lives with them. Each individual will get 50% of the payment they would have received if the child lived with them 100% of the time.  Note  Due to illness or summ"
+      }
+    },
+    {
+      "id": "b222bf0ab16d",
+      "value": "40%",
+      "context": "The guide uses a 40% to 60% living arrangement as that test.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "CRA: guide T4114, Canada child benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Figure is in guide T4114 (shared custody, death extension, or the 90-day separation rule). s, on a more or less equal basis. The CRA considers you to be in a shared custody situation if the child lives with you 40% to 60% of the time. For example, the child lives with you one week and with the other individual one week, or with y"
+      }
+    },
+    {
+      "id": "312b3842953b",
+      "value": "60%",
+      "context": "The guide uses a 40% to 60% living arrangement as that test.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "CRA: guide T4114, Canada child benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Figure is in guide T4114 (shared custody, death extension, or the 90-day separation rule).  more or less equal basis. The CRA considers you to be in a shared custody situation if the child lives with you 40% to 60% of the time. For example, the child lives with you one week and with the other individual one week, or with you 4 da"
+      }
+    },
+    {
+      "id": "3c69cbb55373",
+      "value": "40%",
+      "context": "A weekend-only arrangement under 40% is not shared custody and is not eligibility.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "CRA: guide T4114, Canada child benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Figure is in guide T4114 (shared custody, death extension, or the 90-day separation rule). s, on a more or less equal basis. The CRA considers you to be in a shared custody situation if the child lives with you 40% to 60% of the time. For example, the child lives with you one week and with the other individual one week, or with y"
+      }
+    },
+    {
+      "id": "1ed36a8298bf",
+      "value": "January 1, 2026",
+      "context": "If you were the eligible Canada child benefit recipient and the child passed away on or after January 1, 2026, guide T4114 says you may remain eligible for six additional months, or until the child would have turned 18, and that this extension applies to the child disability benefit.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "CRA: guide T4114, Canada child benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Figure is in guide T4114 (shared custody, death extension, or the 90-day separation rule). u must tell the CRA as soon as possible. If you were the eligible CCB recipient for a child who passed away on or after January 1, 2026, you may remain eligible to receive CCB payments for 6 additional months, or until the date the child wo"
+      }
+    },
+    {
+      "id": "04d6c50b653c",
+      "value": "18",
+      "context": "If you were the eligible Canada child benefit recipient and the child passed away on or after January 1, 2026, guide T4114 says you may remain eligible for six additional months, or until the child would have turned 18, and that this extension applies to the child disability benefit.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "CRA: guide T4114, Canada child benefit",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 d (fresh, not the drafter)",
+        "note": "Figure is in guide T4114 (shared custody, death extension, or the 90-day separation rule). benefit  The CCB is a non\u2011taxable amount paid monthly to help eligible families with the cost of raising children under 18 years of age. The CCB may include an additional amount for the child disability benefit.  By applying for the CCB, yo"
+      }
+    }
+  ]
+}
