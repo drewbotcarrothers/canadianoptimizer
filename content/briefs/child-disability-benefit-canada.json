@@ -1,0 +1,24 @@
+{
+  "slug": "child-disability-benefit-canada",
+  "title": "Child Disability Benefit: Who Gets It and How Much It Pays",
+  "family": "core",
+  "category": "government-benefits",
+  "subcategory": "family-child",
+  "targetQuery": "child disability benefit",
+  "secondaryQueries": [
+    "child disability benefit amount",
+    "child disability benefit income threshold",
+    "CDB CRA",
+    "child disability benefit shared custody"
+  ],
+  "infoGain": "A table of the CRA's July 2026 to June 2027 guideline-table incomes showing the published monthly child disability benefit for one and two eligible children, plus the annual amount as twelve times that monthly figure, and a worked 3.2% reduction at $100,000 of adjusted family net income.",
+  "money": false,
+  "offers": [],
+  "ebook": "government-benefits-guide",
+  "publishDate": "2026-12-02",
+  "agentChecks": {
+    "2a": { "pass": true, "by": "drafter d", "on": "2026-12-02", "note": "Direct answer states the payment, the July 2026 to June 2027 maximum and the $82,847 threshold. Each question H2 and FAQ answer opens with the answer." },
+    "4a": { "pass": true, "by": "drafter d", "on": "2026-12-02", "note": "No invented quotes, experience, tests or review claims. Amounts are from CRA pages read December 2, 2026. The income table uses the CRA guideline table plus labelled multiplication." },
+    "6a": { "pass": true, "by": "drafter d", "on": "2026-12-02", "note": "Not a money page. No offers." }
+  }
+}
