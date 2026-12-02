@@ -1458,7 +1458,7 @@ export const realEstateClusterPosts: EstatePost[] = [
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/land-transfer-tax-ontario/">Ontario land transfer tax: rates, Toronto tax and refunds</a> &middot; <a href="/blog/property-transfer-tax-bc/">BC property transfer tax: rates, exemptions and price cliffs</a> &middot; <a href="/blog/welcome-tax-quebec/">Quebec welcome tax: how the transfer duty is calculated</a></p>
+    <p><strong>Related:</strong> <a href="/blog/land-transfer-tax-ontario/">Ontario land transfer tax: rates, Toronto tax and refunds</a> &middot; <a href="/blog/property-transfer-tax-bc/">BC property transfer tax: rates, exemptions and price cliffs</a> &middot; <a href="/blog/welcome-tax-quebec/">Quebec welcome tax: how the transfer duty is calculated</a> &middot; <a href="/blog/lifelong-learning-plan-llp-canada/">RRSP Lifelong Learning Plan: withdraw for school and repay it</a></p>
 
     ${footer(published)}
 

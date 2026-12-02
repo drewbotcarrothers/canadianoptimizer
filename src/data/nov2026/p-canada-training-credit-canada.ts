@@ -176,7 +176,7 @@ const content = `<div class="container">
         <a href="/ebooks/raise-guide/" class="cta-button">Get the 2026 Raise Guide — $29 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/tuition-tax-credit-canada/">Tuition tax credit</a> &middot; <a href="/blog/how-to-ask-for-a-raise-canada/">How to ask for a raise</a> &middot; <a href="/blog/career-switch-after-tax-lifetime-earnings-canada/">Career-switch math</a> &middot; <a href="/blog/tax-deduction-checklist/">Deduction and credit checklist</a></p>
+    <p><strong>Related:</strong> <a href="/blog/tuition-tax-credit-canada/">Tuition tax credit</a> &middot; <a href="/blog/how-to-ask-for-a-raise-canada/">How to ask for a raise</a> &middot; <a href="/blog/career-switch-after-tax-lifetime-earnings-canada/">Career-switch math</a> &middot; <a href="/blog/tax-deduction-checklist/">Deduction and credit checklist</a> &middot; <a href="/blog/lifelong-learning-plan-llp-canada/">RRSP Lifelong Learning Plan: withdraw for school and repay it</a></p>
 
     ${batchFooter(D, 'Earning More', disclaimer)}
 
