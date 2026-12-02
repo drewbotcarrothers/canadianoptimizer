@@ -16,8 +16,8 @@
   "ebook": "tax-guide",
   "publishDate": "2026-12-02",
   "agentChecks": {
-    "2a": { "pass": true, "by": "drafter b", "on": "2026-12-02", "note": "Direct answer states the $10,000 and $20,000 caps and the 10-year repayment. Each question heading opens with the answer." },
-    "4a": { "pass": true, "by": "drafter b", "on": "2026-12-02", "note": "No invented quotes, experience, tests, or review claims. The repayment table is labelled as an illustration." },
-    "6a": { "pass": true, "by": "drafter b", "on": "2026-12-02", "note": "Not a money page. No offers." }
+    "2a": { "pass": true, "by": "cloud checker 2026-12-02 b (fresh)", "on": "2026-12-02", "note": "The opening answer states the $10,000 and $20,000 caps and the 10-year repayment. Each question H2 and each FAQ H3 opens with a direct answer." },
+    "4a": { "pass": true, "by": "cloud checker 2026-12-02 b (fresh)", "on": "2026-12-02", "note": "No invented quotes, experience, tests, or statistics. The repayment table is labelled as an illustration. The 15% student-loan sentence is attributed to the Canada.ca page and reconciled to the 2026 rate table." },
+    "6a": { "pass": true, "by": "cloud checker 2026-12-02 b (fresh)", "on": "2026-12-02", "note": "Not a money page. No offers. Ebook CTA is the live tax guide at $49 CAD." }
   }
 }

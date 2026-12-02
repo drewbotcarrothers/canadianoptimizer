@@ -16,8 +16,8 @@
   "ebook": "tax-guide",
   "publishDate": "2026-12-02",
   "agentChecks": {
-    "2a": { "pass": true, "by": "drafter b", "on": "2026-12-02", "note": "Direct answer states both $30,000 tests and the ride-sharing exception. Each question heading opens with the answer." },
-    "4a": { "pass": true, "by": "drafter b", "on": "2026-12-02", "note": "No invented quotes, experience, tests, or review claims. Quarter amounts are labelled as an illustration." },
-    "6a": { "pass": true, "by": "drafter b", "on": "2026-12-02", "note": "Not a money page. No offers." }
+    "2a": { "pass": true, "by": "cloud checker 2026-12-02 b (fresh)", "on": "2026-12-02", "note": "The opening answer states both $30,000 tests and the ride-sharing exception. Each question H2 and each FAQ H3 opens with a direct answer. The 29-day sentence is kept on both example paths, with different effective dates." },
+    "4a": { "pass": true, "by": "cloud checker 2026-12-02 b (fresh)", "on": "2026-12-02", "note": "No invented quotes, experience, tests, or statistics. Quarter amounts are labelled as an illustration. Quebec's provincial sales tax rate is not stated." },
+    "6a": { "pass": true, "by": "cloud checker 2026-12-02 b (fresh)", "on": "2026-12-02", "note": "Not a money page. No offers. Ebook CTA is the live tax guide at $49 CAD, not the self-employed guide the subcategory map would pick." }
   }
 }

@@ -13,8 +13,12 @@ const ITA = 'https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-146.02.html'
 const TFSA = 'https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/withdraw.html';
 const LOAN = 'https://www.canada.ca/en/services/benefits/education/student-aid/grants-loans/repay/start.html';
 const LOANTAX = 'https://www.canada.ca/en/services/benefits/education/student-aid/grants-loans/repay/information.html';
+const ITA118 = 'https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.62.html';
+const ITA248 = 'https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-248.html';
+const R26 = 'https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html';
+const R25 = 'https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/last-year.html';
 
-const disclaimer = `General education, not tax advice. Lifelong Learning Plan limits, repayment timing, and the income-inclusion rule are from the Canada Revenue Agency's Lifelong Learning Plan pages and Form RC96, read on December 2, 2026, and from section 146.02 of the Income Tax Act, current to November 12, 2026 and read the same day. The TFSA withdrawal rule is from the CRA's withdrawing page, and the student-loan repayment period and interest credit are from Canada.ca's student-loan pages, also read on December 2, 2026. Dollar amounts in the repayment schedule are an illustration that applies those rules to an example withdrawal. They are not your LLP statement. A Quebec return may use different line numbers; this page does not restate Revenu Québec. Confirm your file with the CRA or a tax professional.`;
+const disclaimer = `General education, not tax advice. Lifelong Learning Plan limits, repayment timing, and the income-inclusion rule are from the Canada Revenue Agency's Lifelong Learning Plan pages and Form RC96, read on December 2, 2026, and from section 146.02 of the Income Tax Act, current to November 12, 2026 and read the same day. The TFSA withdrawal rule is from the CRA's withdrawing page, and the student-loan repayment period is from Canada.ca's student-loan start page, also read on December 2, 2026. That site's tax-information page says the interest credit is 15% and does not name a tax year. Sections 118.62 and 248, read the same day and current to November 12, 2026, compute the federal credit at the year's appropriate percentage, defined as the lowest percentage in subsection 117(2). The CRA rate table for the 2026 return puts that rate at 14%, and the 2025 table is 14.5%. Dollar amounts in the repayment schedule are an illustration that applies the LLP rules to an example withdrawal. They are not your LLP statement. A Quebec return may use different line numbers; this page does not restate Revenu Québec. Confirm your file with the CRA or a tax professional.`;
 
 const content = `<div class="container">
 
@@ -83,7 +87,7 @@ const content = `<div class="container">
     <p>A contribution made in the 89 days before the withdrawal can lose its deduction. For each RRSP you withdraw from, the non-deductible part is the contributions to that plan in those 89 days, minus the value of that plan immediately after the withdrawal. If you open a plan only to withdraw, the contribution has to sit for 90 days before it is deductible. Ordinary contributions you make after the withdrawal can still be deducted, subject to your <a href="/blog/rrsp-deduction-limit-explained/">RRSP deduction limit</a>. The LLP itself is not a contribution and does not create or use deduction room.</p>
 
     <h2 id="form">How do you take the money out with Form RC96?</h2>
-    <p>Fill out Form RC96 for every withdrawal and give it to the RRSP issuer, who completes the issuer section. The CRA's <a href="${RC96}">RC96 page</a> describes the form as the request to withdraw RRSP funds under the plan. The current PDF on that page is the 2025 edition (rc96-25e).</p>
+    <p>Fill out Form RC96 for every withdrawal and give it to the RRSP issuer, who completes the issuer section. The CRA's <a href="${RC96}">RC96 page</a> describes the form as the request to withdraw RRSP funds under the plan. The PDFs linked on that page are named rc96-25e and rc96-fill-25e.</p>
     <div class="example-box">
         <strong>Script for the issuer, not a filled form:</strong>
         <p>Ask the issuer to process an LLP withdrawal only after they have Part 1 of Form RC96, with you or your spouse or common-law partner named as the student. Ask them to confirm they will not withhold tax because the LLP conditions are met, and that the T4RSP will show the amount in the LLP box. If the plan is locked-in, stop. That money is not available for this withdrawal.</p>
@@ -124,15 +128,15 @@ const content = `<div class="container">
     <p>You cannot designate a contribution to a spouse's RRSP, a direct transfer from a pension, an FHSA, a RRIF, or another RRSP, a retiring allowance you transfer and deduct, an amount you already deducted for the prior year, an amount you already designated under either plan, or an amount you are using as a Home Buyers' Plan repayment. Those exclusions are a list on the repayment page. Read it before you move a transfer and call it a repayment.</p>
 
     <h2 id="compare">How does the LLP compare with a TFSA withdrawal and a student loan?</h2>
-    <p>The LLP keeps the withdrawal out of income only if you repay it, or if you include the part you do not repay. A TFSA withdrawal is not income, and the room comes back on January 1 of the next calendar year. A government student loan does not touch the RRSP, and Canada.ca starts repayment after a six-month non-repayment period once studies end.</p>
+    <p>The LLP keeps the withdrawal out of income only if you repay it, or if you include the part you do not repay. The TFSA withdrawal page does not put that withdrawal on a line of the return, and the room comes back on January 1 of the next calendar year. A government student loan does not touch the RRSP, and Canada.ca starts repayment after a six-month non-repayment period once studies end.</p>
     <div class="table-wrapper">
         <table>
             <caption>Three ways to fund school, using the rules cited in this section. Not a recommendation for a household.</caption>
             <thead><tr><th>Source</th><th>Tax on the way out</th><th>What you owe later</th><th>What you give up</th></tr></thead>
             <tbody>
                 <tr><td>Lifelong Learning Plan</td><td>Not included if the conditions hold and you repay on the schedule. A shortfall is income on line 12900.</td><td>Generally one-tenth a year for 10 years, back into your own RRSP, PRPP, or SPP. The repayment is not deductible.</td><td>The money is out of the RRSP until you put it back, so it is not growing inside the plan in the meantime. Caps are $10,000 a year and $20,000 in total.</td></tr>
-                <tr><td>TFSA</td><td>The CRA's <a href="${TFSA}">withdrawal page</a> says the withdrawal is not a taxable event. Room is not restored in the same year.</td><td>No repayment contract. The amount withdrawn is added back as room on January 1 of the next calendar year. Putting it back sooner, without other room, is an over-contribution taxed at 1% a month.</td><td>You use TFSA room you already had. There is no school test and no Form RC96. There is also no $10,000 LLP-style cap, other than whatever is in the account.</td></tr>
-                <tr><td>Government student loan</td><td>The loan proceeds are not a line on this comparison as income. Interest you pay can be a credit.</td><td>Canada.ca's <a href="${LOAN}">repayment start page</a> says there is a six-month non-repayment period after you finish your final term, drop from full-time to part-time, or leave school. The <a href="${LOANTAX}">tax-information page</a> says the credit is 15% of interest paid on federal and provincial or territorial government student loans.</td><td>It is a debt, with the lender's terms. This page does not restate an interest rate, because those two pages do not print one. Quebec, Nunavut, and the Northwest Territories are repaid to the province or territory, not through the National Student Loans Service Centre.</td></tr>
+                <tr><td>TFSA</td><td>The CRA's <a href="${TFSA}">withdrawal page</a> does not put the withdrawal on a line of the return. It says a non-resident may withdraw tax-free. Room is not restored in the same year.</td><td>No repayment contract. The amount withdrawn is added back as room on January 1 of the next calendar year. Putting it back sooner, without other room, is an over-contribution taxed at 1% a month.</td><td>You use TFSA room you already had. There is no school test and no Form RC96. There is also no $10,000 LLP-style cap, other than whatever is in the account.</td></tr>
+                <tr><td>Government student loan</td><td>The loan proceeds are not a line on this comparison as income. Interest you pay can be a credit.</td><td>Canada.ca's <a href="${LOAN}">repayment start page</a> says there is a six-month non-repayment period after you finish your final term, drop from full-time to part-time, or leave school. The <a href="${LOANTAX}">tax-information page</a> says the credit is 15% of interest paid on federal and provincial or territorial government student loans, and it does not name a tax year. <a href="${ITA118}">Section 118.62</a> computes that federal credit as the appropriate percentage for the year times the interest. <a href="${ITA248}">Section 248</a> defines the appropriate percentage as the lowest percentage in subsection 117(2) for the year. The CRA <a href="${R26}">rate table for the 2026 return</a> puts that lowest federal rate at 14%. The <a href="${R25}">2025 table</a> is 14.5%, and that page says the federal rate decreased from 15% to 14% on July 1, 2025.</td><td>It is a debt, with the lender's terms. This page does not restate a loan interest rate, because the student-aid pages do not print one. Quebec, Nunavut, and the Northwest Territories are repaid to the province or territory, not through the National Student Loans Service Centre.</td></tr>
             </tbody>
         </table>
     </div>
@@ -143,7 +147,7 @@ const content = `<div class="container">
         <div class="flow-branch-container">
             <div class="flow-node result">Yes, and you can repay one-tenth a year: Form RC96 and the LLP.</div>
             <div class="flow-node result">The cash is in a TFSA and you want no repayment contract: withdraw, and do not recontribute the same year unless room remains.</div>
-            <div class="flow-node result">You would rather borrow: read the six-month non-repayment period and the 15% interest credit, then the loan terms.</div>
+            <div class="flow-node result">You would rather borrow: read the six-month non-repayment period. The student-aid page prints a 15% interest credit and does not name a year. The lowest federal rate on the 2026 return is 14%.</div>
         </div>
     </div>
 
@@ -203,6 +207,10 @@ const content = `<div class="container">
         <li><a href="${TFSA}">Canada Revenue Agency: Withdrawing from a TFSA</a>, reviewed December 2, 2026</li>
         <li><a href="${LOAN}">Canada.ca: Repay a student loan, how to start</a>, reviewed December 2, 2026</li>
         <li><a href="${LOANTAX}">Canada.ca: Repay a student loan, tax information</a>, reviewed December 2, 2026</li>
+        <li><a href="${ITA118}">Justice Laws: Income Tax Act, section 118.62, credit for interest on a student loan</a>, current to 2026-11-12, reviewed December 2, 2026</li>
+        <li><a href="${ITA248}">Justice Laws: Income Tax Act, section 248, definition of appropriate percentage</a>, current to 2026-11-12, reviewed December 2, 2026</li>
+        <li><a href="${R26}">Canada Revenue Agency: Current year tax rates and income brackets (2026)</a>, reviewed December 2, 2026</li>
+        <li><a href="${R25}">Canada Revenue Agency: Last year tax rates and income brackets (2025)</a>, reviewed December 2, 2026</li>
     </ul>
 
     <h2>Related reading</h2>
