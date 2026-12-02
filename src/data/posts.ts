@@ -29,6 +29,7 @@ import { batch20261127Posts } from './nov2026/batch-2026-11-27';
 import { batch20261129Posts } from './nov2026/batch-2026-11-29';
 import { batch20261130Posts } from './nov2026/batch-2026-11-30';
 import { batch20261201Posts } from './nov2026/batch-2026-12-01';
+import { batch20261202APosts } from './nov2026/batch-2026-12-02-a';
 
 const allPosts: BlogPostRecord[] = [
   {
@@ -1382,6 +1383,8 @@ const allPosts: BlogPostRecord[] = [
         <p>Carrybacks, inclusion, and the rest of the slips sit in the wider tax plan. The 2026 tax guide is that plan.</p>
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
+
+    <p><strong>Related:</strong> <a href="/blog/capital-loss-carryforward-canada/">Net capital losses: carry back, carry forward, and claim</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about capital losses and the superficial loss rule for Canadian individuals. It is not tax, legal, or investment advice. The rule is statutory, the identical-property test is factual, and settlement calendars change. Examples are illustrations, not instructions for a particular holding. Figures and dates were checked November 10, 2026. Confirm with a tax professional before you realize a large loss or involve a spouse or a corporation.</p>
@@ -12699,6 +12702,8 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
             <a href="https://canadianoptimizer.com/ebooks/" class="cta-button">Download the Complete Tax & Investment Ebook</a>
         </div>
 
+    <p><strong>Related:</strong> <a href="/blog/capital-loss-carryforward-canada/">Net capital losses: carry back, carry forward, and claim</a></p>
+
     <div class="article-footer">
         <h3>About the Author</h3>
 <p>
@@ -22161,6 +22166,8 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/principal-residence-exemption-canada/">Principal residence exemption: how it works and how to report a sale</a></p>
+
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about the principal residence exemption and rental conversions for Canadian residents. It is not tax or legal advice. Subsection 45(2), subsection 45(3), the ordinarily-inhabited test, and CRA's administrative positions on partial changes in use are fact-specific and can change. The dollar example is an illustration of the inclusion arithmetic, not a prediction of price or of your tax. Have a CPA file the election and the designation for your property.</p>
         <div class="footer-note">Published: September 18, 2026 | Category: Real Estate | Author: Andrew</div>
@@ -27403,6 +27410,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
   ...batch20261129Posts,
   ...batch20261130Posts,
   ...batch20261201Posts,
+  ...batch20261202APosts,
 
 ];
 

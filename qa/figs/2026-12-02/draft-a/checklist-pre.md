@@ -1,0 +1,58 @@
+| Post | Family | Words | Verdict | Fails |
+|---|---|---|---|---|
+| `capital-loss-carryforward-canada` | core | 3966 | HOLD | 3 |
+| `principal-residence-exemption-canada` | core | 4193 | HOLD | 3 |
+
+### Net Capital Losses in Canada: Carry Back, Carry Forward and Claim (`capital-loss-carryforward-canada`, 2026-12-02)
+
+| # | Check | Result | Detail |
+|---|---|---|---|
+| 1 | Information gain visible | PASS | "What this page adds: one illustration capital loss of $20,000 in 2025, allowable half $10,…" |
+| 2 | Answer first | PASS | answer 66 words; 0 question H2s not opened by a paragraph |
+| 3 | Figures sourced and re-verified | FAIL | {"numbers":96,"rows":90,"missing":0,"sourced":60,"example":20,"derived":10,"unclassified":0,"sources":12}; [0fbb35beb8aa] $225,: verification status is "unverified" \| [9215c99f85c7] 50 percent: verification status is "unverified" \| [ff97088c072f] $450: verification status is "unverified" |
+| 4 | No invented claims | PASS | 0 first-person "I", 0 blockquotes (check each is Andrew's own words or an official quote) |
+| 5 | Not a clone (5-gram overlap < 30%) | PASS | closest tax-loss-harvesting-calendar-canada 1.4% |
+| 6 | Evidence-first money page | N/A | family core |
+| 7 | Affiliate disclosure and rel=sponsored | PASS | 0 offer markers (0 live; renderer adds the disclosure above the first), 0 hand-written affiliate links |
+| 8 | Advice and tax-year lines | PASS |  |
+| 9 | Natural title and slug | PASS | 65 chars; query words matched 3/3 |
+| 10 | Article schema | SKIP | pass --out <built export> |
+| 11 | Canonical, sitemap, indexable | SKIP | pass --out <built export> |
+| 12 | Internal links (hub early, 3 out, 3 in) | PASS | hub /category/taxes/investment-tax/ in first 150 words: yes; 10 posts linked; 4 posts link here; broken: none |
+| 13 | Images | PASS |  |
+| 14 | Core Web Vitals budget | MANUAL | Lighthouse is not run by this script; the post adds no scripts or embeds beyond the template |
+| 15 | No duplicate here or on sister sites | WARN | sister-site list not supplied (--sisters) |
+| 16 | Byline "Andrew" only | PASS | author "Andrew"; footer "Published: December 2, 2026 \| Category: Taxes \| Author: Andrew" |
+| 17 | /how-we-use-ai/ live and linked | PASS | page true, footer true, about true |
+| 18 | Length ≥ 2000 words (core) | PASS | 3966 words before Sources |
+| 19 | en-CA, date guard, live ebook | PASS | end CTA: tax-guide |
+| 20 | Pilot gate | N/A | family core |
+| 2a | Agent: answers read as answers | PASS | agent: drafter a 2026-12-02 The paragraph under the hook states the netting rule, the one-half 2025 inclusion, Form T1A, and line 25300. Each question heading is followed by the answer. |
+| 4a | Agent: no invented quotes or experience | PASS | agent: drafter a 2026-12-02 No invented quotes, experience, tests, or review claims. The dollar tables are labelled illustrations. The Act and CRA pages are cited. |
+
+### Principal Residence Exemption: How It Works and How to Report a Sale (`principal-residence-exemption-canada`, 2026-12-02)
+
+| # | Check | Result | Detail |
+|---|---|---|---|
+| 1 | Information gain visible | PASS | "What this page adds: an illustration family that owned a house and a cottage for the same …" |
+| 2 | Answer first | PASS | answer 73 words; 0 question H2s not opened by a paragraph |
+| 3 | Figures sourced and re-verified | FAIL | {"numbers":86,"rows":86,"missing":0,"sourced":41,"example":14,"derived":31,"unclassified":0,"sources":8}; [db2a1e8c6737] 365: verification status is "unverified" \| [45bca6ae381c] 45: verification status is "unverified" \| [306d500ba211] 40: verification status is "unverified" |
+| 4 | No invented claims | PASS | 0 first-person "I", 0 blockquotes (check each is Andrew's own words or an official quote) |
+| 5 | Not a clone (5-gram overlap < 30%) | PASS | closest capital-loss-carryforward-canada 0.8% |
+| 6 | Evidence-first money page | N/A | family core |
+| 7 | Affiliate disclosure and rel=sponsored | PASS | 0 offer markers (0 live; renderer adds the disclosure above the first), 0 hand-written affiliate links |
+| 8 | Advice and tax-year lines | PASS |  |
+| 9 | Natural title and slug | PASS | 68 chars; query words matched 3/3 |
+| 10 | Article schema | SKIP | pass --out <built export> |
+| 11 | Canonical, sitemap, indexable | SKIP | pass --out <built export> |
+| 12 | Internal links (hub early, 3 out, 3 in) | PASS | hub /category/taxes/investment-tax/ in first 150 words: yes; 7 posts linked; 4 posts link here; broken: none |
+| 13 | Images | PASS |  |
+| 14 | Core Web Vitals budget | MANUAL | Lighthouse is not run by this script; the post adds no scripts or embeds beyond the template |
+| 15 | No duplicate here or on sister sites | WARN | sister-site list not supplied (--sisters) |
+| 16 | Byline "Andrew" only | PASS | author "Andrew"; footer "Published: December 2, 2026 \| Category: Taxes \| Author: Andrew" |
+| 17 | /how-we-use-ai/ live and linked | PASS | page true, footer true, about true |
+| 18 | Length ≥ 2000 words (core) | PASS | 4193 words before Sources |
+| 19 | en-CA, date guard, live ebook | PASS | end CTA: tax-guide |
+| 20 | Pilot gate | N/A | family core |
+| 2a | Agent: answers read as answers | PASS | agent: drafter a 2026-12-02 The paragraph under the hook states the designation, the one-home rule, the folio formula, and Schedule 3 plus Form T2091(IND). Each question heading is followed by the answer. |
+| 4a | Agent: no invented quotes or experience | PASS | agent: drafter a 2026-12-02 No invented quotes, experience, tests, or review claims. The house-and-cottage table is labelled as an illustration. The late-designation penalty amount is left unpublished because the CRA page does not print it. |

@@ -2123,6 +2123,8 @@ export const realEstateClusterPosts: EstatePost[] = [
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/principal-residence-exemption-canada/">Principal residence exemption: how it works and how to report a sale</a></p>
+
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about Canadian rental expenses as of November 2026. It is not tax or legal advice. Current versus capital is factual. CCA rates, the proposed reaccelerated incentive, and the purpose-built incentive can change. Examples are arithmetic on CRA's published figures and are illustrative. Confirm Guide T4036 and Form T776 for the year you file, and ask a tax preparer before you claim CCA or report a sale.</p>
         <div class="footer-note">Published: October 3, 2026 | Updated: November 3, 2026 | Category: Real Estate | Author: Andrew</div>

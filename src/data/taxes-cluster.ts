@@ -288,6 +288,8 @@ export const taxesClusterPosts: TaxPost[] = [
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/capital-loss-carryforward-canada/">Net capital losses: carry back, carry forward, and claim</a> &middot; <a href="/blog/principal-residence-exemption-canada/">Principal residence exemption: how it works and how to report a sale</a></p>
+
     ${capitalGainsFooter}
 
 </div>`
