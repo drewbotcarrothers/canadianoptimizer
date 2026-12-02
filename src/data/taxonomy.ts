@@ -601,8 +601,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Use the comparison guide first if you are deciding where the next dollar goes. Then read the account you picked: the RRSP playbook, TFSA strategies, the FHSA guide, spousal RRSPs and the withdrawal-tax guide each explain one account in depth, with the limits for the year named and linked to the CRA.",
       "Over-contributions are the most expensive mistake in this hub, so the penalty guide shows how the monthly tax is calculated and how to fix it before it compounds.",
     ],
-    decisions: ["Should my next dollar go to an RRSP, TFSA or FHSA?", "How much contribution room do I have, and where do I find it?", "Can a January or February contribution count for last year?", "What tax do I pay when I withdraw?", "How do I fix an over-contribution before the penalty grows?"],
-    startHere: ["rrsp-vs-tfsa-vs-fhsa", "contribution-limits", "rrsp-deduction-limit-explained", "rrsp-deadline-first-60-days", "rrsp-playbook", "tfsa-strategies", "fhsa-guide"],
+    decisions: ["Should my next dollar go to an RRSP, TFSA or FHSA?", "How much contribution room do I have, and where do I find it?", "Can a January or February contribution count for last year?", "What tax do I pay when I withdraw?", "How do I fix an over-contribution before the penalty grows?", "Can I withdraw RRSP money for school under the Lifelong Learning Plan, and when do repayments start?"],
+    startHere: ["lifelong-learning-plan-llp-canada", "rrsp-vs-tfsa-vs-fhsa", "contribution-limits", "rrsp-deduction-limit-explained", "rrsp-deadline-first-60-days", "rrsp-playbook", "tfsa-strategies", "fhsa-guide"],
   },
   "taxes/investment-tax": {
     intro: [
@@ -620,7 +620,7 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Earning the income — rates, clients, registration — lives in the Earning More hubs; this hub prices that income after it exists.",
     ],
     decisions: ["What can I deduct against business income?", "Do I have to register for GST/HST, and when?", "Do I owe quarterly instalments?", "Would incorporating, salary or dividends lower my tax?"],
-    startHere: ["self-employed-tax-guide", "side-hustle-taxes-canada", "quarterly-tax-instalments", "should-you-incorporate", "salary-vs-dividends-incorporated-canada"],
+    startHere: ["gst-hst-registration-small-supplier-canada", "self-employed-tax-guide", "side-hustle-taxes-canada", "quarterly-tax-instalments", "should-you-incorporate", "salary-vs-dividends-incorporated-canada"],
   },
   "taxes/life-events-estates": {
     intro: [

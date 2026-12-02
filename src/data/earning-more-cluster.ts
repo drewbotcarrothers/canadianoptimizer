@@ -292,6 +292,8 @@ const earningMoreClusterPostsRaw: EarningPost[] = [
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/gst-hst-registration-small-supplier-canada/">GST/HST registration and the $30,000 small-supplier rule</a> &middot; <a href="/blog/rideshare-delivery-driver-taxes-canada/">Rideshare and delivery taxes</a> &middot; <a href="/blog/self-employed-tax-guide/">Self-employed tax guide</a> &middot; <a href="/blog/quarterly-tax-instalments/">Quarterly tax instalments</a></p>
+
     ${footer}
 
 </div>`
@@ -640,6 +642,8 @@ const earningMoreClusterPostsRaw: EarningPost[] = [
         <p>T2125 expenses and GST returns are the unglamorous half of app income. The 2026 tax guide is that half.</p>
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
+
+    <p><strong>Related:</strong> <a href="/blog/gst-hst-registration-small-supplier-canada/">GST/HST registration and the $30,000 small-supplier rule</a> &middot; <a href="/blog/side-hustle-taxes-canada/">Side-hustle taxes</a> &middot; <a href="/blog/self-employed-tax-guide/">Self-employed tax guide</a> &middot; <a href="/blog/quarterly-tax-instalments/">Quarterly tax instalments</a></p>
 
     ${footer}
 

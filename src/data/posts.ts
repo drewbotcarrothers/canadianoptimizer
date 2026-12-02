@@ -30,6 +30,7 @@ import { batch20261129Posts } from './nov2026/batch-2026-11-29';
 import { batch20261130Posts } from './nov2026/batch-2026-11-30';
 import { batch20261201Posts } from './nov2026/batch-2026-12-01';
 import { batch20261202APosts } from './nov2026/batch-2026-12-02-a';
+import { batch20261202BPosts } from './nov2026/batch-2026-12-02-b';
 
 const allPosts: BlogPostRecord[] = [
   {
@@ -7125,7 +7126,7 @@ const allPosts: BlogPostRecord[] = [
             <a href="https://canadianoptimizer.com/ebooks/" class="cta-button">Download Free Worksheet →</a>
         </div>
 
-    <p><strong>Related:</strong> <a href="/blog/rrsp-deduction-limit-explained/">RRSP deduction limit explained: how the CRA works out your room</a> &middot; <a href="/blog/rrsp-deadline-first-60-days/">RRSP deadline for the 2026 tax year: how the first 60 days work</a></p>
+    <p><strong>Related:</strong> <a href="/blog/rrsp-deduction-limit-explained/">RRSP deduction limit explained: how the CRA works out your room</a> &middot; <a href="/blog/rrsp-deadline-first-60-days/">RRSP deadline for the 2026 tax year: how the first 60 days work</a> &middot; <a href="/blog/lifelong-learning-plan-llp-canada/">RRSP Lifelong Learning Plan: withdraw for school and repay it</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This article is for educational purposes only and does not constitute financial, tax, or legal advice. RRSP rules, contribution limits, and tax rates change periodically. Consult a qualified tax professional or financial advisor before making investment decisions. The examples and calculations shown are illustrative and based on 2026 tax rates and rules.</p>
@@ -10189,6 +10190,8 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
             <a href="https://canadianoptimizer.com/ebooks/" class="cta-button">Get Free Checklist</a>
         </div>
 
+    <p><strong>Related:</strong> <a href="/blog/gst-hst-registration-small-supplier-canada/">GST/HST registration and the $30,000 small-supplier rule</a> &middot; <a href="/blog/side-hustle-taxes-canada/">Side-hustle taxes</a> &middot; <a href="/blog/rideshare-delivery-driver-taxes-canada/">Rideshare and delivery taxes</a> &middot; <a href="/blog/quarterly-tax-instalments/">Quarterly tax instalments</a></p>
+
     <div class="article-footer">
         <h3>About the Author</h3>
 <div class="author-bio">
@@ -11126,6 +11129,8 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
             <p>Download our free ebook for self-employed Canadians. It covers instalments, expense deductions, GST/HST obligations, and the April 30 deadline — everything you need to file with confidence.</p>
             <a href="https://canadianoptimizer.com/ebooks/" class="cta-button">Explore Canadian Optimizer →</a>
         </div>
+
+    <p><strong>Related:</strong> <a href="/blog/gst-hst-registration-small-supplier-canada/">GST/HST registration and the $30,000 small-supplier rule</a> &middot; <a href="/blog/self-employed-tax-guide/">Self-employed tax guide</a> &middot; <a href="/blog/side-hustle-taxes-canada/">Side-hustle taxes</a> &middot; <a href="/blog/should-you-incorporate/">Should you incorporate</a></p>
 
     <div class="article-footer">
         <p>This article is for informational purposes only and should not be considered professional tax or legal advice. For personalized guidance on your instalment obligations, consult with a qualified accountant or tax professional.</p>
@@ -27411,6 +27416,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
   ...batch20261130Posts,
   ...batch20261201Posts,
   ...batch20261202APosts,
+  ...batch20261202BPosts,
 
 ];
 

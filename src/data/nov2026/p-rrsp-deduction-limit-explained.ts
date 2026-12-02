@@ -181,6 +181,8 @@ const content = `<div class="container">
         <a href="/ebooks/tax-guide/" class="cta-button">See the Tax Guide</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/lifelong-learning-plan-llp-canada/">RRSP Lifelong Learning Plan: withdraw for school and repay it</a> &middot; <a href="/blog/rrsp-deadline-first-60-days/">RRSP deadline and the first 60 days</a> &middot; <a href="/blog/rrsp-playbook/">RRSP playbook</a> &middot; <a href="/blog/contribution-limits/">Contribution limits</a></p>
+
     ${batchFooter(D, 'Taxes', disclaimer)}
 
 </div>`;
