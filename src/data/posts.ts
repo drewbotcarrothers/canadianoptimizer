@@ -31,6 +31,7 @@ import { batch20261130Posts } from './nov2026/batch-2026-11-30';
 import { batch20261201Posts } from './nov2026/batch-2026-12-01';
 import { batch20261202APosts } from './nov2026/batch-2026-12-02-a';
 import { batch20261202BPosts } from './nov2026/batch-2026-12-02-b';
+import { batch20261202CPosts } from './nov2026/batch-2026-12-02-c';
 
 const allPosts: BlogPostRecord[] = [
   {
@@ -11130,7 +11131,7 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
             <a href="https://canadianoptimizer.com/ebooks/" class="cta-button">Explore Canadian Optimizer →</a>
         </div>
 
-    <p><strong>Related:</strong> <a href="/blog/gst-hst-registration-small-supplier-canada/">GST/HST registration and the $30,000 small-supplier rule</a> &middot; <a href="/blog/self-employed-tax-guide/">Self-employed tax guide</a> &middot; <a href="/blog/side-hustle-taxes-canada/">Side-hustle taxes</a> &middot; <a href="/blog/should-you-incorporate/">Should you incorporate</a></p>
+    <p><strong>Related:</strong> <a href="/blog/gst-hst-registration-small-supplier-canada/">GST/HST registration and the $30,000 small-supplier rule</a> &middot; <a href="/blog/self-employed-tax-guide/">Self-employed tax guide</a> &middot; <a href="/blog/side-hustle-taxes-canada/">Side-hustle taxes</a> &middot; <a href="/blog/should-you-incorporate/">Should you incorporate</a> &middot; <a href="/blog/cra-payment-arrangement-tax-debt-canada/">CRA payment arrangements when you cannot pay the balance</a></p>
 
     <div class="article-footer">
         <p>This article is for informational purposes only and should not be considered professional tax or legal advice. For personalized guidance on your instalment obligations, consult with a qualified accountant or tax professional.</p>
@@ -12025,7 +12026,7 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
 
         <p>If you'd like personalized guidance on how any of these events affects your specific situation, consider consulting a tax professional or certified financial planner. The cost of the consultation will likely pay for itself many times over.</p>
 
-        <p><strong>Related:</strong> <a href="/blog/common-law-taxes-benefits-canada/">Common-law in Canada: when the CRA says you are, and what it costs</a></p>
+        <p><strong>Related:</strong> <a href="/blog/common-law-taxes-benefits-canada/">Common-law in Canada: when the CRA says you are, and what it costs</a> &middot; <a href="/blog/separation-divorce-taxes-canada/">Separation and divorce taxes: what changes, and when</a></p>
 
     <div class="cta-section">
             <p><strong>Ready to Optimize Your Tax Position?</strong></p>
@@ -15560,7 +15561,7 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
 
     <p><strong>Related:</strong> <a href="/blog/cra-my-account-guide/">CRA My Account: how to register, sign in and what to check</a> &middot; <a href="/blog/change-tax-return-refile-t1-adj/">How to change your tax return: Change my return, ReFILE or T1-ADJ</a></p>
 
-    <p><strong>Related:</strong> <a href="/blog/cra-notice-of-objection/">How to file a notice of objection with the CRA</a> &middot; <a href="/blog/late-filing-penalty-canada/">CRA late-filing penalty: how it is calculated</a> &middot; <a href="/blog/cra-taxpayer-relief-penalties-interest/">CRA taxpayer relief: cancel penalties and interest</a></p>
+    <p><strong>Related:</strong> <a href="/blog/cra-notice-of-objection/">How to file a notice of objection with the CRA</a> &middot; <a href="/blog/late-filing-penalty-canada/">CRA late-filing penalty: how it is calculated</a> &middot; <a href="/blog/cra-taxpayer-relief-penalties-interest/">CRA taxpayer relief: cancel penalties and interest</a> &middot; <a href="/blog/cra-payment-arrangement-tax-debt-canada/">CRA payment arrangements when you cannot pay the balance</a></p>
 
     <div class="article-footer">
         <p><strong>Related Articles:</strong>
@@ -24530,7 +24531,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/why-did-my-ccb-change/">Why did my CCB change? The July reset and other causes</a> &middot; <a href="/blog/maternity-parental-benefits-standard-vs-extended/">EI maternity and parental benefits: standard vs extended</a> &middot; <a href="/blog/resp-grants-cesg-clb-canada/">RESP grants explained: CESG, the Canada Learning Bond and provincial grants</a></p>
+    <p><strong>Related:</strong> <a href="/blog/why-did-my-ccb-change/">Why did my CCB change? The July reset and other causes</a> &middot; <a href="/blog/maternity-parental-benefits-standard-vs-extended/">EI maternity and parental benefits: standard vs extended</a> &middot; <a href="/blog/resp-grants-cesg-clb-canada/">RESP grants explained: CESG, the Canada Learning Bond and provincial grants</a> &middot; <a href="/blog/separation-divorce-taxes-canada/">Separation and divorce taxes: what changes, and when</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about the Canada Child Benefit and the income it reads. It is not tax, family-law, or financial advice. Benefit maximums, thresholds, reduction rates, and provincial top-ups change and are not stated as current figures here. Shared-custody outcomes depend on facts. Confirm amounts in CRA My Account and on the official CCB page, and get advice before you structure custody or support around a payment.</p>
@@ -27417,6 +27418,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
   ...batch20261201Posts,
   ...batch20261202APosts,
   ...batch20261202BPosts,
+  ...batch20261202CPosts,
 
 ];
 
