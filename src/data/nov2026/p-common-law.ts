@@ -154,6 +154,8 @@ const content = `<div class="container">
         <a href="/ebooks/tax-guide/" class="cta-button">See the Tax Guide</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/separation-divorce-taxes-canada/">Separation and divorce taxes: what changes, and when</a></p>
+
     ${batchFooter(D, 'Taxes', disclaimer)}
 
 </div>`;

@@ -628,8 +628,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "This hub collects the guides that walk through each event in the order the CRA sees it: what changes, what to file, and what deadlines apply. Every rule links to the CRA page that sets it, and worked examples use clearly labelled illustration amounts so you can see the effect before it happens.",
       "If you are handling an estate, the CRA forms hub has the line-by-line guides for the returns; the Retirement estate hub covers wills, beneficiaries and probate.",
     ],
-    decisions: ["What changes on my return when I marry or become common-law?", "How is income taxed when I retire?", "What tax is due when someone dies, and who files?", "Are gifts to family taxed or attributed back to me?"],
-    startHere: ["life-events-tax-implications", "retirement-income-planning", "common-law-taxes-benefits-canada"],
+    decisions: ["What changes on my return when I marry or become common-law?", "What changes when I separate or divorce, and which form do I use?", "How is income taxed when I retire?", "What tax is due when someone dies, and who files?", "Are gifts to family taxed or attributed back to me?"],
+    startHere: ["separation-divorce-taxes-canada", "life-events-tax-implications", "retirement-income-planning", "common-law-taxes-benefits-canada"],
   },
   "taxes/filing-cra": {
     intro: [
@@ -637,8 +637,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the deadlines and the tax calendar, then pick filing software. The record-keeping and audit guides explain what the CRA can ask for and how long to keep it, and the year-end checklist lists the moves that must happen by December 31. Each date is tied to the CRA page for the year named.",
       "If something on a filed return was wrong, the guides on changing a return and working with a tax professional explain your options before interest builds.",
     ],
-    decisions: ["When is my return due, and when is the balance due?", "Which tax software fits my return?", "What records do I keep, and for how long?", "What should I do if the CRA reviews or audits me?", "How do I register for and use my CRA account?", "How do I fix a return the CRA has already assessed?", "How do I object to an assessment, and how is a late-filing penalty calculated?"],
-    startHere: ["cra-notice-of-objection", "late-filing-penalty-canada", "cra-taxpayer-relief-penalties-interest", "cra-deadlines", "tax-planning-calendar", "best-tax-software", "cra-my-account-guide", "change-tax-return-refile-t1-adj", "tax-record-keeping", "cra-audit-guide"],
+    decisions: ["When is my return due, and when is the balance due?", "What if I cannot pay the balance by the due date?", "Which tax software fits my return?", "What records do I keep, and for how long?", "What should I do if the CRA reviews or audits me?", "How do I register for and use my CRA account?", "How do I fix a return the CRA has already assessed?", "How do I object to an assessment, and how is a late-filing penalty calculated?"],
+    startHere: ["cra-payment-arrangement-tax-debt-canada", "cra-notice-of-objection", "late-filing-penalty-canada", "cra-taxpayer-relief-penalties-interest", "cra-deadlines", "tax-planning-calendar", "best-tax-software", "cra-my-account-guide", "change-tax-return-refile-t1-adj", "tax-record-keeping", "cra-audit-guide"],
   },
   "taxes/forms-slips": {
     intro: [
