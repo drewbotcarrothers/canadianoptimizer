@@ -1,0 +1,40 @@
+{
+  "slug": "separation-divorce-taxes-canada",
+  "title": "Separation and Divorce Taxes in Canada: What Changes and When",
+  "family": "core",
+  "category": "taxes",
+  "subcategory": "life-events-estates",
+  "targetQuery": "separation taxes canada",
+  "secondaryQueries": [
+    "cra separated 90 days",
+    "child support tax deductible canada",
+    "form t1158",
+    "eligible dependant separated",
+    "rrsp transfer divorce t2220"
+  ],
+  "infoGain": "A first-year-after-separation checklist that puts each CRA rule on a timeline and names the form or line: RC65 for the status change, lines 21999 and 22000 for support paid, line 30400 for the eligible dependant, Form T1158 when the order includes spousal support, and Form T2220 for a direct RRSP or RRIF transfer.",
+  "money": false,
+  "offers": [],
+  "ebook": "tax-guide",
+  "publishDate": "2026-12-02",
+  "agentChecks": {
+    "2a": {
+      "pass": true,
+      "by": "cloud checker 2026-12-02 c (fresh)",
+      "on": "2026-12-02",
+      "note": "Opening answer and every question H2 and FAQ answer start with the direct answer. FAQ H2 is now 'Frequently asked questions' so the FAQ schema extractor can see it."
+    },
+    "4a": {
+      "pass": true,
+      "by": "cloud checker 2026-12-02 c (fresh)",
+      "on": "2026-12-02",
+      "note": "No invented quotes, experience, tests, or statistics. The checklist is a reading of CRA rules, not a sample household. The return page's 'at least 90 days' and the benefits page's 'more than 90 days' are each tied to the page that prints them."
+    },
+    "6a": {
+      "pass": true,
+      "by": "cloud checker 2026-12-02 c (fresh)",
+      "on": "2026-12-02",
+      "note": "Not a money page. No offers and no product picks."
+    }
+  }
+}

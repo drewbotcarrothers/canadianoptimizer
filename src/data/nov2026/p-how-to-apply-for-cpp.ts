@@ -199,7 +199,7 @@ const content = `<div class="container">
         <a href="/ebooks/government-benefits-guide/" class="cta-button">See the Government Benefits Guide</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/cpp-survivor-benefit-canada/">CPP survivor's pension and death benefit: who gets what</a> &middot; <a href="/blog/working-while-collecting-cpp/">Working while collecting CPP: the post-retirement benefit</a></p>
+    <p><strong>Related:</strong> <a href="/blog/cpp-survivor-benefit-canada/">CPP survivor's pension and death benefit: who gets what</a> &middot; <a href="/blog/working-while-collecting-cpp/">Working while collecting CPP: the post-retirement benefit</a> &middot; <a href="/blog/cpp-pension-sharing-spouses-canada/">CPP pension sharing for spouses and common-law partners</a> &middot; <a href="/blog/cpp-child-rearing-provision-canada/">CPP child-rearing provision: years at home</a></p>
 
     ${batchFooter(D, 'Government Benefits', disclaimer)}
 

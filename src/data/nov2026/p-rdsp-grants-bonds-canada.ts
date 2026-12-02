@@ -200,6 +200,8 @@ const content = `<div class="container">
         <a href="/ebooks/government-benefits-guide/" class="cta-button">See the Government Benefits Guide</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/child-disability-benefit-canada/">Child disability benefit: who gets it and how much it pays</a> &middot; <a href="/blog/disability-tax-credit-canada-guide/">Disability tax credit: the T2201 approval, refusals and what it opens</a></p>
+
     ${batchFooter(D, 'Government Benefits', disclaimer)}
 
 </div>`;

@@ -1,0 +1,1686 @@
+{
+  "slug": "principal-residence-exemption-canada",
+  "publishDate": "2026-12-02",
+  "figures": [
+    {
+      "id": "50bc905e3aee",
+      "value": "$8,000",
+      "context": "Information Circular IC07-1R1 states the penalty as the lesser of $8,000 and $100 for each complete month.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/ic07-1/taxpayer-relief-provisions-1r1.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states $8,000 for this claim."
+      }
+    },
+    {
+      "id": "e044a34beae5",
+      "value": "$100",
+      "context": "Information Circular IC07-1R1 states the penalty as the lesser of $8,000 and $100 for each complete month.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/ic07-1/taxpayer-relief-provisions-1r1.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states $100 for this claim."
+      }
+    },
+    {
+      "id": "db2a1e8c6737",
+      "value": "365",
+      "context": "A housing unit in Canada owned for less than 365 consecutive days is flipped property from 2023 on, unless a listed life event applies.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-1-individuals/folio-3-family-unit-issues/income-tax-folio-s1-f3-c2-principal-residence.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 365 for this claim."
+      }
+    },
+    {
+      "id": "45bca6ae381c",
+      "value": "45",
+      "context": "A property you do not inhabit can still be a principal residence for a year if a subsection 45(2) or 45(3) election is in force.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/principal-residence-other-real-estate.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 45 for this claim."
+      }
+    },
+    {
+      "id": "306d500ba211",
+      "value": "40",
+      "context": "The folio cites subparagraph 40(2)(g)(iii) for that nil loss.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-1-individuals/folio-3-family-unit-issues/income-tax-folio-s1-f3-c2-principal-residence.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 40 for this claim."
+      }
+    },
+    {
+      "id": "94c9c2edf58f",
+      "value": "18",
+      "context": "The principal residence page says that for 1993 and later years the family is you, a person who was your spouse or common-law partner throughout the year unless you were separated for the entire year under a court order or a written agreement, and your children other than a child who had a spouse or common-law partner during the year or who was 18 or older during the year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/principal-residence-other-real-estate.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 18 for this claim."
+      }
+    },
+    {
+      "id": "6c1e47d40a64",
+      "value": "18",
+      "context": "If you had no spouse or common-law partner and were not 18 or older, the family also includes your mother and father, and your brothers and sisters who were in the same position.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/principal-residence-other-real-estate.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 18 for this claim."
+      }
+    },
+    {
+      "id": "d6507a6c119f",
+      "value": "2.17",
+      "context": "The folio, at paragraphs 2.17 to 2.26, sets the first reduction at A times (B divided by C).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-1-individuals/folio-3-family-unit-issues/income-tax-folio-s1-f3-c2-principal-residence.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 2.17 for this claim."
+      }
+    },
+    {
+      "id": "5ad9a24cced6",
+      "value": "2.26",
+      "context": "The folio, at paragraphs 2.17 to 2.26, sets the first reduction at A times (B divided by C).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-1-individuals/folio-3-family-unit-issues/income-tax-folio-s1-f3-c2-principal-residence.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 2.26 for this claim."
+      }
+    },
+    {
+      "id": "072c91636a59",
+      "value": "October 3, 2016",
+      "context": "For dispositions before October 3, 2016, the folio says the extra one was available even if you were not resident in the acquisition year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-1-individuals/folio-3-family-unit-issues/income-tax-folio-s1-f3-c2-principal-residence.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states October 3, 2016 for this claim."
+      }
+    },
+    {
+      "id": "385e5dad91b4",
+      "value": "December 31, 1971",
+      "context": "The acquisition date is the later of December 31, 1971 and the date you last acquired or reacquired the property.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-1-individuals/folio-3-family-unit-issues/income-tax-folio-s1-f3-c2-principal-residence.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states December 31, 1971 for this claim."
+      }
+    },
+    {
+      "id": "b4cf38064a70",
+      "value": "February 23, 1994",
+      "context": "The second reduction, variable D, exists only if the acquisition date is before February 23, 1994 and you, or your spouse or common-law partner, filed Form T664 or T664 (Seniors) for the property.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-1-individuals/folio-3-family-unit-issues/income-tax-folio-s1-f3-c2-principal-residence.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states February 23, 1994 for this claim."
+      }
+    },
+    {
+      "id": "009a189609ce",
+      "value": "$200,000",
+      "context": "What this page adds: an illustration family that owned a house and a cottage for the same ten tax years, with a $200,000 house gain and an $80,000 cottage gain, owes $4,640 of federal tax at the 2025 first-bracket rate if the house is designated for nine years and the cottage for one, and $8,120 if the years are split five and five.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "The amount sits in a block the post labels as an illustration or example. It is not a published assessment."
+      }
+    },
+    {
+      "id": "292fc3b4f4eb",
+      "value": "$80,000",
+      "context": "What this page adds: an illustration family that owned a house and a cottage for the same ten tax years, with a $200,000 house gain and an $80,000 cottage gain, owes $4,640 of federal tax at the 2025 first-bracket rate if the house is designated for nine years and the cottage for one, and $8,120 if the years are split five and five.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "The amount sits in a block the post labels as an illustration or example. It is not a published assessment."
+      }
+    },
+    {
+      "id": "c569795c4360",
+      "value": "$4,640",
+      "context": "What this page adds: an illustration family that owned a house and a cottage for the same ten tax years, with a $200,000 house gain and an $80,000 cottage gain, owes $4,640 of federal tax at the 2025 first-bracket rate if the house is designated for nine years and the cottage for one, and $8,120 if the years are split five and five.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Half of $64,000 is $32,000, times 14.5% is $4,640. Recomputed in checker-a/recheck.py, not the drafter model."
+      }
+    },
+    {
+      "id": "1914f49b860c",
+      "value": "$8,120",
+      "context": "What this page adds: an illustration family that owned a house and a cottage for the same ten tax years, with a $200,000 house gain and an $80,000 cottage gain, owes $4,640 of federal tax at the 2025 first-bracket rate if the house is designated for nine years and the cottage for one, and $8,120 if the years are split five and five.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Half of $112,000 is $56,000, times 14.5% is $8,120. Recomputed in checker-a/recheck.py, not the drafter model."
+      }
+    },
+    {
+      "id": "8de950adf998",
+      "value": "10",
+      "context": "Tax years owned are 2016 through 2025 inclusive, so C is 10 for each.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "C is 10 tax years, 2016 through 2025 inclusive, or B is 1 plus nine designated years. Recomputed in checker-a/recheck.py, not the drafter model."
+      }
+    },
+    {
+      "id": "a1a1f4452160",
+      "value": "$200,000",
+      "context": "The gain otherwise determined is $200,000 on the house and $80,000 on the cottage.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "The amount sits in a block the post labels as an illustration or example. It is not a published assessment."
+      }
+    },
+    {
+      "id": "0457c0fc5e45",
+      "value": "$80,000",
+      "context": "The gain otherwise determined is $200,000 on the house and $80,000 on the cottage.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "The amount sits in a block the post labels as an illustration or example. It is not a published assessment."
+      }
+    },
+    {
+      "id": "10cd37301b52",
+      "value": "365",
+      "context": "Each property was owned for far more than 365 consecutive days, so the flipping rule is not in this table.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-1-individuals/folio-3-family-unit-issues/income-tax-folio-s1-f3-c2-principal-residence.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 365 for this claim."
+      }
+    },
+    {
+      "id": "c4b149b25404",
+      "value": "14.5 percent",
+      "context": "No other taxable income, so the included half of the remaining gain is taxed only at the 2025 first federal rate of 14.5 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/last-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 14.5 percent for this claim."
+      }
+    },
+    {
+      "id": "f560af9f3e3d",
+      "value": "11",
+      "context": "None of these four rows produces a negative result except the house row that designates all ten years, where B is 11 and C is 10, and the gain is treated as nil.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "B is 1 plus ten designated years. Recomputed in checker-a/recheck.py, not the drafter model."
+      }
+    },
+    {
+      "id": "dd57d8ef10e3",
+      "value": "10",
+      "context": "None of these four rows produces a negative result except the house row that designates all ten years, where B is 11 and C is 10, and the gain is treated as nil.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "C is 10 tax years, 2016 through 2025 inclusive, or B is 1 plus nine designated years. Recomputed in checker-a/recheck.py, not the drafter model."
+      }
+    },
+    {
+      "id": "1c1e40805411",
+      "value": "14.5 percent",
+      "context": "Years designated House gain left Cottage gain left Included half Federal tax at 14.5 percent",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/last-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 14.5 percent for this claim."
+      }
+    },
+    {
+      "id": "419fb88dbd18",
+      "value": "10",
+      "context": "House B is 10.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "C is 10 tax years, 2016 through 2025 inclusive, or B is 1 plus nine designated years. Recomputed in checker-a/recheck.py, not the drafter model."
+      }
+    },
+    {
+      "id": "78668c934fb6",
+      "value": "$0",
+      "context": "Cottage B is 2. $0.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Formula result of nil where B/C covers the gain, or B exceeds C and section 257 treats a negative result as zero. Recomputed in checker-a/recheck.py, not the drafter model."
+      }
+    },
+    {
+      "id": "660b8dda24ff",
+      "value": "$200,000",
+      "context": "Ten divided by ten of $200,000 is the whole gain. $64,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "The amount sits in a block the post labels as an illustration or example. It is not a published assessment."
+      }
+    },
+    {
+      "id": "d116667c309f",
+      "value": "$64,000",
+      "context": "Ten divided by ten of $200,000 is the whole gain. $64,000.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Cottage gain $80,000 minus $16,000 exempt. Recomputed in checker-a/recheck.py, not the drafter model."
+      }
+    },
+    {
+      "id": "91b0b64bbf62",
+      "value": "$80,000",
+      "context": "Two divided by ten of $80,000 is $16,000 exempt, so $64,000 remains. $32,000 $4,640",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "The amount sits in a block the post labels as an illustration or example. It is not a published assessment."
+      }
+    },
+    {
+      "id": "f7d343a07ca8",
+      "value": "$16,000",
+      "context": "Two divided by ten of $80,000 is $16,000 exempt, so $64,000 remains. $32,000 $4,640",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Cottage B=2, C=10, exempt portion is 2/10 of the illustration $80,000 gain. Recomputed in checker-a/recheck.py, not the drafter model."
+      }
+    },
+    {
+      "id": "690873ce2bc5",
+      "value": "$64,000",
+      "context": "Two divided by ten of $80,000 is $16,000 exempt, so $64,000 remains. $32,000 $4,640",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Cottage gain $80,000 minus $16,000 exempt. Recomputed in checker-a/recheck.py, not the drafter model."
+      }
+    },
+    {
+      "id": "3527ae1ba8b8",
+      "value": "$32,000",
+      "context": "Two divided by ten of $80,000 is $16,000 exempt, so $64,000 remains. $32,000 $4,640",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Half of the $64,000 remaining in the nine-and-one row, or the cottage left in the five-and-five row. Recomputed in checker-a/recheck.py, not the drafter model."
+      }
+    },
+    {
+      "id": "b0e8190f2479",
+      "value": "$4,640",
+      "context": "Two divided by ten of $80,000 is $16,000 exempt, so $64,000 remains. $32,000 $4,640",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Half of $64,000 is $32,000, times 14.5% is $4,640. Recomputed in checker-a/recheck.py, not the drafter model."
+      }
+    },
+    {
+      "id": "d6189866b481",
+      "value": "$20,000",
+      "context": "Cottage B is 3. $20,000.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "House B=9, C=10, exempt $180,000 of $200,000, so $20,000 remains. Recomputed in checker-a/recheck.py, not the drafter model."
+      }
+    },
+    {
+      "id": "1f03c680d33d",
+      "value": "$200,000",
+      "context": "Nine-tenths of $200,000 is $180,000 exempt. $56,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "The amount sits in a block the post labels as an illustration or example. It is not a published assessment."
+      }
+    },
+    {
+      "id": "ff4db07fa861",
+      "value": "$180,000",
+      "context": "Nine-tenths of $200,000 is $180,000 exempt. $56,000.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Nine-tenths of the illustration $200,000 house gain. Recomputed in checker-a/recheck.py, not the drafter model."
+      }
+    },
+    {
+      "id": "520e3b1d75d4",
+      "value": "$56,000",
+      "context": "Nine-tenths of $200,000 is $180,000 exempt. $56,000.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Cottage left when two years are designated, or half of the $112,000 five-and-five remainder. Recomputed in checker-a/recheck.py, not the drafter model."
+      }
+    },
+    {
+      "id": "9f1ff011aae4",
+      "value": "$80,000",
+      "context": "Three-tenths of $80,000 is $24,000 exempt. $38,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "The amount sits in a block the post labels as an illustration or example. It is not a published assessment."
+      }
+    },
+    {
+      "id": "7e5b0dd6df59",
+      "value": "$24,000",
+      "context": "Three-tenths of $80,000 is $24,000 exempt. $38,000.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Three-tenths of the illustration $80,000 cottage gain. Recomputed in checker-a/recheck.py, not the drafter model."
+      }
+    },
+    {
+      "id": "a3df16079222",
+      "value": "$38,000",
+      "context": "Three-tenths of $80,000 is $24,000 exempt. $38,000.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Half of the $76,000 remaining in the eight-and-two row. Recomputed in checker-a/recheck.py, not the drafter model."
+      }
+    },
+    {
+      "id": "dcf0077a58e0",
+      "value": "$76,000",
+      "context": "The remaining gains total $76,000. $5,510",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Remaining gains $20,000 plus $56,000. Recomputed in checker-a/recheck.py, not the drafter model."
+      }
+    },
+    {
+      "id": "891a7e3cc7d3",
+      "value": "$5,510",
+      "context": "The remaining gains total $76,000. $5,510",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Half of $76,000 is $38,000, times 14.5% is $5,510. Recomputed in checker-a/recheck.py, not the drafter model."
+      }
+    },
+    {
+      "id": "b952b9d9db60",
+      "value": "$80,000",
+      "context": "Each B is 6. $80,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "The amount sits in a block the post labels as an illustration or example. It is not a published assessment."
+      }
+    },
+    {
+      "id": "bb67cb23a0ad",
+      "value": "$200,000",
+      "context": "Six-tenths of $200,000 is $120,000 exempt. $32,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "The amount sits in a block the post labels as an illustration or example. It is not a published assessment."
+      }
+    },
+    {
+      "id": "b43515804207",
+      "value": "$120,000",
+      "context": "Six-tenths of $200,000 is $120,000 exempt. $32,000.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Six-tenths of the illustration $200,000 house gain. Recomputed in checker-a/recheck.py, not the drafter model."
+      }
+    },
+    {
+      "id": "a1894435ff3e",
+      "value": "$32,000",
+      "context": "Six-tenths of $200,000 is $120,000 exempt. $32,000.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Half of the $64,000 remaining in the nine-and-one row, or the cottage left in the five-and-five row. Recomputed in checker-a/recheck.py, not the drafter model."
+      }
+    },
+    {
+      "id": "8578dfdec09e",
+      "value": "$80,000",
+      "context": "Six-tenths of $80,000 is $48,000 exempt. $56,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "The amount sits in a block the post labels as an illustration or example. It is not a published assessment."
+      }
+    },
+    {
+      "id": "410826ae43f5",
+      "value": "$48,000",
+      "context": "Six-tenths of $80,000 is $48,000 exempt. $56,000.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Six-tenths of the illustration $80,000 cottage gain. Recomputed in checker-a/recheck.py, not the drafter model."
+      }
+    },
+    {
+      "id": "ae53395fc6f2",
+      "value": "$56,000",
+      "context": "Six-tenths of $80,000 is $48,000 exempt. $56,000.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Cottage left when two years are designated, or half of the $112,000 five-and-five remainder. Recomputed in checker-a/recheck.py, not the drafter model."
+      }
+    },
+    {
+      "id": "5176d814303b",
+      "value": "$112,000",
+      "context": "The remaining gains total $112,000. $8,120",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Remaining gains $80,000 plus $32,000. Recomputed in checker-a/recheck.py, not the drafter model."
+      }
+    },
+    {
+      "id": "f5fa08dcc478",
+      "value": "$8,120",
+      "context": "The remaining gains total $112,000. $8,120",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Half of $112,000 is $56,000, times 14.5% is $8,120. Recomputed in checker-a/recheck.py, not the drafter model."
+      }
+    },
+    {
+      "id": "477ce8575e55",
+      "value": "$0",
+      "context": "The cottage is not run through the formula, because it was never designated. $0.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Formula result of nil where B/C covers the gain, or B exceeds C and section 257 treats a negative result as zero. Recomputed in checker-a/recheck.py, not the drafter model."
+      }
+    },
+    {
+      "id": "28647fbc9809",
+      "value": "11",
+      "context": "B is 11 and C is 10, so the reduction is larger than the gain and the gain is nil. $80,000.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "B is 1 plus ten designated years. Recomputed in checker-a/recheck.py, not the drafter model."
+      }
+    },
+    {
+      "id": "443d1c26fa89",
+      "value": "10",
+      "context": "B is 11 and C is 10, so the reduction is larger than the gain and the gain is nil. $80,000.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "C is 10 tax years, 2016 through 2025 inclusive, or B is 1 plus nine designated years. Recomputed in checker-a/recheck.py, not the drafter model."
+      }
+    },
+    {
+      "id": "970046162d28",
+      "value": "$80,000",
+      "context": "B is 11 and C is 10, so the reduction is larger than the gain and the gain is nil. $80,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "The amount sits in a block the post labels as an illustration or example. It is not a published assessment."
+      }
+    },
+    {
+      "id": "3a3cc72f3032",
+      "value": "$40,000",
+      "context": "The full illustration gain. $40,000 $5,800",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Half of the undesignated cottage gain of $80,000. Recomputed in checker-a/recheck.py, not the drafter model."
+      }
+    },
+    {
+      "id": "a579d60f5d01",
+      "value": "$5,800",
+      "context": "The full illustration gain. $40,000 $5,800",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Half of $80,000 is $40,000, times 14.5% is $5,800. Recomputed in checker-a/recheck.py, not the drafter model."
+      }
+    },
+    {
+      "id": "a41b538c822d",
+      "value": "14.5 percent",
+      "context": "The 14.5 percent rate is the 2025 first-bracket rate on the CRA's 2025 rates page , which applies it to taxable income from $0 to $57,375.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/last-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 14.5 percent for this claim."
+      }
+    },
+    {
+      "id": "cdd6e3e8bd95",
+      "value": "$0",
+      "context": "The 14.5 percent rate is the 2025 first-bracket rate on the CRA's 2025 rates page , which applies it to taxable income from $0 to $57,375.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/last-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states $0 for this claim."
+      }
+    },
+    {
+      "id": "2336aeab28b7",
+      "value": "$57,375",
+      "context": "The 14.5 percent rate is the 2025 first-bracket rate on the CRA's 2025 rates page , which applies it to taxable income from $0 to $57,375.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/last-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states $57,375 for this claim."
+      }
+    },
+    {
+      "id": "0f13d617e073",
+      "value": "$56,000,",
+      "context": "Every included amount in the table, the largest of which is $56,000, is under that ceiling, which is why a single rate is used.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Cottage left when two years are designated, or half of the $112,000 five-and-five remainder. Recomputed in checker-a/recheck.py, not the drafter model."
+      }
+    },
+    {
+      "id": "dbf532245582",
+      "value": "$200,000",
+      "context": "Giving the cottage a second year, and the house only eight, increases the federal tax in this illustration, because the house gives up a tenth of a $200,000 gain to shelter another tenth of an $80,000 gain.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "The amount sits in a block the post labels as an illustration or example. It is not a published assessment."
+      }
+    },
+    {
+      "id": "b15eb4900938",
+      "value": "$80,000",
+      "context": "Giving the cottage a second year, and the house only eight, increases the federal tax in this illustration, because the house gives up a tenth of a $200,000 gain to shelter another tenth of an $80,000 gain.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "The amount sits in a block the post labels as an illustration or example. It is not a published assessment."
+      }
+    },
+    {
+      "id": "983cf18dcab6",
+      "value": "51",
+      "context": "Information Circular IC07-1R1 , at paragraph 51, states the penalty under subsection 220(3.5) as the lesser of $8,000 and $100 for each complete month from the original due date to the date the request is made in a form satisfactory to the CRA.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/ic07-1/taxpayer-relief-provisions-1r1.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 51 for this claim."
+      }
+    },
+    {
+      "id": "0ad20e175cd6",
+      "value": "3.5",
+      "context": "Information Circular IC07-1R1 , at paragraph 51, states the penalty under subsection 220(3.5) as the lesser of $8,000 and $100 for each complete month from the original due date to the date the request is made in a form satisfactory to the CRA.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/ic07-1/taxpayer-relief-provisions-1r1.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 3.5 for this claim."
+      }
+    },
+    {
+      "id": "966591336445",
+      "value": "$8,000",
+      "context": "Information Circular IC07-1R1 , at paragraph 51, states the penalty under subsection 220(3.5) as the lesser of $8,000 and $100 for each complete month from the original due date to the date the request is made in a form satisfactory to the CRA.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/ic07-1/taxpayer-relief-provisions-1r1.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states $8,000 for this claim."
+      }
+    },
+    {
+      "id": "179ae799c40b",
+      "value": "$100",
+      "context": "Information Circular IC07-1R1 , at paragraph 51, states the penalty under subsection 220(3.5) as the lesser of $8,000 and $100 for each complete month from the original due date to the date the request is made in a form satisfactory to the CRA.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/ic07-1/taxpayer-relief-provisions-1r1.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states $100 for this claim."
+      }
+    },
+    {
+      "id": "5cc913687202",
+      "value": "55",
+      "context": "Paragraph 55 of that circular says those rules also apply to the section 54 principal residence designation, which subsection 220(3.21) treats as a prescribed election.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/ic07-1/taxpayer-relief-provisions-1r1.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 55 for this claim."
+      }
+    },
+    {
+      "id": "fb8c82f1f060",
+      "value": "3.21",
+      "context": "Paragraph 55 of that circular says those rules also apply to the section 54 principal residence designation, which subsection 220(3.21) treats as a prescribed election.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/ic07-1/taxpayer-relief-provisions-1r1.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 3.21 for this claim."
+      }
+    },
+    {
+      "id": "c9c55d5156f3",
+      "value": "August 18, 2017",
+      "context": "The circular is dated August 18, 2017, and the page says it is in the process of being updated.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/ic07-1/taxpayer-relief-provisions-1r1.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states August 18, 2017 for this claim."
+      }
+    },
+    {
+      "id": "f3696f0a8704",
+      "value": "10",
+      "context": "The CRA's page on which late elections qualify restates the same lesser-of amounts, and it says a request has to be made within the 10-year time limitation in the taxpayer relief provisions.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/about-canada-revenue-agency-cra/complaints-disputes/late-amended-revoked-elections/which-tax-elections-qualify.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 10 for this claim."
+      }
+    },
+    {
+      "id": "2a2f36d1e8dc",
+      "value": "July 24, 2025",
+      "context": "That page's details date is July 24, 2025.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/about-canada-revenue-agency-cra/complaints-disputes/late-amended-revoked-elections/which-tax-elections-qualify.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states July 24, 2025 for this claim."
+      }
+    },
+    {
+      "id": "02ef034de564",
+      "value": "2.15",
+      "context": "The folio, at paragraph 2.15.1, says the Minister may accept a late-filed designation.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-1-individuals/folio-3-family-unit-issues/income-tax-folio-s1-f3-c2-principal-residence.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 2.15 for this claim."
+      }
+    },
+    {
+      "id": "e80b59dc5e2f",
+      "value": "3.2",
+      "context": "Subsection 220(3.2) lets the Minister extend the time for an election under a prescribed provision, and paragraph 220(3.21)(a.1) deems a principal-residence designation to be such an election for tax years ending after October 2, 2016.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-1-individuals/folio-3-family-unit-issues/income-tax-folio-s1-f3-c2-principal-residence.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 3.2 for this claim."
+      }
+    },
+    {
+      "id": "201927f90bc9",
+      "value": "220",
+      "context": "Subsection 220(3.2) lets the Minister extend the time for an election under a prescribed provision, and paragraph 220(3.21)(a.1) deems a principal-residence designation to be such an election for tax years ending after October 2, 2016.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-1-individuals/folio-3-family-unit-issues/income-tax-folio-s1-f3-c2-principal-residence.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 220 for this claim."
+      }
+    },
+    {
+      "id": "d18445f18a71",
+      "value": "3.21",
+      "context": "Subsection 220(3.2) lets the Minister extend the time for an election under a prescribed provision, and paragraph 220(3.21)(a.1) deems a principal-residence designation to be such an election for tax years ending after October 2, 2016.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-1-individuals/folio-3-family-unit-issues/income-tax-folio-s1-f3-c2-principal-residence.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 3.21 for this claim."
+      }
+    },
+    {
+      "id": "f39c91035da1",
+      "value": "October 2, 2016",
+      "context": "Subsection 220(3.2) lets the Minister extend the time for an election under a prescribed provision, and paragraph 220(3.21)(a.1) deems a principal-residence designation to be such an election for tax years ending after October 2, 2016.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-1-individuals/folio-3-family-unit-issues/income-tax-folio-s1-f3-c2-principal-residence.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states October 2, 2016 for this claim."
+      }
+    },
+    {
+      "id": "907e2d1b5a63",
+      "value": "2.48",
+      "context": "The folio, at paragraph 2.48, ties the full conversion of a principal residence to an income-producing use to paragraph 45(1)(a).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-1-individuals/folio-3-family-unit-issues/income-tax-folio-s1-f3-c2-principal-residence.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 2.48 for this claim."
+      }
+    },
+    {
+      "id": "f1e328b46c6c",
+      "value": "45",
+      "context": "The folio, at paragraph 2.48, ties the full conversion of a principal residence to an income-producing use to paragraph 45(1)(a).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-1-individuals/folio-3-family-unit-issues/income-tax-folio-s1-f3-c2-principal-residence.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 45 for this claim."
+      }
+    },
+    {
+      "id": "13d8ecbf1f1e",
+      "value": "40",
+      "context": "The four-year limit can be extended, on that page, when you live away because your employer or your spouse's or common-law partner's employer relocated you, you are not related to that employer, you return to the home while that employment continues or before the end of the year after it ends or you die during the employment, and the original home is at least 40 kilometres farther from the new wor\u2026",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/principal-residence-other-real-estate.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 40 for this claim."
+      }
+    },
+    {
+      "id": "9fe5a13a750d",
+      "value": "90",
+      "context": "The letter is filed by the earlier of 90 days after the CRA asks for the election and the filing due date for the year you actually sell.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/principal-residence-other-real-estate.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 90 for this claim."
+      }
+    },
+    {
+      "id": "da07b91d2a3c",
+      "value": "March 19, 2019",
+      "context": "A partial change, such as turning part of a house into a self-contained rental, is a deemed sale of that portion unless, starting March 19, 2019, you elect under subsection 45(2) or 45(3).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/principal-residence-other-real-estate.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states March 19, 2019 for this claim."
+      }
+    },
+    {
+      "id": "81f37fca93f0",
+      "value": "45",
+      "context": "A partial change, such as turning part of a house into a self-contained rental, is a deemed sale of that portion unless, starting March 19, 2019, you elect under subsection 45(2) or 45(3).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/principal-residence-other-real-estate.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 45 for this claim."
+      }
+    },
+    {
+      "id": "114c79d9f1e7",
+      "value": "2.17",
+      "context": "Paragraph 2.17 applies the formula to a property that was your principal residence at any time after the acquisition date.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-1-individuals/folio-3-family-unit-issues/income-tax-folio-s1-f3-c2-principal-residence.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 2.17 for this claim."
+      }
+    },
+    {
+      "id": "b2b9d4cc2c1e",
+      "value": "12",
+      "context": "When does the 12-month flipping rule deny the exemption?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/federal-government-budgets/residential-property-flipping-rule.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 12 for this claim."
+      }
+    },
+    {
+      "id": "ba0f018cb2b9",
+      "value": "50 percent",
+      "context": "It does not qualify for the 50 percent capital gains inclusion or for the principal residence exemption.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/federal-government-budgets/residential-property-flipping-rule.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 50 percent for this claim."
+      }
+    },
+    {
+      "id": "5f9d04d2e5f8",
+      "value": "365",
+      "context": "Flipped property is a housing unit in Canada, including a rental, that you owned for less than 365 consecutive days before the disposition, and that was not already inventory, unless the sale can reasonably be considered to occur because of, or in anticipation of, a listed life event.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/federal-government-budgets/residential-property-flipping-rule.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 365 for this claim."
+      }
+    },
+    {
+      "id": "ea82ba7dbdb7",
+      "value": "365",
+      "context": "The principal residence page and the definitions page use the same 365-day test.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/definitions-capital-gains.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 365 for this claim."
+      }
+    },
+    {
+      "id": "ee91fcfb8f34",
+      "value": "12",
+      "context": "The folio ties the deeming rule to subsection 12(12), the definition to subsection 12(13), and a denied business loss to subsection 12(14).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-1-individuals/folio-3-family-unit-issues/income-tax-folio-s1-f3-c2-principal-residence.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 12 for this claim."
+      }
+    },
+    {
+      "id": "36523b0e6d5f",
+      "value": "13",
+      "context": "The folio ties the deeming rule to subsection 12(12), the definition to subsection 12(13), and a denied business loss to subsection 12(14).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-1-individuals/folio-3-family-unit-issues/income-tax-folio-s1-f3-c2-principal-residence.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 13 for this claim."
+      }
+    },
+    {
+      "id": "8d75a3f3ae5e",
+      "value": "14",
+      "context": "The folio ties the deeming rule to subsection 12(12), the definition to subsection 12(13), and a denied business loss to subsection 12(14).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-1-individuals/folio-3-family-unit-issues/income-tax-folio-s1-f3-c2-principal-residence.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 14 for this claim."
+      }
+    },
+    {
+      "id": "2d61637ab2db",
+      "value": "90",
+      "context": "The life events on the flipping-rule page are: the death of the taxpayer or a related person; a related person joining the household or the taxpayer joining a related person's household, including a birth, an adoption, or care of an elderly parent; the breakdown of a marriage or common-law partnership where the taxpayer has been living separate and apart for at least 90 days before the disposition\u2026",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/federal-government-budgets/residential-property-flipping-rule.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 90 for this claim."
+      }
+    },
+    {
+      "id": "a9cd38ee187f",
+      "value": "40",
+      "context": "The principal residence page's version of the relocation event adds that the new home is at least 40 kilometres closer to the new work or school.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/principal-residence-other-real-estate.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 40 for this claim."
+      }
+    },
+    {
+      "id": "b9d668cb5964",
+      "value": "12",
+      "context": "An assignment of a right to buy, before the 12-month period ends, is also business income on the flipping-rule page, and the holding period resets once the buyer actually takes ownership.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/federal-government-budgets/residential-property-flipping-rule.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 12 for this claim."
+      }
+    },
+    {
+      "id": "6fc04838ff5c",
+      "value": "365",
+      "context": "If a life event or the 365 days takes the property out of the deeming rule, the folio says it is still a question of fact whether the profit is business income or a capital gain.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/federal-government-budgets/residential-property-flipping-rule.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 365 for this claim."
+      }
+    },
+    {
+      "id": "f069589a576b",
+      "value": "365",
+      "context": "Ownership of less than 365 consecutive days makes the profit business income from 2023 on, unless a listed life event is why you sold.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/federal-government-budgets/residential-property-flipping-rule.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 365 for this claim."
+      }
+    },
+    {
+      "id": "63ff549f839e",
+      "value": "365",
+      "context": "If a life event applies, or you owned it for at least 365 days, whether the profit is business income or a capital gain is still a facts question.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-1-individuals/folio-3-family-unit-issues/income-tax-folio-s1-f3-c2-principal-residence.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 365 for this claim."
+      }
+    },
+    {
+      "id": "cdaadb5323fe",
+      "value": "$8,000",
+      "context": "The lesser of $8,000 and $100 for each complete month, on the pages that state it.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/ic07-1/taxpayer-relief-provisions-1r1.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states $8,000 for this claim."
+      }
+    },
+    {
+      "id": "eb29a91114ee",
+      "value": "$100",
+      "context": "The lesser of $8,000 and $100 for each complete month, on the pages that state it.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/ic07-1/taxpayer-relief-provisions-1r1.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states $100 for this claim."
+      }
+    },
+    {
+      "id": "0e568b72e68c",
+      "value": "2.15",
+      "context": "Folio paragraph 2.15.1 does not print a dollar amount either.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-1-individuals/folio-3-family-unit-issues/income-tax-folio-s1-f3-c2-principal-residence.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 2.15 for this claim."
+      }
+    },
+    {
+      "id": "7fba4419f94a",
+      "value": "51",
+      "context": "Information Circular IC07-1R1, paragraph 51, states that lesser-of penalty under subsection 220(3.5), and paragraph 55 applies that part of the circular to the section 54 principal residence designation.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/ic07-1/taxpayer-relief-provisions-1r1.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 51 for this claim."
+      }
+    },
+    {
+      "id": "7463ddb1373f",
+      "value": "3.5",
+      "context": "Information Circular IC07-1R1, paragraph 51, states that lesser-of penalty under subsection 220(3.5), and paragraph 55 applies that part of the circular to the section 54 principal residence designation.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/ic07-1/taxpayer-relief-provisions-1r1.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 3.5 for this claim."
+      }
+    },
+    {
+      "id": "55bfe95d32cb",
+      "value": "55",
+      "context": "Information Circular IC07-1R1, paragraph 51, states that lesser-of penalty under subsection 220(3.5), and paragraph 55 applies that part of the circular to the section 54 principal residence designation.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/ic07-1/taxpayer-relief-provisions-1r1.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 55 for this claim."
+      }
+    },
+    {
+      "id": "9e172d8b2aea",
+      "value": "August 18, 2017",
+      "context": "The circular is dated August 18, 2017 and says it is being updated.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/ic07-1/taxpayer-relief-provisions-1r1.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states August 18, 2017 for this claim."
+      }
+    },
+    {
+      "id": "d0741c184e76",
+      "value": "July 24, 2025",
+      "context": "The qualifying-elections page that restates the same two amounts is dated July 24, 2025.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/about-canada-revenue-agency-cra/complaints-disputes/late-amended-revoked-elections/which-tax-elections-qualify.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states July 24, 2025 for this claim."
+      }
+    }
+  ]
+}

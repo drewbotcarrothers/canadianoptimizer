@@ -1,0 +1,806 @@
+{
+  "slug": "cpp-child-rearing-provision-canada",
+  "publishDate": "2026-12-02",
+  "figures": [
+    {
+      "id": "1599f09810cf",
+      "value": "December 31, 1958",
+      "context": "You can use them if you were the primary caregiver of a child under 7, with low earnings from that care, the child was born after December 31, 1958, and Family Allowance was received or the Canada Child Benefit was qualified for.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/child-rearing.html",
+      "sourceName": "Service Canada: CPP child-rearing provisions",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states December 31, 1958 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "21a751a76a90",
+      "value": "December 31, 1958",
+      "context": "The child must have been under 7, and born after December 31, 1958 .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/child-rearing.html",
+      "sourceName": "Service Canada: CPP child-rearing provisions",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states December 31, 1958 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "b2b44edd1ea2",
+      "value": "40",
+      "context": "The amount page separately says the base calculation can exclude up to 8 years of your lowest earnings, and the enhanced calculation uses your best 40 years.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/amount.html",
+      "sourceName": "Service Canada: CPP retirement pension, how much you could receive",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Citation re-pointed from the cpp-benefit path, which returns HTTP 301, to the canonical page that states the figure."
+      }
+    },
+    {
+      "id": "18cb3f7885dc",
+      "value": "December 31, 1958",
+      "context": "You had children born after December 31, 1958 .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/child-rearing.html",
+      "sourceName": "Service Canada: CPP child-rearing provisions",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states December 31, 1958 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "59b036184042",
+      "value": "December 31, 1958",
+      "context": "The child-rearing page also does not print a rule for a child born on or before December 31, 1958.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/child-rearing.html",
+      "sourceName": "Service Canada: CPP child-rearing provisions",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states December 31, 1958 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "d75674e960fa",
+      "value": "60",
+      "context": "A retirement pension still requires you to be at least 60 and to have made at least one valid contribution, on the eligibility page .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/eligibility.html",
+      "sourceName": "Service Canada: CPP retirement pension, do you qualify",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Citation re-pointed from the cpp-benefit path, which returns HTTP 301, to the canonical page that states the figure."
+      }
+    },
+    {
+      "id": "3b98841fc550",
+      "value": "9.9%",
+      "context": "The base component, on the amount page , is based on a 9.9% contribution rate, shared equally by you and your employer.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/amount.html",
+      "sourceName": "Service Canada: CPP retirement pension, how much you could receive",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Citation re-pointed from the cpp-benefit path, which returns HTTP 301, to the canonical page that states the figure."
+      }
+    },
+    {
+      "id": "43acff09a1c7",
+      "value": "11.9%",
+      "context": "The enhanced component, on the same amount page , is based on an 11.9% contribution rate, also shared equally, introduced on January 1, 2019, and that page says the increase in contributions will result in a larger retirement pension.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/amount.html",
+      "sourceName": "Service Canada: CPP retirement pension, how much you could receive",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Citation re-pointed from the cpp-benefit path, which returns HTTP 301, to the canonical page that states the figure."
+      }
+    },
+    {
+      "id": "7818dc53d766",
+      "value": "January 1, 2019",
+      "context": "The enhanced component, on the same amount page , is based on an 11.9% contribution rate, also shared equally, introduced on January 1, 2019, and that page says the increase in contributions will result in a larger retirement pension.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/amount.html",
+      "sourceName": "Service Canada: CPP retirement pension, how much you could receive",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Citation re-pointed from the cpp-benefit path, which returns HTTP 301, to the canonical page that states the figure."
+      }
+    },
+    {
+      "id": "54ea2f54cfbf",
+      "value": "January 1, 2019",
+      "context": "The child-rearing page says the credits help increase the value of your benefits for the months in which you had low or no earnings after January 1, 2019.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/child-rearing.html",
+      "sourceName": "Service Canada: CPP child-rearing provisions",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states January 1, 2019 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "18f18fe235c0",
+      "value": "January 1, 2019",
+      "context": "Earnings before January 1, 2019 are outside the sentence on the child-rearing page that limits the help to months after that date.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/child-rearing.html",
+      "sourceName": "Service Canada: CPP child-rearing provisions",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states January 1, 2019 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "ad5ba4ca4da7",
+      "value": "70%",
+      "context": "For months you received a CPP disability pension, the amount page says the enhanced calculation can include credits worth 70% of your average earnings from the six years before the disability.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/amount.html",
+      "sourceName": "Service Canada: CPP retirement pension, how much you could receive",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Citation re-pointed from the cpp-benefit path, which returns HTTP 301, to the canonical page that states the figure."
+      }
+    },
+    {
+      "id": "2b7af83e467d",
+      "value": "70%",
+      "context": "The 70% figure on that amount page is not a child-rearing rate.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/amount.html",
+      "sourceName": "Service Canada: CPP retirement pension, how much you could receive",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Citation re-pointed from the cpp-benefit path, which returns HTTP 301, to the canonical page that states the figure."
+      }
+    },
+    {
+      "id": "867a06608227",
+      "value": "40",
+      "context": "Under periods of low or no earnings, the amount page says Service Canada can maximize the pension by excluding up to 8 years of your lowest earnings when it calculates the base component, and by using your best 40 years of earnings when it calculates the enhanced component.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/amount.html",
+      "sourceName": "Service Canada: CPP retirement pension, how much you could receive",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Citation re-pointed from the cpp-benefit path, which returns HTTP 301, to the canonical page that states the figure."
+      }
+    },
+    {
+      "id": "ef6dfee00cc4",
+      "value": "65",
+      "context": "If you work after 65 and you have not started the retirement pension, the amount page says those later earnings may replace low-earning periods before 65, and only if including them increases the pension.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/amount.html",
+      "sourceName": "Service Canada: CPP retirement pension, how much you could receive",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Citation re-pointed from the cpp-benefit path, which returns HTTP 301, to the canonical page that states the figure."
+      }
+    },
+    {
+      "id": "e47d01536f8b",
+      "value": "70",
+      "context": "Contributions stop at 70, on that amount page , even if you are still working.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/amount.html",
+      "sourceName": "Service Canada: CPP retirement pension, how much you could receive",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Citation re-pointed from the cpp-benefit path, which returns HTTP 301, to the canonical page that states the figure."
+      }
+    },
+    {
+      "id": "1379bddfc4c7",
+      "value": "28",
+      "context": "The retirement apply page says to expect a decision by mail within 28 days of receiving an online application, and within 120 days of receiving a paper application.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/apply.html",
+      "sourceName": "Service Canada: apply for a CPP retirement pension",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Citation re-pointed from the cpp-benefit path, which returns HTTP 301, to the canonical page that states the figure."
+      }
+    },
+    {
+      "id": "b04e75289d41",
+      "value": "120",
+      "context": "The retirement apply page says to expect a decision by mail within 28 days of receiving an online application, and within 120 days of receiving a paper application.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/apply.html",
+      "sourceName": "Service Canada: apply for a CPP retirement pension",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Citation re-pointed from the cpp-benefit path, which returns HTTP 301, to the canonical page that states the figure."
+      }
+    },
+    {
+      "id": "0c125a4a3962",
+      "value": "65",
+      "context": "The payment-amounts table does publish the scale of the program: for a retirement pension at 65, the maximum monthly amount for 2026 is $1,507.65, and the average for new beneficiaries in July 2026 is $858.34.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Service Canada: CPP monthly payment amounts",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states 65 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "bfb931fd301f",
+      "value": "$1,507.65",
+      "context": "The payment-amounts table does publish the scale of the program: for a retirement pension at 65, the maximum monthly amount for 2026 is $1,507.65, and the average for new beneficiaries in July 2026 is $858.34.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Service Canada: CPP monthly payment amounts",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states $1,507.65 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "cd793148d8d7",
+      "value": "$858.34",
+      "context": "The payment-amounts table does publish the scale of the program: for a retirement pension at 65, the maximum monthly amount for 2026 is $1,507.65, and the average for new beneficiaries in July 2026 is $858.34.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Service Canada: CPP monthly payment amounts",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states $858.34 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "0e5bb82a578f",
+      "value": "$50,000,",
+      "context": "Thirty-two years of example pensionable earnings at $50,000, plus seven years at zero while the person was the primary caregiver of a child under 7, sum to $1,600,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Labelled example input. Not a Service Canada award and not a CRA assessed amount."
+      }
+    },
+    {
+      "id": "2ee721b39473",
+      "value": "$1,600,000",
+      "context": "Thirty-two years of example pensionable earnings at $50,000, plus seven years at zero while the person was the primary caregiver of a child under 7, sum to $1,600,000.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Independent recompute equals 1600000. Recomputed independently on 2026-12-02. $1,600,000 matches."
+      }
+    },
+    {
+      "id": "487f2cf65330",
+      "value": "39",
+      "context": "Leaving all 39 years in the average produces $41,025.64, which is $1,600,000 divided by 39, rounded to the cent.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Independent recompute equals 39. Recomputed independently on 2026-12-02. 39 matches."
+      }
+    },
+    {
+      "id": "5febb37b9675",
+      "value": "$41,025.64",
+      "context": "Leaving all 39 years in the average produces $41,025.64, which is $1,600,000 divided by 39, rounded to the cent.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Independent recompute equals 41025.64. Recomputed independently on 2026-12-02. $41,025.64 matches."
+      }
+    },
+    {
+      "id": "20a691793ef9",
+      "value": "$1,600,000",
+      "context": "Leaving all 39 years in the average produces $41,025.64, which is $1,600,000 divided by 39, rounded to the cent.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Independent recompute equals 1600000. Recomputed independently on 2026-12-02. $1,600,000 matches."
+      }
+    },
+    {
+      "id": "4dce73f548d0",
+      "value": "$50,000",
+      "context": "Dropping the seven zero years, which is the idea of the base drop-out and not the statutory pension math, leaves an average of $50,000.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Independent recompute equals 50000. Recomputed independently on 2026-12-02. $50,000 matches."
+      }
+    },
+    {
+      "id": "9e6acbd796dd",
+      "value": "$8,974.36",
+      "context": "The gap in that average is $8,974.36.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Independent recompute equals 8974.36. Recomputed independently on 2026-12-02. $8,974.36 matches."
+      }
+    },
+    {
+      "id": "4110fe99cd83",
+      "value": "$50,000",
+      "context": "The years and the $50,000 are chosen so the arithmetic is visible.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Labelled example input. Not a Service Canada award and not a CRA assessed amount."
+      }
+    },
+    {
+      "id": "313b185b926f",
+      "value": "39",
+      "context": "Zero years kept in 39 $1,600,000 $41,025.64",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Independent recompute equals 39. Recomputed independently on 2026-12-02. 39 matches."
+      }
+    },
+    {
+      "id": "82ccdfc961e5",
+      "value": "$1,600,000",
+      "context": "Zero years kept in 39 $1,600,000 $41,025.64",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Independent recompute equals 1600000. Recomputed independently on 2026-12-02. $1,600,000 matches."
+      }
+    },
+    {
+      "id": "ab537e2b3b24",
+      "value": "$41,025.64",
+      "context": "Zero years kept in 39 $1,600,000 $41,025.64",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Independent recompute equals 41025.64. Recomputed independently on 2026-12-02. $41,025.64 matches."
+      }
+    },
+    {
+      "id": "3f4ff58d1af6",
+      "value": "32",
+      "context": "Seven zero years removed 32 $1,600,000 $50,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Labelled example input. Not a Service Canada award and not a CRA assessed amount."
+      }
+    },
+    {
+      "id": "1f808a45c85d",
+      "value": "$1,600,000",
+      "context": "Seven zero years removed 32 $1,600,000 $50,000",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Independent recompute equals 1600000. Recomputed independently on 2026-12-02. $1,600,000 matches."
+      }
+    },
+    {
+      "id": "a09d3cc8f590",
+      "value": "$50,000",
+      "context": "Seven zero years removed 32 $1,600,000 $50,000",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Independent recompute equals 50000. Recomputed independently on 2026-12-02. $50,000 matches."
+      }
+    },
+    {
+      "id": "394e105dad7d",
+      "value": "$8,974.36",
+      "context": "Change in the average 7 years of zeros leave the average The sum does not change $8,974.36 higher",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Independent recompute equals 8974.36. Recomputed independently on 2026-12-02. $8,974.36 matches."
+      }
+    },
+    {
+      "id": "053696e1f5ee",
+      "value": "$50,000",
+      "context": "Thirty-two times $50,000 is $1,600,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Labelled example input. Not a Service Canada award and not a CRA assessed amount."
+      }
+    },
+    {
+      "id": "83a0f5eec9e0",
+      "value": "$1,600,000",
+      "context": "Thirty-two times $50,000 is $1,600,000.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Independent recompute equals 1600000. Recomputed independently on 2026-12-02. $1,600,000 matches."
+      }
+    },
+    {
+      "id": "750fdf148e81",
+      "value": "39",
+      "context": "Divided by 39, the unrounded average is $1,600,000 \u00f7 39.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Independent recompute equals 39. Recomputed independently on 2026-12-02. 39 matches."
+      }
+    },
+    {
+      "id": "a7cd249771fc",
+      "value": "$1,600,000",
+      "context": "Divided by 39, the unrounded average is $1,600,000 \u00f7 39.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Independent recompute equals 1600000. Recomputed independently on 2026-12-02. $1,600,000 matches."
+      }
+    },
+    {
+      "id": "1df3aed623b6",
+      "value": "$41,025.64",
+      "context": "Rounded to the nearest cent, that is $41,025.64.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Independent recompute equals 41025.64. Recomputed independently on 2026-12-02. $41,025.64 matches."
+      }
+    },
+    {
+      "id": "09064ecade56",
+      "value": "32",
+      "context": "Divided by 32, the average is $50,000 exactly.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Labelled example input. Not a Service Canada award and not a CRA assessed amount."
+      }
+    },
+    {
+      "id": "20ba59c9e024",
+      "value": "$50,000",
+      "context": "Divided by 32, the average is $50,000 exactly.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Independent recompute equals 50000. Recomputed independently on 2026-12-02. $50,000 matches."
+      }
+    },
+    {
+      "id": "b28f0562577b",
+      "value": "$8,974.36",
+      "context": "The difference between those two averages is $8,974.36.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Independent recompute equals 8974.36. Recomputed independently on 2026-12-02. $8,974.36 matches."
+      }
+    },
+    {
+      "id": "f4b0c499a5d7",
+      "value": "$1,507.65",
+      "context": "None of them is a monthly CPP payment, a percentage of the $1,507.65 maximum, or a forecast of what the drop-in would add for years after January 1, 2019 .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Service Canada: CPP monthly payment amounts",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states $1,507.65 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "1c1d85b434a1",
+      "value": "January 1, 2019",
+      "context": "None of them is a monthly CPP payment, a percentage of the $1,507.65 maximum, or a forecast of what the drop-in would add for years after January 1, 2019 .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/child-rearing.html",
+      "sourceName": "Service Canada: CPP child-rearing provisions",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states January 1, 2019 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "46df80231d2e",
+      "value": "January 1, 2019",
+      "context": "The enhanced component uses a drop-in of credits based on enhanced contributions from the five years before the caregiving, and only when those credits are higher than actual earnings, for low or zero months after January 1, 2019.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/child-rearing.html",
+      "sourceName": "Service Canada: CPP child-rearing provisions",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "The child-rearing page, not the amount page, limits the drop-in to low or no earnings after January 1, 2019."
+      }
+    },
+    {
+      "id": "9f77a719bb30",
+      "value": "December 31, 1958",
+      "context": "The qualification list says you had children born after December 31, 1958.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/child-rearing.html",
+      "sourceName": "Service Canada: CPP child-rearing provisions",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states December 31, 1958 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "d6097c42553d",
+      "value": "$1,507.65",
+      "context": "The payment-amounts table puts the January 2026 age-65 maximum at $1,507.65 a month and the July 2026 average for new beneficiaries at $858.34.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Service Canada: CPP monthly payment amounts",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states $1,507.65 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "2db623bff43d",
+      "value": "$858.34",
+      "context": "The payment-amounts table puts the January 2026 age-65 maximum at $1,507.65 a month and the July 2026 average for new beneficiaries at $858.34.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Service Canada: CPP monthly payment amounts",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states $858.34 for this sentence. Read 2026-12-02."
+      }
+    }
+  ]
+}

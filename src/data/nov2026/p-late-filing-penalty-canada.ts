@@ -141,6 +141,8 @@ const content = `<div class="container">
         <a href="/ebooks/tax-guide/" class="cta-button">See the Tax Guide</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/cra-payment-arrangement-tax-debt-canada/">CRA payment arrangements when you cannot pay the balance</a></p>
+
     ${batchFooter(D, 'Taxes', disclaimer)}
 
 </div>`;

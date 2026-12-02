@@ -601,8 +601,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Use the comparison guide first if you are deciding where the next dollar goes. Then read the account you picked: the RRSP playbook, TFSA strategies, the FHSA guide, spousal RRSPs and the withdrawal-tax guide each explain one account in depth, with the limits for the year named and linked to the CRA.",
       "Over-contributions are the most expensive mistake in this hub, so the penalty guide shows how the monthly tax is calculated and how to fix it before it compounds.",
     ],
-    decisions: ["Should my next dollar go to an RRSP, TFSA or FHSA?", "How much contribution room do I have, and where do I find it?", "Can a January or February contribution count for last year?", "What tax do I pay when I withdraw?", "How do I fix an over-contribution before the penalty grows?"],
-    startHere: ["rrsp-vs-tfsa-vs-fhsa", "contribution-limits", "rrsp-deduction-limit-explained", "rrsp-deadline-first-60-days", "rrsp-playbook", "tfsa-strategies", "fhsa-guide"],
+    decisions: ["Should my next dollar go to an RRSP, TFSA or FHSA?", "How much contribution room do I have, and where do I find it?", "Can a January or February contribution count for last year?", "What tax do I pay when I withdraw?", "How do I fix an over-contribution before the penalty grows?", "Can I withdraw RRSP money for school under the Lifelong Learning Plan, and when do repayments start?"],
+    startHere: ["lifelong-learning-plan-llp-canada", "rrsp-vs-tfsa-vs-fhsa", "contribution-limits", "rrsp-deduction-limit-explained", "rrsp-deadline-first-60-days", "rrsp-playbook", "tfsa-strategies", "fhsa-guide"],
   },
   "taxes/investment-tax": {
     intro: [
@@ -610,8 +610,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "The guides in this hub walk through capital gains and how to calculate them, tax-efficient investing in taxable accounts, crypto (capital versus business income), and RSUs and stock options from an employer. Each rule is tied to the CRA page for the tax year named, with worked numbers so you can check your own situation.",
       "Reporting a sale on the return is covered in the CRA forms hub; account choice and asset location are covered in the Investing hub.",
     ],
-    decisions: ["How is a capital gain calculated and reported?", "Which investments belong in a taxable account?", "How are my RSUs or stock options taxed?", "Is my crypto activity capital or business income?"],
-    startHere: ["capital-gains-tax-canada", "tax-efficient-investing", "rsu-stock-options-tax-canada", "crypto-tax-canada"],
+    decisions: ["How is a capital gain calculated and reported?", "How do I carry a net capital loss back or forward?", "How does the principal residence exemption work when I sell a home or a cottage?", "Which investments belong in a taxable account?", "How are my RSUs or stock options taxed?", "Is my crypto activity capital or business income?"],
+    startHere: ["capital-loss-carryforward-canada", "principal-residence-exemption-canada", "capital-gains-tax-canada", "tax-efficient-investing", "rsu-stock-options-tax-canada", "crypto-tax-canada"],
   },
   "taxes/self-employed-business-tax": {
     intro: [
@@ -620,7 +620,7 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Earning the income — rates, clients, registration — lives in the Earning More hubs; this hub prices that income after it exists.",
     ],
     decisions: ["What can I deduct against business income?", "Do I have to register for GST/HST, and when?", "Do I owe quarterly instalments?", "Would incorporating, salary or dividends lower my tax?"],
-    startHere: ["self-employed-tax-guide", "side-hustle-taxes-canada", "quarterly-tax-instalments", "should-you-incorporate", "salary-vs-dividends-incorporated-canada"],
+    startHere: ["gst-hst-registration-small-supplier-canada", "self-employed-tax-guide", "side-hustle-taxes-canada", "quarterly-tax-instalments", "should-you-incorporate", "salary-vs-dividends-incorporated-canada"],
   },
   "taxes/life-events-estates": {
     intro: [
@@ -628,8 +628,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "This hub collects the guides that walk through each event in the order the CRA sees it: what changes, what to file, and what deadlines apply. Every rule links to the CRA page that sets it, and worked examples use clearly labelled illustration amounts so you can see the effect before it happens.",
       "If you are handling an estate, the CRA forms hub has the line-by-line guides for the returns; the Retirement estate hub covers wills, beneficiaries and probate.",
     ],
-    decisions: ["What changes on my return when I marry or become common-law?", "How is income taxed when I retire?", "What tax is due when someone dies, and who files?", "Are gifts to family taxed or attributed back to me?"],
-    startHere: ["life-events-tax-implications", "retirement-income-planning", "common-law-taxes-benefits-canada"],
+    decisions: ["What changes on my return when I marry or become common-law?", "What changes when I separate or divorce, and which form do I use?", "How is income taxed when I retire?", "What tax is due when someone dies, and who files?", "Are gifts to family taxed or attributed back to me?"],
+    startHere: ["separation-divorce-taxes-canada", "life-events-tax-implications", "retirement-income-planning", "common-law-taxes-benefits-canada"],
   },
   "taxes/filing-cra": {
     intro: [
@@ -637,8 +637,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the deadlines and the tax calendar, then pick filing software. The record-keeping and audit guides explain what the CRA can ask for and how long to keep it, and the year-end checklist lists the moves that must happen by December 31. Each date is tied to the CRA page for the year named.",
       "If something on a filed return was wrong, the guides on changing a return and working with a tax professional explain your options before interest builds.",
     ],
-    decisions: ["When is my return due, and when is the balance due?", "Which tax software fits my return?", "What records do I keep, and for how long?", "What should I do if the CRA reviews or audits me?", "How do I register for and use my CRA account?", "How do I fix a return the CRA has already assessed?", "How do I object to an assessment, and how is a late-filing penalty calculated?"],
-    startHere: ["cra-notice-of-objection", "late-filing-penalty-canada", "cra-taxpayer-relief-penalties-interest", "cra-deadlines", "tax-planning-calendar", "best-tax-software", "cra-my-account-guide", "change-tax-return-refile-t1-adj", "tax-record-keeping", "cra-audit-guide"],
+    decisions: ["When is my return due, and when is the balance due?", "What if I cannot pay the balance by the due date?", "Which tax software fits my return?", "What records do I keep, and for how long?", "What should I do if the CRA reviews or audits me?", "How do I register for and use my CRA account?", "How do I fix a return the CRA has already assessed?", "How do I object to an assessment, and how is a late-filing penalty calculated?"],
+    startHere: ["cra-payment-arrangement-tax-debt-canada", "cra-notice-of-objection", "late-filing-penalty-canada", "cra-taxpayer-relief-penalties-interest", "cra-deadlines", "tax-planning-calendar", "best-tax-software", "cra-my-account-guide", "change-tax-return-refile-t1-adj", "tax-record-keeping", "cra-audit-guide"],
   },
   "taxes/forms-slips": {
     intro: [
@@ -799,8 +799,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the CPP timing guide, then the OAS clawback and GIS guide. The guides show how timing interacts with your RRSP and RRIF withdrawals and with income-tested benefits, using the adjustment rules and thresholds published on Canada.ca for the year named.",
       "Applying for CPP, OAS and GIS step by step is covered in the Government Benefits hub for seniors.",
     ],
-    decisions: ["When should I start CPP?", "Should I defer OAS?", "Will the OAS clawback affect me?", "What if I work while collecting CPP?"],
-    startHere: ["cpp-when-to-take-canada", "oas-gis-clawback-canada", "working-while-collecting-cpp"],
+    decisions: ["When should I start CPP?", "Should I defer OAS?", "Will the OAS clawback affect me?", "What if I work while collecting CPP?", "Can spouses share CPP retirement pensions?", "Do years at home with a child change the CPP average?"],
+    startHere: ["cpp-when-to-take-canada", "oas-gis-clawback-canada", "working-while-collecting-cpp", "cpp-pension-sharing-spouses-canada", "cpp-child-rearing-provision-canada"],
   },
   "retirement/estate-legacy": {
     intro: [
@@ -970,8 +970,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the Canada Child Benefit guide, which explains adjusted family net income and the July payment-period reset. Every amount and threshold links to the CRA page for the benefit year named, and examples use labelled illustration incomes.",
       "Both parents need to file a return every year to keep benefits flowing, even with little or no income.",
     ],
-    decisions: ["How much Canada Child Benefit will I get?", "Why did my payment change in July?", "Why did my payment go down or stop?", "How much CESG and Canada Learning Bond can a family collect?", "What income counts toward the test?", "What do I need to file to keep it?"],
-    startHere: ["canada-child-benefit-optimization-canada", "why-did-my-ccb-change", "resp-grants-cesg-clb-canada"],
+    decisions: ["How much Canada Child Benefit will I get?", "Why did my payment change in July?", "Why did my payment go down or stop?", "How much is the child disability benefit?", "How much CESG and Canada Learning Bond can a family collect?", "What income counts toward the test?", "What do I need to file to keep it?"],
+    startHere: ["canada-child-benefit-optimization-canada", "child-disability-benefit-canada", "why-did-my-ccb-change", "resp-grants-cesg-clb-canada"],
   },
   "government-benefits/seniors-cpp-oas": {
     intro: [
@@ -1015,8 +1015,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the provincial benefits map, which explains how the tests work rather than listing every program. Province pages are added where each province's own programs and amounts justify a separate page, each linked to the province's own site.",
       "First-home programs beyond the FHSA are covered here because most of them are provincial.",
     ],
-    decisions: ["Which provincial programs apply to me?", "How do provincial income tests work?", "Are there first-home programs in my province?", "How do provincial and federal benefits stack?"],
-    startHere: ["provincial-benefits-programs-canada", "first-home-buyer-grants-beyond-fhsa-canada"],
+    decisions: ["Which provincial programs apply to me?", "How much is the Ontario Trillium Benefit?", "How do provincial income tests work?", "Are there first-home programs in my province?", "How do provincial and federal benefits stack?"],
+    startHere: ["provincial-benefits-programs-canada", "ontario-trillium-benefit-guide", "first-home-buyer-grants-beyond-fhsa-canada"],
   },
 };
 

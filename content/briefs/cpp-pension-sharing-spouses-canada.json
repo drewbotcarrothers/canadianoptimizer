@@ -1,0 +1,24 @@
+{
+  "slug": "cpp-pension-sharing-spouses-canada",
+  "title": "CPP Pension Sharing: How Spouses Can Split Their Retirement Pensions",
+  "family": "core",
+  "category": "retirement",
+  "subcategory": "cpp-oas-timing",
+  "targetQuery": "cpp pension sharing",
+  "secondaryQueries": [
+    "cpp pension sharing spouses",
+    "assign cpp retirement pension",
+    "cpp sharing vs pension income splitting",
+    "cpp credit splitting vs pension sharing"
+  ],
+  "infoGain": "Labelled example: Alex $1,200 and Blake $400, 360 months together inside a 480-month joint period, subsection 65.1(9) other portions set to zero. Each assigns 50% of 360/480. After sharing Alex is paid $900 and Blake $700. Moving $3,600 a year from the 2026 federal 20.5% band to the 14% band cuts federal tax by $234.",
+  "money": false,
+  "offers": [],
+  "ebook": "retirement-guide",
+  "publishDate": "2026-12-02",
+  "agentChecks": {
+    "2a": { "pass": true, "by": "cloud checker 2026-12-02 e (fresh)", "on": "2026-12-02", "note": "The opening paragraph states the age, living-together and application tests, that the combined pensions do not change, and that sharing is not Form T1032 or a credit split. Each question H2 and each FAQ H3 is followed by a direct answer. The start-date answer states both the public page and subsection 65.1(10) and does not treat them as the same sentence." },
+    "4a": { "pass": true, "by": "cloud checker 2026-12-02 e (fresh)", "on": "2026-12-02", "note": "No invented quotes, first-person experience, tests, or review claims. Alex, Blake, the month counts, the incomes and the $234 federal-tax difference are labelled as an example. The $234 figure was recomputed, not taken from a CRA assessment." },
+    "6a": { "pass": null, "by": "cloud checker 2026-12-02 e (fresh)", "on": "2026-12-02", "note": "Not a money page. No offer markers and no product picks." }
+  }
+}

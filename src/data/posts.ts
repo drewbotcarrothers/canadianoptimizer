@@ -29,6 +29,7 @@ import { batch20261127Posts } from './nov2026/batch-2026-11-27';
 import { batch20261129Posts } from './nov2026/batch-2026-11-29';
 import { batch20261130Posts } from './nov2026/batch-2026-11-30';
 import { batch20261201Posts } from './nov2026/batch-2026-12-01';
+import { batch20261202Posts } from './nov2026/batch-2026-12-02';
 
 const allPosts: BlogPostRecord[] = [
   {
@@ -1382,6 +1383,8 @@ const allPosts: BlogPostRecord[] = [
         <p>Carrybacks, inclusion, and the rest of the slips sit in the wider tax plan. The 2026 tax guide is that plan.</p>
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
+
+    <p><strong>Related:</strong> <a href="/blog/capital-loss-carryforward-canada/">Net capital losses: carry back, carry forward, and claim</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about capital losses and the superficial loss rule for Canadian individuals. It is not tax, legal, or investment advice. The rule is statutory, the identical-property test is factual, and settlement calendars change. Examples are illustrations, not instructions for a particular holding. Figures and dates were checked November 10, 2026. Confirm with a tax professional before you realize a large loss or involve a spouse or a corporation.</p>
@@ -7122,7 +7125,7 @@ const allPosts: BlogPostRecord[] = [
             <a href="https://canadianoptimizer.com/ebooks/" class="cta-button">Download Free Worksheet →</a>
         </div>
 
-    <p><strong>Related:</strong> <a href="/blog/rrsp-deduction-limit-explained/">RRSP deduction limit explained: how the CRA works out your room</a> &middot; <a href="/blog/rrsp-deadline-first-60-days/">RRSP deadline for the 2026 tax year: how the first 60 days work</a></p>
+    <p><strong>Related:</strong> <a href="/blog/rrsp-deduction-limit-explained/">RRSP deduction limit explained: how the CRA works out your room</a> &middot; <a href="/blog/rrsp-deadline-first-60-days/">RRSP deadline for the 2026 tax year: how the first 60 days work</a> &middot; <a href="/blog/lifelong-learning-plan-llp-canada/">RRSP Lifelong Learning Plan: withdraw for school and repay it</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This article is for educational purposes only and does not constitute financial, tax, or legal advice. RRSP rules, contribution limits, and tax rates change periodically. Consult a qualified tax professional or financial advisor before making investment decisions. The examples and calculations shown are illustrative and based on 2026 tax rates and rules.</p>
@@ -10186,6 +10189,8 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
             <a href="https://canadianoptimizer.com/ebooks/" class="cta-button">Get Free Checklist</a>
         </div>
 
+    <p><strong>Related:</strong> <a href="/blog/gst-hst-registration-small-supplier-canada/">GST/HST registration and the $30,000 small-supplier rule</a> &middot; <a href="/blog/side-hustle-taxes-canada/">Side-hustle taxes</a> &middot; <a href="/blog/rideshare-delivery-driver-taxes-canada/">Rideshare and delivery taxes</a> &middot; <a href="/blog/quarterly-tax-instalments/">Quarterly tax instalments</a></p>
+
     <div class="article-footer">
         <h3>About the Author</h3>
 <div class="author-bio">
@@ -11124,6 +11129,8 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
             <a href="https://canadianoptimizer.com/ebooks/" class="cta-button">Explore Canadian Optimizer →</a>
         </div>
 
+    <p><strong>Related:</strong> <a href="/blog/gst-hst-registration-small-supplier-canada/">GST/HST registration and the $30,000 small-supplier rule</a> &middot; <a href="/blog/self-employed-tax-guide/">Self-employed tax guide</a> &middot; <a href="/blog/side-hustle-taxes-canada/">Side-hustle taxes</a> &middot; <a href="/blog/should-you-incorporate/">Should you incorporate</a> &middot; <a href="/blog/cra-payment-arrangement-tax-debt-canada/">CRA payment arrangements when you cannot pay the balance</a></p>
+
     <div class="article-footer">
         <p>This article is for informational purposes only and should not be considered professional tax or legal advice. For personalized guidance on your instalment obligations, consult with a qualified accountant or tax professional.</p>
 <p>Published: February 25, 2026 | Category: Taxes | Author: Andrew</p>
@@ -12017,7 +12024,7 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
 
         <p>If you'd like personalized guidance on how any of these events affects your specific situation, consider consulting a tax professional or certified financial planner. The cost of the consultation will likely pay for itself many times over.</p>
 
-        <p><strong>Related:</strong> <a href="/blog/common-law-taxes-benefits-canada/">Common-law in Canada: when the CRA says you are, and what it costs</a></p>
+        <p><strong>Related:</strong> <a href="/blog/common-law-taxes-benefits-canada/">Common-law in Canada: when the CRA says you are, and what it costs</a> &middot; <a href="/blog/separation-divorce-taxes-canada/">Separation and divorce taxes: what changes, and when</a></p>
 
     <div class="cta-section">
             <p><strong>Ready to Optimize Your Tax Position?</strong></p>
@@ -12698,6 +12705,8 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
             </p>
             <a href="https://canadianoptimizer.com/ebooks/" class="cta-button">Download the Complete Tax & Investment Ebook</a>
         </div>
+
+    <p><strong>Related:</strong> <a href="/blog/capital-loss-carryforward-canada/">Net capital losses: carry back, carry forward, and claim</a></p>
 
     <div class="article-footer">
         <h3>About the Author</h3>
@@ -15550,7 +15559,7 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
 
     <p><strong>Related:</strong> <a href="/blog/cra-my-account-guide/">CRA My Account: how to register, sign in and what to check</a> &middot; <a href="/blog/change-tax-return-refile-t1-adj/">How to change your tax return: Change my return, ReFILE or T1-ADJ</a></p>
 
-    <p><strong>Related:</strong> <a href="/blog/cra-notice-of-objection/">How to file a notice of objection with the CRA</a> &middot; <a href="/blog/late-filing-penalty-canada/">CRA late-filing penalty: how it is calculated</a> &middot; <a href="/blog/cra-taxpayer-relief-penalties-interest/">CRA taxpayer relief: cancel penalties and interest</a></p>
+    <p><strong>Related:</strong> <a href="/blog/cra-notice-of-objection/">How to file a notice of objection with the CRA</a> &middot; <a href="/blog/late-filing-penalty-canada/">CRA late-filing penalty: how it is calculated</a> &middot; <a href="/blog/cra-taxpayer-relief-penalties-interest/">CRA taxpayer relief: cancel penalties and interest</a> &middot; <a href="/blog/cra-payment-arrangement-tax-debt-canada/">CRA payment arrangements when you cannot pay the balance</a></p>
 
     <div class="article-footer">
         <p><strong>Related Articles:</strong>
@@ -17018,7 +17027,7 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
 <a class="cta-button" href="https://canadianoptimizer.com/ebooks/">Get the Free Ebook →</a>
 </div>
 
-<p><strong>Related:</strong> <a href="/blog/cpp-survivor-benefit-canada/">CPP survivor's pension and death benefit: who gets what</a> &middot; <a href="/blog/working-while-collecting-cpp/">Working while collecting CPP: the post-retirement benefit</a></p>
+<p><strong>Related:</strong> <a href="/blog/cpp-survivor-benefit-canada/">CPP survivor's pension and death benefit: who gets what</a> &middot; <a href="/blog/working-while-collecting-cpp/">Working while collecting CPP: the post-retirement benefit</a> &middot; <a href="/blog/cpp-pension-sharing-spouses-canada/">CPP pension sharing for spouses and common-law partners</a> &middot; <a href="/blog/cpp-child-rearing-provision-canada/">CPP child-rearing provision: years at home</a></p>
 
 <div class="article-footer">
 <p><strong>Disclaimer:</strong> This guide is for informational purposes only and does not constitute financial, legal, or tax advice. Canadian retirement rules are complex and subject to change. Always consult with a qualified financial planner or tax professional before making major retirement decisions.</p>
@@ -22161,6 +22170,8 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/principal-residence-exemption-canada/">Principal residence exemption: how it works and how to report a sale</a></p>
+
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about the principal residence exemption and rental conversions for Canadian residents. It is not tax or legal advice. Subsection 45(2), subsection 45(3), the ordinarily-inhabited test, and CRA's administrative positions on partial changes in use are fact-specific and can change. The dollar example is an illustration of the inclusion arithmetic, not a prediction of price or of your tax. Have a CPA file the election and the designation for your property.</p>
         <div class="footer-note">Published: September 18, 2026 | Category: Real Estate | Author: Andrew</div>
@@ -24189,7 +24200,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/cpp-survivor-benefit-canada/">CPP survivor's pension and death benefit: who gets what</a> &middot; <a href="/blog/working-while-collecting-cpp/">Working while collecting CPP: the post-retirement benefit</a></p>
+    <p><strong>Related:</strong> <a href="/blog/cpp-survivor-benefit-canada/">CPP survivor's pension and death benefit: who gets what</a> &middot; <a href="/blog/working-while-collecting-cpp/">Working while collecting CPP: the post-retirement benefit</a> &middot; <a href="/blog/cpp-pension-sharing-spouses-canada/">CPP pension sharing for spouses and common-law partners</a> &middot; <a href="/blog/cpp-child-rearing-provision-canada/">CPP child-rearing provision: years at home</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about how a CPP or QPP start date interacts with other Canadian benefits. It is not tax, legal, or financial advice, and it is not a recommendation to start or delay a pension. Adjustment rates, GIS tables, survivor formulas, and administrative windows change. Dollar figures are deliberately absent. Use My Service Canada Account or Retraite Québec for your estimate, and the current GIS and OAS pages for income tests. Have a planner run the household, not a single breakeven.</p>
@@ -24518,7 +24529,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/why-did-my-ccb-change/">Why did my CCB change? The July reset and other causes</a> &middot; <a href="/blog/maternity-parental-benefits-standard-vs-extended/">EI maternity and parental benefits: standard vs extended</a> &middot; <a href="/blog/resp-grants-cesg-clb-canada/">RESP grants explained: CESG, the Canada Learning Bond and provincial grants</a></p>
+    <p><strong>Related:</strong> <a href="/blog/why-did-my-ccb-change/">Why did my CCB change? The July reset and other causes</a> &middot; <a href="/blog/maternity-parental-benefits-standard-vs-extended/">EI maternity and parental benefits: standard vs extended</a> &middot; <a href="/blog/resp-grants-cesg-clb-canada/">RESP grants explained: CESG, the Canada Learning Bond and provincial grants</a> &middot; <a href="/blog/separation-divorce-taxes-canada/">Separation and divorce taxes: what changes, and when</a> &middot; <a href="/blog/child-disability-benefit-canada/">Child disability benefit: who gets it and how much it pays</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about the Canada Child Benefit and the income it reads. It is not tax, family-law, or financial advice. Benefit maximums, thresholds, reduction rates, and provincial top-ups change and are not stated as current figures here. Shared-custody outcomes depend on facts. Confirm amounts in CRA My Account and on the official CCB page, and get advice before you structure custody or support around a payment.</p>
@@ -24826,7 +24837,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/rdsp-grants-bonds-canada/">RDSP grants and bonds: how to get the most government money</a> &middot; <a href="/blog/canada-caregiver-credit-canada/">Canada caregiver credit: who qualifies and how much you can claim</a> &middot; <a href="/blog/child-care-expense-deduction-canada/">Child care expense deduction: limits, who claims and what counts</a> &middot; <a href="/blog/ei-caregiving-benefits-canada/">EI caregiving benefits: compassionate care vs family caregiver</a> &middot; <a href="/blog/cpp-disability-benefit-canada/">CPP disability benefit: who qualifies, how much and how to apply</a></p>
+    <p><strong>Related:</strong> <a href="/blog/child-disability-benefit-canada/">Child disability benefit: who gets it and how much it pays</a> &middot; <a href="/blog/rdsp-grants-bonds-canada/">RDSP grants and bonds: how to get the most government money</a> &middot; <a href="/blog/canada-caregiver-credit-canada/">Canada caregiver credit: who qualifies and how much you can claim</a> &middot; <a href="/blog/child-care-expense-deduction-canada/">Child care expense deduction: limits, who claims and what counts</a> &middot; <a href="/blog/ei-caregiving-benefits-canada/">EI caregiving benefits: compassionate care vs family caregiver</a> &middot; <a href="/blog/cpp-disability-benefit-canada/">CPP disability benefit: who qualifies, how much and how to apply</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about the Disability Tax Credit and the RDSP it unlocks. It is not tax, medical, or legal advice, and it is not a statement that any condition qualifies. Form questions, therapy-hour tests, grant tables, and age cut-offs change. No grant dollar amount is stated here. Have the current T2201 completed by a qualified practitioner and confirm RDSP figures with the issuer and ESDC before you contribute or withdraw.</p>
@@ -24965,6 +24976,8 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <p>Marital status, net income, and credits you forgot are provincial problems as soon as they are federal ones. The 2026 tax guide is the return those programs use.</p>
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
+
+    <p><strong>Related:</strong> <a href="/blog/ontario-trillium-benefit-guide/">Ontario Trillium Benefit: OEPTC, NOEC and the sales tax credit explained</a> &middot; <a href="/blog/first-home-buyer-grants-beyond-fhsa-canada/">First-home buyer programs beyond the FHSA</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about how to sort provincial and territorial benefit programs. It is not a complete directory, and it is not legal, tax, or benefits advice. Program names used here are examples of categories. Rules, exemptions, and dollar amounts change and are not stated as current rates. Confirm eligibility with the ministry that administers the program, and get advice before you transfer assets to qualify or to avoid a clawback.</p>
@@ -25281,7 +25294,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/canada-workers-benefit-guide/">Canada Workers Benefit: who qualifies and how much you can get</a> &middot; <a href="/blog/why-did-my-ccb-change/">Why did my CCB change? The July reset and other causes</a> &middot; <a href="/blog/rdsp-grants-bonds-canada/">RDSP grants and bonds: how to get the most government money</a> &middot; <a href="/blog/maternity-parental-benefits-standard-vs-extended/">EI maternity and parental benefits: standard vs extended</a></p>
+    <p><strong>Related:</strong> <a href="/blog/ontario-trillium-benefit-guide/">Ontario Trillium Benefit: OEPTC, NOEC and the sales tax credit explained</a> &middot; <a href="/blog/canada-workers-benefit-guide/">Canada Workers Benefit: who qualifies and how much you can get</a> &middot; <a href="/blog/why-did-my-ccb-change/">Why did my CCB change? The July reset and other causes</a> &middot; <a href="/blog/rdsp-grants-bonds-canada/">RDSP grants and bonds: how to get the most government money</a> &middot; <a href="/blog/maternity-parental-benefits-standard-vs-extended/">EI maternity and parental benefits: standard vs extended</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about the order in which Canadian household benefits interact. It is not tax, legal, or financial advice, and it is not a complete list of programs or rates. Thresholds, exemptions, and eligibility rules change and are deliberately not quoted as current figures. Confirm amounts with CRA, Service Canada, and your provincial ministry, and get advice before you move income or assets to affect a benefit.</p>
@@ -27403,6 +27416,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
   ...batch20261129Posts,
   ...batch20261130Posts,
   ...batch20261201Posts,
+  ...batch20261202Posts,
 
 ];
 

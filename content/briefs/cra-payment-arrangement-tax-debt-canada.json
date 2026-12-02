@@ -1,0 +1,39 @@
+{
+  "slug": "cra-payment-arrangement-tax-debt-canada",
+  "title": "Can't Pay Your Tax Bill? CRA Payment Arrangements Explained",
+  "family": "how-to",
+  "category": "taxes",
+  "subcategory": "filing-cra",
+  "targetQuery": "cra payment arrangement",
+  "secondaryQueries": [
+    "cra payment plan",
+    "cra interest on unpaid taxes",
+    "prescribed interest rate 2026",
+    "cra collections offset refund"
+  ],
+  "infoGain": "An illustration of an example $4,800 balance left unpaid through the fourth calendar quarter of 2026, when the CRA's overdue rate is 7 percent compounded daily: paying it on October 1 draws no quarter interest in this model, three payments across the quarter cost $55.19, and paying on December 31 costs $84.50.",
+  "money": false,
+  "offers": [],
+  "ebook": "tax-guide",
+  "publishDate": "2026-12-02",
+  "agentChecks": {
+    "2a": {
+      "pass": true,
+      "by": "cloud checker 2026-12-02 c (fresh)",
+      "on": "2026-12-02",
+      "note": "Opening answer and every question H2 and FAQ answer start with the direct answer. FAQ H2 is now 'Frequently asked questions'."
+    },
+    "4a": {
+      "pass": true,
+      "by": "cloud checker 2026-12-02 c (fresh)",
+      "on": "2026-12-02",
+      "note": "No invented quotes, experience, or tests. The $4,800 path is labelled as an illustration. The 365-day divisor is this page's method. Recomputed independently: $0.00, $55.19, $84.50, $29.31, $1,655.19."
+    },
+    "6a": {
+      "pass": true,
+      "by": "cloud checker 2026-12-02 c (fresh)",
+      "on": "2026-12-02",
+      "note": "Not a money page. No offers and no product picks."
+    }
+  }
+}
