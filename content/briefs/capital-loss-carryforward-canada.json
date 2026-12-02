@@ -1,0 +1,39 @@
+{
+  "slug": "capital-loss-carryforward-canada",
+  "title": "Net Capital Losses in Canada: Carry Back, Carry Forward and Claim",
+  "family": "core",
+  "category": "taxes",
+  "subcategory": "investment-tax",
+  "targetQuery": "net capital loss carryforward canada",
+  "secondaryQueries": [
+    "capital loss carryback canada",
+    "line 25300 net capital losses",
+    "form t1a request for loss carryback",
+    "net capital loss year of death"
+  ],
+  "infoGain": "An illustration $20,000 capital loss in 2025, allowable half $10,000, saves $1,450 of federal tax if it offsets a same-year first-bracket gain, $1,500 if carried back into a 2022, 2023, or 2024 first-bracket gain, and $1,400 if claimed in 2026 against a first-bracket taxable capital gain.",
+  "money": false,
+  "offers": [],
+  "ebook": "tax-guide",
+  "publishDate": "2026-12-02",
+  "agentChecks": {
+    "2a": {
+      "pass": true,
+      "by": "cloud checker 2026-12-02 a (fresh)",
+      "on": "2026-12-02",
+      "note": "The paragraph under the hook states the same-year netting rule, the one-half 2025 inclusion, Form T1A, and line 25300. Each question H2 and each FAQ H3 opens with the answer."
+    },
+    "4a": {
+      "pass": true,
+      "by": "cloud checker 2026-12-02 a (fresh)",
+      "on": "2026-12-02",
+      "note": "No invented quotes, experience, tests, or statistics. The dollar tables are labelled illustrations. An unsourced sentence about a registered-plan purchase was removed. The Act and CRA pages are cited."
+    },
+    "6a": {
+      "pass": true,
+      "by": "cloud checker 2026-12-02 a (fresh)",
+      "on": "2026-12-02",
+      "note": "Not a money page. No offers and no product picks. The money-page test does not apply."
+    }
+  }
+}

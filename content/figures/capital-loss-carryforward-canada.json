@@ -1,0 +1,1462 @@
+{
+  "slug": "capital-loss-carryforward-canada",
+  "publishDate": "2026-12-02",
+  "figures": [
+    {
+      "id": "0fbb35beb8aa",
+      "value": "$225,",
+      "context": "A taxable capital gain of $225, which is 50 percent of a $450 gain, is set against an allowable capital loss of $375, which is 50 percent of a $750 loss.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "CRA capital-losses page labels the block \"Example\" and prints these 2025 figures, including the 50% inclusion."
+      }
+    },
+    {
+      "id": "9215c99f85c7",
+      "value": "50 percent",
+      "context": "A taxable capital gain of $225, which is 50 percent of a $450 gain, is set against an allowable capital loss of $375, which is 50 percent of a $750 loss.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "CRA capital-losses page labels the block \"Example\" and prints these 2025 figures, including the 50% inclusion."
+      }
+    },
+    {
+      "id": "ff97088c072f",
+      "value": "$450",
+      "context": "A taxable capital gain of $225, which is 50 percent of a $450 gain, is set against an allowable capital loss of $375, which is 50 percent of a $750 loss.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "CRA capital-losses page labels the block \"Example\" and prints these 2025 figures, including the 50% inclusion."
+      }
+    },
+    {
+      "id": "11d502bfb67e",
+      "value": "$375,",
+      "context": "A taxable capital gain of $225, which is 50 percent of a $450 gain, is set against an allowable capital loss of $375, which is 50 percent of a $750 loss.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "CRA capital-losses page labels the block \"Example\" and prints these 2025 figures, including the 50% inclusion."
+      }
+    },
+    {
+      "id": "c9bc5479f08b",
+      "value": "$750",
+      "context": "A taxable capital gain of $225, which is 50 percent of a $450 gain, is set against an allowable capital loss of $375, which is 50 percent of a $750 loss.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "CRA capital-losses page labels the block \"Example\" and prints these 2025 figures, including the 50% inclusion."
+      }
+    },
+    {
+      "id": "c5ec1d8df687",
+      "value": "$150",
+      "context": "The unapplied allowable loss is $150.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "CRA capital-losses page labels the block \"Example\" and prints these 2025 figures, including the 50% inclusion."
+      }
+    },
+    {
+      "id": "83cbd76bc30a",
+      "value": "$150",
+      "context": "That $150 cannot be deducted from other 2025 income.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "CRA capital-losses page labels the block \"Example\" and prints these 2025 figures, including the 50% inclusion."
+      }
+    },
+    {
+      "id": "4aa9e1cc3e34",
+      "value": "50 percent",
+      "context": "The inclusion rate the page states for 2025 is 50 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 50 percent for this claim."
+      }
+    },
+    {
+      "id": "5d4b2d56acef",
+      "value": "November 12, 2026",
+      "context": "Section 38 of the Income Tax Act , in the consolidation current to November 12, 2026, says an allowable capital loss is one-half of the capital loss from the disposition.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-38.html",
+      "sourceName": "Justice Laws",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Justice Laws header prints \"Act current to 2026-11-12\", the same date. Section 38 still states the allowable capital loss as 1/2. No two-thirds fraction is on the page."
+      }
+    },
+    {
+      "id": "4766980c3058",
+      "value": "May 23, 1985",
+      "context": "Before May 23, 1985, and from after May 22, 1985 until the end of 1987, the table shows one-half.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states May 23, 1985 for this claim."
+      }
+    },
+    {
+      "id": "d677a0dc8f30",
+      "value": "May 22, 1985",
+      "context": "Before May 23, 1985, and from after May 22, 1985 until the end of 1987, the table shows one-half.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states May 22, 1985 for this claim."
+      }
+    },
+    {
+      "id": "830c78801574",
+      "value": "66.6667 percent",
+      "context": "For 1988 and 1989 it shows two-thirds, printed as 66.6667 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 66.6667 percent for this claim."
+      }
+    },
+    {
+      "id": "cfddc252e77b",
+      "value": "75 percent",
+      "context": "From 1990 to 1999 it shows three-quarters, printed as 75 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 75 percent for this claim."
+      }
+    },
+    {
+      "id": "5aa931045e99",
+      "value": "50 percent",
+      "context": "From 2001 to 2025 the table shows one-half, printed as 50 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 50 percent for this claim."
+      }
+    },
+    {
+      "id": "7b9dffaa1ed0",
+      "value": "December 2, 2026",
+      "context": "The CRA account sign-in page , read on December 2, 2026, describes registration and multi-factor authentication.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/e-services/cra-login-services.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Review date of this check. The cited page was fetched on 2026-12-02 (see pages/*.url). The page does not print this calendar date. The fact in the same sentence was confirmed on that fetch."
+      }
+    },
+    {
+      "id": "1a6ff003b5d2",
+      "value": "111",
+      "context": "Paragraph 111(1)(b) is the deduction for net capital losses of preceding years and of the three following years.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-111.html",
+      "sourceName": "Justice Laws",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 111 for this claim."
+      }
+    },
+    {
+      "id": "9968156ca1d9",
+      "value": "1.1",
+      "context": "Subsection 111(1.1) then limits what you may deduct.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-111.html",
+      "sourceName": "Justice Laws",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 1.1 for this claim."
+      }
+    },
+    {
+      "id": "5d77df721f1a",
+      "value": "December 2, 2026",
+      "context": "The consolidated Act read on December 2, 2026 does not replace the one-half fraction in section 38 with a two-thirds fraction.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-38.html",
+      "sourceName": "Justice Laws",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Review date of this check. The cited page was fetched on 2026-12-02 (see pages/*.url). The page does not print this calendar date. The fact in the same sentence was confirmed on that fetch."
+      }
+    },
+    {
+      "id": "dc89d352294e",
+      "value": "75 percent",
+      "context": "A loss incurred from 1990 to 1999 has an inclusion rate of 75 percent on that table.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 75 percent for this claim."
+      }
+    },
+    {
+      "id": "b8d54054e936",
+      "value": "$6,000",
+      "context": "Take an unapplied net capital loss of $6,000 from 1995, a year inside the CRA table's 75 percent period.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "The amount sits in a block the post labels as an illustration or example. It is not a published assessment."
+      }
+    },
+    {
+      "id": "8fa965771ef0",
+      "value": "75 percent",
+      "context": "Take an unapplied net capital loss of $6,000 from 1995, a year inside the CRA table's 75 percent period.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 75 percent for this claim."
+      }
+    },
+    {
+      "id": "a1db6680a0cd",
+      "value": "$6,000",
+      "context": "Two-thirds of $6,000 is $4,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "The amount sits in a block the post labels as an illustration or example. It is not a published assessment."
+      }
+    },
+    {
+      "id": "ef8e7c872cea",
+      "value": "$4,000",
+      "context": "Two-thirds of $6,000 is $4,000.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Net capital loss $6,000 times (1/2) / (3/4) = $4,000. Recomputed in checker-a/recheck.py, not the drafter model."
+      }
+    },
+    {
+      "id": "8574fa141116",
+      "value": "$4,000",
+      "context": "That $4,000 is the amount of this illustration loss that the formula would allow against 2025 taxable capital gains, before any other limit on the return.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Net capital loss $6,000 times (1/2) / (3/4) = $4,000. Recomputed in checker-a/recheck.py, not the drafter model."
+      }
+    },
+    {
+      "id": "6418f0b28093",
+      "value": "$2,000",
+      "context": "It is not the $2,000 figure in the pre-1986 rule below, and it is not a balance from a notice of assessment.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states $2,000 for this claim."
+      }
+    },
+    {
+      "id": "98a7f507fee9",
+      "value": "May 23, 1985",
+      "context": "Losses from before May 23, 1985 have an extra rule that does reach other income, and it is narrow.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states May 23, 1985 for this claim."
+      }
+    },
+    {
+      "id": "922d9364f01e",
+      "value": "$2,000,",
+      "context": "After those old losses have been applied against taxable capital gains, the capital losses page says you may use the excess against other income, limited to the least of the excess, $2,000, and your pre-1986 capital loss balance for 2025.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states $2,000, for this claim."
+      }
+    },
+    {
+      "id": "1e19b9e0e3bf",
+      "value": "May 23, 1985",
+      "context": "The balance starts from unapplied capital losses you had at any time before May 23, 1985, minus capital gains deductions claimed before 2025.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states May 23, 1985 for this claim."
+      }
+    },
+    {
+      "id": "a96eb3632904",
+      "value": "111",
+      "context": "For those two years it rewrites paragraph 111(1)(b) so the claim is the net capital losses of all years that have not already been used, rather than only the ordinary window.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-111.html",
+      "sourceName": "Justice Laws",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 111 for this claim."
+      }
+    },
+    {
+      "id": "726f49a36a77",
+      "value": "111",
+      "context": "It also rewrites paragraph 111(1.1)(b).",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-111.html",
+      "sourceName": "Justice Laws",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 111 for this claim."
+      }
+    },
+    {
+      "id": "f807b21c32de",
+      "value": "1.1",
+      "context": "It also rewrites paragraph 111(1.1)(b).",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-111.html",
+      "sourceName": "Justice Laws",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 1.1 for this claim."
+      }
+    },
+    {
+      "id": "17ea3e467ffd",
+      "value": "$2,000,",
+      "context": "While a person is alive, that paragraph's extra amount against other income is the least of $2,000, the pre-1986 capital loss balance, and the portion of the claim that is not needed to absorb taxable capital gains.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-111.html",
+      "sourceName": "Justice Laws",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states $2,000, for this claim."
+      }
+    },
+    {
+      "id": "fb1240a99431",
+      "value": "$2,000",
+      "context": "In the year of death and the immediately preceding year, the rewritten paragraph drops the $2,000 cap and the pre-1986 gate.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-111.html",
+      "sourceName": "Justice Laws",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states $2,000 for this claim."
+      }
+    },
+    {
+      "id": "d4bdd8e86051",
+      "value": "110.6",
+      "context": "The amount against other income is the net capital losses claimed, minus the portion the formula needs in order to offset taxable capital gains, and minus capital gains deductions under sections 110.6, 110.61, and 110.62, with a further adjustment when the year in question is the year of death.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-111.html",
+      "sourceName": "Justice Laws",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 110.6 for this claim."
+      }
+    },
+    {
+      "id": "79ba75b8e444",
+      "value": "110.61",
+      "context": "The amount against other income is the net capital losses claimed, minus the portion the formula needs in order to offset taxable capital gains, and minus capital gains deductions under sections 110.6, 110.61, and 110.62, with a further adjustment when the year in question is the year of death.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-111.html",
+      "sourceName": "Justice Laws",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 110.61 for this claim."
+      }
+    },
+    {
+      "id": "9156581c9761",
+      "value": "110.62",
+      "context": "The amount against other income is the net capital losses claimed, minus the portion the formula needs in order to offset taxable capital gains, and minus capital gains deductions under sections 110.6, 110.61, and 110.62, with a further adjustment when the year in question is the year of death.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-111.html",
+      "sourceName": "Justice Laws",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 110.62 for this claim."
+      }
+    },
+    {
+      "id": "df79c76c5aa4",
+      "value": "30",
+      "context": "When you, or a person affiliated with you, buy the same or identical property in the window that starts 30 calendar days before the sale and ends 30 calendar days after the sale, and you or that person still owns it, or still has a right to buy it, 30 calendar days after the sale.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 30 for this claim."
+      }
+    },
+    {
+      "id": "473470152cb4",
+      "value": "21700",
+      "context": "The lines 21699 and 21700 page says that if you had a business investment loss in 2025 you may be able to deduct a portion of it from income, and that the deductible portion is called the allowable business investment loss.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/lines-21699-21700-business-investment-loss.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 21700 for this claim."
+      }
+    },
+    {
+      "id": "191152227989",
+      "value": "21700",
+      "context": "The lines 21699 and 21700 page tells you to attach a note with the corporation's name, the shares or debt, the insolvency, bankruptcy, or wind-up date, the cost, the proceeds, and the loss.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/lines-21699-21700-business-investment-loss.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 21700 for this claim."
+      }
+    },
+    {
+      "id": "87de48d99a11",
+      "value": "10",
+      "context": "The capital losses page says an unused allowable business investment loss is carried back three years and forward 10 years.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 10 for this claim."
+      }
+    },
+    {
+      "id": "6ea10d46458a",
+      "value": "$20,000",
+      "context": "What this page adds: one illustration capital loss of $20,000 in 2025, allowable half $10,000, removes $1,450 of federal tax if it offsets a same-year gain inside the 2025 first bracket, $1,500 if that $10,000 is carried back into a 2022, 2023, or 2024 first-bracket gain, and $1,400 if it is claimed in 2026 against a first-bracket taxable capital gain.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "The amount sits in a block the post labels as an illustration or example. It is not a published assessment."
+      }
+    },
+    {
+      "id": "965e7261d8fc",
+      "value": "$10,000,",
+      "context": "What this page adds: one illustration capital loss of $20,000 in 2025, allowable half $10,000, removes $1,450 of federal tax if it offsets a same-year gain inside the 2025 first bracket, $1,500 if that $10,000 is carried back into a 2022, 2023, or 2024 first-bracket gain, and $1,400 if it is claimed in 2026 against a first-bracket taxable capital gain.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "The amount sits in a block the post labels as an illustration or example. It is not a published assessment."
+      }
+    },
+    {
+      "id": "486b4607815b",
+      "value": "$1,450",
+      "context": "What this page adds: one illustration capital loss of $20,000 in 2025, allowable half $10,000, removes $1,450 of federal tax if it offsets a same-year gain inside the 2025 first bracket, $1,500 if that $10,000 is carried back into a 2022, 2023, or 2024 first-bracket gain, and $1,400 if it is claimed in 2026 against a first-bracket taxable capital gain.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Allowable $10,000 times the 2025 first-bracket rate 14.5% = $1,450. Recomputed in checker-a/recheck.py, not the drafter model."
+      }
+    },
+    {
+      "id": "15a03f3a5bdb",
+      "value": "$1,500",
+      "context": "What this page adds: one illustration capital loss of $20,000 in 2025, allowable half $10,000, removes $1,450 of federal tax if it offsets a same-year gain inside the 2025 first bracket, $1,500 if that $10,000 is carried back into a 2022, 2023, or 2024 first-bracket gain, and $1,400 if it is claimed in 2026 against a first-bracket taxable capital gain.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Allowable $10,000 times the 2022-2024 first-bracket rate 15% = $1,500. Recomputed in checker-a/recheck.py, not the drafter model."
+      }
+    },
+    {
+      "id": "2d25f29a4ac7",
+      "value": "$10,000",
+      "context": "What this page adds: one illustration capital loss of $20,000 in 2025, allowable half $10,000, removes $1,450 of federal tax if it offsets a same-year gain inside the 2025 first bracket, $1,500 if that $10,000 is carried back into a 2022, 2023, or 2024 first-bracket gain, and $1,400 if it is claimed in 2026 against a first-bracket taxable capital gain.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "The amount sits in a block the post labels as an illustration or example. It is not a published assessment."
+      }
+    },
+    {
+      "id": "9fe1b09caa5b",
+      "value": "$1,400",
+      "context": "What this page adds: one illustration capital loss of $20,000 in 2025, allowable half $10,000, removes $1,450 of federal tax if it offsets a same-year gain inside the 2025 first bracket, $1,500 if that $10,000 is carried back into a 2022, 2023, or 2024 first-bracket gain, and $1,400 if it is claimed in 2026 against a first-bracket taxable capital gain.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Allowable $10,000 times the 2026 first-bracket rate 14% = $1,400. Recomputed in checker-a/recheck.py, not the drafter model."
+      }
+    },
+    {
+      "id": "2cb49e89a306",
+      "value": "$10,000",
+      "context": "Illustration: the same $10,000 allowable loss used three ways.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "The amount sits in a block the post labels as an illustration or example. It is not a published assessment."
+      }
+    },
+    {
+      "id": "6ba5c18ce666",
+      "value": "$10,000",
+      "context": "Other taxable income in the year the gain is removed is treated as zero, so the $10,000 sits inside the first federal bracket of that year.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "The amount sits in a block the post labels as an illustration or example. It is not a published assessment."
+      }
+    },
+    {
+      "id": "98820c6a5562",
+      "value": "$20,000",
+      "context": "Same year, 2025 An illustration capital gain of $20,000 in 2025 produces a taxable capital gain of $10,000 at the 50 percent inclusion rate.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "The amount sits in a block the post labels as an illustration or example. It is not a published assessment."
+      }
+    },
+    {
+      "id": "1eb94b16da2e",
+      "value": "$10,000",
+      "context": "Same year, 2025 An illustration capital gain of $20,000 in 2025 produces a taxable capital gain of $10,000 at the 50 percent inclusion rate.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "The amount sits in a block the post labels as an illustration or example. It is not a published assessment."
+      }
+    },
+    {
+      "id": "c64be39b70a0",
+      "value": "50 percent",
+      "context": "Same year, 2025 An illustration capital gain of $20,000 in 2025 produces a taxable capital gain of $10,000 at the 50 percent inclusion rate.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 50 percent for this claim."
+      }
+    },
+    {
+      "id": "40b0935b8919",
+      "value": "$10,000",
+      "context": "The allowable loss of $10,000 nets that taxable gain to zero. $1,450.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "The amount sits in a block the post labels as an illustration or example. It is not a published assessment."
+      }
+    },
+    {
+      "id": "8e1c8f712824",
+      "value": "$1,450",
+      "context": "The allowable loss of $10,000 nets that taxable gain to zero. $1,450.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Allowable $10,000 times the 2025 first-bracket rate 14.5% = $1,450. Recomputed in checker-a/recheck.py, not the drafter model."
+      }
+    },
+    {
+      "id": "7808ba503ba7",
+      "value": "$10,000",
+      "context": "That is $10,000 times 14.5 percent.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "The amount sits in a block the post labels as an illustration or example. It is not a published assessment."
+      }
+    },
+    {
+      "id": "36921b58a9b7",
+      "value": "14.5 percent",
+      "context": "That is $10,000 times 14.5 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/last-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 14.5 percent for this claim."
+      }
+    },
+    {
+      "id": "75235765a184",
+      "value": "$10,000",
+      "context": "Without the loss, the $10,000 would have been taxed at the 2025 first-bracket rate.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "The amount sits in a block the post labels as an illustration or example. It is not a published assessment."
+      }
+    },
+    {
+      "id": "dd58debc3183",
+      "value": "$10,000",
+      "context": "Carried back on Form T1A No 2025 gain, so the $10,000 is the net capital loss.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "The amount sits in a block the post labels as an illustration or example. It is not a published assessment."
+      }
+    },
+    {
+      "id": "ef5666ce5da6",
+      "value": "$1,500",
+      "context": "Net income in the earlier year does not change. $1,500.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Allowable $10,000 times the 2022-2024 first-bracket rate 15% = $1,500. Recomputed in checker-a/recheck.py, not the drafter model."
+      }
+    },
+    {
+      "id": "b787a310edb9",
+      "value": "15 percent",
+      "context": "The first-bracket federal rate was 15 percent in each of 2022, 2023, and 2024, so $10,000 times 15 percent is the same in whichever of those years you choose, if the gain you remove sat in that year's first bracket.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/all-years.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 15 percent for this claim."
+      }
+    },
+    {
+      "id": "3cc985b4dc87",
+      "value": "$10,000",
+      "context": "The first-bracket federal rate was 15 percent in each of 2022, 2023, and 2024, so $10,000 times 15 percent is the same in whichever of those years you choose, if the gain you remove sat in that year's first bracket.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "The amount sits in a block the post labels as an illustration or example. It is not a published assessment."
+      }
+    },
+    {
+      "id": "26d785740d8b",
+      "value": "$10,000",
+      "context": "Carried forward and claimed on a 2026 return The $10,000 waits.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "The amount sits in a block the post labels as an illustration or example. It is not a published assessment."
+      }
+    },
+    {
+      "id": "2fd1b1a1ade6",
+      "value": "$10,000",
+      "context": "On an illustration 2026 return it is claimed on line 25300 against a taxable capital gain of at least $10,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "The amount sits in a block the post labels as an illustration or example. It is not a published assessment."
+      }
+    },
+    {
+      "id": "f54f10cb3b01",
+      "value": "November 12, 2026",
+      "context": "Section 38, as consolidated to November 12, 2026, still uses one-half, so this illustration does not resize the loss. $1,400.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-38.html",
+      "sourceName": "Justice Laws",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Justice Laws header prints \"Act current to 2026-11-12\", the same date. Section 38 still states the allowable capital loss as 1/2. No two-thirds fraction is on the page."
+      }
+    },
+    {
+      "id": "d20ed9268ec1",
+      "value": "$1,400",
+      "context": "Section 38, as consolidated to November 12, 2026, still uses one-half, so this illustration does not resize the loss. $1,400.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Allowable $10,000 times the 2026 first-bracket rate 14% = $1,400. Recomputed in checker-a/recheck.py, not the drafter model."
+      }
+    },
+    {
+      "id": "1636ec169f49",
+      "value": "$10,000",
+      "context": "That is $10,000 times 14 percent, the 2026 first-bracket rate, if the taxable capital gain being removed sits in that bracket.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "The amount sits in a block the post labels as an illustration or example. It is not a published assessment."
+      }
+    },
+    {
+      "id": "ada44d44b811",
+      "value": "14 percent",
+      "context": "That is $10,000 times 14 percent, the 2026 first-bracket rate, if the taxable capital gain being removed sits in that bracket.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 14 percent for this claim."
+      }
+    },
+    {
+      "id": "63d2266182e3",
+      "value": "$10,000",
+      "context": "The brackets those rates belong to are on the CRA pages, and the illustration only works while the $10,000 of taxable capital gain being removed is inside the first bracket.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "The amount sits in a block the post labels as an illustration or example. It is not a published assessment."
+      }
+    },
+    {
+      "id": "d09b44656c1f",
+      "value": "$0",
+      "context": "For 2025 the last-year rates page taxes the portion of taxable income from $0 to $57,375 at 14.5 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/last-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states $0 for this claim."
+      }
+    },
+    {
+      "id": "7a4bad7c0d02",
+      "value": "$57,375",
+      "context": "For 2025 the last-year rates page taxes the portion of taxable income from $0 to $57,375 at 14.5 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/last-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states $57,375 for this claim."
+      }
+    },
+    {
+      "id": "ea023a5c9dbf",
+      "value": "14.5 percent",
+      "context": "For 2025 the last-year rates page taxes the portion of taxable income from $0 to $57,375 at 14.5 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/last-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 14.5 percent for this claim."
+      }
+    },
+    {
+      "id": "a7c92ae367b2",
+      "value": "15 percent",
+      "context": "Its footnote says the federal rate decreased from 15 percent to 14 percent on July 1, 2025, which is why the 2025 rate is 14.5 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/last-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 15 percent for this claim."
+      }
+    },
+    {
+      "id": "e5e697741fb9",
+      "value": "14 percent",
+      "context": "Its footnote says the federal rate decreased from 15 percent to 14 percent on July 1, 2025, which is why the 2025 rate is 14.5 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/last-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 14 percent for this claim."
+      }
+    },
+    {
+      "id": "2349c32a3390",
+      "value": "July 1, 2025",
+      "context": "Its footnote says the federal rate decreased from 15 percent to 14 percent on July 1, 2025, which is why the 2025 rate is 14.5 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/last-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states July 1, 2025 for this claim."
+      }
+    },
+    {
+      "id": "2abfb5695d1a",
+      "value": "14.5 percent",
+      "context": "Its footnote says the federal rate decreased from 15 percent to 14 percent on July 1, 2025, which is why the 2025 rate is 14.5 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/last-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 14.5 percent for this claim."
+      }
+    },
+    {
+      "id": "0951fb42d8cb",
+      "value": "$0",
+      "context": "For 2026 the current-year rates page taxes the portion from $0 to $58,523 at 14 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states $0 for this claim."
+      }
+    },
+    {
+      "id": "0c023f7191c3",
+      "value": "$58,523",
+      "context": "For 2026 the current-year rates page taxes the portion from $0 to $58,523 at 14 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states $58,523 for this claim."
+      }
+    },
+    {
+      "id": "316875006648",
+      "value": "14 percent",
+      "context": "For 2026 the current-year rates page taxes the portion from $0 to $58,523 at 14 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 14 percent for this claim."
+      }
+    },
+    {
+      "id": "65725b469820",
+      "value": "15 percent",
+      "context": "For 2022, 2023, and 2024 the all-years rates page taxes the first portion at 15 percent, on taxable income from $0 to $50,197 in 2022, from $0 to $53,359 in 2023, and from $0 to $55,867 in 2024.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/all-years.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 15 percent for this claim."
+      }
+    },
+    {
+      "id": "8c233ac47fe9",
+      "value": "$0",
+      "context": "For 2022, 2023, and 2024 the all-years rates page taxes the first portion at 15 percent, on taxable income from $0 to $50,197 in 2022, from $0 to $53,359 in 2023, and from $0 to $55,867 in 2024.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/all-years.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states $0 for this claim."
+      }
+    },
+    {
+      "id": "8a88d8753a44",
+      "value": "$50,197",
+      "context": "For 2022, 2023, and 2024 the all-years rates page taxes the first portion at 15 percent, on taxable income from $0 to $50,197 in 2022, from $0 to $53,359 in 2023, and from $0 to $55,867 in 2024.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/all-years.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states $50,197 for this claim."
+      }
+    },
+    {
+      "id": "7c924c11504f",
+      "value": "$53,359",
+      "context": "For 2022, 2023, and 2024 the all-years rates page taxes the first portion at 15 percent, on taxable income from $0 to $50,197 in 2022, from $0 to $53,359 in 2023, and from $0 to $55,867 in 2024.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/all-years.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states $53,359 for this claim."
+      }
+    },
+    {
+      "id": "c6faced45b64",
+      "value": "$55,867",
+      "context": "For 2022, 2023, and 2024 the all-years rates page taxes the first portion at 15 percent, on taxable income from $0 to $50,197 in 2022, from $0 to $53,359 in 2023, and from $0 to $55,867 in 2024.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/all-years.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states $55,867 for this claim."
+      }
+    },
+    {
+      "id": "ad5ce43d17ac",
+      "value": "$10,000",
+      "context": "A $10,000 slice of this illustration fits inside each of those ceilings.",
+      "kind": "example",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/last-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "The amount sits in a block the post labels as an illustration or example. It is not a published assessment."
+      }
+    },
+    {
+      "id": "19f54a060483",
+      "value": "$10,000",
+      "context": "If your other taxable income already fills the first bracket, the federal tax this illustration removes is $10,000 times whatever higher rate that income was actually in.",
+      "kind": "example",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/last-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "The amount sits in a block the post labels as an illustration or example. It is not a published assessment."
+      }
+    },
+    {
+      "id": "daa8d333e492",
+      "value": "15 percent",
+      "context": "The carryback shows the largest federal number here only because 15 percent is larger than 14.5 percent and 14 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/all-years.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 15 percent for this claim."
+      }
+    },
+    {
+      "id": "4a6bbb070ce6",
+      "value": "14.5 percent",
+      "context": "The carryback shows the largest federal number here only because 15 percent is larger than 14.5 percent and 14 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/last-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 14.5 percent for this claim."
+      }
+    },
+    {
+      "id": "458ba0165868",
+      "value": "14 percent",
+      "context": "The carryback shows the largest federal number here only because 15 percent is larger than 14.5 percent and 14 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 14 percent for this claim."
+      }
+    },
+    {
+      "id": "6e86cb4688f0",
+      "value": "$1,400",
+      "context": "A later year in which the gain would have been taxed in a higher bracket can be worth more than $1,400.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Allowable $10,000 times the 2026 first-bracket rate 14% = $1,400. Recomputed in checker-a/recheck.py, not the drafter model."
+      }
+    },
+    {
+      "id": "088127887304",
+      "value": "$1,500",
+      "context": "A carryback that reduces a capital gains deduction can be worth less than $1,500.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Allowable $10,000 times the 2022-2024 first-bracket rate 15% = $1,500. Recomputed in checker-a/recheck.py, not the drafter model."
+      }
+    },
+    {
+      "id": "219140c3b7a6",
+      "value": "$2,000",
+      "context": "The exception the capital losses page states for other income is the pre-1986 balance, capped at $2,000 after the gain has been absorbed.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states $2,000 for this claim."
+      }
+    },
+    {
+      "id": "fac60677551d",
+      "value": "November 12, 2026",
+      "context": "Section 38 of the Act, current to November 12, 2026, still states the allowable fraction as one-half.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-38.html",
+      "sourceName": "Justice Laws",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Justice Laws header prints \"Act current to 2026-11-12\", the same date. Section 38 still states the allowable capital loss as 1/2. No two-thirds fraction is on the page."
+      }
+    }
+  ]
+}
