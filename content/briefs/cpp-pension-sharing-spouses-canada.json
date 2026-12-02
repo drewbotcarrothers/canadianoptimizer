@@ -17,8 +17,8 @@
   "ebook": "retirement-guide",
   "publishDate": "2026-12-02",
   "agentChecks": {
-    "2a": { "pass": true, "by": "drafter e", "on": "2026-12-02", "note": "The opening paragraph states who qualifies, that the combined pensions do not change, and that sharing is not T1032 or a credit split. Each question heading is followed by the answer." },
-    "4a": { "pass": true, "by": "drafter e", "on": "2026-12-02", "note": "No invented quotes, experience, tests, or review claims. The Alex and Blake figures are labelled as an example." },
-    "6a": { "pass": null, "by": "", "on": "", "note": "money pages only: picks by buyer type, one CTA per pick, non-affiliate option shown" }
+    "2a": { "pass": true, "by": "cloud checker 2026-12-02 e (fresh)", "on": "2026-12-02", "note": "The opening paragraph states the age, living-together and application tests, that the combined pensions do not change, and that sharing is not Form T1032 or a credit split. Each question H2 and each FAQ H3 is followed by a direct answer. The start-date answer states both the public page and subsection 65.1(10) and does not treat them as the same sentence." },
+    "4a": { "pass": true, "by": "cloud checker 2026-12-02 e (fresh)", "on": "2026-12-02", "note": "No invented quotes, first-person experience, tests, or review claims. Alex, Blake, the month counts, the incomes and the $234 federal-tax difference are labelled as an example. The $234 figure was recomputed, not taken from a CRA assessment." },
+    "6a": { "pass": null, "by": "cloud checker 2026-12-02 e (fresh)", "on": "2026-12-02", "note": "Not a money page. No offer markers and no product picks." }
   }
 }

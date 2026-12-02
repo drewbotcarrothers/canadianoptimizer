@@ -3,10 +3,10 @@ import { batchFooter, batchPost } from './types';
 const D = '2026-12-02';
 const HUB = '/category/retirement/cpp-oas-timing/';
 const CRP = 'https://www.canada.ca/en/services/benefits/publicpensions/cpp/child-rearing.html';
-const AMOUNT = 'https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-benefit/amount.html';
-const APPLY = 'https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-benefit/apply.html';
+const AMOUNT = 'https://www.canada.ca/en/services/benefits/publicpensions/cpp/amount.html';
+const APPLY = 'https://www.canada.ca/en/services/benefits/publicpensions/cpp/apply.html';
 const PAY = 'https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html';
-const ELIG = 'https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-benefit/eligibility.html';
+const ELIG = 'https://www.canada.ca/en/services/benefits/publicpensions/cpp/eligibility.html';
 const SPLIT = 'https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-split-credits.html';
 
 const disclaimer = `General education, not tax, legal or benefits advice. The child-rearing rules, the general drop-out wording, and the 2026 payment amounts come from Service Canada pages read on December 2, 2026. The earnings of $50,000, the counts of 32 years and 39 years, the sum of $1,600,000, and the averages of $41,025.64 and $50,000 are a labelled example of removing zero years from an average. They are not a Canada Pension Plan formula and not a pension. The real retirement figure is the estimate on your statement of contributions. Quebec uses the Quebec Pension Plan. Confirm the provision with Service Canada before you choose a start month.`;
