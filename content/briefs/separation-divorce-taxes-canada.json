@@ -20,19 +20,19 @@
   "agentChecks": {
     "2a": {
       "pass": true,
-      "by": "drafter c",
+      "by": "cloud checker 2026-12-02 c (fresh)",
       "on": "2026-12-02",
-      "note": "The opening answer and every question H2 and FAQ answer start with the direct answer."
+      "note": "Opening answer and every question H2 and FAQ answer start with the direct answer. FAQ H2 is now 'Frequently asked questions' so the FAQ schema extractor can see it."
     },
     "4a": {
       "pass": true,
-      "by": "drafter c",
+      "by": "cloud checker 2026-12-02 c (fresh)",
       "on": "2026-12-02",
-      "note": "No invented quotes, experience, tests, or statistics. The checklist is a reading of CRA rules, not a sample household."
+      "note": "No invented quotes, experience, tests, or statistics. The checklist is a reading of CRA rules, not a sample household. The return page's 'at least 90 days' and the benefits page's 'more than 90 days' are each tied to the page that prints them."
     },
     "6a": {
       "pass": true,
-      "by": "drafter c",
+      "by": "cloud checker 2026-12-02 c (fresh)",
       "on": "2026-12-02",
       "note": "Not a money page. No offers and no product picks."
     }
