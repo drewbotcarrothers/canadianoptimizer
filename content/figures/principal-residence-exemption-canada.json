@@ -3,6 +3,38 @@
   "publishDate": "2026-12-02",
   "figures": [
     {
+      "id": "50bc905e3aee",
+      "value": "$8,000",
+      "context": "Information Circular IC07-1R1 states the penalty as the lesser of $8,000 and $100 for each complete month.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/ic07-1/taxpayer-relief-provisions-1r1.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states $8,000 for this claim."
+      }
+    },
+    {
+      "id": "e044a34beae5",
+      "value": "$100",
+      "context": "Information Circular IC07-1R1 states the penalty as the lesser of $8,000 and $100 for each complete month.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/ic07-1/taxpayer-relief-provisions-1r1.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states $100 for this claim."
+      }
+    },
+    {
       "id": "db2a1e8c6737",
       "value": "365",
       "context": "A housing unit in Canada owned for less than 365 consecutive days is flipped property from 2023 on, unless a listed life event applies.",
@@ -12,10 +44,10 @@
       "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Folio S1-F3-C2 paragraph 2.6.2: less than 365 consecutive days."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 365 for this claim."
       }
     },
     {
@@ -28,10 +60,10 @@
       "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Subsection 45(2), 45(3), or paragraph 45(1)(a), as cited on the folio and the principal residence page."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 45 for this claim."
       }
     },
     {
@@ -44,10 +76,10 @@
       "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Folio paragraph 2.31 cites subparagraph 40(2)(g)(iii), which deems a personal-use loss to be nil."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 40 for this claim."
       }
     },
     {
@@ -60,10 +92,10 @@
       "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Principal residence page: a child who was 18 or older is outside the family unit for 1993 and later years."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 18 for this claim."
       }
     },
     {
@@ -76,10 +108,10 @@
       "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Principal residence page: a child who was 18 or older is outside the family unit for 1993 and later years."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 18 for this claim."
       }
     },
     {
@@ -92,10 +124,10 @@
       "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Paragraph numbers in Income Tax Folio S1-F3-C2."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 2.17 for this claim."
       }
     },
     {
@@ -108,10 +140,10 @@
       "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Paragraph numbers in Income Tax Folio S1-F3-C2."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 2.26 for this claim."
       }
     },
     {
@@ -124,10 +156,10 @@
       "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Folio S1-F3-C2 states this date in the formula discussion (acquisition date or the pre-October 3, 2016 plus-one rule)."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states October 3, 2016 for this claim."
       }
     },
     {
@@ -140,10 +172,10 @@
       "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Folio S1-F3-C2 states this date in the formula discussion (acquisition date or the pre-October 3, 2016 plus-one rule)."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states December 31, 1971 for this claim."
       }
     },
     {
@@ -156,10 +188,10 @@
       "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Folio S1-F3-C2 paragraph 2.22: variable D requires an acquisition date before February 23, 1994 and a T664 election."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states February 23, 1994 for this claim."
       }
     },
     {
@@ -169,13 +201,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration amount for the example family."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "The amount sits in a block the post labels as an illustration or example. It is not a published assessment."
       }
     },
     {
@@ -185,13 +217,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration amount for the example family."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "The amount sits in a block the post labels as an illustration or example. It is not a published assessment."
       }
     },
     {
@@ -201,13 +233,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "House 9 years B=10/C=10 exempts $200,000. Cottage 1 year B=2 exempts $16,000 of $80,000, leaving $64,000. Half is $32,000. Times 14.5% is $4,640. model.py pre_post row 9 and 1."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Half of $64,000 is $32,000, times 14.5% is $4,640. Recomputed in checker-a/recheck.py, not the drafter model."
       }
     },
     {
@@ -217,13 +249,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Five and five: house left $80,000, cottage left $32,000, remaining $112,000, half $56,000 times 14.5% is $8,120. model.py pre_post row 5 and 5."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Half of $112,000 is $56,000, times 14.5% is $8,120. Recomputed in checker-a/recheck.py, not the drafter model."
       }
     },
     {
@@ -233,13 +265,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "C is 10 tax years, 2016 through 2025 inclusive. B is 1 plus designated years. Ten designated years make B 11. model.py."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "C is 10 tax years, 2016 through 2025 inclusive, or B is 1 plus nine designated years. Recomputed in checker-a/recheck.py, not the drafter model."
       }
     },
     {
@@ -249,13 +281,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration amount for the example family."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "The amount sits in a block the post labels as an illustration or example. It is not a published assessment."
       }
     },
     {
@@ -265,13 +297,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration amount for the example family."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "The amount sits in a block the post labels as an illustration or example. It is not a published assessment."
       }
     },
     {
@@ -284,10 +316,10 @@
       "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Folio S1-F3-C2 paragraph 2.6.2: less than 365 consecutive days."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 365 for this claim."
       }
     },
     {
@@ -300,10 +332,10 @@
       "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2025 first-bracket federal rate of 14.5 percent, including where the illustration applies that rate."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 14.5 percent for this claim."
       }
     },
     {
@@ -313,13 +345,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "C is 10 tax years, 2016 through 2025 inclusive. B is 1 plus designated years. Ten designated years make B 11. model.py."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "B is 1 plus ten designated years. Recomputed in checker-a/recheck.py, not the drafter model."
       }
     },
     {
@@ -329,13 +361,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "C is 10 tax years, 2016 through 2025 inclusive. B is 1 plus designated years. Ten designated years make B 11. model.py."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "C is 10 tax years, 2016 through 2025 inclusive, or B is 1 plus nine designated years. Recomputed in checker-a/recheck.py, not the drafter model."
       }
     },
     {
@@ -348,10 +380,10 @@
       "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2025 first-bracket federal rate of 14.5 percent, including where the illustration applies that rate."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 14.5 percent for this claim."
       }
     },
     {
@@ -361,13 +393,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "C is 10 tax years, 2016 through 2025 inclusive. B is 1 plus designated years. Ten designated years make B 11. model.py."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "C is 10 tax years, 2016 through 2025 inclusive, or B is 1 plus nine designated years. Recomputed in checker-a/recheck.py, not the drafter model."
       }
     },
     {
@@ -377,13 +409,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Formula result of nil: either B/C covers the whole gain, or B exceeds C and section 257, as the folio describes, treats a negative result as zero."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Formula result of nil where B/C covers the gain, or B exceeds C and section 257 treats a negative result as zero. Recomputed in checker-a/recheck.py, not the drafter model."
       }
     },
     {
@@ -393,13 +425,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration amount for the example family."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "The amount sits in a block the post labels as an illustration or example. It is not a published assessment."
       }
     },
     {
@@ -409,13 +441,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Cottage gain $80,000 minus $16,000 exempt = $64,000 left when one year is designated. model.py."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Cottage gain $80,000 minus $16,000 exempt. Recomputed in checker-a/recheck.py, not the drafter model."
       }
     },
     {
@@ -425,13 +457,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration amount for the example family."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "The amount sits in a block the post labels as an illustration or example. It is not a published assessment."
       }
     },
     {
@@ -441,13 +473,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Cottage B=2, C=10, exempt portion is 2/10 of the illustration $80,000 gain = $16,000. model.py."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Cottage B=2, C=10, exempt portion is 2/10 of the illustration $80,000 gain. Recomputed in checker-a/recheck.py, not the drafter model."
       }
     },
     {
@@ -457,13 +489,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Cottage gain $80,000 minus $16,000 exempt = $64,000 left when one year is designated. model.py."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Cottage gain $80,000 minus $16,000 exempt. Recomputed in checker-a/recheck.py, not the drafter model."
       }
     },
     {
@@ -473,13 +505,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Six-tenths of $80,000 leaves $32,000 on the cottage in the five-and-five row. Half of $64,000 in the nine-and-one row is also $32,000. model.py."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Half of the $64,000 remaining in the nine-and-one row, or the cottage left in the five-and-five row. Recomputed in checker-a/recheck.py, not the drafter model."
       }
     },
     {
@@ -489,13 +521,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "House 9 years B=10/C=10 exempts $200,000. Cottage 1 year B=2 exempts $16,000 of $80,000, leaving $64,000. Half is $32,000. Times 14.5% is $4,640. model.py pre_post row 9 and 1."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Half of $64,000 is $32,000, times 14.5% is $4,640. Recomputed in checker-a/recheck.py, not the drafter model."
       }
     },
     {
@@ -505,13 +537,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "House B=9, C=10, exempt $180,000 of $200,000, so $20,000 remains. model.py."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "House B=9, C=10, exempt $180,000 of $200,000, so $20,000 remains. Recomputed in checker-a/recheck.py, not the drafter model."
       }
     },
     {
@@ -521,13 +553,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration amount for the example family."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "The amount sits in a block the post labels as an illustration or example. It is not a published assessment."
       }
     },
     {
@@ -537,13 +569,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Nine-tenths of the illustration $200,000 house gain = $180,000 exempt. model.py."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Nine-tenths of the illustration $200,000 house gain. Recomputed in checker-a/recheck.py, not the drafter model."
       }
     },
     {
@@ -553,13 +585,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Cottage left when two years are designated: $80,000 minus $24,000 = $56,000. The five-and-five included half is also $56,000 (half of $112,000). model.py."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Cottage left when two years are designated, or half of the $112,000 five-and-five remainder. Recomputed in checker-a/recheck.py, not the drafter model."
       }
     },
     {
@@ -569,13 +601,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration amount for the example family."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "The amount sits in a block the post labels as an illustration or example. It is not a published assessment."
       }
     },
     {
@@ -585,13 +617,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Three-tenths of the illustration $80,000 cottage gain = $24,000 exempt. model.py."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Three-tenths of the illustration $80,000 cottage gain. Recomputed in checker-a/recheck.py, not the drafter model."
       }
     },
     {
@@ -601,13 +633,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Half of $76,000 = $38,000 included. model.py."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Half of the $76,000 remaining in the eight-and-two row. Recomputed in checker-a/recheck.py, not the drafter model."
       }
     },
     {
@@ -617,13 +649,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Remaining gains $20,000 plus $56,000 = $76,000. model.py."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Remaining gains $20,000 plus $56,000. Recomputed in checker-a/recheck.py, not the drafter model."
       }
     },
     {
@@ -633,13 +665,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "House 8 years leaves $20,000. Cottage 2 years leaves $56,000. Remaining $76,000. Half $38,000 times 14.5% is $5,510. model.py pre_post row 8 and 2."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Half of $76,000 is $38,000, times 14.5% is $5,510. Recomputed in checker-a/recheck.py, not the drafter model."
       }
     },
     {
@@ -649,13 +681,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration amount for the example family."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "The amount sits in a block the post labels as an illustration or example. It is not a published assessment."
       }
     },
     {
@@ -665,13 +697,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration amount for the example family."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "The amount sits in a block the post labels as an illustration or example. It is not a published assessment."
       }
     },
     {
@@ -681,13 +713,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Six-tenths of the illustration $200,000 house gain = $120,000 exempt. model.py."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Six-tenths of the illustration $200,000 house gain. Recomputed in checker-a/recheck.py, not the drafter model."
       }
     },
     {
@@ -697,13 +729,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Six-tenths of $80,000 leaves $32,000 on the cottage in the five-and-five row. Half of $64,000 in the nine-and-one row is also $32,000. model.py."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Half of the $64,000 remaining in the nine-and-one row, or the cottage left in the five-and-five row. Recomputed in checker-a/recheck.py, not the drafter model."
       }
     },
     {
@@ -713,13 +745,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration amount for the example family."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "The amount sits in a block the post labels as an illustration or example. It is not a published assessment."
       }
     },
     {
@@ -729,13 +761,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Six-tenths of the illustration $80,000 cottage gain = $48,000 exempt. model.py."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Six-tenths of the illustration $80,000 cottage gain. Recomputed in checker-a/recheck.py, not the drafter model."
       }
     },
     {
@@ -745,13 +777,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Cottage left when two years are designated: $80,000 minus $24,000 = $56,000. The five-and-five included half is also $56,000 (half of $112,000). model.py."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Cottage left when two years are designated, or half of the $112,000 five-and-five remainder. Recomputed in checker-a/recheck.py, not the drafter model."
       }
     },
     {
@@ -761,13 +793,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Remaining gains $80,000 plus $32,000 = $112,000. model.py."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Remaining gains $80,000 plus $32,000. Recomputed in checker-a/recheck.py, not the drafter model."
       }
     },
     {
@@ -777,13 +809,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Five and five: house left $80,000, cottage left $32,000, remaining $112,000, half $56,000 times 14.5% is $8,120. model.py pre_post row 5 and 5."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Half of $112,000 is $56,000, times 14.5% is $8,120. Recomputed in checker-a/recheck.py, not the drafter model."
       }
     },
     {
@@ -793,13 +825,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Formula result of nil: either B/C covers the whole gain, or B exceeds C and section 257, as the folio describes, treats a negative result as zero."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Formula result of nil where B/C covers the gain, or B exceeds C and section 257 treats a negative result as zero. Recomputed in checker-a/recheck.py, not the drafter model."
       }
     },
     {
@@ -809,13 +841,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "C is 10 tax years, 2016 through 2025 inclusive. B is 1 plus designated years. Ten designated years make B 11. model.py."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "B is 1 plus ten designated years. Recomputed in checker-a/recheck.py, not the drafter model."
       }
     },
     {
@@ -825,13 +857,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "C is 10 tax years, 2016 through 2025 inclusive. B is 1 plus designated years. Ten designated years make B 11. model.py."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "C is 10 tax years, 2016 through 2025 inclusive, or B is 1 plus nine designated years. Recomputed in checker-a/recheck.py, not the drafter model."
       }
     },
     {
@@ -841,13 +873,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration amount for the example family."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "The amount sits in a block the post labels as an illustration or example. It is not a published assessment."
       }
     },
     {
@@ -857,13 +889,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Half of the undesignated cottage gain of $80,000 = $40,000. model.py."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Half of the undesignated cottage gain of $80,000. Recomputed in checker-a/recheck.py, not the drafter model."
       }
     },
     {
@@ -873,13 +905,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "House designated all 10 years: B=11, C=10, gain nil. Cottage never designated: full $80,000, half $40,000 times 14.5% is $5,800. model.py pre_post row 10 and none."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Half of $80,000 is $40,000, times 14.5% is $5,800. Recomputed in checker-a/recheck.py, not the drafter model."
       }
     },
     {
@@ -892,10 +924,10 @@
       "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2025 federal first bracket: 14.5% from $0 to $57,375."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 14.5 percent for this claim."
       }
     },
     {
@@ -908,10 +940,10 @@
       "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2025 federal first bracket: 14.5% from $0 to $57,375."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states $0 for this claim."
       }
     },
     {
@@ -924,10 +956,10 @@
       "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2025 federal first bracket: 14.5% from $0 to $57,375."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states $57,375 for this claim."
       }
     },
     {
@@ -937,13 +969,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Half of the five-and-five remaining gain of $112,000 is $56,000, the largest included amount in the illustration, and it is under the $57,375 first-bracket ceiling. model.py pre_post."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Cottage left when two years are designated, or half of the $112,000 five-and-five remainder. Recomputed in checker-a/recheck.py, not the drafter model."
       }
     },
     {
@@ -953,13 +985,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration amount for the example family."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "The amount sits in a block the post labels as an illustration or example. It is not a published assessment."
       }
     },
     {
@@ -969,13 +1001,157 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration amount for the example family."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "The amount sits in a block the post labels as an illustration or example. It is not a published assessment."
+      }
+    },
+    {
+      "id": "983cf18dcab6",
+      "value": "51",
+      "context": "Information Circular IC07-1R1 , at paragraph 51, states the penalty under subsection 220(3.5) as the lesser of $8,000 and $100 for each complete month from the original due date to the date the request is made in a form satisfactory to the CRA.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/ic07-1/taxpayer-relief-provisions-1r1.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 51 for this claim."
+      }
+    },
+    {
+      "id": "0ad20e175cd6",
+      "value": "3.5",
+      "context": "Information Circular IC07-1R1 , at paragraph 51, states the penalty under subsection 220(3.5) as the lesser of $8,000 and $100 for each complete month from the original due date to the date the request is made in a form satisfactory to the CRA.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/ic07-1/taxpayer-relief-provisions-1r1.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 3.5 for this claim."
+      }
+    },
+    {
+      "id": "966591336445",
+      "value": "$8,000",
+      "context": "Information Circular IC07-1R1 , at paragraph 51, states the penalty under subsection 220(3.5) as the lesser of $8,000 and $100 for each complete month from the original due date to the date the request is made in a form satisfactory to the CRA.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/ic07-1/taxpayer-relief-provisions-1r1.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states $8,000 for this claim."
+      }
+    },
+    {
+      "id": "179ae799c40b",
+      "value": "$100",
+      "context": "Information Circular IC07-1R1 , at paragraph 51, states the penalty under subsection 220(3.5) as the lesser of $8,000 and $100 for each complete month from the original due date to the date the request is made in a form satisfactory to the CRA.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/ic07-1/taxpayer-relief-provisions-1r1.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states $100 for this claim."
+      }
+    },
+    {
+      "id": "5cc913687202",
+      "value": "55",
+      "context": "Paragraph 55 of that circular says those rules also apply to the section 54 principal residence designation, which subsection 220(3.21) treats as a prescribed election.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/ic07-1/taxpayer-relief-provisions-1r1.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 55 for this claim."
+      }
+    },
+    {
+      "id": "fb8c82f1f060",
+      "value": "3.21",
+      "context": "Paragraph 55 of that circular says those rules also apply to the section 54 principal residence designation, which subsection 220(3.21) treats as a prescribed election.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/ic07-1/taxpayer-relief-provisions-1r1.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 3.21 for this claim."
+      }
+    },
+    {
+      "id": "c9c55d5156f3",
+      "value": "August 18, 2017",
+      "context": "The circular is dated August 18, 2017, and the page says it is in the process of being updated.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/ic07-1/taxpayer-relief-provisions-1r1.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states August 18, 2017 for this claim."
+      }
+    },
+    {
+      "id": "f3696f0a8704",
+      "value": "10",
+      "context": "The CRA's page on which late elections qualify restates the same lesser-of amounts, and it says a request has to be made within the 10-year time limitation in the taxpayer relief provisions.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/about-canada-revenue-agency-cra/complaints-disputes/late-amended-revoked-elections/which-tax-elections-qualify.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 10 for this claim."
+      }
+    },
+    {
+      "id": "2a2f36d1e8dc",
+      "value": "July 24, 2025",
+      "context": "That page's details date is July 24, 2025.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/about-canada-revenue-agency-cra/complaints-disputes/late-amended-revoked-elections/which-tax-elections-qualify.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states July 24, 2025 for this claim."
       }
     },
     {
@@ -988,10 +1164,10 @@
       "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Paragraph numbers in Income Tax Folio S1-F3-C2."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 2.15 for this claim."
       }
     },
     {
@@ -1004,10 +1180,10 @@
       "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Folio paragraph 2.15.1 cites subsection 220(3.2) and paragraph 220(3.21)(a.1)."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 3.2 for this claim."
       }
     },
     {
@@ -1020,10 +1196,10 @@
       "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Folio paragraph 2.15.1 cites subsection 220(3.2) and paragraph 220(3.21)(a.1)."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 220 for this claim."
       }
     },
     {
@@ -1036,10 +1212,10 @@
       "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Folio paragraph 2.15.1 cites subsection 220(3.2) and paragraph 220(3.21)(a.1)."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 3.21 for this claim."
       }
     },
     {
@@ -1052,10 +1228,10 @@
       "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Folio paragraph 2.15.1: paragraph 220(3.21)(a.1) applies to tax years ending after October 2, 2016."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states October 2, 2016 for this claim."
       }
     },
     {
@@ -1068,10 +1244,10 @@
       "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Paragraph numbers in Income Tax Folio S1-F3-C2."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 2.48 for this claim."
       }
     },
     {
@@ -1084,10 +1260,10 @@
       "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Subsection 45(2), 45(3), or paragraph 45(1)(a), as cited on the folio and the principal residence page."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 45 for this claim."
       }
     },
     {
@@ -1100,10 +1276,10 @@
       "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Principal residence page: the original home must be at least 40 kilometres farther, or the new home at least 40 kilometres closer, depending on the election or the flipping relocation bullet."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 40 for this claim."
       }
     },
     {
@@ -1116,10 +1292,10 @@
       "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Principal residence page: a subsection 45(3) letter is due by the earlier of 90 days after the CRA asks and the filing due date for the year of sale."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 90 for this claim."
       }
     },
     {
@@ -1132,10 +1308,10 @@
       "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Principal residence page: partial-change elections are available starting March 19, 2019. The folio discusses the same elections."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states March 19, 2019 for this claim."
       }
     },
     {
@@ -1148,10 +1324,26 @@
       "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Subsection 45(2), 45(3), or paragraph 45(1)(a), as cited on the folio and the principal residence page."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 45 for this claim."
+      }
+    },
+    {
+      "id": "114c79d9f1e7",
+      "value": "2.17",
+      "context": "Paragraph 2.17 applies the formula to a property that was your principal residence at any time after the acquisition date.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-1-individuals/folio-3-family-unit-issues/income-tax-folio-s1-f3-c2-principal-residence.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 2.17 for this claim."
       }
     },
     {
@@ -1164,10 +1356,10 @@
       "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Flipping-rule page describes a 12-month holding period. The folio also cites subsections 12(12), 12(13), and 12(14)."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 12 for this claim."
       }
     },
     {
@@ -1180,10 +1372,10 @@
       "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Flipping-rule page: flipped-property profit does not qualify for the 50-per-cent capital gains inclusion."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 50 percent for this claim."
       }
     },
     {
@@ -1196,10 +1388,10 @@
       "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Residential property flipping rule page: less than 365 consecutive days."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 365 for this claim."
       }
     },
     {
@@ -1212,10 +1404,10 @@
       "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Definitions page: flipped property is owned for less than 365 consecutive days."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 365 for this claim."
       }
     },
     {
@@ -1228,10 +1420,10 @@
       "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Folio paragraphs 2.6.1 to 2.6.5 cite subsections 12(12), 12(13), and 12(14)."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 12 for this claim."
       }
     },
     {
@@ -1244,10 +1436,10 @@
       "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Folio paragraphs 2.6.1 to 2.6.5 cite subsections 12(12), 12(13), and 12(14)."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 13 for this claim."
       }
     },
     {
@@ -1260,10 +1452,10 @@
       "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Folio paragraphs 2.6.1 to 2.6.5 cite subsections 12(12), 12(13), and 12(14)."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 14 for this claim."
       }
     },
     {
@@ -1276,10 +1468,10 @@
       "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Flipping-rule page: separation of at least 90 days is a life-event exception. The folio lists the same 90-day test."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 90 for this claim."
       }
     },
     {
@@ -1292,10 +1484,10 @@
       "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Principal residence page: the original home must be at least 40 kilometres farther, or the new home at least 40 kilometres closer, depending on the election or the flipping relocation bullet."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 40 for this claim."
       }
     },
     {
@@ -1308,10 +1500,10 @@
       "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Flipping-rule page describes a 12-month holding period. The folio also cites subsections 12(12), 12(13), and 12(14)."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 12 for this claim."
       }
     },
     {
@@ -1324,10 +1516,10 @@
       "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Residential property flipping rule page: less than 365 consecutive days."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 365 for this claim."
       }
     },
     {
@@ -1340,10 +1532,10 @@
       "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Residential property flipping rule page: less than 365 consecutive days."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 365 for this claim."
       }
     },
     {
@@ -1356,26 +1548,138 @@
       "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Folio S1-F3-C2 paragraph 2.6.2: less than 365 consecutive days."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 365 for this claim."
       }
     },
     {
-      "id": "29602f4011a1",
-      "value": "October 2, 2016",
-      "context": "The folio explains the Minister's authority to accept a late designation for years ending after October 2, 2016, and it does not print a dollar amount either.",
+      "id": "cdaadb5323fe",
+      "value": "$8,000",
+      "context": "The lesser of $8,000 and $100 for each complete month, on the pages that state it.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/ic07-1/taxpayer-relief-provisions-1r1.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states $8,000 for this claim."
+      }
+    },
+    {
+      "id": "eb29a91114ee",
+      "value": "$100",
+      "context": "The lesser of $8,000 and $100 for each complete month, on the pages that state it.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/ic07-1/taxpayer-relief-provisions-1r1.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states $100 for this claim."
+      }
+    },
+    {
+      "id": "0e568b72e68c",
+      "value": "2.15",
+      "context": "Folio paragraph 2.15.1 does not print a dollar amount either.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-1-individuals/folio-3-family-unit-issues/income-tax-folio-s1-f3-c2-principal-residence.html",
       "sourceName": "Canada Revenue Agency",
       "asOf": "2026-12-02",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Folio paragraph 2.15.1: paragraph 220(3.21)(a.1) applies to tax years ending after October 2, 2016."
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 2.15 for this claim."
+      }
+    },
+    {
+      "id": "7fba4419f94a",
+      "value": "51",
+      "context": "Information Circular IC07-1R1, paragraph 51, states that lesser-of penalty under subsection 220(3.5), and paragraph 55 applies that part of the circular to the section 54 principal residence designation.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/ic07-1/taxpayer-relief-provisions-1r1.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 51 for this claim."
+      }
+    },
+    {
+      "id": "7463ddb1373f",
+      "value": "3.5",
+      "context": "Information Circular IC07-1R1, paragraph 51, states that lesser-of penalty under subsection 220(3.5), and paragraph 55 applies that part of the circular to the section 54 principal residence designation.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/ic07-1/taxpayer-relief-provisions-1r1.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 3.5 for this claim."
+      }
+    },
+    {
+      "id": "55bfe95d32cb",
+      "value": "55",
+      "context": "Information Circular IC07-1R1, paragraph 51, states that lesser-of penalty under subsection 220(3.5), and paragraph 55 applies that part of the circular to the section 54 principal residence designation.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/ic07-1/taxpayer-relief-provisions-1r1.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states 55 for this claim."
+      }
+    },
+    {
+      "id": "9e172d8b2aea",
+      "value": "August 18, 2017",
+      "context": "The circular is dated August 18, 2017 and says it is being updated.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/ic07-1/taxpayer-relief-provisions-1r1.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states August 18, 2017 for this claim."
+      }
+    },
+    {
+      "id": "d0741c184e76",
+      "value": "July 24, 2025",
+      "context": "The qualifying-elections page that restates the same two amounts is dated July 24, 2025.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/about-canada-revenue-agency-cra/complaints-disputes/late-amended-revoked-elections/which-tax-elections-qualify.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 a (fresh, not the drafter)",
+        "note": "Page text fetched 2026-12-02 states July 24, 2025 for this claim."
       }
     }
   ]

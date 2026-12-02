@@ -19,21 +19,21 @@
   "agentChecks": {
     "2a": {
       "pass": true,
-      "by": "drafter a",
+      "by": "cloud checker 2026-12-02 a (fresh)",
       "on": "2026-12-02",
-      "note": "The paragraph under the hook states the netting rule, the one-half 2025 inclusion, Form T1A, and line 25300. Each question heading is followed by the answer."
+      "note": "The paragraph under the hook states the same-year netting rule, the one-half 2025 inclusion, Form T1A, and line 25300. Each question H2 and each FAQ H3 opens with the answer."
     },
     "4a": {
       "pass": true,
-      "by": "drafter a",
+      "by": "cloud checker 2026-12-02 a (fresh)",
       "on": "2026-12-02",
-      "note": "No invented quotes, experience, tests, or review claims. The dollar tables are labelled illustrations. The Act and CRA pages are cited."
+      "note": "No invented quotes, experience, tests, or statistics. The dollar tables are labelled illustrations. An unsourced sentence about a registered-plan purchase was removed. The Act and CRA pages are cited."
     },
     "6a": {
-      "pass": null,
-      "by": "",
-      "on": "",
-      "note": "money pages only: picks by buyer type, one CTA per pick, non-affiliate option shown"
+      "pass": true,
+      "by": "cloud checker 2026-12-02 a (fresh)",
+      "on": "2026-12-02",
+      "note": "Not a money page. No offers and no product picks. The money-page test does not apply."
     }
   }
 }
