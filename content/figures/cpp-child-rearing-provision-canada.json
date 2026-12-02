@@ -1,0 +1,806 @@
+{
+  "slug": "cpp-child-rearing-provision-canada",
+  "publishDate": "2026-12-02",
+  "figures": [
+    {
+      "id": "1599f09810cf",
+      "value": "December 31, 1958",
+      "context": "You can use them if you were the primary caregiver of a child under 7, with low earnings from that care, the child was born after December 31, 1958, and Family Allowance was received or the Canada Child Benefit was qualified for.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/child-rearing.html",
+      "sourceName": "Service Canada: CPP child-rearing provisions",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Child-rearing page: children born after December 31, 1958."
+      }
+    },
+    {
+      "id": "21a751a76a90",
+      "value": "December 31, 1958",
+      "context": "The child must have been under 7, and born after December 31, 1958 .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/child-rearing.html",
+      "sourceName": "Service Canada: CPP child-rearing provisions",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Child-rearing page: children born after December 31, 1958."
+      }
+    },
+    {
+      "id": "b2b44edd1ea2",
+      "value": "40",
+      "context": "The amount page separately says the base calculation can exclude up to 8 years of your lowest earnings, and the enhanced calculation uses your best 40 years.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-benefit/amount.html",
+      "sourceName": "Service Canada: CPP retirement pension, how much you could receive",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Amount page: enhanced component uses the best 40 years of earnings."
+      }
+    },
+    {
+      "id": "18cb3f7885dc",
+      "value": "December 31, 1958",
+      "context": "You had children born after December 31, 1958 .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/child-rearing.html",
+      "sourceName": "Service Canada: CPP child-rearing provisions",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Child-rearing page: children born after December 31, 1958."
+      }
+    },
+    {
+      "id": "59b036184042",
+      "value": "December 31, 1958",
+      "context": "The child-rearing page also does not print a rule for a child born on or before December 31, 1958.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/child-rearing.html",
+      "sourceName": "Service Canada: CPP child-rearing provisions",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Child-rearing page: children born after December 31, 1958."
+      }
+    },
+    {
+      "id": "d75674e960fa",
+      "value": "60",
+      "context": "A retirement pension still requires you to be at least 60 and to have made at least one valid contribution, on the eligibility page .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-benefit/eligibility.html",
+      "sourceName": "Service Canada: CPP retirement pension, do you qualify",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Eligibility page: a retirement pension requires age at least 60 and at least one valid contribution."
+      }
+    },
+    {
+      "id": "3b98841fc550",
+      "value": "9.9%",
+      "context": "The base component, on the amount page , is based on a 9.9% contribution rate, shared equally by you and your employer.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-benefit/amount.html",
+      "sourceName": "Service Canada: CPP retirement pension, how much you could receive",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Amount page: base component 9.9%; enhanced component 11.9%, introduced January 1, 2019."
+      }
+    },
+    {
+      "id": "43acff09a1c7",
+      "value": "11.9%",
+      "context": "The enhanced component, on the same amount page , is based on an 11.9% contribution rate, also shared equally, introduced on January 1, 2019, and that page says the increase in contributions will result in a larger retirement pension.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-benefit/amount.html",
+      "sourceName": "Service Canada: CPP retirement pension, how much you could receive",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Amount page: base component 9.9%; enhanced component 11.9%, introduced January 1, 2019."
+      }
+    },
+    {
+      "id": "7818dc53d766",
+      "value": "January 1, 2019",
+      "context": "The enhanced component, on the same amount page , is based on an 11.9% contribution rate, also shared equally, introduced on January 1, 2019, and that page says the increase in contributions will result in a larger retirement pension.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-benefit/amount.html",
+      "sourceName": "Service Canada: CPP retirement pension, how much you could receive",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Amount page: base component 9.9%; enhanced component 11.9%, introduced January 1, 2019."
+      }
+    },
+    {
+      "id": "54ea2f54cfbf",
+      "value": "January 1, 2019",
+      "context": "The child-rearing page says the credits help increase the value of your benefits for the months in which you had low or no earnings after January 1, 2019.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/child-rearing.html",
+      "sourceName": "Service Canada: CPP child-rearing provisions",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Child-rearing page: drop-in credits help for months of low or no earnings after January 1, 2019."
+      }
+    },
+    {
+      "id": "18f18fe235c0",
+      "value": "January 1, 2019",
+      "context": "Earnings before January 1, 2019 are outside the sentence on the child-rearing page that limits the help to months after that date.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/child-rearing.html",
+      "sourceName": "Service Canada: CPP child-rearing provisions",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Child-rearing page: drop-in credits help for months of low or no earnings after January 1, 2019."
+      }
+    },
+    {
+      "id": "ad5ba4ca4da7",
+      "value": "70%",
+      "context": "For months you received a CPP disability pension, the amount page says the enhanced calculation can include credits worth 70% of your average earnings from the six years before the disability.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-benefit/amount.html",
+      "sourceName": "Service Canada: CPP retirement pension, how much you could receive",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Amount page: disability months can include enhanced credits worth 70% of average earnings from the six years before the disability. Not the child-rearing rate."
+      }
+    },
+    {
+      "id": "2b7af83e467d",
+      "value": "70%",
+      "context": "The 70% figure on that amount page is not a child-rearing rate.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-benefit/amount.html",
+      "sourceName": "Service Canada: CPP retirement pension, how much you could receive",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Amount page: disability months can include enhanced credits worth 70% of average earnings from the six years before the disability. Not the child-rearing rate."
+      }
+    },
+    {
+      "id": "867a06608227",
+      "value": "40",
+      "context": "Under periods of low or no earnings, the amount page says Service Canada can maximize the pension by excluding up to 8 years of your lowest earnings when it calculates the base component, and by using your best 40 years of earnings when it calculates the enhanced component.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-benefit/amount.html",
+      "sourceName": "Service Canada: CPP retirement pension, how much you could receive",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Amount page: enhanced component uses the best 40 years of earnings."
+      }
+    },
+    {
+      "id": "ef6dfee00cc4",
+      "value": "65",
+      "context": "If you work after 65 and you have not started the retirement pension, the amount page says those later earnings may replace low-earning periods before 65, and only if including them increases the pension.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-benefit/amount.html",
+      "sourceName": "Service Canada: CPP retirement pension, how much you could receive",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Amount page: earnings after 65, before the pension starts, may replace earlier low years; contributions stop at 70."
+      }
+    },
+    {
+      "id": "e47d01536f8b",
+      "value": "70",
+      "context": "Contributions stop at 70, on that amount page , even if you are still working.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-benefit/amount.html",
+      "sourceName": "Service Canada: CPP retirement pension, how much you could receive",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Amount page: earnings after 65, before the pension starts, may replace earlier low years; contributions stop at 70."
+      }
+    },
+    {
+      "id": "1379bddfc4c7",
+      "value": "28",
+      "context": "The retirement apply page says to expect a decision by mail within 28 days of receiving an online application, and within 120 days of receiving a paper application.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-benefit/apply.html",
+      "sourceName": "Service Canada: apply for a CPP retirement pension",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Retirement apply page: decision expected within 28 days online and 120 days on paper. Stated for the retirement application, not as a separate child-rearing clock."
+      }
+    },
+    {
+      "id": "b04e75289d41",
+      "value": "120",
+      "context": "The retirement apply page says to expect a decision by mail within 28 days of receiving an online application, and within 120 days of receiving a paper application.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-benefit/apply.html",
+      "sourceName": "Service Canada: apply for a CPP retirement pension",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Retirement apply page: decision expected within 28 days online and 120 days on paper. Stated for the retirement application, not as a separate child-rearing clock."
+      }
+    },
+    {
+      "id": "0c125a4a3962",
+      "value": "65",
+      "context": "The payment-amounts table does publish the scale of the program: for a retirement pension at 65, the maximum monthly amount for 2026 is $1,507.65, and the average for new beneficiaries in July 2026 is $858.34.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Service Canada: CPP monthly payment amounts",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Payment-amounts table: 2026 retirement maximum at 65 is $1,507.65; July 2026 average for new beneficiaries is $858.34. Maximums are for benefits beginning in January 2026."
+      }
+    },
+    {
+      "id": "bfb931fd301f",
+      "value": "$1,507.65",
+      "context": "The payment-amounts table does publish the scale of the program: for a retirement pension at 65, the maximum monthly amount for 2026 is $1,507.65, and the average for new beneficiaries in July 2026 is $858.34.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Service Canada: CPP monthly payment amounts",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Payment-amounts table: 2026 retirement maximum at 65 is $1,507.65; July 2026 average for new beneficiaries is $858.34. Maximums are for benefits beginning in January 2026."
+      }
+    },
+    {
+      "id": "cd793148d8d7",
+      "value": "$858.34",
+      "context": "The payment-amounts table does publish the scale of the program: for a retirement pension at 65, the maximum monthly amount for 2026 is $1,507.65, and the average for new beneficiaries in July 2026 is $858.34.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Service Canada: CPP monthly payment amounts",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Payment-amounts table: 2026 retirement maximum at 65 is $1,507.65; July 2026 average for new beneficiaries is $858.34. Maximums are for benefits beginning in January 2026."
+      }
+    },
+    {
+      "id": "0e5bb82a578f",
+      "value": "$50,000,",
+      "context": "Thirty-two years of example pensionable earnings at $50,000, plus seven years at zero while the person was the primary caregiver of a child under 7, sum to $1,600,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Chosen example pensionable earnings of $50,000 a year. Not a statement of contributions and not a pension."
+      }
+    },
+    {
+      "id": "2ee721b39473",
+      "value": "$1,600,000",
+      "context": "Thirty-two years of example pensionable earnings at $50,000, plus seven years at zero while the person was the primary caregiver of a child under 7, sum to $1,600,000.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "32 * 50000 = 1600000. Sum of the example earnings. The seven zero years add nothing."
+      }
+    },
+    {
+      "id": "487f2cf65330",
+      "value": "39",
+      "context": "Leaving all 39 years in the average produces $41,025.64, which is $1,600,000 divided by 39, rounded to the cent.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "32 chosen years plus seven chosen zero years = 39."
+      }
+    },
+    {
+      "id": "5febb37b9675",
+      "value": "$41,025.64",
+      "context": "Leaving all 39 years in the average produces $41,025.64, which is $1,600,000 divided by 39, rounded to the cent.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "1600000 / 39 = 41025.6410..., rounded to the nearest cent = 41025.64."
+      }
+    },
+    {
+      "id": "20a691793ef9",
+      "value": "$1,600,000",
+      "context": "Leaving all 39 years in the average produces $41,025.64, which is $1,600,000 divided by 39, rounded to the cent.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "32 * 50000 = 1600000."
+      }
+    },
+    {
+      "id": "4dce73f548d0",
+      "value": "$50,000",
+      "context": "Dropping the seven zero years, which is the idea of the base drop-out and not the statutory pension math, leaves an average of $50,000.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "1600000 / 32 = 50000 exactly. Average of the example earnings after the seven zero years are removed."
+      }
+    },
+    {
+      "id": "9e6acbd796dd",
+      "value": "$8,974.36",
+      "context": "The gap in that average is $8,974.36.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "50000 - 41025.64 = 8974.36. Change in the average of the example earnings, not a pension increase."
+      }
+    },
+    {
+      "id": "4110fe99cd83",
+      "value": "$50,000",
+      "context": "The years and the $50,000 are chosen so the arithmetic is visible.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Chosen example earnings of $50,000 a year. Not a pension."
+      }
+    },
+    {
+      "id": "313b185b926f",
+      "value": "39",
+      "context": "Zero years kept in 39 $1,600,000 $41,025.64",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "32 chosen years at $50,000 plus seven chosen years at zero = 39 years left in the average."
+      }
+    },
+    {
+      "id": "82ccdfc961e5",
+      "value": "$1,600,000",
+      "context": "Zero years kept in 39 $1,600,000 $41,025.64",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "32 * 50000 = 1600000. Sum of the example earnings. The seven zero years add nothing."
+      }
+    },
+    {
+      "id": "ab537e2b3b24",
+      "value": "$41,025.64",
+      "context": "Zero years kept in 39 $1,600,000 $41,025.64",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "1600000 / 39 = 41025.6410..., rounded to the nearest cent = 41025.64."
+      }
+    },
+    {
+      "id": "3f4ff58d1af6",
+      "value": "32",
+      "context": "Seven zero years removed 32 $1,600,000 $50,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Chosen count of years at $50,000 in the example."
+      }
+    },
+    {
+      "id": "1f808a45c85d",
+      "value": "$1,600,000",
+      "context": "Seven zero years removed 32 $1,600,000 $50,000",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "32 * 50000 = 1600000. Sum of the example earnings. The seven zero years add nothing."
+      }
+    },
+    {
+      "id": "a09d3cc8f590",
+      "value": "$50,000",
+      "context": "Seven zero years removed 32 $1,600,000 $50,000",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "1600000 / 32 = 50000 exactly. Average of the example earnings after the seven zero years are removed."
+      }
+    },
+    {
+      "id": "394e105dad7d",
+      "value": "$8,974.36",
+      "context": "Change in the average 7 years of zeros leave the average The sum does not change $8,974.36 higher",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "50000 - 41025.64 = 8974.36. Change in the average of the example earnings."
+      }
+    },
+    {
+      "id": "053696e1f5ee",
+      "value": "$50,000",
+      "context": "Thirty-two times $50,000 is $1,600,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "The $50,000 multiplicand is the chosen example earnings, not the resulting average."
+      }
+    },
+    {
+      "id": "83a0f5eec9e0",
+      "value": "$1,600,000",
+      "context": "Thirty-two times $50,000 is $1,600,000.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "32 * 50000 = 1600000. Sum of the example earnings. The seven zero years add nothing."
+      }
+    },
+    {
+      "id": "750fdf148e81",
+      "value": "39",
+      "context": "Divided by 39, the unrounded average is $1,600,000 \u00f7 39.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "32 chosen years at $50,000 plus seven chosen years at zero = 39 years left in the average."
+      }
+    },
+    {
+      "id": "a7cd249771fc",
+      "value": "$1,600,000",
+      "context": "Divided by 39, the unrounded average is $1,600,000 \u00f7 39.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "32 * 50000 = 1600000. Sum of the example earnings. The seven zero years add nothing."
+      }
+    },
+    {
+      "id": "1df3aed623b6",
+      "value": "$41,025.64",
+      "context": "Rounded to the nearest cent, that is $41,025.64.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "1600000 / 39 = 41025.6410..., rounded to the nearest cent = 41025.64."
+      }
+    },
+    {
+      "id": "09064ecade56",
+      "value": "32",
+      "context": "Divided by 32, the average is $50,000 exactly.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "The example's 32 years of non-zero earnings, used as the divisor."
+      }
+    },
+    {
+      "id": "20ba59c9e024",
+      "value": "$50,000",
+      "context": "Divided by 32, the average is $50,000 exactly.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "1600000 / 32 = 50000 exactly."
+      }
+    },
+    {
+      "id": "b28f0562577b",
+      "value": "$8,974.36",
+      "context": "The difference between those two averages is $8,974.36.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "50000 - 41025.64 = 8974.36. Change in the average of the example earnings, not a pension increase."
+      }
+    },
+    {
+      "id": "f4b0c499a5d7",
+      "value": "$1,507.65",
+      "context": "None of them is a monthly CPP payment, a percentage of the $1,507.65 maximum, or a forecast of what the drop-in would add for years after January 1, 2019 .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Service Canada: CPP monthly payment amounts",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Payment-amounts table: 2026 retirement maximum at 65 is $1,507.65; July 2026 average for new beneficiaries is $858.34. Maximums are for benefits beginning in January 2026."
+      }
+    },
+    {
+      "id": "1c1d85b434a1",
+      "value": "January 1, 2019",
+      "context": "None of them is a monthly CPP payment, a percentage of the $1,507.65 maximum, or a forecast of what the drop-in would add for years after January 1, 2019 .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/child-rearing.html",
+      "sourceName": "Service Canada: CPP child-rearing provisions",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Child-rearing page: drop-in credits help for months of low or no earnings after January 1, 2019."
+      }
+    },
+    {
+      "id": "46df80231d2e",
+      "value": "January 1, 2019",
+      "context": "The enhanced component uses a drop-in of credits based on enhanced contributions from the five years before the caregiving, and only when those credits are higher than actual earnings, for low or zero months after January 1, 2019.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-benefit/amount.html",
+      "sourceName": "Service Canada: CPP retirement pension, how much you could receive",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Amount page: base component 9.9%; enhanced component 11.9%, introduced January 1, 2019."
+      }
+    },
+    {
+      "id": "9f77a719bb30",
+      "value": "December 31, 1958",
+      "context": "The qualification list says you had children born after December 31, 1958.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/child-rearing.html",
+      "sourceName": "Service Canada: CPP child-rearing provisions",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Child-rearing page: children born after December 31, 1958."
+      }
+    },
+    {
+      "id": "d6097c42553d",
+      "value": "$1,507.65",
+      "context": "The payment-amounts table puts the January 2026 age-65 maximum at $1,507.65 a month and the July 2026 average for new beneficiaries at $858.34.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Service Canada: CPP monthly payment amounts",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Payment-amounts table: 2026 retirement maximum at 65 is $1,507.65; July 2026 average for new beneficiaries is $858.34. Maximums are for benefits beginning in January 2026."
+      }
+    },
+    {
+      "id": "2db623bff43d",
+      "value": "$858.34",
+      "context": "The payment-amounts table puts the January 2026 age-65 maximum at $1,507.65 a month and the July 2026 average for new beneficiaries at $858.34.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Service Canada: CPP monthly payment amounts",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Payment-amounts table: 2026 retirement maximum at 65 is $1,507.65; July 2026 average for new beneficiaries is $858.34. Maximums are for benefits beginning in January 2026."
+      }
+    }
+  ]
+}

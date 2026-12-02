@@ -638,7 +638,7 @@ export const retirementClusterPosts: RetirementPost[] = [
         <li><a href="https://www.canada.ca/en/services/benefits/publicpensions/cpp/amount.html">Canada.ca: CPP payment amounts, including pension sharing</a></li>
     </ul>
 
-        <p><strong>Related:</strong> <a href="/blog/seniors-tax-credits-canada/">Tax credits for seniors: age amount, pension amount and more</a></p>
+        <p><strong>Related:</strong> <a href="/blog/seniors-tax-credits-canada/">Tax credits for seniors: age amount, pension amount and more</a> &middot; <a href="/blog/cpp-pension-sharing-spouses-canada/">CPP pension sharing for spouses and common-law partners</a></p>
 
     <div class="cta-section">
         <p><strong>The form moves income. The return prices it.</strong></p>
