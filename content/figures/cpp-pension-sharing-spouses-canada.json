@@ -1,0 +1,1990 @@
+{
+  "slug": "cpp-pension-sharing-spouses-canada",
+  "publishDate": "2026-12-02",
+  "figures": [
+    {
+      "id": "364756665537",
+      "value": "60",
+      "context": "You qualify if both of you are at least 60, you live together, and a CPP retirement pension has been applied for, on the pension-sharing page .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/share-cpp.html",
+      "sourceName": "Service Canada: CPP pension sharing",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states 60 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "9e79a49210dc",
+      "value": "60",
+      "context": "Both people must be at least 60 and living together.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/share-cpp.html",
+      "sourceName": "Service Canada: CPP pension sharing",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states 60 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "77abece6c1fd",
+      "value": "50%",
+      "context": "Section 65.1 assigns 50% of a ratio: months of cohabitation divided by the months in the matching joint period.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/C-8/section-65.1.html",
+      "sourceName": "Justice Laws: Canada Pension Plan, section 65.1",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states 50% for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "1410846a875c",
+      "value": "60",
+      "context": "You and your spouse or common-law partner are at least 60.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/share-cpp.html",
+      "sourceName": "Service Canada: CPP pension sharing",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states 60 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "57cd55c25fec",
+      "value": "60",
+      "context": "If your spouse or common-law partner is not eligible for one, they still have to be at least 60 before sharing can be approved.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/share-cpp.html",
+      "sourceName": "Service Canada: CPP pension sharing",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states 60 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "72ce24751573",
+      "value": "60",
+      "context": "The when-to-start page allows a start from 60 through 70, with a 0.6% monthly reduction before 65 and a 0.7% monthly increase after 65, up to 36% and 42%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/when-start.html",
+      "sourceName": "Service Canada: when to start your CPP retirement pension",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states 60 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "3beecec28fa9",
+      "value": "70",
+      "context": "The when-to-start page allows a start from 60 through 70, with a 0.6% monthly reduction before 65 and a 0.7% monthly increase after 65, up to 36% and 42%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/when-start.html",
+      "sourceName": "Service Canada: when to start your CPP retirement pension",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states 70 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "71041bab152d",
+      "value": "0.6%",
+      "context": "The when-to-start page allows a start from 60 through 70, with a 0.6% monthly reduction before 65 and a 0.7% monthly increase after 65, up to 36% and 42%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/when-start.html",
+      "sourceName": "Service Canada: when to start your CPP retirement pension",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states 0.6% for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "f0dd46e28dce",
+      "value": "65",
+      "context": "The when-to-start page allows a start from 60 through 70, with a 0.6% monthly reduction before 65 and a 0.7% monthly increase after 65, up to 36% and 42%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/when-start.html",
+      "sourceName": "Service Canada: when to start your CPP retirement pension",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states 65 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "13e12c52bea9",
+      "value": "0.7%",
+      "context": "The when-to-start page allows a start from 60 through 70, with a 0.6% monthly reduction before 65 and a 0.7% monthly increase after 65, up to 36% and 42%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/when-start.html",
+      "sourceName": "Service Canada: when to start your CPP retirement pension",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states 0.7% for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "5c4770720a5a",
+      "value": "36%",
+      "context": "The when-to-start page allows a start from 60 through 70, with a 0.6% monthly reduction before 65 and a 0.7% monthly increase after 65, up to 36% and 42%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/when-start.html",
+      "sourceName": "Service Canada: when to start your CPP retirement pension",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states 36% for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "617b60403eab",
+      "value": "42%",
+      "context": "The when-to-start page allows a start from 60 through 70, with a 0.6% monthly reduction before 65 and a 0.7% monthly increase after 65, up to 36% and 42%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/when-start.html",
+      "sourceName": "Service Canada: when to start your CPP retirement pension",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states 42% for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "7318a6065287",
+      "value": "June 4, 1986",
+      "context": "A written agreement or a court order made on or after June 4, 1986 is not binding on the Minister for this assignment, except in one narrow case.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/C-8/section-65.1.html",
+      "sourceName": "Justice Laws: Canada Pension Plan, section 65.1",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states June 4, 1986 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "0be9a4c8097d",
+      "value": "50%",
+      "context": "Each one takes a portion of the contributor's retirement pension and multiplies it by 50% of a ratio.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/C-8/section-65.1.html",
+      "sourceName": "Justice Laws: Canada Pension Plan, section 65.1",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states 50% for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "8de99af265a1",
+      "value": "January 1, 1966",
+      "context": "The joint contributory period, in section 65.1 , starts on January 1, 1966, or in the month the elder of the two reaches 18, whichever is later.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/C-8/section-65.1.html",
+      "sourceName": "Justice Laws: Canada Pension Plan, section 65.1",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states January 1, 1966 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "7dbd68876802",
+      "value": "18",
+      "context": "The joint contributory period, in section 65.1 , starts on January 1, 1966, or in the month the elder of the two reaches 18, whichever is later.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/C-8/section-65.1.html",
+      "sourceName": "Justice Laws: Canada Pension Plan, section 65.1",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states 18 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "f849a6bb91d6",
+      "value": "70",
+      "context": "If only one of you is a contributor, it ends with the later of the contributor's contributory-period end and the earlier of the month the non-contributor reaches 70 and the month the assignment application is approved.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/C-8/section-65.1.html",
+      "sourceName": "Justice Laws: Canada Pension Plan, section 65.1",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states 70 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "efec37939365",
+      "value": "49",
+      "context": "Where the double-assignment case applies, any month excluded from both contributory periods under paragraph 49(c) or (d) is left out.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/C-8/section-65.1.html",
+      "sourceName": "Justice Laws: Canada Pension Plan, section 65.1",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states 49 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "1299370ad635",
+      "value": "January 1, 2019",
+      "context": "The first additional joint contributory period, also in section 65.1 , uses the same shape of start and end, except that it starts on January 1, 2019, or in the month the elder reaches 18, whichever is later, and it follows the first additional contributory periods.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/C-8/section-65.1.html",
+      "sourceName": "Justice Laws: Canada Pension Plan, section 65.1",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states January 1, 2019 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "6ce3369ec90c",
+      "value": "18",
+      "context": "The first additional joint contributory period, also in section 65.1 , uses the same shape of start and end, except that it starts on January 1, 2019, or in the month the elder reaches 18, whichever is later, and it follows the first additional contributory periods.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/C-8/section-65.1.html",
+      "sourceName": "Justice Laws: Canada Pension Plan, section 65.1",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states 18 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "399bbb219a4a",
+      "value": "January 1, 2024",
+      "context": "The second additional joint contributory period, in section 65.1 , starts on January 1, 2024, or in the month the elder reaches 18, whichever is later, and it follows the second additional contributory periods.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/C-8/section-65.1.html",
+      "sourceName": "Justice Laws: Canada Pension Plan, section 65.1",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states January 1, 2024 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "dfa273a9810f",
+      "value": "18",
+      "context": "The second additional joint contributory period, in section 65.1 , starts on January 1, 2024, or in the month the elder reaches 18, whichever is later, and it follows the second additional contributory periods.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/C-8/section-65.1.html",
+      "sourceName": "Justice Laws: Canada Pension Plan, section 65.1",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states 18 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "f47a1ae762f2",
+      "value": "46",
+      "context": "The three pension portions being multiplied are the amounts calculated as provided in paragraphs 46(1)(a), 46(1)(b) and 46(1)(c), each adjusted in accordance with section 45.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/C-8/section-65.1.html",
+      "sourceName": "Justice Laws: Canada Pension Plan, section 65.1",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states 46 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "870b46bcb75c",
+      "value": "9.9%",
+      "context": "The amount page uses different words for a related split of the pension: a base component tied to a 9.9% contribution rate, and an enhanced component tied to an 11.9% contribution rate introduced on January 1, 2019.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/amount.html",
+      "sourceName": "Service Canada: CPP retirement pension, how much you could receive",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "The 9.9% base rate, the 11.9% enhanced rate, and the January 1, 2019 introduction are in the amount page's component definitions, not in section 65.1."
+      }
+    },
+    {
+      "id": "7fa4e0afe24a",
+      "value": "11.9%",
+      "context": "The amount page uses different words for a related split of the pension: a base component tied to a 9.9% contribution rate, and an enhanced component tied to an 11.9% contribution rate introduced on January 1, 2019.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/amount.html",
+      "sourceName": "Service Canada: CPP retirement pension, how much you could receive",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "The 9.9% base rate, the 11.9% enhanced rate, and the January 1, 2019 introduction are in the amount page's component definitions, not in section 65.1."
+      }
+    },
+    {
+      "id": "529bb263a79a",
+      "value": "January 1, 2019",
+      "context": "The amount page uses different words for a related split of the pension: a base component tied to a 9.9% contribution rate, and an enhanced component tied to an 11.9% contribution rate introduced on January 1, 2019.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/amount.html",
+      "sourceName": "Service Canada: CPP retirement pension, how much you could receive",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "The 9.9% base rate, the 11.9% enhanced rate, and the January 1, 2019 introduction are in the amount page's component definitions, not in section 65.1."
+      }
+    },
+    {
+      "id": "9403fda7f90f",
+      "value": "60",
+      "context": "If they are not eligible, they must be at least 60.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/share-cpp.html",
+      "sourceName": "Service Canada: CPP pension sharing",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states 60 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "58cc15656650",
+      "value": "10",
+      "context": "Subsection 65.1(10) says an assignment commences with the month following the month in which the application is approved.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/C-8/section-65.1.html",
+      "sourceName": "Justice Laws: Canada Pension Plan, section 65.1",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states 10 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "5d21743ebed0",
+      "value": "11",
+      "context": "The assignment ceases with the earliest of the events in subsection 65.1(11).",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/C-8/section-65.1.html",
+      "sourceName": "Justice Laws: Canada Pension Plan, section 65.1",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states 11 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "b40ee861a8d1",
+      "value": "55.1",
+      "context": "The twelfth month following the month in which you commence to live separate and apart, using the meaning in paragraphs 55.1(2)(a) and (b), with the statutory note that \"persons subject to a division\" in those paragraphs is read as \"spouses or common-law partners.\" Where the single-assignment case applies, the month in which the non-contributor becomes a contributor.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/C-8/section-65.1.html",
+      "sourceName": "Justice Laws: Canada Pension Plan, section 65.1",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states 55.1 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "e73145acba04",
+      "value": "65.1",
+      "context": "After a cancellation under paragraph 65.1(11)(e), either of you may ask in writing to have the assignment reinstated.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/C-8/section-65.1.html",
+      "sourceName": "Justice Laws: Canada Pension Plan, section 65.1",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states 65.1 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "61d0ff64fa67",
+      "value": "11",
+      "context": "After a cancellation under paragraph 65.1(11)(e), either of you may ask in writing to have the assignment reinstated.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/C-8/section-65.1.html",
+      "sourceName": "Justice Laws: Canada Pension Plan, section 65.1",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states 11 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "2e0760528de6",
+      "value": "11.2",
+      "context": "Subsection 65.1(11.2) says the reinstatement is effective on the first day of the month following the month the Minister approves that request.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/C-8/section-65.1.html",
+      "sourceName": "Justice Laws: Canada Pension Plan, section 65.1",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states 11.2 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "21382a3b98fa",
+      "value": "50%",
+      "context": "You can allocate up to 50% of eligible pension income, on that CRA page .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/pension-income-splitting.html",
+      "sourceName": "Canada Revenue Agency: pension income splitting",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states 50% for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "ac79160b6192",
+      "value": "90",
+      "context": "For the tax election, the CRA page says you must not have been living separate and apart because of a breakdown in the relationship for a continuous period of 90 days or more that includes December 31 of the tax year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/pension-income-splitting.html",
+      "sourceName": "Canada Revenue Agency: pension income splitting",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states 90 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "288b3795335e",
+      "value": "December 31",
+      "context": "For the tax election, the CRA page says you must not have been living separate and apart because of a breakdown in the relationship for a continuous period of 90 days or more that includes December 31 of the tax year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/pension-income-splitting.html",
+      "sourceName": "Canada Revenue Agency: pension income splitting",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states December 31 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "ff6b0a90b927",
+      "value": "December 31",
+      "context": "Both of you must have been residents of Canada on December 31, the same CRA page says, or on the date of death.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/pension-income-splitting.html",
+      "sourceName": "Canada Revenue Agency: pension income splitting",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states December 31 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "15eea5521c12",
+      "value": "January 1, 1987",
+      "context": "For a marriage that ended in divorce or annulment on or after January 1, 1987, the page says you may qualify if you lived with your former spouse for at least 12 consecutive months and you or your former spouse notifies Service Canada.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-split-credits.html",
+      "sourceName": "Service Canada: CPP credit splitting",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states January 1, 1987 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "b0b5eaf6f9e2",
+      "value": "12",
+      "context": "For a marriage that ended in divorce or annulment on or after January 1, 1987, the page says you may qualify if you lived with your former spouse for at least 12 consecutive months and you or your former spouse notifies Service Canada.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-split-credits.html",
+      "sourceName": "Service Canada: CPP credit splitting",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states 12 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "f2469393a021",
+      "value": "January 1, 1987",
+      "context": "For a couple that is still married and separated on or after January 1, 1987, you may qualify if you lived together for at least 12 consecutive months, you have been living apart for at least 12 consecutive months, and one of you applies in writing.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-split-credits.html",
+      "sourceName": "Service Canada: CPP credit splitting",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states January 1, 1987 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "2fdeecc26585",
+      "value": "12",
+      "context": "For a couple that is still married and separated on or after January 1, 1987, you may qualify if you lived together for at least 12 consecutive months, you have been living apart for at least 12 consecutive months, and one of you applies in writing.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-split-credits.html",
+      "sourceName": "Service Canada: CPP credit splitting",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states 12 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "49c9c364a02a",
+      "value": "36",
+      "context": "If the spouse dies, that application has to be within 36 months of the death.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-split-credits.html",
+      "sourceName": "Service Canada: CPP credit splitting",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states 36 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "d6ae4b171ecb",
+      "value": "January 1, 1987",
+      "context": "For a common-law union that ended on or after January 1, 1987, the page requires at least 12 consecutive months together, at least 12 consecutive months apart, and a written application within 48 months of the date you began living apart, unless the former partner is alive and agrees in writing to waive that limit.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-split-credits.html",
+      "sourceName": "Service Canada: CPP credit splitting",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states January 1, 1987 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "fa801dfb660b",
+      "value": "12",
+      "context": "For a common-law union that ended on or after January 1, 1987, the page requires at least 12 consecutive months together, at least 12 consecutive months apart, and a written application within 48 months of the date you began living apart, unless the former partner is alive and agrees in writing to waive that limit.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-split-credits.html",
+      "sourceName": "Service Canada: CPP credit splitting",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states 12 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "b20c9810a446",
+      "value": "48",
+      "context": "For a common-law union that ended on or after January 1, 1987, the page requires at least 12 consecutive months together, at least 12 consecutive months apart, and a written application within 48 months of the date you began living apart, unless the former partner is alive and agrees in writing to waive that limit.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-split-credits.html",
+      "sourceName": "Service Canada: CPP credit splitting",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states 48 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "d9b49cffbbda",
+      "value": "January 1, 1987",
+      "context": "Marriages that ended before January 1, 1987, and common-law unions before that date, follow different rules on the same page.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-split-credits.html",
+      "sourceName": "Service Canada: CPP credit splitting",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states January 1, 1987 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "f6b125d42121",
+      "value": "60",
+      "context": "Both at least 60, living together, pension applied for.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/share-cpp.html",
+      "sourceName": "Service Canada: CPP pension sharing",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states 60 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "23e54ed57d1d",
+      "value": "50%",
+      "context": "Pension income splitting, Form T1032 Up to 50% of eligible pension income.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/pension-income-splitting.html",
+      "sourceName": "Canada Revenue Agency: pension income splitting",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states 50% for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "5b091ee2d805",
+      "value": "December 31",
+      "context": "Residents on December 31 .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/pension-income-splitting.html",
+      "sourceName": "Canada Revenue Agency: pension income splitting",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states December 31 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "2a0e62187a40",
+      "value": "90",
+      "context": "Not separated for 90 days or more including December 31 because of a breakdown.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/pension-income-splitting.html",
+      "sourceName": "Canada Revenue Agency: pension income splitting",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states 90 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "f93c9fc38635",
+      "value": "December 31",
+      "context": "Not separated for 90 days or more including December 31 because of a breakdown.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/pension-income-splitting.html",
+      "sourceName": "Canada Revenue Agency: pension income splitting",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states December 31 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "d543596ebc0b",
+      "value": "January 1, 1987",
+      "context": "A divorce on or after January 1, 1987 needs 12 consecutive months together.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-split-credits.html",
+      "sourceName": "Service Canada: CPP credit splitting",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states January 1, 1987 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "8dc5e1afd623",
+      "value": "12",
+      "context": "A divorce on or after January 1, 1987 needs 12 consecutive months together.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-split-credits.html",
+      "sourceName": "Service Canada: CPP credit splitting",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states 12 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "d76b1d59243a",
+      "value": "90",
+      "context": "You have 90 days from the date you receive the decision letter to ask for a reconsideration.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/share-cpp.html",
+      "sourceName": "Service Canada: CPP pension sharing",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states 90 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "0ca418c266e3",
+      "value": "20",
+      "context": "For benefits received in 2025, the CRA's line 11400 page says you get a T4A(P), and box 20, total CPP or QPP benefits, goes on line 11400.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-11400-cpp-qpp-benefits.html",
+      "sourceName": "Canada Revenue Agency: line 11400, CPP or QPP benefits",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states 20 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "b08be7d5199a",
+      "value": "$58,523",
+      "context": "The federal column for 2026 taxes the portion up to $58,523 at 14%, and the portion from $58,523.01 to $117,045 at 20.5%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency: 2026 federal tax rates and income brackets",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states $58,523 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "5167a643a163",
+      "value": "14%",
+      "context": "The federal column for 2026 taxes the portion up to $58,523 at 14%, and the portion from $58,523.01 to $117,045 at 20.5%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency: 2026 federal tax rates and income brackets",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states 14% for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "3e321486a490",
+      "value": "$58,523.01",
+      "context": "The federal column for 2026 taxes the portion up to $58,523 at 14%, and the portion from $58,523.01 to $117,045 at 20.5%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency: 2026 federal tax rates and income brackets",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states $58,523.01 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "4836037c46cb",
+      "value": "$117,045",
+      "context": "The federal column for 2026 taxes the portion up to $58,523 at 14%, and the portion from $58,523.01 to $117,045 at 20.5%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency: 2026 federal tax rates and income brackets",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states $117,045 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "7e5a53c270c8",
+      "value": "20.5%",
+      "context": "The federal column for 2026 taxes the portion up to $58,523 at 14%, and the portion from $58,523.01 to $117,045 at 20.5%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency: 2026 federal tax rates and income brackets",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states 20.5% for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "5b0124845e22",
+      "value": "$117,045.01",
+      "context": "Further bands, from $117,045.01 upward, are printed on that page and are not used here.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency: 2026 federal tax rates and income brackets",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states $117,045.01 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "1f54e34ba7fe",
+      "value": "$1,200",
+      "context": "Alex's pension is $1,200 a month and Blake's is $400.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Labelled example input. Not a Service Canada award and not a CRA assessed amount."
+      }
+    },
+    {
+      "id": "06ddbf3128d2",
+      "value": "$400",
+      "context": "Alex's pension is $1,200 a month and Blake's is $400.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Labelled example input. Not a Service Canada award and not a CRA assessed amount."
+      }
+    },
+    {
+      "id": "f4c9268df97e",
+      "value": "360",
+      "context": "They lived together for 360 months inside a joint contributory period of 480 months, and the other two portions in subsection 65.1(9) are set to zero.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "360 and 480 are the labelled example's month counts, not a figure in section 65.1."
+      }
+    },
+    {
+      "id": "49b446ad61c6",
+      "value": "480",
+      "context": "They lived together for 360 months inside a joint contributory period of 480 months, and the other two portions in subsection 65.1(9) are set to zero.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "360 and 480 are the labelled example's month counts, not a figure in section 65.1."
+      }
+    },
+    {
+      "id": "835e5764964d",
+      "value": "50%",
+      "context": "Each assigns 50% of 360/480, the ratio in that subsection, of that one pension: Alex assigns $450 and Blake assigns $150.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/C-8/section-65.1.html",
+      "sourceName": "Justice Laws: Canada Pension Plan, section 65.1",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states 50% for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "f0bc6420ee6c",
+      "value": "360",
+      "context": "Each assigns 50% of 360/480, the ratio in that subsection, of that one pension: Alex assigns $450 and Blake assigns $150.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Labelled example input. Not a Service Canada award and not a CRA assessed amount."
+      }
+    },
+    {
+      "id": "9f55878580cc",
+      "value": "480",
+      "context": "Each assigns 50% of 360/480, the ratio in that subsection, of that one pension: Alex assigns $450 and Blake assigns $150.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Labelled example input. Not a Service Canada award and not a CRA assessed amount."
+      }
+    },
+    {
+      "id": "237df9fc921e",
+      "value": "$450",
+      "context": "Each assigns 50% of 360/480, the ratio in that subsection, of that one pension: Alex assigns $450 and Blake assigns $150.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Independent recompute equals 450. Recomputed independently on 2026-12-02. $450 matches."
+      }
+    },
+    {
+      "id": "50f6c2d08123",
+      "value": "$150",
+      "context": "Each assigns 50% of 360/480, the ratio in that subsection, of that one pension: Alex assigns $450 and Blake assigns $150.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Independent recompute equals 150. Recomputed independently on 2026-12-02. $150 matches."
+      }
+    },
+    {
+      "id": "2feda7fdcf0f",
+      "value": "$900",
+      "context": "Alex is then paid $900 and Blake $700, still $1,600 combined.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Independent recompute equals 900. Recomputed independently on 2026-12-02. $900 matches."
+      }
+    },
+    {
+      "id": "c31e52bc166e",
+      "value": "$700,",
+      "context": "Alex is then paid $900 and Blake $700, still $1,600 combined.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Independent recompute equals 700. Recomputed independently on 2026-12-02. $700 matches."
+      }
+    },
+    {
+      "id": "c76865ab398d",
+      "value": "$1,600",
+      "context": "Alex is then paid $900 and Blake $700, still $1,600 combined.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Independent recompute equals 1600. Recomputed independently on 2026-12-02. $1,600 matches."
+      }
+    },
+    {
+      "id": "96f3a25e5c3c",
+      "value": "$3,600",
+      "context": "Moving $3,600 a year from the 20.5% federal band to the 14% band on the 2026 federal table , on example taxable incomes of $80,000 and $30,000, cuts federal tax by $234.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "(450 - 150) * 12 = 3600. Net dollars moved in the labelled example, annualized."
+      }
+    },
+    {
+      "id": "5f3e70806a42",
+      "value": "20.5%",
+      "context": "Moving $3,600 a year from the 20.5% federal band to the 14% band on the 2026 federal table , on example taxable incomes of $80,000 and $30,000, cuts federal tax by $234.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency: 2026 federal tax rates and income brackets",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states 20.5% for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "5c63d00e9081",
+      "value": "14%",
+      "context": "Moving $3,600 a year from the 20.5% federal band to the 14% band on the 2026 federal table , on example taxable incomes of $80,000 and $30,000, cuts federal tax by $234.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency: 2026 federal tax rates and income brackets",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states 14% for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "93a1eb9d5ed9",
+      "value": "$80,000",
+      "context": "Moving $3,600 a year from the 20.5% federal band to the 14% band on the 2026 federal table , on example taxable incomes of $80,000 and $30,000, cuts federal tax by $234.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Chosen example taxable incomes. The CRA table does not print these incomes."
+      }
+    },
+    {
+      "id": "2c8f7258d47c",
+      "value": "$30,000,",
+      "context": "Moving $3,600 a year from the 20.5% federal band to the 14% band on the 2026 federal table , on example taxable incomes of $80,000 and $30,000, cuts federal tax by $234.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Chosen example taxable incomes. The CRA table does not print these incomes."
+      }
+    },
+    {
+      "id": "c4f613a4f52a",
+      "value": "$234",
+      "context": "Moving $3,600 a year from the 20.5% federal band to the 14% band on the 2026 federal table , on example taxable incomes of $80,000 and $30,000, cuts federal tax by $234.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "3600 * 0.205 - 3600 * 0.14 = 234. Federal tax difference on the moved dollars only."
+      }
+    },
+    {
+      "id": "ab3651b7d2ce",
+      "value": "$1,200",
+      "context": "Pension before sharing $1,200 a month $400 a month $1,600 a month",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Labelled example input. Not a Service Canada award and not a CRA assessed amount."
+      }
+    },
+    {
+      "id": "2cc1d906426b",
+      "value": "$400",
+      "context": "Pension before sharing $1,200 a month $400 a month $1,600 a month",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Labelled example input. Not a Service Canada award and not a CRA assessed amount."
+      }
+    },
+    {
+      "id": "95c30b262510",
+      "value": "$1,600",
+      "context": "Pension before sharing $1,200 a month $400 a month $1,600 a month",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Independent recompute equals 1600. Recomputed independently on 2026-12-02. $1,600 matches."
+      }
+    },
+    {
+      "id": "d198a34eea14",
+      "value": "50%",
+      "context": "Assigned away, 50% of 360/480 ( statute ) $450 $150 $600",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/C-8/section-65.1.html",
+      "sourceName": "Justice Laws: Canada Pension Plan, section 65.1",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states 50% for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "384a6719e158",
+      "value": "360",
+      "context": "Assigned away, 50% of 360/480 ( statute ) $450 $150 $600",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Labelled example input. Not a Service Canada award and not a CRA assessed amount."
+      }
+    },
+    {
+      "id": "90ee1cbfa279",
+      "value": "480",
+      "context": "Assigned away, 50% of 360/480 ( statute ) $450 $150 $600",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Labelled example input. Not a Service Canada award and not a CRA assessed amount."
+      }
+    },
+    {
+      "id": "0b7304af7034",
+      "value": "$450",
+      "context": "Assigned away, 50% of 360/480 ( statute ) $450 $150 $600",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Independent recompute equals 450. Recomputed independently on 2026-12-02. $450 matches."
+      }
+    },
+    {
+      "id": "e56c1ee6e96b",
+      "value": "$150",
+      "context": "Assigned away, 50% of 360/480 ( statute ) $450 $150 $600",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Independent recompute equals 150. Recomputed independently on 2026-12-02. $150 matches."
+      }
+    },
+    {
+      "id": "5290475e9e05",
+      "value": "$600",
+      "context": "Assigned away, 50% of 360/480 ( statute ) $450 $150 $600",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Independent recompute equals 600. Recomputed independently on 2026-12-02. $600 matches."
+      }
+    },
+    {
+      "id": "326db3df3add",
+      "value": "$900",
+      "context": "Pension after sharing $900 a month $700 a month $1,600 a month",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Independent recompute equals 900. Recomputed independently on 2026-12-02. $900 matches."
+      }
+    },
+    {
+      "id": "6050882ab5d6",
+      "value": "$700",
+      "context": "Pension after sharing $900 a month $700 a month $1,600 a month",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Independent recompute equals 700. Recomputed independently on 2026-12-02. $700 matches."
+      }
+    },
+    {
+      "id": "875ac1786f3b",
+      "value": "$1,600",
+      "context": "Pension after sharing $900 a month $700 a month $1,600 a month",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Independent recompute equals 1600. Recomputed independently on 2026-12-02. $1,600 matches."
+      }
+    },
+    {
+      "id": "c02d10a29d5f",
+      "value": "$80,000,",
+      "context": "Example taxable income before, then after $80,000, then $76,400 $30,000, then $33,600 The $3,600 moved is the only change",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Labelled example input. Not a Service Canada award and not a CRA assessed amount."
+      }
+    },
+    {
+      "id": "23c7e395ba02",
+      "value": "$76,400",
+      "context": "Example taxable income before, then after $80,000, then $76,400 $30,000, then $33,600 The $3,600 moved is the only change",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Independent recompute equals 76400. Recomputed independently on 2026-12-02. $76,400 matches."
+      }
+    },
+    {
+      "id": "57b79c931214",
+      "value": "$30,000,",
+      "context": "Example taxable income before, then after $80,000, then $76,400 $30,000, then $33,600 The $3,600 moved is the only change",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Labelled example input. Not a Service Canada award and not a CRA assessed amount."
+      }
+    },
+    {
+      "id": "4bcc5d27ef0a",
+      "value": "$33,600",
+      "context": "Example taxable income before, then after $80,000, then $76,400 $30,000, then $33,600 The $3,600 moved is the only change",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Independent recompute equals 33600. Recomputed independently on 2026-12-02. $33,600 matches."
+      }
+    },
+    {
+      "id": "d337849223c5",
+      "value": "$3,600",
+      "context": "Example taxable income before, then after $80,000, then $76,400 $30,000, then $33,600 The $3,600 moved is the only change",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Independent recompute equals 3600. Recomputed independently on 2026-12-02. $3,600 matches."
+      }
+    },
+    {
+      "id": "8a4d3ad98f71",
+      "value": "$3,600",
+      "context": "Federal tax on the $3,600 that moved $738 less, at 20.5% $504 more, at 14% $234 less federal tax",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Independent recompute equals 3600. Recomputed independently on 2026-12-02. $3,600 matches."
+      }
+    },
+    {
+      "id": "d3cf31031c22",
+      "value": "$738",
+      "context": "Federal tax on the $3,600 that moved $738 less, at 20.5% $504 more, at 14% $234 less federal tax",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Independent recompute equals 738. Recomputed independently on 2026-12-02. $738 matches."
+      }
+    },
+    {
+      "id": "c366dd260bd2",
+      "value": "20.5%",
+      "context": "Federal tax on the $3,600 that moved $738 less, at 20.5% $504 more, at 14% $234 less federal tax",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency: 2026 federal tax rates and income brackets",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states 20.5% for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "780411780bd9",
+      "value": "$504",
+      "context": "Federal tax on the $3,600 that moved $738 less, at 20.5% $504 more, at 14% $234 less federal tax",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Independent recompute equals 504. Recomputed independently on 2026-12-02. $504 matches."
+      }
+    },
+    {
+      "id": "76047e09b598",
+      "value": "14%",
+      "context": "Federal tax on the $3,600 that moved $738 less, at 20.5% $504 more, at 14% $234 less federal tax",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency: 2026 federal tax rates and income brackets",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states 14% for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "40c70cea0265",
+      "value": "$234",
+      "context": "Federal tax on the $3,600 that moved $738 less, at 20.5% $504 more, at 14% $234 less federal tax",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Independent recompute equals 234. Recomputed independently on 2026-12-02. $234 matches."
+      }
+    },
+    {
+      "id": "6507551aebcd",
+      "value": "$300",
+      "context": "The annual move is $300 a month times 12, which is $3,600.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Independent recompute equals 300. Recomputed independently on 2026-12-02. $300 matches."
+      }
+    },
+    {
+      "id": "022bc06414d9",
+      "value": "12",
+      "context": "The annual move is $300 a month times 12, which is $3,600.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Independent recompute equals 12. Recomputed independently on 2026-12-02. 12 matches."
+      }
+    },
+    {
+      "id": "fd6fa4a0848d",
+      "value": "$3,600",
+      "context": "The annual move is $300 a month times 12, which is $3,600.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Independent recompute equals 3600. Recomputed independently on 2026-12-02. $3,600 matches."
+      }
+    },
+    {
+      "id": "08961636e06d",
+      "value": "$80,000",
+      "context": "Alex's example taxable income of $80,000 includes the pension before sharing and falls to $76,400.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Labelled example input. Not a Service Canada award and not a CRA assessed amount."
+      }
+    },
+    {
+      "id": "769d83f4d0b6",
+      "value": "$76,400",
+      "context": "Alex's example taxable income of $80,000 includes the pension before sharing and falls to $76,400.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Independent recompute equals 76400. Recomputed independently on 2026-12-02. $76,400 matches."
+      }
+    },
+    {
+      "id": "ca6b524cead6",
+      "value": "$58,523.01",
+      "context": "Both of those figures sit in the portion from $58,523.01 to $117,045, taxed at 20.5% on the 2026 federal table .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency: 2026 federal tax rates and income brackets",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states $58,523.01 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "5e1f65469e9d",
+      "value": "$117,045,",
+      "context": "Both of those figures sit in the portion from $58,523.01 to $117,045, taxed at 20.5% on the 2026 federal table .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency: 2026 federal tax rates and income brackets",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states $117,045 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "b2be2bfd7bff",
+      "value": "20.5%",
+      "context": "Both of those figures sit in the portion from $58,523.01 to $117,045, taxed at 20.5% on the 2026 federal table .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency: 2026 federal tax rates and income brackets",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states 20.5% for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "c06d934b4af7",
+      "value": "$30,000",
+      "context": "Blake's example taxable income of $30,000 rises to $33,600.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Labelled example input. Not a Service Canada award and not a CRA assessed amount."
+      }
+    },
+    {
+      "id": "81b21401438a",
+      "value": "$33,600",
+      "context": "Blake's example taxable income of $30,000 rises to $33,600.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Independent recompute equals 33600. Recomputed independently on 2026-12-02. $33,600 matches."
+      }
+    },
+    {
+      "id": "7163d777b5b3",
+      "value": "$58,523,",
+      "context": "Both sit in the portion up to $58,523, taxed at 14%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency: 2026 federal tax rates and income brackets",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states $58,523 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "6569e81941e3",
+      "value": "14%",
+      "context": "Both sit in the portion up to $58,523, taxed at 14%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency: 2026 federal tax rates and income brackets",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states 14% for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "5ba28d57137d",
+      "value": "$3,600",
+      "context": "Federal tax on $3,600 at 20.5% is $738.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Independent recompute equals 3600. Recomputed independently on 2026-12-02. $3,600 matches."
+      }
+    },
+    {
+      "id": "039965c887af",
+      "value": "20.5%",
+      "context": "Federal tax on $3,600 at 20.5% is $738.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency: 2026 federal tax rates and income brackets",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states 20.5% for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "83215194fc5d",
+      "value": "$738",
+      "context": "Federal tax on $3,600 at 20.5% is $738.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Independent recompute equals 738. Recomputed independently on 2026-12-02. $738 matches."
+      }
+    },
+    {
+      "id": "4dd0bec5bcc6",
+      "value": "$3,600",
+      "context": "Federal tax on $3,600 at 14% is $504.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Independent recompute equals 3600. Recomputed independently on 2026-12-02. $3,600 matches."
+      }
+    },
+    {
+      "id": "4ac2d013fbbb",
+      "value": "14%",
+      "context": "Federal tax on $3,600 at 14% is $504.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency: 2026 federal tax rates and income brackets",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states 14% for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "15dd9445b336",
+      "value": "$504",
+      "context": "Federal tax on $3,600 at 14% is $504.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Independent recompute equals 504. Recomputed independently on 2026-12-02. $504 matches."
+      }
+    },
+    {
+      "id": "4b2b3050974c",
+      "value": "$234",
+      "context": "The difference is $234 of federal tax.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Independent recompute equals 234. Recomputed independently on 2026-12-02. $234 matches."
+      }
+    },
+    {
+      "id": "263b7ef5a660",
+      "value": "60",
+      "context": "Can sharing be backdated to the month we both turned 60?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/share-cpp.html",
+      "sourceName": "Service Canada: CPP pension sharing",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states 60 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "c42c55f8694c",
+      "value": "June 4, 1986",
+      "context": "Other agreements and court orders made on or after June 4, 1986 are not binding on the Minister for this purpose.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/C-8/section-65.1.html",
+      "sourceName": "Justice Laws: Canada Pension Plan, section 65.1",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states June 4, 1986 for this sentence. Read 2026-12-02."
+      }
+    },
+    {
+      "id": "976c6901df38",
+      "value": "20",
+      "context": "The line 11400 page, for benefits received in 2025, puts total CPP or QPP benefits from box 20 of the T4A(P) on line 11400.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-11400-cpp-qpp-benefits.html",
+      "sourceName": "Canada Revenue Agency: line 11400, CPP or QPP benefits",
+      "asOf": "2026-12-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-02",
+        "verifier": "cloud checker 2026-12-02 e (fresh, not the drafter)",
+        "note": "Cited page states 20 for this sentence. Read 2026-12-02."
+      }
+    }
+  ]
+}

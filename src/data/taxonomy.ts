@@ -799,8 +799,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the CPP timing guide, then the OAS clawback and GIS guide. The guides show how timing interacts with your RRSP and RRIF withdrawals and with income-tested benefits, using the adjustment rules and thresholds published on Canada.ca for the year named.",
       "Applying for CPP, OAS and GIS step by step is covered in the Government Benefits hub for seniors.",
     ],
-    decisions: ["When should I start CPP?", "Should I defer OAS?", "Will the OAS clawback affect me?", "What if I work while collecting CPP?"],
-    startHere: ["cpp-when-to-take-canada", "oas-gis-clawback-canada", "working-while-collecting-cpp"],
+    decisions: ["When should I start CPP?", "Should I defer OAS?", "Will the OAS clawback affect me?", "What if I work while collecting CPP?", "Can spouses share CPP retirement pensions?", "Do years at home with a child change the CPP average?"],
+    startHere: ["cpp-when-to-take-canada", "oas-gis-clawback-canada", "working-while-collecting-cpp", "cpp-pension-sharing-spouses-canada", "cpp-child-rearing-provision-canada"],
   },
   "retirement/estate-legacy": {
     intro: [
