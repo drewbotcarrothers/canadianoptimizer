@@ -209,6 +209,7 @@ const content = `<div class="container">
         <li><a href="/blog/cpp-timing-benefits-stacking-canada/">CPP timing when other benefits are in the stack</a></li>
         <li><a href="/blog/how-to-apply-for-cpp/">How to apply for CPP</a></li>
         <li><a href="/blog/working-while-collecting-cpp/">Working while collecting CPP</a></li>
+        <li><a href="/blog/cpp-contributions-employees-self-employed-canada/">CPP contributions for employees and the self-employed</a></li>
         <li><a href="/blog/cpp-child-rearing-provision-canada/">The CPP child-rearing provision</a></li>
         <li><a href="/blog/cpp-credit-splitting-canada/">CPP credit splitting after a divorce or separation</a></li>
     </ul>

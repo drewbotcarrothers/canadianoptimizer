@@ -138,6 +138,7 @@ const content = `<div class="container">
     <ul>
         <li><a href="/blog/oas-gis-clawback-canada/">OAS clawback and GIS</a></li>
         <li><a href="/blog/oas-eligibility-deferral-canada/">OAS eligibility and deferral</a></li>
+        <li><a href="/blog/oas-living-outside-canada/">OAS and CPP if you live outside Canada</a></li>
         <li><a href="/blog/how-to-apply-for-oas/">How to apply for OAS</a></li>
         <li><a href="/blog/how-to-apply-for-gis/">How to apply for the GIS</a></li>
         <li><a href="/blog/oas-gis-income-stacking-canada/">OAS and GIS income stacking</a></li>

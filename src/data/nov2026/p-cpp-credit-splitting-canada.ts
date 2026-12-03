@@ -134,6 +134,7 @@ const content = `<div class="container">
         <li><a href="/blog/cpp-child-rearing-provision-canada/">The CPP child-rearing provision</a></li>
         <li><a href="/blog/how-much-cpp-will-i-get/">How much CPP you will get</a></li>
         <li><a href="/blog/cpp-enhancement-explained-canada/">The CPP enhancement</a></li>
+        <li><a href="/blog/cpp-contributions-employees-self-employed-canada/">CPP contributions for employees and the self-employed</a></li>
         <li><a href="/blog/how-to-apply-for-cpp/">How to apply for CPP</a></li>
     </ul>
 

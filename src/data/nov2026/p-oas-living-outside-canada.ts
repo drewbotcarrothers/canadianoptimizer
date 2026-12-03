@@ -161,6 +161,7 @@ const content = `<div class="container">
     <h2>Related reading</h2>
     <ul>
         <li><a href="/blog/oas-eligibility-deferral-canada/">OAS eligibility and deferral</a></li>
+        <li><a href="/blog/oas-increase-age-75-canada/">OAS increase at 75</a></li>
         <li><a href="/blog/oas-gis-clawback-canada/">OAS clawback and GIS</a></li>
         <li><a href="/blog/how-to-apply-for-oas/">How to apply for OAS</a></li>
         <li><a href="/blog/how-to-apply-for-gis/">How to apply for the GIS</a></li>

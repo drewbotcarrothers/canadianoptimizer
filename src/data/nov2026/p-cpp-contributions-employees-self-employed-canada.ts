@@ -152,6 +152,7 @@ const content = `<div class="container">
     <h2>Related reading</h2>
     <ul>
         <li><a href="/blog/how-much-cpp-will-i-get/">How much CPP you will get</a> — the pension the contribution record feeds, from your own estimate.</li>
+        <li><a href="/blog/cpp-enhancement-explained-canada/">The CPP enhancement</a> — how the higher pension and the two additional contribution streams are phasing in.</li>
         <li><a href="/blog/cpp-when-to-take-canada/">When to take CPP</a> — the start-age choice after the earnings record is known.</li>
         <li><a href="/blog/working-while-collecting-cpp/">Working while collecting CPP</a> — contributions that continue after a pension has started.</li>
         <li><a href="/blog/how-to-apply-for-cpp/">How to apply for CPP</a> — the application, once the month is chosen.</li>
