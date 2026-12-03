@@ -1,0 +1,1638 @@
+{
+  "slug": "ei-working-while-on-claim-canada",
+  "publishDate": "2026-12-03",
+  "figures": [
+    {
+      "id": "78e9ffabf336",
+      "value": "50",
+      "context": "You keep 50 cents of EI for every dollar you earn, up to 90% of previous weekly earnings.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/working-while-claim.html",
+      "sourceName": "Employment and Social Development Canada: working while on claim",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of wwc.txt on 2026-12-03 states 50 for this fact."
+      }
+    },
+    {
+      "id": "d7bb47f77b6a",
+      "value": "90%",
+      "context": "You keep 50 cents of EI for every dollar you earn, up to 90% of previous weekly earnings.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/working-while-claim.html",
+      "sourceName": "Employment and Social Development Canada: working while on claim",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of wwc.txt on 2026-12-03 states 90% for this fact."
+      }
+    },
+    {
+      "id": "286d740ec41a",
+      "value": "50",
+      "context": "The working-while-on-claim page applies 50 cents on the dollar from the earnings you declare, up to the 90% cap.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/working-while-claim.html",
+      "sourceName": "Employment and Social Development Canada: working while on claim",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of wwc.txt on 2026-12-03 states 50 for this fact."
+      }
+    },
+    {
+      "id": "2d9eab463dee",
+      "value": "90%",
+      "context": "The working-while-on-claim page applies 50 cents on the dollar from the earnings you declare, up to the 90% cap.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/working-while-claim.html",
+      "sourceName": "Employment and Social Development Canada: working while on claim",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of wwc.txt on 2026-12-03 states 90% for this fact."
+      }
+    },
+    {
+      "id": "9062d4a7449b",
+      "value": "90%",
+      "context": "The cap on that page is 90% of previous weekly earnings, described as roughly four and a half days of work.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/working-while-claim.html",
+      "sourceName": "Employment and Social Development Canada: working while on claim",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of wwc.txt on 2026-12-03 states 90% for this fact."
+      }
+    },
+    {
+      "id": "15e545c53db9",
+      "value": "50",
+      "context": "The regular-benefits page states the same 50-cent rule up to 90% of the weekly insurable earnings used to calculate the benefit, after the waiting period, for regular benefits.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/while-receiving.html",
+      "sourceName": "Service Canada: EI regular benefits, while on EI",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of while.txt on 2026-12-03 states 50 for this fact."
+      }
+    },
+    {
+      "id": "57afc03c9115",
+      "value": "90%",
+      "context": "The regular-benefits page states the same 50-cent rule up to 90% of the weekly insurable earnings used to calculate the benefit, after the waiting period, for regular benefits.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/while-receiving.html",
+      "sourceName": "Service Canada: EI regular benefits, while on EI",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of while.txt on 2026-12-03 states 90% for this fact."
+      }
+    },
+    {
+      "id": "5b4107c62db9",
+      "value": "50",
+      "context": "Paid sick leave from an employer in the Premium Reduction Program is deducted in full from an EI sickness week, not at 50 cents.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/working-while-claim-exception.html",
+      "sourceName": "Employment and Social Development Canada: Premium Reduction Program exception",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of exc.txt on 2026-12-03 states 50 for this fact."
+      }
+    },
+    {
+      "id": "4a111a1051e8",
+      "value": "50",
+      "context": "The 50-cent rule",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/working-while-claim.html",
+      "sourceName": "Employment and Social Development Canada: working while on claim",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of wwc.txt on 2026-12-03 states 50 for this fact."
+      }
+    },
+    {
+      "id": "46dc0725aebd",
+      "value": "90%",
+      "context": "What the 90% cap uses",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/working-while-claim.html",
+      "sourceName": "Employment and Social Development Canada: working while on claim",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of wwc.txt on 2026-12-03 states 90% for this fact."
+      }
+    },
+    {
+      "id": "6b890435b7f1",
+      "value": "50",
+      "context": "You keep 50 cents of the EI payment for every dollar you earn, until earnings hit the cap, and then the rest of the payment comes off dollar for dollar.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/working-while-claim.html",
+      "sourceName": "Employment and Social Development Canada: working while on claim",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of wwc.txt on 2026-12-03 states 50 for this fact."
+      }
+    },
+    {
+      "id": "eb0819d37e19",
+      "value": "50",
+      "context": "Treat earnings as entering the 50-cent rule immediately, up to the cap, unless a different published exception applies.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/working-while-claim.html",
+      "sourceName": "Employment and Social Development Canada: working while on claim",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of wwc.txt on 2026-12-03 states 50 for this fact."
+      }
+    },
+    {
+      "id": "8b107a3daa15",
+      "value": "$500",
+      "context": "The page's own first example starts from weekly earnings of $500 and a benefit of $275, which it describes as 55% of $500, then reduces that benefit for restaurant earnings.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/working-while-claim.html",
+      "sourceName": "Employment and Social Development Canada: working while on claim",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of wwc.txt on 2026-12-03 states $500 for this fact."
+      }
+    },
+    {
+      "id": "74ee9212dfc2",
+      "value": "$275,",
+      "context": "The page's own first example starts from weekly earnings of $500 and a benefit of $275, which it describes as 55% of $500, then reduces that benefit for restaurant earnings.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/working-while-claim.html",
+      "sourceName": "Employment and Social Development Canada: working while on claim",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of wwc.txt on 2026-12-03 states $275, for this fact."
+      }
+    },
+    {
+      "id": "8c6566e42059",
+      "value": "55%",
+      "context": "The page's own first example starts from weekly earnings of $500 and a benefit of $275, which it describes as 55% of $500, then reduces that benefit for restaurant earnings.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/working-while-claim.html",
+      "sourceName": "Employment and Social Development Canada: working while on claim",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of wwc.txt on 2026-12-03 states 55% for this fact."
+      }
+    },
+    {
+      "id": "33598cacba45",
+      "value": "$500,",
+      "context": "The page's own first example starts from weekly earnings of $500 and a benefit of $275, which it describes as 55% of $500, then reduces that benefit for restaurant earnings.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/working-while-claim.html",
+      "sourceName": "Employment and Social Development Canada: working while on claim",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of wwc.txt on 2026-12-03 states $500, for this fact."
+      }
+    },
+    {
+      "id": "29cf666fdcea",
+      "value": "55%",
+      "context": "The 55% figure appears there as the arithmetic of that example.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/working-while-claim.html",
+      "sourceName": "Employment and Social Development Canada: working while on claim",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of wwc.txt on 2026-12-03 states 55% for this fact."
+      }
+    },
+    {
+      "id": "ab2e6b8a95fc",
+      "value": "90%",
+      "context": "What earnings figure is the 90% cap measured against?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/working-while-claim.html",
+      "sourceName": "Employment and Social Development Canada: working while on claim",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of wwc.txt on 2026-12-03 states 90% for this fact."
+      }
+    },
+    {
+      "id": "9644953d17cf",
+      "value": "50",
+      "context": "The working-while page says the 50-cent treatment lasts until you reach 90% of your previous weekly earnings, which it calls roughly four and a half days of work.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/working-while-claim.html",
+      "sourceName": "Employment and Social Development Canada: working while on claim",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of wwc.txt on 2026-12-03 states 50 for this fact."
+      }
+    },
+    {
+      "id": "e63e009dd0b8",
+      "value": "90%",
+      "context": "The working-while page says the 50-cent treatment lasts until you reach 90% of your previous weekly earnings, which it calls roughly four and a half days of work.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/working-while-claim.html",
+      "sourceName": "Employment and Social Development Canada: working while on claim",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of wwc.txt on 2026-12-03 states 90% for this fact."
+      }
+    },
+    {
+      "id": "b98994289a59",
+      "value": "90%",
+      "context": "The regular-benefits page for people already on EI uses a tighter phrase for the same structure: 90% of the weekly insurable earnings used to calculate your EI benefit amount, and it adds two conditions that the working-while page does not put in the same sentence.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/while-receiving.html",
+      "sourceName": "Service Canada: EI regular benefits, while on EI",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of while.txt on 2026-12-03 states 90% for this fact."
+      }
+    },
+    {
+      "id": "2e2bc5b0fe8e",
+      "value": "50",
+      "context": "The 50-cent sentence there is for work while receiving regular benefits, and it applies if you have served your waiting period.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/while-receiving.html",
+      "sourceName": "Service Canada: EI regular benefits, while on EI",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of while.txt on 2026-12-03 states 50 for this fact."
+      }
+    },
+    {
+      "id": "931bcbe11926",
+      "value": "90%",
+      "context": "Earnings above that 90% are deducted dollar for dollar.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/working-while-claim.html",
+      "sourceName": "Employment and Social Development Canada: working while on claim",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of wwc.txt on 2026-12-03 states 90% for this fact."
+      }
+    },
+    {
+      "id": "f0d7000ab70f",
+      "value": "90%",
+      "context": "That stop is separate from the 90% cap.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/working-while-claim.html",
+      "sourceName": "Employment and Social Development Canada: working while on claim",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of wwc.txt on 2026-12-03 states 90% for this fact."
+      }
+    },
+    {
+      "id": "26118e4b5b1d",
+      "value": "$800,",
+      "context": "Previous weekly earnings are $800, so 90% of that figure is $720.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Labelled illustration. These inputs are chosen in the post, not printed as a claimant on the working-while page."
+      }
+    },
+    {
+      "id": "60e19507905d",
+      "value": "90%",
+      "context": "Previous weekly earnings are $800, so 90% of that figure is $720.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/working-while-claim.html",
+      "sourceName": "Employment and Social Development Canada: working while on claim",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of wwc.txt on 2026-12-03 states 90% for this fact."
+      }
+    },
+    {
+      "id": "72a6c7a14aa8",
+      "value": "$720",
+      "context": "Previous weekly earnings are $800, so 90% of that figure is $720.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Independent recompute in qa/figs/2026-12-03/checker-a/recheck.py, not the drafter model. Chosen inputs: previous weekly earnings 800 and an EI week of 400. Cap = 800 x 0.90 = 720. Earnings of 200, all under the cap: half is 100, EI left is 300, week total is 500, which is 100 more than the 400 week with no work. At the cap, half of 720 is 360, so EI left is 40 and the week total is 760. Earnings of 760 are 40 above the cap and remove that last 40. EI left is 0 and the week total stays 760."
+      }
+    },
+    {
+      "id": "abc9bc5dc1e6",
+      "value": "$400,",
+      "context": "The weekly EI payment before any earnings is $400, chosen so the cap arithmetic is easy to see.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Labelled illustration. These inputs are chosen in the post, not printed as a claimant on the working-while page."
+      }
+    },
+    {
+      "id": "e502417e0ca5",
+      "value": "$275",
+      "context": "It is not the $275 in Service Canada's example, and it is not a promise that your rate is $400.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/working-while-claim.html",
+      "sourceName": "Employment and Social Development Canada: working while on claim",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of wwc.txt on 2026-12-03 states $275 for this fact."
+      }
+    },
+    {
+      "id": "07c2829cef70",
+      "value": "$400",
+      "context": "It is not the $275 in Service Canada's example, and it is not a promise that your rate is $400.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Labelled illustration. These inputs are chosen in the post, not printed as a claimant on the working-while page."
+      }
+    },
+    {
+      "id": "f85730b320ae",
+      "value": "$800",
+      "context": "Where the two official phrases for the cap differ, this illustration sets them equal at $800 so either phrase produces the same $720.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Labelled illustration. These inputs are chosen in the post, not printed as a claimant on the working-while page."
+      }
+    },
+    {
+      "id": "da3d27b0b116",
+      "value": "$720",
+      "context": "Where the two official phrases for the cap differ, this illustration sets them equal at $800 so either phrase produces the same $720.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Independent recompute in qa/figs/2026-12-03/checker-a/recheck.py, not the drafter model. Chosen inputs: previous weekly earnings 800 and an EI week of 400. Cap = 800 x 0.90 = 720. Earnings of 200, all under the cap: half is 100, EI left is 300, week total is 500, which is 100 more than the 400 week with no work. At the cap, half of 720 is 360, so EI left is 40 and the week total is 760. Earnings of 760 are 40 above the cap and remove that last 40. EI left is 0 and the week total stays 760."
+      }
+    },
+    {
+      "id": "0b15b3605cdd",
+      "value": "$800",
+      "context": "Illustration, not a claimant: previous weekly earnings of $800 make a 90% cap of $720.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Labelled illustration. These inputs are chosen in the post, not printed as a claimant on the working-while page."
+      }
+    },
+    {
+      "id": "ebf612bc24f1",
+      "value": "90%",
+      "context": "Illustration, not a claimant: previous weekly earnings of $800 make a 90% cap of $720.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/working-while-claim.html",
+      "sourceName": "Employment and Social Development Canada: working while on claim",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of wwc.txt on 2026-12-03 states 90% for this fact."
+      }
+    },
+    {
+      "id": "881be5909fc5",
+      "value": "$720",
+      "context": "Illustration, not a claimant: previous weekly earnings of $800 make a 90% cap of $720.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Independent recompute in qa/figs/2026-12-03/checker-a/recheck.py, not the drafter model. Chosen inputs: previous weekly earnings 800 and an EI week of 400. Cap = 800 x 0.90 = 720. Earnings of 200, all under the cap: half is 100, EI left is 300, week total is 500, which is 100 more than the 400 week with no work. At the cap, half of 720 is 360, so EI left is 40 and the week total is 760. Earnings of 760 are 40 above the cap and remove that last 40. EI left is 0 and the week total stays 760."
+      }
+    },
+    {
+      "id": "8d99687ba54b",
+      "value": "$400",
+      "context": "A $400 EI week and $200 of earnings leaves $300 of EI, because half of $200 is $100, and the week totals $500.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Independent recompute in qa/figs/2026-12-03/checker-a/recheck.py, not the drafter model. Chosen inputs: previous weekly earnings 800 and an EI week of 400. Cap = 800 x 0.90 = 720. Earnings of 200, all under the cap: half is 100, EI left is 300, week total is 500, which is 100 more than the 400 week with no work. At the cap, half of 720 is 360, so EI left is 40 and the week total is 760. Earnings of 760 are 40 above the cap and remove that last 40. EI left is 0 and the week total stays 760."
+      }
+    },
+    {
+      "id": "15ff268cdb58",
+      "value": "$200",
+      "context": "A $400 EI week and $200 of earnings leaves $300 of EI, because half of $200 is $100, and the week totals $500.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Labelled illustration. These inputs are chosen in the post, not printed as a claimant on the working-while page."
+      }
+    },
+    {
+      "id": "a8e4e72f343a",
+      "value": "$300",
+      "context": "A $400 EI week and $200 of earnings leaves $300 of EI, because half of $200 is $100, and the week totals $500.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Independent recompute in qa/figs/2026-12-03/checker-a/recheck.py, not the drafter model. Chosen inputs: previous weekly earnings 800 and an EI week of 400. Cap = 800 x 0.90 = 720. Earnings of 200, all under the cap: half is 100, EI left is 300, week total is 500, which is 100 more than the 400 week with no work. At the cap, half of 720 is 360, so EI left is 40 and the week total is 760. Earnings of 760 are 40 above the cap and remove that last 40. EI left is 0 and the week total stays 760."
+      }
+    },
+    {
+      "id": "3d4c0c0e72a5",
+      "value": "$100,",
+      "context": "A $400 EI week and $200 of earnings leaves $300 of EI, because half of $200 is $100, and the week totals $500.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Independent recompute in qa/figs/2026-12-03/checker-a/recheck.py, not the drafter model. Chosen inputs: previous weekly earnings 800 and an EI week of 400. Cap = 800 x 0.90 = 720. Earnings of 200, all under the cap: half is 100, EI left is 300, week total is 500, which is 100 more than the 400 week with no work. At the cap, half of 720 is 360, so EI left is 40 and the week total is 760. Earnings of 760 are 40 above the cap and remove that last 40. EI left is 0 and the week total stays 760."
+      }
+    },
+    {
+      "id": "2e5d84b57d2f",
+      "value": "$500",
+      "context": "A $400 EI week and $200 of earnings leaves $300 of EI, because half of $200 is $100, and the week totals $500.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Independent recompute in qa/figs/2026-12-03/checker-a/recheck.py, not the drafter model. Chosen inputs: previous weekly earnings 800 and an EI week of 400. Cap = 800 x 0.90 = 720. Earnings of 200, all under the cap: half is 100, EI left is 300, week total is 500, which is 100 more than the 400 week with no work. At the cap, half of 720 is 360, so EI left is 40 and the week total is 760. Earnings of 760 are 40 above the cap and remove that last 40. EI left is 0 and the week total stays 760."
+      }
+    },
+    {
+      "id": "33cfc247eb8a",
+      "value": "$400",
+      "context": "The same $400 benefit is down to $40 at $720 of earnings.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Independent recompute in qa/figs/2026-12-03/checker-a/recheck.py, not the drafter model. Chosen inputs: previous weekly earnings 800 and an EI week of 400. Cap = 800 x 0.90 = 720. Earnings of 200, all under the cap: half is 100, EI left is 300, week total is 500, which is 100 more than the 400 week with no work. At the cap, half of 720 is 360, so EI left is 40 and the week total is 760. Earnings of 760 are 40 above the cap and remove that last 40. EI left is 0 and the week total stays 760."
+      }
+    },
+    {
+      "id": "6b4721bfc5b4",
+      "value": "$40",
+      "context": "The same $400 benefit is down to $40 at $720 of earnings.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Independent recompute in qa/figs/2026-12-03/checker-a/recheck.py, not the drafter model. Chosen inputs: previous weekly earnings 800 and an EI week of 400. Cap = 800 x 0.90 = 720. Earnings of 200, all under the cap: half is 100, EI left is 300, week total is 500, which is 100 more than the 400 week with no work. At the cap, half of 720 is 360, so EI left is 40 and the week total is 760. Earnings of 760 are 40 above the cap and remove that last 40. EI left is 0 and the week total stays 760."
+      }
+    },
+    {
+      "id": "bcfd2400e884",
+      "value": "$720",
+      "context": "The same $400 benefit is down to $40 at $720 of earnings.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Independent recompute in qa/figs/2026-12-03/checker-a/recheck.py, not the drafter model. Chosen inputs: previous weekly earnings 800 and an EI week of 400. Cap = 800 x 0.90 = 720. Earnings of 200, all under the cap: half is 100, EI left is 300, week total is 500, which is 100 more than the 400 week with no work. At the cap, half of 720 is 360, so EI left is 40 and the week total is 760. Earnings of 760 are 40 above the cap and remove that last 40. EI left is 0 and the week total stays 760."
+      }
+    },
+    {
+      "id": "2d7f2bf8f685",
+      "value": "$760",
+      "context": "At $760 of earnings the last $40 comes off dollar for dollar and the EI payment is gone, while the week's total stays $760.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Independent recompute in qa/figs/2026-12-03/checker-a/recheck.py, not the drafter model. Chosen inputs: previous weekly earnings 800 and an EI week of 400. Cap = 800 x 0.90 = 720. Earnings of 200, all under the cap: half is 100, EI left is 300, week total is 500, which is 100 more than the 400 week with no work. At the cap, half of 720 is 360, so EI left is 40 and the week total is 760. Earnings of 760 are 40 above the cap and remove that last 40. EI left is 0 and the week total stays 760."
+      }
+    },
+    {
+      "id": "4755b286e010",
+      "value": "$40",
+      "context": "At $760 of earnings the last $40 comes off dollar for dollar and the EI payment is gone, while the week's total stays $760.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Independent recompute in qa/figs/2026-12-03/checker-a/recheck.py, not the drafter model. Chosen inputs: previous weekly earnings 800 and an EI week of 400. Cap = 800 x 0.90 = 720. Earnings of 200, all under the cap: half is 100, EI left is 300, week total is 500, which is 100 more than the 400 week with no work. At the cap, half of 720 is 360, so EI left is 40 and the week total is 760. Earnings of 760 are 40 above the cap and remove that last 40. EI left is 0 and the week total stays 760."
+      }
+    },
+    {
+      "id": "4b775b927942",
+      "value": "$800",
+      "context": "Inputs we chose: $800 of previous weekly earnings and a $400 EI week before earnings.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Labelled illustration. These inputs are chosen in the post, not printed as a claimant on the working-while page."
+      }
+    },
+    {
+      "id": "3356aa942852",
+      "value": "$400",
+      "context": "Inputs we chose: $800 of previous weekly earnings and a $400 EI week before earnings.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Labelled illustration. These inputs are chosen in the post, not printed as a claimant on the working-while page."
+      }
+    },
+    {
+      "id": "be6f4b540752",
+      "value": "$720",
+      "context": "The $720 cap is 90% of $800.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Independent recompute in qa/figs/2026-12-03/checker-a/recheck.py, not the drafter model. Chosen inputs: previous weekly earnings 800 and an EI week of 400. Cap = 800 x 0.90 = 720. Earnings of 200, all under the cap: half is 100, EI left is 300, week total is 500, which is 100 more than the 400 week with no work. At the cap, half of 720 is 360, so EI left is 40 and the week total is 760. Earnings of 760 are 40 above the cap and remove that last 40. EI left is 0 and the week total stays 760."
+      }
+    },
+    {
+      "id": "9d9f7527ac10",
+      "value": "90%",
+      "context": "The $720 cap is 90% of $800.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/working-while-claim.html",
+      "sourceName": "Employment and Social Development Canada: working while on claim",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of wwc.txt on 2026-12-03 states 90% for this fact."
+      }
+    },
+    {
+      "id": "3c1f40884c4d",
+      "value": "$800",
+      "context": "The $720 cap is 90% of $800.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Labelled illustration. These inputs are chosen in the post, not printed as a claimant on the working-while page."
+      }
+    },
+    {
+      "id": "f91a76e3a8bc",
+      "value": "50",
+      "context": "How the published 50-cent rule treats one illustration week",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/working-while-claim.html",
+      "sourceName": "Employment and Social Development Canada: working while on claim",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of wwc.txt on 2026-12-03 states 50 for this fact."
+      }
+    },
+    {
+      "id": "3808170790e2",
+      "value": "$400",
+      "context": "Earnings in the week What the rule does EI left from $400 EI plus earnings",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Labelled illustration. These inputs are chosen in the post, not printed as a claimant on the working-while page."
+      }
+    },
+    {
+      "id": "380e22c40e52",
+      "value": "$400",
+      "context": "No work Nothing to deduct $400 $400",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Labelled illustration. These inputs are chosen in the post, not printed as a claimant on the working-while page."
+      }
+    },
+    {
+      "id": "0f6bd51f28f2",
+      "value": "$200",
+      "context": "$200 Under the $720 cap.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Labelled illustration. These inputs are chosen in the post, not printed as a claimant on the working-while page."
+      }
+    },
+    {
+      "id": "0d92c8fd462a",
+      "value": "$720",
+      "context": "$200 Under the $720 cap.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Independent recompute in qa/figs/2026-12-03/checker-a/recheck.py, not the drafter model. Chosen inputs: previous weekly earnings 800 and an EI week of 400. Cap = 800 x 0.90 = 720. Earnings of 200, all under the cap: half is 100, EI left is 300, week total is 500, which is 100 more than the 400 week with no work. At the cap, half of 720 is 360, so EI left is 40 and the week total is 760. Earnings of 760 are 40 above the cap and remove that last 40. EI left is 0 and the week total stays 760."
+      }
+    },
+    {
+      "id": "e30aa1f1d94d",
+      "value": "$200",
+      "context": "Half of $200 is $100. $300 $500",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Labelled illustration. These inputs are chosen in the post, not printed as a claimant on the working-while page."
+      }
+    },
+    {
+      "id": "73c3b146e9f2",
+      "value": "$100",
+      "context": "Half of $200 is $100. $300 $500",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Independent recompute in qa/figs/2026-12-03/checker-a/recheck.py, not the drafter model. Chosen inputs: previous weekly earnings 800 and an EI week of 400. Cap = 800 x 0.90 = 720. Earnings of 200, all under the cap: half is 100, EI left is 300, week total is 500, which is 100 more than the 400 week with no work. At the cap, half of 720 is 360, so EI left is 40 and the week total is 760. Earnings of 760 are 40 above the cap and remove that last 40. EI left is 0 and the week total stays 760."
+      }
+    },
+    {
+      "id": "3a93e949a2ff",
+      "value": "$300",
+      "context": "Half of $200 is $100. $300 $500",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Independent recompute in qa/figs/2026-12-03/checker-a/recheck.py, not the drafter model. Chosen inputs: previous weekly earnings 800 and an EI week of 400. Cap = 800 x 0.90 = 720. Earnings of 200, all under the cap: half is 100, EI left is 300, week total is 500, which is 100 more than the 400 week with no work. At the cap, half of 720 is 360, so EI left is 40 and the week total is 760. Earnings of 760 are 40 above the cap and remove that last 40. EI left is 0 and the week total stays 760."
+      }
+    },
+    {
+      "id": "96016543abc1",
+      "value": "$500",
+      "context": "Half of $200 is $100. $300 $500",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Independent recompute in qa/figs/2026-12-03/checker-a/recheck.py, not the drafter model. Chosen inputs: previous weekly earnings 800 and an EI week of 400. Cap = 800 x 0.90 = 720. Earnings of 200, all under the cap: half is 100, EI left is 300, week total is 500, which is 100 more than the 400 week with no work. At the cap, half of 720 is 360, so EI left is 40 and the week total is 760. Earnings of 760 are 40 above the cap and remove that last 40. EI left is 0 and the week total stays 760."
+      }
+    },
+    {
+      "id": "b3800b597e1c",
+      "value": "$720",
+      "context": "$720 At the cap.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Independent recompute in qa/figs/2026-12-03/checker-a/recheck.py, not the drafter model. Chosen inputs: previous weekly earnings 800 and an EI week of 400. Cap = 800 x 0.90 = 720. Earnings of 200, all under the cap: half is 100, EI left is 300, week total is 500, which is 100 more than the 400 week with no work. At the cap, half of 720 is 360, so EI left is 40 and the week total is 760. Earnings of 760 are 40 above the cap and remove that last 40. EI left is 0 and the week total stays 760."
+      }
+    },
+    {
+      "id": "64fc49237276",
+      "value": "$720",
+      "context": "Half of $720 is $360. $40 $760",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Independent recompute in qa/figs/2026-12-03/checker-a/recheck.py, not the drafter model. Chosen inputs: previous weekly earnings 800 and an EI week of 400. Cap = 800 x 0.90 = 720. Earnings of 200, all under the cap: half is 100, EI left is 300, week total is 500, which is 100 more than the 400 week with no work. At the cap, half of 720 is 360, so EI left is 40 and the week total is 760. Earnings of 760 are 40 above the cap and remove that last 40. EI left is 0 and the week total stays 760."
+      }
+    },
+    {
+      "id": "eb529c981384",
+      "value": "$360",
+      "context": "Half of $720 is $360. $40 $760",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Independent recompute in qa/figs/2026-12-03/checker-a/recheck.py, not the drafter model. Chosen inputs: previous weekly earnings 800 and an EI week of 400. Cap = 800 x 0.90 = 720. Earnings of 200, all under the cap: half is 100, EI left is 300, week total is 500, which is 100 more than the 400 week with no work. At the cap, half of 720 is 360, so EI left is 40 and the week total is 760. Earnings of 760 are 40 above the cap and remove that last 40. EI left is 0 and the week total stays 760."
+      }
+    },
+    {
+      "id": "c28fd6255f75",
+      "value": "$40",
+      "context": "Half of $720 is $360. $40 $760",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Independent recompute in qa/figs/2026-12-03/checker-a/recheck.py, not the drafter model. Chosen inputs: previous weekly earnings 800 and an EI week of 400. Cap = 800 x 0.90 = 720. Earnings of 200, all under the cap: half is 100, EI left is 300, week total is 500, which is 100 more than the 400 week with no work. At the cap, half of 720 is 360, so EI left is 40 and the week total is 760. Earnings of 760 are 40 above the cap and remove that last 40. EI left is 0 and the week total stays 760."
+      }
+    },
+    {
+      "id": "80a6d693a579",
+      "value": "$760",
+      "context": "Half of $720 is $360. $40 $760",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Independent recompute in qa/figs/2026-12-03/checker-a/recheck.py, not the drafter model. Chosen inputs: previous weekly earnings 800 and an EI week of 400. Cap = 800 x 0.90 = 720. Earnings of 200, all under the cap: half is 100, EI left is 300, week total is 500, which is 100 more than the 400 week with no work. At the cap, half of 720 is 360, so EI left is 40 and the week total is 760. Earnings of 760 are 40 above the cap and remove that last 40. EI left is 0 and the week total stays 760."
+      }
+    },
+    {
+      "id": "eb1c7a83c168",
+      "value": "$760",
+      "context": "$760 $40 above the cap, after the $360 already taken at the cap.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Independent recompute in qa/figs/2026-12-03/checker-a/recheck.py, not the drafter model. Chosen inputs: previous weekly earnings 800 and an EI week of 400. Cap = 800 x 0.90 = 720. Earnings of 200, all under the cap: half is 100, EI left is 300, week total is 500, which is 100 more than the 400 week with no work. At the cap, half of 720 is 360, so EI left is 40 and the week total is 760. Earnings of 760 are 40 above the cap and remove that last 40. EI left is 0 and the week total stays 760."
+      }
+    },
+    {
+      "id": "1a9dd7db08f3",
+      "value": "$40",
+      "context": "$760 $40 above the cap, after the $360 already taken at the cap.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Independent recompute in qa/figs/2026-12-03/checker-a/recheck.py, not the drafter model. Chosen inputs: previous weekly earnings 800 and an EI week of 400. Cap = 800 x 0.90 = 720. Earnings of 200, all under the cap: half is 100, EI left is 300, week total is 500, which is 100 more than the 400 week with no work. At the cap, half of 720 is 360, so EI left is 40 and the week total is 760. Earnings of 760 are 40 above the cap and remove that last 40. EI left is 0 and the week total stays 760."
+      }
+    },
+    {
+      "id": "754556aecabb",
+      "value": "$360",
+      "context": "$760 $40 above the cap, after the $360 already taken at the cap.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Independent recompute in qa/figs/2026-12-03/checker-a/recheck.py, not the drafter model. Chosen inputs: previous weekly earnings 800 and an EI week of 400. Cap = 800 x 0.90 = 720. Earnings of 200, all under the cap: half is 100, EI left is 300, week total is 500, which is 100 more than the 400 week with no work. At the cap, half of 720 is 360, so EI left is 40 and the week total is 760. Earnings of 760 are 40 above the cap and remove that last 40. EI left is 0 and the week total stays 760."
+      }
+    },
+    {
+      "id": "f064c9dca17f",
+      "value": "$760",
+      "context": "None $760",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Independent recompute in qa/figs/2026-12-03/checker-a/recheck.py, not the drafter model. Chosen inputs: previous weekly earnings 800 and an EI week of 400. Cap = 800 x 0.90 = 720. Earnings of 200, all under the cap: half is 100, EI left is 300, week total is 500, which is 100 more than the 400 week with no work. At the cap, half of 720 is 360, so EI left is 40 and the week total is 760. Earnings of 760 are 40 above the cap and remove that last 40. EI left is 0 and the week total stays 760."
+      }
+    },
+    {
+      "id": "86c0f90b5f36",
+      "value": "$720",
+      "context": "Moving from $720 of earnings to $760 does not raise the week's total.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Independent recompute in qa/figs/2026-12-03/checker-a/recheck.py, not the drafter model. Chosen inputs: previous weekly earnings 800 and an EI week of 400. Cap = 800 x 0.90 = 720. Earnings of 200, all under the cap: half is 100, EI left is 300, week total is 500, which is 100 more than the 400 week with no work. At the cap, half of 720 is 360, so EI left is 40 and the week total is 760. Earnings of 760 are 40 above the cap and remove that last 40. EI left is 0 and the week total stays 760."
+      }
+    },
+    {
+      "id": "aa4da4ab3d83",
+      "value": "$760",
+      "context": "Moving from $720 of earnings to $760 does not raise the week's total.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Independent recompute in qa/figs/2026-12-03/checker-a/recheck.py, not the drafter model. Chosen inputs: previous weekly earnings 800 and an EI week of 400. Cap = 800 x 0.90 = 720. Earnings of 200, all under the cap: half is 100, EI left is 300, week total is 500, which is 100 more than the 400 week with no work. At the cap, half of 720 is 360, so EI left is 40 and the week total is 760. Earnings of 760 are 40 above the cap and remove that last 40. EI left is 0 and the week total stays 760."
+      }
+    },
+    {
+      "id": "42e03e5b8038",
+      "value": "$40",
+      "context": "The extra $40 of earnings replaces the last $40 of EI, one for one.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Independent recompute in qa/figs/2026-12-03/checker-a/recheck.py, not the drafter model. Chosen inputs: previous weekly earnings 800 and an EI week of 400. Cap = 800 x 0.90 = 720. Earnings of 200, all under the cap: half is 100, EI left is 300, week total is 500, which is 100 more than the 400 week with no work. At the cap, half of 720 is 360, so EI left is 40 and the week total is 760. Earnings of 760 are 40 above the cap and remove that last 40. EI left is 0 and the week total stays 760."
+      }
+    },
+    {
+      "id": "2eb4506efd0e",
+      "value": "90%",
+      "context": "That is what \"dollar for dollar\" means once you are past 90%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/working-while-claim.html",
+      "sourceName": "Employment and Social Development Canada: working while on claim",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of wwc.txt on 2026-12-03 states 90% for this fact."
+      }
+    },
+    {
+      "id": "3978aa21ac46",
+      "value": "$200",
+      "context": "Below the cap, the $200 row is the other shape: half the earnings stay inside the EI payment, so the week totals $500, which is $100 more than the $400 you would have had with no work.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Labelled illustration. These inputs are chosen in the post, not printed as a claimant on the working-while page."
+      }
+    },
+    {
+      "id": "7e07e8acf4ff",
+      "value": "$500,",
+      "context": "Below the cap, the $200 row is the other shape: half the earnings stay inside the EI payment, so the week totals $500, which is $100 more than the $400 you would have had with no work.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Independent recompute in qa/figs/2026-12-03/checker-a/recheck.py, not the drafter model. Chosen inputs: previous weekly earnings 800 and an EI week of 400. Cap = 800 x 0.90 = 720. Earnings of 200, all under the cap: half is 100, EI left is 300, week total is 500, which is 100 more than the 400 week with no work. At the cap, half of 720 is 360, so EI left is 40 and the week total is 760. Earnings of 760 are 40 above the cap and remove that last 40. EI left is 0 and the week total stays 760."
+      }
+    },
+    {
+      "id": "7fac7156601e",
+      "value": "$100",
+      "context": "Below the cap, the $200 row is the other shape: half the earnings stay inside the EI payment, so the week totals $500, which is $100 more than the $400 you would have had with no work.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Independent recompute in qa/figs/2026-12-03/checker-a/recheck.py, not the drafter model. Chosen inputs: previous weekly earnings 800 and an EI week of 400. Cap = 800 x 0.90 = 720. Earnings of 200, all under the cap: half is 100, EI left is 300, week total is 500, which is 100 more than the 400 week with no work. At the cap, half of 720 is 360, so EI left is 40 and the week total is 760. Earnings of 760 are 40 above the cap and remove that last 40. EI left is 0 and the week total stays 760."
+      }
+    },
+    {
+      "id": "9d83e7a3d814",
+      "value": "$400",
+      "context": "Below the cap, the $200 row is the other shape: half the earnings stay inside the EI payment, so the week totals $500, which is $100 more than the $400 you would have had with no work.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Independent recompute in qa/figs/2026-12-03/checker-a/recheck.py, not the drafter model. Chosen inputs: previous weekly earnings 800 and an EI week of 400. Cap = 800 x 0.90 = 720. Earnings of 200, all under the cap: half is 100, EI left is 300, week total is 500, which is 100 more than the 400 week with no work. At the cap, half of 720 is 360, so EI left is 40 and the week total is 760. Earnings of 760 are 40 above the cap and remove that last 40. EI left is 0 and the week total stays 760."
+      }
+    },
+    {
+      "id": "d51a86bdf411",
+      "value": "$760",
+      "context": "The $760 row is the earnings level that uses up this illustration's $400 benefit.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Independent recompute in qa/figs/2026-12-03/checker-a/recheck.py, not the drafter model. Chosen inputs: previous weekly earnings 800 and an EI week of 400. Cap = 800 x 0.90 = 720. Earnings of 200, all under the cap: half is 100, EI left is 300, week total is 500, which is 100 more than the 400 week with no work. At the cap, half of 720 is 360, so EI left is 40 and the week total is 760. Earnings of 760 are 40 above the cap and remove that last 40. EI left is 0 and the week total stays 760."
+      }
+    },
+    {
+      "id": "6f3eb8f9b8be",
+      "value": "$400",
+      "context": "The $760 row is the earnings level that uses up this illustration's $400 benefit.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Labelled illustration. These inputs are chosen in the post, not printed as a claimant on the working-while page."
+      }
+    },
+    {
+      "id": "1d08e61490ab",
+      "value": "$720",
+      "context": "Half of the $720 cap is $360, which leaves $40 of EI, and the next $40 of earnings removes that $40.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Independent recompute in qa/figs/2026-12-03/checker-a/recheck.py, not the drafter model. Chosen inputs: previous weekly earnings 800 and an EI week of 400. Cap = 800 x 0.90 = 720. Earnings of 200, all under the cap: half is 100, EI left is 300, week total is 500, which is 100 more than the 400 week with no work. At the cap, half of 720 is 360, so EI left is 40 and the week total is 760. Earnings of 760 are 40 above the cap and remove that last 40. EI left is 0 and the week total stays 760."
+      }
+    },
+    {
+      "id": "9437122ca233",
+      "value": "$360,",
+      "context": "Half of the $720 cap is $360, which leaves $40 of EI, and the next $40 of earnings removes that $40.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Independent recompute in qa/figs/2026-12-03/checker-a/recheck.py, not the drafter model. Chosen inputs: previous weekly earnings 800 and an EI week of 400. Cap = 800 x 0.90 = 720. Earnings of 200, all under the cap: half is 100, EI left is 300, week total is 500, which is 100 more than the 400 week with no work. At the cap, half of 720 is 360, so EI left is 40 and the week total is 760. Earnings of 760 are 40 above the cap and remove that last 40. EI left is 0 and the week total stays 760."
+      }
+    },
+    {
+      "id": "56fca2560970",
+      "value": "$40",
+      "context": "Half of the $720 cap is $360, which leaves $40 of EI, and the next $40 of earnings removes that $40.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Independent recompute in qa/figs/2026-12-03/checker-a/recheck.py, not the drafter model. Chosen inputs: previous weekly earnings 800 and an EI week of 400. Cap = 800 x 0.90 = 720. Earnings of 200, all under the cap: half is 100, EI left is 300, week total is 500, which is 100 more than the 400 week with no work. At the cap, half of 720 is 360, so EI left is 40 and the week total is 760. Earnings of 760 are 40 above the cap and remove that last 40. EI left is 0 and the week total stays 760."
+      }
+    },
+    {
+      "id": "c76702d51899",
+      "value": "$760",
+      "context": "Earnings higher than $760 are not given an EI result here.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Independent recompute in qa/figs/2026-12-03/checker-a/recheck.py, not the drafter model. Chosen inputs: previous weekly earnings 800 and an EI week of 400. Cap = 800 x 0.90 = 720. Earnings of 200, all under the cap: half is 100, EI left is 300, week total is 500, which is 100 more than the 400 week with no work. At the cap, half of 720 is 360, so EI left is 40 and the week total is 760. Earnings of 760 are 40 above the cap and remove that last 40. EI left is 0 and the week total stays 760."
+      }
+    },
+    {
+      "id": "37c484acb747",
+      "value": "$760",
+      "context": "A full week of work is a different stop, in the next section, and it does not depend on clearing $760.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Independent recompute in qa/figs/2026-12-03/checker-a/recheck.py, not the drafter model. Chosen inputs: previous weekly earnings 800 and an EI week of 400. Cap = 800 x 0.90 = 720. Earnings of 200, all under the cap: half is 100, EI left is 300, week total is 500, which is 100 more than the 400 week with no work. At the cap, half of 720 is 360, so EI left is 40 and the week total is 760. Earnings of 760 are 40 above the cap and remove that last 40. EI left is 0 and the week total stays 760."
+      }
+    },
+    {
+      "id": "546651091f6a",
+      "value": "90%",
+      "context": "The page does not say how many hours, or which days, make a week \"full.\" The parenthetical \"roughly four and a half days\" is attached to the 90% cap, not offered as the definition of a full week.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/working-while-claim.html",
+      "sourceName": "Employment and Social Development Canada: working while on claim",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of wwc.txt on 2026-12-03 states 90% for this fact."
+      }
+    },
+    {
+      "id": "3dcde05b1210",
+      "value": "38.5",
+      "context": "The page's own example is 38.5 hours entered as 38.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/employment-insurance-reporting.html",
+      "sourceName": "Service Canada: Employment Insurance reporting",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of rep.txt on 2026-12-03 states 38.5 for this fact."
+      }
+    },
+    {
+      "id": "0ce7f9c23e7d",
+      "value": "38",
+      "context": "The page's own example is 38.5 hours entered as 38.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/employment-insurance-reporting.html",
+      "sourceName": "Service Canada: Employment Insurance reporting",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of rep.txt on 2026-12-03 states 38 for this fact."
+      }
+    },
+    {
+      "id": "46b6a8541f16",
+      "value": "$125.49",
+      "context": "The page's own examples are $125.49 entered as $125, and $125.50 entered as $126.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/employment-insurance-reporting.html",
+      "sourceName": "Service Canada: Employment Insurance reporting",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of rep.txt on 2026-12-03 states $125.49 for this fact."
+      }
+    },
+    {
+      "id": "9f51a2807ba0",
+      "value": "$125,",
+      "context": "The page's own examples are $125.49 entered as $125, and $125.50 entered as $126.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/employment-insurance-reporting.html",
+      "sourceName": "Service Canada: Employment Insurance reporting",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of rep.txt on 2026-12-03 states $125, for this fact."
+      }
+    },
+    {
+      "id": "298fc6a0b36e",
+      "value": "$125.50",
+      "context": "The page's own examples are $125.49 entered as $125, and $125.50 entered as $126.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/employment-insurance-reporting.html",
+      "sourceName": "Service Canada: Employment Insurance reporting",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of rep.txt on 2026-12-03 states $125.50 for this fact."
+      }
+    },
+    {
+      "id": "87fdd0cec3ec",
+      "value": "$126",
+      "context": "The page's own examples are $125.49 entered as $125, and $125.50 entered as $126.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/employment-insurance-reporting.html",
+      "sourceName": "Service Canada: Employment Insurance reporting",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of rep.txt on 2026-12-03 states $126 for this fact."
+      }
+    },
+    {
+      "id": "6435ad1f7dc9",
+      "value": "50",
+      "context": "The 50-cent rule then runs on the dollars you actually report.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/working-while-claim.html",
+      "sourceName": "Employment and Social Development Canada: working while on claim",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of wwc.txt on 2026-12-03 states 50 for this fact."
+      }
+    },
+    {
+      "id": "9c0c67089c44",
+      "value": "10",
+      "context": "If you stay on an internet page for more than 10 minutes, the page says you will be disconnected.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/employment-insurance-reporting.html",
+      "sourceName": "Service Canada: Employment Insurance reporting",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of rep.txt on 2026-12-03 states 10 for this fact."
+      }
+    },
+    {
+      "id": "3bdec0eab86f",
+      "value": "50",
+      "context": "The working-while page does not carve self-employment out of the 50-cent rule.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/working-while-claim.html",
+      "sourceName": "Employment and Social Development Canada: working while on claim",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of wwc.txt on 2026-12-03 states 50 for this fact."
+      }
+    },
+    {
+      "id": "0ff4f7987f7c",
+      "value": "50",
+      "context": "Does paid sick leave follow the same 50 cents?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/working-while-claim-exception.html",
+      "sourceName": "Employment and Social Development Canada: Premium Reduction Program exception",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of exc.txt on 2026-12-03 states 50 for this fact."
+      }
+    },
+    {
+      "id": "28b57080350d",
+      "value": "50",
+      "context": "If EI sickness and those payments land in the same week, and the employer is in the program, all of those earnings are deducted from the EI payment, rather than at 50 cents per dollar.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/working-while-claim.html",
+      "sourceName": "Employment and Social Development Canada: working while on claim",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of wwc.txt on 2026-12-03 states 50 for this fact."
+      }
+    },
+    {
+      "id": "bd999d5a0584",
+      "value": "50",
+      "context": "If the employer is not in the program, the page says the default 50-cents-for-every-dollar rule applies.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/working-while-claim.html",
+      "sourceName": "Employment and Social Development Canada: working while on claim",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of wwc.txt on 2026-12-03 states 50 for this fact."
+      }
+    },
+    {
+      "id": "4034d5d5ec8b",
+      "value": "50",
+      "context": "Ordinary wages stay on the 50-cent rule up to the cap.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/working-while-claim.html",
+      "sourceName": "Employment and Social Development Canada: working while on claim",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of wwc.txt on 2026-12-03 states 50 for this fact."
+      }
+    },
+    {
+      "id": "42573a215014",
+      "value": "3%",
+      "context": "The page sets that interest at the Bank of Canada average rate plus 3%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/while-receiving.html",
+      "sourceName": "Service Canada: EI regular benefits, while on EI",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of while.txt on 2026-12-03 states 3% for this fact."
+      }
+    },
+    {
+      "id": "58c200504f84",
+      "value": "50",
+      "context": "The working-while page keeps 50 cents of EI for every dollar earned, up to 90% of previous weekly earnings, and then deducts dollar for dollar.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/working-while-claim.html",
+      "sourceName": "Employment and Social Development Canada: working while on claim",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of wwc.txt on 2026-12-03 states 50 for this fact."
+      }
+    },
+    {
+      "id": "f8c574ddff8a",
+      "value": "90%",
+      "context": "The working-while page keeps 50 cents of EI for every dollar earned, up to 90% of previous weekly earnings, and then deducts dollar for dollar.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/working-while-claim.html",
+      "sourceName": "Employment and Social Development Canada: working while on claim",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of wwc.txt on 2026-12-03 states 90% for this fact."
+      }
+    },
+    {
+      "id": "53859823e4c3",
+      "value": "50",
+      "context": "The regular-benefits page states the 50-cent rule for regular benefits after the waiting period, measured against the weekly insurable earnings used to calculate the benefit.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/while-receiving.html",
+      "sourceName": "Service Canada: EI regular benefits, while on EI",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of while.txt on 2026-12-03 states 50 for this fact."
+      }
+    },
+    {
+      "id": "bb1726120a62",
+      "value": "3%",
+      "context": "A knowing false statement can draw a penalty, which the regular-benefits page describes as up to three times the overpayment or the weekly rate, and interest at the Bank of Canada average rate plus 3% when the debt comes from that kind of statement.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/while-receiving.html",
+      "sourceName": "Service Canada: EI regular benefits, while on EI",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of while.txt on 2026-12-03 states 3% for this fact."
+      }
+    }
+  ]
+}

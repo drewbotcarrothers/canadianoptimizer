@@ -1,0 +1,2310 @@
+{
+  "slug": "record-of-employment-roe-canada",
+  "publishDate": "2026-12-03",
+  "figures": [
+    {
+      "id": "457b3dc2f3e5",
+      "value": "13",
+      "context": "For a monthly pay period, or 13 pay periods a year, the deadline is the earlier of five calendar days after that pay period ends or 15 calendar days after the interruption starts.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment form",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of guide.txt on 2026-12-03 states 13 for this fact."
+      }
+    },
+    {
+      "id": "5b4887f46105",
+      "value": "15",
+      "context": "For a monthly pay period, or 13 pay periods a year, the deadline is the earlier of five calendar days after that pay period ends or 15 calendar days after the interruption starts.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment form",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of guide.txt on 2026-12-03 states 15 for this fact."
+      }
+    },
+    {
+      "id": "207db4a6d79b",
+      "value": "16",
+      "context": "Block 16 is the reason.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of guide.txt on 2026-12-03 states 16 for this fact."
+      }
+    },
+    {
+      "id": "93ccb5116108",
+      "value": "420",
+      "context": "The hours required run from 420 to 700, depending on the regional unemployment rate, before any violation.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 420 for this fact."
+      }
+    },
+    {
+      "id": "ac5a8a9adf1a",
+      "value": "700",
+      "context": "The hours required run from 420 to 700, depending on the regional unemployment rate, before any violation.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 700 for this fact."
+      }
+    },
+    {
+      "id": "f4ff61e48e54",
+      "value": "11",
+      "context": "Service Canada keeps ROEs for 11 years.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/ei-roe.html",
+      "sourceName": "Service Canada: record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of roe.txt on 2026-12-03 states 11 for this fact."
+      }
+    },
+    {
+      "id": "df50e7fc85db",
+      "value": "40%",
+      "context": "The guide's examples are an employee who does not deal at arm's length with the employer, and an employee of a corporation who controls more than 40% of the voting shares.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "The ROE guide labels this passage as its own example, and the post says so. The digits match that example."
+      }
+    },
+    {
+      "id": "8701842a805f",
+      "value": "18",
+      "context": "A comment in Block 18 pulls the form out of automated processing, and an officer reviews it by hand.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of guide.txt on 2026-12-03 states 18 for this fact."
+      }
+    },
+    {
+      "id": "95fb19df590b",
+      "value": "60%",
+      "context": "If salary falls below 60% of regular weekly earnings because of illness, injury or quarantine, pregnancy or maternity, care of a newborn or a newly placed child, or care of a critically ill or injured family member, the interruption starts on the Sunday of the week the salary falls below 60%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of guide.txt on 2026-12-03 states 60% for this fact."
+      }
+    },
+    {
+      "id": "673f0e1115fc",
+      "value": "40",
+      "context": "The guide's example is Julio, who usually works 40 hours for $1,000 and, while ill, works 16 hours for $400, which is 40% of his usual week.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "The ROE guide labels this passage as its own example, and the post says so. The digits match that example."
+      }
+    },
+    {
+      "id": "99b47ec00333",
+      "value": "$1,000",
+      "context": "The guide's example is Julio, who usually works 40 hours for $1,000 and, while ill, works 16 hours for $400, which is 40% of his usual week.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "The ROE guide labels this passage as its own example, and the post says so. The digits match that example."
+      }
+    },
+    {
+      "id": "d4968e8f0a4c",
+      "value": "16",
+      "context": "The guide's example is Julio, who usually works 40 hours for $1,000 and, while ill, works 16 hours for $400, which is 40% of his usual week.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "The ROE guide labels this passage as its own example, and the post says so. The digits match that example."
+      }
+    },
+    {
+      "id": "7ad547489fac",
+      "value": "$400,",
+      "context": "The guide's example is Julio, who usually works 40 hours for $1,000 and, while ill, works 16 hours for $400, which is 40% of his usual week.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "The ROE guide labels this passage as its own example, and the post says so. The digits match that example."
+      }
+    },
+    {
+      "id": "1fbceea1af19",
+      "value": "40%",
+      "context": "The guide's example is Julio, who usually works 40 hours for $1,000 and, while ill, works 16 hours for $400, which is 40% of his usual week.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "The ROE guide labels this passage as its own example, and the post says so. The digits match that example."
+      }
+    },
+    {
+      "id": "dcea1ee1a2f7",
+      "value": "$400",
+      "context": "The Sunday of that $400 week is the first day of his interruption.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of guide.txt on 2026-12-03 states $400 for this fact."
+      }
+    },
+    {
+      "id": "eb26c6a7fd58",
+      "value": "10",
+      "context": "A firefighter's 10 days off after four consecutive 24-hour days, or a miner's 7 days off after 14 consecutive 12-hour days, is a non-standard schedule, not an interruption.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment form",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of guide.txt on 2026-12-03 states 10 for this fact."
+      }
+    },
+    {
+      "id": "909881311b4f",
+      "value": "24",
+      "context": "A firefighter's 10 days off after four consecutive 24-hour days, or a miner's 7 days off after 14 consecutive 12-hour days, is a non-standard schedule, not an interruption.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment form",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of guide.txt on 2026-12-03 states 24 for this fact."
+      }
+    },
+    {
+      "id": "1ad6976a09b3",
+      "value": "14",
+      "context": "A firefighter's 10 days off after four consecutive 24-hour days, or a miner's 7 days off after 14 consecutive 12-hour days, is a non-standard schedule, not an interruption.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment form",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of guide.txt on 2026-12-03 states 14 for this fact."
+      }
+    },
+    {
+      "id": "8863dc2f6061",
+      "value": "12",
+      "context": "A firefighter's 10 days off after four consecutive 24-hour days, or a miner's 7 days off after 14 consecutive 12-hour days, is a non-standard schedule, not an interruption.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment form",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of guide.txt on 2026-12-03 states 12 for this fact."
+      }
+    },
+    {
+      "id": "ce1e0a7768e9",
+      "value": "20%",
+      "context": "A self-funded leave, such as the guide's example of four years of work with 20% of salary deferred to fund a fifth year off, is not an interruption unless one side breaks the agreement.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "The ROE guide labels this passage as its own example, and the post says so. The digits match that example."
+      }
+    },
+    {
+      "id": "c6d183de138d",
+      "value": "30",
+      "context": "One is required when the employee asks and an interruption has occurred, when the employee is no longer on the active list, when Service Canada asks, or when the employee has had no work and no insurable earnings for 30 days.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of guide.txt on 2026-12-03 states 30 for this fact."
+      }
+    },
+    {
+      "id": "cd13c6d16f8d",
+      "value": "13",
+      "context": "For a monthly pay period, or 13 pay periods a year, the deadline is the earlier of five calendar days after that pay period ends, or 15 calendar days after the first day of the interruption.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of guide.txt on 2026-12-03 states 13 for this fact."
+      }
+    },
+    {
+      "id": "2b58136d281e",
+      "value": "15",
+      "context": "For a monthly pay period, or 13 pay periods a year, the deadline is the earlier of five calendar days after that pay period ends, or 15 calendar days after the first day of the interruption.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of guide.txt on 2026-12-03 states 15 for this fact."
+      }
+    },
+    {
+      "id": "0539b5334774",
+      "value": "March 1, 2022",
+      "context": "The guide's monthly example is Peter, who stops on March 1, 2022, in a March pay period: five days after March 31 is April 5, 2022, and 15 days after March 1 is March 16, 2022, so the ROE is due March 16, 2022, the earlier date.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "The ROE guide labels this passage as its own example, and the post says so. The digits match that example."
+      }
+    },
+    {
+      "id": "8e547626d9c2",
+      "value": "March 31",
+      "context": "The guide's monthly example is Peter, who stops on March 1, 2022, in a March pay period: five days after March 31 is April 5, 2022, and 15 days after March 1 is March 16, 2022, so the ROE is due March 16, 2022, the earlier date.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "The ROE guide labels this passage as its own example, and the post says so. The digits match that example."
+      }
+    },
+    {
+      "id": "9c17b1a10ece",
+      "value": "April 5, 2022",
+      "context": "The guide's monthly example is Peter, who stops on March 1, 2022, in a March pay period: five days after March 31 is April 5, 2022, and 15 days after March 1 is March 16, 2022, so the ROE is due March 16, 2022, the earlier date.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "The ROE guide labels this passage as its own example, and the post says so. The digits match that example."
+      }
+    },
+    {
+      "id": "57bb3af223f8",
+      "value": "15",
+      "context": "The guide's monthly example is Peter, who stops on March 1, 2022, in a March pay period: five days after March 31 is April 5, 2022, and 15 days after March 1 is March 16, 2022, so the ROE is due March 16, 2022, the earlier date.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "The ROE guide labels this passage as its own example, and the post says so. The digits match that example."
+      }
+    },
+    {
+      "id": "6d59755be2b3",
+      "value": "March 1",
+      "context": "The guide's monthly example is Peter, who stops on March 1, 2022, in a March pay period: five days after March 31 is April 5, 2022, and 15 days after March 1 is March 16, 2022, so the ROE is due March 16, 2022, the earlier date.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "The ROE guide labels this passage as its own example, and the post says so. The digits match that example."
+      }
+    },
+    {
+      "id": "3490a4858d31",
+      "value": "March 16, 2022",
+      "context": "The guide's monthly example is Peter, who stops on March 1, 2022, in a March pay period: five days after March 31 is April 5, 2022, and 15 days after March 1 is March 16, 2022, so the ROE is due March 16, 2022, the earlier date.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "The ROE guide labels this passage as its own example, and the post says so. The digits match that example."
+      }
+    },
+    {
+      "id": "521c0eacf507",
+      "value": "1200",
+      "context": "The record-of-employment page says ROE Web can submit up to 1200 ROEs at once.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/ei-roe.html",
+      "sourceName": "Service Canada: record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of roe.txt on 2026-12-03 states 1200 for this fact."
+      }
+    },
+    {
+      "id": "49645f5d991d",
+      "value": "11",
+      "context": "ROE Web lets the employer view, amend and print for that same 11-year period, and the ROE Web user guide says an ROE can be amended if it was issued in the last 12 years, once it has a serial number.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/ei-roe.html",
+      "sourceName": "Service Canada: record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of roe.txt on 2026-12-03 states 11 for this fact."
+      }
+    },
+    {
+      "id": "424a962cec16",
+      "value": "12",
+      "context": "ROE Web lets the employer view, amend and print for that same 11-year period, and the ROE Web user guide says an ROE can be amended if it was issued in the last 12 years, once it has a serial number.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/completing-single-roe.html",
+      "sourceName": "Service Canada: ROE Web user guide",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of web.txt on 2026-12-03 states 12 for this fact."
+      }
+    },
+    {
+      "id": "f589f6831547",
+      "value": "15",
+      "context": "The record-of-employment page asks for the business name, phone and address, the 15-character payroll account number, the employee's name and social insurance number, the year, the reason for the request, and a signature.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/ei-roe.html",
+      "sourceName": "Service Canada: record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of roe.txt on 2026-12-03 states 15 for this fact."
+      }
+    },
+    {
+      "id": "36e8436a48e5",
+      "value": "14000",
+      "context": "The address it prints is Record of employment copy request, Service Canada, PO Box 14000, Bathurst NB, E2A 5A3, and the fax is 506-548-7149.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/ei-roe.html",
+      "sourceName": "Service Canada: record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Eligibility grid. The page prints a thousands separator; the post uses the same digits without one."
+      }
+    },
+    {
+      "id": "0dac2068a0df",
+      "value": "506",
+      "context": "The address it prints is Record of employment copy request, Service Canada, PO Box 14000, Bathurst NB, E2A 5A3, and the fax is 506-548-7149.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/ei-roe.html",
+      "sourceName": "Service Canada: record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of roe.txt on 2026-12-03 states 506 for this fact."
+      }
+    },
+    {
+      "id": "fa60bd418481",
+      "value": "16",
+      "context": "Block 16 reason codes from the ROE guide, and the claim rule on the Service Canada page that states one",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of guide.txt on 2026-12-03 states 16 for this fact."
+      }
+    },
+    {
+      "id": "cb397d9285de",
+      "value": "18",
+      "context": "Paper forms need a Block 18 comment.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of guide.txt on 2026-12-03 states 18 for this fact."
+      }
+    },
+    {
+      "id": "a9c64d464438",
+      "value": "18",
+      "context": "A paper form for an approved reduction says so in Block 18.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of guide.txt on 2026-12-03 states 18 for this fact."
+      }
+    },
+    {
+      "id": "665cd4746181",
+      "value": "18",
+      "context": "Explain it in Block 18.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of guide.txt on 2026-12-03 states 18 for this fact."
+      }
+    },
+    {
+      "id": "a7f73ee2e3ef",
+      "value": "18",
+      "context": "A Block 18 comment takes the ROE out of automated processing.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of guide.txt on 2026-12-03 states 18 for this fact."
+      }
+    },
+    {
+      "id": "0ec94c40a6f6",
+      "value": "18",
+      "context": "That probation note goes in Block 18 on paper, or in the ROE Web option.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of guide.txt on 2026-12-03 states 18 for this fact."
+      }
+    },
+    {
+      "id": "4a96f1878701",
+      "value": "53",
+      "context": "Weekly 53 27",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of guide.txt on 2026-12-03 states 53 for this fact."
+      }
+    },
+    {
+      "id": "4e22b4dc509e",
+      "value": "27",
+      "context": "Weekly 53 27",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of guide.txt on 2026-12-03 states 27 for this fact."
+      }
+    },
+    {
+      "id": "1a1cd9737462",
+      "value": "27",
+      "context": "Biweekly 27 14",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of guide.txt on 2026-12-03 states 27 for this fact."
+      }
+    },
+    {
+      "id": "ff102da96914",
+      "value": "14",
+      "context": "Biweekly 27 14",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of guide.txt on 2026-12-03 states 14 for this fact."
+      }
+    },
+    {
+      "id": "bd065c224133",
+      "value": "25",
+      "context": "Semi-monthly, including non-standard 25 13",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of guide.txt on 2026-12-03 states 25 for this fact."
+      }
+    },
+    {
+      "id": "4a5ec3affd4c",
+      "value": "13",
+      "context": "Semi-monthly, including non-standard 25 13",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of guide.txt on 2026-12-03 states 13 for this fact."
+      }
+    },
+    {
+      "id": "722e66aedd96",
+      "value": "13",
+      "context": "Monthly, including non-standard 13 7",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of guide.txt on 2026-12-03 states 13 for this fact."
+      }
+    },
+    {
+      "id": "92243a8e7667",
+      "value": "13",
+      "context": "13 pay periods a year 14 7",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of guide.txt on 2026-12-03 states 13 for this fact."
+      }
+    },
+    {
+      "id": "5a65b1d395af",
+      "value": "14",
+      "context": "13 pay periods a year 14 7",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of guide.txt on 2026-12-03 states 14 for this fact."
+      }
+    },
+    {
+      "id": "f869a38cbc9a",
+      "value": "27",
+      "context": "On a paper ROE there are 27 fields, which covers 27 weekly pay periods, 14 biweekly, 13 semi-monthly, or 7 monthly.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of guide.txt on 2026-12-03 states 27 for this fact."
+      }
+    },
+    {
+      "id": "86b84da57971",
+      "value": "14",
+      "context": "On a paper ROE there are 27 fields, which covers 27 weekly pay periods, 14 biweekly, 13 semi-monthly, or 7 monthly.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of guide.txt on 2026-12-03 states 14 for this fact."
+      }
+    },
+    {
+      "id": "efa1db2c10b0",
+      "value": "13",
+      "context": "On a paper ROE there are 27 fields, which covers 27 weekly pay periods, 14 biweekly, 13 semi-monthly, or 7 monthly.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of guide.txt on 2026-12-03 states 13 for this fact."
+      }
+    },
+    {
+      "id": "3ffe56382d07",
+      "value": "53",
+      "context": "An electronic ROE asks for the equivalent of 53 weeks: 53 weekly pay periods, 27 biweekly, 25 semi-monthly, 13 monthly, or 14 pay periods when the employer pays 13 times a year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of guide.txt on 2026-12-03 states 53 for this fact."
+      }
+    },
+    {
+      "id": "1a66165ab423",
+      "value": "27",
+      "context": "An electronic ROE asks for the equivalent of 53 weeks: 53 weekly pay periods, 27 biweekly, 25 semi-monthly, 13 monthly, or 14 pay periods when the employer pays 13 times a year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of guide.txt on 2026-12-03 states 27 for this fact."
+      }
+    },
+    {
+      "id": "34c5c0e6f5b4",
+      "value": "25",
+      "context": "An electronic ROE asks for the equivalent of 53 weeks: 53 weekly pay periods, 27 biweekly, 25 semi-monthly, 13 monthly, or 14 pay periods when the employer pays 13 times a year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of guide.txt on 2026-12-03 states 25 for this fact."
+      }
+    },
+    {
+      "id": "04efcac60793",
+      "value": "13",
+      "context": "An electronic ROE asks for the equivalent of 53 weeks: 53 weekly pay periods, 27 biweekly, 25 semi-monthly, 13 monthly, or 14 pay periods when the employer pays 13 times a year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of guide.txt on 2026-12-03 states 13 for this fact."
+      }
+    },
+    {
+      "id": "0fb13d474a61",
+      "value": "14",
+      "context": "An electronic ROE asks for the equivalent of 53 weeks: 53 weekly pay periods, 27 biweekly, 25 semi-monthly, 13 monthly, or 14 pay periods when the employer pays 13 times a year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of guide.txt on 2026-12-03 states 14 for this fact."
+      }
+    },
+    {
+      "id": "3d2e117725ed",
+      "value": "14",
+      "context": "The guide's Variable Best Weeks section says the weekly benefit rate uses the best weeks in the qualifying period, and that the number of those weeks ranges from 14 to 22 depending on the regional unemployment rate.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment form",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "ROE guide, Variable Best Weeks: the number of best weeks ranges from 14 to 22. Not on the eligibility page."
+      }
+    },
+    {
+      "id": "aa644b813b2e",
+      "value": "22",
+      "context": "The guide's Variable Best Weeks section says the weekly benefit rate uses the best weeks in the qualifying period, and that the number of those weeks ranges from 14 to 22 depending on the regional unemployment rate.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment form",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "ROE guide, Variable Best Weeks: the number of best weeks ranges from 14 to 22. Not on the eligibility page."
+      }
+    },
+    {
+      "id": "57e09d450594",
+      "value": "53",
+      "context": "Employers are asked to provide 53 weeks of pay-period information where the form allows it.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of guide.txt on 2026-12-03 states 53 for this fact."
+      }
+    },
+    {
+      "id": "478cfaf8f5c4",
+      "value": "27",
+      "context": "A paper weekly ROE runs out of boxes at 27, and the guide says the rest can go on an attached sheet.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of guide.txt on 2026-12-03 states 27 for this fact."
+      }
+    },
+    {
+      "id": "9206168d0048",
+      "value": "0.00",
+      "context": "Nil pay periods are entered as 0.00.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of guide.txt on 2026-12-03 states 0.00 for this fact."
+      }
+    },
+    {
+      "id": "d7d118b0e53e",
+      "value": "420",
+      "context": "The regular-benefits eligibility page says you need between 420 and 700 hours of insurable employment in the qualifying period, based on the unemployment rate in your region.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 420 for this fact."
+      }
+    },
+    {
+      "id": "d3965d767ee4",
+      "value": "700",
+      "context": "The regular-benefits eligibility page says you need between 420 and 700 hours of insurable employment in the qualifying period, based on the unemployment rate in your region.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 700 for this fact."
+      }
+    },
+    {
+      "id": "88083c413fe0",
+      "value": "52",
+      "context": "You also have to have been in insurable employment, to have lost the job through no fault of your own, to have been without work and without pay for at least seven consecutive days in the last 52 weeks, and to be ready, willing and capable of working and looking for work.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 52 for this fact."
+      }
+    },
+    {
+      "id": "369b45038379",
+      "value": "52",
+      "context": "The qualifying period is the shorter of the 52 weeks before the claim starts, or the stretch since a previous approved claim in that year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 52 for this fact."
+      }
+    },
+    {
+      "id": "1c55e8ad3aa3",
+      "value": "104",
+      "context": "It can be extended to a maximum of 104 weeks in some cases where you were not employed in insurable employment or were not receiving EI benefits.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits, do you qualify, including insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 104 for this fact."
+      }
+    },
+    {
+      "id": "1ab8680628f4",
+      "value": "6%",
+      "context": "6% and under 700 875 1050 1225 1400",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 6% for this fact."
+      }
+    },
+    {
+      "id": "cb937fce467e",
+      "value": "700",
+      "context": "6% and under 700 875 1050 1225 1400",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 700 for this fact."
+      }
+    },
+    {
+      "id": "82d4aec2f436",
+      "value": "875",
+      "context": "6% and under 700 875 1050 1225 1400",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 875 for this fact."
+      }
+    },
+    {
+      "id": "a8923f8c1ee1",
+      "value": "1050",
+      "context": "6% and under 700 875 1050 1225 1400",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Eligibility grid. The page prints a thousands separator; the post uses the same digits without one."
+      }
+    },
+    {
+      "id": "14fd8aab80af",
+      "value": "1225",
+      "context": "6% and under 700 875 1050 1225 1400",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Eligibility grid. The page prints a thousands separator; the post uses the same digits without one."
+      }
+    },
+    {
+      "id": "f964b864ca4e",
+      "value": "1400",
+      "context": "6% and under 700 875 1050 1225 1400",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Eligibility grid. The page prints a thousands separator; the post uses the same digits without one."
+      }
+    },
+    {
+      "id": "8d08acf9a985",
+      "value": "6.1%",
+      "context": "6.1% to 7% 665 831 998 1164 1330",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 6.1% for this fact."
+      }
+    },
+    {
+      "id": "dd049fefcd81",
+      "value": "7%",
+      "context": "6.1% to 7% 665 831 998 1164 1330",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 7% for this fact."
+      }
+    },
+    {
+      "id": "b5017134e66d",
+      "value": "665",
+      "context": "6.1% to 7% 665 831 998 1164 1330",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 665 for this fact."
+      }
+    },
+    {
+      "id": "38c0c741e876",
+      "value": "831",
+      "context": "6.1% to 7% 665 831 998 1164 1330",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 831 for this fact."
+      }
+    },
+    {
+      "id": "140d1a62f607",
+      "value": "998",
+      "context": "6.1% to 7% 665 831 998 1164 1330",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 998 for this fact."
+      }
+    },
+    {
+      "id": "c698ca88286f",
+      "value": "1164",
+      "context": "6.1% to 7% 665 831 998 1164 1330",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Eligibility grid. The page prints a thousands separator; the post uses the same digits without one."
+      }
+    },
+    {
+      "id": "d8837062d962",
+      "value": "1330",
+      "context": "6.1% to 7% 665 831 998 1164 1330",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 1330 for this fact."
+      }
+    },
+    {
+      "id": "65918bc1eef1",
+      "value": "7.1%",
+      "context": "7.1% to 8% 630 788 945 1103 1260",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 7.1% for this fact."
+      }
+    },
+    {
+      "id": "9dd4fd492ec1",
+      "value": "8%",
+      "context": "7.1% to 8% 630 788 945 1103 1260",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 8% for this fact."
+      }
+    },
+    {
+      "id": "bb2e73a97758",
+      "value": "630",
+      "context": "7.1% to 8% 630 788 945 1103 1260",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 630 for this fact."
+      }
+    },
+    {
+      "id": "2e5b7f99fcb3",
+      "value": "788",
+      "context": "7.1% to 8% 630 788 945 1103 1260",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 788 for this fact."
+      }
+    },
+    {
+      "id": "9b9720802dc5",
+      "value": "945",
+      "context": "7.1% to 8% 630 788 945 1103 1260",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 945 for this fact."
+      }
+    },
+    {
+      "id": "0f3213f8e10e",
+      "value": "1103",
+      "context": "7.1% to 8% 630 788 945 1103 1260",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 1103 for this fact."
+      }
+    },
+    {
+      "id": "d88455d8b092",
+      "value": "1260",
+      "context": "7.1% to 8% 630 788 945 1103 1260",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 1260 for this fact."
+      }
+    },
+    {
+      "id": "b71ef1af8b76",
+      "value": "8.1%",
+      "context": "8.1% to 9% 595 744 893 1041 1190",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 8.1% for this fact."
+      }
+    },
+    {
+      "id": "a9590b3fe12a",
+      "value": "9%",
+      "context": "8.1% to 9% 595 744 893 1041 1190",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 9% for this fact."
+      }
+    },
+    {
+      "id": "50dfcd51aa17",
+      "value": "595",
+      "context": "8.1% to 9% 595 744 893 1041 1190",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 595 for this fact."
+      }
+    },
+    {
+      "id": "4cd9c5bceebf",
+      "value": "744",
+      "context": "8.1% to 9% 595 744 893 1041 1190",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 744 for this fact."
+      }
+    },
+    {
+      "id": "334584a3a4a8",
+      "value": "893",
+      "context": "8.1% to 9% 595 744 893 1041 1190",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 893 for this fact."
+      }
+    },
+    {
+      "id": "ca37004e7498",
+      "value": "1041",
+      "context": "8.1% to 9% 595 744 893 1041 1190",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 1041 for this fact."
+      }
+    },
+    {
+      "id": "9ff8ceccc98e",
+      "value": "1190",
+      "context": "8.1% to 9% 595 744 893 1041 1190",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 1190 for this fact."
+      }
+    },
+    {
+      "id": "3ddefee956a6",
+      "value": "9.1%",
+      "context": "9.1% to 10% 560 700 840 980 1120",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 9.1% for this fact."
+      }
+    },
+    {
+      "id": "5e9300b39649",
+      "value": "10%",
+      "context": "9.1% to 10% 560 700 840 980 1120",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 10% for this fact."
+      }
+    },
+    {
+      "id": "48059759ef87",
+      "value": "560",
+      "context": "9.1% to 10% 560 700 840 980 1120",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 560 for this fact."
+      }
+    },
+    {
+      "id": "eb3284b732a1",
+      "value": "700",
+      "context": "9.1% to 10% 560 700 840 980 1120",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 700 for this fact."
+      }
+    },
+    {
+      "id": "76e143b590bd",
+      "value": "840",
+      "context": "9.1% to 10% 560 700 840 980 1120",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 840 for this fact."
+      }
+    },
+    {
+      "id": "c4d298146ecd",
+      "value": "980",
+      "context": "9.1% to 10% 560 700 840 980 1120",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 980 for this fact."
+      }
+    },
+    {
+      "id": "9603d9209d3d",
+      "value": "1120",
+      "context": "9.1% to 10% 560 700 840 980 1120",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 1120 for this fact."
+      }
+    },
+    {
+      "id": "2e2e4b04f913",
+      "value": "10.1%",
+      "context": "10.1% to 11% 525 656 788 919 1050",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 10.1% for this fact."
+      }
+    },
+    {
+      "id": "aa27a3b6fc70",
+      "value": "11%",
+      "context": "10.1% to 11% 525 656 788 919 1050",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 11% for this fact."
+      }
+    },
+    {
+      "id": "0611cf9ad52c",
+      "value": "525",
+      "context": "10.1% to 11% 525 656 788 919 1050",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 525 for this fact."
+      }
+    },
+    {
+      "id": "a0d9da7f5b7c",
+      "value": "656",
+      "context": "10.1% to 11% 525 656 788 919 1050",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 656 for this fact."
+      }
+    },
+    {
+      "id": "c284dd7ae34e",
+      "value": "788",
+      "context": "10.1% to 11% 525 656 788 919 1050",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 788 for this fact."
+      }
+    },
+    {
+      "id": "15ea5bcc7caa",
+      "value": "919",
+      "context": "10.1% to 11% 525 656 788 919 1050",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 919 for this fact."
+      }
+    },
+    {
+      "id": "bd2880ca25e2",
+      "value": "1050",
+      "context": "10.1% to 11% 525 656 788 919 1050",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Eligibility grid. The page prints a thousands separator; the post uses the same digits without one."
+      }
+    },
+    {
+      "id": "c649831d48bf",
+      "value": "11.1%",
+      "context": "11.1% to 12% 490 613 735 858 980",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 11.1% for this fact."
+      }
+    },
+    {
+      "id": "fcd9ab38c65b",
+      "value": "12%",
+      "context": "11.1% to 12% 490 613 735 858 980",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 12% for this fact."
+      }
+    },
+    {
+      "id": "df1674710cd1",
+      "value": "490",
+      "context": "11.1% to 12% 490 613 735 858 980",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 490 for this fact."
+      }
+    },
+    {
+      "id": "07621aece489",
+      "value": "613",
+      "context": "11.1% to 12% 490 613 735 858 980",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 613 for this fact."
+      }
+    },
+    {
+      "id": "935e4e218b95",
+      "value": "735",
+      "context": "11.1% to 12% 490 613 735 858 980",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 735 for this fact."
+      }
+    },
+    {
+      "id": "8ab63f0877fa",
+      "value": "858",
+      "context": "11.1% to 12% 490 613 735 858 980",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 858 for this fact."
+      }
+    },
+    {
+      "id": "dc0894d8b4b4",
+      "value": "980",
+      "context": "11.1% to 12% 490 613 735 858 980",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 980 for this fact."
+      }
+    },
+    {
+      "id": "6a62ed21d4e2",
+      "value": "12.1%",
+      "context": "12.1% to 13% 455 569 683 796 910",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 12.1% for this fact."
+      }
+    },
+    {
+      "id": "6130e0595df8",
+      "value": "13%",
+      "context": "12.1% to 13% 455 569 683 796 910",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 13% for this fact."
+      }
+    },
+    {
+      "id": "a4c6fea3d9bd",
+      "value": "455",
+      "context": "12.1% to 13% 455 569 683 796 910",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 455 for this fact."
+      }
+    },
+    {
+      "id": "23580045c5ce",
+      "value": "569",
+      "context": "12.1% to 13% 455 569 683 796 910",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 569 for this fact."
+      }
+    },
+    {
+      "id": "b3b8d80b40e4",
+      "value": "683",
+      "context": "12.1% to 13% 455 569 683 796 910",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 683 for this fact."
+      }
+    },
+    {
+      "id": "e8e9c1b10d05",
+      "value": "796",
+      "context": "12.1% to 13% 455 569 683 796 910",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 796 for this fact."
+      }
+    },
+    {
+      "id": "621125998c8b",
+      "value": "910",
+      "context": "12.1% to 13% 455 569 683 796 910",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 910 for this fact."
+      }
+    },
+    {
+      "id": "e08b0312989e",
+      "value": "13%",
+      "context": "More than 13% 420 525 630 735 840",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 13% for this fact."
+      }
+    },
+    {
+      "id": "63a43d6feb0b",
+      "value": "420",
+      "context": "More than 13% 420 525 630 735 840",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 420 for this fact."
+      }
+    },
+    {
+      "id": "5e008d6e5f01",
+      "value": "525",
+      "context": "More than 13% 420 525 630 735 840",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 525 for this fact."
+      }
+    },
+    {
+      "id": "896fba99d3bb",
+      "value": "630",
+      "context": "More than 13% 420 525 630 735 840",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 630 for this fact."
+      }
+    },
+    {
+      "id": "8f418c4daccd",
+      "value": "735",
+      "context": "More than 13% 420 525 630 735 840",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 735 for this fact."
+      }
+    },
+    {
+      "id": "8a0c410ca7bd",
+      "value": "840",
+      "context": "More than 13% 420 525 630 735 840",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 840 for this fact."
+      }
+    },
+    {
+      "id": "524759d75adf",
+      "value": "1400",
+      "context": "The highest cell on the grid is 1400 hours, for a subsequent violation where regional unemployment is 6% or under.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Eligibility grid. The page prints a thousands separator; the post uses the same digits without one."
+      }
+    },
+    {
+      "id": "f6d1bae14aea",
+      "value": "6%",
+      "context": "The highest cell on the grid is 1400 hours, for a subsequent violation where regional unemployment is 6% or under.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 6% for this fact."
+      }
+    },
+    {
+      "id": "2250cebd4f00",
+      "value": "420",
+      "context": "The lowest cell with no violation is 420 hours, where unemployment is above 13%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 420 for this fact."
+      }
+    },
+    {
+      "id": "c0ba28e470b2",
+      "value": "13%",
+      "context": "The lowest cell with no violation is 420 hours, where unemployment is above 13%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 13% for this fact."
+      }
+    },
+    {
+      "id": "81d6e457e61b",
+      "value": "18",
+      "context": "An ROE issued in error is corrected by an amended ROE, with the comment \"Previous ROE issued in error\" in Block 18.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of guide.txt on 2026-12-03 states 18 for this fact."
+      }
+    },
+    {
+      "id": "6fc11fd4b5ed",
+      "value": "17",
+      "context": "They are reported in Block 17 even when they are not insurable, and insurable amounts are also placed in Blocks 15B and 15C.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of guide.txt on 2026-12-03 states 17 for this fact."
+      }
+    },
+    {
+      "id": "ba1f15e9c0e2",
+      "value": "17",
+      "context": "The guide says Block 17 covers payments other than regular pay that the employer has paid or will pay because of the separation, whether the separation is final or not, and whether the money is paid in the last pay, after notice, or later during the interruption.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of guide.txt on 2026-12-03 states 17 for this fact."
+      }
+    },
+    {
+      "id": "111e21ba3ee2",
+      "value": "13",
+      "context": "For a monthly pay period, or 13 pay periods a year, the earlier of five calendar days after that pay period ends or 15 calendar days after the interruption starts.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of guide.txt on 2026-12-03 states 13 for this fact."
+      }
+    },
+    {
+      "id": "500e27e9e940",
+      "value": "15",
+      "context": "For a monthly pay period, or 13 pay periods a year, the earlier of five calendar days after that pay period ends or 15 calendar days after the interruption starts.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of guide.txt on 2026-12-03 states 15 for this fact."
+      }
+    },
+    {
+      "id": "cd522c29b718",
+      "value": "420",
+      "context": "Between 420 and 700 in the qualifying period if you have no violation, depending on the regional unemployment rate.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 420 for this fact."
+      }
+    },
+    {
+      "id": "1c7945843844",
+      "value": "700",
+      "context": "Between 420 and 700 in the qualifying period if you have no violation, depending on the regional unemployment rate.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 700 for this fact."
+      }
+    },
+    {
+      "id": "978a2dcf4444",
+      "value": "1400",
+      "context": "The eligibility page prints the full grid, and a violation raises the hours, up to 1400 in the highest cell.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Eligibility grid. The page prints a thousands separator; the post uses the same digits without one."
+      }
+    },
+    {
+      "id": "818112c34cc5",
+      "value": "52",
+      "context": "The qualifying period is generally 52 weeks, and it can be extended to 104 weeks in the cases the page describes.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 52 for this fact."
+      }
+    },
+    {
+      "id": "ed28d122db54",
+      "value": "104",
+      "context": "The qualifying period is generally 52 weeks, and it can be extended to 104 weeks in the cases the page describes.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Service Canada: EI regular benefits eligibility, insurable hours",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of elig.txt on 2026-12-03 states 104 for this fact."
+      }
+    },
+    {
+      "id": "786a77e19c28",
+      "value": "17",
+      "context": "Separation payments go in Block 17, whether or not they are insurable, and insurable amounts are also reported in the earnings blocks.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/roe-guide.html",
+      "sourceName": "Service Canada: how to complete the record of employment",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 a (fresh, not the drafter)",
+        "note": "Visible text of guide.txt on 2026-12-03 states 17 for this fact."
+      }
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "slug": "oas-increase-age-75-canada",
+  "title": "OAS Increase at 75: The 10% Boost and Current Pension Amounts",
+  "family": "core",
+  "category": "government-benefits",
+  "subcategory": "seniors-cpp-oas",
+  "targetQuery": "oas increase at 75",
+  "secondaryQueries": [
+    "oas amount at 75",
+    "oas 10 percent increase age 75",
+    "oas maximum october december 2026",
+    "oas recovery tax age 75"
+  ],
+  "infoGain": "A table of October to December 2026 OAS maximums annualized at 65 to 74 versus 75 and over, plus the 15% of the gap between the published full-repayment incomes at each age.",
+  "money": false,
+  "offers": [],
+  "ebook": "government-benefits-guide",
+  "publishDate": "2026-12-03",
+  "agentChecks": {
+    "2a": {
+      "pass": true,
+      "by": "cloud checker 2026-12-03 d (fresh)",
+      "on": "2026-12-03",
+      "note": "The paragraph after the hook states the automatic 10%, the October to December 2026 maximums of $762.50 and $838.75, and that January to March 2027 dollars are not published. Each question H2 and each FAQ answer opens with the answer."
+    },
+    "4a": {
+      "pass": true,
+      "by": "cloud checker 2026-12-03 d (fresh)",
+      "on": "2026-12-03",
+      "note": "No invented quotes, tests, or first-person experience. The $100,000 recovery calculation is the recovery tax page's own reference example. The 20-year partial box is labelled an illustration and left unrounded. Indexation is described as a review, matching the page, rather than a claim that the amount always moves."
+    },
+    "6a": {
+      "pass": null,
+      "by": "cloud checker 2026-12-03 d (fresh)",
+      "on": "2026-12-03",
+      "note": "Not a money page. No offer markers, no picks, no affiliate links. N/A."
+    }
+  }
+}

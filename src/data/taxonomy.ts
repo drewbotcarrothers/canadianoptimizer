@@ -799,8 +799,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the CPP timing guide, then the OAS clawback and GIS guide. The guides show how timing interacts with your RRSP and RRIF withdrawals and with income-tested benefits, using the adjustment rules and thresholds published on Canada.ca for the year named.",
       "Applying for CPP, OAS and GIS step by step is covered in the Government Benefits hub for seniors.",
     ],
-    decisions: ["When should I start CPP?", "Should I defer OAS?", "Will the OAS clawback affect me?", "What if I work while collecting CPP?", "Can spouses share CPP retirement pensions?", "Do years at home with a child change the CPP average?"],
-    startHere: ["cpp-when-to-take-canada", "oas-gis-clawback-canada", "working-while-collecting-cpp", "cpp-pension-sharing-spouses-canada", "cpp-child-rearing-provision-canada"],
+    decisions: ["When should I start CPP?", "Should I defer OAS?", "Will the OAS clawback affect me?", "What if I work while collecting CPP?", "Can spouses share CPP retirement pensions?", "What happens to CPP credits after a divorce or separation?", "Do years at home with a child change the CPP average?"],
+    startHere: ["cpp-when-to-take-canada", "oas-gis-clawback-canada", "working-while-collecting-cpp", "cpp-pension-sharing-spouses-canada", "cpp-credit-splitting-canada", "cpp-child-rearing-provision-canada"],
   },
   "retirement/estate-legacy": {
     intro: [
@@ -979,8 +979,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with how much CPP you'll get and OAS eligibility and deferral, then the stacking guides that show how other income affects OAS and GIS. Amounts and thresholds link to Canada.ca for the period named, because OAS and GIS amounts are adjusted during the year.",
       "When to start CPP and OAS is a retirement strategy question; see the CPP and OAS timing hub in Retirement.",
     ],
-    decisions: ["How much CPP will I get?", "How and when do I apply for CPP, OAS and GIS?", "Who gets the CPP survivor's pension and the death benefit?", "Am I eligible for OAS, and should I defer it?", "Do I qualify for GIS?", "What is the Allowance for the Survivor at 60 to 64?", "How does my other income affect these benefits?"],
-    startHere: ["oas-allowance-60-64-canada", "how-much-cpp-will-i-get", "how-to-apply-for-cpp", "cpp-survivor-benefit-canada", "oas-eligibility-deferral-canada", "how-to-apply-for-oas", "how-to-apply-for-gis", "cpp-timing-benefits-stacking-canada", "oas-gis-income-stacking-canada"],
+    decisions: ["How much CPP will I get?", "How much CPP will I contribute in 2026 and 2027?", "What does the CPP enhancement change, and who gets the higher pension?", "How and when do I apply for CPP, OAS and GIS?", "Who gets the CPP survivor's pension and the death benefit?", "Am I eligible for OAS, and should I defer it?", "Can I keep OAS or CPP if I live outside Canada?", "Does OAS rise at 75, and do I apply for that increase?", "Do I qualify for GIS?", "What is the Allowance for the Survivor at 60 to 64?", "How does my other income affect these benefits?"],
+    startHere: ["cpp-contributions-employees-self-employed-canada", "cpp-enhancement-explained-canada", "oas-living-outside-canada", "oas-increase-age-75-canada", "oas-allowance-60-64-canada", "how-much-cpp-will-i-get", "how-to-apply-for-cpp", "cpp-survivor-benefit-canada", "oas-eligibility-deferral-canada", "how-to-apply-for-oas", "how-to-apply-for-gis", "cpp-timing-benefits-stacking-canada", "oas-gis-income-stacking-canada"],
   },
   "government-benefits/disability": {
     intro: [
@@ -997,8 +997,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the EI benefits guide, which covers regular and special benefits and how other income is treated. Maximum insurable earnings, benefit rates and waiting periods link to Canada.ca for the year named.",
       "Self-employed Canadians can opt in to EI special benefits; the Earning More entrepreneur hub covers that choice.",
     ],
-    decisions: ["Do I qualify for EI?", "How much will EI pay, and for how long?", "Should I take standard or extended parental benefits?", "How many weeks of EI sickness benefits can I get, and who pays first?", "Which EI caregiving benefit applies, and can weeks be shared?", "What happens if I work while on claim?"],
-    startHere: ["employment-insurance-benefits-canada", "maternity-parental-benefits-standard-vs-extended", "ei-sickness-benefits-canada", "ei-caregiving-benefits-canada"],
+    decisions: ["Do I qualify for EI?", "How much will EI pay, and for how long?", "What EI premium will I pay in 2026 and 2027?", "Should I take standard or extended parental benefits?", "How many weeks of EI sickness benefits can I get, and who pays first?", "Which EI caregiving benefit applies, and can weeks be shared?", "What happens if I work while on claim?", "What does an ROE reason code mean for an EI claim?", "Can I get EI if I quit my job?", "What is the difference between an EI overpayment and the benefit repayment?"],
+    startHere: ["ei-working-while-on-claim-canada", "record-of-employment-roe-canada", "ei-quit-job-just-cause-canada", "ei-overpayment-benefit-repayment-canada", "ei-premiums-maximum-insurable-earnings-canada", "employment-insurance-benefits-canada", "maternity-parental-benefits-standard-vs-extended", "ei-sickness-benefits-canada", "ei-caregiving-benefits-canada"],
   },
   "government-benefits/credits-low-income": {
     intro: [
