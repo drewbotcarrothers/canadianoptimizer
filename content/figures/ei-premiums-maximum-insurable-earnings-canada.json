@@ -1,0 +1,3206 @@
+{
+  "slug": "ei-premiums-maximum-insurable-earnings-canada",
+  "publishDate": "2026-12-03",
+  "figures": [
+    {
+      "id": "02916207c420",
+      "value": "1.64%",
+      "context": "Outside Quebec, the employee rate for 2027 is 1.64% of insurable earnings, on a maximum of $70,800, so the annual employee premium is $1,161.12.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2027 rate, federal 2025 rate"
+      }
+    },
+    {
+      "id": "8ad16ddef290",
+      "value": "$70,800,",
+      "context": "Outside Quebec, the employee rate for 2027 is 1.64% of insurable earnings, on a maximum of $70,800, so the annual employee premium is $1,161.12.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2027 mie, Quebec 2027 mie"
+      }
+    },
+    {
+      "id": "cb013c7ffd3c",
+      "value": "$1,161.12",
+      "context": "Outside Quebec, the employee rate for 2027 is 1.64% of insurable earnings, on a maximum of $70,800, so the annual employee premium is $1,161.12.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2027 emp"
+      }
+    },
+    {
+      "id": "770421ca51b9",
+      "value": "1.63%",
+      "context": "For 2026 the same CRA table shows 1.63% on $68,900, or $1,123.07.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2026 rate, federal 2023 rate, federal 2017 rate"
+      }
+    },
+    {
+      "id": "db6253b7ef40",
+      "value": "$68,900,",
+      "context": "For 2026 the same CRA table shows 1.63% on $68,900, or $1,123.07.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2026 mie, Quebec 2026 mie"
+      }
+    },
+    {
+      "id": "0d01cd5b61ca",
+      "value": "$1,123.07",
+      "context": "For 2026 the same CRA table shows 1.63% on $68,900, or $1,123.07.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2026 emp"
+      }
+    },
+    {
+      "id": "7384067be24d",
+      "value": "1.4",
+      "context": "The employer pays 1.4 times the employee premium.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "CRA: the employer premium is 1.4 times the employee amount"
+      }
+    },
+    {
+      "id": "2fee5e106d7a",
+      "value": "$70,800",
+      "context": "The 2027 maximum insurable earnings are $70,800.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "2027 maximum insurable earnings on the CRA table"
+      }
+    },
+    {
+      "id": "f938d4abc653",
+      "value": "1.64%",
+      "context": "The employee rate outside Quebec is 1.64%, the maximum employee premium is $1,161.12, and the maximum employer premium is $1,625.57, on the CRA rates table .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2027 rate, federal 2025 rate"
+      }
+    },
+    {
+      "id": "9cfdc5271f9d",
+      "value": "$1,161.12",
+      "context": "The employee rate outside Quebec is 1.64%, the maximum employee premium is $1,161.12, and the maximum employer premium is $1,625.57, on the CRA rates table .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2027 emp"
+      }
+    },
+    {
+      "id": "cd4c30dcc339",
+      "value": "$1,625.57",
+      "context": "The employee rate outside Quebec is 1.64%, the maximum employee premium is $1,161.12, and the maximum employer premium is $1,625.57, on the CRA rates table .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2027 er"
+      }
+    },
+    {
+      "id": "92b48ab41210",
+      "value": "$68,900,",
+      "context": "For 2026 those figures are $68,900, 1.63%, $1,123.07 and $1,572.30.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2026 mie, Quebec 2026 mie"
+      }
+    },
+    {
+      "id": "3c187f436ecd",
+      "value": "1.63%",
+      "context": "For 2026 those figures are $68,900, 1.63%, $1,123.07 and $1,572.30.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2026 rate, federal 2023 rate, federal 2017 rate"
+      }
+    },
+    {
+      "id": "82b6d5a5a6cf",
+      "value": "$1,123.07",
+      "context": "For 2026 those figures are $68,900, 1.63%, $1,123.07 and $1,572.30.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2026 emp"
+      }
+    },
+    {
+      "id": "44edad2a0433",
+      "value": "$1,572.30",
+      "context": "For 2026 those figures are $68,900, 1.63%, $1,123.07 and $1,572.30.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2026 er"
+      }
+    },
+    {
+      "id": "12958383c1f7",
+      "value": "1.4",
+      "context": "The same page says the employer premium is 1.4 times the employee premium.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "CRA: the employer premium is 1.4 times the employee amount"
+      }
+    },
+    {
+      "id": "b6531ed242ee",
+      "value": "1.30%",
+      "context": "Quebec employees pay 1.30% in 2026, up to $895.70, and 1.29% in 2027, up to $913.32.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: Quebec 2026 rate"
+      }
+    },
+    {
+      "id": "6eb4bc778443",
+      "value": "$895.70",
+      "context": "Quebec employees pay 1.30% in 2026, up to $895.70, and 1.29% in 2027, up to $913.32.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: Quebec 2026 emp"
+      }
+    },
+    {
+      "id": "c65ab718637b",
+      "value": "1.29%",
+      "context": "Quebec employees pay 1.30% in 2026, up to $895.70, and 1.29% in 2027, up to $913.32.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: Quebec 2027 rate"
+      }
+    },
+    {
+      "id": "80d8930b44b2",
+      "value": "$913.32",
+      "context": "Quebec employees pay 1.30% in 2026, up to $895.70, and 1.29% in 2027, up to $913.32.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: Quebec 2027 emp"
+      }
+    },
+    {
+      "id": "a524edf1a49d",
+      "value": "$1.63",
+      "context": "A self-employed person who opts in pays the 2026 employee rate through the tax return, $1.63 per $100 up to $1,123.07, or $1.30 per $100 up to $895.70 in Quebec, on the self-employed premiums page .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-self-employed-workers/premiums.html",
+      "sourceName": "Service Canada: self-employed EI premiums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "2026 self-employed premium $1.63 per $100"
+      }
+    },
+    {
+      "id": "3634b6d77f48",
+      "value": "$100",
+      "context": "A self-employed person who opts in pays the 2026 employee rate through the tax return, $1.63 per $100 up to $1,123.07, or $1.30 per $100 up to $895.70 in Quebec, on the self-employed premiums page .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-self-employed-workers/premiums.html",
+      "sourceName": "Service Canada: self-employed EI premiums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "per $100 on the self-employed premiums page"
+      }
+    },
+    {
+      "id": "30f006f29bfe",
+      "value": "$1,123.07",
+      "context": "A self-employed person who opts in pays the 2026 employee rate through the tax return, $1.63 per $100 up to $1,123.07, or $1.30 per $100 up to $895.70 in Quebec, on the self-employed premiums page .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2026 emp"
+      }
+    },
+    {
+      "id": "9b93b06685a3",
+      "value": "$1.30",
+      "context": "A self-employed person who opts in pays the 2026 employee rate through the tax return, $1.63 per $100 up to $1,123.07, or $1.30 per $100 up to $895.70 in Quebec, on the self-employed premiums page .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-self-employed-workers/premiums.html",
+      "sourceName": "Service Canada: self-employed EI premiums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "2026 Quebec self-employed premium $1.30 per $100"
+      }
+    },
+    {
+      "id": "3dba0d0dc467",
+      "value": "$895.70",
+      "context": "A self-employed person who opts in pays the 2026 employee rate through the tax return, $1.63 per $100 up to $1,123.07, or $1.30 per $100 up to $895.70 in Quebec, on the self-employed premiums page .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: Quebec 2026 emp"
+      }
+    },
+    {
+      "id": "18c6186c2dba",
+      "value": "12",
+      "context": "The agreement has to be at least 12 months old, and 2025 net self-employed earnings of at least $9,254 are one of the tests on the eligibility page .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-self-employed-workers/eligibility.html",
+      "sourceName": "Service Canada: self-employed EI eligibility",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "agreement of at least 12 months"
+      }
+    },
+    {
+      "id": "ce5c45d103a9",
+      "value": "$9,254",
+      "context": "The agreement has to be at least 12 months old, and 2025 net self-employed earnings of at least $9,254 are one of the tests on the eligibility page .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-self-employed-workers/eligibility.html",
+      "sourceName": "Service Canada: self-employed EI eligibility",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "minimum $9,254 of net self-employed earnings in 2025"
+      }
+    },
+    {
+      "id": "5a9682012020",
+      "value": "1.64%",
+      "context": "Outside Quebec, 2027 uses a 1.64% employee rate on maximum insurable earnings of $70,800.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2027 rate, federal 2025 rate"
+      }
+    },
+    {
+      "id": "99698f79b470",
+      "value": "$70,800",
+      "context": "Outside Quebec, 2027 uses a 1.64% employee rate on maximum insurable earnings of $70,800.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2027 mie, Quebec 2027 mie"
+      }
+    },
+    {
+      "id": "a4af6b0eb8fa",
+      "value": "$1,161.12",
+      "context": "The maximum annual employee premium is $1,161.12 and the maximum annual employer premium is $1,625.57.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2027 emp"
+      }
+    },
+    {
+      "id": "02681a812eba",
+      "value": "$1,625.57",
+      "context": "The maximum annual employee premium is $1,161.12 and the maximum annual employer premium is $1,625.57.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2027 er"
+      }
+    },
+    {
+      "id": "e4b48c83245d",
+      "value": "1.63%",
+      "context": "For 2026 the employee rate is 1.63%, maximum insurable earnings are $68,900, the maximum employee premium is $1,123.07 and the maximum employer premium is $1,572.30.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2026 rate, federal 2023 rate, federal 2017 rate"
+      }
+    },
+    {
+      "id": "8a7658e198e1",
+      "value": "$68,900,",
+      "context": "For 2026 the employee rate is 1.63%, maximum insurable earnings are $68,900, the maximum employee premium is $1,123.07 and the maximum employer premium is $1,572.30.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "2026 maximum insurable earnings on the CRA table"
+      }
+    },
+    {
+      "id": "5cc01c5c26a4",
+      "value": "$1,123.07",
+      "context": "For 2026 the employee rate is 1.63%, maximum insurable earnings are $68,900, the maximum employee premium is $1,123.07 and the maximum employer premium is $1,572.30.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2026 emp"
+      }
+    },
+    {
+      "id": "7986a17b8afc",
+      "value": "$1,572.30",
+      "context": "For 2026 the employee rate is 1.63%, maximum insurable earnings are $68,900, the maximum employee premium is $1,123.07 and the maximum employer premium is $1,572.30.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2026 er"
+      }
+    },
+    {
+      "id": "00877a650fd2",
+      "value": "$70,800",
+      "context": "Multiplying $70,800 by 1.64% gives $1,161.12.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2027 mie, Quebec 2027 mie"
+      }
+    },
+    {
+      "id": "92eeaa02e0a8",
+      "value": "1.64%",
+      "context": "Multiplying $70,800 by 1.64% gives $1,161.12.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2027 rate, federal 2025 rate"
+      }
+    },
+    {
+      "id": "217581f3b614",
+      "value": "$1,161.12",
+      "context": "Multiplying $70,800 by 1.64% gives $1,161.12.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2027 emp"
+      }
+    },
+    {
+      "id": "6ed14c36bc6d",
+      "value": "$68,900",
+      "context": "Multiplying $68,900 by 1.63% gives $1,123.07.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2026 mie, Quebec 2026 mie"
+      }
+    },
+    {
+      "id": "4bf3dc88356c",
+      "value": "1.63%",
+      "context": "Multiplying $68,900 by 1.63% gives $1,123.07.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2026 rate, federal 2023 rate, federal 2017 rate"
+      }
+    },
+    {
+      "id": "5398ccc019d9",
+      "value": "$1,123.07",
+      "context": "Multiplying $68,900 by 1.63% gives $1,123.07.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2026 emp"
+      }
+    },
+    {
+      "id": "43cf2e44b387",
+      "value": "$70,800",
+      "context": "A raise from $70,800 to a higher salary in 2027 does not add employee EI on the dollars past $70,800.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2027 mie, Quebec 2027 mie"
+      }
+    },
+    {
+      "id": "289eda3710cf",
+      "value": "$65,700,",
+      "context": "Maximum insurable earnings were $65,700, the employee rate was 1.64%, and the maximum employee premium was $1,077.48.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2025 mie, Quebec 2025 mie"
+      }
+    },
+    {
+      "id": "77eb1f2a20e6",
+      "value": "1.64%",
+      "context": "Maximum insurable earnings were $65,700, the employee rate was 1.64%, and the maximum employee premium was $1,077.48.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2027 rate, federal 2025 rate"
+      }
+    },
+    {
+      "id": "d117483426d2",
+      "value": "$1,077.48",
+      "context": "Maximum insurable earnings were $65,700, the employee rate was 1.64%, and the maximum employee premium was $1,077.48.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2025 emp"
+      }
+    },
+    {
+      "id": "33ee1abe2922",
+      "value": "$68,900",
+      "context": "On the CRA table , that cap is $68,900 in 2026 and $70,800 in 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2026 mie, Quebec 2026 mie"
+      }
+    },
+    {
+      "id": "d49f43984044",
+      "value": "$70,800",
+      "context": "On the CRA table , that cap is $68,900 in 2026 and $70,800 in 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2027 mie, Quebec 2027 mie"
+      }
+    },
+    {
+      "id": "882de2680251",
+      "value": "55%",
+      "context": "The benefits page for self-employed people says support can be up to 55% of earnings, to a maximum of $729 a week in 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-self-employed-workers.html",
+      "sourceName": "Service Canada: benefits for self-employed people",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "up to 55% of earnings"
+      }
+    },
+    {
+      "id": "a8635de5ffd3",
+      "value": "$729",
+      "context": "The benefits page for self-employed people says support can be up to 55% of earnings, to a maximum of $729 a week in 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-self-employed-workers.html",
+      "sourceName": "Service Canada: benefits for self-employed people",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "$729 per week in 2026"
+      }
+    },
+    {
+      "id": "f255789ad073",
+      "value": "55%",
+      "context": "Dividing the 2026 maximum insurable earnings by the weeks in a year and then taking 55% is how a reader can see why a weekly ceiling sits near $729, but the figure this page relies on is the $729 the benefits page prints for 2026, not a homemade weekly amount for 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-self-employed-workers.html",
+      "sourceName": "Service Canada: benefits for self-employed people",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "up to 55% of earnings"
+      }
+    },
+    {
+      "id": "d20f607d164d",
+      "value": "$729,",
+      "context": "Dividing the 2026 maximum insurable earnings by the weeks in a year and then taking 55% is how a reader can see why a weekly ceiling sits near $729, but the figure this page relies on is the $729 the benefits page prints for 2026, not a homemade weekly amount for 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-self-employed-workers.html",
+      "sourceName": "Service Canada: benefits for self-employed people",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "$729 per week in 2026"
+      }
+    },
+    {
+      "id": "a00fbb724d81",
+      "value": "$729",
+      "context": "Dividing the 2026 maximum insurable earnings by the weeks in a year and then taking 55% is how a reader can see why a weekly ceiling sits near $729, but the figure this page relies on is the $729 the benefits page prints for 2026, not a homemade weekly amount for 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-self-employed-workers.html",
+      "sourceName": "Service Canada: benefits for self-employed people",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "$729 per week in 2026"
+      }
+    },
+    {
+      "id": "a192f8456a65",
+      "value": "1.4",
+      "context": "1.4 times the employee premium, on the CRA rates page .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "CRA: the employer premium is 1.4 times the employee amount"
+      }
+    },
+    {
+      "id": "41dcb47d2b60",
+      "value": "1.4",
+      "context": "The page says the employer's premium will be 1.4 times the employee amount.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "CRA: the employer premium is 1.4 times the employee amount"
+      }
+    },
+    {
+      "id": "6fce63b4b2dc",
+      "value": "$1,572.30",
+      "context": "For 2026 the maximum employer premium is $1,572.30.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2026 er"
+      }
+    },
+    {
+      "id": "681f4c328736",
+      "value": "$1,625.57",
+      "context": "For 2027 it is $1,625.57.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2027 er"
+      }
+    },
+    {
+      "id": "691e41d449f5",
+      "value": "$1,253.98",
+      "context": "In Quebec the maximum employer premiums on the second table are $1,253.98 for 2026 and $1,278.65 for 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: Quebec 2026 er"
+      }
+    },
+    {
+      "id": "7c8a9e246983",
+      "value": "$1,278.65",
+      "context": "In Quebec the maximum employer premiums on the second table are $1,253.98 for 2026 and $1,278.65 for 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: Quebec 2027 er"
+      }
+    },
+    {
+      "id": "fe0274d690b8",
+      "value": "1.4",
+      "context": "Below the ceiling, this page multiplies the employee premium by 1.4 and rounds to the nearest cent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "CRA: the employer premium is 1.4 times the employee amount"
+      }
+    },
+    {
+      "id": "bc09315bdb99",
+      "value": "$1,123.07",
+      "context": "The 2026 employee maximum of $1,123.07 times 1.4 is $1,572.298, which rounds to the $1,572.30 on the table.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2026 emp"
+      }
+    },
+    {
+      "id": "33e1d2bbed52",
+      "value": "1.4",
+      "context": "The 2026 employee maximum of $1,123.07 times 1.4 is $1,572.298, which rounds to the $1,572.30 on the table.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "CRA: the employer premium is 1.4 times the employee amount"
+      }
+    },
+    {
+      "id": "d0ed99eb8792",
+      "value": "$1,572.298",
+      "context": "The 2026 employee maximum of $1,123.07 times 1.4 is $1,572.298, which rounds to the $1,572.30 on the table.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "1123.07 * 1.4 = 1572.298 (unrounded)"
+      }
+    },
+    {
+      "id": "34c65e8bd3c7",
+      "value": "$1,572.30",
+      "context": "The 2026 employee maximum of $1,123.07 times 1.4 is $1,572.298, which rounds to the $1,572.30 on the table.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2026 er"
+      }
+    },
+    {
+      "id": "c4e405609bc8",
+      "value": "$1,161.12",
+      "context": "The 2027 employee maximum of $1,161.12 times 1.4 is $1,625.568, which rounds to the $1,625.57 on the table.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2027 emp"
+      }
+    },
+    {
+      "id": "a2215f86afc3",
+      "value": "1.4",
+      "context": "The 2027 employee maximum of $1,161.12 times 1.4 is $1,625.568, which rounds to the $1,625.57 on the table.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "CRA: the employer premium is 1.4 times the employee amount"
+      }
+    },
+    {
+      "id": "1a433ef6d5bb",
+      "value": "$1,625.568",
+      "context": "The 2027 employee maximum of $1,161.12 times 1.4 is $1,625.568, which rounds to the $1,625.57 on the table.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "1161.12 * 1.4 = 1625.568 (unrounded)"
+      }
+    },
+    {
+      "id": "979139a80d8e",
+      "value": "$1,625.57",
+      "context": "The 2027 employee maximum of $1,161.12 times 1.4 is $1,625.568, which rounds to the $1,625.57 on the table.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2027 er"
+      }
+    },
+    {
+      "id": "f1914c121091",
+      "value": "1.4",
+      "context": "Use the rate times earnings, then 1.4, when they are under it.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "CRA: the employer premium is 1.4 times the employee amount"
+      }
+    },
+    {
+      "id": "a966fd04c586",
+      "value": "1.4",
+      "context": "Self-employed people who opt in are in a different rule, described below: the premiums page charges them the employee rate, not 1.4 times that rate.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "CRA: the employer premium is 1.4 times the employee amount"
+      }
+    },
+    {
+      "id": "434caa62e32e",
+      "value": "1.30%",
+      "context": "For 2026 the Quebec employee rate is 1.30% and the maximum employee premium is $895.70.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: Quebec 2026 rate"
+      }
+    },
+    {
+      "id": "4f47316559af",
+      "value": "$895.70",
+      "context": "For 2026 the Quebec employee rate is 1.30% and the maximum employee premium is $895.70.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: Quebec 2026 emp"
+      }
+    },
+    {
+      "id": "dbdacda81027",
+      "value": "1.29%",
+      "context": "For 2027 the Quebec employee rate is 1.29% and the maximum employee premium is $913.32.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: Quebec 2027 rate"
+      }
+    },
+    {
+      "id": "dbf94f4fbd7b",
+      "value": "$913.32",
+      "context": "For 2027 the Quebec employee rate is 1.29% and the maximum employee premium is $913.32.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: Quebec 2027 emp"
+      }
+    },
+    {
+      "id": "3fd1cd555bfa",
+      "value": "$68,900",
+      "context": "Maximum insurable earnings are the same dollars as outside Quebec: $68,900 in 2026 and $70,800 in 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2026 mie, Quebec 2026 mie"
+      }
+    },
+    {
+      "id": "891f11ce0cf0",
+      "value": "$70,800",
+      "context": "Maximum insurable earnings are the same dollars as outside Quebec: $68,900 in 2026 and $70,800 in 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2027 mie, Quebec 2027 mie"
+      }
+    },
+    {
+      "id": "7595e1c701de",
+      "value": "$68,900",
+      "context": "Multiplying $68,900 by 1.30% gives $895.70.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2026 mie, Quebec 2026 mie"
+      }
+    },
+    {
+      "id": "7699285a5bbd",
+      "value": "1.30%",
+      "context": "Multiplying $68,900 by 1.30% gives $895.70.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: Quebec 2026 rate"
+      }
+    },
+    {
+      "id": "c2600a03d768",
+      "value": "$895.70",
+      "context": "Multiplying $68,900 by 1.30% gives $895.70.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: Quebec 2026 emp"
+      }
+    },
+    {
+      "id": "375d2da1b6d2",
+      "value": "$70,800",
+      "context": "Multiplying $70,800 by 1.29% gives $913.32.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2027 mie, Quebec 2027 mie"
+      }
+    },
+    {
+      "id": "0347d90022f6",
+      "value": "1.29%",
+      "context": "Multiplying $70,800 by 1.29% gives $913.32.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: Quebec 2027 rate"
+      }
+    },
+    {
+      "id": "51307ef53e96",
+      "value": "$913.32",
+      "context": "Multiplying $70,800 by 1.29% gives $913.32.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: Quebec 2027 emp"
+      }
+    },
+    {
+      "id": "969b595d6c2e",
+      "value": "1.4",
+      "context": "The employer maximums are 1.4 times those employee maximums, and the table prints them: $1,253.98 in 2026 and $1,278.65 in 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "CRA: the employer premium is 1.4 times the employee amount"
+      }
+    },
+    {
+      "id": "51d065e9ed3e",
+      "value": "$1,253.98",
+      "context": "The employer maximums are 1.4 times those employee maximums, and the table prints them: $1,253.98 in 2026 and $1,278.65 in 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: Quebec 2026 er"
+      }
+    },
+    {
+      "id": "a95d508dd906",
+      "value": "$1,278.65",
+      "context": "The employer maximums are 1.4 times those employee maximums, and the table prints them: $1,253.98 in 2026 and $1,278.65 in 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: Quebec 2027 er"
+      }
+    },
+    {
+      "id": "b15968be1c88",
+      "value": "$40,000,",
+      "context": "At a labelled example income of $40,000, the 2026 employee premium is $652.00 outside Quebec and $520.00 in Quebec.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "the sentence labels this as an example or illustration"
+      }
+    },
+    {
+      "id": "cc639ca1d36f",
+      "value": "$652.00",
+      "context": "At a labelled example income of $40,000, the 2026 employee premium is $652.00 outside Quebec and $520.00 in Quebec.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "recomputed from the published rate times the labelled example income, employer at 1.4 half-up"
+      }
+    },
+    {
+      "id": "7af82470a6ef",
+      "value": "$520.00",
+      "context": "At a labelled example income of $40,000, the 2026 employee premium is $652.00 outside Quebec and $520.00 in Quebec.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "recomputed from the published rate times the labelled example income, employer at 1.4 half-up"
+      }
+    },
+    {
+      "id": "5ef89b927c50",
+      "value": "$656.00",
+      "context": "The 2027 employee premium at the same income is $656.00 outside Quebec and $516.00 in Quebec.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "recomputed from the published rate times the labelled example income, employer at 1.4 half-up"
+      }
+    },
+    {
+      "id": "1887bcd5cb84",
+      "value": "$516.00",
+      "context": "The 2027 employee premium at the same income is $656.00 outside Quebec and $516.00 in Quebec.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "recomputed from the published rate times the labelled example income, employer at 1.4 half-up"
+      }
+    },
+    {
+      "id": "664be63711ce",
+      "value": "$60,000",
+      "context": "At $60,000 the 2026 employee premiums are $978.00 and $780.00.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "income column of the table captioned as labelled example incomes"
+      }
+    },
+    {
+      "id": "4c8053593114",
+      "value": "$978.00",
+      "context": "At $60,000 the 2026 employee premiums are $978.00 and $780.00.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "recomputed from the published rate times the labelled example income, employer at 1.4 half-up"
+      }
+    },
+    {
+      "id": "7ef0e39ceec8",
+      "value": "$780.00",
+      "context": "At $60,000 the 2026 employee premiums are $978.00 and $780.00.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "recomputed from the published rate times the labelled example income, employer at 1.4 half-up"
+      }
+    },
+    {
+      "id": "8cf53684aa3b",
+      "value": "1.4",
+      "context": "Employer amounts are 1.4 times the employee premium, rounded to the nearest cent, and they match the CRA employer maximum when the employee premium is the maximum.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "CRA: the employer premium is 1.4 times the employee amount"
+      }
+    },
+    {
+      "id": "87a4854015a4",
+      "value": "$40,000",
+      "context": "$40,000 $652.00 $912.80 $656.00 $918.40 $520.00 $516.00",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "income column of the table captioned as labelled example incomes"
+      }
+    },
+    {
+      "id": "cae6d4038fe9",
+      "value": "$652.00",
+      "context": "$40,000 $652.00 $912.80 $656.00 $918.40 $520.00 $516.00",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "EI example row 40000 column(s) [1] recomputed [Decimal('652.00'), Decimal('912.80'), Decimal('656.00'), Decimal('918.40'), Decimal('520.00'), Decimal('516.00')]"
+      }
+    },
+    {
+      "id": "d6c2bb5c69d6",
+      "value": "$912.80",
+      "context": "$40,000 $652.00 $912.80 $656.00 $918.40 $520.00 $516.00",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "EI example row 40000 column(s) [2] recomputed [Decimal('652.00'), Decimal('912.80'), Decimal('656.00'), Decimal('918.40'), Decimal('520.00'), Decimal('516.00')]"
+      }
+    },
+    {
+      "id": "db6d836e3a05",
+      "value": "$656.00",
+      "context": "$40,000 $652.00 $912.80 $656.00 $918.40 $520.00 $516.00",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "EI example row 40000 column(s) [3] recomputed [Decimal('652.00'), Decimal('912.80'), Decimal('656.00'), Decimal('918.40'), Decimal('520.00'), Decimal('516.00')]"
+      }
+    },
+    {
+      "id": "441c86b9117e",
+      "value": "$918.40",
+      "context": "$40,000 $652.00 $912.80 $656.00 $918.40 $520.00 $516.00",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "EI example row 40000 column(s) [4] recomputed [Decimal('652.00'), Decimal('912.80'), Decimal('656.00'), Decimal('918.40'), Decimal('520.00'), Decimal('516.00')]"
+      }
+    },
+    {
+      "id": "2c4e770bfda8",
+      "value": "$520.00",
+      "context": "$40,000 $652.00 $912.80 $656.00 $918.40 $520.00 $516.00",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "EI example row 40000 column(s) [5] recomputed [Decimal('652.00'), Decimal('912.80'), Decimal('656.00'), Decimal('918.40'), Decimal('520.00'), Decimal('516.00')]"
+      }
+    },
+    {
+      "id": "fee39810af84",
+      "value": "$516.00",
+      "context": "$40,000 $652.00 $912.80 $656.00 $918.40 $520.00 $516.00",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "EI example row 40000 column(s) [6] recomputed [Decimal('652.00'), Decimal('912.80'), Decimal('656.00'), Decimal('918.40'), Decimal('520.00'), Decimal('516.00')]"
+      }
+    },
+    {
+      "id": "ebd61c8e342f",
+      "value": "$60,000",
+      "context": "$60,000 $978.00 $1,369.20 $984.00 $1,377.60 $780.00 $774.00",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "income column of the table captioned as labelled example incomes"
+      }
+    },
+    {
+      "id": "e0a11f699525",
+      "value": "$978.00",
+      "context": "$60,000 $978.00 $1,369.20 $984.00 $1,377.60 $780.00 $774.00",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "EI example row 60000 column(s) [1] recomputed [Decimal('978.00'), Decimal('1369.20'), Decimal('984.00'), Decimal('1377.60'), Decimal('780.00'), Decimal('774.00')]"
+      }
+    },
+    {
+      "id": "f56b0edbc9a2",
+      "value": "$1,369.20",
+      "context": "$60,000 $978.00 $1,369.20 $984.00 $1,377.60 $780.00 $774.00",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "EI example row 60000 column(s) [2] recomputed [Decimal('978.00'), Decimal('1369.20'), Decimal('984.00'), Decimal('1377.60'), Decimal('780.00'), Decimal('774.00')]"
+      }
+    },
+    {
+      "id": "b9a2dc3197af",
+      "value": "$984.00",
+      "context": "$60,000 $978.00 $1,369.20 $984.00 $1,377.60 $780.00 $774.00",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "EI example row 60000 column(s) [3] recomputed [Decimal('978.00'), Decimal('1369.20'), Decimal('984.00'), Decimal('1377.60'), Decimal('780.00'), Decimal('774.00')]"
+      }
+    },
+    {
+      "id": "6d43bc2f3e12",
+      "value": "$1,377.60",
+      "context": "$60,000 $978.00 $1,369.20 $984.00 $1,377.60 $780.00 $774.00",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "EI example row 60000 column(s) [4] recomputed [Decimal('978.00'), Decimal('1369.20'), Decimal('984.00'), Decimal('1377.60'), Decimal('780.00'), Decimal('774.00')]"
+      }
+    },
+    {
+      "id": "2a002b1740e5",
+      "value": "$780.00",
+      "context": "$60,000 $978.00 $1,369.20 $984.00 $1,377.60 $780.00 $774.00",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "EI example row 60000 column(s) [5] recomputed [Decimal('978.00'), Decimal('1369.20'), Decimal('984.00'), Decimal('1377.60'), Decimal('780.00'), Decimal('774.00')]"
+      }
+    },
+    {
+      "id": "d5b3b8514ad2",
+      "value": "$774.00",
+      "context": "$60,000 $978.00 $1,369.20 $984.00 $1,377.60 $780.00 $774.00",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "EI example row 60000 column(s) [6] recomputed [Decimal('978.00'), Decimal('1369.20'), Decimal('984.00'), Decimal('1377.60'), Decimal('780.00'), Decimal('774.00')]"
+      }
+    },
+    {
+      "id": "30a1da7bc708",
+      "value": "$68,900",
+      "context": "$68,900 $1,123.07 $1,572.30 $1,129.96 $1,581.94 $895.70 $888.81",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2026 mie, Quebec 2026 mie"
+      }
+    },
+    {
+      "id": "b3027f7c9fc7",
+      "value": "$1,123.07",
+      "context": "$68,900 $1,123.07 $1,572.30 $1,129.96 $1,581.94 $895.70 $888.81",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2026 emp"
+      }
+    },
+    {
+      "id": "f3a4359770fe",
+      "value": "$1,572.30",
+      "context": "$68,900 $1,123.07 $1,572.30 $1,129.96 $1,581.94 $895.70 $888.81",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2026 er"
+      }
+    },
+    {
+      "id": "5f2b1a139de8",
+      "value": "$1,129.96",
+      "context": "$68,900 $1,123.07 $1,572.30 $1,129.96 $1,581.94 $895.70 $888.81",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "EI example row 68900 column(s) [3] recomputed [Decimal('1123.07'), Decimal('1572.30'), Decimal('1129.96'), Decimal('1581.94'), Decimal('895.70'), Decimal('888.81')]"
+      }
+    },
+    {
+      "id": "46a857c0eabe",
+      "value": "$1,581.94",
+      "context": "$68,900 $1,123.07 $1,572.30 $1,129.96 $1,581.94 $895.70 $888.81",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "EI example row 68900 column(s) [4] recomputed [Decimal('1123.07'), Decimal('1572.30'), Decimal('1129.96'), Decimal('1581.94'), Decimal('895.70'), Decimal('888.81')]"
+      }
+    },
+    {
+      "id": "93999ed57b03",
+      "value": "$895.70",
+      "context": "$68,900 $1,123.07 $1,572.30 $1,129.96 $1,581.94 $895.70 $888.81",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: Quebec 2026 emp"
+      }
+    },
+    {
+      "id": "fad59f23d209",
+      "value": "$888.81",
+      "context": "$68,900 $1,123.07 $1,572.30 $1,129.96 $1,581.94 $895.70 $888.81",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "EI example row 68900 column(s) [6] recomputed [Decimal('1123.07'), Decimal('1572.30'), Decimal('1129.96'), Decimal('1581.94'), Decimal('895.70'), Decimal('888.81')]"
+      }
+    },
+    {
+      "id": "12c2388080fa",
+      "value": "$70,800",
+      "context": "$70,800 $1,123.07 $1,572.30 $1,161.12 $1,625.57 $895.70 $913.32",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2027 mie, Quebec 2027 mie"
+      }
+    },
+    {
+      "id": "d94cd75a25a8",
+      "value": "$1,123.07",
+      "context": "$70,800 $1,123.07 $1,572.30 $1,161.12 $1,625.57 $895.70 $913.32",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2026 emp"
+      }
+    },
+    {
+      "id": "874b3cbbd67b",
+      "value": "$1,572.30",
+      "context": "$70,800 $1,123.07 $1,572.30 $1,161.12 $1,625.57 $895.70 $913.32",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2026 er"
+      }
+    },
+    {
+      "id": "095bf00a847f",
+      "value": "$1,161.12",
+      "context": "$70,800 $1,123.07 $1,572.30 $1,161.12 $1,625.57 $895.70 $913.32",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2027 emp"
+      }
+    },
+    {
+      "id": "b60b64464596",
+      "value": "$1,625.57",
+      "context": "$70,800 $1,123.07 $1,572.30 $1,161.12 $1,625.57 $895.70 $913.32",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2027 er"
+      }
+    },
+    {
+      "id": "bb9290eef4d3",
+      "value": "$895.70",
+      "context": "$70,800 $1,123.07 $1,572.30 $1,161.12 $1,625.57 $895.70 $913.32",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: Quebec 2026 emp"
+      }
+    },
+    {
+      "id": "57f4fb5c3101",
+      "value": "$913.32",
+      "context": "$70,800 $1,123.07 $1,572.30 $1,161.12 $1,625.57 $895.70 $913.32",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: Quebec 2027 emp"
+      }
+    },
+    {
+      "id": "73404fbbf67b",
+      "value": "$68,900",
+      "context": "Read the $68,900 row from the left.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2026 mie, Quebec 2026 mie"
+      }
+    },
+    {
+      "id": "de8bd072935b",
+      "value": "$1,123.07",
+      "context": "In 2026 that income is the maximum insurable earnings, so the employee pays the published maximum of $1,123.07 outside Quebec and $895.70 in Quebec, and the outside-Quebec employer pays the published maximum of $1,572.30.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2026 emp"
+      }
+    },
+    {
+      "id": "b5f37f27577e",
+      "value": "$895.70",
+      "context": "In 2026 that income is the maximum insurable earnings, so the employee pays the published maximum of $1,123.07 outside Quebec and $895.70 in Quebec, and the outside-Quebec employer pays the published maximum of $1,572.30.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: Quebec 2026 emp"
+      }
+    },
+    {
+      "id": "f58c2ec06e15",
+      "value": "$1,572.30",
+      "context": "In 2026 that income is the maximum insurable earnings, so the employee pays the published maximum of $1,123.07 outside Quebec and $895.70 in Quebec, and the outside-Quebec employer pays the published maximum of $1,572.30.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2026 er"
+      }
+    },
+    {
+      "id": "87876b2b4b56",
+      "value": "$70,800,",
+      "context": "In 2027 the ceiling is $70,800, so $68,900 is still under it.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2027 mie, Quebec 2027 mie"
+      }
+    },
+    {
+      "id": "19470492bf07",
+      "value": "$68,900",
+      "context": "In 2027 the ceiling is $70,800, so $68,900 is still under it.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2026 mie, Quebec 2026 mie"
+      }
+    },
+    {
+      "id": "a61b975b6ffb",
+      "value": "1.64%",
+      "context": "The 2027 employee premium is 1.64% of $68,900, which is $1,129.96, and the employer multiple is $1,581.94.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2027 rate, federal 2025 rate"
+      }
+    },
+    {
+      "id": "718fe8726863",
+      "value": "$68,900,",
+      "context": "The 2027 employee premium is 1.64% of $68,900, which is $1,129.96, and the employer multiple is $1,581.94.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2026 mie, Quebec 2026 mie"
+      }
+    },
+    {
+      "id": "a65feedd73d0",
+      "value": "$1,129.96",
+      "context": "The 2027 employee premium is 1.64% of $68,900, which is $1,129.96, and the employer multiple is $1,581.94.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "0.0164 of 68900 at 2027 = 1129.96"
+      }
+    },
+    {
+      "id": "92543527c4ec",
+      "value": "$1,581.94",
+      "context": "The 2027 employee premium is 1.64% of $68,900, which is $1,129.96, and the employer multiple is $1,581.94.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "1.4 times the 2027 employee premium on $68,900"
+      }
+    },
+    {
+      "id": "bee6af6bce79",
+      "value": "1.29%",
+      "context": "The Quebec 2027 premium at that income is 1.29% of $68,900, which is $888.81.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: Quebec 2027 rate"
+      }
+    },
+    {
+      "id": "b6ac91b1c451",
+      "value": "$68,900,",
+      "context": "The Quebec 2027 premium at that income is 1.29% of $68,900, which is $888.81.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2026 mie, Quebec 2026 mie"
+      }
+    },
+    {
+      "id": "d3732503daac",
+      "value": "$888.81",
+      "context": "The Quebec 2027 premium at that income is 1.29% of $68,900, which is $888.81.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "0.0129 of 68900 at 2027 = 888.81"
+      }
+    },
+    {
+      "id": "62b5a8f39221",
+      "value": "$70,800",
+      "context": "The $70,800 row is the other way around.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2027 mie, Quebec 2027 mie"
+      }
+    },
+    {
+      "id": "1c8e82630551",
+      "value": "$1,161.12",
+      "context": "In 2027 it is the maximum, so the premiums are the published maximums: $1,161.12 and $1,625.57 outside Quebec, and $913.32 for a Quebec employee.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2027 emp"
+      }
+    },
+    {
+      "id": "fd12c52e1a46",
+      "value": "$1,625.57",
+      "context": "In 2027 it is the maximum, so the premiums are the published maximums: $1,161.12 and $1,625.57 outside Quebec, and $913.32 for a Quebec employee.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2027 er"
+      }
+    },
+    {
+      "id": "bf8eb3b04474",
+      "value": "$913.32",
+      "context": "In 2027 it is the maximum, so the premiums are the published maximums: $1,161.12 and $1,625.57 outside Quebec, and $913.32 for a Quebec employee.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: Quebec 2027 emp"
+      }
+    },
+    {
+      "id": "dba9a9d6686c",
+      "value": "$68,900,",
+      "context": "In 2026 that income is already past $68,900, so the premium stays at the 2026 maximum.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2026 mie, Quebec 2026 mie"
+      }
+    },
+    {
+      "id": "b766dec62055",
+      "value": "$90,000",
+      "context": "An example income of $90,000 pays those same maximums and not a dollar more.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "the sentence labels this as an example or illustration"
+      }
+    },
+    {
+      "id": "99d6fc681546",
+      "value": "$40,000",
+      "context": "$40,000 times 1.63% is $652.00, and $40,000 times 1.30% is $520.00. $60,000 times 1.63% is $978.00, and $60,000 times 1.30% is $780.00.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "income column of the table captioned as labelled example incomes"
+      }
+    },
+    {
+      "id": "9fc14ff9e41d",
+      "value": "1.63%",
+      "context": "$40,000 times 1.63% is $652.00, and $40,000 times 1.30% is $520.00. $60,000 times 1.63% is $978.00, and $60,000 times 1.30% is $780.00.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2026 rate, federal 2023 rate, federal 2017 rate"
+      }
+    },
+    {
+      "id": "6e6109d3bcff",
+      "value": "$652.00",
+      "context": "$40,000 times 1.63% is $652.00, and $40,000 times 1.30% is $520.00. $60,000 times 1.63% is $978.00, and $60,000 times 1.30% is $780.00.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "40000 * 0.0163 capped at 2026 MIE 68900 = 652.00"
+      }
+    },
+    {
+      "id": "6609518b3910",
+      "value": "1.30%",
+      "context": "$40,000 times 1.63% is $652.00, and $40,000 times 1.30% is $520.00. $60,000 times 1.63% is $978.00, and $60,000 times 1.30% is $780.00.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: Quebec 2026 rate"
+      }
+    },
+    {
+      "id": "a380a425662c",
+      "value": "$520.00",
+      "context": "$40,000 times 1.63% is $652.00, and $40,000 times 1.30% is $520.00. $60,000 times 1.63% is $978.00, and $60,000 times 1.30% is $780.00.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "recomputed from the published rate times the labelled example income, employer at 1.4 half-up"
+      }
+    },
+    {
+      "id": "9f05792e50d3",
+      "value": "$60,000",
+      "context": "$40,000 times 1.63% is $652.00, and $40,000 times 1.30% is $520.00. $60,000 times 1.63% is $978.00, and $60,000 times 1.30% is $780.00.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "worked example income from the labelled example section. $40,000 is also the 2007 EI maximum on the CRA table; these sentences multiply the example income, they do not cite 2007."
+      }
+    },
+    {
+      "id": "2b38f506919f",
+      "value": "$978.00",
+      "context": "$40,000 times 1.63% is $652.00, and $40,000 times 1.30% is $520.00. $60,000 times 1.63% is $978.00, and $60,000 times 1.30% is $780.00.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "recomputed from the published rate times the labelled example income, employer at 1.4 half-up"
+      }
+    },
+    {
+      "id": "7c3ca09d64e5",
+      "value": "$780.00",
+      "context": "$40,000 times 1.63% is $652.00, and $40,000 times 1.30% is $520.00. $60,000 times 1.63% is $978.00, and $60,000 times 1.30% is $780.00.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "recomputed from the published rate times the labelled example income, employer at 1.4 half-up"
+      }
+    },
+    {
+      "id": "9f6c65dd3b93",
+      "value": "1.64%",
+      "context": "The 2027 versions use 1.64% and 1.29%: $656.00 and $516.00 at $40,000, and $984.00 and $774.00 at $60,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2027 rate, federal 2025 rate"
+      }
+    },
+    {
+      "id": "59f66a85b138",
+      "value": "1.29%",
+      "context": "The 2027 versions use 1.64% and 1.29%: $656.00 and $516.00 at $40,000, and $984.00 and $774.00 at $60,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: Quebec 2027 rate"
+      }
+    },
+    {
+      "id": "7760f3adee32",
+      "value": "$656.00",
+      "context": "The 2027 versions use 1.64% and 1.29%: $656.00 and $516.00 at $40,000, and $984.00 and $774.00 at $60,000.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "recomputed from the published rate times the labelled example income, employer at 1.4 half-up"
+      }
+    },
+    {
+      "id": "d84ee5eef67b",
+      "value": "$516.00",
+      "context": "The 2027 versions use 1.64% and 1.29%: $656.00 and $516.00 at $40,000, and $984.00 and $774.00 at $60,000.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "recomputed from the published rate times the labelled example income, employer at 1.4 half-up"
+      }
+    },
+    {
+      "id": "d51d9d279ac9",
+      "value": "$40,000,",
+      "context": "The 2027 versions use 1.64% and 1.29%: $656.00 and $516.00 at $40,000, and $984.00 and $774.00 at $60,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "worked example income from the labelled example section. $40,000 is also the 2007 EI maximum on the CRA table; these sentences multiply the example income, they do not cite 2007."
+      }
+    },
+    {
+      "id": "7f7d560a50fb",
+      "value": "$984.00",
+      "context": "The 2027 versions use 1.64% and 1.29%: $656.00 and $516.00 at $40,000, and $984.00 and $774.00 at $60,000.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "recomputed from the published rate times the labelled example income, employer at 1.4 half-up"
+      }
+    },
+    {
+      "id": "1c526975cad4",
+      "value": "$774.00",
+      "context": "The 2027 versions use 1.64% and 1.29%: $656.00 and $516.00 at $40,000, and $984.00 and $774.00 at $60,000.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "recomputed from the published rate times the labelled example income, employer at 1.4 half-up"
+      }
+    },
+    {
+      "id": "1149d15e8c98",
+      "value": "$60,000",
+      "context": "The 2027 versions use 1.64% and 1.29%: $656.00 and $516.00 at $40,000, and $984.00 and $774.00 at $60,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "worked example income from the labelled example section. $40,000 is also the 2007 EI maximum on the CRA table; these sentences multiply the example income, they do not cite 2007."
+      }
+    },
+    {
+      "id": "1543fea561ff",
+      "value": "1.4",
+      "context": "The employer figures on those rows are 1.4 times the employee figure.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "CRA: the employer premium is 1.4 times the employee amount"
+      }
+    },
+    {
+      "id": "4eb7725ddc46",
+      "value": "$1.63",
+      "context": "For 2026 it says you pay $1.63 for every $100 you earn, to a maximum of $1,123.07.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-self-employed-workers/premiums.html",
+      "sourceName": "Service Canada: self-employed EI premiums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "2026 self-employed premium $1.63 per $100"
+      }
+    },
+    {
+      "id": "f33aaaa2c533",
+      "value": "$100",
+      "context": "For 2026 it says you pay $1.63 for every $100 you earn, to a maximum of $1,123.07.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-self-employed-workers/premiums.html",
+      "sourceName": "Service Canada: self-employed EI premiums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "per $100 on the self-employed premiums page"
+      }
+    },
+    {
+      "id": "0f8bb086774c",
+      "value": "$1,123.07",
+      "context": "For 2026 it says you pay $1.63 for every $100 you earn, to a maximum of $1,123.07.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2026 emp"
+      }
+    },
+    {
+      "id": "c7d16528bf84",
+      "value": "$1.30",
+      "context": "In Quebec, for 2026, it says $1.30 for every $100, to a maximum of $895.70, and that the premium is lower because the province provides maternity, paternity, parental and adoption benefits.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-self-employed-workers/premiums.html",
+      "sourceName": "Service Canada: self-employed EI premiums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "2026 Quebec self-employed premium $1.30 per $100"
+      }
+    },
+    {
+      "id": "48709f813ffa",
+      "value": "$100,",
+      "context": "In Quebec, for 2026, it says $1.30 for every $100, to a maximum of $895.70, and that the premium is lower because the province provides maternity, paternity, parental and adoption benefits.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-self-employed-workers/premiums.html",
+      "sourceName": "Service Canada: self-employed EI premiums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "per $100 on the self-employed premiums page"
+      }
+    },
+    {
+      "id": "cb3d8843ba2e",
+      "value": "$895.70",
+      "context": "In Quebec, for 2026, it says $1.30 for every $100, to a maximum of $895.70, and that the premium is lower because the province provides maternity, paternity, parental and adoption benefits.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: Quebec 2026 emp"
+      }
+    },
+    {
+      "id": "71178e9b762f",
+      "value": "1.4",
+      "context": "They are not 1.4 times the employee maximum.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "CRA: the employer premium is 1.4 times the employee amount"
+      }
+    },
+    {
+      "id": "f338625b06b9",
+      "value": "40%",
+      "context": "The eligibility page says that to receive the benefits you must be a Canadian citizen or a permanent resident, own your own business or control more than 40% of the corporation's voting shares, have decreased the time spent on the business by more than 40% for at least one week, have earned at least $9,254 in net self-employed earnings between January 1 and December 31, 2025, meet the conditions o…",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-self-employed-workers/eligibility.html",
+      "sourceName": "Service Canada: self-employed EI eligibility",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "more than 40% of voting shares, and more than 40% less time"
+      }
+    },
+    {
+      "id": "ad0859425135",
+      "value": "$9,254",
+      "context": "The eligibility page says that to receive the benefits you must be a Canadian citizen or a permanent resident, own your own business or control more than 40% of the corporation's voting shares, have decreased the time spent on the business by more than 40% for at least one week, have earned at least $9,254 in net self-employed earnings between January 1 and December 31, 2025, meet the conditions o…",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-self-employed-workers/eligibility.html",
+      "sourceName": "Service Canada: self-employed EI eligibility",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "minimum $9,254 of net self-employed earnings in 2025"
+      }
+    },
+    {
+      "id": "ea3adc97cf8c",
+      "value": "January 1",
+      "context": "The eligibility page says that to receive the benefits you must be a Canadian citizen or a permanent resident, own your own business or control more than 40% of the corporation's voting shares, have decreased the time spent on the business by more than 40% for at least one week, have earned at least $9,254 in net self-employed earnings between January 1 and December 31, 2025, meet the conditions o…",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-self-employed-workers/eligibility.html",
+      "sourceName": "Service Canada: self-employed EI eligibility",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "earnings window January 1 to December 31, 2025"
+      }
+    },
+    {
+      "id": "14253c6e5432",
+      "value": "December 31, 2025",
+      "context": "The eligibility page says that to receive the benefits you must be a Canadian citizen or a permanent resident, own your own business or control more than 40% of the corporation's voting shares, have decreased the time spent on the business by more than 40% for at least one week, have earned at least $9,254 in net self-employed earnings between January 1 and December 31, 2025, meet the conditions o…",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-self-employed-workers/eligibility.html",
+      "sourceName": "Service Canada: self-employed EI eligibility",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "earnings window January 1 to December 31, 2025"
+      }
+    },
+    {
+      "id": "81216aab1b02",
+      "value": "12",
+      "context": "The eligibility page says that to receive the benefits you must be a Canadian citizen or a permanent resident, own your own business or control more than 40% of the corporation's voting shares, have decreased the time spent on the business by more than 40% for at least one week, have earned at least $9,254 in net self-employed earnings between January 1 and December 31, 2025, meet the conditions o…",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-self-employed-workers/eligibility.html",
+      "sourceName": "Service Canada: self-employed EI eligibility",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "agreement of at least 12 months"
+      }
+    },
+    {
+      "id": "6b222e3e15e5",
+      "value": "$9,254",
+      "context": "The $9,254 test on that page is tied to 2025 earnings.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-self-employed-workers/eligibility.html",
+      "sourceName": "Service Canada: self-employed EI eligibility",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "minimum $9,254 of net self-employed earnings in 2025"
+      }
+    },
+    {
+      "id": "5af67982ed44",
+      "value": "12",
+      "context": "The agreement has to be active for at least 12 months before you can receive special benefits.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-self-employed-workers/eligibility.html",
+      "sourceName": "Service Canada: self-employed EI eligibility",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "agreement of at least 12 months"
+      }
+    },
+    {
+      "id": "d01c7a81cd36",
+      "value": "26",
+      "context": "Sickness can provide up to 26 weeks if you cannot work for medical reasons.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-self-employed-workers.html",
+      "sourceName": "Service Canada: benefits for self-employed people",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "sickness benefits up to 26 weeks"
+      }
+    },
+    {
+      "id": "b66c75b3fba4",
+      "value": "26",
+      "context": "The federal sickness benefit length named above is the self-employed page's \"up to 26 weeks.\" How those weeks sit beside an employer's sick pay is EI sickness benefits .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-self-employed-workers.html",
+      "sourceName": "Service Canada: benefits for self-employed people",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "sickness benefits up to 26 weeks"
+      }
+    },
+    {
+      "id": "08d13d38cba3",
+      "value": "1.64%",
+      "context": "Outside Quebec the 2027 employee rate is 1.64%, maximum insurable earnings are $70,800, and the maximum employee premium is $1,161.12.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2027 rate, federal 2025 rate"
+      }
+    },
+    {
+      "id": "2ce0581c5f1a",
+      "value": "$70,800,",
+      "context": "Outside Quebec the 2027 employee rate is 1.64%, maximum insurable earnings are $70,800, and the maximum employee premium is $1,161.12.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "2027 maximum insurable earnings on the CRA table"
+      }
+    },
+    {
+      "id": "e042eee6edea",
+      "value": "$1,161.12",
+      "context": "Outside Quebec the 2027 employee rate is 1.64%, maximum insurable earnings are $70,800, and the maximum employee premium is $1,161.12.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2027 emp"
+      }
+    },
+    {
+      "id": "aa8ae6b57f9e",
+      "value": "$1,625.57",
+      "context": "The maximum employer premium is $1,625.57.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2027 er"
+      }
+    },
+    {
+      "id": "504b4e65f84e",
+      "value": "1.29%",
+      "context": "In Quebec the 2027 employee rate is 1.29% and the maximum employee premium is $913.32.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: Quebec 2027 rate"
+      }
+    },
+    {
+      "id": "fcf89df90abd",
+      "value": "$913.32",
+      "context": "In Quebec the 2027 employee rate is 1.29% and the maximum employee premium is $913.32.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: Quebec 2027 emp"
+      }
+    },
+    {
+      "id": "2c3a961bb8be",
+      "value": "$1,123.07",
+      "context": "Outside Quebec, $1,123.07 for the employee and $1,572.30 for the employer, on maximum insurable earnings of $68,900 at 1.63%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2026 emp"
+      }
+    },
+    {
+      "id": "3d7f66463527",
+      "value": "$1,572.30",
+      "context": "Outside Quebec, $1,123.07 for the employee and $1,572.30 for the employer, on maximum insurable earnings of $68,900 at 1.63%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2026 er"
+      }
+    },
+    {
+      "id": "1d5f40b78c9f",
+      "value": "$68,900",
+      "context": "Outside Quebec, $1,123.07 for the employee and $1,572.30 for the employer, on maximum insurable earnings of $68,900 at 1.63%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2026 mie, Quebec 2026 mie"
+      }
+    },
+    {
+      "id": "1a62aefafdfd",
+      "value": "1.63%",
+      "context": "Outside Quebec, $1,123.07 for the employee and $1,572.30 for the employer, on maximum insurable earnings of $68,900 at 1.63%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2026 rate, federal 2023 rate, federal 2017 rate"
+      }
+    },
+    {
+      "id": "e7ba15879396",
+      "value": "$895.70",
+      "context": "In Quebec the 2026 employee maximum is $895.70 at 1.30%, and the employer maximum is $1,253.98.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: Quebec 2026 emp"
+      }
+    },
+    {
+      "id": "b41e2de31f30",
+      "value": "1.30%",
+      "context": "In Quebec the 2026 employee maximum is $895.70 at 1.30%, and the employer maximum is $1,253.98.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: Quebec 2026 rate"
+      }
+    },
+    {
+      "id": "4ee3e75bf513",
+      "value": "$1,253.98",
+      "context": "In Quebec the 2026 employee maximum is $895.70 at 1.30%, and the employer maximum is $1,253.98.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: Quebec 2026 er"
+      }
+    },
+    {
+      "id": "ebb470c7cd20",
+      "value": "1.4",
+      "context": "The CRA says the employer premium is 1.4 times the employee premium.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "CRA: the employer premium is 1.4 times the employee amount"
+      }
+    },
+    {
+      "id": "f3517c34f05c",
+      "value": "$1,625.57",
+      "context": "At the 2027 ceiling that is $1,625.57 against an employee premium of $1,161.12.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2027 er"
+      }
+    },
+    {
+      "id": "39bb1abc4aca",
+      "value": "$1,161.12",
+      "context": "At the 2027 ceiling that is $1,625.57 against an employee premium of $1,161.12.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2027 emp"
+      }
+    },
+    {
+      "id": "be8f96cf925f",
+      "value": "1.30%",
+      "context": "The 2026 Quebec employee rate is 1.30% and the 2027 rate is 1.29%, on the same maximum insurable earnings as the rest of Canada.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: Quebec 2026 rate"
+      }
+    },
+    {
+      "id": "7f9301d1b74c",
+      "value": "1.29%",
+      "context": "The 2026 Quebec employee rate is 1.30% and the 2027 rate is 1.29%, on the same maximum insurable earnings as the rest of Canada.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: Quebec 2027 rate"
+      }
+    },
+    {
+      "id": "cd90456140e2",
+      "value": "$1.63",
+      "context": "That page prints the 2026 amounts, $1.63 per $100 up to $1,123.07, and $1.30 per $100 up to $895.70 in Quebec, and it says the rate changes annually.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-self-employed-workers/premiums.html",
+      "sourceName": "Service Canada: self-employed EI premiums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "2026 self-employed premium $1.63 per $100"
+      }
+    },
+    {
+      "id": "823815d122b2",
+      "value": "$100",
+      "context": "That page prints the 2026 amounts, $1.63 per $100 up to $1,123.07, and $1.30 per $100 up to $895.70 in Quebec, and it says the rate changes annually.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-self-employed-workers/premiums.html",
+      "sourceName": "Service Canada: self-employed EI premiums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "per $100 on the self-employed premiums page"
+      }
+    },
+    {
+      "id": "e84747574e73",
+      "value": "$1,123.07",
+      "context": "That page prints the 2026 amounts, $1.63 per $100 up to $1,123.07, and $1.30 per $100 up to $895.70 in Quebec, and it says the rate changes annually.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2026 emp"
+      }
+    },
+    {
+      "id": "5605ebc383ed",
+      "value": "$1.30",
+      "context": "That page prints the 2026 amounts, $1.63 per $100 up to $1,123.07, and $1.30 per $100 up to $895.70 in Quebec, and it says the rate changes annually.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-self-employed-workers/premiums.html",
+      "sourceName": "Service Canada: self-employed EI premiums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "2026 Quebec self-employed premium $1.30 per $100"
+      }
+    },
+    {
+      "id": "08cb2ba16607",
+      "value": "$895.70",
+      "context": "That page prints the 2026 amounts, $1.63 per $100 up to $1,123.07, and $1.30 per $100 up to $895.70 in Quebec, and it says the rate changes annually.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: Quebec 2026 emp"
+      }
+    },
+    {
+      "id": "b9eb6e042dec",
+      "value": "12",
+      "context": "The self-employed program described on Canada.ca is special benefits, after an agreement that has lasted at least 12 months, when time on the business has dropped by more than 40% for at least a week.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-self-employed-workers/eligibility.html",
+      "sourceName": "Service Canada: self-employed EI eligibility",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "agreement of at least 12 months"
+      }
+    },
+    {
+      "id": "fe5247bdfa99",
+      "value": "40%",
+      "context": "The self-employed program described on Canada.ca is special benefits, after an agreement that has lasted at least 12 months, when time on the business has dropped by more than 40% for at least a week.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-self-employed-workers/eligibility.html",
+      "sourceName": "Service Canada: self-employed EI eligibility",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "more than 40% of voting shares, and more than 40% less time"
+      }
+    },
+    {
+      "id": "d0d445b12f38",
+      "value": "$68,900",
+      "context": "For 2026 it is $68,900.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2026 mie, Quebec 2026 mie"
+      }
+    },
+    {
+      "id": "3443fc9534b4",
+      "value": "$70,800",
+      "context": "For 2027 it is $70,800.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: EI premium rates and maximums",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 c (fresh, not the drafter)",
+        "note": "on the CRA EI table: federal 2027 mie, Quebec 2027 mie"
+      }
+    }
+  ]
+}

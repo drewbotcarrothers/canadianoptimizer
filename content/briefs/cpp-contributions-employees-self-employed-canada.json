@@ -1,0 +1,24 @@
+{
+  "slug": "cpp-contributions-employees-self-employed-canada",
+  "title": "CPP Contributions: 2026 and 2027 Rates, YMPE and What You Pay",
+  "family": "core",
+  "category": "government-benefits",
+  "subcategory": "seniors-cpp-oas",
+  "targetQuery": "cpp contributions 2026 2027",
+  "secondaryQueries": [
+    "cpp ympe 2027",
+    "cpp2 contribution rate",
+    "self-employed cpp contributions canada",
+    "cpp enhanced contribution deduction"
+  ],
+  "infoGain": "Labelled example earnings of $30,000, $55,000, $80,000 and $90,000. Employee CPP is the year's rate times earnings between the $3,500 exemption and the YMPE, and CPP2 is 4% of the slice between the YMPE and the YAMPE. At $55,000 the 2026 employee contribution is $3,064.25 and the 2027 contribution is $2,961.25, with no CPP2. At $80,000 the 2026 employee pays the $4,230.45 maximum plus $216.00 of CPP2, and the 2027 employee pays the $4,209.00 maximum plus $132.00 of CPP2.",
+  "money": false,
+  "offers": [],
+  "ebook": "government-benefits-guide",
+  "publishDate": "2026-12-03",
+  "agentChecks": {
+    "2a": { "pass": true, "by": "cloud checker 2026-12-03 c (fresh)", "on": "2026-12-03", "note": "Opening paragraph states the 2026 and 2027 rates, YMPE, CPP2 ceilings and maximums, and that self-employed people pay both halves. Each question H2 and each FAQ answer opens with the answer." },
+    "4a": { "pass": true, "by": "cloud checker 2026-12-03 c (fresh)", "on": "2026-12-03", "note": "No invented quotes, first-person experience, tests or review claims. Example earnings are labelled. The pension paragraph no longer states dropouts, start age, or a doubled earnings record, which the contribution pages do not say." },
+    "6a": { "pass": null, "by": "cloud checker 2026-12-03 c (fresh)", "on": "2026-12-03", "note": "Not a money page. No offer markers and no product picks." }
+  }
+}
