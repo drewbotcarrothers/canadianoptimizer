@@ -1,0 +1,39 @@
+{
+  "slug": "ei-working-while-on-claim-canada",
+  "title": "Working While on EI: How Earnings Reduce Your Benefits",
+  "family": "core",
+  "category": "government-benefits",
+  "subcategory": "employment-insurance",
+  "targetQuery": "working while on ei canada",
+  "secondaryQueries": [
+    "how much can you earn on ei",
+    "ei working while on claim 50 cents",
+    "report earnings while on ei",
+    "self employment while on ei"
+  ],
+  "infoGain": "A labelled illustration week: $800 of previous weekly earnings sets a 90% cap of $720. A $400 EI week falls to $300 after $200 of earnings, to $40 at the cap, and to nothing at $760, where the week's total stays $760.",
+  "money": false,
+  "offers": [],
+  "ebook": "government-benefits-guide",
+  "publishDate": "2026-12-03",
+  "agentChecks": {
+    "2a": {
+      "pass": true,
+      "by": "drafter a",
+      "on": "2026-12-03",
+      "note": "The opening paragraph states the 50-cent rule, the 90% cap and the full-week stop. Each question heading is followed by the answer."
+    },
+    "4a": {
+      "pass": true,
+      "by": "drafter a",
+      "on": "2026-12-03",
+      "note": "No invented quotes, tests, experience or review claims. The dollar table is labelled as an illustration."
+    },
+    "6a": {
+      "pass": true,
+      "by": "drafter a",
+      "on": "2026-12-03",
+      "note": "Not a money page. No offers."
+    }
+  }
+}

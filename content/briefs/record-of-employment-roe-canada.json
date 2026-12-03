@@ -1,0 +1,39 @@
+{
+  "slug": "record-of-employment-roe-canada",
+  "title": "Record of Employment (ROE): What It Is and What to Do If It's Wrong",
+  "family": "core",
+  "category": "government-benefits",
+  "subcategory": "employment-insurance",
+  "targetQuery": "record of employment canada",
+  "secondaryQueries": [
+    "roe reason codes",
+    "roe deadline canada",
+    "wrong roe code ei",
+    "how to get a copy of roe"
+  ],
+  "infoGain": "A table of Service Canada's Block 16 reason codes with the claim consequence each official page actually states, including that Code E is not an automatic refusal and Code M is not a misconduct finding.",
+  "money": false,
+  "offers": [],
+  "ebook": "government-benefits-guide",
+  "publishDate": "2026-12-03",
+  "agentChecks": {
+    "2a": {
+      "pass": true,
+      "by": "drafter a",
+      "on": "2026-12-03",
+      "note": "The opening paragraph defines the ROE, who completes it, and that a wrong code is an amended ROE. Each question heading opens with the answer."
+    },
+    "4a": {
+      "pass": true,
+      "by": "drafter a",
+      "on": "2026-12-03",
+      "note": "No invented quotes, tests, experience or review claims. Publisher examples are attributed to the ROE guide."
+    },
+    "6a": {
+      "pass": true,
+      "by": "drafter a",
+      "on": "2026-12-03",
+      "note": "Not a money page. No offers."
+    }
+  }
+}
