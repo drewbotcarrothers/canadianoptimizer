@@ -1,6 +1,7 @@
 import { batchFooter, batchPost } from './types';
 
 const D = '2026-11-27';
+const U = '2026-12-01';
 const HUB = '/category/insurance/income-protection/';
 const EI = 'https://www.canada.ca/en/services/benefits/ei/ei-sickness.html';
 const EIA = 'https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html';
@@ -8,7 +9,9 @@ const CPPD = 'https://www.canada.ca/en/services/benefits/publicpensions/cpp-disa
 const CPPE = 'https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/eligibility.html';
 const FDIS = 'https://www.canada.ca/en/financial-consumer-agency/services/insurance/disability.html';
 const FHEALTH = 'https://www.canada.ca/en/financial-consumer-agency/services/insurance/health.html';
-const disclaimer = `General education, not insurance, tax or financial advice. EI sickness benefit amounts and duration come from Service Canada, CPP disability amounts and eligibility from the Government of Canada, and the descriptions of disability and critical illness insurance, typical replacement rates and the tax treatment of benefits from the Financial Consumer Agency of Canada, all read on November 27, 2026. The tables are our own calculations using labelled example salaries; they use a simple average of weekly earnings, whereas Service Canada uses your best weeks, they ignore tax and any waiting periods, and they assume you qualify for the programs shown. Sam is a labelled illustration. Policy terms vary by insurer and by plan, so read the policy and ask a licensed insurance advisor about your own situation.`;
+const EIAPPLY = 'https://www.canada.ca/en/services/benefits/ei/ei-sickness/apply.html';
+const MIE27 = 'https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/ei-employers/premium-reduction-program/2027-maximum-insurable-earnings.html';
+const disclaimer = `General education, not insurance, tax or financial advice. EI sickness benefit amounts and duration come from Service Canada, CPP disability amounts and eligibility from the Government of Canada, and the descriptions of disability and critical illness insurance, typical replacement rates and the tax treatment of benefits from the Financial Consumer Agency of Canada, all read on November 27, 2026 and checked again on December 1, 2026, plus the Employment and Social Development Canada notice on 2027 maximum insurable earnings for the 2027 EI maximum. The tables are our own calculations using labelled example salaries; they use a simple average of weekly earnings, whereas Service Canada uses your best weeks, they ignore tax and any waiting periods, and they assume you qualify for the programs shown. Sam is a labelled illustration. Policy terms vary by insurer and by plan, so read the policy and ask a licensed insurance advisor about your own situation.`;
 
 const content = `<div class="container">
 
@@ -16,13 +19,14 @@ const content = `<div class="container">
         You are comparing two insurance products that both promise money if you get seriously ill, and the quotes are not the same size. <span class="highlight">One replaces income month after month, the other pays a lump sum on diagnosis, and for most working Canadians the bigger hole is the income.</span> This guide, part of our <a href="${HUB}">income protection hub</a>, compares them against what public programs already pay.
     </div>
 
-    <p>Disability insurance replaces a share of your income, typically 60% to 85%, while you cannot work, and critical illness insurance pays a one-time lump sum if you are diagnosed with a covered illness. The public safety net is capped: in 2026, EI sickness benefits pay at most $729 a week for up to 26 weeks, and the CPP disability benefit tops out at $1,741.20 a month.</p>
+    <p>Disability insurance replaces a share of your income, typically 60% to 85%, while you cannot work, and critical illness insurance pays a one-time lump sum if you are diagnosed with a covered illness. The public safety net is capped. In 2026, EI sickness benefits pay at most $729 a week for up to 26 weeks, and the CPP disability benefit tops out at $1,741.20 a month. For EI claims that start on or after December 27, 2026, the weekly maximum rises to $749.</p>
 
     <div class="callout">
         <strong>Key takeaways:</strong>
         <ul>
             <li>Disability insurance pays monthly income, usually 60% to 85% of your pay, for a set period when you cannot work; critical illness insurance pays a lump sum only for covered diagnoses.</li>
             <li>EI sickness benefits are capped at 26 weeks and $729 a week in 2026, which replaces only 54% of a $70,000 salary and 38% of a $100,000 one.</li>
+            <li>For EI claims that begin on or after December 27, 2026, the maximum rises to $749 a week, which still replaces only about 39% of a $100,000 salary.</li>
             <li>The CPP disability benefit is long-term and has a maximum of $1,741.20 a month in 2026, with an average of $1,236.32 for new beneficiaries as of October 2025.</li>
             <li>On our $70,000 example, a year off work with only EI and the maximum CPP disability benefit leaves a gap of about $40,599 before tax.</li>
             <li>If you pay the disability premium yourself the benefits are generally tax-free, and if your employer pays all or part they are taxable.</li>
@@ -33,6 +37,7 @@ const content = `<div class="container">
         <ul>
             <li><a href="#what">What each one pays</a></li>
             <li><a href="#public">What public programs already pay</a></li>
+            <li><a href="#ei-2027">What changes for 2027 claims</a></li>
             <li><a href="#gap">Which gap is bigger</a></li>
             <li><a href="#ci">When critical illness fits</a></li>
             <li><a href="#di">What to check in a disability plan</a></li>
@@ -73,6 +78,24 @@ const content = `<div class="container">
         </table>
     </div>
     <p>EI replaces 55% of pay at lower incomes and a shrinking share above the cap, because the $729 cap binds from about $68,924 a year in earnings. A private plan replaces a share of your pay instead, which the FCAC puts at 60% to 85% for disability plans, so it matters most to people who earn more than the point where the EI cap binds.</p>
+    <p>Timing matters too. Service Canada says to <a href="${EIAPPLY}">apply for EI sickness benefits</a> as soon as possible after you stop working, because applying more than 4 weeks after your last day of work may cost you benefits. You will need a medical certificate, and the practitioner may charge a fee that Service Canada does not reimburse.</p>
+
+    <h2 id="ei-2027">What changes for EI sickness claims that start on or after December 27, 2026?</h2>
+    <p>The weekly maximum rises from $729 to $749, because the maximum insurable earnings rise from $68,900 to $70,800, according to the <a href="${MIE27}">Employment and Social Development Canada notice</a>. The 55% rate and the 26-week limit do not change, so only people whose earnings reach the new cap get a bigger weekly benefit.</p>
+    <div class="table-wrapper">
+        <table>
+            <caption>EI sickness benefit by claim start date (ESDC and Service Canada; salary rows are our calculation, December 1, 2026)</caption>
+            <thead><tr><th></th><th>Claims in 2026</th><th>Claims from Dec 27, 2026</th></tr></thead>
+            <tbody>
+                <tr><td>Maximum insurable earnings</td><td>$68,900</td><td>$70,800</td></tr>
+                <tr><td>Maximum weekly benefit (55%)</td><td>$729</td><td>$749</td></tr>
+                <tr><td>Salary where the cap starts to bind (our calculation)</td><td>about $68,924</td><td>about $70,815</td></tr>
+                <tr class="highlight-row"><td>$70,000 salary, weekly benefit</td><td>$729 (capped)</td><td>$740.38 (55%, below the cap)</td></tr>
+                <tr><td>$100,000 salary, share of pay replaced</td><td>38%</td><td>39%</td></tr>
+            </tbody>
+        </table>
+    </div>
+    <p>On our $70,000 example, a 2027 claim pays about $740.38 a week, or $19,250 over 26 weeks, instead of $18,954. The 2027 CPP disability amounts are set each January, so the year-one example below still uses the 2026 CPP figures. With a 2027 EI claim and the 2026 CPP disability maximum, the year-one gap is about $40,303 instead of $40,599, which barely changes the answer.</p>
 
     <h2 id="gap">Which gap is bigger: lost income or a lump-sum need?</h2>
     <p>In the example below it is the lost income, because it lasts for months or years and the public programs cap well below the salary. A critical illness payment is one-time, and you choose its size, so it only helps if the amount you chose covers the costs that income replacement does not.</p>
@@ -104,6 +127,7 @@ const content = `<div class="container">
     <ul>
         <li><strong>Start with your employer.</strong> The FCAC says to check whether you already have group disability coverage before buying, since many employers offer it. Short-term plans typically provide benefits for up to 6 months, and most long-term plans replace 60% to 70% of your normal income.</li>
         <li><strong>Know who pays the premium.</strong> If you pay the entire premium yourself, benefits are generally tax-free, which may bring your income on disability closer to your normal pay. If your employer pays all or part, the benefits are subject to income tax.</li>
+        <li><strong>Read the definition of disability.</strong> The FCAC says insurers define disability differently, and some long-term plans pay for up to 2 years if you cannot do your own job, then continue only if you cannot do any job.</li>
         <li><strong>Self-employed?</strong> The FCAC says to consider disability insurance, and notes it can cover many of your business expenses if you cannot work. Our <a href="/blog/disability-insurance-canada-guide/">disability insurance guide</a> goes through waiting periods and definitions.</li>
     </ul>
 
@@ -122,6 +146,8 @@ const content = `<div class="container">
     <p>Yes, if you hold both policies and meet each one's own conditions, since they pay for different triggers. The FCAC notes that benefits from one insurance plan may reduce the income you get from another, so check how each plan handles offsetting.</p>
     <h3>How long does EI pay for sickness?</h3>
     <p>Up to 26 weeks, at 55% of insurable earnings up to a maximum of $729 a week in 2026.</p>
+    <h3>What is the EI sickness maximum for 2027?</h3>
+    <p>$749 a week for claims that begin on or after December 27, 2026, up from $729, because the 2027 maximum insurable earnings are $70,800. The rate stays 55% and the limit stays 26 weeks.</p>
     <h3>What is the maximum CPP disability benefit?</h3>
     <p>$1,741.20 a month in 2026, with an average of $1,236.32 for new beneficiaries as of October 2025. The CPP says the maximum and average are not guaranteed.</p>
     <h3>Are disability insurance benefits taxable?</h3>
@@ -131,12 +157,14 @@ const content = `<div class="container">
 
     <h2>Sources</h2>
     <ul>
-        <li><a href="${EI}">Service Canada: EI sickness benefits</a>, reviewed November 27, 2026</li>
-        <li><a href="${EIA}">Service Canada: EI sickness benefits, how much you could receive</a>, reviewed November 27, 2026</li>
-        <li><a href="${CPPD}">Government of Canada: CPP disability benefit, how much you could receive</a>, reviewed November 27, 2026</li>
-        <li><a href="${CPPE}">Government of Canada: CPP disability benefit, do you qualify</a>, reviewed November 27, 2026</li>
-        <li><a href="${FDIS}">Financial Consumer Agency of Canada: Disability insurance</a>, reviewed November 27, 2026</li>
-        <li><a href="${FHEALTH}">Financial Consumer Agency of Canada: Health insurance (critical illness insurance)</a>, reviewed November 27, 2026</li>
+        <li><a href="${EI}">Service Canada: EI sickness benefits</a>, reviewed December 1, 2026</li>
+        <li><a href="${EIA}">Service Canada: EI sickness benefits, how much you could receive</a>, reviewed December 1, 2026</li>
+        <li><a href="${EIAPPLY}">Service Canada: EI sickness benefits, apply</a>, reviewed December 1, 2026</li>
+        <li><a href="${MIE27}">Employment and Social Development Canada: Important notice about maximum insurable earnings for 2027</a>, reviewed December 1, 2026</li>
+        <li><a href="${CPPD}">Government of Canada: CPP disability benefit, how much you could receive</a>, reviewed December 1, 2026</li>
+        <li><a href="${CPPE}">Government of Canada: CPP disability benefit, do you qualify</a>, reviewed December 1, 2026</li>
+        <li><a href="${FDIS}">Financial Consumer Agency of Canada: Disability insurance</a>, reviewed December 1, 2026</li>
+        <li><a href="${FHEALTH}">Financial Consumer Agency of Canada: Health insurance (critical illness insurance)</a>, reviewed December 1, 2026</li>
     </ul>
 
     <h2>Related reading</h2>
@@ -158,7 +186,8 @@ const content = `<div class="container">
 
 </div>`;
 
-export const criticalIllnessVsDisabilityInsuranceCanadaPost = batchPost({
+export const criticalIllnessVsDisabilityInsuranceCanadaPost = {
+  ...batchPost({
   date: D,
   category: 'Insurance',
   categorySlug: 'insurance',
@@ -166,6 +195,8 @@ export const criticalIllnessVsDisabilityInsuranceCanadaPost = batchPost({
   slug: 'critical-illness-vs-disability-insurance-canada',
   title: 'Critical Illness vs Disability Insurance: Which Gap Is Bigger?',
   excerpt:
-    'Critical illness and disability insurance compared against what EI sickness benefits and the CPP disability benefit pay, with a calculated first-year income gap on a $70,000 salary.',
+    'Critical illness and disability insurance compared against what EI sickness benefits and the CPP disability benefit pay, with a calculated first-year income gap on a $70,000 salary and the 2027 EI maximum.',
   content,
-});
+  }),
+  updated: U,
+};
