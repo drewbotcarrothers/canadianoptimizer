@@ -309,6 +309,8 @@ export const severanceContent = `<div class="container">
 
     ${cta('Next step: before you agree to a lump sum, estimate the tax with the income tax calculator and read the severance tax article. The 2026 tax guide is the longer treatment of a one-time amount landing in a single year.')}
 
+    <p><strong>Related:</strong> <a href="/blog/ei-quit-job-just-cause-canada/">Quitting your job and EI: what counts as just cause</a></p>
+
     ${footer}
 </div>`;
 

@@ -997,8 +997,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the EI benefits guide, which covers regular and special benefits and how other income is treated. Maximum insurable earnings, benefit rates and waiting periods link to Canada.ca for the year named.",
       "Self-employed Canadians can opt in to EI special benefits; the Earning More entrepreneur hub covers that choice.",
     ],
-    decisions: ["Do I qualify for EI?", "How much will EI pay, and for how long?", "Should I take standard or extended parental benefits?", "How many weeks of EI sickness benefits can I get, and who pays first?", "Which EI caregiving benefit applies, and can weeks be shared?", "What happens if I work while on claim?"],
-    startHere: ["employment-insurance-benefits-canada", "maternity-parental-benefits-standard-vs-extended", "ei-sickness-benefits-canada", "ei-caregiving-benefits-canada"],
+    decisions: ["Do I qualify for EI?", "How much will EI pay, and for how long?", "Should I take standard or extended parental benefits?", "How many weeks of EI sickness benefits can I get, and who pays first?", "Which EI caregiving benefit applies, and can weeks be shared?", "What happens if I work while on claim?", "Can I get EI if I quit my job?", "What is the difference between an EI overpayment and the benefit repayment?"],
+    startHere: ["ei-quit-job-just-cause-canada", "ei-overpayment-benefit-repayment-canada", "employment-insurance-benefits-canada", "maternity-parental-benefits-standard-vs-extended", "ei-sickness-benefits-canada", "ei-caregiving-benefits-canada"],
   },
   "government-benefits/credits-low-income": {
     intro: [

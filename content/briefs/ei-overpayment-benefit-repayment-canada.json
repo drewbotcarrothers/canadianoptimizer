@@ -1,0 +1,24 @@
+{
+  "slug": "ei-overpayment-benefit-repayment-canada",
+  "title": "EI Overpayments and the Benefit Repayment: What You May Owe",
+  "family": "core",
+  "category": "government-benefits",
+  "subcategory": "employment-insurance",
+  "targetQuery": "ei repayment benefit repayment canada",
+  "secondaryQueries": [
+    "ei overpayment canada",
+    "ei clawback net income",
+    "line 23500 employment insurance",
+    "t4e box 15 repayment"
+  ],
+  "infoGain": "A labelled illustration applying the Employment Insurance Act section 145 formula (30% of the lesser of included benefits and income over the threshold) to made-up incomes, using the CRA's published $82,125 threshold for benefits received in 2025, plus the 2026 and 2027 thresholds obtained by multiplying the CRA's published maximum insurable earnings by 1.25.",
+  "money": false,
+  "offers": [],
+  "ebook": "government-benefits-guide",
+  "publishDate": "2026-12-03",
+  "agentChecks": {
+    "2a": { "pass": true, "by": "drafter b", "on": "2026-12-03", "note": "Direct answer under the hook; each question H2 opens with the answer." },
+    "4a": { "pass": true, "by": "drafter b", "on": "2026-12-03", "note": "No invented quotes, experience, tests or review claims. Illustration incomes are labelled." },
+    "6a": { "pass": null, "by": "", "on": "", "note": "not a money page" }
+  }
+}

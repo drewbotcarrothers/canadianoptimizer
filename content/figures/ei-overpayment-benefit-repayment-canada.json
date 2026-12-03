@@ -1,0 +1,1798 @@
+{
+  "slug": "ei-overpayment-benefit-repayment-canada",
+  "publishDate": "2026-12-03",
+  "figures": [
+    {
+      "id": "f055080ea529",
+      "value": "$82,125",
+      "context": "For benefits received in 2025, the Canada Revenue Agency 's test uses $82,125 and a 30% rate, and some benefits are left out.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-23500-social-benefits-repayment.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Line 23500 threshold for benefits received in 2025."
+      }
+    },
+    {
+      "id": "e81da9b5103d",
+      "value": "30%",
+      "context": "For benefits received in 2025, the Canada Revenue Agency 's test uses $82,125 and a 30% rate, and some benefits are left out.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-23500-social-benefits-repayment.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "30% rate in section 145 and on the line 23500 page (box 7)."
+      }
+    },
+    {
+      "id": "5e7f7c18ce29",
+      "value": "36",
+      "context": "The overpayments page says it can be reviewed for up to 36 months, or 72 months if a declaration was false or misleading, and that ongoing benefits can be reduced by 50% of the weekly rate.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/overpayments.html",
+      "sourceName": "Employment and Social Development Canada",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Overpayments page review periods and 50% recovery."
+      }
+    },
+    {
+      "id": "8ae91bcb2f86",
+      "value": "72",
+      "context": "The overpayments page says it can be reviewed for up to 36 months, or 72 months if a declaration was false or misleading, and that ongoing benefits can be reduced by 50% of the weekly rate.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/overpayments.html",
+      "sourceName": "Employment and Social Development Canada",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Overpayments page review periods and 50% recovery."
+      }
+    },
+    {
+      "id": "42b5d0f097f4",
+      "value": "50%",
+      "context": "The overpayments page says it can be reviewed for up to 36 months, or 72 months if a declaration was false or misleading, and that ongoing benefits can be reduced by 50% of the weekly rate.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/overpayments.html",
+      "sourceName": "Employment and Social Development Canada",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Overpayments page review periods and 50% recovery."
+      }
+    },
+    {
+      "id": "344cfdb55049",
+      "value": "30%",
+      "context": "The benefit repayment is section 145 of the Employment Insurance Act: 30% of the lesser of the included benefits and the income above 1.25 times that year's maximum insurable earnings.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/e-5.6/section-145.html",
+      "sourceName": "Justice Laws",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "30% rate in section 145 and on the line 23500 page (box 7)."
+      }
+    },
+    {
+      "id": "70c8f7f2913c",
+      "value": "1.25",
+      "context": "The benefit repayment is section 145 of the Employment Insurance Act: 30% of the lesser of the included benefits and the income above 1.25 times that year's maximum insurable earnings.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/e-5.6/section-145.html",
+      "sourceName": "Justice Laws",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Section 145 multiple."
+      }
+    },
+    {
+      "id": "2301947e1132",
+      "value": "$82,125",
+      "context": "For benefits received in 2025, the line 23500 page prints the threshold as $82,125.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-23500-social-benefits-repayment.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Line 23500 threshold for benefits received in 2025."
+      }
+    },
+    {
+      "id": "92ff0be7e977",
+      "value": "30",
+      "context": "Box 30 on the T4E is an overpayment you repaid.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-23500-social-benefits-repayment.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "T4E box 30."
+      }
+    },
+    {
+      "id": "a24bfba015fe",
+      "value": "36",
+      "context": "The overpayments page says that, according to the Act, claims can be reviewed up to 36 months after benefits were paid or became payable, and that the period extends to 72 months if, in Service Canada's opinion, you made a false or misleading declaration.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/overpayments.html",
+      "sourceName": "Employment and Social Development Canada",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Overpayments page review periods and 50% recovery."
+      }
+    },
+    {
+      "id": "0e49bc21d600",
+      "value": "72",
+      "context": "The overpayments page says that, according to the Act, claims can be reviewed up to 36 months after benefits were paid or became payable, and that the period extends to 72 months if, in Service Canada's opinion, you made a false or misleading declaration.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/overpayments.html",
+      "sourceName": "Employment and Social Development Canada",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Overpayments page review periods and 50% recovery."
+      }
+    },
+    {
+      "id": "9b275dd4f8cc",
+      "value": "50%",
+      "context": "If you are still receiving benefits, the overpayments page says the debt is recovered from those payments at 50% of your weekly benefit rate, unless you ask for a different amount to be withheld, and the call for that request is 1-866-864-5823.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/overpayments.html",
+      "sourceName": "Employment and Social Development Canada",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Overpayments page review periods and 50% recovery."
+      }
+    },
+    {
+      "id": "df4adb9e5b9a",
+      "value": "10",
+      "context": "That page says a postdated cheque you no longer want deposited has to be stopped by calling the CRA at 1-866-864-5823 at least 10 business days before the deposit date, and that the cheque will not be returned.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/overpayments/repayments.html",
+      "sourceName": "Employment and Social Development Canada",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "10 business days to stop a postdated cheque."
+      }
+    },
+    {
+      "id": "cf4311286980",
+      "value": "1.25",
+      "context": "Section 145 says that if income exceeds 1.25 times the maximum yearly insurable earnings, the claimant shall repay 30% of the lesser of two amounts: the total benefits paid in the year other than special benefits and benefits under Part VII.1, and the amount by which income exceeds 1.25 times the maximum yearly insurable earnings.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/e-5.6/section-145.html",
+      "sourceName": "Justice Laws",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Section 145 multiple."
+      }
+    },
+    {
+      "id": "7c4cff268133",
+      "value": "30%",
+      "context": "Section 145 says that if income exceeds 1.25 times the maximum yearly insurable earnings, the claimant shall repay 30% of the lesser of two amounts: the total benefits paid in the year other than special benefits and benefits under Part VII.1, and the amount by which income exceeds 1.25 times the maximum yearly insurable earnings.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/e-5.6/section-145.html",
+      "sourceName": "Justice Laws",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "30% rate in section 145 and on the line 23500 page (box 7)."
+      }
+    },
+    {
+      "id": "b96d5ed8fd63",
+      "value": "June 30, 1996",
+      "context": "Section 145 says the repayment does not apply to a claimant who was paid regular benefits for less than one week in the ten years before the taxation year, and that regular benefits for weeks beginning before June 30, 1996 are not counted in that test.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/e-5.6/section-145.html",
+      "sourceName": "Justice Laws",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Section 145 weeks before June 30, 1996."
+      }
+    },
+    {
+      "id": "8c25bb2da9f8",
+      "value": "April 30",
+      "context": "Section 145 sets the deadline on or before April 30 in the next year, except where the claimant dies after October in the year and before May in the next year, in which case the repayment is due within six months after the day of death.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/e-5.6/section-145.html",
+      "sourceName": "Justice Laws",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Section 145 deadline."
+      }
+    },
+    {
+      "id": "bcb4f9dfd39f",
+      "value": "15",
+      "context": "For benefits received in 2025, the line 23500 page says you repay part of the EI on line 11900 when box 15 of the T4E has an amount, the rate in box 7 is 30%, and the income result on that page is more than $82,125.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-23500-social-benefits-repayment.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "T4E box 15."
+      }
+    },
+    {
+      "id": "a9489531f130",
+      "value": "30%",
+      "context": "For benefits received in 2025, the line 23500 page says you repay part of the EI on line 11900 when box 15 of the T4E has an amount, the rate in box 7 is 30%, and the income result on that page is more than $82,125.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-23500-social-benefits-repayment.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "30% rate in section 145 and on the line 23500 page (box 7)."
+      }
+    },
+    {
+      "id": "09dab1b53ae7",
+      "value": "$82,125",
+      "context": "For benefits received in 2025, the line 23500 page says you repay part of the EI on line 11900 when box 15 of the T4E has an amount, the rate in box 7 is 30%, and the income result on that page is more than $82,125.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-23500-social-benefits-repayment.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Line 23500 threshold for benefits received in 2025."
+      }
+    },
+    {
+      "id": "066c77b535c1",
+      "value": "$82,125,",
+      "context": "The same page tells you to use the repayment chart on the back of the T4E when line 11900 has an amount and line 23400 is more than $82,125, and to enter the result on line 23500.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-23500-social-benefits-repayment.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Line 23500 threshold for benefits received in 2025."
+      }
+    },
+    {
+      "id": "099c2583422a",
+      "value": "$65,700",
+      "context": "The CRA payroll table prints maximum annual insurable earnings of $65,700 for 2025, $68,900 for 2026 and $70,800 for 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Payroll table maximum insurable earnings."
+      }
+    },
+    {
+      "id": "4080716f449f",
+      "value": "$68,900",
+      "context": "The CRA payroll table prints maximum annual insurable earnings of $65,700 for 2025, $68,900 for 2026 and $70,800 for 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Payroll table maximum insurable earnings."
+      }
+    },
+    {
+      "id": "67b6f02868b1",
+      "value": "$70,800",
+      "context": "The CRA payroll table prints maximum annual insurable earnings of $65,700 for 2025, $68,900 for 2026 and $70,800 for 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Payroll table maximum insurable earnings."
+      }
+    },
+    {
+      "id": "296c64b5a268",
+      "value": "1.25",
+      "context": "Section 145 sets the threshold at 1.25 times the maximum yearly insurable earnings for the taxation year. 1.25 times the $65,700 figure is $82,125, the same dollar the line 23500 page prints for benefits received in 2025. 1.25 times the $68,900 figure is $86,125, and 1.25 times the $70,800 figure is $88,500, under the multiple in section 145 .",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/e-5.6/section-145.html",
+      "sourceName": "Justice Laws",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Section 145 multiple."
+      }
+    },
+    {
+      "id": "e7a35a402fab",
+      "value": "$65,700",
+      "context": "Section 145 sets the threshold at 1.25 times the maximum yearly insurable earnings for the taxation year. 1.25 times the $65,700 figure is $82,125, the same dollar the line 23500 page prints for benefits received in 2025. 1.25 times the $68,900 figure is $86,125, and 1.25 times the $70,800 figure is $88,500, under the multiple in section 145 .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Payroll table maximum insurable earnings."
+      }
+    },
+    {
+      "id": "c2bcc7e8db40",
+      "value": "$82,125,",
+      "context": "Section 145 sets the threshold at 1.25 times the maximum yearly insurable earnings for the taxation year. 1.25 times the $65,700 figure is $82,125, the same dollar the line 23500 page prints for benefits received in 2025. 1.25 times the $68,900 figure is $86,125, and 1.25 times the $70,800 figure is $88,500, under the multiple in section 145 .",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "65700 * 1.25; equals the CRA line 23500 threshold for 2025"
+      }
+    },
+    {
+      "id": "10db8f0f7372",
+      "value": "$68,900",
+      "context": "Section 145 sets the threshold at 1.25 times the maximum yearly insurable earnings for the taxation year. 1.25 times the $65,700 figure is $82,125, the same dollar the line 23500 page prints for benefits received in 2025. 1.25 times the $68,900 figure is $86,125, and 1.25 times the $70,800 figure is $88,500, under the multiple in section 145 .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Payroll table maximum insurable earnings."
+      }
+    },
+    {
+      "id": "02fb798cdbe0",
+      "value": "$86,125,",
+      "context": "Section 145 sets the threshold at 1.25 times the maximum yearly insurable earnings for the taxation year. 1.25 times the $65,700 figure is $82,125, the same dollar the line 23500 page prints for benefits received in 2025. 1.25 times the $68,900 figure is $86,125, and 1.25 times the $70,800 figure is $88,500, under the multiple in section 145 .",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "68900 * 1.25"
+      }
+    },
+    {
+      "id": "8e27697eef75",
+      "value": "$70,800",
+      "context": "Section 145 sets the threshold at 1.25 times the maximum yearly insurable earnings for the taxation year. 1.25 times the $65,700 figure is $82,125, the same dollar the line 23500 page prints for benefits received in 2025. 1.25 times the $68,900 figure is $86,125, and 1.25 times the $70,800 figure is $88,500, under the multiple in section 145 .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Payroll table maximum insurable earnings."
+      }
+    },
+    {
+      "id": "7ba2e3c3a2fa",
+      "value": "$88,500,",
+      "context": "Section 145 sets the threshold at 1.25 times the maximum yearly insurable earnings for the taxation year. 1.25 times the $65,700 figure is $82,125, the same dollar the line 23500 page prints for benefits received in 2025. 1.25 times the $68,900 figure is $86,125, and 1.25 times the $70,800 figure is $88,500, under the multiple in section 145 .",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "70800 * 1.25"
+      }
+    },
+    {
+      "id": "8a5a5e547efe",
+      "value": "$86,125",
+      "context": "The line 23500 page read for this article has not printed $86,125 or $88,500.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "68900 * 1.25"
+      }
+    },
+    {
+      "id": "922cb31ffa5e",
+      "value": "$88,500",
+      "context": "The line 23500 page read for this article has not printed $86,125 or $88,500.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "70800 * 1.25"
+      }
+    },
+    {
+      "id": "aa849f7bcd9c",
+      "value": "15",
+      "context": "Which benefits are inside box 15 is the slip's job.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-23500-social-benefits-repayment.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "T4E box 15."
+      }
+    },
+    {
+      "id": "f0d5c8cdc2c3",
+      "value": "30%",
+      "context": "The Act excludes special benefits and Part VII.1 benefits from the amount the 30% can hit.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-23500-social-benefits-repayment.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "30% rate in section 145 and on the line 23500 page (box 7)."
+      }
+    },
+    {
+      "id": "c3abc970987f",
+      "value": "30%",
+      "context": "What does the 30% repayment come to at illustration incomes?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-23500-social-benefits-repayment.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "30% rate in section 145 and on the line 23500 page (box 7)."
+      }
+    },
+    {
+      "id": "64c94febdd43",
+      "value": "30%",
+      "context": "It is 30% of whichever is smaller: the regular benefits that enter the test, or the income above $82,125.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-23500-social-benefits-repayment.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "30% rate in section 145 and on the line 23500 page (box 7)."
+      }
+    },
+    {
+      "id": "67313ea93397",
+      "value": "$82,125",
+      "context": "It is 30% of whichever is smaller: the regular benefits that enter the test, or the income above $82,125.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-23500-social-benefits-repayment.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Line 23500 threshold for benefits received in 2025."
+      }
+    },
+    {
+      "id": "1fb50c239473",
+      "value": "$82,125",
+      "context": "They apply the formula in section 145 to made-up incomes and made-up regular-benefit totals, using the $82,125 threshold and the 30% rate for benefits received in 2025.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-23500-social-benefits-repayment.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Line 23500 threshold for benefits received in 2025."
+      }
+    },
+    {
+      "id": "05558457a055",
+      "value": "30%",
+      "context": "They apply the formula in section 145 to made-up incomes and made-up regular-benefit totals, using the $82,125 threshold and the 30% rate for benefits received in 2025.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/e-5.6/section-145.html",
+      "sourceName": "Justice Laws",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "30% rate in section 145 and on the line 23500 page (box 7)."
+      }
+    },
+    {
+      "id": "8e4885718258",
+      "value": "$82,125",
+      "context": "Illustration only, for benefits received in 2025, using the $82,125 threshold and the 30% rate.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-23500-social-benefits-repayment.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Line 23500 threshold for benefits received in 2025."
+      }
+    },
+    {
+      "id": "972e0eed8e36",
+      "value": "30%",
+      "context": "Illustration only, for benefits received in 2025, using the $82,125 threshold and the 30% rate.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-23500-social-benefits-repayment.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "30% rate in section 145 and on the line 23500 page (box 7)."
+      }
+    },
+    {
+      "id": "8fdadee7d77c",
+      "value": "$90,000",
+      "context": "At a made-up adjusted income of $90,000 and made-up regular benefits of $8,000, the excess over $82,125 is $7,875, and 30% of that smaller amount is $2,362.50.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration income or benefit amount, not a published figure."
+      }
+    },
+    {
+      "id": "5aee6a9f986f",
+      "value": "$8,000,",
+      "context": "At a made-up adjusted income of $90,000 and made-up regular benefits of $8,000, the excess over $82,125 is $7,875, and 30% of that smaller amount is $2,362.50.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration income or benefit amount, not a published figure."
+      }
+    },
+    {
+      "id": "a1ac414c5185",
+      "value": "$82,125",
+      "context": "At a made-up adjusted income of $90,000 and made-up regular benefits of $8,000, the excess over $82,125 is $7,875, and 30% of that smaller amount is $2,362.50.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-23500-social-benefits-repayment.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Line 23500 threshold for benefits received in 2025."
+      }
+    },
+    {
+      "id": "14e76780bcf5",
+      "value": "$7,875,",
+      "context": "At a made-up adjusted income of $90,000 and made-up regular benefits of $8,000, the excess over $82,125 is $7,875, and 30% of that smaller amount is $2,362.50.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "90000 - 82125"
+      }
+    },
+    {
+      "id": "67e2f99343d2",
+      "value": "30%",
+      "context": "At a made-up adjusted income of $90,000 and made-up regular benefits of $8,000, the excess over $82,125 is $7,875, and 30% of that smaller amount is $2,362.50.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-23500-social-benefits-repayment.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "30% rate in section 145 and on the line 23500 page (box 7)."
+      }
+    },
+    {
+      "id": "7b757c3b2714",
+      "value": "$2,362.50",
+      "context": "At a made-up adjusted income of $90,000 and made-up regular benefits of $8,000, the excess over $82,125 is $7,875, and 30% of that smaller amount is $2,362.50.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "7875 * 0.30"
+      }
+    },
+    {
+      "id": "d6321728f8ce",
+      "value": "$100,000",
+      "context": "At $100,000 of made-up income and $4,000 of made-up regular benefits, the excess is larger than the benefits, so 30% applies to the $4,000 and the repayment is $1,200.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration income or benefit amount, not a published figure."
+      }
+    },
+    {
+      "id": "d169d61cdb05",
+      "value": "$4,000",
+      "context": "At $100,000 of made-up income and $4,000 of made-up regular benefits, the excess is larger than the benefits, so 30% applies to the $4,000 and the repayment is $1,200.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration income or benefit amount, not a published figure."
+      }
+    },
+    {
+      "id": "92a0d9794897",
+      "value": "30%",
+      "context": "At $100,000 of made-up income and $4,000 of made-up regular benefits, the excess is larger than the benefits, so 30% applies to the $4,000 and the repayment is $1,200.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-23500-social-benefits-repayment.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "30% rate in section 145 and on the line 23500 page (box 7)."
+      }
+    },
+    {
+      "id": "b95432c76e4a",
+      "value": "$1,200",
+      "context": "At $100,000 of made-up income and $4,000 of made-up regular benefits, the excess is larger than the benefits, so 30% applies to the $4,000 and the repayment is $1,200.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "4000 * 0.30"
+      }
+    },
+    {
+      "id": "bda0f6f7a749",
+      "value": "$82,125",
+      "context": "Illustration only. 2025 benefit repayment under section 145 , using the CRA threshold of $82,125 and the 30% rate.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-23500-social-benefits-repayment.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Line 23500 threshold for benefits received in 2025."
+      }
+    },
+    {
+      "id": "a24dac27ed2a",
+      "value": "30%",
+      "context": "Illustration only. 2025 benefit repayment under section 145 , using the CRA threshold of $82,125 and the 30% rate.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/e-5.6/section-145.html",
+      "sourceName": "Justice Laws",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "30% rate in section 145 and on the line 23500 page (box 7)."
+      }
+    },
+    {
+      "id": "83487b1c9457",
+      "value": "$70,000",
+      "context": "Illustration A, under the threshold $70,000 $8,000 None.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration income or benefit amount, not a published figure."
+      }
+    },
+    {
+      "id": "a86d87467456",
+      "value": "$8,000",
+      "context": "Illustration A, under the threshold $70,000 $8,000 None.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration income or benefit amount, not a published figure."
+      }
+    },
+    {
+      "id": "efb0d1aa0129",
+      "value": "$90,000",
+      "context": "Illustration B, excess smaller than the benefits $90,000 $8,000 $7,875 $7,875 $2,362.50",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration income or benefit amount, not a published figure."
+      }
+    },
+    {
+      "id": "61c8aabb537e",
+      "value": "$8,000",
+      "context": "Illustration B, excess smaller than the benefits $90,000 $8,000 $7,875 $7,875 $2,362.50",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration income or benefit amount, not a published figure."
+      }
+    },
+    {
+      "id": "cfd721bbac02",
+      "value": "$7,875",
+      "context": "Illustration B, excess smaller than the benefits $90,000 $8,000 $7,875 $7,875 $2,362.50",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "90000 - 82125"
+      }
+    },
+    {
+      "id": "50f44503f839",
+      "value": "$2,362.50",
+      "context": "Illustration B, excess smaller than the benefits $90,000 $8,000 $7,875 $7,875 $2,362.50",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "7875 * 0.30"
+      }
+    },
+    {
+      "id": "ebe871450713",
+      "value": "$100,000",
+      "context": "Illustration C, benefits larger than the excess $100,000 $20,000 $17,875 $17,875 $5,362.50",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration income or benefit amount, not a published figure."
+      }
+    },
+    {
+      "id": "316fab9321c1",
+      "value": "$20,000",
+      "context": "Illustration C, benefits larger than the excess $100,000 $20,000 $17,875 $17,875 $5,362.50",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration income or benefit amount, not a published figure."
+      }
+    },
+    {
+      "id": "8feb67bad4a5",
+      "value": "$17,875",
+      "context": "Illustration C, benefits larger than the excess $100,000 $20,000 $17,875 $17,875 $5,362.50",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "100000 - 82125"
+      }
+    },
+    {
+      "id": "dddbf83c9eab",
+      "value": "$5,362.50",
+      "context": "Illustration C, benefits larger than the excess $100,000 $20,000 $17,875 $17,875 $5,362.50",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "17875 * 0.30"
+      }
+    },
+    {
+      "id": "ddab0297fbbe",
+      "value": "$100,000",
+      "context": "Illustration D, benefits smaller than the excess $100,000 $4,000 $17,875 $4,000 $1,200",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration income or benefit amount, not a published figure."
+      }
+    },
+    {
+      "id": "f9c88f26ca29",
+      "value": "$4,000",
+      "context": "Illustration D, benefits smaller than the excess $100,000 $4,000 $17,875 $4,000 $1,200",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration income or benefit amount, not a published figure."
+      }
+    },
+    {
+      "id": "b922e4088956",
+      "value": "$17,875",
+      "context": "Illustration D, benefits smaller than the excess $100,000 $4,000 $17,875 $4,000 $1,200",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "100000 - 82125"
+      }
+    },
+    {
+      "id": "321ef159d06f",
+      "value": "$1,200",
+      "context": "Illustration D, benefits smaller than the excess $100,000 $4,000 $17,875 $4,000 $1,200",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "4000 * 0.30"
+      }
+    },
+    {
+      "id": "b9950ddd1261",
+      "value": "$100,000",
+      "context": "Illustration E, special benefits only $100,000 None.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration income or benefit amount, not a published figure."
+      }
+    },
+    {
+      "id": "d7e13f6db763",
+      "value": "$17,875",
+      "context": "Special benefits are excluded. $17,875 would be the excess if regular benefits existed.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "100000 - 82125"
+      }
+    },
+    {
+      "id": "0a462a3f3b6f",
+      "value": "$90,000",
+      "context": "Illustration B is the one to do by hand. $90,000 minus the $82,125 threshold is $7,875.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration income or benefit amount, not a published figure."
+      }
+    },
+    {
+      "id": "02e4829668d7",
+      "value": "$82,125",
+      "context": "Illustration B is the one to do by hand. $90,000 minus the $82,125 threshold is $7,875.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-23500-social-benefits-repayment.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Line 23500 threshold for benefits received in 2025."
+      }
+    },
+    {
+      "id": "948a125c9f35",
+      "value": "$7,875",
+      "context": "Illustration B is the one to do by hand. $90,000 minus the $82,125 threshold is $7,875.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "90000 - 82125"
+      }
+    },
+    {
+      "id": "73a95954e86d",
+      "value": "$8,000,",
+      "context": "The made-up regular benefits are $8,000, so the lesser amount is $7,875, and 30% of $7,875, the rate in section 145 , is $2,362.50.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration income or benefit amount, not a published figure."
+      }
+    },
+    {
+      "id": "607ed28ed8a9",
+      "value": "$7,875,",
+      "context": "The made-up regular benefits are $8,000, so the lesser amount is $7,875, and 30% of $7,875, the rate in section 145 , is $2,362.50.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "90000 - 82125"
+      }
+    },
+    {
+      "id": "9eb724588bd4",
+      "value": "30%",
+      "context": "The made-up regular benefits are $8,000, so the lesser amount is $7,875, and 30% of $7,875, the rate in section 145 , is $2,362.50.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/e-5.6/section-145.html",
+      "sourceName": "Justice Laws",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "30% rate in section 145 and on the line 23500 page (box 7)."
+      }
+    },
+    {
+      "id": "7ef973f6d90e",
+      "value": "$2,362.50",
+      "context": "The made-up regular benefits are $8,000, so the lesser amount is $7,875, and 30% of $7,875, the rate in section 145 , is $2,362.50.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "7875 * 0.30"
+      }
+    },
+    {
+      "id": "7b1c813500d1",
+      "value": "$100,000",
+      "context": "Illustration D flips the lesser-of test: the excess on the made-up $100,000 is $17,875, the made-up regular benefits are $4,000, and 30% of $4,000 is $1,200.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration income or benefit amount, not a published figure."
+      }
+    },
+    {
+      "id": "9fb0b97567ec",
+      "value": "$17,875,",
+      "context": "Illustration D flips the lesser-of test: the excess on the made-up $100,000 is $17,875, the made-up regular benefits are $4,000, and 30% of $4,000 is $1,200.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "100000 - 82125"
+      }
+    },
+    {
+      "id": "7d45fc8aee1b",
+      "value": "$4,000,",
+      "context": "Illustration D flips the lesser-of test: the excess on the made-up $100,000 is $17,875, the made-up regular benefits are $4,000, and 30% of $4,000 is $1,200.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration income or benefit amount, not a published figure."
+      }
+    },
+    {
+      "id": "a5420153864c",
+      "value": "30%",
+      "context": "Illustration D flips the lesser-of test: the excess on the made-up $100,000 is $17,875, the made-up regular benefits are $4,000, and 30% of $4,000 is $1,200.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-23500-social-benefits-repayment.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "30% rate in section 145 and on the line 23500 page (box 7)."
+      }
+    },
+    {
+      "id": "d6fdf3eb3f17",
+      "value": "$4,000",
+      "context": "Illustration D flips the lesser-of test: the excess on the made-up $100,000 is $17,875, the made-up regular benefits are $4,000, and 30% of $4,000 is $1,200.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration income or benefit amount, not a published figure."
+      }
+    },
+    {
+      "id": "0b3e3e4daef1",
+      "value": "$1,200",
+      "context": "Illustration D flips the lesser-of test: the excess on the made-up $100,000 is $17,875, the made-up regular benefits are $4,000, and 30% of $4,000 is $1,200.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "4000 * 0.30"
+      }
+    },
+    {
+      "id": "ff20df765832",
+      "value": "30%",
+      "context": "Illustration C is the case where the benefits are the larger number, so the excess caps the charge: 30% of $17,875 is $5,362.50.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-23500-social-benefits-repayment.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "30% rate in section 145 and on the line 23500 page (box 7)."
+      }
+    },
+    {
+      "id": "e7faeed2a9ee",
+      "value": "$17,875",
+      "context": "Illustration C is the case where the benefits are the larger number, so the excess caps the charge: 30% of $17,875 is $5,362.50.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "100000 - 82125"
+      }
+    },
+    {
+      "id": "f7124c554fbb",
+      "value": "$5,362.50",
+      "context": "Illustration C is the case where the benefits are the larger number, so the excess caps the charge: 30% of $17,875 is $5,362.50.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "17875 * 0.30"
+      }
+    },
+    {
+      "id": "c87ff11c83db",
+      "value": "$90,000",
+      "context": "Illustration: $90,000 of adjusted income and $8,000 of regular benefits, measured against the $86,125 figure calculated above from the 2026 maximum on the CRA payroll table , leaves an excess of $3,875, and 30% of that excess, the rate in section 145 , is $1,162.50.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration income or benefit amount, not a published figure."
+      }
+    },
+    {
+      "id": "caefa9fbfa8a",
+      "value": "$8,000",
+      "context": "Illustration: $90,000 of adjusted income and $8,000 of regular benefits, measured against the $86,125 figure calculated above from the 2026 maximum on the CRA payroll table , leaves an excess of $3,875, and 30% of that excess, the rate in section 145 , is $1,162.50.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration income or benefit amount, not a published figure."
+      }
+    },
+    {
+      "id": "1ad2ecfeb467",
+      "value": "$86,125",
+      "context": "Illustration: $90,000 of adjusted income and $8,000 of regular benefits, measured against the $86,125 figure calculated above from the 2026 maximum on the CRA payroll table , leaves an excess of $3,875, and 30% of that excess, the rate in section 145 , is $1,162.50.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "68900 * 1.25"
+      }
+    },
+    {
+      "id": "67f0feac91b3",
+      "value": "$3,875,",
+      "context": "Illustration: $90,000 of adjusted income and $8,000 of regular benefits, measured against the $86,125 figure calculated above from the 2026 maximum on the CRA payroll table , leaves an excess of $3,875, and 30% of that excess, the rate in section 145 , is $1,162.50.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "90000 - 86125"
+      }
+    },
+    {
+      "id": "f430a0da22a6",
+      "value": "30%",
+      "context": "Illustration: $90,000 of adjusted income and $8,000 of regular benefits, measured against the $86,125 figure calculated above from the 2026 maximum on the CRA payroll table , leaves an excess of $3,875, and 30% of that excess, the rate in section 145 , is $1,162.50.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/e-5.6/section-145.html",
+      "sourceName": "Justice Laws",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "30% rate in section 145 and on the line 23500 page (box 7)."
+      }
+    },
+    {
+      "id": "bc5456a9a503",
+      "value": "$1,162.50",
+      "context": "Illustration: $90,000 of adjusted income and $8,000 of regular benefits, measured against the $86,125 figure calculated above from the 2026 maximum on the CRA payroll table , leaves an excess of $3,875, and 30% of that excess, the rate in section 145 , is $1,162.50.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "3875 * 0.30"
+      }
+    },
+    {
+      "id": "03c55f4fb07f",
+      "value": "30",
+      "context": "The line 23500 page says that if an overpayment was deducted from your benefits, the T4E shows only the net amount received and you cannot claim a deduction at line 23500, and that if you repaid the excess directly to the payer the amount appears in box 30 of the T4E and is included at line 23200.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-23500-social-benefits-repayment.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "T4E box 30."
+      }
+    },
+    {
+      "id": "af1bc6572036",
+      "value": "15",
+      "context": "The benefit repayment is calculated when box 15 has an amount, box 7 shows 30%, and the income result is over the threshold.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-23500-social-benefits-repayment.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "T4E box 15."
+      }
+    },
+    {
+      "id": "08084ce4186c",
+      "value": "30%",
+      "context": "The benefit repayment is calculated when box 15 has an amount, box 7 shows 30%, and the income result is over the threshold.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-23500-social-benefits-repayment.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "30% rate in section 145 and on the line 23500 page (box 7)."
+      }
+    },
+    {
+      "id": "098373e325d4",
+      "value": "30",
+      "context": "The reconsideration page says you can request a reconsideration if you were denied benefits or told to repay benefits you already received, and that the request is made within 30 days after the decision was communicated to you.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-reconsideration.html",
+      "sourceName": "Service Canada",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "30-day reconsideration."
+      }
+    },
+    {
+      "id": "dcaf580f724e",
+      "value": "April 30",
+      "context": "Pay the benefit repayment with the return, by the rule in section 145, which for a living claimant is on or before April 30 in the next year.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/e-5.6/section-145.html",
+      "sourceName": "Justice Laws",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Section 145 deadline."
+      }
+    },
+    {
+      "id": "9be4af088bc6",
+      "value": "30",
+      "context": "The line 23500 page says a box 30 repayment claimed at line 23200 is not the line 23500 repayment.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-23500-social-benefits-repayment.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "T4E box 30."
+      }
+    },
+    {
+      "id": "4b42acdf4e07",
+      "value": "$82,125,",
+      "context": "The line 23500 page prints $82,125, and it applies the charge when box 15 has an amount and the rate in box 7 is 30%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-23500-social-benefits-repayment.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Line 23500 threshold for benefits received in 2025."
+      }
+    },
+    {
+      "id": "77b41affa60f",
+      "value": "15",
+      "context": "The line 23500 page prints $82,125, and it applies the charge when box 15 has an amount and the rate in box 7 is 30%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-23500-social-benefits-repayment.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "T4E box 15."
+      }
+    },
+    {
+      "id": "84794174ba47",
+      "value": "30%",
+      "context": "The line 23500 page prints $82,125, and it applies the charge when box 15 has an amount and the rate in box 7 is 30%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-23500-social-benefits-repayment.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "30% rate in section 145 and on the line 23500 page (box 7)."
+      }
+    },
+    {
+      "id": "381573644758",
+      "value": "1.25",
+      "context": "That dollar matches 1.25 times the $65,700 maximum insurable earnings the CRA prints for 2025, which is the multiple in section 145 .",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/e-5.6/section-145.html",
+      "sourceName": "Justice Laws",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Section 145 multiple."
+      }
+    },
+    {
+      "id": "8110df508227",
+      "value": "$65,700",
+      "context": "That dollar matches 1.25 times the $65,700 maximum insurable earnings the CRA prints for 2025, which is the multiple in section 145 .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Payroll table maximum insurable earnings."
+      }
+    },
+    {
+      "id": "c88a948a44ca",
+      "value": "$68,900",
+      "context": "The payroll table prints maximum insurable earnings of $68,900 for 2026 and $70,800 for 2027. 1.25 times those amounts is $86,125 and $88,500, which is this page's multiplication under section 145 , not a figure the line 23500 page has printed.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Payroll table maximum insurable earnings."
+      }
+    },
+    {
+      "id": "bd23f0b7ada4",
+      "value": "$70,800",
+      "context": "The payroll table prints maximum insurable earnings of $68,900 for 2026 and $70,800 for 2027. 1.25 times those amounts is $86,125 and $88,500, which is this page's multiplication under section 145 , not a figure the line 23500 page has printed.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Payroll table maximum insurable earnings."
+      }
+    },
+    {
+      "id": "fb2d14f3f100",
+      "value": "1.25",
+      "context": "The payroll table prints maximum insurable earnings of $68,900 for 2026 and $70,800 for 2027. 1.25 times those amounts is $86,125 and $88,500, which is this page's multiplication under section 145 , not a figure the line 23500 page has printed.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/e-5.6/section-145.html",
+      "sourceName": "Justice Laws",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Section 145 multiple."
+      }
+    },
+    {
+      "id": "15543e14fe7f",
+      "value": "$86,125",
+      "context": "The payroll table prints maximum insurable earnings of $68,900 for 2026 and $70,800 for 2027. 1.25 times those amounts is $86,125 and $88,500, which is this page's multiplication under section 145 , not a figure the line 23500 page has printed.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "68900 * 1.25"
+      }
+    },
+    {
+      "id": "55b0508b998c",
+      "value": "$88,500,",
+      "context": "The payroll table prints maximum insurable earnings of $68,900 for 2026 and $70,800 for 2027. 1.25 times those amounts is $86,125 and $88,500, which is this page's multiplication under section 145 , not a figure the line 23500 page has printed.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "70800 * 1.25"
+      }
+    },
+    {
+      "id": "7a60e10249e2",
+      "value": "30%",
+      "context": "The income test does not apply the 30% rate to them.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-23500-social-benefits-repayment.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "30% rate in section 145 and on the line 23500 page (box 7)."
+      }
+    },
+    {
+      "id": "c824461ca180",
+      "value": "June 30, 1996",
+      "context": "Section 145 says the repayment does not apply if you were paid regular benefits for less than one week in the ten years before the taxation year, and that weeks beginning before June 30, 1996 are ignored for that count.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/e-5.6/section-145.html",
+      "sourceName": "Justice Laws",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Section 145 weeks before June 30, 1996."
+      }
+    },
+    {
+      "id": "15e34d685750",
+      "value": "30",
+      "context": "The reconsideration page gives 30 days after the decision is communicated to you.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-reconsideration.html",
+      "sourceName": "Service Canada",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "30-day reconsideration."
+      }
+    },
+    {
+      "id": "f7c97a3177d1",
+      "value": "30",
+      "context": "The line 23500 page says the T4E then shows only the net benefits and you cannot claim a deduction at line 23500 for that withheld overpayment, while a direct repayment to the payer is the case that shows in box 30 and goes to line 23200.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-23500-social-benefits-repayment.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "T4E box 30."
+      }
+    }
+  ]
+}
