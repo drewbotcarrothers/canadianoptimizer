@@ -3,6 +3,7 @@ import { Inter } from 'next/font/google';
 import './globals.css';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
+import FavoriteButton from '@/components/layout/FavoriteButton';
 import Script from 'next/script';
 import { SITE_URL } from '@/lib/site';
 
@@ -41,6 +42,11 @@ export default function RootLayout({
           src="https://www.googletagmanager.com/gtag/js?id=G-F9J729SEZS"
           strategy="afterInteractive"
         />
+        {/* Google "Add to favorites" button library: https://developers.google.com/search/docs/appearance/favorites */}
+        <Script
+          src="https://news.google.com/swg/js/v1/publisher.js"
+          strategy="afterInteractive"
+        />
         <Script id="google-analytics" strategy="afterInteractive">
           {`
             window.dataLayer = window.dataLayer || [];
@@ -56,6 +62,7 @@ export default function RootLayout({
         <main className="flex-grow">
           {children}
         </main>
+        <FavoriteButton />
         <Footer />
       </body>
     </html>
