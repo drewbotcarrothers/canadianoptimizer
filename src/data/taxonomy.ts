@@ -799,8 +799,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the CPP timing guide, then the OAS clawback and GIS guide. The guides show how timing interacts with your RRSP and RRIF withdrawals and with income-tested benefits, using the adjustment rules and thresholds published on Canada.ca for the year named.",
       "Applying for CPP, OAS and GIS step by step is covered in the Government Benefits hub for seniors.",
     ],
-    decisions: ["When should I start CPP?", "Should I defer OAS?", "Will the OAS clawback affect me?", "What if I work while collecting CPP?", "Can spouses share CPP retirement pensions?", "Do years at home with a child change the CPP average?"],
-    startHere: ["cpp-when-to-take-canada", "oas-gis-clawback-canada", "working-while-collecting-cpp", "cpp-pension-sharing-spouses-canada", "cpp-child-rearing-provision-canada"],
+    decisions: ["When should I start CPP?", "Should I defer OAS?", "Will the OAS clawback affect me?", "What if I work while collecting CPP?", "Can spouses share CPP retirement pensions?", "What happens to CPP credits after a divorce or separation?", "Do years at home with a child change the CPP average?"],
+    startHere: ["cpp-when-to-take-canada", "oas-gis-clawback-canada", "working-while-collecting-cpp", "cpp-pension-sharing-spouses-canada", "cpp-credit-splitting-canada", "cpp-child-rearing-provision-canada"],
   },
   "retirement/estate-legacy": {
     intro: [
@@ -979,8 +979,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with how much CPP you'll get and OAS eligibility and deferral, then the stacking guides that show how other income affects OAS and GIS. Amounts and thresholds link to Canada.ca for the period named, because OAS and GIS amounts are adjusted during the year.",
       "When to start CPP and OAS is a retirement strategy question; see the CPP and OAS timing hub in Retirement.",
     ],
-    decisions: ["How much CPP will I get?", "How and when do I apply for CPP, OAS and GIS?", "Who gets the CPP survivor's pension and the death benefit?", "Am I eligible for OAS, and should I defer it?", "Do I qualify for GIS?", "What is the Allowance for the Survivor at 60 to 64?", "How does my other income affect these benefits?"],
-    startHere: ["oas-allowance-60-64-canada", "how-much-cpp-will-i-get", "how-to-apply-for-cpp", "cpp-survivor-benefit-canada", "oas-eligibility-deferral-canada", "how-to-apply-for-oas", "how-to-apply-for-gis", "cpp-timing-benefits-stacking-canada", "oas-gis-income-stacking-canada"],
+    decisions: ["How much CPP will I get?", "What does the CPP enhancement change, and who gets the higher pension?", "How and when do I apply for CPP, OAS and GIS?", "Who gets the CPP survivor's pension and the death benefit?", "Am I eligible for OAS, and should I defer it?", "Do I qualify for GIS?", "What is the Allowance for the Survivor at 60 to 64?", "How does my other income affect these benefits?"],
+    startHere: ["oas-allowance-60-64-canada", "how-much-cpp-will-i-get", "cpp-enhancement-explained-canada", "how-to-apply-for-cpp", "cpp-survivor-benefit-canada", "oas-eligibility-deferral-canada", "how-to-apply-for-oas", "how-to-apply-for-gis", "cpp-timing-benefits-stacking-canada", "oas-gis-income-stacking-canada"],
   },
   "government-benefits/disability": {
     intro: [

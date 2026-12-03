@@ -208,6 +208,8 @@ const content = `<div class="container">
         <a href="/ebooks/retirement-guide/" class="cta-button">See the Retirement Guide</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/cpp-credit-splitting-canada/">CPP credit splitting after divorce or separation</a> &middot; <a href="/blog/cpp-when-to-take-canada/">When to take CPP</a> &middot; <a href="/blog/how-much-cpp-will-i-get/">How much CPP you will get</a> &middot; <a href="/blog/pension-income-splitting-canada/">Pension income splitting on Form T1032</a></p>
+
     ${batchFooter(D, 'Retirement', disclaimer)}
 
 </div>`;
