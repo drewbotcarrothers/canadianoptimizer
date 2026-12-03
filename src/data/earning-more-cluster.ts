@@ -884,7 +884,7 @@ const earningMoreClusterPostsRaw: EarningPost[] = [
         <li><a href="https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html">CRA: 2026 RRSP dollar limit</a></li>
     </ul>
 
-        <p><strong>Related:</strong> <a href="/blog/emergency-fund-calculator-canada/">Emergency fund calculator for Canadians, with EI built in</a></p>
+        <p><strong>Related:</strong> <a href="/blog/emergency-fund-calculator-canada/">Emergency fund calculator for Canadians, with EI built in</a> &middot; <a href="/blog/record-of-employment-roe-canada/">Record of employment: what it is and what to do if it is wrong</a></p>
 
     <div class="cta-section">
         <p><strong>Withholding is a deposit. The eligible years are a formula.</strong></p>
