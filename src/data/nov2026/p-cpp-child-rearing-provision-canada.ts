@@ -145,6 +145,8 @@ const content = `<div class="container">
         <a href="/ebooks/retirement-guide/" class="cta-button">See the Retirement Guide</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/cpp-credit-splitting-canada/">CPP credit splitting after divorce or separation</a> &middot; <a href="/blog/cpp-enhancement-explained-canada/">The CPP enhancement: how the bigger pension is phasing in</a> &middot; <a href="/blog/how-much-cpp-will-i-get/">How much CPP you will get</a></p>
+
     ${batchFooter(D, 'Retirement', disclaimer)}
 
 </div>`;

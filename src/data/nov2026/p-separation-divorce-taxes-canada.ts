@@ -228,7 +228,7 @@ const content = `<div class="container">
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/common-law-taxes-benefits-canada/">Common-law status</a> &middot; <a href="/blog/why-did-my-ccb-change/">Why a CCB payment changes</a> &middot; <a href="/blog/canada-child-benefit-optimization-canada/">Canada child benefit</a> &middot; <a href="/blog/life-events-tax-implications/">Life events and taxes</a> &middot; <a href="/blog/change-tax-return-refile-t1-adj/">Changing a return</a></p>
+    <p><strong>Related:</strong> <a href="/blog/cpp-credit-splitting-canada/">CPP credit splitting after divorce or separation</a> &middot; <a href="/blog/common-law-taxes-benefits-canada/">Common-law status</a> &middot; <a href="/blog/why-did-my-ccb-change/">Why a CCB payment changes</a> &middot; <a href="/blog/canada-child-benefit-optimization-canada/">Canada child benefit</a> &middot; <a href="/blog/life-events-tax-implications/">Life events and taxes</a> &middot; <a href="/blog/change-tax-return-refile-t1-adj/">Changing a return</a></p>
 
     ${batchFooter(D, 'Taxes', disclaimer)}
 
