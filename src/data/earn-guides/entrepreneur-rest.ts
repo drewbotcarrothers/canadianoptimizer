@@ -403,6 +403,8 @@ export const eiContent = `<div class="container">
 
     ${cta('Next step: if you opt in, add the premium to the tax you set aside and check the total in the income tax calculator. The 2026 tax guide covers the T1 lines around that premium.')}
 
+    <p><strong>Related:</strong> <a href="/blog/ei-premiums-maximum-insurable-earnings-canada/">EI premiums: the 2026 and 2027 rates, maximum insurable earnings and what you pay</a></p>
+
     ${footer}
 </div>`;
 

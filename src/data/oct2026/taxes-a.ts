@@ -208,6 +208,8 @@ export const oct2026TaxPostsA = [
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/ei-premiums-maximum-insurable-earnings-canada/">EI premiums: 2027 rate and maximum insurable earnings</a> &middot; <a href="/blog/cpp-contributions-employees-self-employed-canada/">CPP contributions: 2026 and 2027 rates, YMPE and what you pay</a></p>
+
     ${footer}
 
 </div>`

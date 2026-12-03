@@ -1,0 +1,24 @@
+{
+  "slug": "ei-premiums-maximum-insurable-earnings-canada",
+  "title": "EI Premiums: 2027 Rate, Maximum Insurable Earnings and What You Pay",
+  "family": "core",
+  "category": "government-benefits",
+  "subcategory": "employment-insurance",
+  "targetQuery": "ei premiums 2027",
+  "secondaryQueries": [
+    "ei maximum insurable earnings 2027",
+    "ei premium rate 2026",
+    "quebec ei premium rate",
+    "self-employed ei premiums canada"
+  ],
+  "infoGain": "Labelled example incomes of $40,000, $60,000, $68,900 and $70,800. Employee EI premiums are the CRA rate times earnings until the year's maximum insurable earnings. At $40,000 the 2026 employee premium is $652.00 outside Quebec and $520.00 in Quebec; the 2027 premiums at that income are $656.00 and $516.00. Employer amounts are 1.4 times the employee premium, rounded to the cent.",
+  "money": false,
+  "offers": [],
+  "ebook": "government-benefits-guide",
+  "publishDate": "2026-12-03",
+  "agentChecks": {
+    "2a": { "pass": true, "by": "drafter c", "on": "2026-12-03", "note": "Opening paragraph states the 2027 and 2026 employee rates, ceilings and maximums, and that employers pay 1.4 times. Each question H2 and each FAQ answer opens with the answer." },
+    "4a": { "pass": true, "by": "drafter c", "on": "2026-12-03", "note": "No invented quotes, first-person experience, tests or review claims. Example incomes are labelled. The checker re-records this pass." },
+    "6a": { "pass": null, "by": "drafter c", "on": "2026-12-03", "note": "Not a money page. No offer markers and no product picks." }
+  }
+}
