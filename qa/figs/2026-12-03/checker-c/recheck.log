@@ -1,0 +1,9 @@
+EI fed [2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026, 2027] qc [2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026, 2027]
+2027 fed {'mie': Decimal('70800'), 'rate': Decimal('0.0164'), 'emp': Decimal('1161.12'), 'er': Decimal('1625.57')} 2026 fed {'mie': Decimal('68900'), 'rate': Decimal('0.0163'), 'emp': Decimal('1123.07'), 'er': Decimal('1572.30')}
+2027 qc {'mie': Decimal('70800'), 'rate': Decimal('0.0129'), 'emp': Decimal('913.32'), 'er': Decimal('1278.65')} 2026 qc {'mie': Decimal('68900'), 'rate': Decimal('0.013'), 'emp': Decimal('895.70'), 'er': Decimal('1253.98')}
+CPP 2027 {'ympe': Decimal('76700'), 'exempt': Decimal('3500'), 'contrib': Decimal('73200'), 'rate': Decimal('0.0575'), 'emp': Decimal('4209.00'), 'self': Decimal('8418.00')} 2026 {'ympe': Decimal('74600'), 'exempt': Decimal('3500'), 'contrib': Decimal('71100'), 'rate': Decimal('0.0595'), 'emp': Decimal('4230.45'), 'self': Decimal('8460.90')}
+CPP2 {2024: {'yampe': Decimal('73200'), 'rate': Decimal('0.04'), 'emp': Decimal('188'), 'self': Decimal('376')}, 2025: {'yampe': Decimal('81200'), 'rate': Decimal('0.04'), 'emp': Decimal('396'), 'self': Decimal('792')}, 2026: {'yampe': Decimal('85000'), 'rate': Decimal('0.04'), 'emp': Decimal('416'), 'self': Decimal('832')}, 2027: {'yampe': Decimal('87400'), 'rate': Decimal('0.04'), 'emp': Decimal('428'), 'self': Decimal('856')}}
+published maximums match this script's formulas
+ei-premiums-maximum-insurable-earnings-canada {'sourced': 157, 'derived': 34, 'example': 9, 'match': 200, 'mismatch': 0}
+cpp-contributions-employees-self-employed-canada {'sourced': 195, 'derived': 32, 'example': 14, 'match': 241, 'mismatch': 0}
+MISMATCHES 0
