@@ -17,8 +17,23 @@
   "ebook": "government-benefits-guide",
   "publishDate": "2026-12-03",
   "agentChecks": {
-    "2a": { "pass": true, "by": "drafter d", "on": "2026-12-03", "note": "Direct answer and each question heading open with the answer." },
-    "4a": { "pass": true, "by": "drafter d", "on": "2026-12-03", "note": "No invented quotes, experience, tests or review claims. Thomas and Liam are the agreements page's own examples." },
-    "6a": { "pass": null, "by": "", "on": "", "note": "money pages only: picks by buyer type, one CTA per pick, non-affiliate option shown" }
+    "2a": {
+      "pass": true,
+      "by": "cloud checker 2026-12-03 d (fresh)",
+      "on": "2026-12-03",
+      "note": "The paragraph after the hook answers whether OAS is paid abroad, names the 20-year test, the 1/40 fraction, CPP's one-contribution rule, and the usual 25% non-resident tax. Each question H2 and each FAQ answer opens with the answer."
+    },
+    "4a": {
+      "pass": true,
+      "by": "cloud checker 2026-12-03 d (fresh)",
+      "on": "2026-12-03",
+      "note": "No invented quotes, tests, or first-person experience. Thomas and Liam are the agreements page's own examples. Year-counts 12, 14, 22 and 28 are labelled illustrations. The CRA filing sentence was narrowed to Part XIII reporting plus the page's OASRI note. The NR5 sentence now includes the required annual return."
+    },
+    "6a": {
+      "pass": null,
+      "by": "cloud checker 2026-12-03 d (fresh)",
+      "on": "2026-12-03",
+      "note": "Not a money page. No offer markers, no picks, no affiliate links. N/A."
+    }
   }
 }
