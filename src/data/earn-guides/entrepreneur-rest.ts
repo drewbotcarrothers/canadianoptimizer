@@ -403,6 +403,8 @@ export const eiContent = `<div class="container">
 
     ${cta('Next step: if you opt in, add the premium to the tax you set aside and check the total in the income tax calculator. The 2026 tax guide covers the T1 lines around that premium.')}
 
+    <p><strong>Related:</strong> <a href="/blog/ei-quit-job-just-cause-canada/">Quitting your job and EI: what counts as just cause</a> &middot; <a href="/blog/ei-overpayment-benefit-repayment-canada/">EI overpayments and the benefit repayment: what you may owe</a></p>
+
     ${footer}
 </div>`;
 

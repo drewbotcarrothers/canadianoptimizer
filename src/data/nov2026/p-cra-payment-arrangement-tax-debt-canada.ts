@@ -162,7 +162,7 @@ const content = `<div class="container">
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/late-filing-penalty-canada/">Late-filing penalty</a> &middot; <a href="/blog/cra-taxpayer-relief-penalties-interest/">Taxpayer relief</a> &middot; <a href="/blog/quarterly-tax-instalments/">Quarterly instalments</a> &middot; <a href="/blog/cra-my-account-guide/">CRA My Account</a> &middot; <a href="/blog/cra-deadlines/">CRA deadlines</a></p>
+    <p><strong>Related:</strong> <a href="/blog/late-filing-penalty-canada/">Late-filing penalty</a> &middot; <a href="/blog/cra-taxpayer-relief-penalties-interest/">Taxpayer relief</a> &middot; <a href="/blog/quarterly-tax-instalments/">Quarterly instalments</a> &middot; <a href="/blog/cra-my-account-guide/">CRA My Account</a> &middot; <a href="/blog/cra-deadlines/">CRA deadlines</a> &middot; <a href="/blog/ei-overpayment-benefit-repayment-canada/">EI overpayments and the benefit repayment: what you may owe</a></p>
 
     ${batchFooter(D, 'Taxes', disclaimer)}
 
