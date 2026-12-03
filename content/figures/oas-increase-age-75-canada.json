@@ -1,0 +1,4518 @@
+{
+  "slug": "oas-increase-age-75-canada",
+  "publishDate": "2026-12-03",
+  "figures": [
+    {
+      "id": "e9a963557480",
+      "value": "$762.50",
+      "context": "For October to December 2026 the payment page maxes a full pension at $762.50 a month before 75 and $838.75 after.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "09bfa59b25bd",
+      "value": "75",
+      "context": "For October to December 2026 the payment page maxes a full pension at $762.50 a month before 75 and $838.75 after.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "6a06d2d14c46",
+      "value": "$838.75",
+      "context": "For October to December 2026 the payment page maxes a full pension at $762.50 a month before 75 and $838.75 after.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "6d240301a0d1",
+      "value": "10%",
+      "context": "Old Age Security rises by 10% in the month following your 75th birthday, and the amount page calls that increase automatic.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/benefit-amount.html",
+      "sourceName": "Service Canada: OAS how much you could receive",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "18aee1c76090",
+      "value": "$762.50",
+      "context": "For October to December 2026 the maximum full pension on the payment page is $762.50 a month at ages 65 to 74 and $838.75 at 75 and over.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "9593de9fe3fe",
+      "value": "65",
+      "context": "For October to December 2026 the maximum full pension on the payment page is $762.50 a month at ages 65 to 74 and $838.75 at 75 and over.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "9f9c2ca61b92",
+      "value": "74",
+      "context": "For October to December 2026 the maximum full pension on the payment page is $762.50 a month at ages 65 to 74 and $838.75 at 75 and over.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "625ef59e2fdd",
+      "value": "$838.75",
+      "context": "For October to December 2026 the maximum full pension on the payment page is $762.50 a month at ages 65 to 74 and $838.75 at 75 and over.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "a47e2be135a6",
+      "value": "75",
+      "context": "For October to December 2026 the maximum full pension on the payment page is $762.50 a month at ages 65 to 74 and $838.75 at 75 and over.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "e85d238cd13e",
+      "value": "10%",
+      "context": "The amount page gives an automatic 10% increase of the pension in the month following the 75th birthday.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/benefit-amount.html",
+      "sourceName": "Service Canada: OAS how much you could receive",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "23e22f9586ea",
+      "value": "10%",
+      "context": "The payment page dates the permanent 10% rise for seniors aged 75 and over to July 2022.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "4b2ea93961cc",
+      "value": "75",
+      "context": "The payment page dates the permanent 10% rise for seniors aged 75 and over to July 2022.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "99b999ee348b",
+      "value": "$762.50",
+      "context": "On the payment page , October to December 2026 full maximums are $762.50 a month at 65 to 74 and $838.75 at 75 and over.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "2d125d3ebcdf",
+      "value": "65",
+      "context": "On the payment page , October to December 2026 full maximums are $762.50 a month at 65 to 74 and $838.75 at 75 and over.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "5df6a12fa279",
+      "value": "74",
+      "context": "On the payment page , October to December 2026 full maximums are $762.50 a month at 65 to 74 and $838.75 at 75 and over.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "d6bcc5f62440",
+      "value": "$838.75",
+      "context": "On the payment page , October to December 2026 full maximums are $762.50 a month at 65 to 74 and $838.75 at 75 and over.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "74285031af13",
+      "value": "75",
+      "context": "On the payment page , October to December 2026 full maximums are $762.50 a month at 65 to 74 and $838.75 at 75 and over.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "c391a3067212",
+      "value": "$762.50",
+      "context": "Ten percent of $762.50 is $76.25, and adding that to $762.50 lands on $838.75.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "07c967b8250a",
+      "value": "$76.25",
+      "context": "Ten percent of $762.50 is $76.25, and adding that to $762.50 lands on $838.75.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 762.50 x 0.10."
+      }
+    },
+    {
+      "id": "c27d48aaf53e",
+      "value": "$838.75",
+      "context": "Ten percent of $762.50 is $76.25, and adding that to $762.50 lands on $838.75.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "9fc18074bc6e",
+      "value": "0.4%",
+      "context": "The same payment page says benefits will rise 0.4% for January to March 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "7565ad835bb8",
+      "value": "10%",
+      "context": "The amount page says the 10% does not change the Guaranteed Income Supplement amount.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/benefit-amount.html",
+      "sourceName": "Service Canada: OAS how much you could receive",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "ec2b8e71cbd6",
+      "value": "0.6%",
+      "context": "It also does not replace the 0.6% a month deferral on the when-to-start page , which stops at age 70.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "47c814ec1b5d",
+      "value": "70",
+      "context": "It also does not replace the 0.6% a month deferral on the when-to-start page , which stops at age 70.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "f94386732123",
+      "value": "15%",
+      "context": "A higher pension means a higher income before the 15% recovery tax takes the whole cheque.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+      "sourceName": "Service Canada: OAS recovery tax",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "0084b99648a3",
+      "value": "$155,320",
+      "context": "For 2026 income the recovery tax page puts full repayment at $155,320 from 65 to 74 and at $161,320 at 75 and over.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+      "sourceName": "Service Canada: OAS recovery tax",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "c7401d9178b0",
+      "value": "65",
+      "context": "For 2026 income the recovery tax page puts full repayment at $155,320 from 65 to 74 and at $161,320 at 75 and over.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "cb042794cd97",
+      "value": "74",
+      "context": "For 2026 income the recovery tax page puts full repayment at $155,320 from 65 to 74 and at $161,320 at 75 and over.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "a631060fb775",
+      "value": "$161,320",
+      "context": "For 2026 income the recovery tax page puts full repayment at $155,320 from 65 to 74 and at $161,320 at 75 and over.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+      "sourceName": "Service Canada: OAS recovery tax",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "303e08a61d8d",
+      "value": "75",
+      "context": "For 2026 income the recovery tax page puts full repayment at $155,320 from 65 to 74 and at $161,320 at 75 and over.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "2d0b198b2a2e",
+      "value": "10%",
+      "context": "What the 10% is",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "05addb78bc72",
+      "value": "10%",
+      "context": "Deferral and the 10%",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "450f8475e531",
+      "value": "15%",
+      "context": "The 15% recovery tax at 75",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+      "sourceName": "Service Canada: OAS recovery tax",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "b0f42809612e",
+      "value": "75",
+      "context": "The 15% recovery tax at 75",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "8ea99f007a7f",
+      "value": "75",
+      "context": "What is the OAS increase at 75?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "1ad5963b85c2",
+      "value": "10%",
+      "context": "It is a permanent 10% rise in the Old Age Security pension for people aged 75 and over, and it is already built into the quarterly maximum.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "8d424e7dec63",
+      "value": "75",
+      "context": "It is a permanent 10% rise in the Old Age Security pension for people aged 75 and over, and it is already built into the quarterly maximum.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "3296f7989517",
+      "value": "10%",
+      "context": "The payment page says that in July 2022 the pension was permanently increased by 10% for seniors aged 75 and over.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "70eeb4ff7062",
+      "value": "75",
+      "context": "The payment page says that in July 2022 the pension was permanently increased by 10% for seniors aged 75 and over.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "6eb6efd89fcd",
+      "value": "10%",
+      "context": "The amount page says you will get an automatic 10% increase of your OAS pension the month following your 75th birthday.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/benefit-amount.html",
+      "sourceName": "Service Canada: OAS how much you could receive",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "ca9998448f6c",
+      "value": "75",
+      "context": "Read together, the rise is not a one-time bonus and it is not a program you enrol in at 75.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "abc495309d91",
+      "value": "75",
+      "context": "The amount page lists the things that change the payment: the age you start, whether you are over 75 and eligible for the increased pension, your net income, and residence in Canada.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "05ff8889125a",
+      "value": "75",
+      "context": "Being over 75 is its own line, separate from the age you chose to start.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "cf2b5e50e463",
+      "value": "65",
+      "context": "Someone who started at 65 and someone who started later are both described as receiving an increase of the pension they have, the month following the 75th birthday.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "c857a92e8027",
+      "value": "10%",
+      "context": "It prints 10%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "240247906afc",
+      "value": "$93,454",
+      "context": "The payment page says it is considered taxable income and is subject to a recovery tax if individual net annual income is higher than the net world income threshold for the year, and it prints $93,454 for 2025.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+      "sourceName": "Service Canada: OAS recovery tax",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "cfa5d1fd50cf",
+      "value": "10%",
+      "context": "It is not a reason the 10% fails to be added.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "41986ef6970a",
+      "value": "$762.50",
+      "context": "For October to December 2026, the payment page lists a maximum of $762.50 a month at ages 65 to 74, if 2025 net world income is less than $152,062, and a maximum of $838.75 a month at 75 and over, if 2025 net world income is less than $157,923.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "1fac6551c64a",
+      "value": "65",
+      "context": "For October to December 2026, the payment page lists a maximum of $762.50 a month at ages 65 to 74, if 2025 net world income is less than $152,062, and a maximum of $838.75 a month at 75 and over, if 2025 net world income is less than $157,923.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "f1ec9b0d4930",
+      "value": "74",
+      "context": "For October to December 2026, the payment page lists a maximum of $762.50 a month at ages 65 to 74, if 2025 net world income is less than $152,062, and a maximum of $838.75 a month at 75 and over, if 2025 net world income is less than $157,923.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "9a20e7b38001",
+      "value": "$152,062,",
+      "context": "For October to December 2026, the payment page lists a maximum of $762.50 a month at ages 65 to 74, if 2025 net world income is less than $152,062, and a maximum of $838.75 a month at 75 and over, if 2025 net world income is less than $157,923.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "bb32da1bb330",
+      "value": "$838.75",
+      "context": "For October to December 2026, the payment page lists a maximum of $762.50 a month at ages 65 to 74, if 2025 net world income is less than $152,062, and a maximum of $838.75 a month at 75 and over, if 2025 net world income is less than $157,923.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "2d71143362b3",
+      "value": "75",
+      "context": "For October to December 2026, the payment page lists a maximum of $762.50 a month at ages 65 to 74, if 2025 net world income is less than $152,062, and a maximum of $838.75 a month at 75 and over, if 2025 net world income is less than $157,923.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "49722325e3c1",
+      "value": "$157,923",
+      "context": "For October to December 2026, the payment page lists a maximum of $762.50 a month at ages 65 to 74, if 2025 net world income is less than $152,062, and a maximum of $838.75 a month at 75 and over, if 2025 net world income is less than $157,923.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "7351cec01de0",
+      "value": "65",
+      "context": "65 to 74 Less than $152,062 $762.50 $9,150",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "b87824a9baff",
+      "value": "74",
+      "context": "65 to 74 Less than $152,062 $762.50 $9,150",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "09fe5a4e7228",
+      "value": "$152,062",
+      "context": "65 to 74 Less than $152,062 $762.50 $9,150",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "8bd747b09f7b",
+      "value": "$762.50",
+      "context": "65 to 74 Less than $152,062 $762.50 $9,150",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "7ecd5239673b",
+      "value": "$9,150",
+      "context": "65 to 74 Less than $152,062 $762.50 $9,150",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 762.50 x 12."
+      }
+    },
+    {
+      "id": "f8aca7983a57",
+      "value": "75",
+      "context": "75 and over Less than $157,923 $838.75 $10,065",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "bdf86c0d6daa",
+      "value": "$157,923",
+      "context": "75 and over Less than $157,923 $838.75 $10,065",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "a7844723e5b5",
+      "value": "$838.75",
+      "context": "75 and over Less than $157,923 $838.75 $10,065",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "707fae5b9c6b",
+      "value": "$10,065",
+      "context": "75 and over Less than $157,923 $838.75 $10,065",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 838.75 x 12."
+      }
+    },
+    {
+      "id": "9768f5dd1449",
+      "value": "$5,861",
+      "context": "Difference $5,861 $76.25 $915",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 157923 - 152062."
+      }
+    },
+    {
+      "id": "eb7a20e85c31",
+      "value": "$76.25",
+      "context": "Difference $5,861 $76.25 $915",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 762.50 x 0.10."
+      }
+    },
+    {
+      "id": "053f4e0834a8",
+      "value": "$915",
+      "context": "Difference $5,861 $76.25 $915",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 76.25 x 12."
+      }
+    },
+    {
+      "id": "db51a904762e",
+      "value": "$762.50",
+      "context": "Ten percent of $762.50 is $76.25.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "03d911ac3d0f",
+      "value": "$76.25",
+      "context": "Ten percent of $762.50 is $76.25.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 762.50 x 0.10."
+      }
+    },
+    {
+      "id": "d0b1bbf3f83e",
+      "value": "$76.25",
+      "context": "Adding $76.25 to $762.50 produces $838.75.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 762.50 x 0.10."
+      }
+    },
+    {
+      "id": "5ae706ee25fb",
+      "value": "$762.50",
+      "context": "Adding $76.25 to $762.50 produces $838.75.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "a2d1c460f5af",
+      "value": "$838.75",
+      "context": "Adding $76.25 to $762.50 produces $838.75.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "15d1d03c3f71",
+      "value": "10%",
+      "context": "The two monthly maximums on the page are already 10% apart.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "e205c4ba4b86",
+      "value": "$762.50",
+      "context": "Twelve times $762.50 is $9,150.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "b8cf51d14026",
+      "value": "$9,150",
+      "context": "Twelve times $762.50 is $9,150.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 762.50 x 12."
+      }
+    },
+    {
+      "id": "0b9d130bda7d",
+      "value": "$838.75",
+      "context": "Twelve times $838.75 is $10,065.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "22bcf54d715f",
+      "value": "$10,065",
+      "context": "Twelve times $838.75 is $10,065.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 838.75 x 12."
+      }
+    },
+    {
+      "id": "7bc3b311a081",
+      "value": "$915,",
+      "context": "The annual gap is $915, which is also twelve times $76.25.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 76.25 x 12."
+      }
+    },
+    {
+      "id": "fcf997879748",
+      "value": "$76.25",
+      "context": "The annual gap is $915, which is also twelve times $76.25.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 762.50 x 0.10."
+      }
+    },
+    {
+      "id": "5281bd1968d9",
+      "value": "10",
+      "context": "The payment page says that if you lived in Canada for at least 10 years but less than 40 years after age 18, you receive a partial pension, and you should not use the tables to determine the payment.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Re-pointed off when-start.html; Service Canada: OAS payment amounts states this value for this meaning. Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "8a8ffc77e33d",
+      "value": "40",
+      "context": "The payment page says that if you lived in Canada for at least 10 years but less than 40 years after age 18, you receive a partial pension, and you should not use the tables to determine the payment.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Re-pointed off when-start.html; Service Canada: OAS payment amounts states this value for this meaning. Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "0ff197342a12",
+      "value": "18",
+      "context": "The payment page says that if you lived in Canada for at least 10 years but less than 40 years after age 18, you receive a partial pension, and you should not use the tables to determine the payment.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Re-pointed off when-start.html; Service Canada: OAS payment amounts states this value for this meaning. Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "6488fcf79a3a",
+      "value": "$762.50",
+      "context": "The $762.50 and the $838.75 are full-pension ceilings for this quarter.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "44c91bf8ba17",
+      "value": "$838.75",
+      "context": "The $762.50 and the $838.75 are full-pension ceilings for this quarter.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "05e661a00e65",
+      "value": "0.4%",
+      "context": "The payment page says OAS benefits will increase by 0.4% for January to March 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "f198b0fae262",
+      "value": "65",
+      "context": "It does not print the January maximum at 65 to 74 or at 75 and over.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "c1784861ce3b",
+      "value": "74",
+      "context": "It does not print the January maximum at 65 to 74 or at 75 and over.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "675157c2eaeb",
+      "value": "75",
+      "context": "It does not print the January maximum at 65 to 74 or at 75 and over.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "f438c1f2da0e",
+      "value": "0.4%",
+      "context": "Budget the October to December figures for a payment that arrives in this quarter, and wait for the next table before treating 0.4% as a dollar.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "2db04381957f",
+      "value": "$9,150",
+      "context": "A year paid entirely at the October to December 2026 maximum would be $9,150 from 65 to 74 and $10,065 from 75 on, a difference of $915.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 762.50 x 12."
+      }
+    },
+    {
+      "id": "b1bd8c1e48d4",
+      "value": "65",
+      "context": "A year paid entirely at the October to December 2026 maximum would be $9,150 from 65 to 74 and $10,065 from 75 on, a difference of $915.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "72c65e917def",
+      "value": "74",
+      "context": "A year paid entirely at the October to December 2026 maximum would be $9,150 from 65 to 74 and $10,065 from 75 on, a difference of $915.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "da6165ee0cdf",
+      "value": "$10,065",
+      "context": "A year paid entirely at the October to December 2026 maximum would be $9,150 from 65 to 74 and $10,065 from 75 on, a difference of $915.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 838.75 x 12."
+      }
+    },
+    {
+      "id": "9fca202173a2",
+      "value": "75",
+      "context": "A year paid entirely at the October to December 2026 maximum would be $9,150 from 65 to 74 and $10,065 from 75 on, a difference of $915.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "a0e80c976b7f",
+      "value": "$915",
+      "context": "A year paid entirely at the October to December 2026 maximum would be $9,150 from 65 to 74 and $10,065 from 75 on, a difference of $915.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 76.25 x 12."
+      }
+    },
+    {
+      "id": "45719bd6785f",
+      "value": "$915",
+      "context": "The recovery tax does not use that $915 as its own line.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 76.25 x 12."
+      }
+    },
+    {
+      "id": "cdf34dde4b90",
+      "value": "$152,062",
+      "context": "The recovery tax page sets full repayment of a 2025-income pension at $152,062 from 65 to 74 and at $157,923 at 75 and over, for the period July 2026 to June 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+      "sourceName": "Service Canada: OAS recovery tax",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "cbda6150209b",
+      "value": "65",
+      "context": "The recovery tax page sets full repayment of a 2025-income pension at $152,062 from 65 to 74 and at $157,923 at 75 and over, for the period July 2026 to June 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "df808c86e149",
+      "value": "74",
+      "context": "The recovery tax page sets full repayment of a 2025-income pension at $152,062 from 65 to 74 and at $157,923 at 75 and over, for the period July 2026 to June 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "b743c5f88ea3",
+      "value": "$157,923",
+      "context": "The recovery tax page sets full repayment of a 2025-income pension at $152,062 from 65 to 74 and at $157,923 at 75 and over, for the period July 2026 to June 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+      "sourceName": "Service Canada: OAS recovery tax",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "6eba0ca3d761",
+      "value": "75",
+      "context": "The recovery tax page sets full repayment of a 2025-income pension at $152,062 from 65 to 74 and at $157,923 at 75 and over, for the period July 2026 to June 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "707decb4a47d",
+      "value": "$5,861",
+      "context": "The gap between them is $5,861.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 157923 - 152062."
+      }
+    },
+    {
+      "id": "53e32a790c44",
+      "value": "15%",
+      "context": "At the page's 15% rate, 15% of $5,861 is $879.15.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+      "sourceName": "Service Canada: OAS recovery tax",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "3a273e71c6dd",
+      "value": "$5,861",
+      "context": "At the page's 15% rate, 15% of $5,861 is $879.15.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 157923 - 152062."
+      }
+    },
+    {
+      "id": "22f78f579074",
+      "value": "$879.15",
+      "context": "At the page's 15% rate, 15% of $5,861 is $879.15.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: (157923 - 152062) x 0.15."
+      }
+    },
+    {
+      "id": "6e69eca0bd4e",
+      "value": "$9,150",
+      "context": "Twelve times the October to December 2026 maximum is $9,150 a year at ages 65 to 74 and $10,065 at 75 and over, a gap of $915.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 762.50 x 12."
+      }
+    },
+    {
+      "id": "d946fbd23159",
+      "value": "65",
+      "context": "Twelve times the October to December 2026 maximum is $9,150 a year at ages 65 to 74 and $10,065 at 75 and over, a gap of $915.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "160ddd60f1cc",
+      "value": "74",
+      "context": "Twelve times the October to December 2026 maximum is $9,150 a year at ages 65 to 74 and $10,065 at 75 and over, a gap of $915.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "7c3703bfa0ef",
+      "value": "$10,065",
+      "context": "Twelve times the October to December 2026 maximum is $9,150 a year at ages 65 to 74 and $10,065 at 75 and over, a gap of $915.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 838.75 x 12."
+      }
+    },
+    {
+      "id": "9afdd3f6365e",
+      "value": "75",
+      "context": "Twelve times the October to December 2026 maximum is $9,150 a year at ages 65 to 74 and $10,065 at 75 and over, a gap of $915.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "4e9f792c0387",
+      "value": "$915",
+      "context": "Twelve times the October to December 2026 maximum is $9,150 a year at ages 65 to 74 and $10,065 at 75 and over, a gap of $915.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 76.25 x 12."
+      }
+    },
+    {
+      "id": "0570ae4b6cac",
+      "value": "$5,861,",
+      "context": "The 2025 full-repayment incomes differ by $5,861, and 15% of that gap is $879.15.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 157923 - 152062."
+      }
+    },
+    {
+      "id": "7cd9669b4181",
+      "value": "15%",
+      "context": "The 2025 full-repayment incomes differ by $5,861, and 15% of that gap is $879.15.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+      "sourceName": "Service Canada: OAS recovery tax",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "9c282b3e3319",
+      "value": "$879.15",
+      "context": "The 2025 full-repayment incomes differ by $5,861, and 15% of that gap is $879.15.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: (157923 - 152062) x 0.15."
+      }
+    },
+    {
+      "id": "91e4d213f746",
+      "value": "$6,000,",
+      "context": "The 2026 full-repayment incomes differ by $6,000, and 15% of that gap is $900.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 161320 - 155320."
+      }
+    },
+    {
+      "id": "c44abb4a713a",
+      "value": "15%",
+      "context": "The 2026 full-repayment incomes differ by $6,000, and 15% of that gap is $900.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+      "sourceName": "Service Canada: OAS recovery tax",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "42e5df93bcc2",
+      "value": "$900",
+      "context": "The 2026 full-repayment incomes differ by $6,000, and 15% of that gap is $900.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: (161320 - 155320) x 0.15."
+      }
+    },
+    {
+      "id": "fddb3b007bb3",
+      "value": "$915",
+      "context": "A real year is not twelve copies of this quarter, so $915 is not the extra pension the recovery tax is written against.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 76.25 x 12."
+      }
+    },
+    {
+      "id": "9dd7a3bd17ab",
+      "value": "$95,323,",
+      "context": "The recovery tax page lists July 2027 to June 2028 against 2026 income, with a minimum of $95,323, full repayment at $155,320 from 65 to 74, and full repayment at $161,320 at 75 and over.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+      "sourceName": "Service Canada: OAS recovery tax",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "a5fc37cd46d4",
+      "value": "$155,320",
+      "context": "The recovery tax page lists July 2027 to June 2028 against 2026 income, with a minimum of $95,323, full repayment at $155,320 from 65 to 74, and full repayment at $161,320 at 75 and over.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+      "sourceName": "Service Canada: OAS recovery tax",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "b32dcc4c65b7",
+      "value": "65",
+      "context": "The recovery tax page lists July 2027 to June 2028 against 2026 income, with a minimum of $95,323, full repayment at $155,320 from 65 to 74, and full repayment at $161,320 at 75 and over.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "9c82a7d5edd8",
+      "value": "74",
+      "context": "The recovery tax page lists July 2027 to June 2028 against 2026 income, with a minimum of $95,323, full repayment at $155,320 from 65 to 74, and full repayment at $161,320 at 75 and over.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "ce8d42687631",
+      "value": "$161,320",
+      "context": "The recovery tax page lists July 2027 to June 2028 against 2026 income, with a minimum of $95,323, full repayment at $155,320 from 65 to 74, and full repayment at $161,320 at 75 and over.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+      "sourceName": "Service Canada: OAS recovery tax",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "0581a0b34256",
+      "value": "75",
+      "context": "The recovery tax page lists July 2027 to June 2028 against 2026 income, with a minimum of $95,323, full repayment at $155,320 from 65 to 74, and full repayment at $161,320 at 75 and over.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "8e33042c4377",
+      "value": "$161,320",
+      "context": "The gap between $161,320 and $155,320 is $6,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+      "sourceName": "Service Canada: OAS recovery tax",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "0d3d81bf6974",
+      "value": "$155,320",
+      "context": "The gap between $161,320 and $155,320 is $6,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+      "sourceName": "Service Canada: OAS recovery tax",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "c67e56edc0d7",
+      "value": "$6,000",
+      "context": "The gap between $161,320 and $155,320 is $6,000.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 161320 - 155320."
+      }
+    },
+    {
+      "id": "e9a3fd503e7d",
+      "value": "$6,000",
+      "context": "Fifteen percent of $6,000 is $900.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 161320 - 155320."
+      }
+    },
+    {
+      "id": "76898fa462df",
+      "value": "$900",
+      "context": "Fifteen percent of $6,000 is $900.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: (161320 - 155320) x 0.15."
+      }
+    },
+    {
+      "id": "1ff1eaccc808",
+      "value": "75",
+      "context": "The minimum threshold itself does not change at 75.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "2dbf38fd91a1",
+      "value": "$95,323",
+      "context": "Both ages use $95,323 for 2026 income and $93,454 for 2025 income.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+      "sourceName": "Service Canada: OAS recovery tax",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "15144da2762d",
+      "value": "$93,454",
+      "context": "Both ages use $95,323 for 2026 income and $93,454 for 2025 income.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+      "sourceName": "Service Canada: OAS recovery tax",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "f5bed7d6713e",
+      "value": "75",
+      "context": "Only the top of the band, where the pension is fully repaid, sits higher at 75, because the pension being repaid is larger.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "81e7ff2b49dc",
+      "value": "$879.15",
+      "context": "Why $879.15 is not $915, and why $900 is not $915 either: the recovery period July 2026 to June 2027 covers more than the October to December 2026 quarter, and July 2027 to June 2028 has not started.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: (157923 - 152062) x 0.15."
+      }
+    },
+    {
+      "id": "ca639eb4cd08",
+      "value": "$915,",
+      "context": "Why $879.15 is not $915, and why $900 is not $915 either: the recovery period July 2026 to June 2027 covers more than the October to December 2026 quarter, and July 2027 to June 2028 has not started.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 76.25 x 12."
+      }
+    },
+    {
+      "id": "59ca401a5522",
+      "value": "$900",
+      "context": "Why $879.15 is not $915, and why $900 is not $915 either: the recovery period July 2026 to June 2027 covers more than the October to December 2026 quarter, and July 2027 to June 2028 has not started.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: (161320 - 155320) x 0.15."
+      }
+    },
+    {
+      "id": "3ac3e346f633",
+      "value": "$915",
+      "context": "Why $879.15 is not $915, and why $900 is not $915 either: the recovery period July 2026 to June 2027 covers more than the October to December 2026 quarter, and July 2027 to June 2028 has not started.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 76.25 x 12."
+      }
+    },
+    {
+      "id": "babf7a21d536",
+      "value": "$915",
+      "context": "The $915 column is only what this quarter's maximum would add up to if it never changed.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 76.25 x 12."
+      }
+    },
+    {
+      "id": "a45d34fd5d58",
+      "value": "1.4%",
+      "context": "The October to December 2026 increase is 1.4%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "9a1ef8ac7f57",
+      "value": "3.0%",
+      "context": "The payment page says that is the change from the previous quarter, and that it is 3.0% over the past year, from October 2025 to October 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "b9c7f234c59e",
+      "value": "169.5",
+      "context": "The average index for May, June and July 2026 is 169.5.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "03c6f81b8685",
+      "value": "167.1",
+      "context": "The average for the last three-month period that had already produced an increase, February, March and April 2026, is 167.1.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "a7deeb106dca",
+      "value": "169.5",
+      "context": "The page says the increase is 169.5 minus 167.1, divided by 167.1, and states the result as 1.4%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "54e030f4e728",
+      "value": "167.1",
+      "context": "The page says the increase is 169.5 minus 167.1, divided by 167.1, and states the result as 1.4%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "d7c36eae4f6f",
+      "value": "1.4%",
+      "context": "The page says the increase is 169.5 minus 167.1, divided by 167.1, and states the result as 1.4%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "9a2933c578c8",
+      "value": "1.4%",
+      "context": "This article does not replace that stated 1.4% with a longer decimal.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "b978cfc2b532",
+      "value": "0.4%",
+      "context": "Benefits will increase by 0.4% for January to March 2027, which the page says is 3.1% from January 2026 to January 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "22bc220a8267",
+      "value": "3.1%",
+      "context": "Benefits will increase by 0.4% for January to March 2027, which the page says is 3.1% from January 2026 to January 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "56dfcee3d70c",
+      "value": "0.4%",
+      "context": "Until the dollar table for that quarter is published, the 0.4% is a direction, not a payment.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "7d4c030b4f18",
+      "value": "10%",
+      "context": "The 10% at 75 is not this quarterly indexation.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "53ad9ad5eceb",
+      "value": "75",
+      "context": "The 10% at 75 is not this quarterly indexation.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "9fd54ad823d8",
+      "value": "10%",
+      "context": "The 10% is why the 75-and-over band is already one-tenth above the 65-to-74 band inside the same quarter.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "2b3d0686e84f",
+      "value": "75",
+      "context": "The 10% is why the 75-and-over band is already one-tenth above the 65-to-74 band inside the same quarter.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "d92e79461024",
+      "value": "65",
+      "context": "The 10% is why the 75-and-over band is already one-tenth above the 65-to-74 band inside the same quarter.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "489c94c5687e",
+      "value": "75",
+      "context": "Do you have to apply for the increase at 75?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "1624dde5bf29",
+      "value": "10%",
+      "context": "The amount page calls it an automatic 10% increase of your OAS pension the month following your 75th birthday.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/benefit-amount.html",
+      "sourceName": "Service Canada: OAS how much you could receive",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "53c8dcd78211",
+      "value": "10%",
+      "context": "The 10% assumes there is a pension to increase.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "afbdfa22aa91",
+      "value": "10%",
+      "context": "The same amount page says this 10% increase will not affect your Guaranteed Income Supplement payment amount.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/benefit-amount.html",
+      "sourceName": "Service Canada: OAS how much you could receive",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "6922d011018b",
+      "value": "10%",
+      "context": "Do not treat the 10% sentence as a promise that a larger OAS is invisible to every other test.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "42c788282e52",
+      "value": "75",
+      "context": "The recovery tax, which is not GIS, clearly does see the larger pension, because the full-repayment income is higher at 75.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "4c7ea8e787bc",
+      "value": "75",
+      "context": "The month following the birthday is the page's timing, not \"the birthday month\" and not \"the next quarterly review.\" A birthday in the first week of a quarter and a birthday in the last week are both described the same way: the increase arrives the month after you turn 75.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "51f3767a156b",
+      "value": "10%",
+      "context": "One is the 10%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "4673aedd52e1",
+      "value": "10%",
+      "context": "Does deferring OAS change the 10% at 75?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "6d107c6be171",
+      "value": "75",
+      "context": "Does deferring OAS change the 10% at 75?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/benefit-amount.html",
+      "sourceName": "Service Canada: OAS how much you could receive",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Re-pointed off when-start.html; Service Canada: OAS how much you could receive states this value for this meaning. Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "25b8949de6fd",
+      "value": "10%",
+      "context": "Deferral and the age-75 increase are written as separate adjustments, and the pages do not say that deferring turns the 10% off.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "469b7be3ac3e",
+      "value": "65",
+      "context": "The when-to-start page says that waiting past 65 increases the pension by 0.6% each month, which is 7.2% a year, up to 36% at age 70.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "f0ebb12009c9",
+      "value": "0.6%",
+      "context": "The when-to-start page says that waiting past 65 increases the pension by 0.6% each month, which is 7.2% a year, up to 36% at age 70.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "d6c1d32aa9ca",
+      "value": "7.2%",
+      "context": "The when-to-start page says that waiting past 65 increases the pension by 0.6% each month, which is 7.2% a year, up to 36% at age 70.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "3ac074fa5f60",
+      "value": "36%",
+      "context": "The when-to-start page says that waiting past 65 increases the pension by 0.6% each month, which is 7.2% a year, up to 36% at age 70.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "6c8afdda18e8",
+      "value": "70",
+      "context": "The when-to-start page says that waiting past 65 increases the pension by 0.6% each month, which is 7.2% a year, up to 36% at age 70.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "edecdb356da9",
+      "value": "$762.50",
+      "context": "Its October to December 2026 table starts at $762.50 at 65, with no increase, and ends at $1,037.00 at 70, which is the 36% line.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "6160055bca2d",
+      "value": "65",
+      "context": "Its October to December 2026 table starts at $762.50 at 65, with no increase, and ends at $1,037.00 at 70, which is the 36% line.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "c5a720e4c857",
+      "value": "$1,037.00",
+      "context": "Its October to December 2026 table starts at $762.50 at 65, with no increase, and ends at $1,037.00 at 70, which is the 36% line.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "be6e7e156d10",
+      "value": "70",
+      "context": "Its October to December 2026 table starts at $762.50 at 65, with no increase, and ends at $1,037.00 at 70, which is the 36% line.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "014385db10c5",
+      "value": "36%",
+      "context": "Its October to December 2026 table starts at $762.50 at 65, with no increase, and ends at $1,037.00 at 70, which is the 36% line.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "af0f2553baac",
+      "value": "75",
+      "context": "There is no 75-and-over column on that table.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "b990ce082faf",
+      "value": "10%",
+      "context": "The 10% is not a row inside the deferral table.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "d7ddb8b462cc",
+      "value": "75",
+      "context": "The pages do not print a dollar for a pension that was deferred and then increased at 75.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/benefit-amount.html",
+      "sourceName": "Service Canada: OAS how much you could receive",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Re-pointed off when-start.html; Service Canada: OAS how much you could receive states this value for this meaning. Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "8fd50fa6e75c",
+      "value": "70",
+      "context": "What the pages do support is the structure: deferral stops at 70, the when-to-start page says there is no benefit to waiting if you are already over 70, and the 10% is described for the pension you have when you pass 75, not as a reward for having deferred.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "fe2fae317f4a",
+      "value": "10%",
+      "context": "What the pages do support is the structure: deferral stops at 70, the when-to-start page says there is no benefit to waiting if you are already over 70, and the 10% is described for the pension you have when you pass 75, not as a reward for having deferred.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "9f6985614716",
+      "value": "75",
+      "context": "What the pages do support is the structure: deferral stops at 70, the when-to-start page says there is no benefit to waiting if you are already over 70, and the 10% is described for the pension you have when you pass 75, not as a reward for having deferred.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/benefit-amount.html",
+      "sourceName": "Service Canada: OAS how much you could receive",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Re-pointed off when-start.html; Service Canada: OAS how much you could receive states this value for this meaning. Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "6cfd13a541bf",
+      "value": "10%",
+      "context": "A household that needs the supplement should not treat the 10% at 75, or the 36% at 70, as a reason to leave the pension unclaimed.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "ee0da19becae",
+      "value": "75",
+      "context": "A household that needs the supplement should not treat the 10% at 75, or the 36% at 70, as a reason to leave the pension unclaimed.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/benefit-amount.html",
+      "sourceName": "Service Canada: OAS how much you could receive",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Re-pointed off when-start.html; Service Canada: OAS how much you could receive states this value for this meaning. Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "3fbfcf42be16",
+      "value": "36%",
+      "context": "A household that needs the supplement should not treat the 10% at 75, or the 36% at 70, as a reason to leave the pension unclaimed.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "61cf2f18faf5",
+      "value": "70",
+      "context": "A household that needs the supplement should not treat the 10% at 75, or the 36% at 70, as a reason to leave the pension unclaimed.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "10c76fdec7c0",
+      "value": "15%",
+      "context": "How does the 15% recovery tax change at 75?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+      "sourceName": "Service Canada: OAS recovery tax",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "0308df07e894",
+      "value": "75",
+      "context": "How does the 15% recovery tax change at 75?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "f16b36c88340",
+      "value": "15%",
+      "context": "The rate stays 15%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+      "sourceName": "Service Canada: OAS recovery tax",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "1cb566de7d44",
+      "value": "15%",
+      "context": "The recovery tax page says you repay 15% of the difference between your net world income and the threshold for the year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+      "sourceName": "Service Canada: OAS recovery tax",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "90c584a08e4e",
+      "value": "$100,000,",
+      "context": "Its reference example uses 2025: income of $100,000, threshold $93,454, difference $6,546, and $6,546 times 0.15 equals $981.90, repaid over July 2026 to June 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+      "sourceName": "Service Canada: OAS recovery tax",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "c2eb556a6717",
+      "value": "$93,454,",
+      "context": "Its reference example uses 2025: income of $100,000, threshold $93,454, difference $6,546, and $6,546 times 0.15 equals $981.90, repaid over July 2026 to June 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+      "sourceName": "Service Canada: OAS recovery tax",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "a6ee69feab48",
+      "value": "$6,546,",
+      "context": "Its reference example uses 2025: income of $100,000, threshold $93,454, difference $6,546, and $6,546 times 0.15 equals $981.90, repaid over July 2026 to June 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+      "sourceName": "Service Canada: OAS recovery tax",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "8880a762ce11",
+      "value": "$6,546",
+      "context": "Its reference example uses 2025: income of $100,000, threshold $93,454, difference $6,546, and $6,546 times 0.15 equals $981.90, repaid over July 2026 to June 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+      "sourceName": "Service Canada: OAS recovery tax",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "0834223da4b7",
+      "value": "0.15",
+      "context": "Its reference example uses 2025: income of $100,000, threshold $93,454, difference $6,546, and $6,546 times 0.15 equals $981.90, repaid over July 2026 to June 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+      "sourceName": "Service Canada: OAS recovery tax",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "438bb5ed990c",
+      "value": "$981.90",
+      "context": "Its reference example uses 2025: income of $100,000, threshold $93,454, difference $6,546, and $6,546 times 0.15 equals $981.90, repaid over July 2026 to June 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+      "sourceName": "Service Canada: OAS recovery tax",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "f87941dd982d",
+      "value": "15%",
+      "context": "The rate in the example is still 15%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+      "sourceName": "Service Canada: OAS recovery tax",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "bba26c34a454",
+      "value": "15%",
+      "context": "The 15% column is that difference times 0.15, our arithmetic, not a third column the page prints.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+      "sourceName": "Service Canada: OAS recovery tax",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "798dc543c71c",
+      "value": "0.15",
+      "context": "The 15% column is that difference times 0.15, our arithmetic, not a third column the page prints.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+      "sourceName": "Service Canada: OAS recovery tax",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "9b57b8bbc374",
+      "value": "65",
+      "context": "Income year Recovery period Minimum, both ages Full repayment, 65 to 74 Full repayment, 75 and over Gap 15% of the gap",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "09ca07537993",
+      "value": "74",
+      "context": "Income year Recovery period Minimum, both ages Full repayment, 65 to 74 Full repayment, 75 and over Gap 15% of the gap",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "b123e01277ba",
+      "value": "75",
+      "context": "Income year Recovery period Minimum, both ages Full repayment, 65 to 74 Full repayment, 75 and over Gap 15% of the gap",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "c04dd6c76dfb",
+      "value": "15%",
+      "context": "Income year Recovery period Minimum, both ages Full repayment, 65 to 74 Full repayment, 75 and over Gap 15% of the gap",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+      "sourceName": "Service Canada: OAS recovery tax",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "de7eaaa0fe4e",
+      "value": "$93,454",
+      "context": "2025 July 2026 to June 2027 $93,454 $152,062 $157,923 $5,861 $879.15",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+      "sourceName": "Service Canada: OAS recovery tax",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "3fde8d204e13",
+      "value": "$152,062",
+      "context": "2025 July 2026 to June 2027 $93,454 $152,062 $157,923 $5,861 $879.15",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "dfc185e5bb0b",
+      "value": "$157,923",
+      "context": "2025 July 2026 to June 2027 $93,454 $152,062 $157,923 $5,861 $879.15",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "c1b475af3df3",
+      "value": "$5,861",
+      "context": "2025 July 2026 to June 2027 $93,454 $152,062 $157,923 $5,861 $879.15",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 157923 - 152062."
+      }
+    },
+    {
+      "id": "49ec83661f08",
+      "value": "$879.15",
+      "context": "2025 July 2026 to June 2027 $93,454 $152,062 $157,923 $5,861 $879.15",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: (157923 - 152062) x 0.15."
+      }
+    },
+    {
+      "id": "e25fc943f157",
+      "value": "$95,323",
+      "context": "2026 July 2027 to June 2028 $95,323 $155,320 $161,320 $6,000 $900",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+      "sourceName": "Service Canada: OAS recovery tax",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "189912b62caa",
+      "value": "$155,320",
+      "context": "2026 July 2027 to June 2028 $95,323 $155,320 $161,320 $6,000 $900",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+      "sourceName": "Service Canada: OAS recovery tax",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "6a14ff60529b",
+      "value": "$161,320",
+      "context": "2026 July 2027 to June 2028 $95,323 $155,320 $161,320 $6,000 $900",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+      "sourceName": "Service Canada: OAS recovery tax",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "8a4f159367f5",
+      "value": "$6,000",
+      "context": "2026 July 2027 to June 2028 $95,323 $155,320 $161,320 $6,000 $900",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 161320 - 155320."
+      }
+    },
+    {
+      "id": "eff2419f089b",
+      "value": "$900",
+      "context": "2026 July 2027 to June 2028 $95,323 $155,320 $161,320 $6,000 $900",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: (161320 - 155320) x 0.15."
+      }
+    },
+    {
+      "id": "65d1a152f87a",
+      "value": "75",
+      "context": "Two people with the same net world income, one under 75 and one over, do not hit a fully repaid pension at the same dollar.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "8c1dc94f5197",
+      "value": "$155,320",
+      "context": "For 2026 income, the pension is fully repaid at $155,320 before 75 and at $161,320 from 75.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+      "sourceName": "Service Canada: OAS recovery tax",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "545c05a1f638",
+      "value": "75",
+      "context": "For 2026 income, the pension is fully repaid at $155,320 before 75 and at $161,320 from 75.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "2fab1f340b8b",
+      "value": "$161,320",
+      "context": "For 2026 income, the pension is fully repaid at $155,320 before 75 and at $161,320 from 75.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+      "sourceName": "Service Canada: OAS recovery tax",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "a32f6c2c91fb",
+      "value": "$6,000",
+      "context": "The extra $6,000 of income room is the room the larger pension takes to be fully recovered at 15%.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 161320 - 155320."
+      }
+    },
+    {
+      "id": "14df520f06b8",
+      "value": "15%",
+      "context": "The extra $6,000 of income room is the room the larger pension takes to be fully recovered at 15%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+      "sourceName": "Service Canada: OAS recovery tax",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "aea853e29022",
+      "value": "$95,323",
+      "context": "Below the minimum, $95,323 for 2026 income, the recovery tax page does not start the 15% at all, at either age.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+      "sourceName": "Service Canada: OAS recovery tax",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "6e2c0be3fa37",
+      "value": "15%",
+      "context": "Below the minimum, $95,323 for 2026 income, the recovery tax page does not start the 15% at all, at either age.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+      "sourceName": "Service Canada: OAS recovery tax",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "1c5a4364eeb4",
+      "value": "15%",
+      "context": "Between the minimum and the full-repayment line, the repayment is 15% of the income above the minimum, capped by the pension itself.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+      "sourceName": "Service Canada: OAS recovery tax",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "df0a7d18a7ea",
+      "value": "25%",
+      "context": "The recovery tax page says you must pay the recovery tax if your net world income is over the threshold and you live in a country where the non-resident tax on Canadian pensions is 25% or more.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+      "sourceName": "Service Canada: OAS recovery tax",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "b236d35cf403",
+      "value": "25%",
+      "context": "If you live in a country where that non-resident tax is lower than 25%, the same page says you do not file an Old Age Security Return of Income.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+      "sourceName": "Service Canada: OAS recovery tax",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "17181619262d",
+      "value": "25%",
+      "context": "Which country is at 25% and which country is under it is a treaty question.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+      "sourceName": "Service Canada: OAS recovery tax",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "4a4668115a2d",
+      "value": "10%",
+      "context": "The residence rules for being paid abroad at all are a separate subject from the 10%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "b94f6263a1ea",
+      "value": "10%",
+      "context": "The 10% still describes the pension you have.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "124dda61f5d6",
+      "value": "18",
+      "context": "The when-to-start page says a partial pension is the years you lived in Canada after age 18, divided by 40.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "1cde8c8b9f65",
+      "value": "40",
+      "context": "The when-to-start page says a partial pension is the years you lived in Canada after age 18, divided by 40.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "02848e0dca5f",
+      "value": "20",
+      "context": "Its own example: 20 years after age 18 is 20 divided by 40, or 50% of the full pension.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "f5b299c4dd74",
+      "value": "18",
+      "context": "Its own example: 20 years after age 18 is 20 divided by 40, or 50% of the full pension.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "910ad871a463",
+      "value": "40",
+      "context": "Its own example: 20 years after age 18 is 20 divided by 40, or 50% of the full pension.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "4a6e78c27b2e",
+      "value": "50%",
+      "context": "Its own example: 20 years after age 18 is 20 divided by 40, or 50% of the full pension.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "3dae6fd597c5",
+      "value": "10",
+      "context": "To qualify for that partial pension you need at least 10 years if you live in Canada, and at least 20 years if you live outside Canada.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "a7036aea80f4",
+      "value": "20",
+      "context": "To qualify for that partial pension you need at least 10 years if you live in Canada, and at least 20 years if you live outside Canada.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "aaa74f8ea87d",
+      "value": "20",
+      "context": "Illustration: 20 years after age 18, using this quarter's full maximum",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Re-pointed off payments.html; Service Canada: when to start OAS states this value for this meaning. Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "2c00e3134334",
+      "value": "18",
+      "context": "Illustration: 20 years after age 18, using this quarter's full maximum",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Re-pointed off payments.html; Service Canada: when to start OAS states this value for this meaning. Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "6c7ddcb4f0d5",
+      "value": "20",
+      "context": "Take the page's own 20-year example, which is 50% of the full pension.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Re-pointed off payments.html; Service Canada: when to start OAS states this value for this meaning. Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "d205aa11890a",
+      "value": "50%",
+      "context": "Take the page's own 20-year example, which is 50% of the full pension.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "e0e5e359e783",
+      "value": "$762.50",
+      "context": "Half of the October to December 2026 full maximum of $762.50 is $381.25.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "0754c75fc3a3",
+      "value": "$381.25",
+      "context": "Half of the October to December 2026 full maximum of $762.50 is $381.25.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 762.50 / 2."
+      }
+    },
+    {
+      "id": "a91150467033",
+      "value": "$381.25",
+      "context": "Ten percent of $381.25 is $38.125, and $381.25 plus $38.125 is $419.375.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 762.50 / 2."
+      }
+    },
+    {
+      "id": "fcb10cd59f03",
+      "value": "$38.125",
+      "context": "Ten percent of $381.25 is $38.125, and $381.25 plus $38.125 is $419.375.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: (762.50 / 2) x 0.10."
+      }
+    },
+    {
+      "id": "ad209fa65305",
+      "value": "$419.375",
+      "context": "Ten percent of $381.25 is $38.125, and $381.25 plus $38.125 is $419.375.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: (762.50 / 2) + ((762.50 / 2) x 0.10)."
+      }
+    },
+    {
+      "id": "d7cfe90d9db8",
+      "value": "75",
+      "context": "Half of the 75-and-over maximum of $838.75 is the same $419.375.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "e94eb5cc4625",
+      "value": "$838.75",
+      "context": "Half of the 75-and-over maximum of $838.75 is the same $419.375.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "0f43e3899f32",
+      "value": "$419.375",
+      "context": "Half of the 75-and-over maximum of $838.75 is the same $419.375.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 838.75 / 2."
+      }
+    },
+    {
+      "id": "662e7c8bb47d",
+      "value": "$381.25",
+      "context": "The pages do not print $381.25, $38.125 or $419.375, and they do not state a rounding rule for this illustration, so the products are left exact.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 762.50 / 2."
+      }
+    },
+    {
+      "id": "6330bc40abca",
+      "value": "$38.125",
+      "context": "The pages do not print $381.25, $38.125 or $419.375, and they do not state a rounding rule for this illustration, so the products are left exact.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: (762.50 / 2) x 0.10."
+      }
+    },
+    {
+      "id": "903fb06c248f",
+      "value": "$419.375",
+      "context": "The pages do not print $381.25, $38.125 or $419.375, and they do not state a rounding rule for this illustration, so the products are left exact.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: (762.50 / 2) + ((762.50 / 2) x 0.10)."
+      }
+    },
+    {
+      "id": "c09909bfe4f3",
+      "value": "50%",
+      "context": "They do print the 50% example and the two full maximums.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "db7c21453086",
+      "value": "10%",
+      "context": "The illustration is only the residence fraction applied to this quarter's full ceiling, then the 10%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "de487d6c3b4c",
+      "value": "20",
+      "context": "It is not a statement that every 20-year resident is paid half of the 75-and-over maximum.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Re-pointed off payments.html; Service Canada: when to start OAS states this value for this meaning. Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "887197d3a327",
+      "value": "75",
+      "context": "It is not a statement that every 20-year resident is paid half of the 75-and-over maximum.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "64632989bd00",
+      "value": "10%",
+      "context": "The box exists so the 10% is visible on a fraction, using the only fraction the when-to-start page works out in public, which is one-half.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "8750db4bbccf",
+      "value": "10%",
+      "context": "When does the 10% OAS increase start?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "ddca6e121bb3",
+      "value": "10%",
+      "context": "The payment page says the pension was permanently increased by 10% for seniors aged 75 and over in July 2022.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "825a9a65cf55",
+      "value": "75",
+      "context": "The payment page says the pension was permanently increased by 10% for seniors aged 75 and over in July 2022.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "37ada1190497",
+      "value": "$762.50",
+      "context": "For October to December 2026, up to $762.50 a month at ages 65 to 74 and up to $838.75 a month at 75 and over, on the payment page , and only for a full pension.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "ba53e805b3a2",
+      "value": "65",
+      "context": "For October to December 2026, up to $762.50 a month at ages 65 to 74 and up to $838.75 a month at 75 and over, on the payment page , and only for a full pension.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "16b57c692432",
+      "value": "74",
+      "context": "For October to December 2026, up to $762.50 a month at ages 65 to 74 and up to $838.75 a month at 75 and over, on the payment page , and only for a full pension.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "acdafdcb067a",
+      "value": "$838.75",
+      "context": "For October to December 2026, up to $762.50 a month at ages 65 to 74 and up to $838.75 a month at 75 and over, on the payment page , and only for a full pension.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "356da7bedcee",
+      "value": "75",
+      "context": "For October to December 2026, up to $762.50 a month at ages 65 to 74 and up to $838.75 a month at 75 and over, on the payment page , and only for a full pension.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "a47d4f058e5f",
+      "value": "0.4%",
+      "context": "The page does say benefits will increase by 0.4% that quarter.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "f0f39082e0f5",
+      "value": "75",
+      "context": "Does the increase at 75 raise the GIS as well?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "45206daf5283",
+      "value": "10%",
+      "context": "The amount page says this 10% increase will not affect your Guaranteed Income Supplement payment amount.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/benefit-amount.html",
+      "sourceName": "Service Canada: OAS how much you could receive",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "3ec027424dcb",
+      "value": "75",
+      "context": "The recovery tax is a different test, and the full-repayment income is higher at 75 because the pension is larger.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "9fffc1daa668",
+      "value": "70",
+      "context": "If OAS was deferred to 70, does the 10% at 75 still apply?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "b7d07dae31ab",
+      "value": "10%",
+      "context": "If OAS was deferred to 70, does the 10% at 75 still apply?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/benefit-amount.html",
+      "sourceName": "Service Canada: OAS how much you could receive",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "6fa95e4cce0f",
+      "value": "75",
+      "context": "If OAS was deferred to 70, does the 10% at 75 still apply?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "73bb28247515",
+      "value": "10%",
+      "context": "The pages describe deferral and the 10% as separate adjustments, and they do not say deferral removes the 10%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "8ed8ed6200fa",
+      "value": "36%",
+      "context": "The when-to-start page stops the deferral math at 36% and $1,037.00 at age 70 for October to December 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "8d774b9b94c0",
+      "value": "$1,037.00",
+      "context": "The when-to-start page stops the deferral math at 36% and $1,037.00 at age 70 for October to December 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "bbd48fb56825",
+      "value": "70",
+      "context": "The when-to-start page stops the deferral math at 36% and $1,037.00 at age 70 for October to December 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "2503d8701859",
+      "value": "10%",
+      "context": "It does not print that amount plus 10%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "5283ce382955",
+      "value": "75",
+      "context": "Does the clawback percentage go up at 75?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "9fb8945fb37b",
+      "value": "15%",
+      "context": "The recovery tax page uses 15% at both ages.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+      "sourceName": "Service Canada: OAS recovery tax",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "7d94384e510c",
+      "value": "$155,320",
+      "context": "For 2026 income that line is $155,320 from 65 to 74 and $161,320 at 75 and over.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+      "sourceName": "Service Canada: OAS recovery tax",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "c9c1bde8cc87",
+      "value": "65",
+      "context": "For 2026 income that line is $155,320 from 65 to 74 and $161,320 at 75 and over.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "45b0c68f0cd3",
+      "value": "74",
+      "context": "For 2026 income that line is $155,320 from 65 to 74 and $161,320 at 75 and over.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "7030d118a968",
+      "value": "$161,320",
+      "context": "For 2026 income that line is $155,320 from 65 to 74 and $161,320 at 75 and over.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+      "sourceName": "Service Canada: OAS recovery tax",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "45ee6e961a88",
+      "value": "75",
+      "context": "For 2026 income that line is $155,320 from 65 to 74 and $161,320 at 75 and over.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "fd140e56f499",
+      "value": "15%",
+      "context": "The minimum, where the 15% starts, is $95,323 at both ages.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+      "sourceName": "Service Canada: OAS recovery tax",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "ef20439f863b",
+      "value": "$95,323",
+      "context": "The minimum, where the 15% starts, is $95,323 at both ages.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+      "sourceName": "Service Canada: OAS recovery tax",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    }
+  ]
+}

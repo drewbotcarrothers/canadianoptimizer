@@ -1,0 +1,3046 @@
+{
+  "slug": "oas-living-outside-canada",
+  "publishDate": "2026-12-03",
+  "figures": [
+    {
+      "id": "029e6c5d7031",
+      "value": "20",
+      "context": "Abroad, OAS needs 20 years in Canada after 18, and 20 years is half a pension, not a full one.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/qualify.html",
+      "sourceName": "Service Canada: pensions outside Canada, do you qualify",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "b46d9ea5ffef",
+      "value": "18",
+      "context": "Abroad, OAS needs 20 years in Canada after 18, and 20 years is half a pension, not a full one.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "796eae79c280",
+      "value": "20",
+      "context": "Old Age Security is paid outside Canada with at least 20 years in Canada after age 18, or an agreement that fills that test.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/agreements.html",
+      "sourceName": "Service Canada: social security agreements",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "7153899db783",
+      "value": "18",
+      "context": "Old Age Security is paid outside Canada with at least 20 years in Canada after age 18, or an agreement that fills that test.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "b5d6a13a81e2",
+      "value": "40",
+      "context": "Years divided by 40 still set the amount, so 20 years is half a full pension.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "dd526c9384f1",
+      "value": "20",
+      "context": "Years divided by 40 still set the amount, so 20 years is half a full pension.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "bd990b2008f5",
+      "value": "25%",
+      "context": "Non-resident tax is usually 25% unless the international taxes page shows a lower treaty rate.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/individuals-leaving-entering-canada-non-residents/non-residents-canada.html",
+      "sourceName": "CRA: non-residents of Canada",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "4eb608f5b410",
+      "value": "10",
+      "context": "Living in Canada, the floor is 10 years after age 18.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/qualify.html",
+      "sourceName": "Service Canada: pensions outside Canada, do you qualify",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "e37b1d1c2e59",
+      "value": "18",
+      "context": "Living in Canada, the floor is 10 years after age 18.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "939564279aa2",
+      "value": "20",
+      "context": "Living outside Canada, the floor to receive any OAS is 20 years after age 18, on the international qualify page and the amount page .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/qualify.html",
+      "sourceName": "Service Canada: pensions outside Canada, do you qualify",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "36fbc8f2f79b",
+      "value": "18",
+      "context": "Living outside Canada, the floor to receive any OAS is 20 years after age 18, on the international qualify page and the amount page .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/qualify.html",
+      "sourceName": "Service Canada: pensions outside Canada, do you qualify",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "8ff325987584",
+      "value": "40",
+      "context": "A full pension is 40 years after age 18.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "b4be97050be2",
+      "value": "18",
+      "context": "A full pension is 40 years after age 18.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "61bc901b9446",
+      "value": "40",
+      "context": "Fewer years pay years divided by 40.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "b177d060b65c",
+      "value": "20",
+      "context": "The when-to-start page works the example: 20 years is 50%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Re-pointed off qualify.html; Service Canada: when to start OAS states this value for this meaning. Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "e31cf45959e1",
+      "value": "50%",
+      "context": "The when-to-start page works the example: 20 years is 50%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "bbf3bcc88de5",
+      "value": "20",
+      "context": "An agreement can help you meet the 20-year test.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/agreements.html",
+      "sourceName": "Service Canada: social security agreements",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "201424f62241",
+      "value": "60",
+      "context": "The qualify page's minimum is one valid contribution, and you must be at least 60.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/qualify.html",
+      "sourceName": "Service Canada: pensions outside Canada, do you qualify",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "d0c51e39ead7",
+      "value": "25%",
+      "context": "Non-resident tax on OAS and CPP is 25% unless the country table sets another rate.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/taxes.html",
+      "sourceName": "Service Canada: taxes on pensions outside Canada",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "81cdc513d9c9",
+      "value": "40",
+      "context": "The 1/40 fraction",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "8021cdae3cbd",
+      "value": "25%",
+      "context": "The 25% non-resident tax",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/taxes.html",
+      "sourceName": "Service Canada: taxes on pensions outside Canada",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "89c25d963bad",
+      "value": "20",
+      "context": "Someone with 20 years in Canada after age 18, who was a citizen or a legal resident the day before leaving.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/qualify.html",
+      "sourceName": "Service Canada: pensions outside Canada, do you qualify",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "72966fa64383",
+      "value": "18",
+      "context": "Someone with 20 years in Canada after age 18, who was a citizen or a legal resident the day before leaving.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "9195ef4c992a",
+      "value": "20",
+      "context": "The international qualify page puts OAS in a table whose \"can be paid outside Canada\" cell reads \"Yes with 20+ years of residence in Canada.\" The minimum-requirement cell on that same row is 10 years after age 18.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/qualify.html",
+      "sourceName": "Service Canada: pensions outside Canada, do you qualify",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "ed1ea11719ff",
+      "value": "10",
+      "context": "The international qualify page puts OAS in a table whose \"can be paid outside Canada\" cell reads \"Yes with 20+ years of residence in Canada.\" The minimum-requirement cell on that same row is 10 years after age 18.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/qualify.html",
+      "sourceName": "Service Canada: pensions outside Canada, do you qualify",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "b4cdc6b3db7d",
+      "value": "18",
+      "context": "The international qualify page puts OAS in a table whose \"can be paid outside Canada\" cell reads \"Yes with 20+ years of residence in Canada.\" The minimum-requirement cell on that same row is 10 years after age 18.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/qualify.html",
+      "sourceName": "Service Canada: pensions outside Canada, do you qualify",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "9136828724e2",
+      "value": "20",
+      "context": "The eligibility page states the outside-Canada test in full: you must have been a Canadian citizen or a legal resident of Canada on the day before you left, and you must have resided in Canada for at least 20 years since age 18.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/qualify.html",
+      "sourceName": "Service Canada: pensions outside Canada, do you qualify",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "a66b20cedd37",
+      "value": "18",
+      "context": "The eligibility page states the outside-Canada test in full: you must have been a Canadian citizen or a legal resident of Canada on the day before you left, and you must have resided in Canada for at least 20 years since age 18.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "dc66946dcafc",
+      "value": "20",
+      "context": "If you currently live outside Canada, you must have lived in Canada for at least 20 years after turning 18 to get any OAS, and you may count time lived and worked in a country that has a social security agreement toward that 20.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/agreements.html",
+      "sourceName": "Service Canada: social security agreements",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "fada4caa6bd8",
+      "value": "18",
+      "context": "If you currently live outside Canada, you must have lived in Canada for at least 20 years after turning 18 to get any OAS, and you may count time lived and worked in a country that has a social security agreement toward that 20.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "ccee9b739a61",
+      "value": "40",
+      "context": "If you have lived in Canada for less than 40 years after age 18, you may get a partial pension of years lived in Canada divided by 40.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "705a5ea65ab3",
+      "value": "18",
+      "context": "If you have lived in Canada for less than 40 years after age 18, you may get a partial pension of years lived in Canada divided by 40.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "fd99f76663b4",
+      "value": "10",
+      "context": "The partial pension itself requires at least 10 years if you currently live in Canada, and at least 20 years if you currently live outside Canada.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/qualify.html",
+      "sourceName": "Service Canada: pensions outside Canada, do you qualify",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "59f3ce1c8dfb",
+      "value": "20",
+      "context": "The partial pension itself requires at least 10 years if you currently live in Canada, and at least 20 years if you currently live outside Canada.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/qualify.html",
+      "sourceName": "Service Canada: pensions outside Canada, do you qualify",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "f98420d343ef",
+      "value": "40",
+      "context": "The full pension is the 40-year record.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "39bc8ab46825",
+      "value": "20",
+      "context": "A person who leaves with 20 years keeps half, which is the when-to-start page's own arithmetic, not a special export rate.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/qualify.html",
+      "sourceName": "Service Canada: pensions outside Canada, do you qualify",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "66816c4b3af7",
+      "value": "40",
+      "context": "A person who leaves with 40 years keeps the full pension.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "76ffe1ba2dca",
+      "value": "12",
+      "context": "An illustration: a person who leaves with 12 years, and no agreement, does not keep a partial pension abroad.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Illustration year-count. The post labels it as an illustration. It is not a Service Canada award."
+      }
+    },
+    {
+      "id": "7e6946cce40b",
+      "value": "12",
+      "context": "That 12-year record can still support a partial pension while the person lives in Canada, because 12 is more than 10 and less than 40.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Illustration year-count. The post labels it as an illustration. It is not a Service Canada award."
+      }
+    },
+    {
+      "id": "be2724a5b538",
+      "value": "10",
+      "context": "That 12-year record can still support a partial pension while the person lives in Canada, because 12 is more than 10 and less than 40.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/qualify.html",
+      "sourceName": "Service Canada: pensions outside Canada, do you qualify",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "46d6124e80e6",
+      "value": "40",
+      "context": "That 12-year record can still support a partial pension while the person lives in Canada, because 12 is more than 10 and less than 40.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "9d6bd210c57d",
+      "value": "65",
+      "context": "The eligibility page says time working outside Canada for a Canadian employer may count as residence in Canada if you return to Canada within 6 months after the job ends, or if you turn 65 while still working abroad and you are maintaining your residence in Canada.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/eligibility.html",
+      "sourceName": "Service Canada: OAS do you qualify",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "625aa128bb6d",
+      "value": "65",
+      "context": "The application then needs proof of employment and proof of physically returning, unless you turned 65 while still employed outside Canada.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/eligibility.html",
+      "sourceName": "Service Canada: OAS do you qualify",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "67383f6ce5b8",
+      "value": "18",
+      "context": "Years after age 18, divided by 40, times the full pension.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "38416c5471ac",
+      "value": "40",
+      "context": "Years after age 18, divided by 40, times the full pension.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "6f6ad2f2fa09",
+      "value": "20",
+      "context": "The when-to-start page states it and then does the one case it prints: 20 years after age 18 is 20 divided by 40, or 50% of the full pension.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "2473d09537fa",
+      "value": "18",
+      "context": "The when-to-start page states it and then does the one case it prints: 20 years after age 18 is 20 divided by 40, or 50% of the full pension.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "b2f3b0d5c3ef",
+      "value": "40",
+      "context": "The when-to-start page states it and then does the one case it prints: 20 years after age 18 is 20 divided by 40, or 50% of the full pension.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "066828aba888",
+      "value": "50%",
+      "context": "The when-to-start page states it and then does the one case it prints: 20 years after age 18 is 20 divided by 40, or 50% of the full pension.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "5f418cea3565",
+      "value": "10",
+      "context": "The payment page says not to use the maximum tables if the record is at least 10 years and under 40.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Re-pointed off qualify.html; Service Canada: OAS payment amounts states this value for this meaning. Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "233ccb6334f5",
+      "value": "40",
+      "context": "The payment page says not to use the maximum tables if the record is at least 10 years and under 40.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Re-pointed off when-start.html; Service Canada: OAS payment amounts states this value for this meaning. Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "fb34129ad2aa",
+      "value": "40",
+      "context": "Illustration: residence histories and the 1/40 fraction",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "603e82519b78",
+      "value": "20",
+      "context": "Each row is an illustration except the 20-year row, which is the when-to-start page's own example of one-half.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Re-pointed off qualify.html; Service Canada: when to start OAS states this value for this meaning. Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "a78198f79343",
+      "value": "$762.50",
+      "context": "The dollar column is that fraction times $762.50, the October to December 2026 full maximum at ages 65 to 74.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "18a478c3fea6",
+      "value": "65",
+      "context": "The dollar column is that fraction times $762.50, the October to December 2026 full maximum at ages 65 to 74.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Re-pointed off eligibility.html; Service Canada: OAS payment amounts states this value for this meaning. Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "2a50ef152304",
+      "value": "74",
+      "context": "The dollar column is that fraction times $762.50, the October to December 2026 full maximum at ages 65 to 74.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "c3fe5e79538b",
+      "value": "75",
+      "context": "The 75-and-over maximum on the same page is $838.75.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "4a3f688ba959",
+      "value": "$838.75",
+      "context": "The 75-and-over maximum on the same page is $838.75.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "a06bcc2fd843",
+      "value": "20",
+      "context": "The fraction and the dollar are our arithmetic, except 20 divided by 40 equals one-half, which the when-to-start page states.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "1f5970844383",
+      "value": "40",
+      "context": "The fraction and the dollar are our arithmetic, except 20 divided by 40 equals one-half, which the when-to-start page states.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "dbbe37ffff78",
+      "value": "18",
+      "context": "History, labelled Years in Canada after 18 Fraction of a full pension Times $762.50 Paid while living outside Canada?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "2fc6ba5333f0",
+      "value": "$762.50",
+      "context": "History, labelled Years in Canada after 18 Fraction of a full pension Times $762.50 Paid while living outside Canada?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "07a88e2fcfa3",
+      "value": "10",
+      "context": "No agreement assumed. 10 10/40, which is 0.25 $190.625 No.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/qualify.html",
+      "sourceName": "Service Canada: pensions outside Canada, do you qualify",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "374669e81c1f",
+      "value": "40",
+      "context": "No agreement assumed. 10 10/40, which is 0.25 $190.625 No.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "496d5559af76",
+      "value": "0.25",
+      "context": "No agreement assumed. 10 10/40, which is 0.25 $190.625 No.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 10/40."
+      }
+    },
+    {
+      "id": "3f4a12b2c84d",
+      "value": "$190.625",
+      "context": "No agreement assumed. 10 10/40, which is 0.25 $190.625 No.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 762.50 x 10/40."
+      }
+    },
+    {
+      "id": "ace994ae608c",
+      "value": "20",
+      "context": "The outside test is 20 years.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/qualify.html",
+      "sourceName": "Service Canada: pensions outside Canada, do you qualify",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "cb56c0c1c976",
+      "value": "12",
+      "context": "No agreement assumed. 12 12/40, which is 0.30 $228.75 No.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Illustration year-count. The post labels it as an illustration. It is not a Service Canada award."
+      }
+    },
+    {
+      "id": "13241fe12f40",
+      "value": "40",
+      "context": "No agreement assumed. 12 12/40, which is 0.30 $228.75 No.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "4bcf83a4a9bf",
+      "value": "0.30",
+      "context": "No agreement assumed. 12 12/40, which is 0.30 $228.75 No.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 12/40."
+      }
+    },
+    {
+      "id": "8c6575bf0e0d",
+      "value": "$228.75",
+      "context": "No agreement assumed. 12 12/40, which is 0.30 $228.75 No.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 762.50 x 12/40."
+      }
+    },
+    {
+      "id": "818952d33626",
+      "value": "16",
+      "context": "The agreements page's Thomas, living in Austria. 16 16/40, which is 0.40 $305.00 Yes, because the agreement fills the 20-year test.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/agreements.html",
+      "sourceName": "Service Canada: social security agreements",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "6834cb45e50d",
+      "value": "40",
+      "context": "The agreements page's Thomas, living in Austria. 16 16/40, which is 0.40 $305.00 Yes, because the agreement fills the 20-year test.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "ee336e542d87",
+      "value": "0.40",
+      "context": "The agreements page's Thomas, living in Austria. 16 16/40, which is 0.40 $305.00 Yes, because the agreement fills the 20-year test.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 16/40."
+      }
+    },
+    {
+      "id": "d16a57069799",
+      "value": "$305.00",
+      "context": "The agreements page's Thomas, living in Austria. 16 16/40, which is 0.40 $305.00 Yes, because the agreement fills the 20-year test.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 762.50 x 16/40."
+      }
+    },
+    {
+      "id": "36c95fcf566b",
+      "value": "20",
+      "context": "The agreements page's Thomas, living in Austria. 16 16/40, which is 0.40 $305.00 Yes, because the agreement fills the 20-year test.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/agreements.html",
+      "sourceName": "Service Canada: social security agreements",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "a35652afa3a9",
+      "value": "16",
+      "context": "The amount still uses 16 Canadian years.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/agreements.html",
+      "sourceName": "Service Canada: social security agreements",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "69b478892916",
+      "value": "20",
+      "context": "The page's own example. 20 20/40, which is 0.50 $381.25 Yes.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Re-pointed off qualify.html; Service Canada: when to start OAS states this value for this meaning. Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "923ad316ffda",
+      "value": "40",
+      "context": "The page's own example. 20 20/40, which is 0.50 $381.25 Yes.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "a25743cc9ab2",
+      "value": "0.50",
+      "context": "The page's own example. 20 20/40, which is 0.50 $381.25 Yes.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 20/40."
+      }
+    },
+    {
+      "id": "4891ab21eb01",
+      "value": "$381.25",
+      "context": "The page's own example. 20 20/40, which is 0.50 $381.25 Yes.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 762.50 / 2."
+      }
+    },
+    {
+      "id": "c80ce8a8bce6",
+      "value": "28",
+      "context": "Lives outside Canada. 28 28/40, which is 0.70 $533.75 Yes.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Illustration year-count. The post labels it as an illustration. It is not a Service Canada award."
+      }
+    },
+    {
+      "id": "2bef0220fada",
+      "value": "40",
+      "context": "Lives outside Canada. 28 28/40, which is 0.70 $533.75 Yes.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "396c1137e2df",
+      "value": "0.70",
+      "context": "Lives outside Canada. 28 28/40, which is 0.70 $533.75 Yes.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 28/40."
+      }
+    },
+    {
+      "id": "d64de8cf9239",
+      "value": "$533.75",
+      "context": "Lives outside Canada. 28 28/40, which is 0.70 $533.75 Yes.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 762.50 x 28/40."
+      }
+    },
+    {
+      "id": "cbcada9b6229",
+      "value": "40",
+      "context": "Lives outside Canada. 40 40/40, which is 1 $762.50 Yes.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "cce2e6d7848e",
+      "value": "$762.50",
+      "context": "Lives outside Canada. 40 40/40, which is 1 $762.50 Yes.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "b393c5b50e58",
+      "value": "40",
+      "context": "On the 1/40 rule, 10 years is 0.25 of a full pension and 0.25 times the October to December 2026 maximum of $762.50 is $190.625, payable in Canada and not, on these pages, payable abroad.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "d948769dd262",
+      "value": "10",
+      "context": "On the 1/40 rule, 10 years is 0.25 of a full pension and 0.25 times the October to December 2026 maximum of $762.50 is $190.625, payable in Canada and not, on these pages, payable abroad.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/qualify.html",
+      "sourceName": "Service Canada: pensions outside Canada, do you qualify",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "718a5f98894e",
+      "value": "0.25",
+      "context": "On the 1/40 rule, 10 years is 0.25 of a full pension and 0.25 times the October to December 2026 maximum of $762.50 is $190.625, payable in Canada and not, on these pages, payable abroad.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 10/40."
+      }
+    },
+    {
+      "id": "d0fa8e82d23f",
+      "value": "$762.50",
+      "context": "On the 1/40 rule, 10 years is 0.25 of a full pension and 0.25 times the October to December 2026 maximum of $762.50 is $190.625, payable in Canada and not, on these pages, payable abroad.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "22c8426ca7a3",
+      "value": "$190.625",
+      "context": "On the 1/40 rule, 10 years is 0.25 of a full pension and 0.25 times the October to December 2026 maximum of $762.50 is $190.625, payable in Canada and not, on these pages, payable abroad.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 762.50 x 10/40."
+      }
+    },
+    {
+      "id": "bb155331502c",
+      "value": "0.30",
+      "context": "Twelve years is 0.30, or $228.75.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 12/40."
+      }
+    },
+    {
+      "id": "be2c1996a1a9",
+      "value": "$228.75",
+      "context": "Twelve years is 0.30, or $228.75.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 762.50 x 12/40."
+      }
+    },
+    {
+      "id": "da21e965edf5",
+      "value": "16",
+      "context": "The agreements page's 16-year example is 0.40, or $305.00, and the agreement qualifies the pension without changing that fraction.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/agreements.html",
+      "sourceName": "Service Canada: social security agreements",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "749ec0b5961d",
+      "value": "0.40",
+      "context": "The agreements page's 16-year example is 0.40, or $305.00, and the agreement qualifies the pension without changing that fraction.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 16/40."
+      }
+    },
+    {
+      "id": "6df9195e873c",
+      "value": "$305.00",
+      "context": "The agreements page's 16-year example is 0.40, or $305.00, and the agreement qualifies the pension without changing that fraction.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 762.50 x 16/40."
+      }
+    },
+    {
+      "id": "545b787911bf",
+      "value": "$381.25",
+      "context": "Twenty years is the published one-half, $381.25.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 762.50 / 2."
+      }
+    },
+    {
+      "id": "76b85aafd736",
+      "value": "0.70",
+      "context": "Twenty-eight years is 0.70, or $533.75.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 28/40."
+      }
+    },
+    {
+      "id": "51c10f1d75a6",
+      "value": "$533.75",
+      "context": "Twenty-eight years is 0.70, or $533.75.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 762.50 x 28/40."
+      }
+    },
+    {
+      "id": "9eefa4015b16",
+      "value": "$762.50",
+      "context": "Forty years is the full $762.50.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "a4571a618173",
+      "value": "20",
+      "context": "The year-counts other than 20, and other than the page's 16, were chosen for the arithmetic.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/qualify.html",
+      "sourceName": "Service Canada: pensions outside Canada, do you qualify",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "506f3fa3d7f0",
+      "value": "16",
+      "context": "The year-counts other than 20, and other than the page's 16, were chosen for the arithmetic.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/agreements.html",
+      "sourceName": "Service Canada: social security agreements",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "ecde79cc4485",
+      "value": "10",
+      "context": "Read the 10-year row against the rumour that 10 years buys a pension you can take abroad, and that 20 years protects a full pension after you leave.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/qualify.html",
+      "sourceName": "Service Canada: pensions outside Canada, do you qualify",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "ce1e7433950e",
+      "value": "20",
+      "context": "Read the 10-year row against the rumour that 10 years buys a pension you can take abroad, and that 20 years protects a full pension after you leave.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/qualify.html",
+      "sourceName": "Service Canada: pensions outside Canada, do you qualify",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "8d352ca5a394",
+      "value": "20",
+      "context": "The abroad cell requires 20 or more.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/qualify.html",
+      "sourceName": "Service Canada: pensions outside Canada, do you qualify",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "b188e23d362a",
+      "value": "50%",
+      "context": "Twenty years is the when-to-start page's 50%, which is $381.25 of a $762.50 full maximum in this quarter, our multiplication.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "33e3a8141f87",
+      "value": "$381.25",
+      "context": "Twenty years is the when-to-start page's 50%, which is $381.25 of a $762.50 full maximum in this quarter, our multiplication.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 762.50 / 2."
+      }
+    },
+    {
+      "id": "9f5a7f94041f",
+      "value": "$762.50",
+      "context": "Twenty years is the when-to-start page's 50%, which is $381.25 of a $762.50 full maximum in this quarter, our multiplication.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "6bdcbd516580",
+      "value": "$762.50",
+      "context": "Forty years is the row that pays $762.50.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "29362ee8e33f",
+      "value": "20",
+      "context": "It can fill a gap in the 20-year test or in a contribution test.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/qualify.html",
+      "sourceName": "Service Canada: pensions outside Canada, do you qualify",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "22766edd635e",
+      "value": "65",
+      "context": "The page's OAS example is Thomas, age 65, who lived in Canada for 16 years after turning 18 and then moved back to Austria.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/agreements.html",
+      "sourceName": "Service Canada: social security agreements",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Re-pointed off eligibility.html; Service Canada: social security agreements states this value for this meaning. Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "d32a1bcde315",
+      "value": "16",
+      "context": "The page's OAS example is Thomas, age 65, who lived in Canada for 16 years after turning 18 and then moved back to Austria.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/agreements.html",
+      "sourceName": "Service Canada: social security agreements",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "36734cbabf43",
+      "value": "18",
+      "context": "The page's OAS example is Thomas, age 65, who lived in Canada for 16 years after turning 18 and then moved back to Austria.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "65518929eefa",
+      "value": "20",
+      "context": "Normally, 20 years in Canada are required to receive OAS while living outside Canada.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/qualify.html",
+      "sourceName": "Service Canada: pensions outside Canada, do you qualify",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "91b3ea74211b",
+      "value": "20",
+      "context": "Because Canada has a social security agreement with Austria, his adult years in Austria can count toward the 20-year rule, so he qualifies even with 16 years in Canada.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/agreements.html",
+      "sourceName": "Service Canada: social security agreements",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "7cbc1a4b4e29",
+      "value": "16",
+      "context": "Because Canada has a social security agreement with Austria, his adult years in Austria can count toward the 20-year rule, so he qualifies even with 16 years in Canada.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/agreements.html",
+      "sourceName": "Service Canada: social security agreements",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "19baa0b36565",
+      "value": "16",
+      "context": "The page says the payment amount is still based only on those 16 years in Canada.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/agreements.html",
+      "sourceName": "Service Canada: social security agreements",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "a10b7c52c558",
+      "value": "16",
+      "context": "It does not print 16 divided by 40.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/agreements.html",
+      "sourceName": "Service Canada: social security agreements",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "4b9f1186417b",
+      "value": "40",
+      "context": "It does not print 16 divided by 40.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "b93afa01e7d5",
+      "value": "0.40",
+      "context": "That step, 0.40 and $305.00, is the illustration above, using the 1/40 rule and this quarter's full maximum.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 16/40."
+      }
+    },
+    {
+      "id": "2979514b3719",
+      "value": "$305.00",
+      "context": "That step, 0.40 and $305.00, is the illustration above, using the 1/40 rule and this quarter's full maximum.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 762.50 x 16/40."
+      }
+    },
+    {
+      "id": "f305a6aba06c",
+      "value": "40",
+      "context": "That step, 0.40 and $305.00, is the illustration above, using the 1/40 rule and this quarter's full maximum.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "9598892cdd4a",
+      "value": "20",
+      "context": "Deferral is not a substitute for the 20-year test.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/qualify.html",
+      "sourceName": "Service Canada: pensions outside Canada, do you qualify",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "7c1b0dddbd28",
+      "value": "20",
+      "context": "The when-to-start page says that if you live outside Canada with fewer than 20 years of residence, in a country with no social security agreement, delaying the pension will not result in higher payments.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Re-pointed off agreements.html; Service Canada: when to start OAS states this value for this meaning. Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "f45956378151",
+      "value": "60",
+      "context": "The retirement section adds that you must be at least 60, and that a valid contribution can be from work in Canada or from credits received from a spouse or common-law partner after a divorce or separation.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/qualify.html",
+      "sourceName": "Service Canada: pensions outside Canada, do you qualify",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "7b85aecfdecd",
+      "value": "10",
+      "context": "CPP is not a 10-year or 20-year residence pension.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/qualify.html",
+      "sourceName": "Service Canada: pensions outside Canada, do you qualify",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "ff328dabdc13",
+      "value": "20",
+      "context": "CPP is not a 10-year or 20-year residence pension.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/qualify.html",
+      "sourceName": "Service Canada: pensions outside Canada, do you qualify",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "0a175c6f027b",
+      "value": "20",
+      "context": "OAS and CPP can be paid to the same person abroad on different rules: one valid contribution for CPP, and the 20-year or agreement test for OAS.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/agreements.html",
+      "sourceName": "Service Canada: social security agreements",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "2ad8cb0f9253",
+      "value": "15",
+      "context": "The agreements page uses Liam, who worked 5 years in Canada after 15 years in Ireland and died at 41.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/agreements.html",
+      "sourceName": "Service Canada: social security agreements",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "2f944e95e7bc",
+      "value": "41",
+      "context": "The agreements page uses Liam, who worked 5 years in Canada after 15 years in Ireland and died at 41.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/agreements.html",
+      "sourceName": "Service Canada: social security agreements",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "717516554ff4",
+      "value": "25%",
+      "context": "The usual rate is 25%, and a treaty rate replaces it when the country table says so.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/individuals-leaving-entering-canada-non-residents/non-residents-canada.html",
+      "sourceName": "CRA: non-residents of Canada",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "5feddbf80138",
+      "value": "25%",
+      "context": "It says the usual Part XIII rate is 25% unless a tax treaty between Canada and your home country reduces that rate, and that the Part XIII tax deducted is your final tax obligation on that income if the correct amount is deducted.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/individuals-leaving-entering-canada-non-residents/non-residents-canada.html",
+      "sourceName": "CRA: non-residents of Canada",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Classified sourced. The CRA page states the usual Part XIII rate of 25%. Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "07fc2697d90e",
+      "value": "25%",
+      "context": "It says the non-resident tax on monthly OAS and CPP is 25% unless a treaty reduces or exempts it, and that the tax is deducted from the benefit.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/taxes.html",
+      "sourceName": "Service Canada: taxes on pensions outside Canada",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "b0b8e72ae8b7",
+      "value": "25%",
+      "context": "The table's last row, \"All other countries,\" is 25% on OAS, 25% on CPP or QPP pensions, and 25% on CPP or QPP death benefits.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/taxes.html",
+      "sourceName": "Service Canada: taxes on pensions outside Canada",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "b20f94168ba4",
+      "value": "0%",
+      "context": "United States 0% 0% 0%",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/taxes.html",
+      "sourceName": "Service Canada: taxes on pensions outside Canada",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "b389079a6f09",
+      "value": "0%",
+      "context": "United Kingdom of Great Britain and Northern Ireland 0% 0% 25%",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/taxes.html",
+      "sourceName": "Service Canada: taxes on pensions outside Canada",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "5988deb346b7",
+      "value": "25%",
+      "context": "United Kingdom of Great Britain and Northern Ireland 0% 0% 25%",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/taxes.html",
+      "sourceName": "Service Canada: taxes on pensions outside Canada",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "b102311d4012",
+      "value": "15%",
+      "context": "Australia 15% 15% 15%",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/taxes.html",
+      "sourceName": "Service Canada: taxes on pensions outside Canada",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "aaa30ed296dc",
+      "value": "25%",
+      "context": "Italy 25% 15% 25%",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/taxes.html",
+      "sourceName": "Service Canada: taxes on pensions outside Canada",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "402f149c134a",
+      "value": "15%",
+      "context": "Italy 25% 15% 25%",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/taxes.html",
+      "sourceName": "Service Canada: taxes on pensions outside Canada",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "30336ef26b80",
+      "value": "25%",
+      "context": "All other countries 25% 25% 25%",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/taxes.html",
+      "sourceName": "Service Canada: taxes on pensions outside Canada",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "74dd9827f566",
+      "value": "October 31",
+      "context": "It also says that if you live in a country without a treaty and you want less withheld, you submit Form NR5 by October 31, the approval applies from January of the following year, and the NR5 is valid for 5 years unless income changes.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/taxes.html",
+      "sourceName": "Service Canada: taxes on pensions outside Canada",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "88c906adaa60",
+      "value": "$12,000",
+      "context": "Italy's row exempts the first CAN $12,000 of pensions from Canada, excluding OAS, and only if you file NR5.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/taxes.html",
+      "sourceName": "Service Canada: taxes on pensions outside Canada",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "c37fbd194f56",
+      "value": "0%",
+      "context": "A 0% cell, such as the United States row or the United Kingdom's OAS cell, is not the same thing as that $12,000 exemption.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/taxes.html",
+      "sourceName": "Service Canada: taxes on pensions outside Canada",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "25b61bb6b986",
+      "value": "$12,000",
+      "context": "A 0% cell, such as the United States row or the United Kingdom's OAS cell, is not the same thing as that $12,000 exemption.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/taxes.html",
+      "sourceName": "Service Canada: taxes on pensions outside Canada",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "01d9dab195a4",
+      "value": "25%",
+      "context": "The recovery tax page says you pay it if net world income is over the year's threshold and you live in a country where the non-resident tax on Canadian pensions is 25% or more.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+      "sourceName": "Service Canada: OAS recovery tax",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "686301f3eb56",
+      "value": "$93,454",
+      "context": "For 2025 that threshold on the page is $93,454.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+      "sourceName": "Service Canada: OAS recovery tax",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "58b3183d283a",
+      "value": "25%",
+      "context": "If the non-resident tax is lower than 25%, the same page says you do not file an Old Age Security Return of Income.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+      "sourceName": "Service Canada: OAS recovery tax",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "cb7ff1d55900",
+      "value": "April 30",
+      "context": "The international taxes page instead says you may not need that return if you live in a country with a tax treaty, and that the return is due before April 30 when you do file it.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/taxes.html",
+      "sourceName": "Service Canada: taxes on pensions outside Canada",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "7d4420b597b3",
+      "value": "25%",
+      "context": "Italy's OAS cell is 25% and Italy is a treaty country.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/taxes.html",
+      "sourceName": "Service Canada: taxes on pensions outside Canada",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "4b5740af8909",
+      "value": "10",
+      "context": "The page says to wait 5 to 10 business days before contacting the program.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/after-apply.html",
+      "sourceName": "Service Canada: managing pensions outside Canada",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Re-pointed off qualify.html; Service Canada: managing pensions outside Canada states this value for this meaning. Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "8304e680cb29",
+      "value": "20",
+      "context": "A 20-year OAS record does not carry GIS with it.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/qualify.html",
+      "sourceName": "Service Canada: pensions outside Canada, do you qualify",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "1f3b10c86e03",
+      "value": "60",
+      "context": "The Allowance, which is the payment at 60 to 64, is in the same qualify-page group as GIS.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/qualify.html",
+      "sourceName": "Service Canada: pensions outside Canada, do you qualify",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "e41992bfdc28",
+      "value": "64",
+      "context": "The Allowance, which is the payment at 60 to 64, is in the same qualify-page group as GIS.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/qualify.html",
+      "sourceName": "Service Canada: pensions outside Canada, do you qualify",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "00c191ca6c5f",
+      "value": "65",
+      "context": "Starting at 65 with 22 years locks in 22/40.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/eligibility.html",
+      "sourceName": "Service Canada: OAS do you qualify",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "c0a61e3b649c",
+      "value": "22",
+      "context": "Starting at 65 with 22 years locks in 22/40.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Illustration year-count. The post labels it as an illustration. It is not a Service Canada award."
+      }
+    },
+    {
+      "id": "ea16ddf2a206",
+      "value": "40",
+      "context": "Starting at 65 with 22 years locks in 22/40.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "8746e35f2001",
+      "value": "22",
+      "context": "The export test is separate: with 22 years you already clear 20, so the partial pension can be paid outside Canada.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Illustration year-count. The post labels it as an illustration. It is not a Service Canada award."
+      }
+    },
+    {
+      "id": "0e37495be4e9",
+      "value": "20",
+      "context": "The export test is separate: with 22 years you already clear 20, so the partial pension can be paid outside Canada.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/qualify.html",
+      "sourceName": "Service Canada: pensions outside Canada, do you qualify",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "5979b59cf389",
+      "value": "14",
+      "context": "With 14 years you can be paid while you live in Canada, and you cannot be paid abroad unless an agreement fills the gap to 20.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Illustration year-count. The post labels it as an illustration. It is not a Service Canada award."
+      }
+    },
+    {
+      "id": "850fa4ab60ad",
+      "value": "20",
+      "context": "With 14 years you can be paid while you live in Canada, and you cannot be paid abroad unless an agreement fills the gap to 20.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/agreements.html",
+      "sourceName": "Service Canada: social security agreements",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "b21700d6595b",
+      "value": "22",
+      "context": "This paragraph does not turn 22 or 14 into a dollar.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Illustration year-count. The post labels it as an illustration. It is not a Service Canada award."
+      }
+    },
+    {
+      "id": "fd96b1185550",
+      "value": "14",
+      "context": "This paragraph does not turn 22 or 14 into a dollar.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Illustration year-count. The post labels it as an illustration. It is not a Service Canada award."
+      }
+    },
+    {
+      "id": "e8f47b7e9c5b",
+      "value": "40",
+      "context": "Both are inside the same 1/40 rule as the table, and both are illustrations of the freeze, not a second worked grid.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "58001e217e8e",
+      "value": "$93,454",
+      "context": "The payment page says it is subject to recovery tax when individual net annual income is higher than the threshold, and it prints $93,454 for 2025.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+      "sourceName": "Service Canada: OAS recovery tax",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "e1be84bb406a",
+      "value": "25%",
+      "context": "High world income can claw the pension back whether you live in Canada or, where the recovery page's 25% country test is met, outside it.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+      "sourceName": "Service Canada: OAS recovery tax",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "ed038c4af4a0",
+      "value": "15%",
+      "context": "The mechanics of that 15% are the OAS clawback .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/taxes.html",
+      "sourceName": "Service Canada: taxes on pensions outside Canada",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "9196daafe41b",
+      "value": "10",
+      "context": "Do 10 years of residence keep OAS after leaving Canada?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/qualify.html",
+      "sourceName": "Service Canada: pensions outside Canada, do you qualify",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "1248785c1fef",
+      "value": "18",
+      "context": "Ten years after age 18 is the floor while you live in Canada.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "cb70cef5fc16",
+      "value": "20",
+      "context": "The qualify page pays OAS outside Canada with 20 or more years in Canada, unless a social security agreement fills that test.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/agreements.html",
+      "sourceName": "Service Canada: social security agreements",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "fadc64d67e08",
+      "value": "10",
+      "context": "The amount at 10 years is still only 10/40 of a full pension.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/qualify.html",
+      "sourceName": "Service Canada: pensions outside Canada, do you qualify",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "4d47202f6a36",
+      "value": "40",
+      "context": "The amount at 10 years is still only 10/40 of a full pension.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "67c9daf317f4",
+      "value": "20",
+      "context": "Does 20 years abroad preserve a full OAS pension?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/qualify.html",
+      "sourceName": "Service Canada: pensions outside Canada, do you qualify",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "e6e7ed9e5e07",
+      "value": "20",
+      "context": "The when-to-start page says 20 years after age 18 is 20 divided by 40, or 50% of the full pension.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "85c95d93993d",
+      "value": "18",
+      "context": "The when-to-start page says 20 years after age 18 is 20 divided by 40, or 50% of the full pension.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "7f65c38826a2",
+      "value": "40",
+      "context": "The when-to-start page says 20 years after age 18 is 20 divided by 40, or 50% of the full pension.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "1e0ec46c2132",
+      "value": "50%",
+      "context": "The when-to-start page says 20 years after age 18 is 20 divided by 40, or 50% of the full pension.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "74fab58ce017",
+      "value": "40",
+      "context": "A full pension is 40 years.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Service Canada: when to start OAS",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "fa09d28e8576",
+      "value": "$762.50",
+      "context": "One-half of $762.50, this quarter's full maximum at 65 to 74 on the payment page , is $381.25.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "ee58c3d9b0f7",
+      "value": "65",
+      "context": "One-half of $762.50, this quarter's full maximum at 65 to 74 on the payment page , is $381.25.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Re-pointed off eligibility.html; Service Canada: OAS payment amounts states this value for this meaning. Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "4955ecf955f3",
+      "value": "74",
+      "context": "One-half of $762.50, this quarter's full maximum at 65 to 74 on the payment page , is $381.25.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Service Canada: OAS payment amounts",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "2c6c678a6039",
+      "value": "$381.25",
+      "context": "One-half of $762.50, this quarter's full maximum at 65 to 74 on the payment page , is $381.25.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Recomputed: 762.50 / 2."
+      }
+    },
+    {
+      "id": "30c26f751515",
+      "value": "60",
+      "context": "The qualify page says the CPP retirement pension can be paid outside Canada, with at least one valid contribution, and you must be at least 60.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/qualify.html",
+      "sourceName": "Service Canada: pensions outside Canada, do you qualify",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "c1d36fe18c0b",
+      "value": "25%",
+      "context": "Is the non-resident tax always 25%?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/taxes.html",
+      "sourceName": "Service Canada: taxes on pensions outside Canada",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "434d9633635f",
+      "value": "25%",
+      "context": "25% is the usual rate, and it is the rate for every country the international taxes page does not name.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/individuals-leaving-entering-canada-non-residents/non-residents-canada.html",
+      "sourceName": "CRA: non-residents of Canada",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "5dc00f7cc66d",
+      "value": "0%",
+      "context": "The United States row on that page is 0% for OAS and for CPP.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/taxes.html",
+      "sourceName": "Service Canada: taxes on pensions outside Canada",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "09a809984f3d",
+      "value": "0%",
+      "context": "The United Kingdom row is 0% for OAS and for a CPP pension, and 25% for a CPP or QPP death benefit.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/taxes.html",
+      "sourceName": "Service Canada: taxes on pensions outside Canada",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "4a86850944dd",
+      "value": "25%",
+      "context": "The United Kingdom row is 0% for OAS and for a CPP pension, and 25% for a CPP or QPP death benefit.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/taxes.html",
+      "sourceName": "Service Canada: taxes on pensions outside Canada",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    },
+    {
+      "id": "078a50485163",
+      "value": "20",
+      "context": "A 20-year OAS record does not extend GIS.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/international/qualify.html",
+      "sourceName": "Service Canada: pensions outside Canada, do you qualify",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 d (fresh, not the drafter)",
+        "note": "Fetched page states this value for the same program and the same period or rule."
+      }
+    }
+  ]
+}
