@@ -49,7 +49,10 @@ EXTRA RULES FOR THIS BATCH
 - Inventory check: the live site has ~325 posts (live list: https://canadianoptimizer.com/sitemap.xml; repo `src/data/posts.ts`). Before drafting, read every live post in your hub(s) that touches your topic and make your post the deep single-topic page they can link to, with a different answer/dataset. Add a link from the most relevant of them to your post (the Related line).
 - Overlap with Andrew's sister sites (Canadian Credit Card Finder, Saving Optimizer, etc.) on TOPIC is fine; only copied or near-copied TEXT matters (checklist item 15 similarity).
 - Tax/benefit-year clarity: name the year or benefit period for every amount (2025 tax year vs 2026 amounts; July 2026–June 2027 benefit year). If the publisher has already published 2026/2027 indexed amounts, give them with the year named; never guess.
-- Use the YOUR POSTS
+- Use the slugs given under YOUR POSTS below; if a slug collides with a live slug, stop and pick a close variant and say so.
+- The Dec 2 batch (`src/data/nov2026/p-child-disability-benefit-canada.ts`, `p-cpp-pension-sharing-spouses-canada.ts`) passed a fresh source check; use it as a model too.
+
+YOUR POSTS
 Ebook: government-benefits-guide for the Employment Insurance and Seniors posts (confirm in EBOOKS.md; for the Retirement hub co-link use retirement-guide only if the model posts do).
 Hub(s): Government Benefits › Employment Insurance (`/category/government-benefits/employment-insurance/`, subcategory `employment-insurance`) and Government Benefits › Seniors, CPP & OAS (`/category/government-benefits/seniors-cpp-oas/`, subcategory `seniors-cpp-oas`)
 1. `ei-premiums-maximum-insurable-earnings-canada` — "EI Premiums: 2027 Rate, Maximum Insurable Earnings and What You Pay" (family core; target query "ei premiums 2027"). The EI premium rate, the maximum insurable earnings and the maximum employee premium for 2026 and, ONLY if CRA/Canada.ca has already published them, 2027 (with the year named; if 2027 is not yet published, say 'not published' and do not estimate), employer 1.4x multiple, Quebec's reduced rate, self-employed opt-in. Info gain: a labelled table of annual premium at example incomes up to the maximum, computed from the published rate. Hub EI. Link employment-insurance-benefits-canada, canada-tax-money-changes, contribution-limits, ei-self-employed-canada.

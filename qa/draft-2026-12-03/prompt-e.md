@@ -49,7 +49,10 @@ EXTRA RULES FOR THIS BATCH
 - Inventory check: the live site has ~325 posts (live list: https://canadianoptimizer.com/sitemap.xml; repo `src/data/posts.ts`). Before drafting, read every live post in your hub(s) that touches your topic and make your post the deep single-topic page they can link to, with a different answer/dataset. Add a link from the most relevant of them to your post (the Related line).
 - Overlap with Andrew's sister sites (Canadian Credit Card Finder, Saving Optimizer, etc.) on TOPIC is fine; only copied or near-copied TEXT matters (checklist item 15 similarity).
 - Tax/benefit-year clarity: name the year or benefit period for every amount (2025 tax year vs 2026 amounts; July 2026–June 2027 benefit year). If the publisher has already published 2026/2027 indexed amounts, give them with the year named; never guess.
-- Use the YOUR POSTS
+- Use the slugs given under YOUR POSTS below; if a slug collides with a live slug, stop and pick a close variant and say so.
+- The Dec 2 batch (`src/data/nov2026/p-child-disability-benefit-canada.ts`, `p-cpp-pension-sharing-spouses-canada.ts`) passed a fresh source check; use it as a model too.
+
+YOUR POSTS
 Ebook: government-benefits-guide for the Employment Insurance and Seniors posts (confirm in EBOOKS.md; for the Retirement hub co-link use retirement-guide only if the model posts do).
 Hub(s): Government Benefits › Seniors, CPP & OAS (`/category/government-benefits/seniors-cpp-oas/`, subcategory `seniors-cpp-oas`) and Retirement › CPP & OAS timing (`/category/retirement/cpp-oas-timing/`)
 1. `cpp-enhancement-explained-canada` — "The CPP Enhancement: How the Bigger Pension Is Phasing In" (family core; target query "cpp enhancement canada"). What the enhancement changes (replacement rate 25% to 33 1/3%, YMPE ceiling extended through CPP2/YAMPE), the 2019–2025 phase-in and who actually benefits, per the CPP/Service Canada/Finance Canada pages; what it means for someone retiring in 2026 vs 2046. Info gain: a table comparing base vs enhanced replacement rates and what contributors at different ages can expect, using only published rules (no invented dollar projections: label examples). Link cpp-when-to-take-canada, how-much-cpp-will-i-get, cpp-timing-benefits-stacking-canada, cpp-contributions-employees-self-employed-canada (this batch).

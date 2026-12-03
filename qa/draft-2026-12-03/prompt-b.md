@@ -49,7 +49,10 @@ EXTRA RULES FOR THIS BATCH
 - Inventory check: the live site has ~325 posts (live list: https://canadianoptimizer.com/sitemap.xml; repo `src/data/posts.ts`). Before drafting, read every live post in your hub(s) that touches your topic and make your post the deep single-topic page they can link to, with a different answer/dataset. Add a link from the most relevant of them to your post (the Related line).
 - Overlap with Andrew's sister sites (Canadian Credit Card Finder, Saving Optimizer, etc.) on TOPIC is fine; only copied or near-copied TEXT matters (checklist item 15 similarity).
 - Tax/benefit-year clarity: name the year or benefit period for every amount (2025 tax year vs 2026 amounts; July 2026–June 2027 benefit year). If the publisher has already published 2026/2027 indexed amounts, give them with the year named; never guess.
-- Use the YOUR POSTS
+- Use the slugs given under YOUR POSTS below; if a slug collides with a live slug, stop and pick a close variant and say so.
+- The Dec 2 batch (`src/data/nov2026/p-child-disability-benefit-canada.ts`, `p-cpp-pension-sharing-spouses-canada.ts`) passed a fresh source check; use it as a model too.
+
+YOUR POSTS
 Ebook: government-benefits-guide for the Employment Insurance and Seniors posts (confirm in EBOOKS.md; for the Retirement hub co-link use retirement-guide only if the model posts do).
 Hub(s): Government Benefits › Employment Insurance (`/category/government-benefits/employment-insurance/`, subcategory `employment-insurance`)
 1. `ei-quit-job-just-cause-canada` — "Quitting Your Job and EI: What Counts as Just Cause" (family core; target query "ei quit job just cause"). When voluntary leaving disqualifies you and when 'just cause' exists (the Employment Insurance Act s. 29(c) reasons, as published on Canada.ca and Justice Laws), what evidence to gather, what a disqualification does to the claim, and the reconsideration/appeal path. Info gain: a table of the statutory just-cause reasons with the plain-language question to ask for each. Link employment-insurance-benefits-canada, career-employment-rights, how-to-negotiate-severance-canada.

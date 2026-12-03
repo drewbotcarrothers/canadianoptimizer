@@ -49,7 +49,10 @@ EXTRA RULES FOR THIS BATCH
 - Inventory check: the live site has ~325 posts (live list: https://canadianoptimizer.com/sitemap.xml; repo `src/data/posts.ts`). Before drafting, read every live post in your hub(s) that touches your topic and make your post the deep single-topic page they can link to, with a different answer/dataset. Add a link from the most relevant of them to your post (the Related line).
 - Overlap with Andrew's sister sites (Canadian Credit Card Finder, Saving Optimizer, etc.) on TOPIC is fine; only copied or near-copied TEXT matters (checklist item 15 similarity).
 - Tax/benefit-year clarity: name the year or benefit period for every amount (2025 tax year vs 2026 amounts; July 2026–June 2027 benefit year). If the publisher has already published 2026/2027 indexed amounts, give them with the year named; never guess.
-- Use the YOUR POSTS
+- Use the slugs given under YOUR POSTS below; if a slug collides with a live slug, stop and pick a close variant and say so.
+- The Dec 2 batch (`src/data/nov2026/p-child-disability-benefit-canada.ts`, `p-cpp-pension-sharing-spouses-canada.ts`) passed a fresh source check; use it as a model too.
+
+YOUR POSTS
 Ebook: government-benefits-guide for the Employment Insurance and Seniors posts (confirm in EBOOKS.md; for the Retirement hub co-link use retirement-guide only if the model posts do).
 Hub(s): Government Benefits › Employment Insurance (`/category/government-benefits/employment-insurance/`, subcategory `employment-insurance`)
 1. `ei-working-while-on-claim-canada` — "Working While on EI: How Earnings Reduce Your Benefits" (family core; target query "working while on ei canada"). How EI treats earnings during a claim (the earnings rules, the $ amount that can be earned before the 50% reduction or whatever Service Canada currently publishes, the 90% weekly-insurable-earnings cap, how to report on the biweekly report, self-employment). Info gain: a labelled worked table of example weekly benefit and earnings scenarios computed from Service Canada's published rules. Link employment-insurance-benefits-canada, ei-sickness-benefits-canada, record-of-employment-roe-canada (this batch, same-day; link only if it ends up live: check slugs).
