@@ -12,9 +12,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "Line 23500 threshold for benefits received in 2025."
       }
     },
@@ -28,9 +28,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "30% rate in section 145 and on the line 23500 page (box 7)."
       }
     },
@@ -44,9 +44,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "Overpayments page review periods and 50% recovery."
       }
     },
@@ -60,9 +60,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "Overpayments page review periods and 50% recovery."
       }
     },
@@ -76,9 +76,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "Overpayments page review periods and 50% recovery."
       }
     },
@@ -92,9 +92,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "30% rate in section 145 and on the line 23500 page (box 7)."
       }
     },
@@ -108,9 +108,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "Section 145 multiple."
       }
     },
@@ -124,26 +124,42 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "Line 23500 threshold for benefits received in 2025."
       }
     },
     {
-      "id": "92ff0be7e977",
+      "id": "fb72aa93cc6d",
       "value": "30",
-      "context": "Box 30 on the T4E is an overpayment you repaid.",
+      "context": "Box 30 on the T4E is an overpayment you repaid directly to the payer.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-23500-social-benefits-repayment.html",
       "sourceName": "Canada Revenue Agency",
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "T4E box 30."
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
+        "note": "Line 23500 page, read 2026-12-03: box 30 is an excess repaid directly to the payer, and that amount is not the line 23500 repayment."
+      }
+    },
+    {
+      "id": "1305367846cb",
+      "value": "30",
+      "context": "The line 23500 page says a box 30 amount at line 23200 is not that repayment.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-23500-social-benefits-repayment.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-03",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
+        "note": "Line 23500 page, read 2026-12-03: a box 30 amount included at line 23200 is not the line 23500 social-benefits repayment."
       }
     },
     {
@@ -156,9 +172,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "Overpayments page review periods and 50% recovery."
       }
     },
@@ -172,9 +188,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "Overpayments page review periods and 50% recovery."
       }
     },
@@ -188,9 +204,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "Overpayments page review periods and 50% recovery."
       }
     },
@@ -204,9 +220,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "10 business days to stop a postdated cheque."
       }
     },
@@ -220,9 +236,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "Section 145 multiple."
       }
     },
@@ -236,9 +252,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "30% rate in section 145 and on the line 23500 page (box 7)."
       }
     },
@@ -252,9 +268,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "Section 145 weeks before June 30, 1996."
       }
     },
@@ -268,9 +284,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "Section 145 deadline."
       }
     },
@@ -284,9 +300,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "T4E box 15."
       }
     },
@@ -300,9 +316,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "30% rate in section 145 and on the line 23500 page (box 7)."
       }
     },
@@ -316,9 +332,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "Line 23500 threshold for benefits received in 2025."
       }
     },
@@ -332,9 +348,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "Line 23500 threshold for benefits received in 2025."
       }
     },
@@ -348,9 +364,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "Payroll table maximum insurable earnings."
       }
     },
@@ -364,9 +380,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "Payroll table maximum insurable earnings."
       }
     },
@@ -380,9 +396,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "Payroll table maximum insurable earnings."
       }
     },
@@ -396,9 +412,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "Section 145 multiple."
       }
     },
@@ -412,9 +428,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "Payroll table maximum insurable earnings."
       }
     },
@@ -425,12 +441,12 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "65700 * 1.25; equals the CRA line 23500 threshold for 2025"
       }
     },
@@ -444,9 +460,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "Payroll table maximum insurable earnings."
       }
     },
@@ -457,12 +473,12 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "68900 * 1.25"
       }
     },
@@ -476,9 +492,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "Payroll table maximum insurable earnings."
       }
     },
@@ -489,12 +505,12 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "70800 * 1.25"
       }
     },
@@ -505,12 +521,12 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "68900 * 1.25"
       }
     },
@@ -521,12 +537,12 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "70800 * 1.25"
       }
     },
@@ -540,9 +556,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "T4E box 15."
       }
     },
@@ -556,9 +572,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "30% rate in section 145 and on the line 23500 page (box 7)."
       }
     },
@@ -572,9 +588,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "30% rate in section 145 and on the line 23500 page (box 7)."
       }
     },
@@ -588,9 +604,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "30% rate in section 145 and on the line 23500 page (box 7)."
       }
     },
@@ -604,9 +620,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "Line 23500 threshold for benefits received in 2025."
       }
     },
@@ -620,9 +636,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "Line 23500 threshold for benefits received in 2025."
       }
     },
@@ -636,9 +652,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "30% rate in section 145 and on the line 23500 page (box 7)."
       }
     },
@@ -652,9 +668,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "Line 23500 threshold for benefits received in 2025."
       }
     },
@@ -668,9 +684,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "30% rate in section 145 and on the line 23500 page (box 7)."
       }
     },
@@ -681,12 +697,12 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "Labelled illustration income or benefit amount, not a published figure."
       }
     },
@@ -697,12 +713,12 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "Labelled illustration income or benefit amount, not a published figure."
       }
     },
@@ -716,9 +732,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "Line 23500 threshold for benefits received in 2025."
       }
     },
@@ -729,12 +745,12 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "90000 - 82125"
       }
     },
@@ -748,9 +764,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "30% rate in section 145 and on the line 23500 page (box 7)."
       }
     },
@@ -761,12 +777,12 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "7875 * 0.30"
       }
     },
@@ -777,12 +793,12 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "Labelled illustration income or benefit amount, not a published figure."
       }
     },
@@ -793,12 +809,12 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "Labelled illustration income or benefit amount, not a published figure."
       }
     },
@@ -812,9 +828,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "30% rate in section 145 and on the line 23500 page (box 7)."
       }
     },
@@ -825,12 +841,12 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "4000 * 0.30"
       }
     },
@@ -844,9 +860,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "Line 23500 threshold for benefits received in 2025."
       }
     },
@@ -860,9 +876,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "30% rate in section 145 and on the line 23500 page (box 7)."
       }
     },
@@ -873,12 +889,12 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "Labelled illustration income or benefit amount, not a published figure."
       }
     },
@@ -889,12 +905,12 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "Labelled illustration income or benefit amount, not a published figure."
       }
     },
@@ -905,12 +921,12 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "Labelled illustration income or benefit amount, not a published figure."
       }
     },
@@ -921,12 +937,12 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "Labelled illustration income or benefit amount, not a published figure."
       }
     },
@@ -937,12 +953,12 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "90000 - 82125"
       }
     },
@@ -953,12 +969,12 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "7875 * 0.30"
       }
     },
@@ -969,12 +985,12 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "Labelled illustration income or benefit amount, not a published figure."
       }
     },
@@ -985,12 +1001,12 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "Labelled illustration income or benefit amount, not a published figure."
       }
     },
@@ -1001,12 +1017,12 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "100000 - 82125"
       }
     },
@@ -1017,12 +1033,12 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "17875 * 0.30"
       }
     },
@@ -1033,12 +1049,12 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "Labelled illustration income or benefit amount, not a published figure."
       }
     },
@@ -1049,12 +1065,12 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "Labelled illustration income or benefit amount, not a published figure."
       }
     },
@@ -1065,12 +1081,12 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "100000 - 82125"
       }
     },
@@ -1081,12 +1097,12 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "4000 * 0.30"
       }
     },
@@ -1097,12 +1113,12 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "Labelled illustration income or benefit amount, not a published figure."
       }
     },
@@ -1113,12 +1129,12 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "100000 - 82125"
       }
     },
@@ -1129,12 +1145,12 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "Labelled illustration income or benefit amount, not a published figure."
       }
     },
@@ -1148,9 +1164,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "Line 23500 threshold for benefits received in 2025."
       }
     },
@@ -1161,12 +1177,12 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "90000 - 82125"
       }
     },
@@ -1177,12 +1193,12 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "Labelled illustration income or benefit amount, not a published figure."
       }
     },
@@ -1193,12 +1209,12 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "90000 - 82125"
       }
     },
@@ -1212,9 +1228,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "30% rate in section 145 and on the line 23500 page (box 7)."
       }
     },
@@ -1225,12 +1241,12 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "7875 * 0.30"
       }
     },
@@ -1241,12 +1257,12 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "Labelled illustration income or benefit amount, not a published figure."
       }
     },
@@ -1257,12 +1273,12 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "100000 - 82125"
       }
     },
@@ -1273,12 +1289,12 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "Labelled illustration income or benefit amount, not a published figure."
       }
     },
@@ -1292,9 +1308,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "30% rate in section 145 and on the line 23500 page (box 7)."
       }
     },
@@ -1305,12 +1321,12 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "Labelled illustration income or benefit amount, not a published figure."
       }
     },
@@ -1321,12 +1337,12 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "4000 * 0.30"
       }
     },
@@ -1340,9 +1356,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "30% rate in section 145 and on the line 23500 page (box 7)."
       }
     },
@@ -1353,12 +1369,12 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "100000 - 82125"
       }
     },
@@ -1369,12 +1385,12 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "17875 * 0.30"
       }
     },
@@ -1385,12 +1401,12 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "Labelled illustration income or benefit amount, not a published figure."
       }
     },
@@ -1401,12 +1417,12 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "Labelled illustration income or benefit amount, not a published figure."
       }
     },
@@ -1417,12 +1433,12 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "68900 * 1.25"
       }
     },
@@ -1433,12 +1449,12 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "90000 - 86125"
       }
     },
@@ -1452,9 +1468,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "30% rate in section 145 and on the line 23500 page (box 7)."
       }
     },
@@ -1465,12 +1481,12 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "3875 * 0.30"
       }
     },
@@ -1484,9 +1500,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "T4E box 30."
       }
     },
@@ -1500,9 +1516,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "T4E box 15."
       }
     },
@@ -1516,9 +1532,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "30% rate in section 145 and on the line 23500 page (box 7)."
       }
     },
@@ -1532,9 +1548,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "30-day reconsideration."
       }
     },
@@ -1548,9 +1564,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "Section 145 deadline."
       }
     },
@@ -1564,9 +1580,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "T4E box 30."
       }
     },
@@ -1580,9 +1596,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "Line 23500 threshold for benefits received in 2025."
       }
     },
@@ -1596,9 +1612,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "T4E box 15."
       }
     },
@@ -1612,9 +1628,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "30% rate in section 145 and on the line 23500 page (box 7)."
       }
     },
@@ -1628,9 +1644,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "Section 145 multiple."
       }
     },
@@ -1644,9 +1660,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "Payroll table maximum insurable earnings."
       }
     },
@@ -1660,9 +1676,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "Payroll table maximum insurable earnings."
       }
     },
@@ -1676,9 +1692,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "Payroll table maximum insurable earnings."
       }
     },
@@ -1692,9 +1708,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "Section 145 multiple."
       }
     },
@@ -1705,12 +1721,12 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "68900 * 1.25"
       }
     },
@@ -1721,12 +1737,12 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "70800 * 1.25"
       }
     },
@@ -1740,9 +1756,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "30% rate in section 145 and on the line 23500 page (box 7)."
       }
     },
@@ -1756,9 +1772,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "Section 145 weeks before June 30, 1996."
       }
     },
@@ -1772,9 +1788,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "30-day reconsideration."
       }
     },
@@ -1788,9 +1804,9 @@
       "asOf": "2026-12-03",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-03",
+        "verifier": "cloud checker 2026-12-03 b (fresh, not the drafter)",
         "note": "T4E box 30."
       }
     }
