@@ -207,14 +207,20 @@ const content = `<div class="container">
 
 </div>`;
 
-export const maternityParentalBenefitsStandardVsExtendedPost = batchPost({
-  date: D,
-  category: 'Government Benefits',
-  categorySlug: 'government-benefits',
-  subcategory: 'employment-insurance',
-  slug: 'maternity-parental-benefits-standard-vs-extended',
-  title: 'EI Maternity and Parental Benefits: Standard vs Extended',
-  excerpt:
-    'Standard parental benefits pay 55% for up to 35 weeks; extended pays 33% for up to 61. The weekly caps are $729 and $437 in 2026 and $749 and $449 for claims from December 27, 2026. Worked totals show which pays more.',
-  content,
-});
+export const maternityParentalBenefitsStandardVsExtendedPost = {
+  ...batchPost({
+    date: D,
+    category: 'Government Benefits',
+    categorySlug: 'government-benefits',
+    subcategory: 'employment-insurance',
+    slug: 'maternity-parental-benefits-standard-vs-extended',
+    title: 'EI Maternity and Parental Benefits: Standard vs Extended',
+    excerpt:
+      'Standard parental benefits pay 55% for up to 35 weeks; extended pays 33% for up to 61. The weekly caps are $729 and $437 in 2026 and $749 and $449 for claims from December 27, 2026. Worked totals show which pays more.',
+    content,
+  }),
+  youtubeId: 'MO3-HZzE8vw',
+  youtubeTitle: 'Standard vs Extended Parental Leave: Which Pays More?',
+  youtubeUploadDate: '2026-12-03T09:24:29-05:00',
+  youtubeDuration: 'PT5M39S',
+};

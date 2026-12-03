@@ -199,4 +199,8 @@ export const criticalIllnessVsDisabilityInsuranceCanadaPost = {
   content,
   }),
   updated: U,
+  youtubeId: 'fIJllvvcz44',
+  youtubeTitle: 'Why Disability Insurance Comes Before Critical Illness',
+  youtubeUploadDate: '2026-12-03T12:00:00-05:00',
+  youtubeDuration: 'PT5M11S',
 };
