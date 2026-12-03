@@ -183,7 +183,7 @@ const content = `<div class="container">
         <a href="/ebooks/government-benefits-guide/" class="cta-button">See the Government Benefits Guide</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/oas-allowance-60-64-canada/">The Allowance and the Allowance for the Survivor at 60 to 64</a></p>
+    <p><strong>Related:</strong> <a href="/blog/oas-allowance-60-64-canada/">The Allowance and the Allowance for the Survivor at 60 to 64</a> &middot; <a href="/blog/oas-living-outside-canada/">OAS and CPP if you live outside Canada</a> &middot; <a href="/blog/oas-increase-age-75-canada/">OAS increase at 75: the 10% and current amounts</a></p>
 
     ${batchFooter(D, 'Government Benefits', disclaimer)}
 

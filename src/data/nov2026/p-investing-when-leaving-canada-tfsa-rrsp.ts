@@ -171,6 +171,8 @@ const content = `<div class="container">
         <a href="/ebooks/investing-guide/" class="cta-button">See the Canadian Investing Guide</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/oas-living-outside-canada/">OAS and CPP if you live outside Canada</a></p>
+
     ${batchFooter(D, 'Investing', disclaimer, UPDATED)}
 
 </div>`;

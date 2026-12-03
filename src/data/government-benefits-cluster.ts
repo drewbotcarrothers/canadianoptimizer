@@ -1445,7 +1445,7 @@ export const governmentBenefitsClusterPosts: BenefitsPost[] = [
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/how-to-apply-for-oas/">How to apply for OAS, or confirm you are signed up automatically</a> &middot; <a href="/blog/how-to-apply-for-gis/">How to apply for the GIS and keep it coming every July</a> &middot; <a href="/blog/oas-allowance-60-64-canada/">The Allowance and the Allowance for the Survivor at 60 to 64</a></p>
+    <p><strong>Related:</strong> <a href="/blog/how-to-apply-for-oas/">How to apply for OAS, or confirm you are signed up automatically</a> &middot; <a href="/blog/how-to-apply-for-gis/">How to apply for the GIS and keep it coming every July</a> &middot; <a href="/blog/oas-allowance-60-64-canada/">The Allowance and the Allowance for the Survivor at 60 to 64</a> &middot; <a href="/blog/oas-living-outside-canada/">OAS and CPP if you live outside Canada</a> &middot; <a href="/blog/oas-increase-age-75-canada/">OAS increase at 75: the 10% and current amounts</a></p>
 
     ${footer(published)}
 
