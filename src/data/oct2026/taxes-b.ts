@@ -380,6 +380,7 @@ export const oct2026TaxPostsB = [
         <li><a href="/blog/superficial-loss-rule-canada/">When a 30-day rebuy denies the loss you just realized</a></li>
         <li><a href="/blog/fhsa-guide/">Whether an FHSA contribution is worth making before December 31</a></li>
         <li><a href="/blog/charitable-donation-tax-credit-canada/">How a gift of securities becomes a donation credit</a></li>
+        <li><a href="/blog/donating-securities-capital-gains-canada/">Donating the shares in kind, and the zero inclusion rate</a></li>
         <li><a href="/blog/rrif-minimum-withdrawal/">What minimum a RRIF has to pay in the year</a></li>
         <li><a href="/blog/quarterly-tax-instalments/">Whether the December 15 instalment applies to you</a></li>
         <li><a href="/category/taxes/">The rest of the tax guides this checklist only points at</a></li>

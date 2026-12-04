@@ -12740,7 +12740,7 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
             <a href="https://canadianoptimizer.com/ebooks/" class="cta-button">Download the Complete Tax & Investment Ebook</a>
         </div>
 
-    <p><strong>Related:</strong> <a href="/blog/capital-loss-carryforward-canada/">Net capital losses: carry back, carry forward, and claim</a></p>
+    <p><strong>Related:</strong> <a href="/blog/capital-loss-carryforward-canada/">Net capital losses: carry back, carry forward, and claim</a> &middot; <a href="/blog/donating-securities-capital-gains-canada/">Donating stocks or ETFs to charity</a></p>
 
     <div class="article-footer">
         <h3>About the Author</h3>
@@ -22228,7 +22228,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/principal-residence-exemption-canada/">Principal residence exemption: how it works and how to report a sale</a></p>
+    <p><strong>Related:</strong> <a href="/blog/principal-residence-exemption-canada/">Principal residence exemption: how it works and how to report a sale</a> &middot; <a href="/blog/property-flipping-rule-canada/">The residential property flipping rule: a sale within 365 days</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about the principal residence exemption and rental conversions for Canadian residents. It is not tax or legal advice. Subsection 45(2), subsection 45(3), the ordinarily-inhabited test, and CRA's administrative positions on partial changes in use are fact-specific and can change. The dollar example is an illustration of the inclusion arithmetic, not a prediction of price or of your tax. Have a CPA file the election and the designation for your property.</p>

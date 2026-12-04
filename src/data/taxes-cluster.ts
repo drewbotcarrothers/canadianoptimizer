@@ -288,7 +288,7 @@ export const taxesClusterPosts: TaxPost[] = [
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/capital-loss-carryforward-canada/">Net capital losses: carry back, carry forward, and claim</a> &middot; <a href="/blog/principal-residence-exemption-canada/">Principal residence exemption: how it works and how to report a sale</a></p>
+    <p><strong>Related:</strong> <a href="/blog/capital-loss-carryforward-canada/">Net capital losses: carry back, carry forward, and claim</a> &middot; <a href="/blog/principal-residence-exemption-canada/">Principal residence exemption: how it works and how to report a sale</a> &middot; <a href="/blog/donating-securities-capital-gains-canada/">Donating stocks or ETFs to charity</a> &middot; <a href="/blog/property-flipping-rule-canada/">Residential property flipping rule</a></p>
 
     ${capitalGainsFooter}
 
@@ -866,6 +866,8 @@ export const taxesClusterPosts: TaxPost[] = [
         <p>Credits, carryforwards, and the rest of the return are the filing problem. The 2026 tax guide is that companion, $49 CAD.</p>
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
+
+    <p><strong>Related:</strong> <a href="/blog/donating-securities-capital-gains-canada/">Donating stocks or ETFs to charity: the zero capital-gains rate</a></p>
 
     ${footer(published)}
 
