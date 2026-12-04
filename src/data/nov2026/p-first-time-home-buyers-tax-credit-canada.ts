@@ -174,7 +174,7 @@ const content = `<div class="container">
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/first-time-home-buyer-guide-canada/">First-time home buyer guide</a> &middot; <a href="/blog/home-buyers-plan-hbp-guide/">Home Buyers' Plan</a> &middot; <a href="/blog/first-time-home-buyers-gst-rebate/">First-time GST/HST rebate</a> &middot; <a href="/blog/fhsa-guide/">FHSA guide</a> &middot; <a href="/blog/tax-deduction-checklist/">Deduction and credit checklist</a> &middot; <a href="/blog/land-transfer-tax-closing-costs-canada/">Land transfer tax and closing costs</a></p>
+    <p><strong>Related:</strong> <a href="/blog/first-time-home-buyer-guide-canada/">First-time home buyer guide</a> &middot; <a href="/blog/home-buyers-plan-hbp-guide/">Home Buyers' Plan</a> &middot; <a href="/blog/first-time-home-buyers-gst-rebate/">First-time GST/HST rebate</a> &middot; <a href="/blog/fhsa-guide/">FHSA guide</a> &middot; <a href="/blog/tax-deduction-checklist/">Deduction and credit checklist</a> &middot; <a href="/blog/land-transfer-tax-closing-costs-canada/">Land transfer tax and closing costs</a> &middot; <a href="/blog/fhsa-transfer-to-rrsp-canada/">Moving an unused FHSA to an RRSP: deadlines and tax</a></p>
 
     ${batchFooter(D, 'Taxes', disclaimer)}
 

@@ -139,6 +139,7 @@ const content = `<div class="container">
         <li><a href="/blog/tfsa-withdrawal-rules/">TFSA withdrawal rules</a></li>
         <li><a href="/blog/rrsp-deduction-limit-explained/">RRSP deduction limit</a></li>
         <li><a href="/blog/dividend-vs-growth-taxable-accounts-canada/">Dividends versus growth in a taxable account</a></li>
+        <li><a href="/blog/foreign-property-t1135-canada/">Form T1135: reporting foreign property over $100,000</a></li>
     </ul>
 
     <div class="cta-section">

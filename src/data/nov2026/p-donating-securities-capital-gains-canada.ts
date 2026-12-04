@@ -154,7 +154,7 @@ const content = `<div class="container">
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/charitable-donation-tax-credit-canada/">Charitable donation tax credit: cash gifts and the federal rates</a> &middot; <a href="/blog/capital-gains-tax-canada/">Capital gains tax in Canada: the one-half inclusion</a> &middot; <a href="/blog/tax-efficient-investing/">Tax-efficient investing in a taxable account</a> &middot; <a href="/blog/year-end-tax-checklist/">Year-end tax checklist</a> &middot; <a href="/blog/capital-loss-carryforward-canada/">Net capital losses: carry back, carry forward, and claim</a></p>
+    <p><strong>Related:</strong> <a href="/blog/charitable-donation-tax-credit-canada/">Charitable donation tax credit: cash gifts and the federal rates</a> &middot; <a href="/blog/capital-gains-tax-canada/">Capital gains tax in Canada: the one-half inclusion</a> &middot; <a href="/blog/tax-efficient-investing/">Tax-efficient investing in a taxable account</a> &middot; <a href="/blog/year-end-tax-checklist/">Year-end tax checklist</a> &middot; <a href="/blog/capital-loss-carryforward-canada/">Net capital losses: carry back, carry forward, and claim</a> &middot; <a href="/blog/in-kind-contributions-tfsa-rrsp-canada/">Contributing stocks or ETFs in kind to a TFSA or RRSP</a></p>
 
     ${batchFooter(D, 'Taxes', disclaimer)}
 
