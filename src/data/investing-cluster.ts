@@ -1988,6 +1988,8 @@ const investingClusterPostsRaw: InvestingPost[] = [
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/in-kind-contributions-tfsa-rrsp-canada/">Contributing stocks or ETFs in kind to a TFSA or RRSP</a></p>
+
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about adjusted cost base for Canadian investors as of October 2026. It is not tax, legal, or investment advice. Identical-property status, superficial losses, and the inclusion rate depend on the year and the facts. The unit prices in the illustration are arithmetic, not a fund. Confirm the current Schedule 3 and your slips before you file.</p>
         <div class="footer-note">Published: October 3, 2026 | Category: Investing | Author: Andrew</div>
@@ -2109,6 +2111,8 @@ const investingClusterPostsRaw: InvestingPost[] = [
         <p>A denied loss does not become a deduction because the software has a box. The 2026 tax guide is the filing side.</p>
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
+
+    <p><strong>Related:</strong> <a href="/blog/in-kind-contributions-tfsa-rrsp-canada/">Contributing stocks or ETFs in kind to a TFSA or RRSP</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about the superficial loss rule as of October 2026. It is not tax or investment advice. Affiliated status is statutory. Identical property is factual. The $4,000 in the example is arithmetic, not a recommended trade. Confirm the trades, the DRIP, and subsection 251.1(1) before you claim a large loss.</p>
