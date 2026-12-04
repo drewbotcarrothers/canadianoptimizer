@@ -179,6 +179,8 @@ const content = `<div class="container">
         <li><a href="/blog/bond-etfs-vs-gics-canada/">Bond ETFs vs GICs</a></li>
     </ul>
 
+    <p><strong>Related:</strong> <a href="/blog/interest-income-tax-canada/">How interest income is taxed in Canada</a></p>
+
     ${batchFooter(D, 'Budgeting & Saving', disclaimer)}
 
 </div>`;

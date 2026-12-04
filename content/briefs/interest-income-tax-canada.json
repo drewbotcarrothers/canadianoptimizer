@@ -1,0 +1,24 @@
+{
+  "slug": "interest-income-tax-canada",
+  "title": "How Interest Income Is Taxed in Canada: GICs, HISAs, Bonds and T5s",
+  "family": "core",
+  "category": "taxes",
+  "subcategory": "investment-tax",
+  "targetQuery": "how is interest income taxed canada",
+  "secondaryQueries": [
+    "compound GIC accrued interest anniversary day",
+    "T5 slip under $50 still report",
+    "line 12100 interest income",
+    "interest income TFSA RRSP FHSA"
+  ],
+  "infoGain": "An illustration 4 percent yield, federal tax only, using the 2026 federal brackets: 3.44 percent kept at 14 percent, 3.18 percent at 20.5 percent, 2.96 percent at 26 percent, 2.84 percent at 29 percent, and 2.68 percent at 33 percent, plus a two-year accrual on an illustration $10,000 compound GIC using the CRA's July 1, 2024 example dates.",
+  "money": false,
+  "offers": [],
+  "ebook": "tax-guide",
+  "publishDate": "2026-12-04",
+  "agentChecks": {
+    "2a": { "pass": true, "by": "drafter c", "on": "2026-12-04", "note": "Direct answer and each question heading open with the answer." },
+    "4a": { "pass": true, "by": "drafter c", "on": "2026-12-04", "note": "No invented quotes, experience, tests, or review claims. The 4 percent rate and the $10,000 GIC are labelled illustrations." },
+    "6a": { "pass": null, "by": "", "on": "", "note": "money pages only: picks by buyer type, one CTA per pick, non-affiliate option shown" }
+  }
+}

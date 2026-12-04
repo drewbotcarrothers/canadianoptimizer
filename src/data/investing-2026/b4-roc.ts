@@ -231,6 +231,8 @@ export const returnOfCapitalT3T5SlipsCanada = invPost(
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/interest-income-tax-canada/">How interest income is taxed in Canada</a></p>
+
     ${invFooter("General education about the taxation of investment distributions as of October 23, 2026. Box numbers and rules are from the CRA pages listed; RioCan and VDY figures are from their own pages. Examples are illustrative. It is not tax advice.")}
 
 </div>`
