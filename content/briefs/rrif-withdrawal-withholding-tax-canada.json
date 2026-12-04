@@ -11,14 +11,14 @@
     "rrif lump sum withholding rates",
     "non resident rrif withholding tax"
   ],
-  "infoGain": "Worked illustration of one example RRIF worth $200,000 at age 71: minimum $10,560 at the published 0.0528 factor with nothing withheld, and one extra $8,000 withheld at $1,600 under CRA's 20 percent band, $1,040 under regulation 103's 13 percent for a province other than Quebec, or $1,920 on a Quebec single payment. At an example 30 percent marginal rate, tax on the $18,560 gross is $5,568, leaving $3,968 after the $1,600 CRA-band withholding.",
+  "infoGain": "Worked illustration of one example RRIF worth $200,000 at age 71: minimum $10,560 at the published 0.0528 factor with nothing withheld, and one extra $8,000 withheld at $1,600 under CRA's 20 percent band or $1,920 on a Quebec single payment (10 percent federal plus 14 percent provincial). At an example 30 percent marginal rate, tax on the $18,560 gross is $5,568, leaving $3,968 after the $1,600 CRA-band withholding. Regulation 103(4)'s 7/13/20 column is identified as the employer-to-employee table, not a second carrier rate.",
   "money": false,
   "offers": [],
   "ebook": "retirement-guide",
   "publishDate": "2026-12-04",
   "agentChecks": {
-    "2a": { "pass": true, "by": "drafter e", "on": "2026-12-04", "note": "Direct answer under the hook and each question H2 opens with the answer." },
-    "4a": { "pass": true, "by": "drafter e", "on": "2026-12-04", "note": "No invented quotes, experience, tests, or review claims. The RRIF dollars and marginal rates are labelled as an illustration." },
-    "6a": { "pass": null, "by": "", "on": "", "note": "Not a money page." }
+    "2a": { "pass": true, "by": "cloud checker 2026-12-04 e (fresh)", "on": "2026-12-04", "note": "The opening paragraph states that nothing is withheld on the minimum and gives the CRA bands. Each question H2, including the section 103 question, opens with the answer." },
+    "4a": { "pass": true, "by": "cloud checker 2026-12-04 e (fresh)", "on": "2026-12-04", "note": "No invented quotes, tests, or experience. The RRIF dollars and marginal rates are a labelled illustration. FAQ headings that say I are questions the reader asks, not a first-person experience claim." },
+    "6a": { "pass": true, "by": "cloud checker 2026-12-04 e (fresh)", "on": "2026-12-04", "note": "Not a money page. No offers and no product picks." }
   }
 }
