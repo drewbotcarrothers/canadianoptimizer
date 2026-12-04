@@ -1,0 +1,24 @@
+{
+  "slug": "rrif-withdrawal-withholding-tax-canada",
+  "title": "RRIF Withdrawals and Withholding Tax: What Gets Held Back and Why",
+  "family": "core",
+  "category": "retirement",
+  "subcategory": "decumulation-rrif",
+  "targetQuery": "rrif withdrawal withholding tax",
+  "secondaryQueries": [
+    "rrif minimum withholding tax",
+    "rrif withdrawal tax rate quebec",
+    "rrif lump sum withholding rates",
+    "non resident rrif withholding tax"
+  ],
+  "infoGain": "Worked illustration of one example RRIF worth $200,000 at age 71: minimum $10,560 at the published 0.0528 factor with nothing withheld, and one extra $8,000 withheld at $1,600 under CRA's 20 percent band, $1,040 under regulation 103's 13 percent for a province other than Quebec, or $1,920 on a Quebec single payment. At an example 30 percent marginal rate, tax on the $18,560 gross is $5,568, leaving $3,968 after the $1,600 CRA-band withholding.",
+  "money": false,
+  "offers": [],
+  "ebook": "retirement-guide",
+  "publishDate": "2026-12-04",
+  "agentChecks": {
+    "2a": { "pass": true, "by": "drafter e", "on": "2026-12-04", "note": "Direct answer under the hook and each question H2 opens with the answer." },
+    "4a": { "pass": true, "by": "drafter e", "on": "2026-12-04", "note": "No invented quotes, experience, tests, or review claims. The RRIF dollars and marginal rates are labelled as an illustration." },
+    "6a": { "pass": null, "by": "", "on": "", "note": "Not a money page." }
+  }
+}

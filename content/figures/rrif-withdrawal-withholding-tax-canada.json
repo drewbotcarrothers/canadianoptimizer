@@ -1,0 +1,2982 @@
+{
+  "slug": "rrif-withdrawal-withholding-tax-canada",
+  "publishDate": "2026-12-04",
+  "figures": [
+    {
+      "id": "16ecc104d7c0",
+      "value": "10",
+      "context": "The Canada Revenue Agency withholds only on the amount above that minimum, at the lump-sum rates on its registered-plans FAQ: 10, 20, or 30 percent, and 5, 10, or 15 percent as the federal slice in Quebec.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs.html",
+      "sourceName": "Canada Revenue Agency: RRSP/RRIF FAQ, RRIF withholding",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "75e74f5c8e1e",
+      "value": "20",
+      "context": "The Canada Revenue Agency withholds only on the amount above that minimum, at the lump-sum rates on its registered-plans FAQ: 10, 20, or 30 percent, and 5, 10, or 15 percent as the federal slice in Quebec.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs.html",
+      "sourceName": "Canada Revenue Agency: RRSP/RRIF FAQ, RRIF withholding",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "e8088b03cb09",
+      "value": "30 percent",
+      "context": "The Canada Revenue Agency withholds only on the amount above that minimum, at the lump-sum rates on its registered-plans FAQ: 10, 20, or 30 percent, and 5, 10, or 15 percent as the federal slice in Quebec.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs.html",
+      "sourceName": "Canada Revenue Agency: RRSP/RRIF FAQ, RRIF withholding",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "268598bc5311",
+      "value": "15 percent",
+      "context": "The Canada Revenue Agency withholds only on the amount above that minimum, at the lump-sum rates on its registered-plans FAQ: 10, 20, or 30 percent, and 5, 10, or 15 percent as the federal slice in Quebec.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs.html",
+      "sourceName": "Canada Revenue Agency: RRSP/RRIF FAQ, RRIF withholding",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "0ed8bb5b727d",
+      "value": "10 percent",
+      "context": "Guide RC4157 prints 10 percent up to and including $5,000, 20 percent over $5,000 up to and including $15,000, and 30 percent over $15,000, with 5, 10, and 15 percent in Quebec.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4157/deducting-income-tax-on-pension-other-income-filing-t4a-slip-summary.html",
+      "sourceName": "Canada Revenue Agency: Guide RC4157(E) Rev. 26",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "396605a373d4",
+      "value": "$5,000,",
+      "context": "Guide RC4157 prints 10 percent up to and including $5,000, 20 percent over $5,000 up to and including $15,000, and 30 percent over $15,000, with 5, 10, and 15 percent in Quebec.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4157/deducting-income-tax-on-pension-other-income-filing-t4a-slip-summary.html",
+      "sourceName": "Canada Revenue Agency: Guide RC4157(E) Rev. 26",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "9ed722e3fa9e",
+      "value": "20 percent",
+      "context": "Guide RC4157 prints 10 percent up to and including $5,000, 20 percent over $5,000 up to and including $15,000, and 30 percent over $15,000, with 5, 10, and 15 percent in Quebec.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4157/deducting-income-tax-on-pension-other-income-filing-t4a-slip-summary.html",
+      "sourceName": "Canada Revenue Agency: Guide RC4157(E) Rev. 26",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "30bf393d6e46",
+      "value": "$5,000",
+      "context": "Guide RC4157 prints 10 percent up to and including $5,000, 20 percent over $5,000 up to and including $15,000, and 30 percent over $15,000, with 5, 10, and 15 percent in Quebec.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4157/deducting-income-tax-on-pension-other-income-filing-t4a-slip-summary.html",
+      "sourceName": "Canada Revenue Agency: Guide RC4157(E) Rev. 26",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "feb325d02b82",
+      "value": "$15,000,",
+      "context": "Guide RC4157 prints 10 percent up to and including $5,000, 20 percent over $5,000 up to and including $15,000, and 30 percent over $15,000, with 5, 10, and 15 percent in Quebec.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4157/deducting-income-tax-on-pension-other-income-filing-t4a-slip-summary.html",
+      "sourceName": "Canada Revenue Agency: Guide RC4157(E) Rev. 26",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "bd5aae800a02",
+      "value": "30 percent",
+      "context": "Guide RC4157 prints 10 percent up to and including $5,000, 20 percent over $5,000 up to and including $15,000, and 30 percent over $15,000, with 5, 10, and 15 percent in Quebec.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4157/deducting-income-tax-on-pension-other-income-filing-t4a-slip-summary.html",
+      "sourceName": "Canada Revenue Agency: Guide RC4157(E) Rev. 26",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "9a9940baff05",
+      "value": "10",
+      "context": "Guide RC4157 prints 10 percent up to and including $5,000, 20 percent over $5,000 up to and including $15,000, and 30 percent over $15,000, with 5, 10, and 15 percent in Quebec.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4157/deducting-income-tax-on-pension-other-income-filing-t4a-slip-summary.html",
+      "sourceName": "Canada Revenue Agency: Guide RC4157(E) Rev. 26",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "ddfd14f628b6",
+      "value": "15 percent",
+      "context": "Guide RC4157 prints 10 percent up to and including $5,000, 20 percent over $5,000 up to and including $15,000, and 30 percent over $15,000, with 5, 10, and 15 percent in Quebec.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4157/deducting-income-tax-on-pension-other-income-filing-t4a-slip-summary.html",
+      "sourceName": "Canada Revenue Agency: Guide RC4157(E) Rev. 26",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "c12cca96871d",
+      "value": "13",
+      "context": "The FAQ prints the same three rates. section 103 prints 7, 13, and 20 percent for any other province.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-103.html",
+      "sourceName": "Justice Laws: Income Tax Regulations section 103",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "7cbbc813e09c",
+      "value": "20 percent",
+      "context": "The FAQ prints the same three rates. section 103 prints 7, 13, and 20 percent for any other province.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-103.html",
+      "sourceName": "Justice Laws: Income Tax Regulations section 103",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "a359994d3ad3",
+      "value": "14 percent",
+      "context": "On a single payment it withholds 14 percent of the excess.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.revenuquebec.ca/en/businesses/source-deductions-and-employer-contributions/calculating-source-deductions-and-contributions/special-cases-source-deductions-and-employer-contributions/payments-from-an-rrsp-a-vrsp-a-prpp-or-a-rrif/",
+      "sourceName": "Revenu Qu\u00e9bec: RRSP, VRSP, PRPP and RRIF source deductions",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "0663bc4e57e0",
+      "value": "25 percent",
+      "context": "Guide T4061 says Part XIII tax is 25 percent unless the Act or a treaty lowers it.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4061/nr4-non-resident-tax-withholding-remitting-reporting.html",
+      "sourceName": "Canada Revenue Agency: Guide T4061",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "9065120b897e",
+      "value": "90",
+      "context": "The guide also says the factor can be calculated by dividing 1 by 90 minus the age in whole years.",
+      "kind": "example",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4079/t4rsp-t4rif-guide.html",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "b5ae7606cab5",
+      "value": "70",
+      "context": "The prescribed-factor chart uses that formula when the age is 70 or younger.",
+      "kind": "example",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4079/t4rsp-t4rif-guide.html",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "9a336fe0f277",
+      "value": "71",
+      "context": "At 71, in the column for all other RRIFs, the factor is 0.0528.",
+      "kind": "example",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4079/t4rsp-t4rif-guide.html",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "735a7e55f5b9",
+      "value": "0.0528",
+      "context": "At 71, in the column for all other RRIFs, the factor is 0.0528.",
+      "kind": "example",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4079/t4rsp-t4rif-guide.html",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "6f9b69d49530",
+      "value": "65",
+      "context": "The CRA's receiving-income page says the payout starts the year after the RRIF is opened, that you can take more than the minimum and not less, and that you report the amounts on line 11500 if you were 65 or older at year-end or you received them because your spouse or common-law partner died.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31400-pension-income-amount.html",
+      "sourceName": "Canada Revenue Agency: line 31400 pension income amount, 2025",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "d1d2dc745a97",
+      "value": "10 percent",
+      "context": "On a resident payment, the FAQ's withholding-rate list is 10 percent (5 percent for Quebec) on amounts up to $5,000, 20 percent (10 percent for Quebec) on amounts over $5,000, and 30 percent (15 percent for Quebec) on amounts over $15,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs.html",
+      "sourceName": "Canada Revenue Agency: RRSP/RRIF FAQ, RRIF withholding",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "391684a9eced",
+      "value": "5 percent",
+      "context": "On a resident payment, the FAQ's withholding-rate list is 10 percent (5 percent for Quebec) on amounts up to $5,000, 20 percent (10 percent for Quebec) on amounts over $5,000, and 30 percent (15 percent for Quebec) on amounts over $15,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs.html",
+      "sourceName": "Canada Revenue Agency: RRSP/RRIF FAQ, RRIF withholding",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "9a4e443cfa43",
+      "value": "$5,000,",
+      "context": "On a resident payment, the FAQ's withholding-rate list is 10 percent (5 percent for Quebec) on amounts up to $5,000, 20 percent (10 percent for Quebec) on amounts over $5,000, and 30 percent (15 percent for Quebec) on amounts over $15,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs.html",
+      "sourceName": "Canada Revenue Agency: RRSP/RRIF FAQ, RRIF withholding",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "e4f07366ec14",
+      "value": "20 percent",
+      "context": "On a resident payment, the FAQ's withholding-rate list is 10 percent (5 percent for Quebec) on amounts up to $5,000, 20 percent (10 percent for Quebec) on amounts over $5,000, and 30 percent (15 percent for Quebec) on amounts over $15,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs.html",
+      "sourceName": "Canada Revenue Agency: RRSP/RRIF FAQ, RRIF withholding",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "0114e20ad8ae",
+      "value": "30 percent",
+      "context": "On a resident payment, the FAQ's withholding-rate list is 10 percent (5 percent for Quebec) on amounts up to $5,000, 20 percent (10 percent for Quebec) on amounts over $5,000, and 30 percent (15 percent for Quebec) on amounts over $15,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs.html",
+      "sourceName": "Canada Revenue Agency: RRSP/RRIF FAQ, RRIF withholding",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "ec96faa21c31",
+      "value": "15 percent",
+      "context": "On a resident payment, the FAQ's withholding-rate list is 10 percent (5 percent for Quebec) on amounts up to $5,000, 20 percent (10 percent for Quebec) on amounts over $5,000, and 30 percent (15 percent for Quebec) on amounts over $15,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs.html",
+      "sourceName": "Canada Revenue Agency: RRSP/RRIF FAQ, RRIF withholding",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "b3363ac95714",
+      "value": "$15,000",
+      "context": "On a resident payment, the FAQ's withholding-rate list is 10 percent (5 percent for Quebec) on amounts up to $5,000, 20 percent (10 percent for Quebec) on amounts over $5,000, and 30 percent (15 percent for Quebec) on amounts over $15,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs.html",
+      "sourceName": "Canada Revenue Agency: RRSP/RRIF FAQ, RRIF withholding",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "088e7a625913",
+      "value": "10 percent",
+      "context": "Guide RC4157 states the bands with the ceiling included: 10 percent (5 percent for Quebec) on amounts up to and including $5,000, 20 percent (10 percent for Quebec) on amounts over $5,000 up to and including $15,000, and 30 percent (15 percent for Quebec) on amounts over $15,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4157/deducting-income-tax-on-pension-other-income-filing-t4a-slip-summary.html",
+      "sourceName": "Canada Revenue Agency: Guide RC4157(E) Rev. 26",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "116d5833c846",
+      "value": "5 percent",
+      "context": "Guide RC4157 states the bands with the ceiling included: 10 percent (5 percent for Quebec) on amounts up to and including $5,000, 20 percent (10 percent for Quebec) on amounts over $5,000 up to and including $15,000, and 30 percent (15 percent for Quebec) on amounts over $15,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4157/deducting-income-tax-on-pension-other-income-filing-t4a-slip-summary.html",
+      "sourceName": "Canada Revenue Agency: Guide RC4157(E) Rev. 26",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "f4f11e18caea",
+      "value": "$5,000,",
+      "context": "Guide RC4157 states the bands with the ceiling included: 10 percent (5 percent for Quebec) on amounts up to and including $5,000, 20 percent (10 percent for Quebec) on amounts over $5,000 up to and including $15,000, and 30 percent (15 percent for Quebec) on amounts over $15,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4157/deducting-income-tax-on-pension-other-income-filing-t4a-slip-summary.html",
+      "sourceName": "Canada Revenue Agency: Guide RC4157(E) Rev. 26",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "964f1a8df07d",
+      "value": "20 percent",
+      "context": "Guide RC4157 states the bands with the ceiling included: 10 percent (5 percent for Quebec) on amounts up to and including $5,000, 20 percent (10 percent for Quebec) on amounts over $5,000 up to and including $15,000, and 30 percent (15 percent for Quebec) on amounts over $15,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4157/deducting-income-tax-on-pension-other-income-filing-t4a-slip-summary.html",
+      "sourceName": "Canada Revenue Agency: Guide RC4157(E) Rev. 26",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "7ca305d023d3",
+      "value": "$5,000",
+      "context": "Guide RC4157 states the bands with the ceiling included: 10 percent (5 percent for Quebec) on amounts up to and including $5,000, 20 percent (10 percent for Quebec) on amounts over $5,000 up to and including $15,000, and 30 percent (15 percent for Quebec) on amounts over $15,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4157/deducting-income-tax-on-pension-other-income-filing-t4a-slip-summary.html",
+      "sourceName": "Canada Revenue Agency: Guide RC4157(E) Rev. 26",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "b935227d4f9a",
+      "value": "$15,000,",
+      "context": "Guide RC4157 states the bands with the ceiling included: 10 percent (5 percent for Quebec) on amounts up to and including $5,000, 20 percent (10 percent for Quebec) on amounts over $5,000 up to and including $15,000, and 30 percent (15 percent for Quebec) on amounts over $15,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4157/deducting-income-tax-on-pension-other-income-filing-t4a-slip-summary.html",
+      "sourceName": "Canada Revenue Agency: Guide RC4157(E) Rev. 26",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "8db04ed2dd1c",
+      "value": "30 percent",
+      "context": "Guide RC4157 states the bands with the ceiling included: 10 percent (5 percent for Quebec) on amounts up to and including $5,000, 20 percent (10 percent for Quebec) on amounts over $5,000 up to and including $15,000, and 30 percent (15 percent for Quebec) on amounts over $15,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4157/deducting-income-tax-on-pension-other-income-filing-t4a-slip-summary.html",
+      "sourceName": "Canada Revenue Agency: Guide RC4157(E) Rev. 26",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "082c5a8cf429",
+      "value": "15 percent",
+      "context": "Guide RC4157 states the bands with the ceiling included: 10 percent (5 percent for Quebec) on amounts up to and including $5,000, 20 percent (10 percent for Quebec) on amounts over $5,000 up to and including $15,000, and 30 percent (15 percent for Quebec) on amounts over $15,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4157/deducting-income-tax-on-pension-other-income-filing-t4a-slip-summary.html",
+      "sourceName": "Canada Revenue Agency: Guide RC4157(E) Rev. 26",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "dae5c5f21801",
+      "value": "$15,000",
+      "context": "Guide RC4157 states the bands with the ceiling included: 10 percent (5 percent for Quebec) on amounts up to and including $5,000, 20 percent (10 percent for Quebec) on amounts over $5,000 up to and including $15,000, and 30 percent (15 percent for Quebec) on amounts over $15,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4157/deducting-income-tax-on-pension-other-income-filing-t4a-slip-summary.html",
+      "sourceName": "Canada Revenue Agency: Guide RC4157(E) Rev. 26",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "46cef90be9ba",
+      "value": "April 30",
+      "context": "Because nothing is withheld on the minimum, it says annuitants have to pay the tax on those payments no later than April 30 of the following year, unless they have to make instalment payments.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs.html",
+      "sourceName": "Canada Revenue Agency: RRSP/RRIF FAQ, RRIF withholding",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "9784c2793762",
+      "value": "$5,000",
+      "context": "For a payment that does not exceed $5,000 the regulation says 5 percent in Quebec, 7 percent in any other province, and 10 percent in Canada beyond the limits of any province or outside Canada.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-103.html",
+      "sourceName": "Justice Laws: Income Tax Regulations section 103",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "2266cd006408",
+      "value": "5 percent",
+      "context": "For a payment that does not exceed $5,000 the regulation says 5 percent in Quebec, 7 percent in any other province, and 10 percent in Canada beyond the limits of any province or outside Canada.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-103.html",
+      "sourceName": "Justice Laws: Income Tax Regulations section 103",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "43b372c9597f",
+      "value": "7 percent",
+      "context": "For a payment that does not exceed $5,000 the regulation says 5 percent in Quebec, 7 percent in any other province, and 10 percent in Canada beyond the limits of any province or outside Canada.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-103.html",
+      "sourceName": "Justice Laws: Income Tax Regulations section 103",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "2788d6cc801e",
+      "value": "10 percent",
+      "context": "For a payment that does not exceed $5,000 the regulation says 5 percent in Quebec, 7 percent in any other province, and 10 percent in Canada beyond the limits of any province or outside Canada.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-103.html",
+      "sourceName": "Justice Laws: Income Tax Regulations section 103",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "66f2d16a319b",
+      "value": "$5,000",
+      "context": "Over $5,000 and not over $15,000, it says 10 percent, 13 percent, and 20 percent in that same order.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-103.html",
+      "sourceName": "Justice Laws: Income Tax Regulations section 103",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "98523b74ac8a",
+      "value": "$15,000,",
+      "context": "Over $5,000 and not over $15,000, it says 10 percent, 13 percent, and 20 percent in that same order.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-103.html",
+      "sourceName": "Justice Laws: Income Tax Regulations section 103",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "5689b4004f9e",
+      "value": "10 percent",
+      "context": "Over $5,000 and not over $15,000, it says 10 percent, 13 percent, and 20 percent in that same order.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-103.html",
+      "sourceName": "Justice Laws: Income Tax Regulations section 103",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "b80017a5e703",
+      "value": "13 percent",
+      "context": "Over $5,000 and not over $15,000, it says 10 percent, 13 percent, and 20 percent in that same order.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-103.html",
+      "sourceName": "Justice Laws: Income Tax Regulations section 103",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "7d4df741b836",
+      "value": "20 percent",
+      "context": "Over $5,000 and not over $15,000, it says 10 percent, 13 percent, and 20 percent in that same order.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-103.html",
+      "sourceName": "Justice Laws: Income Tax Regulations section 103",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "a824f29d015d",
+      "value": "$15,000,",
+      "context": "Over $15,000, it says 15 percent, 20 percent, and 30 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs.html",
+      "sourceName": "Canada Revenue Agency: RRSP/RRIF FAQ, RRIF withholding",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "9f077805e5dc",
+      "value": "15 percent",
+      "context": "Over $15,000, it says 15 percent, 20 percent, and 30 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs.html",
+      "sourceName": "Canada Revenue Agency: RRSP/RRIF FAQ, RRIF withholding",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "dcc4cb4e0f42",
+      "value": "20 percent",
+      "context": "Over $15,000, it says 15 percent, 20 percent, and 30 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs.html",
+      "sourceName": "Canada Revenue Agency: RRSP/RRIF FAQ, RRIF withholding",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "875b2fc6dbc3",
+      "value": "30 percent",
+      "context": "Over $15,000, it says 15 percent, 20 percent, and 30 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs.html",
+      "sourceName": "Canada Revenue Agency: RRSP/RRIF FAQ, RRIF withholding",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "e9150cf94648",
+      "value": "10",
+      "context": "Quebec's column in the regulation is the same 5, 10, and 15 percent the CRA guides put in parentheses.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs.html",
+      "sourceName": "Canada Revenue Agency: RRSP/RRIF FAQ, RRIF withholding",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "38cc7889a987",
+      "value": "15 percent",
+      "context": "Quebec's column in the regulation is the same 5, 10, and 15 percent the CRA guides put in parentheses.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs.html",
+      "sourceName": "Canada Revenue Agency: RRSP/RRIF FAQ, RRIF withholding",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "137b00cf061f",
+      "value": "10",
+      "context": "The column for any other province is not the 10, 20, and 30 percent in the FAQ and in RC4157.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs.html",
+      "sourceName": "Canada Revenue Agency: RRSP/RRIF FAQ, RRIF withholding",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "9ebc98dd9a07",
+      "value": "20",
+      "context": "The column for any other province is not the 10, 20, and 30 percent in the FAQ and in RC4157.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs.html",
+      "sourceName": "Canada Revenue Agency: RRSP/RRIF FAQ, RRIF withholding",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "0dfadc61b088",
+      "value": "30 percent",
+      "context": "The column for any other province is not the 10, 20, and 30 percent in the FAQ and in RC4157.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs.html",
+      "sourceName": "Canada Revenue Agency: RRSP/RRIF FAQ, RRIF withholding",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "ae2e6b49cac9",
+      "value": "$1,000",
+      "context": "The reduction printed in the consolidation is the lesser of $1,000 and the payment, when the payment does not exceed the indexed threshold in subsection 117(2).",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-103.html",
+      "sourceName": "Justice Laws: Income Tax Regulations section 103",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "3be40001d9ff",
+      "value": "$61,509,",
+      "context": "Above that threshold and not above $61,509, the reduction printed is $727.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-103.html",
+      "sourceName": "Justice Laws: Income Tax Regulations section 103",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "6a752830f3f1",
+      "value": "$727",
+      "context": "Above that threshold and not above $61,509, the reduction printed is $727.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-103.html",
+      "sourceName": "Justice Laws: Income Tax Regulations section 103",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "531939751bf8",
+      "value": "$61,509",
+      "context": "Above $61,509 and not above $100,000, it is $615.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-103.html",
+      "sourceName": "Justice Laws: Income Tax Regulations section 103",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "3727d2fed645",
+      "value": "$100,000,",
+      "context": "Above $61,509 and not above $100,000, it is $615.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-103.html",
+      "sourceName": "Justice Laws: Income Tax Regulations section 103",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "b619d13f0c24",
+      "value": "$615",
+      "context": "Above $61,509 and not above $100,000, it is $615.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-103.html",
+      "sourceName": "Justice Laws: Income Tax Regulations section 103",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "4a226d1813ac",
+      "value": "$100,000,",
+      "context": "Above $100,000, it is $552.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-103.html",
+      "sourceName": "Justice Laws: Income Tax Regulations section 103",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "6e4d78803863",
+      "value": "$552",
+      "context": "Above $100,000, it is $552.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-103.html",
+      "sourceName": "Justice Laws: Income Tax Regulations section 103",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "c1fa40e0aa31",
+      "value": "14 percent",
+      "context": "For a single payment, it says to withhold 14 percent on the portion that exceeds the minimum.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.revenuquebec.ca/en/businesses/source-deductions-and-employer-contributions/calculating-source-deductions-and-contributions/special-cases-source-deductions-and-employer-contributions/payments-from-an-rrsp-a-vrsp-a-prpp-or-a-rrif/",
+      "sourceName": "Revenu Qu\u00e9bec: RRSP, VRSP, PRPP and RRIF source deductions",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "bc84ab04ce14",
+      "value": "10",
+      "context": "On a single payment, the federal slice in the CRA guides is 5, 10, or 15 percent and Revenu Qu\u00e9bec's slice is 14 percent of the same excess.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs.html",
+      "sourceName": "Canada Revenue Agency: RRSP/RRIF FAQ, RRIF withholding",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "e6e2885deaf2",
+      "value": "15 percent",
+      "context": "On a single payment, the federal slice in the CRA guides is 5, 10, or 15 percent and Revenu Qu\u00e9bec's slice is 14 percent of the same excess.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs.html",
+      "sourceName": "Canada Revenue Agency: RRSP/RRIF FAQ, RRIF withholding",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "b033e8094376",
+      "value": "14 percent",
+      "context": "On a single payment, the federal slice in the CRA guides is 5, 10, or 15 percent and Revenu Qu\u00e9bec's slice is 14 percent of the same excess.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.revenuquebec.ca/en/businesses/source-deductions-and-employer-contributions/calculating-source-deductions-and-contributions/special-cases-source-deductions-and-employer-contributions/payments-from-an-rrsp-a-vrsp-a-prpp-or-a-rrif/",
+      "sourceName": "Revenu Qu\u00e9bec: RRSP, VRSP, PRPP and RRIF source deductions",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "0c59239186c7",
+      "value": "19 percent",
+      "context": "Adding those published rates gives 19 percent, 24 percent, and 29 percent.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Federal Quebec slice plus Revenu Qu\u00e9bec 14 percent: 5+14=19, 10+14=24, 15+14=29."
+      }
+    },
+    {
+      "id": "2bdf67931103",
+      "value": "24 percent",
+      "context": "Adding those published rates gives 19 percent, 24 percent, and 29 percent.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Federal Quebec slice plus Revenu Qu\u00e9bec 14 percent: 5+14=19, 10+14=24, 15+14=29."
+      }
+    },
+    {
+      "id": "80f95facf96a",
+      "value": "29 percent",
+      "context": "Adding those published rates gives 19 percent, 24 percent, and 29 percent.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Federal Quebec slice plus Revenu Qu\u00e9bec 14 percent: 5+14=19, 10+14=24, 15+14=29."
+      }
+    },
+    {
+      "id": "32eb797236fa",
+      "value": "14 percent",
+      "context": "It also does not apply to a periodic payment, because Revenu Qu\u00e9bec points periodic excess to the usual method rather than to 14 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.revenuquebec.ca/en/businesses/source-deductions-and-employer-contributions/calculating-source-deductions-and-contributions/special-cases-source-deductions-and-employer-contributions/payments-from-an-rrsp-a-vrsp-a-prpp-or-a-rrif/",
+      "sourceName": "Revenu Qu\u00e9bec: RRSP, VRSP, PRPP and RRIF source deductions",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "0e025f4af731",
+      "value": "$1,500",
+      "context": "The FAQ's own example is $1,500 a month, $18,000 of excess for the year, on top of the minimum.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs.html",
+      "sourceName": "Canada Revenue Agency: RRSP/RRIF FAQ, RRIF withholding",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "b33fb1f35fc8",
+      "value": "$18,000",
+      "context": "The FAQ's own example is $1,500 a month, $18,000 of excess for the year, on top of the minimum.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs.html",
+      "sourceName": "Canada Revenue Agency: RRSP/RRIF FAQ, RRIF withholding",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "bf034095592e",
+      "value": "10 percent",
+      "context": "Withholding 10 percent on each $1,500 was the practice the question described.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs.html",
+      "sourceName": "Canada Revenue Agency: RRSP/RRIF FAQ, RRIF withholding",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "420c7824a7ef",
+      "value": "$1,500",
+      "context": "Withholding 10 percent on each $1,500 was the practice the question described.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs.html",
+      "sourceName": "Canada Revenue Agency: RRSP/RRIF FAQ, RRIF withholding",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "248b3bd01370",
+      "value": "30 percent",
+      "context": "A 30 percent rate applies to each instalment, because $18,000 is over $15,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs.html",
+      "sourceName": "Canada Revenue Agency: RRSP/RRIF FAQ, RRIF withholding",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "30c8ca48478f",
+      "value": "$18,000",
+      "context": "A 30 percent rate applies to each instalment, because $18,000 is over $15,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs.html",
+      "sourceName": "Canada Revenue Agency: RRSP/RRIF FAQ, RRIF withholding",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "8c78645e62a7",
+      "value": "$15,000",
+      "context": "A 30 percent rate applies to each instalment, because $18,000 is over $15,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs.html",
+      "sourceName": "Canada Revenue Agency: RRSP/RRIF FAQ, RRIF withholding",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "6019fee4ced6",
+      "value": "$4,000,",
+      "context": "The FAQ's answer on an extra $4,000, requested partway through a year of monthly payments, is to withhold 10 percent on the excess portion of that specific withdrawal.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs.html",
+      "sourceName": "Canada Revenue Agency: RRSP/RRIF FAQ, RRIF withholding",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "fabdb4aaf5c6",
+      "value": "10 percent",
+      "context": "The FAQ's answer on an extra $4,000, requested partway through a year of monthly payments, is to withhold 10 percent on the excess portion of that specific withdrawal.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs.html",
+      "sourceName": "Canada Revenue Agency: RRSP/RRIF FAQ, RRIF withholding",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "9f4e9a676f0d",
+      "value": "20 percent",
+      "context": "The FAQ works two numerical cases, one that falls from the 20 percent band into the 10 percent band and one that rises the other way, and it shows the carrier adjusting the later payments so the year matches the new total.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs.html",
+      "sourceName": "Canada Revenue Agency: RRSP/RRIF FAQ, RRIF withholding",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "de9a8f663806",
+      "value": "10 percent",
+      "context": "The FAQ works two numerical cases, one that falls from the 20 percent band into the 10 percent band and one that rises the other way, and it shows the carrier adjusting the later payments so the year matches the new total.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs.html",
+      "sourceName": "Canada Revenue Agency: RRSP/RRIF FAQ, RRIF withholding",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "a2abcd5568ab",
+      "value": "April 30",
+      "context": "The FAQ's warning is that the rates are estimates and that the minimum, with nothing withheld, still has a tax cost due by April 30 unless instalments apply.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs.html",
+      "sourceName": "Canada Revenue Agency: RRSP/RRIF FAQ, RRIF withholding",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "807e48d37414",
+      "value": "25 percent",
+      "context": "Guide T4061 says non-residents pay 25 percent on amounts that are taxable under Part XIII, unless the Income Tax Act or a tax treaty reduces the rate or exempts the amount.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4061/nr4-non-resident-tax-withholding-remitting-reporting.html",
+      "sourceName": "Canada Revenue Agency: Guide T4061",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "e4a716b6c979",
+      "value": "25 percent",
+      "context": "The 25 percent applies to taxable amounts paid to people in countries with no treaty, and to countries whose treaty is not yet in effect.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4061/nr4-non-resident-tax-withholding-remitting-reporting.html",
+      "sourceName": "Canada Revenue Agency: Guide T4061",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "aa13fe0f7bcd",
+      "value": "25 percent",
+      "context": "It tells the payer to confirm the treaty rate rather than assuming the domestic 25 percent is the last word.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4061/nr4-non-resident-tax-withholding-remitting-reporting.html",
+      "sourceName": "Canada Revenue Agency: Guide T4061",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "14ce1a57824d",
+      "value": "25 percent",
+      "context": "Guide T4058 lists registered retirement income fund payments among the Canadian-source amounts on which a payer must withhold non-resident tax at 25 percent, again subject to a treaty.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4058/non-residents-income-tax.html",
+      "sourceName": "Canada Revenue Agency: Guide T4058",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "884153ea6526",
+      "value": "$2,000",
+      "context": "On the line 31400 page for the 2025 tax year, the federal pension income amount is the lesser of $2,000 and the result of the worksheet.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31400-pension-income-amount.html",
+      "sourceName": "Canada Revenue Agency: line 31400 pension income amount, 2025",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "056c1abb4f68",
+      "value": "65",
+      "context": "RRIF income reported on line 11500 qualifies for a person who was 65 or older at year-end, with no further condition on that row of the CRA's chart, except that any portion transferred to an RRSP, a RRIF, or an annuity does not qualify.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31400-pension-income-amount.html",
+      "sourceName": "Canada Revenue Agency: line 31400 pension income amount, 2025",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "ecf8798f87d7",
+      "value": "65",
+      "context": "Under 65, the same chart allows RRIF income when it was received because of the death of a spouse or common-law partner.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/pension-income-splitting/eligible-pension-income.html",
+      "sourceName": "Canada Revenue Agency: pension income splitting",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "fa01ef8185bc",
+      "value": "14.5 percent",
+      "context": "At the 2025 lowest federal rate of 14.5 percent , a full $2,000 pension income amount is a federal credit of $290.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/last-year.html",
+      "sourceName": "Canada Revenue Agency: federal tax rates for 2025",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "4eba1ce9ae8a",
+      "value": "$2,000",
+      "context": "At the 2025 lowest federal rate of 14.5 percent , a full $2,000 pension income amount is a federal credit of $290.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31400-pension-income-amount.html",
+      "sourceName": "Canada Revenue Agency: line 31400 pension income amount, 2025",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "ed81d304758f",
+      "value": "$290",
+      "context": "At the 2025 lowest federal rate of 14.5 percent , a full $2,000 pension income amount is a federal credit of $290.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2000 \u00d7 0.145 = 290, using the 2025 federal pension income amount and the 2025 lowest rate."
+      }
+    },
+    {
+      "id": "6a2e152cec30",
+      "value": "50 percent",
+      "context": "Pension income splitting lets you allocate up to 50 percent of eligible pension income to a spouse or common-law partner, on one joint Form T1032 for the year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/pension-income-splitting/eligible-pension-income.html",
+      "sourceName": "Canada Revenue Agency: pension income splitting",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "1623cd56bcb0",
+      "value": "65",
+      "context": "RRIF payments are eligible when the transferor was 65 or older at year-end, or the payments came because a spouse died.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/pension-income-splitting/eligible-pension-income.html",
+      "sourceName": "Canada Revenue Agency: pension income splitting",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "a95ab54165c2",
+      "value": "December 31",
+      "context": "Both of you have to have been resident in Canada on December 31, or on the date of death, and you cannot have been living separate and apart for 90 days or more, including December 31, because the relationship broke down.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/pension-income-splitting/eligible-pension-income.html",
+      "sourceName": "Canada Revenue Agency: pension income splitting",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "376aba691d0e",
+      "value": "90",
+      "context": "Both of you have to have been resident in Canada on December 31, or on the date of death, and you cannot have been living separate and apart for 90 days or more, including December 31, because the relationship broke down.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/pension-income-splitting/eligible-pension-income.html",
+      "sourceName": "Canada Revenue Agency: pension income splitting",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "b179fc592d4c",
+      "value": "50 percent",
+      "context": "If you allocate 50 percent of the income, you allocate 50 percent of the withholding on that income.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/pension-income-splitting/eligible-pension-income.html",
+      "sourceName": "Canada Revenue Agency: pension income splitting",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "403e4f818145",
+      "value": "$200,000",
+      "context": "The fair market value at the start of the year is an example of $200,000.",
+      "kind": "example",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/completing-slips-summaries/t4rsp-t4rif-information-returns/payments/chart-prescribed-factors.html",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "528214146faf",
+      "value": "71",
+      "context": "The age is 71 and the RRIF uses the chart's factor for all other RRIFs, 0.0528 .",
+      "kind": "example",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/completing-slips-summaries/t4rsp-t4rif-information-returns/payments/chart-prescribed-factors.html",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "e27dd8c9ced9",
+      "value": "0.0528",
+      "context": "The age is 71 and the RRIF uses the chart's factor for all other RRIFs, 0.0528 .",
+      "kind": "example",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/completing-slips-summaries/t4rsp-t4rif-information-returns/payments/chart-prescribed-factors.html",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "6759fb533ce3",
+      "value": "$10,560",
+      "context": "Guide T4079 says the minimum is that value times the factor, which is $10,560 in this illustration.",
+      "kind": "example",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/completing-slips-summaries/t4rsp-t4rif-information-returns/payments/chart-prescribed-factors.html",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "a85ae23316b4",
+      "value": "$10,560",
+      "context": "Nothing is withheld on that $10,560.",
+      "kind": "example",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/completing-slips-summaries/t4rsp-t4rif-information-returns/payments/chart-prescribed-factors.html",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "3ae00cba47a7",
+      "value": "$8,000,",
+      "context": "The person also takes one extra amount of $8,000, as a single payment, not as twelve instalments of one request.",
+      "kind": "example",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/completing-slips-summaries/t4rsp-t4rif-information-returns/payments/chart-prescribed-factors.html",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "c4136ba7979e",
+      "value": "20 percent",
+      "context": "The marginal rates of 20 percent and 30 percent are example rates chosen so the gap is visible.",
+      "kind": "example",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/completing-slips-summaries/t4rsp-t4rif-information-returns/payments/chart-prescribed-factors.html",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "8cbb4826c8d8",
+      "value": "30 percent",
+      "context": "The marginal rates of 20 percent and 30 percent are example rates chosen so the gap is visible.",
+      "kind": "example",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/completing-slips-summaries/t4rsp-t4rif-information-returns/payments/chart-prescribed-factors.html",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "c59330f5bc30",
+      "value": "$200,000",
+      "context": "Illustration: one RRIF, example value $200,000 at 71, minimum $10,560, one extra payment of $8,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "c09b63e81588",
+      "value": "71",
+      "context": "Illustration: one RRIF, example value $200,000 at 71, minimum $10,560, one extra payment of $8,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "8a37e7c261a2",
+      "value": "$10,560,",
+      "context": "Illustration: one RRIF, example value $200,000 at 71, minimum $10,560, one extra payment of $8,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "5fc6c0a8f972",
+      "value": "$8,000",
+      "context": "Illustration: one RRIF, example value $200,000 at 71, minimum $10,560, one extra payment of $8,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "868e8696ed3d",
+      "value": "$8,000",
+      "context": "Rule applied to the $8,000 excess Withheld on the excess Withheld on the $10,560 minimum",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "92549ac06c24",
+      "value": "$10,560",
+      "context": "Rule applied to the $8,000 excess Withheld on the excess Withheld on the $10,560 minimum",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "8eb01542a364",
+      "value": "$8,000",
+      "context": "CRA FAQ and RC4157 composite rate. $8,000 is over $5,000 and not over $15,000, so 20 percent. $1,600 $0",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "fd7a9833e4a7",
+      "value": "$5,000",
+      "context": "CRA FAQ and RC4157 composite rate. $8,000 is over $5,000 and not over $15,000, so 20 percent. $1,600 $0",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "3e6693d6654d",
+      "value": "$15,000,",
+      "context": "CRA FAQ and RC4157 composite rate. $8,000 is over $5,000 and not over $15,000, so 20 percent. $1,600 $0",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "9fc10f4a20ff",
+      "value": "20 percent",
+      "context": "CRA FAQ and RC4157 composite rate. $8,000 is over $5,000 and not over $15,000, so 20 percent. $1,600 $0",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "ae98f7e06a1d",
+      "value": "$1,600",
+      "context": "CRA FAQ and RC4157 composite rate. $8,000 is over $5,000 and not over $15,000, so 20 percent. $1,600 $0",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "2101aef7b1f6",
+      "value": "$0",
+      "context": "CRA FAQ and RC4157 composite rate. $8,000 is over $5,000 and not over $15,000, so 20 percent. $1,600 $0",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "30b24b623f2e",
+      "value": "13 percent",
+      "context": "section 103(4) for any province other than Quebec: 13 percent. $1,040 $0",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "8fb540d0414d",
+      "value": "$1,040",
+      "context": "section 103(4) for any province other than Quebec: 13 percent. $1,040 $0",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "51c9d7dbc19b",
+      "value": "$0",
+      "context": "section 103(4) for any province other than Quebec: 13 percent. $1,040 $0",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "5dd3dac9b9ca",
+      "value": "10 percent",
+      "context": "Single payment to a Quebec resident: federal slice 10 percent plus Revenu Qu\u00e9bec's 14 percent. $1,920 $0",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "2c8aee9cdb03",
+      "value": "14 percent",
+      "context": "Single payment to a Quebec resident: federal slice 10 percent plus Revenu Qu\u00e9bec's 14 percent. $1,920 $0",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "ec191f0ef587",
+      "value": "$1,920",
+      "context": "Single payment to a Quebec resident: federal slice 10 percent plus Revenu Qu\u00e9bec's 14 percent. $1,920 $0",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "987f52ebab92",
+      "value": "$0",
+      "context": "Single payment to a Quebec resident: federal slice 10 percent plus Revenu Qu\u00e9bec's 14 percent. $1,920 $0",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "272105449ee4",
+      "value": "$200,000",
+      "context": "What this page adds: on an example RRIF worth $200,000 at 71, the minimum at the published 0.0528 factor is $10,560 and none of it is withheld.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "046dd320fb36",
+      "value": "71",
+      "context": "What this page adds: on an example RRIF worth $200,000 at 71, the minimum at the published 0.0528 factor is $10,560 and none of it is withheld.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "16c525f6a2db",
+      "value": "0.0528",
+      "context": "What this page adds: on an example RRIF worth $200,000 at 71, the minimum at the published 0.0528 factor is $10,560 and none of it is withheld.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "2a50a4ea7d7e",
+      "value": "$10,560",
+      "context": "What this page adds: on an example RRIF worth $200,000 at 71, the minimum at the published 0.0528 factor is $10,560 and none of it is withheld.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "eae338b72a88",
+      "value": "$8,000",
+      "context": "One extra $8,000 is withheld at $1,600 under the CRA's 20 percent band, at $1,040 under the regulation's 13 percent for a province other than Quebec, or at $1,920 on a Quebec single payment.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "bc9d9df9f524",
+      "value": "$1,600",
+      "context": "One extra $8,000 is withheld at $1,600 under the CRA's 20 percent band, at $1,040 under the regulation's 13 percent for a province other than Quebec, or at $1,920 on a Quebec single payment.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "525bcdafe035",
+      "value": "20 percent",
+      "context": "One extra $8,000 is withheld at $1,600 under the CRA's 20 percent band, at $1,040 under the regulation's 13 percent for a province other than Quebec, or at $1,920 on a Quebec single payment.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "cd4d87e10488",
+      "value": "$1,040",
+      "context": "One extra $8,000 is withheld at $1,600 under the CRA's 20 percent band, at $1,040 under the regulation's 13 percent for a province other than Quebec, or at $1,920 on a Quebec single payment.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "f81afb05fa45",
+      "value": "13 percent",
+      "context": "One extra $8,000 is withheld at $1,600 under the CRA's 20 percent band, at $1,040 under the regulation's 13 percent for a province other than Quebec, or at $1,920 on a Quebec single payment.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "6a755ca72dd9",
+      "value": "$1,920",
+      "context": "One extra $8,000 is withheld at $1,600 under the CRA's 20 percent band, at $1,040 under the regulation's 13 percent for a province other than Quebec, or at $1,920 on a Quebec single payment.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "6bac9219764e",
+      "value": "30 percent",
+      "context": "At an example 30 percent marginal rate the tax on the $18,560 gross is $5,568, so the CRA-band withholding of $1,600 leaves $3,968 still to come on the return in this illustration.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "806d76deda05",
+      "value": "$18,560",
+      "context": "At an example 30 percent marginal rate the tax on the $18,560 gross is $5,568, so the CRA-band withholding of $1,600 leaves $3,968 still to come on the return in this illustration.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "68943b5360c8",
+      "value": "$5,568,",
+      "context": "At an example 30 percent marginal rate the tax on the $18,560 gross is $5,568, so the CRA-band withholding of $1,600 leaves $3,968 still to come on the return in this illustration.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "f26619cb5d41",
+      "value": "$1,600",
+      "context": "At an example 30 percent marginal rate the tax on the $18,560 gross is $5,568, so the CRA-band withholding of $1,600 leaves $3,968 still to come on the return in this illustration.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "4e549e78a9ad",
+      "value": "$3,968",
+      "context": "At an example 30 percent marginal rate the tax on the $18,560 gross is $5,568, so the CRA-band withholding of $1,600 leaves $3,968 still to come on the return in this illustration.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "d7321d901c5d",
+      "value": "$10,560",
+      "context": "The gross included in income is $10,560 plus $8,000, which is $18,560.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "428712012ba6",
+      "value": "$8,000,",
+      "context": "The gross included in income is $10,560 plus $8,000, which is $18,560.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "c7a97cebe8f1",
+      "value": "$18,560",
+      "context": "The gross included in income is $10,560 plus $8,000, which is $18,560.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "a6f84ca08784",
+      "value": "30 percent",
+      "context": "At the example 30 percent rate the tax is $5,568.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "67d58c82b487",
+      "value": "$5,568",
+      "context": "At the example 30 percent rate the tax is $5,568.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "769aed634e1d",
+      "value": "$1,600",
+      "context": "Subtract the $1,600 withheld under the CRA band and $3,968 remains.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "ce205f91936d",
+      "value": "$3,968",
+      "context": "Subtract the $1,600 withheld under the CRA band and $3,968 remains.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "5a360e3aa224",
+      "value": "20 percent",
+      "context": "At the example 20 percent rate the tax is $3,712, and $2,112 remains after the same $1,600.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "cafa13d64c2e",
+      "value": "$3,712,",
+      "context": "At the example 20 percent rate the tax is $3,712, and $2,112 remains after the same $1,600.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "0b284e3969f0",
+      "value": "$2,112",
+      "context": "At the example 20 percent rate the tax is $3,712, and $2,112 remains after the same $1,600.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "983a4d83071c",
+      "value": "$1,600",
+      "context": "At the example 20 percent rate the tax is $3,712, and $2,112 remains after the same $1,600.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "f4bd26c2e5be",
+      "value": "20 percent",
+      "context": "The minimum is why a 20 percent example rate, equal to the withholding rate on the excess, still leaves a balance.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "996f59879c93",
+      "value": "$1,920",
+      "context": "The Quebec single-payment withholding of $1,920 covers more of that example 20 percent bill and less of the example 30 percent bill.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "ff81bc6fceef",
+      "value": "20 percent",
+      "context": "The Quebec single-payment withholding of $1,920 covers more of that example 20 percent bill and less of the example 30 percent bill.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "3acfa6128297",
+      "value": "30 percent",
+      "context": "The Quebec single-payment withholding of $1,920 covers more of that example 20 percent bill and less of the example 30 percent bill.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "ee935e741e4f",
+      "value": "$8,000",
+      "context": "Move the same $8,000 into the FAQ's instalment pattern and the rate changes.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "c49fef674f3b",
+      "value": "$8,000",
+      "context": "The FAQ's published case is not this $8,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "0e5af7b18744",
+      "value": "$1,500",
+      "context": "It is $1,500 a month, $18,000 above the minimum, and the answer applies 30 percent to each instalment rather than 10 percent to each $1,500.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "00351f1c5bd5",
+      "value": "$18,000",
+      "context": "It is $1,500 a month, $18,000 above the minimum, and the answer applies 30 percent to each instalment rather than 10 percent to each $1,500.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "2b628ef91311",
+      "value": "30 percent",
+      "context": "It is $1,500 a month, $18,000 above the minimum, and the answer applies 30 percent to each instalment rather than 10 percent to each $1,500.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "2d20e6084f0a",
+      "value": "10 percent",
+      "context": "It is $1,500 a month, $18,000 above the minimum, and the answer applies 30 percent to each instalment rather than 10 percent to each $1,500.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "a7bfa7df9bea",
+      "value": "$18,000",
+      "context": "Thirty percent of that $18,000 is $5,400 of withholding on the excess alone, before any tax on the minimum, which is still withheld at zero.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "a9f4166e467c",
+      "value": "$5,400",
+      "context": "Thirty percent of that $18,000 is $5,400 of withholding on the excess alone, before any tax on the minimum, which is still withheld at zero.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "cb6df9fa5c69",
+      "value": "$4,000,",
+      "context": "A separate extra $4,000, which the FAQ treats as its own request, stays at 10 percent of that $4,000, or $400, and is not automatically bumped to 30 percent because of the monthly series.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "345026099f9d",
+      "value": "10 percent",
+      "context": "A separate extra $4,000, which the FAQ treats as its own request, stays at 10 percent of that $4,000, or $400, and is not automatically bumped to 30 percent because of the monthly series.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "b66730d42ea2",
+      "value": "$400,",
+      "context": "A separate extra $4,000, which the FAQ treats as its own request, stays at 10 percent of that $4,000, or $400, and is not automatically bumped to 30 percent because of the monthly series.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "58f064bd8535",
+      "value": "30 percent",
+      "context": "A separate extra $4,000, which the FAQ treats as its own request, stays at 10 percent of that $4,000, or $400, and is not automatically bumped to 30 percent because of the monthly series.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount."
+      }
+    },
+    {
+      "id": "f9a6af4ace2d",
+      "value": "$1,000,",
+      "context": "It does not subtract section 103(5)'s $1,000, $727, $615, or $552.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-103.html",
+      "sourceName": "Justice Laws: Income Tax Regulations section 103",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "b2b978e43169",
+      "value": "$727,",
+      "context": "It does not subtract section 103(5)'s $1,000, $727, $615, or $552.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-103.html",
+      "sourceName": "Justice Laws: Income Tax Regulations section 103",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "afa1c0d0be79",
+      "value": "$615,",
+      "context": "It does not subtract section 103(5)'s $1,000, $727, $615, or $552.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-103.html",
+      "sourceName": "Justice Laws: Income Tax Regulations section 103",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "10fccc8e5eca",
+      "value": "$552",
+      "context": "It does not subtract section 103(5)'s $1,000, $727, $615, or $552.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-103.html",
+      "sourceName": "Justice Laws: Income Tax Regulations section 103",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "cc37333df2d2",
+      "value": "$290",
+      "context": "It does not subtract the $290 federal pension credit.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2000 \u00d7 0.145 = 290, using the 2025 federal pension income amount and the 2025 lowest rate."
+      }
+    },
+    {
+      "id": "9a214b980b8c",
+      "value": "0.0528",
+      "context": "The 0.0528 factor does not move.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/completing-slips-summaries/t4rsp-t4rif-information-returns/payments/chart-prescribed-factors.html",
+      "sourceName": "Canada Revenue Agency: prescribed RRIF factors",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "bf0b0b23be74",
+      "value": "71",
+      "context": "It is the chart's figure for age 71 in the all-other-RRIFs column.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/completing-slips-summaries/t4rsp-t4rif-information-returns/payments/chart-prescribed-factors.html",
+      "sourceName": "Canada Revenue Agency: prescribed RRIF factors",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "a9f22843a824",
+      "value": "10",
+      "context": "Is the rate 10, 20, and 30 percent, or 7, 13, and 20?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs.html",
+      "sourceName": "Canada Revenue Agency: RRSP/RRIF FAQ, RRIF withholding",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "0dae3463d1e2",
+      "value": "20",
+      "context": "Is the rate 10, 20, and 30 percent, or 7, 13, and 20?",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-103.html",
+      "sourceName": "Justice Laws: Income Tax Regulations section 103",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "ce3b4e1fb322",
+      "value": "30 percent",
+      "context": "Is the rate 10, 20, and 30 percent, or 7, 13, and 20?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs.html",
+      "sourceName": "Canada Revenue Agency: RRSP/RRIF FAQ, RRIF withholding",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "8a12ea01bc19",
+      "value": "13",
+      "context": "Is the rate 10, 20, and 30 percent, or 7, 13, and 20?",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-103.html",
+      "sourceName": "Justice Laws: Income Tax Regulations section 103",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "b79b0165d2fd",
+      "value": "10",
+      "context": "The CRA's FAQ and Guide RC4157 print 10, 20, and 30 percent. section 103(4) prints 7, 13, and 20 percent for any province other than Quebec.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs.html",
+      "sourceName": "Canada Revenue Agency: RRSP/RRIF FAQ, RRIF withholding",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "7a69acc75190",
+      "value": "20",
+      "context": "The CRA's FAQ and Guide RC4157 print 10, 20, and 30 percent. section 103(4) prints 7, 13, and 20 percent for any province other than Quebec.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-103.html",
+      "sourceName": "Justice Laws: Income Tax Regulations section 103",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "c7aa9e82cfda",
+      "value": "30 percent",
+      "context": "The CRA's FAQ and Guide RC4157 print 10, 20, and 30 percent. section 103(4) prints 7, 13, and 20 percent for any province other than Quebec.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs.html",
+      "sourceName": "Canada Revenue Agency: RRSP/RRIF FAQ, RRIF withholding",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "8187f29accf9",
+      "value": "13",
+      "context": "The CRA's FAQ and Guide RC4157 print 10, 20, and 30 percent. section 103(4) prints 7, 13, and 20 percent for any province other than Quebec.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-103.html",
+      "sourceName": "Justice Laws: Income Tax Regulations section 103",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "2dc6bae6bd10",
+      "value": "20 percent",
+      "context": "The CRA's FAQ and Guide RC4157 print 10, 20, and 30 percent. section 103(4) prints 7, 13, and 20 percent for any province other than Quebec.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-103.html",
+      "sourceName": "Justice Laws: Income Tax Regulations section 103",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "f00b7029f831",
+      "value": "25 percent",
+      "context": "Is a non-resident's minimum free of the 25 percent?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4061/nr4-non-resident-tax-withholding-remitting-reporting.html",
+      "sourceName": "Canada Revenue Agency: Guide T4061",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "1a971da9e4b4",
+      "value": "25 percent",
+      "context": "Guide T4061 sets Part XIII tax at 25 percent on taxable amounts, subject to the Act or a treaty, and it has codes for both periodic and lump-sum RRIF payments.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4061/nr4-non-resident-tax-withholding-remitting-reporting.html",
+      "sourceName": "Canada Revenue Agency: Guide T4061",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    }
+  ]
+}

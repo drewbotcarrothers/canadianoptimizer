@@ -403,7 +403,7 @@ export const retirementClusterPosts: RetirementPost[] = [
         <li><a href="/category/retirement/">Retirement hub</a></li>
     </ul>
 
-        <p><strong>Related:</strong> <a href="/blog/rrif-minimum-only-mistake/">Should you only take the RRIF minimum? The tax and OAS math</a></p>
+        <p><strong>Related:</strong> <a href="/blog/rrif-withdrawal-withholding-tax-canada/">RRIF withdrawals and withholding tax</a> &middot; <a href="/blog/rrif-minimum-only-mistake/">Should you only take the RRIF minimum? The tax and OAS math</a></p>
 
     <div class="cta-section">
         <p><strong>The factor is public. The tax on the payment is your return.</strong></p>
@@ -510,7 +510,7 @@ export const retirementClusterPosts: RetirementPost[] = [
         <li><a href="https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html">CRA: MP, RRSP, ALDA, TFSA limits and the YMPE</a></li>
     </ul>
 
-        <p><strong>Related:</strong> <a href="/blog/rrif-minimum-only-mistake/">Should you only take the RRIF minimum? The tax and OAS math</a> &middot; <a href="/blog/seniors-tax-credits-canada/">Tax credits for seniors: age amount, pension amount and more</a> &middot; <a href="/blog/rrsp-at-death-canada/">What happens to your RRSP or RRIF when you die</a></p>
+        <p><strong>Related:</strong> <a href="/blog/rrif-withdrawal-withholding-tax-canada/">RRIF withdrawals and withholding tax: what is held back</a> &middot; <a href="/blog/rrif-minimum-only-mistake/">Should you only take the RRIF minimum? The tax and OAS math</a> &middot; <a href="/blog/seniors-tax-credits-canada/">Tax credits for seniors: age amount, pension amount and more</a> &middot; <a href="/blog/rrsp-at-death-canada/">What happens to your RRSP or RRIF when you die</a></p>
 
     <div class="cta-section">
         <p><strong>The deadline is a date. The tax is the door you pick.</strong></p>
@@ -638,7 +638,7 @@ export const retirementClusterPosts: RetirementPost[] = [
         <li><a href="https://www.canada.ca/en/services/benefits/publicpensions/cpp/amount.html">Canada.ca: CPP payment amounts, including pension sharing</a></li>
     </ul>
 
-        <p><strong>Related:</strong> <a href="/blog/seniors-tax-credits-canada/">Tax credits for seniors: age amount, pension amount and more</a> &middot; <a href="/blog/cpp-pension-sharing-spouses-canada/">CPP pension sharing for spouses and common-law partners</a></p>
+        <p><strong>Related:</strong> <a href="/blog/rrif-withdrawal-withholding-tax-canada/">RRIF withdrawals and the tax withheld above the minimum</a> &middot; <a href="/blog/seniors-tax-credits-canada/">Tax credits for seniors: age amount, pension amount and more</a> &middot; <a href="/blog/cpp-pension-sharing-spouses-canada/">CPP pension sharing for spouses and common-law partners</a></p>
 
     <div class="cta-section">
         <p><strong>The form moves income. The return prices it.</strong></p>
