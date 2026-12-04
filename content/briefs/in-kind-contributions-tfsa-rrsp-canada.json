@@ -1,0 +1,24 @@
+{
+  "slug": "in-kind-contributions-tfsa-rrsp-canada",
+  "title": "Contributing Stocks or ETFs In Kind to a TFSA or RRSP: The Tax Rules",
+  "family": "core",
+  "category": "taxes",
+  "subcategory": "registered-accounts-tax",
+  "targetQuery": "in kind contribution tfsa",
+  "secondaryQueries": [
+    "in kind contribution rrsp capital gain",
+    "loss denied transfer to tfsa",
+    "superficial loss tfsa rebuy",
+    "swap transaction registered plan"
+  ],
+  "infoGain": "Illustration only. The same holding, cost $4,000 and fair market value $6,000, contributed in kind, produces a $2,000 capital gain and a $1,000 taxable capital gain, and uses $6,000 of room. The mirror holding, cost $6,000 and fair market value $4,000, contributed in kind, produces no claimable loss and uses $4,000 of room. Selling that loser for $4,000 and contributing the cash keeps a $2,000 capital loss only if nobody affiliated rebuys the same property inside the 30-calendar-day window.",
+  "money": false,
+  "offers": [],
+  "ebook": "tax-guide",
+  "publishDate": "2026-12-04",
+  "agentChecks": {
+    "2a": { "pass": true, "by": "cloud checker 2026-12-04 b (fresh)", "on": "2026-12-04", "note": "The paragraph under the hook answers with a TFSA disposition at fair market value, gain reported, loss denied, room equal to fair market value, and an RRSP contribution measured at fair market value with the loss made nil by the Act. Each question H2 and each FAQ opens with the answer. The hook no longer applies the TFSA reporting sentence to the RRSP." },
+    "4a": { "pass": true, "by": "cloud checker 2026-12-04 b (fresh)", "on": "2026-12-04", "note": "No invented quotes, first-person experience, tests, or statistics. The three paths are labelled an illustration holding. The RRSP gain-reporting sentence that T4040 does not print was removed from the FAQ." },
+    "6a": { "pass": true, "by": "cloud checker 2026-12-04 b (fresh)", "on": "2026-12-04", "note": "Not a money page. No offer markers and no product picks." }
+  }
+}

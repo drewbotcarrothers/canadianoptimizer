@@ -214,6 +214,8 @@ export const oct2026TaxPostsC = [
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/rrif-withdrawal-withholding-tax-canada/">RRIF withdrawals and withholding tax above the minimum</a> &middot; <a href="/blog/rrsp-to-rrif-conversion/">Converting an RRSP to a RRIF</a> &middot; <a href="/blog/quarterly-tax-instalments/">Quarterly tax instalments</a></p>
+
     ${footer}
 
 </div>`

@@ -1,0 +1,24 @@
+{
+  "slug": "rrsp-overcontribution-penalty-canada",
+  "title": "RRSP Over-Contribution: The $2,000 Buffer, 1% Tax and How to Fix It",
+  "family": "core",
+  "category": "taxes",
+  "subcategory": "registered-accounts-tax",
+  "targetQuery": "rrsp over contribution penalty",
+  "secondaryQueries": [
+    "rrsp excess contribution tax",
+    "t1-ovp filing deadline",
+    "form t3012a unused rrsp contributions",
+    "rc2503 waiver rrsp excess"
+  ],
+  "infoGain": "A labelled month-by-month illustration of the 1% tax on a $6,000 taxable excess, using the CRA's published rule, plus a which-form table for T1-OVP, T1-OVP-S, T3012A, T746 and RC2503.",
+  "money": false,
+  "offers": [],
+  "ebook": "tax-guide",
+  "publishDate": "2026-12-04",
+  "agentChecks": {
+    "2a": { "pass": true, "by": "cloud checker 2026-12-04 a (fresh)", "on": "2026-12-04", "note": "The lead is a direct answer (74 words). Each question H2 and each FAQ answer opens with the answer." },
+    "4a": { "pass": true, "by": "cloud checker 2026-12-04 a (fresh)", "on": "2026-12-04", "note": "No invented quotes, tests, or first-person experience. Jonah is labelled as an illustration." },
+    "6a": { "pass": true, "by": "cloud checker 2026-12-04 a (fresh)", "on": "2026-12-04", "note": "N/A: not a money page. No offers and no pick list." }
+  }
+}

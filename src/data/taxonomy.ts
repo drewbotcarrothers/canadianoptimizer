@@ -592,8 +592,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "The guides cover employee deductions, the credits people most often miss, medical expenses, charitable donations (including donating securities), family credits, and the income-splitting tools that are still allowed between spouses. Each one names the tax year, links the CRA page that sets the rule, and shows a worked example so you can see the dollar effect before you file.",
       "If you are filing for a family or a retiree, read the credits guides together: several claims can be transferred or pooled, and the order you claim them in changes the total.",
     ],
-    decisions: ["Which deductions and credits can I claim this year?", "Is a deduction or a credit worth more to me?", "Can I deduct a move, or a required home office, and what is the claim limited to?", "Should my spouse or I claim medical expenses and donations?", "Which income-splitting moves are still allowed?", "Who can I claim the Canada caregiver credit for, and which line is it?", "Who has to claim the child care expense deduction?", "Should I claim, transfer, or carry forward a tuition credit?"],
-    startHere: ["canada-caregiver-credit-canada", "child-care-expense-deduction-canada", "moving-expenses-deduction-canada", "home-office-expenses-employees-canada", "tuition-tax-credit-canada", "missed-tax-credits", "tax-deductions-employees", "tax-deduction-checklist", "medical-expense-tax-credit-canada", "charitable-donation-tax-credit-canada", "seniors-tax-credits-canada"],
+    decisions: ["Which deductions and credits can I claim this year?", "Is a deduction or a credit worth more to me?", "Can I deduct a move, or a required home office, and what is the claim limited to?", "Should my spouse or I claim medical expenses and donations?", "Which income-splitting moves are still allowed?", "Who can I claim the Canada caregiver credit for, and which line is it?", "Who has to claim the child care expense deduction?", "Should I claim, transfer, or carry forward a tuition credit?", "Who can claim the home buyers' amount, and what is a full claim worth?"],
+    startHere: ["first-time-home-buyers-tax-credit-canada", "canada-caregiver-credit-canada", "child-care-expense-deduction-canada", "moving-expenses-deduction-canada", "home-office-expenses-employees-canada", "tuition-tax-credit-canada", "missed-tax-credits", "tax-deductions-employees", "tax-deduction-checklist", "medical-expense-tax-credit-canada", "charitable-donation-tax-credit-canada", "seniors-tax-credits-canada"],
   },
   "taxes/registered-accounts-tax": {
     intro: [
@@ -601,8 +601,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Use the comparison guide first if you are deciding where the next dollar goes. Then read the account you picked: the RRSP playbook, TFSA strategies, the FHSA guide, spousal RRSPs and the withdrawal-tax guide each explain one account in depth, with the limits for the year named and linked to the CRA.",
       "Over-contributions are the most expensive mistake in this hub, so the penalty guide shows how the monthly tax is calculated and how to fix it before it compounds.",
     ],
-    decisions: ["Should my next dollar go to an RRSP, TFSA or FHSA?", "How much contribution room do I have, and where do I find it?", "Can a January or February contribution count for last year?", "What tax do I pay when I withdraw?", "How do I fix an over-contribution before the penalty grows?", "Can I withdraw RRSP money for school under the Lifelong Learning Plan, and when do repayments start?"],
-    startHere: ["lifelong-learning-plan-llp-canada", "rrsp-vs-tfsa-vs-fhsa", "contribution-limits", "rrsp-deduction-limit-explained", "rrsp-deadline-first-60-days", "rrsp-playbook", "tfsa-strategies", "fhsa-guide"],
+    decisions: ["Should my next dollar go to an RRSP, TFSA or FHSA?", "How much contribution room do I have, and where do I find it?", "Can a January or February contribution count for last year?", "What tax do I pay when I withdraw?", "How do I fix an over-contribution before the penalty grows?", "Can I withdraw RRSP money for school under the Lifelong Learning Plan, and when do repayments start?", "What happens to an FHSA if I never buy a home?", "What tax applies if I contribute shares or ETFs in kind to a TFSA or RRSP?"],
+    startHere: ["fhsa-transfer-to-rrsp-canada", "in-kind-contributions-tfsa-rrsp-canada", "rrsp-overcontribution-penalty-canada", "lifelong-learning-plan-llp-canada", "rrsp-vs-tfsa-vs-fhsa", "contribution-limits", "rrsp-deduction-limit-explained", "rrsp-deadline-first-60-days", "rrsp-playbook", "tfsa-strategies", "fhsa-guide"],
   },
   "taxes/investment-tax": {
     intro: [
@@ -610,8 +610,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "The guides in this hub walk through capital gains and how to calculate them, tax-efficient investing in taxable accounts, crypto (capital versus business income), and RSUs and stock options from an employer. Each rule is tied to the CRA page for the tax year named, with worked numbers so you can check your own situation.",
       "Reporting a sale on the return is covered in the CRA forms hub; account choice and asset location are covered in the Investing hub.",
     ],
-    decisions: ["How is a capital gain calculated and reported?", "How do I carry a net capital loss back or forward?", "How does the principal residence exemption work when I sell a home or a cottage?", "Which investments belong in a taxable account?", "How are my RSUs or stock options taxed?", "Is my crypto activity capital or business income?"],
-    startHere: ["capital-loss-carryforward-canada", "principal-residence-exemption-canada", "capital-gains-tax-canada", "tax-efficient-investing", "rsu-stock-options-tax-canada", "crypto-tax-canada"],
+    decisions: ["How is a capital gain calculated and reported?", "How do I carry a net capital loss back or forward?", "Do I have to file Form T1135 for foreign property?", "How is interest on a GIC or savings account taxed, and when is a compound GIC reported?", "Does giving listed shares or fund units to charity zero the capital gain?", "Does selling a home within 365 days make the profit business income?", "How does the principal residence exemption work when I sell a home or a cottage?", "Which investments belong in a taxable account?", "How are my RSUs or stock options taxed?", "Is my crypto activity capital or business income?"],
+    startHere: ["foreign-property-t1135-canada", "interest-income-tax-canada", "donating-securities-capital-gains-canada", "property-flipping-rule-canada", "capital-loss-carryforward-canada", "principal-residence-exemption-canada", "capital-gains-tax-canada", "tax-efficient-investing", "rsu-stock-options-tax-canada", "crypto-tax-canada"],
   },
   "taxes/self-employed-business-tax": {
     intro: [
@@ -637,8 +637,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the deadlines and the tax calendar, then pick filing software. The record-keeping and audit guides explain what the CRA can ask for and how long to keep it, and the year-end checklist lists the moves that must happen by December 31. Each date is tied to the CRA page for the year named.",
       "If something on a filed return was wrong, the guides on changing a return and working with a tax professional explain your options before interest builds.",
     ],
-    decisions: ["When is my return due, and when is the balance due?", "What if I cannot pay the balance by the due date?", "Which tax software fits my return?", "What records do I keep, and for how long?", "What should I do if the CRA reviews or audits me?", "How do I register for and use my CRA account?", "How do I fix a return the CRA has already assessed?", "How do I object to an assessment, and how is a late-filing penalty calculated?"],
-    startHere: ["cra-payment-arrangement-tax-debt-canada", "cra-notice-of-objection", "late-filing-penalty-canada", "cra-taxpayer-relief-penalties-interest", "cra-deadlines", "tax-planning-calendar", "best-tax-software", "cra-my-account-guide", "change-tax-return-refile-t1-adj", "tax-record-keeping", "cra-audit-guide"],
+    decisions: ["When is my return due, and when is the balance due?", "What if I cannot pay the balance by the due date?", "Which tax software fits my return?", "What records do I keep, and for how long?", "What should I do if the CRA reviews or audits me?", "How do I register for and use my CRA account?", "How do I fix a return the CRA has already assessed?", "How do I object to an assessment, and how is a late-filing penalty calculated?", "Can the Voluntary Disclosures Program fix a past mistake the CRA has not assessed?"],
+    startHere: ["voluntary-disclosures-program-canada", "cra-payment-arrangement-tax-debt-canada", "cra-notice-of-objection", "late-filing-penalty-canada", "cra-taxpayer-relief-penalties-interest", "cra-deadlines", "tax-planning-calendar", "best-tax-software", "cra-my-account-guide", "change-tax-return-refile-t1-adj", "tax-record-keeping", "cra-audit-guide"],
   },
   "taxes/forms-slips": {
     intro: [
@@ -781,8 +781,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the withdrawal strategy guide, then the RRSP-to-RRIF conversion and RRIF minimum guides. The meltdown, bucket and annuity guides cover the main strategies, and pension income splitting shows how couples can share income on the return. Rules link to the CRA for the year named.",
       "CPP and OAS timing has its own hub, because the start date interacts with every withdrawal decision here.",
     ],
-    decisions: ["Which account should I draw from first?", "When should I convert my RRSP to a RRIF?", "Should I take only the RRIF minimum?", "Can my spouse and I split pension income?"],
-    startHere: ["retirement-withdrawal-strategy", "rrsp-to-rrif-conversion", "rrif-minimum-withdrawal", "rrsp-meltdown-strategy", "pension-income-splitting-canada", "rrif-minimum-only-mistake"],
+    decisions: ["Which account should I draw from first?", "When should I convert my RRSP to a RRIF?", "Should I take only the RRIF minimum?", "How much tax is withheld on a RRIF payment above the minimum?", "Can my spouse and I split pension income?"],
+    startHere: ["rrif-withdrawal-withholding-tax-canada", "retirement-withdrawal-strategy", "rrsp-to-rrif-conversion", "rrif-minimum-withdrawal", "rrsp-meltdown-strategy", "pension-income-splitting-canada", "rrif-minimum-only-mistake"],
   },
   "retirement/pensions-lira": {
     intro: [

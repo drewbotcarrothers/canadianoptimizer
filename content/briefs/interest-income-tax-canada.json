@@ -1,0 +1,24 @@
+{
+  "slug": "interest-income-tax-canada",
+  "title": "How Interest Income Is Taxed in Canada: GICs, HISAs, Bonds and T5s",
+  "family": "core",
+  "category": "taxes",
+  "subcategory": "investment-tax",
+  "targetQuery": "how is interest income taxed canada",
+  "secondaryQueries": [
+    "compound GIC accrued interest anniversary day",
+    "T5 slip under $50 still report",
+    "line 12100 interest income",
+    "interest income TFSA RRSP FHSA"
+  ],
+  "infoGain": "An illustration 4 percent yield, federal tax only, using the 2026 federal brackets: 3.44 percent kept at 14 percent, 3.18 percent at 20.5 percent, 2.96 percent at 26 percent, 2.84 percent at 29 percent, and 2.68 percent at 33 percent, plus a two-year accrual on an illustration $10,000 compound GIC using the CRA's July 1, 2024 example dates.",
+  "money": false,
+  "offers": [],
+  "ebook": "tax-guide",
+  "publishDate": "2026-12-04",
+  "agentChecks": {
+    "2a": { "pass": true, "by": "cloud checker 2026-12-04 c (fresh)", "on": "2026-12-04", "note": "The opening paragraph and every question H2 and FAQ H3 start with the answer, including that interest under $50 is still reported, that a compound GIC does not wait until maturity, that a joint GIC is not always split in half, and that 2027 brackets are not published." },
+    "4a": { "pass": true, "by": "cloud checker 2026-12-04 c (fresh)", "on": "2026-12-04", "note": "No invented quotes, experience, tests, or statistics. The 4 percent rate and the $10,000 GIC are labelled illustrations. After-tax yields are labelled federal only. The FHSA paragraph stays inside the reporting page, including security for a loan, and does not claim interest is exempt beyond that page." },
+    "6a": { "pass": null, "by": "cloud checker 2026-12-04 c (fresh)", "on": "2026-12-04", "note": "Not a money page. No picks and no offer markers." }
+  }
+}

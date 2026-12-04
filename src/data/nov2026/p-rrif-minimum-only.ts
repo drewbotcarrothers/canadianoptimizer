@@ -240,6 +240,8 @@ const content = `<div class="container">
         <a href="/ebooks/retirement-guide/" class="cta-button">See the Retirement Guide</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/rrif-withdrawal-withholding-tax-canada/">RRIF withdrawals and withholding tax</a> &middot; <a href="/blog/rrif-minimum-withdrawal/">RRIF minimum withdrawals</a> &middot; <a href="/blog/pension-income-splitting-canada/">Pension income splitting</a></p>
+
     ${batchFooter(D, 'Retirement', disclaimer, UPDATED)}
 
 </div>`;

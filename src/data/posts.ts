@@ -31,6 +31,7 @@ import { batch20261130Posts } from './nov2026/batch-2026-11-30';
 import { batch20261201Posts } from './nov2026/batch-2026-12-01';
 import { batch20261202Posts } from './nov2026/batch-2026-12-02';
 import { batch20261203Posts } from './nov2026/batch-2026-12-03';
+import { batch20261204Posts } from './nov2026/batch-2026-12-04';
 
 const allPosts: BlogPostRecord[] = [
   {
@@ -1385,7 +1386,7 @@ const allPosts: BlogPostRecord[] = [
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/capital-loss-carryforward-canada/">Net capital losses: carry back, carry forward, and claim</a></p>
+    <p><strong>Related:</strong> <a href="/blog/capital-loss-carryforward-canada/">Net capital losses: carry back, carry forward, and claim</a> &middot; <a href="/blog/in-kind-contributions-tfsa-rrsp-canada/">Contributing stocks or ETFs in kind to a TFSA or RRSP</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about capital losses and the superficial loss rule for Canadian individuals. It is not tax, legal, or investment advice. The rule is statutory, the identical-property test is factual, and settlement calendars change. Examples are illustrations, not instructions for a particular holding. Figures and dates were checked November 10, 2026. Confirm with a tax professional before you realize a large loss or involve a spouse or a corporation.</p>
@@ -4330,7 +4331,7 @@ const allPosts: BlogPostRecord[] = [
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/how-to-open-tfsa/">How to open a TFSA in Canada, step by step</a> &middot; <a href="/blog/tfsa-withdrawal-rules/">TFSA withdrawal rules: when your room comes back</a> &middot; <a href="/blog/rrsp-or-tfsa-by-income/">RRSP or TFSA by income: the 2026 answer at 12 income levels</a></p>
+    <p><strong>Related:</strong> <a href="/blog/how-to-open-tfsa/">How to open a TFSA in Canada, step by step</a> &middot; <a href="/blog/tfsa-withdrawal-rules/">TFSA withdrawal rules: when your room comes back</a> &middot; <a href="/blog/rrsp-or-tfsa-by-income/">RRSP or TFSA by income: the 2026 answer at 12 income levels</a> &middot; <a href="/blog/in-kind-contributions-tfsa-rrsp-canada/">Contributing stocks or ETFs in kind to a TFSA or RRSP</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about the Tax-Free Savings Account for the 2026 planning year. It is not tax advice for your file. Contribution limits are set by the Department of Finance and administered by the Canada Revenue Agency; confirm your room in CRA My Account before you contribute. Dollar figures cited as this site’s planning totals should be checked against the CRA’s official TFSA dollar limit for 2026. Rules on attribution, superficial losses, withholding tax, and successor holders are summarized, not reproduced in full.</p>
@@ -8180,6 +8181,8 @@ const allPosts: BlogPostRecord[] = [
             <a href="https://canadianoptimizer.com/ebooks/" class="cta-button">Get the Playbook (Free PDF)</a>
         </div>
 
+    <p><strong>Related:</strong> <a href="/blog/fhsa-transfer-to-rrsp-canada/">Moving an unused FHSA to an RRSP: deadlines and tax</a></p>
+
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This article is for educational purposes only and does not constitute financial advice. Consult with a tax professional or financial advisor to determine the best strategy for your specific situation. FHSA rules and contribution limits may change; verify current limits with the Canada Revenue Agency (CRA).</p>
 <p><strong>About the Author:</strong> Andrew is a financial educator specializing in tax-advantaged savings strategies for Canadians. This guide reflects 2026 FHSA regulations and contribution limits.</p>
@@ -8731,7 +8734,7 @@ const allPosts: BlogPostRecord[] = [
             <a href="https://canadianoptimizer.com/ebooks/" class="cta-button">Get the Free Checklist</a>
         </div>
 
-    <p><strong>Related:</strong> <a href="/blog/rrsp-or-tfsa-by-income/">RRSP or TFSA by income: the 2026 answer at 12 income levels</a> &middot; <a href="/blog/how-to-open-tfsa/">How to open a TFSA in Canada, step by step</a></p>
+    <p><strong>Related:</strong> <a href="/blog/rrsp-or-tfsa-by-income/">RRSP or TFSA by income: the 2026 answer at 12 income levels</a> &middot; <a href="/blog/how-to-open-tfsa/">How to open a TFSA in Canada, step by step</a> &middot; <a href="/blog/fhsa-transfer-to-rrsp-canada/">Moving an unused FHSA to an RRSP: deadlines and tax</a></p>
 
     <div class="article-footer">
         <p>
@@ -12739,7 +12742,7 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
             <a href="https://canadianoptimizer.com/ebooks/" class="cta-button">Download the Complete Tax & Investment Ebook</a>
         </div>
 
-    <p><strong>Related:</strong> <a href="/blog/capital-loss-carryforward-canada/">Net capital losses: carry back, carry forward, and claim</a></p>
+    <p><strong>Related:</strong> <a href="/blog/capital-loss-carryforward-canada/">Net capital losses: carry back, carry forward, and claim</a> &middot; <a href="/blog/foreign-property-t1135-canada/">Form T1135: reporting foreign property over $100,000</a> &middot; <a href="/blog/interest-income-tax-canada/">How interest income is taxed in Canada</a> &middot; <a href="/blog/donating-securities-capital-gains-canada/">Donating stocks or ETFs to charity</a></p>
 
     <div class="article-footer">
         <h3>About the Author</h3>
@@ -22227,7 +22230,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/principal-residence-exemption-canada/">Principal residence exemption: how it works and how to report a sale</a></p>
+    <p><strong>Related:</strong> <a href="/blog/principal-residence-exemption-canada/">Principal residence exemption: how it works and how to report a sale</a> &middot; <a href="/blog/property-flipping-rule-canada/">The residential property flipping rule: a sale within 365 days</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about the principal residence exemption and rental conversions for Canadian residents. It is not tax or legal advice. Subsection 45(2), subsection 45(3), the ordinarily-inhabited test, and CRA's administrative positions on partial changes in use are fact-specific and can change. The dollar example is an illustration of the inclusion arithmetic, not a prediction of price or of your tax. Have a CPA file the election and the designation for your property.</p>
@@ -22644,7 +22647,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/land-transfer-tax-ontario/">Ontario land transfer tax: rates, Toronto tax and refunds</a> &middot; <a href="/blog/property-transfer-tax-bc/">BC property transfer tax: rates, exemptions and price cliffs</a> &middot; <a href="/blog/welcome-tax-quebec/">Quebec welcome tax: how the transfer duty is calculated</a></p>
+    <p><strong>Related:</strong> <a href="/blog/land-transfer-tax-ontario/">Ontario land transfer tax: rates, Toronto tax and refunds</a> &middot; <a href="/blog/property-transfer-tax-bc/">BC property transfer tax: rates, exemptions and price cliffs</a> &middot; <a href="/blog/welcome-tax-quebec/">Quebec welcome tax: how the transfer duty is calculated</a> &middot; <a href="/blog/fhsa-transfer-to-rrsp-canada/">Moving an unused FHSA to an RRSP: deadlines and tax</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about the order of FHSA, TFSA, and Home Buyers' Plan withdrawals for a first home in Canada. It is not tax, legal, or mortgage advice. Contribution limits, the HBP maximum, repayment timing, and qualifying-withdrawal conditions change. Figures described as "has been" are there so you will confirm them. The couple in the example is an illustration of sequencing, not a savings target. Confirm RC725 timing with your issuer and cash to close with your lawyer.</p>
@@ -27475,6 +27478,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
   ...batch20261201Posts,
   ...batch20261202Posts,
   ...batch20261203Posts,
+  ...batch20261204Posts,
 
 ];
 
