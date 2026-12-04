@@ -602,7 +602,7 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Over-contributions are the most expensive mistake in this hub, so the penalty guide shows how the monthly tax is calculated and how to fix it before it compounds.",
     ],
     decisions: ["Should my next dollar go to an RRSP, TFSA or FHSA?", "How much contribution room do I have, and where do I find it?", "Can a January or February contribution count for last year?", "What tax do I pay when I withdraw?", "How do I fix an over-contribution before the penalty grows?", "Can I withdraw RRSP money for school under the Lifelong Learning Plan, and when do repayments start?"],
-    startHere: ["lifelong-learning-plan-llp-canada", "rrsp-vs-tfsa-vs-fhsa", "contribution-limits", "rrsp-deduction-limit-explained", "rrsp-deadline-first-60-days", "rrsp-playbook", "tfsa-strategies", "fhsa-guide"],
+    startHere: ["lifelong-learning-plan-llp-canada", "rrsp-overcontribution-penalty-canada", "rrsp-vs-tfsa-vs-fhsa", "contribution-limits", "rrsp-deduction-limit-explained", "rrsp-deadline-first-60-days", "rrsp-playbook", "tfsa-strategies", "fhsa-guide"],
   },
   "taxes/investment-tax": {
     intro: [
@@ -637,8 +637,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the deadlines and the tax calendar, then pick filing software. The record-keeping and audit guides explain what the CRA can ask for and how long to keep it, and the year-end checklist lists the moves that must happen by December 31. Each date is tied to the CRA page for the year named.",
       "If something on a filed return was wrong, the guides on changing a return and working with a tax professional explain your options before interest builds.",
     ],
-    decisions: ["When is my return due, and when is the balance due?", "What if I cannot pay the balance by the due date?", "Which tax software fits my return?", "What records do I keep, and for how long?", "What should I do if the CRA reviews or audits me?", "How do I register for and use my CRA account?", "How do I fix a return the CRA has already assessed?", "How do I object to an assessment, and how is a late-filing penalty calculated?"],
-    startHere: ["cra-payment-arrangement-tax-debt-canada", "cra-notice-of-objection", "late-filing-penalty-canada", "cra-taxpayer-relief-penalties-interest", "cra-deadlines", "tax-planning-calendar", "best-tax-software", "cra-my-account-guide", "change-tax-return-refile-t1-adj", "tax-record-keeping", "cra-audit-guide"],
+    decisions: ["When is my return due, and when is the balance due?", "What if I cannot pay the balance by the due date?", "Which tax software fits my return?", "What records do I keep, and for how long?", "What should I do if the CRA reviews or audits me?", "How do I register for and use my CRA account?", "How do I fix a return the CRA has already assessed?", "How do I object to an assessment, and how is a late-filing penalty calculated?", "Can the Voluntary Disclosures Program fix a past mistake the CRA has not assessed?"],
+    startHere: ["voluntary-disclosures-program-canada", "cra-payment-arrangement-tax-debt-canada", "cra-notice-of-objection", "late-filing-penalty-canada", "cra-taxpayer-relief-penalties-interest", "cra-deadlines", "tax-planning-calendar", "best-tax-software", "cra-my-account-guide", "change-tax-return-refile-t1-adj", "tax-record-keeping", "cra-audit-guide"],
   },
   "taxes/forms-slips": {
     intro: [

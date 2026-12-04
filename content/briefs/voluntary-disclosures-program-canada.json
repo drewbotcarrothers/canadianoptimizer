@@ -1,0 +1,23 @@
+{
+  "slug": "voluntary-disclosures-program-canada",
+  "title": "CRA Voluntary Disclosures Program: How to Fix Past Tax Mistakes",
+  "family": "core",
+  "category": "taxes",
+  "subcategory": "filing-cra",
+  "targetQuery": "cra voluntary disclosures program",
+  "secondaryQueries": [
+    "cra vdp general relief partial relief",
+    "form rc199 voluntary disclosure",
+    "vdp vs taxpayer relief vs objection"
+  ],
+  "infoGain": "A decision table sorting the VDP, Change my return, taxpayer relief and a notice of objection from the CRA pages current on December 4, 2026, including the October 1, 2025 relief tiers.",
+  "money": false,
+  "offers": [],
+  "ebook": "tax-guide",
+  "publishDate": "2026-12-04",
+  "agentChecks": {
+    "2a": { "pass": true, "by": "drafter a", "on": "2026-12-04", "note": "direct answer and each question heading open with the answer" },
+    "4a": { "pass": true, "by": "drafter a", "on": "2026-12-04", "note": "no invented quotes, experience, tests or review claims" },
+    "6a": { "pass": null, "by": "", "on": "", "note": "not a money page" }
+  }
+}

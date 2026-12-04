@@ -744,7 +744,7 @@ export const taxesClusterPosts: TaxPost[] = [
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/tfsa-withdrawal-rules/">TFSA withdrawal rules: when your room comes back</a> &middot; <a href="/blog/investing-when-leaving-canada-tfsa-rrsp/">Leaving Canada? What happens to your TFSA, RRSP and investments</a></p>
+    <p><strong>Related:</strong> <a href="/blog/rrsp-overcontribution-penalty-canada/">RRSP over-contribution: the $2,000 buffer, the 1% tax and how to fix it</a> &middot; <a href="/blog/tfsa-withdrawal-rules/">TFSA withdrawal rules: when your room comes back</a> &middot; <a href="/blog/investing-when-leaving-canada-tfsa-rrsp/">Leaving Canada? What happens to your TFSA, RRSP and investments</a></p>
 
     ${footer(published, 'November 27, 2026')}
 
@@ -990,6 +990,8 @@ export const taxesClusterPosts: TaxPost[] = [
         <p>Room, brackets, and the withdrawal order are the rest of the plan. The 2026 tax guide is the filing side, $49 CAD.</p>
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
+
+    <p><strong>Related:</strong> <a href="/blog/rrsp-overcontribution-penalty-canada/">RRSP over-contribution: the $2,000 buffer, the 1% tax and how to fix it</a></p>
 
     ${footer(published)}
 
