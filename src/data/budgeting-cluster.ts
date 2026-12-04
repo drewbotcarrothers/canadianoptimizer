@@ -717,6 +717,10 @@ export const budgetingClusterPosts: BudgetPost[] = [
 </div>`
   ),
     updated: '2026-12-03',
+    youtubeId: 'EaE5F5MFmLA',
+    youtubeTitle: 'Does a GIC Ladder Cost You $75?',
+    youtubeUploadDate: '2026-12-04T09:27:01-05:00',
+    youtubeDuration: 'PT5M46S',
   },
 
   budgetPost(
