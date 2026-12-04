@@ -592,8 +592,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "The guides cover employee deductions, the credits people most often miss, medical expenses, charitable donations (including donating securities), family credits, and the income-splitting tools that are still allowed between spouses. Each one names the tax year, links the CRA page that sets the rule, and shows a worked example so you can see the dollar effect before you file.",
       "If you are filing for a family or a retiree, read the credits guides together: several claims can be transferred or pooled, and the order you claim them in changes the total.",
     ],
-    decisions: ["Which deductions and credits can I claim this year?", "Is a deduction or a credit worth more to me?", "Can I deduct a move, or a required home office, and what is the claim limited to?", "Should my spouse or I claim medical expenses and donations?", "Which income-splitting moves are still allowed?", "Who can I claim the Canada caregiver credit for, and which line is it?", "Who has to claim the child care expense deduction?", "Should I claim, transfer, or carry forward a tuition credit?"],
-    startHere: ["canada-caregiver-credit-canada", "child-care-expense-deduction-canada", "moving-expenses-deduction-canada", "home-office-expenses-employees-canada", "tuition-tax-credit-canada", "missed-tax-credits", "tax-deductions-employees", "tax-deduction-checklist", "medical-expense-tax-credit-canada", "charitable-donation-tax-credit-canada", "seniors-tax-credits-canada"],
+    decisions: ["Which deductions and credits can I claim this year?", "Is a deduction or a credit worth more to me?", "Can I deduct a move, or a required home office, and what is the claim limited to?", "Should my spouse or I claim medical expenses and donations?", "Which income-splitting moves are still allowed?", "Who can I claim the Canada caregiver credit for, and which line is it?", "Who has to claim the child care expense deduction?", "Should I claim, transfer, or carry forward a tuition credit?", "Who can claim the home buyers' amount, and what is a full claim worth?"],
+    startHere: ["first-time-home-buyers-tax-credit-canada", "canada-caregiver-credit-canada", "child-care-expense-deduction-canada", "moving-expenses-deduction-canada", "home-office-expenses-employees-canada", "tuition-tax-credit-canada", "missed-tax-credits", "tax-deductions-employees", "tax-deduction-checklist", "medical-expense-tax-credit-canada", "charitable-donation-tax-credit-canada", "seniors-tax-credits-canada"],
   },
   "taxes/registered-accounts-tax": {
     intro: [
@@ -781,8 +781,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the withdrawal strategy guide, then the RRSP-to-RRIF conversion and RRIF minimum guides. The meltdown, bucket and annuity guides cover the main strategies, and pension income splitting shows how couples can share income on the return. Rules link to the CRA for the year named.",
       "CPP and OAS timing has its own hub, because the start date interacts with every withdrawal decision here.",
     ],
-    decisions: ["Which account should I draw from first?", "When should I convert my RRSP to a RRIF?", "Should I take only the RRIF minimum?", "Can my spouse and I split pension income?"],
-    startHere: ["retirement-withdrawal-strategy", "rrsp-to-rrif-conversion", "rrif-minimum-withdrawal", "rrsp-meltdown-strategy", "pension-income-splitting-canada", "rrif-minimum-only-mistake"],
+    decisions: ["Which account should I draw from first?", "When should I convert my RRSP to a RRIF?", "Should I take only the RRIF minimum?", "How much tax is withheld on a RRIF payment above the minimum?", "Can my spouse and I split pension income?"],
+    startHere: ["rrif-withdrawal-withholding-tax-canada", "retirement-withdrawal-strategy", "rrsp-to-rrif-conversion", "rrif-minimum-withdrawal", "rrsp-meltdown-strategy", "pension-income-splitting-canada", "rrif-minimum-only-mistake"],
   },
   "retirement/pensions-lira": {
     intro: [

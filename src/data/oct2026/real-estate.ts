@@ -215,6 +215,8 @@ export const oct2026RealEstatePosts = [
         <li><a href="https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4028/gst-hst-new-housing-rebate.html">CRA Guide RC4028: GST/HST new housing rebate</a></li>
     </ul>
 
+    <p><strong>Related:</strong> <a href="/blog/first-time-home-buyers-tax-credit-canada/">First-time home buyers' tax credit on line 31270</a> &middot; <a href="/blog/first-time-home-buyer-guide-canada/">First-time home buyer guide</a> &middot; <a href="/blog/home-buyers-plan-hbp-guide/">Home Buyers' Plan</a></p>
+
     ${footer}
 
 </div>`,

@@ -1,0 +1,24 @@
+{
+  "slug": "first-time-home-buyers-tax-credit-canada",
+  "title": "First-Time Home Buyers' Tax Credit: Who Qualifies and How to Claim",
+  "family": "core",
+  "category": "taxes",
+  "subcategory": "credits-deductions",
+  "targetQuery": "first time home buyers tax credit",
+  "secondaryQueries": [
+    "home buyers amount line 31270",
+    "first-time home buyer tax credit eligibility",
+    "home buyers amount disability",
+    "split home buyers amount spouses"
+  ],
+  "infoGain": "Labelled four-buyer illustration for a 2025 acquisition: a single buyer and a couple splitting one $10,000 claim each reach a federal credit of $1,450 at 14.5 percent, not $1,450 per person; a buyer who lived in an owned home in 2024 can still qualify for a related person eligible for the disability tax credit if the home is more accessible; a buyer who last lived in an owned home in 2020 is outside the 2021-to-2025 window.",
+  "money": false,
+  "offers": [],
+  "ebook": "tax-guide",
+  "publishDate": "2026-12-04",
+  "agentChecks": {
+    "2a": { "pass": true, "by": "cloud checker 2026-12-04 e (fresh)", "on": "2026-12-04", "note": "The opening paragraph answers what the credit is and what it is worth. Each question H2 opens with the answer." },
+    "4a": { "pass": true, "by": "cloud checker 2026-12-04 e (fresh)", "on": "2026-12-04", "note": "No invented quotes, tests, or experience. The four buyers are labelled as an illustration. The first-person I in the body is a test the reader might apply, and the FAQ heading I owned a home is the reader's question." },
+    "6a": { "pass": true, "by": "cloud checker 2026-12-04 e (fresh)", "on": "2026-12-04", "note": "Not a money page. No offers and no product picks." }
+  }
+}
