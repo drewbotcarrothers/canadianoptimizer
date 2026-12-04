@@ -1,0 +1,24 @@
+{
+  "slug": "in-kind-contributions-tfsa-rrsp-canada",
+  "title": "Contributing Stocks or ETFs In Kind to a TFSA or RRSP: The Tax Rules",
+  "family": "core",
+  "category": "taxes",
+  "subcategory": "registered-accounts-tax",
+  "targetQuery": "in kind contribution tfsa",
+  "secondaryQueries": [
+    "in kind contribution rrsp capital gain",
+    "loss denied transfer to tfsa",
+    "superficial loss tfsa rebuy",
+    "swap transaction registered plan"
+  ],
+  "infoGain": "Illustration only. The same holding, cost $4,000 and fair market value $6,000, contributed in kind, produces a $2,000 capital gain and a $1,000 taxable capital gain, and uses $6,000 of room. The mirror holding, cost $6,000 and fair market value $4,000, contributed in kind, produces no claimable loss and uses $4,000 of room. Selling that loser for $4,000 and contributing the cash keeps a $2,000 capital loss only if nobody affiliated rebuys the same property inside the 30-calendar-day window.",
+  "money": false,
+  "offers": [],
+  "ebook": "tax-guide",
+  "publishDate": "2026-12-04",
+  "agentChecks": {
+    "2a": { "pass": null, "by": "drafter b", "on": "2026-12-04", "note": "Direct answer states disposition at fair market value, gain reported, loss denied, and room equal to fair market value. Each question H2 and FAQ opens with the answer. Checker re-records." },
+    "4a": { "pass": null, "by": "drafter b", "on": "2026-12-04", "note": "No invented quotes, experience, or tests. The comparison table is a labelled illustration. Checker re-records." },
+    "6a": { "pass": null, "by": "drafter b", "on": "2026-12-04", "note": "Not a money page. No offers. Checker re-records." }
+  }
+}
