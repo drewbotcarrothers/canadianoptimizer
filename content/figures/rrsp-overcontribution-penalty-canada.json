@@ -12,10 +12,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "$2,000 is on excess.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -28,10 +28,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "18 is on excess.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -44,10 +44,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "1% is on excess.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -60,10 +60,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "90 is on excess.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -76,10 +76,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "$2,000 is on excess.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -92,10 +92,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "1% is on excess.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -108,10 +108,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "18 is on excess.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -124,10 +124,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "90 is on excess.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -137,13 +137,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "90 days after 2026-12-31. 2027 is not a leap year, so February has 28 days. January 31 + February 28 = 59, and day 90 is March 31 (59 + 31 = 90). March 31, 2027 is that 90th day. See qa/figs/2026-12-04/draft-a/model.py."
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-04, not the drafter's model.py. date(2026,12,31)+90 days = 2027-03-31. 2027 is not a leap year: January has 31 days, February has 28, and 31+28+31=90, so March 31 is the 90th day. Result checked: due 2027-03-31, January 31, February 28."
       }
     },
     {
@@ -156,10 +156,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "1% is on excess.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -172,10 +172,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "$2,000 is on excess.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -188,10 +188,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "1% is on excess.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -204,10 +204,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "$2,000 is on excess.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -220,10 +220,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "$2,000 is on excess.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -236,10 +236,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "$2,000 is on excess.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -252,10 +252,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "18 is on excess.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -268,10 +268,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "$2,000 is on excess.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -284,10 +284,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "18 is on excess.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -300,10 +300,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "1% is on excess.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -316,10 +316,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "$2,000 is on excess.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -332,10 +332,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "1% is on excess.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -348,10 +348,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "1% is on excess.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -364,10 +364,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "1% is on excess.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -380,10 +380,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "1% is on excess.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -396,10 +396,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "$2,000 is on excess.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -412,10 +412,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "February 27, 1995 is on excess.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -428,10 +428,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "1% is on excess.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -441,13 +441,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration, not a CRA assessment."
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "Labelled illustration in the post (example box / 'illustration'), not a CRA assessment. Recomputed $6,000 from unused 23000 - limit 15000 - allowance 2000, 1% per month, March-December = 10 months."
       }
     },
     {
@@ -457,13 +457,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration, not a CRA assessment."
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "Labelled illustration in the post (example box / 'illustration'), not a CRA assessment. The 1% rate used in the illustration is the rate on the CRA excess page, applied to labelled amounts."
       }
     },
     {
@@ -473,13 +473,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration, not a CRA assessment."
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "Labelled illustration in the post (example box / 'illustration'), not a CRA assessment. Recomputed $60 from unused 23000 - limit 15000 - allowance 2000, 1% per month, March-December = 10 months."
       }
     },
     {
@@ -489,13 +489,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration, not a CRA assessment."
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "Labelled illustration in the post (example box / 'illustration'), not a CRA assessment. Recomputed $600 from unused 23000 - limit 15000 - allowance 2000, 1% per month, March-December = 10 months."
       }
     },
     {
@@ -505,13 +505,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration, not a CRA assessment."
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "Labelled illustration in the post (example box / 'illustration'), not a CRA assessment. The 1% rate used in the illustration is the rate on the CRA excess page, applied to labelled amounts."
       }
     },
     {
@@ -521,13 +521,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration, not a CRA assessment."
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "Labelled illustration in the post (example box / 'illustration'), not a CRA assessment. The illustration states Jonah was over 18, which is the age test on the excess page, not a CRA example."
       }
     },
     {
@@ -537,13 +537,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration, not a CRA assessment."
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "Labelled illustration in the post (example box / 'illustration'), not a CRA assessment. Recomputed $15,000 from unused 23000 - limit 15000 - allowance 2000, 1% per month, March-December = 10 months."
       }
     },
     {
@@ -553,13 +553,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration, not a CRA assessment."
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "Labelled illustration in the post (example box / 'illustration'), not a CRA assessment. Recomputed $15,000, from unused 23000 - limit 15000 - allowance 2000, 1% per month, March-December = 10 months."
       }
     },
     {
@@ -569,13 +569,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration, not a CRA assessment."
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "Labelled illustration in the post (example box / 'illustration'), not a CRA assessment. Recomputed $2,000 from unused 23000 - limit 15000 - allowance 2000, 1% per month, March-December = 10 months."
       }
     },
     {
@@ -585,13 +585,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration, not a CRA assessment."
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "Labelled illustration in the post (example box / 'illustration'), not a CRA assessment. Recomputed $8,000 from unused 23000 - limit 15000 - allowance 2000, 1% per month, March-December = 10 months."
       }
     },
     {
@@ -601,13 +601,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration, not a CRA assessment."
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "Labelled illustration in the post (example box / 'illustration'), not a CRA assessment. Recomputed $23,000 from unused 23000 - limit 15000 - allowance 2000, 1% per month, March-December = 10 months."
       }
     },
     {
@@ -617,13 +617,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration, not a CRA assessment."
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "Labelled illustration in the post (example box / 'illustration'), not a CRA assessment. Recomputed $23,000 from unused 23000 - limit 15000 - allowance 2000, 1% per month, March-December = 10 months."
       }
     },
     {
@@ -633,13 +633,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration, not a CRA assessment."
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "Labelled illustration in the post (example box / 'illustration'), not a CRA assessment. Recomputed $15,000 from unused 23000 - limit 15000 - allowance 2000, 1% per month, March-December = 10 months."
       }
     },
     {
@@ -649,13 +649,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration, not a CRA assessment."
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "Labelled illustration in the post (example box / 'illustration'), not a CRA assessment. Recomputed $2,000 from unused 23000 - limit 15000 - allowance 2000, 1% per month, March-December = 10 months."
       }
     },
     {
@@ -665,13 +665,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration, not a CRA assessment."
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "Labelled illustration in the post (example box / 'illustration'), not a CRA assessment. The 1% rate used in the illustration is the rate on the CRA excess page, applied to labelled amounts."
       }
     },
     {
@@ -681,13 +681,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration, not a CRA assessment."
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "Labelled illustration in the post (example box / 'illustration'), not a CRA assessment. Recomputed $6,000 from unused 23000 - limit 15000 - allowance 2000, 1% per month, March-December = 10 months."
       }
     },
     {
@@ -697,13 +697,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration, not a CRA assessment."
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "Labelled illustration in the post (example box / 'illustration'), not a CRA assessment. The 1% rate used in the illustration is the rate on the CRA excess page, applied to labelled amounts."
       }
     },
     {
@@ -713,13 +713,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration, not a CRA assessment."
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "Labelled illustration in the post (example box / 'illustration'), not a CRA assessment. Recomputed $6,000 from unused 23000 - limit 15000 - allowance 2000, 1% per month, March-December = 10 months."
       }
     },
     {
@@ -729,13 +729,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration, not a CRA assessment."
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "Labelled illustration in the post (example box / 'illustration'), not a CRA assessment. Recomputed $60 from unused 23000 - limit 15000 - allowance 2000, 1% per month, March-December = 10 months."
       }
     },
     {
@@ -745,13 +745,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration, not a CRA assessment."
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "Labelled illustration in the post (example box / 'illustration'), not a CRA assessment. Recomputed $600 from unused 23000 - limit 15000 - allowance 2000, 1% per month, March-December = 10 months."
       }
     },
     {
@@ -761,13 +761,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration, not a CRA assessment."
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "Labelled illustration in the post (example box / 'illustration'), not a CRA assessment. The 1% rate used in the illustration is the rate on the CRA excess page, applied to labelled amounts."
       }
     },
     {
@@ -780,10 +780,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "1% is on excess.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -796,10 +796,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "90 is on excess.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -812,10 +812,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "90 is on excess.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -828,10 +828,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "December 31, 2026 is on excess.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -841,13 +841,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "90 days after 2026-12-31. 2027 is not a leap year, so February has 28 days. January 31 + February 28 = 59, and day 90 is March 31 (59 + 31 = 90). March 31, 2027 is that 90th day. See qa/figs/2026-12-04/draft-a/model.py."
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-04, not the drafter's model.py. date(2026,12,31)+90 days = 2027-03-31. 2027 is not a leap year: January has 31 days, February has 28, and 31+28+31=90, so March 31 is the 90th day. Result checked: due 2027-03-31, January 31, February 28."
       }
     },
     {
@@ -857,13 +857,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "90 days after 2026-12-31. 2027 is not a leap year, so February has 28 days. January 31 + February 28 = 59, and day 90 is March 31 (59 + 31 = 90). March 31, 2027 is that 90th day. See qa/figs/2026-12-04/draft-a/model.py."
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-04, not the drafter's model.py. date(2026,12,31)+90 days = 2027-03-31. 2027 is not a leap year: January has 31 days, February has 28, and 31+28+31=90, so March 31 is the 90th day. Result checked: due 2027-03-31, January 31, February 28."
       }
     },
     {
@@ -873,13 +873,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "90 days after 2026-12-31. 2027 is not a leap year, so February has 28 days. January 31 + February 28 = 59, and day 90 is March 31 (59 + 31 = 90). March 31, 2027 is that 90th day. See qa/figs/2026-12-04/draft-a/model.py."
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-04, not the drafter's model.py. date(2026,12,31)+90 days = 2027-03-31. 2027 is not a leap year: January has 31 days, February has 28, and 31+28+31=90, so March 31 is the 90th day. Result checked: due 2027-03-31, January 31, February 28."
       }
     },
     {
@@ -889,13 +889,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "90 days after 2026-12-31. 2027 is not a leap year, so February has 28 days. January 31 + February 28 = 59, and day 90 is March 31 (59 + 31 = 90). March 31, 2027 is that 90th day. See qa/figs/2026-12-04/draft-a/model.py."
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-04, not the drafter's model.py. date(2026,12,31)+90 days = 2027-03-31. 2027 is not a leap year: January has 31 days, February has 28, and 31+28+31=90, so March 31 is the 90th day. Result checked: due 2027-03-31, January 31, February 28."
       }
     },
     {
@@ -908,10 +908,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "January 1, 1991 is on excess.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -924,10 +924,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "December 31, 2026 is on excess.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -940,10 +940,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "February 27, 1995 is on t1ovps.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -956,10 +956,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "1% is on excess.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -972,10 +972,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "5% is on excess.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -988,10 +988,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "1% is on excess.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -1004,10 +1004,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "12 is on excess.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -1020,10 +1020,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "60 is on excess.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -1036,10 +1036,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "1% is on excess.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -1047,15 +1047,15 @@
       "value": "1%",
       "context": "The withdrawing-unused-contributions page says either way you may owe the 1% per month on the part that is an excess.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/what-happens-you-over-your-rrsp-prpp-deduction-limit.html",
-      "sourceName": "CRA: What happens if you go over your RRSP deduction limit",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/making-withdrawals/withdrawing-unused-contributions.html",
+      "sourceName": "CRA: Withdrawing the unused contributions",
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "1% is on withdraw.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -1068,10 +1068,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "22 is on withdraw.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -1084,10 +1084,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "20 is on withdraw.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -1100,10 +1100,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "65 is on withdraw.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -1116,10 +1116,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "December 31, 2026 is on withdraw.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -1132,10 +1132,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "1% is on excess.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -1148,10 +1148,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "March 3, 2026 is on unused.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -1164,10 +1164,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "March 1, 2027 is on unused.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -1180,10 +1180,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "January 1, 1991 is on excess.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -1196,10 +1196,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "December 31, 2026 is on excess.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -1212,10 +1212,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "1% is on excess.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -1228,10 +1228,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "February 27, 1995 is on t1ovps.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -1244,10 +1244,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "1% is on excess.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -1260,10 +1260,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "1% is on excess.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -1272,14 +1272,14 @@
       "context": "An objection about RRSP contributions has its own deadline: the income-tax objection page says that if the objection relates to RRSP or TFSA contributions, the deadline is 90 days from the date of the notice, not the longer of one year after the filing deadline and 90 days that applies to other individual objections.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/about-canada-revenue-agency-cra/complaints-disputes/file-objection-cppei-appeal-minister/income-tax.html",
-      "sourceName": "CRA: File an objection \u2013 income tax",
+      "sourceName": "CRA: File an objection – income tax",
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "90 is on objection.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -1292,10 +1292,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "October 1, 2025 is on vdp-changes.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -1308,10 +1308,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "1% is on excess.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -1324,10 +1324,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "1% is on excess.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -1340,10 +1340,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "$2,000 is on excess.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -1356,10 +1356,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "$2,000 is on excess.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -1372,10 +1372,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "1% is on excess.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -1388,10 +1388,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "18 is on excess.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -1404,10 +1404,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "1% is on excess.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -1420,10 +1420,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "$2,000 is on excess.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -1436,10 +1436,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "1% is on excess.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -1452,10 +1452,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "$2,000 is on excess.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -1468,10 +1468,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "60 is on excess.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -1484,10 +1484,10 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "60 is on excess.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
@@ -1500,26 +1500,26 @@
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "1% is on excess.txt fetched 2026-12-04, same program and period as the sentence."
       }
     },
     {
-      "id": "e215ec0df7f3",
+      "id": "fa475b30d698",
       "value": "90",
-      "context": "The income-tax objection page gives you 90 days from the date of the notice when the objection relates to RRSP contributions.",
+      "context": "The income-tax objection page gives you 90 days from the date of the notice of assessment when the objection relates to RRSP contributions.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/about-canada-revenue-agency-cra/complaints-disputes/file-objection-cppei-appeal-minister/income-tax.html",
-      "sourceName": "CRA: File an objection \u2013 income tax",
+      "sourceName": "CRA: File an objection – income tax",
       "asOf": "2026-12-04",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 a (fresh, not the drafter)",
+        "note": "90 is on objection.txt fetched 2026-12-04, same program and period as the sentence."
       }
     }
   ]
