@@ -252,6 +252,8 @@ export const bondEtfsVsGicsCanada = invPost(
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/interest-income-tax-canada/">How interest income is taxed in Canada</a></p>
+
     ${invFooter("General education about fixed income as of October 23, 2026. Fund figures are from the providers' fact sheets dated September 30, 2026, and GIC rates are from one bank's page on October 23, 2026; both change often. Duration effects are approximations. It is not investment or tax advice.")}
 
 </div>`

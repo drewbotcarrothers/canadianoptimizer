@@ -1,0 +1,1478 @@
+{
+  "slug": "interest-income-tax-canada",
+  "publishDate": "2026-12-04",
+  "figures": [
+    {
+      "id": "bfb5f533c070",
+      "value": "$50",
+      "context": "For the 2025 tax year, the CRA's line 12100 page says you report interest paid or credited in 2025, including amounts under $50 with no T5 slip, and you report a compound GIC as each investment year ends even when the cash is paid at maturity.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12100-interest-other-investment-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Cited page read 2026-12-04 states this value for the same rule and period. See checker-c/pages."
+      }
+    },
+    {
+      "id": "edcd99f04737",
+      "value": "14 percent",
+      "context": "The 2026 federal brackets start at 14 percent on taxable income up to $58,523.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Cited page read 2026-12-04 states this value for the same rule and period. See checker-c/pages."
+      }
+    },
+    {
+      "id": "2aba4ebe7038",
+      "value": "$58,523",
+      "context": "The 2026 federal brackets start at 14 percent on taxable income up to $58,523.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Cited page read 2026-12-04 states this value for the same rule and period. See checker-c/pages."
+      }
+    },
+    {
+      "id": "03284665be5f",
+      "value": "$50",
+      "context": "Issuers do not have to prepare a T5 slip when the total paid to one recipient for the year is less than $50.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4015/t5-guide-return-investment-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Cited page read 2026-12-04 states this value for the same rule and period. See checker-c/pages."
+      }
+    },
+    {
+      "id": "0d64f5f4fe30",
+      "value": "July 1, 2024",
+      "context": "For a compound GIC bought on July 1, 2024, the line 12100 page says to report interest earned up to June 30, 2025 on the 2025 return, and interest from July 2025 to June 2026 on the 2026 return.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12100-interest-other-investment-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Cited page read 2026-12-04 states this value for the same rule and period. See checker-c/pages."
+      }
+    },
+    {
+      "id": "b360c9c5f4dd",
+      "value": "June 30, 2025",
+      "context": "For a compound GIC bought on July 1, 2024, the line 12100 page says to report interest earned up to June 30, 2025 on the 2025 return, and interest from July 2025 to June 2026 on the 2026 return.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12100-interest-other-investment-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Cited page read 2026-12-04 states this value for the same rule and period. See checker-c/pages."
+      }
+    },
+    {
+      "id": "1a7618264bd1",
+      "value": "$0",
+      "context": "The portion of taxable income from $0 to $58,523 is taxed at 14 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Cited page read 2026-12-04 states this value for the same rule and period. See checker-c/pages."
+      }
+    },
+    {
+      "id": "d95683a6f1ea",
+      "value": "$58,523",
+      "context": "The portion of taxable income from $0 to $58,523 is taxed at 14 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Cited page read 2026-12-04 states this value for the same rule and period. See checker-c/pages."
+      }
+    },
+    {
+      "id": "99f94048984c",
+      "value": "14 percent",
+      "context": "The portion of taxable income from $0 to $58,523 is taxed at 14 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Cited page read 2026-12-04 states this value for the same rule and period. See checker-c/pages."
+      }
+    },
+    {
+      "id": "5fdfe569d03d",
+      "value": "$58,523.01",
+      "context": "From $58,523.01 to $117,045 the rate is 20.5 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Cited page read 2026-12-04 states this value for the same rule and period. See checker-c/pages."
+      }
+    },
+    {
+      "id": "8fa3f252551c",
+      "value": "$117,045",
+      "context": "From $58,523.01 to $117,045 the rate is 20.5 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Cited page read 2026-12-04 states this value for the same rule and period. See checker-c/pages."
+      }
+    },
+    {
+      "id": "1fa4f0eb2472",
+      "value": "20.5 percent",
+      "context": "From $58,523.01 to $117,045 the rate is 20.5 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Cited page read 2026-12-04 states this value for the same rule and period. See checker-c/pages."
+      }
+    },
+    {
+      "id": "2bf180e6b1e9",
+      "value": "$117,045.01",
+      "context": "From $117,045.01 to $181,440 the rate is 26 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Cited page read 2026-12-04 states this value for the same rule and period. See checker-c/pages."
+      }
+    },
+    {
+      "id": "9537e8fdc0b5",
+      "value": "$181,440",
+      "context": "From $117,045.01 to $181,440 the rate is 26 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Cited page read 2026-12-04 states this value for the same rule and period. See checker-c/pages."
+      }
+    },
+    {
+      "id": "9107e13aa689",
+      "value": "26 percent",
+      "context": "From $117,045.01 to $181,440 the rate is 26 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Cited page read 2026-12-04 states this value for the same rule and period. See checker-c/pages."
+      }
+    },
+    {
+      "id": "501ae74557a1",
+      "value": "$181,440.01",
+      "context": "From $181,440.01 to $258,482 the rate is 29 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Cited page read 2026-12-04 states this value for the same rule and period. See checker-c/pages."
+      }
+    },
+    {
+      "id": "e5c815cb5c1c",
+      "value": "$258,482",
+      "context": "From $181,440.01 to $258,482 the rate is 29 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Cited page read 2026-12-04 states this value for the same rule and period. See checker-c/pages."
+      }
+    },
+    {
+      "id": "1cd52ff50d09",
+      "value": "29 percent",
+      "context": "From $181,440.01 to $258,482 the rate is 29 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Cited page read 2026-12-04 states this value for the same rule and period. See checker-c/pages."
+      }
+    },
+    {
+      "id": "c2d98c989afd",
+      "value": "$258,482",
+      "context": "Above $258,482 the rate is 33 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Cited page read 2026-12-04 states this value for the same rule and period. See checker-c/pages."
+      }
+    },
+    {
+      "id": "60476d5cee81",
+      "value": "33 percent",
+      "context": "Above $258,482 the rate is 33 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Cited page read 2026-12-04 states this value for the same rule and period. See checker-c/pages."
+      }
+    },
+    {
+      "id": "e832cda7cb9c",
+      "value": "December 31, 2026",
+      "context": "The same page says your provincial or territorial rate is set by where you live on December 31, 2026, and it prints a separate table for each province and territory.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Cited page read 2026-12-04 states this value for the same rule and period. See checker-c/pages."
+      }
+    },
+    {
+      "id": "19413e844d1c",
+      "value": "$50",
+      "context": "It says you may not receive a T5 slip for amounts under $50.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12100-interest-other-investment-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Cited page read 2026-12-04 states this value for the same rule and period. See checker-c/pages."
+      }
+    },
+    {
+      "id": "f5a22bd5f28a",
+      "value": "$50,",
+      "context": "A later note on the same page is sharper: you may not receive a T5 slip for amounts under $50, but you must still report this income.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12100-interest-other-investment-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Cited page read 2026-12-04 states this value for the same rule and period. See checker-c/pages."
+      }
+    },
+    {
+      "id": "2dd0f251123f",
+      "value": "$50",
+      "context": "You do not have to prepare a T5 slip to report amounts paid to one recipient when the total amount for the year is less than $50.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4015/t5-guide-return-investment-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Cited page read 2026-12-04 states this value for the same rule and period. See checker-c/pages."
+      }
+    },
+    {
+      "id": "e8e198d59df3",
+      "value": "$50,",
+      "context": "A payer's choice not to issue a slip, because the total was under $50, does not delete the amount from your return.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12100-interest-other-investment-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Cited page read 2026-12-04 states this value for the same rule and period. See checker-c/pages."
+      }
+    },
+    {
+      "id": "d95a630b1d70",
+      "value": "July 1, 2024",
+      "context": "If you made a long-term investment on July 1, 2024, report the interest earned up to June 30, 2025 on your 2025 return.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12100-interest-other-investment-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Cited page read 2026-12-04 states this value for the same rule and period. See checker-c/pages."
+      }
+    },
+    {
+      "id": "8c9d6e4ce052",
+      "value": "June 30, 2025",
+      "context": "If you made a long-term investment on July 1, 2024, report the interest earned up to June 30, 2025 on your 2025 return.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12100-interest-other-investment-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Cited page read 2026-12-04 states this value for the same rule and period. See checker-c/pages."
+      }
+    },
+    {
+      "id": "0b6141ca0220",
+      "value": "November 12, 2026",
+      "context": "Subsection 12(4) of the Income Tax Act , current to November 12, 2026, includes in income, for a taxpayer who holds an investment contract on an anniversary day, the interest that accrued to the end of that day and was not already included.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-12.html",
+      "sourceName": "Justice Laws: Income Tax Act, section 12",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Cited page read 2026-12-04 states this value for the same rule and period. See checker-c/pages."
+      }
+    },
+    {
+      "id": "d2667430ebdf",
+      "value": "11",
+      "context": "Subsection 12(11) defines the anniversary day as the day that is one year after the day immediately preceding the date of issue, each later day at a one-year interval from that first day, and the day the contract is disposed of.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-12.html",
+      "sourceName": "Justice Laws: Income Tax Act, section 12",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Cited page read 2026-12-04 states this value for the same rule and period. See checker-c/pages."
+      }
+    },
+    {
+      "id": "3c9e35aec1a8",
+      "value": "July 1",
+      "context": "A contract issued on July 1 has June 30 as the day immediately before issue, so the first anniversary day is June 30 of the following year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12100-interest-other-investment-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Cited page read 2026-12-04 states this value for the same rule and period. See checker-c/pages."
+      }
+    },
+    {
+      "id": "261fd1d8aa64",
+      "value": "June 30",
+      "context": "A contract issued on July 1 has June 30 as the day immediately before issue, so the first anniversary day is June 30 of the following year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12100-interest-other-investment-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Cited page read 2026-12-04 states this value for the same rule and period. See checker-c/pages."
+      }
+    },
+    {
+      "id": "91fa0f8ffb5f",
+      "value": "$10,000",
+      "context": "Principal of $10,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Illustration. The post labels the 4 percent rate and the $10,000 principal as an example, not a posted bank rate. After-tax rows are separate derived figures and are federal only."
+      }
+    },
+    {
+      "id": "550b06d1ee8e",
+      "value": "4 percent",
+      "context": "Rate of 4 percent, compounded once a year.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Illustration. The post labels the 4 percent rate and the $10,000 principal as an example, not a posted bank rate. After-tax rows are separate derived figures and are federal only."
+      }
+    },
+    {
+      "id": "995ce1fab2a1",
+      "value": "July 1, 2024",
+      "context": "The dates are the July 1, 2024 and June 30, 2025 cut on the line 12100 page, and the following investment year that page places on the 2026 return.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12100-interest-other-investment-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Cited page read 2026-12-04 states this value for the same rule and period. See checker-c/pages."
+      }
+    },
+    {
+      "id": "c09e899568bb",
+      "value": "June 30, 2025",
+      "context": "The dates are the July 1, 2024 and June 30, 2025 cut on the line 12100 page, and the following investment year that page places on the 2026 return.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12100-interest-other-investment-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Cited page read 2026-12-04 states this value for the same rule and period. See checker-c/pages."
+      }
+    },
+    {
+      "id": "096de94670ae",
+      "value": "July 1, 2024",
+      "context": "From July 1, 2024 to the June 30, 2025 anniversary, accrued interest is $400.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12100-interest-other-investment-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Cited page read 2026-12-04 states this value for the same rule and period. See checker-c/pages."
+      }
+    },
+    {
+      "id": "b9fd0e14d108",
+      "value": "June 30, 2025",
+      "context": "From July 1, 2024 to the June 30, 2025 anniversary, accrued interest is $400.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12100-interest-other-investment-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Cited page read 2026-12-04 states this value for the same rule and period. See checker-c/pages."
+      }
+    },
+    {
+      "id": "29bc7ef8e2b1",
+      "value": "$400",
+      "context": "From July 1, 2024 to the June 30, 2025 anniversary, accrued interest is $400.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Independent: $10,000 x 4% = $400.00. Illustration principal and rate, federal tax not applied."
+      }
+    },
+    {
+      "id": "b63af41e5507",
+      "value": "$400",
+      "context": "That $400 is reported on the 2025 return.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Independent: $10,000 x 4% = $400.00. Illustration principal and rate, federal tax not applied."
+      }
+    },
+    {
+      "id": "ccade11a3c3c",
+      "value": "$10,400",
+      "context": "The illustration balance becomes $10,400.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Independent: $10,000 + $400.00 = $10400.00."
+      }
+    },
+    {
+      "id": "d5e360e2333f",
+      "value": "$416",
+      "context": "For the investment year the line 12100 page places on the 2026 return, July 2025 to June 2026, accrued interest is $416.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Independent: $10400.00 x 4% = $416.00."
+      }
+    },
+    {
+      "id": "7a8747cfc085",
+      "value": "4 percent",
+      "context": "The rate in this section is an illustration of 4 percent.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Illustration. The post labels the 4 percent rate and the $10,000 principal as an example, not a posted bank rate. After-tax rows are separate derived figures and are federal only."
+      }
+    },
+    {
+      "id": "eccb027be015",
+      "value": "4 percent",
+      "context": "What this page adds: an illustration 4 percent yield keeps 3.44 percent after the 2026 federal rate of 14 percent, 3.18 percent at 20.5 percent, 2.96 percent at 26 percent, 2.84 percent at 29 percent, and 2.68 percent at 33 percent.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Illustration. The post labels the 4 percent rate and the $10,000 principal as an example, not a posted bank rate. After-tax rows are separate derived figures and are federal only."
+      }
+    },
+    {
+      "id": "a3a2478eec4b",
+      "value": "3.44 percent",
+      "context": "What this page adds: an illustration 4 percent yield keeps 3.44 percent after the 2026 federal rate of 14 percent, 3.18 percent at 20.5 percent, 2.96 percent at 26 percent, 2.84 percent at 29 percent, and 2.68 percent at 33 percent.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Independent: 4% x (1 - 0.14) = 3.44%. Federal only. On $100 of interest the federal tax is $14.00 and $86.00 is kept. Provincial tax is not subtracted."
+      }
+    },
+    {
+      "id": "bc14a5a3b196",
+      "value": "14 percent",
+      "context": "What this page adds: an illustration 4 percent yield keeps 3.44 percent after the 2026 federal rate of 14 percent, 3.18 percent at 20.5 percent, 2.96 percent at 26 percent, 2.84 percent at 29 percent, and 2.68 percent at 33 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Cited page read 2026-12-04 states this value for the same rule and period. See checker-c/pages."
+      }
+    },
+    {
+      "id": "15730dfc4929",
+      "value": "3.18 percent",
+      "context": "What this page adds: an illustration 4 percent yield keeps 3.44 percent after the 2026 federal rate of 14 percent, 3.18 percent at 20.5 percent, 2.96 percent at 26 percent, 2.84 percent at 29 percent, and 2.68 percent at 33 percent.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Independent: 4% x (1 - 0.205) = 3.18%. Federal only. On $100 of interest the federal tax is $20.50 and $79.50 is kept. Provincial tax is not subtracted."
+      }
+    },
+    {
+      "id": "9ed1d287f979",
+      "value": "20.5 percent",
+      "context": "What this page adds: an illustration 4 percent yield keeps 3.44 percent after the 2026 federal rate of 14 percent, 3.18 percent at 20.5 percent, 2.96 percent at 26 percent, 2.84 percent at 29 percent, and 2.68 percent at 33 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Cited page read 2026-12-04 states this value for the same rule and period. See checker-c/pages."
+      }
+    },
+    {
+      "id": "bc2acb0fe91f",
+      "value": "2.96 percent",
+      "context": "What this page adds: an illustration 4 percent yield keeps 3.44 percent after the 2026 federal rate of 14 percent, 3.18 percent at 20.5 percent, 2.96 percent at 26 percent, 2.84 percent at 29 percent, and 2.68 percent at 33 percent.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Independent: 4% x (1 - 0.26) = 2.96%. Federal only. On $100 of interest the federal tax is $26.00 and $74.00 is kept. Provincial tax is not subtracted."
+      }
+    },
+    {
+      "id": "4557b9ccd811",
+      "value": "26 percent",
+      "context": "What this page adds: an illustration 4 percent yield keeps 3.44 percent after the 2026 federal rate of 14 percent, 3.18 percent at 20.5 percent, 2.96 percent at 26 percent, 2.84 percent at 29 percent, and 2.68 percent at 33 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Cited page read 2026-12-04 states this value for the same rule and period. See checker-c/pages."
+      }
+    },
+    {
+      "id": "a4c8b53fa8a7",
+      "value": "2.84 percent",
+      "context": "What this page adds: an illustration 4 percent yield keeps 3.44 percent after the 2026 federal rate of 14 percent, 3.18 percent at 20.5 percent, 2.96 percent at 26 percent, 2.84 percent at 29 percent, and 2.68 percent at 33 percent.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Independent: 4% x (1 - 0.29) = 2.84%. Federal only. On $100 of interest the federal tax is $29.00 and $71.00 is kept. Provincial tax is not subtracted."
+      }
+    },
+    {
+      "id": "4c81776496e1",
+      "value": "29 percent",
+      "context": "What this page adds: an illustration 4 percent yield keeps 3.44 percent after the 2026 federal rate of 14 percent, 3.18 percent at 20.5 percent, 2.96 percent at 26 percent, 2.84 percent at 29 percent, and 2.68 percent at 33 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Cited page read 2026-12-04 states this value for the same rule and period. See checker-c/pages."
+      }
+    },
+    {
+      "id": "803de25d4575",
+      "value": "2.68 percent",
+      "context": "What this page adds: an illustration 4 percent yield keeps 3.44 percent after the 2026 federal rate of 14 percent, 3.18 percent at 20.5 percent, 2.96 percent at 26 percent, 2.84 percent at 29 percent, and 2.68 percent at 33 percent.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Independent: 4% x (1 - 0.33) = 2.68%. Federal only. On $100 of interest the federal tax is $33.00 and $67.00 is kept. Provincial tax is not subtracted."
+      }
+    },
+    {
+      "id": "48004323d15d",
+      "value": "33 percent",
+      "context": "What this page adds: an illustration 4 percent yield keeps 3.44 percent after the 2026 federal rate of 14 percent, 3.18 percent at 20.5 percent, 2.96 percent at 26 percent, 2.84 percent at 29 percent, and 2.68 percent at 33 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Cited page read 2026-12-04 states this value for the same rule and period. See checker-c/pages."
+      }
+    },
+    {
+      "id": "673d82987ecf",
+      "value": "$10,000",
+      "context": "On an illustration $10,000 compound GIC at that same 4 percent, the first anniversary is $400 and the next is $416.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Illustration. The post labels the 4 percent rate and the $10,000 principal as an example, not a posted bank rate. After-tax rows are separate derived figures and are federal only."
+      }
+    },
+    {
+      "id": "45634cb25fd5",
+      "value": "4 percent",
+      "context": "On an illustration $10,000 compound GIC at that same 4 percent, the first anniversary is $400 and the next is $416.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Illustration. The post labels the 4 percent rate and the $10,000 principal as an example, not a posted bank rate. After-tax rows are separate derived figures and are federal only."
+      }
+    },
+    {
+      "id": "f122a2217198",
+      "value": "$400",
+      "context": "On an illustration $10,000 compound GIC at that same 4 percent, the first anniversary is $400 and the next is $416.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Independent: $10,000 x 4% = $400.00. Illustration principal and rate, federal tax not applied."
+      }
+    },
+    {
+      "id": "73fede11acce",
+      "value": "$416",
+      "context": "On an illustration $10,000 compound GIC at that same 4 percent, the first anniversary is $400 and the next is $416.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Independent: $10400.00 x 4% = $416.00."
+      }
+    },
+    {
+      "id": "d664615b573c",
+      "value": "4 percent",
+      "context": "Illustration: federal tax only on a 4 percent yield, using 2026 federal bracket rates.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Illustration. The post labels the 4 percent rate and the $10,000 principal as an example, not a posted bank rate. After-tax rows are separate derived figures and are federal only."
+      }
+    },
+    {
+      "id": "589f5616ef4d",
+      "value": "$100",
+      "context": "2026 federal bracket the interest sits in Federal tax on $100 of interest Kept after federal tax Illustration yield after federal tax",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Illustration. The post labels the 4 percent rate and the $10,000 principal as an example, not a posted bank rate. After-tax rows are separate derived figures and are federal only."
+      }
+    },
+    {
+      "id": "de559e34af1a",
+      "value": "14 percent",
+      "context": "14 percent, taxable income up to $58,523 $14 $86 3.44 percent",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Cited page read 2026-12-04 states this value for the same rule and period. See checker-c/pages."
+      }
+    },
+    {
+      "id": "df4e8025bf67",
+      "value": "$58,523",
+      "context": "14 percent, taxable income up to $58,523 $14 $86 3.44 percent",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Cited page read 2026-12-04 states this value for the same rule and period. See checker-c/pages."
+      }
+    },
+    {
+      "id": "fc21b4dec14b",
+      "value": "$14",
+      "context": "14 percent, taxable income up to $58,523 $14 $86 3.44 percent",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Independent federal-only tax on $100 at the 2026 bracket in this row = 14.00. Illustration, not a posted rate."
+      }
+    },
+    {
+      "id": "3576c4df6a5c",
+      "value": "$86",
+      "context": "14 percent, taxable income up to $58,523 $14 $86 3.44 percent",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Independent federal-only tax on $100 at the 2026 bracket in this row = 86.00. Illustration, not a posted rate."
+      }
+    },
+    {
+      "id": "fa19ca560c7b",
+      "value": "3.44 percent",
+      "context": "14 percent, taxable income up to $58,523 $14 $86 3.44 percent",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Independent: 4% x (1 - 0.14) = 3.44%. Federal only. On $100 of interest the federal tax is $14.00 and $86.00 is kept. Provincial tax is not subtracted."
+      }
+    },
+    {
+      "id": "a88e19931fbc",
+      "value": "20.5 percent",
+      "context": "20.5 percent, up to $117,045 $20.50 $79.50 3.18 percent",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Cited page read 2026-12-04 states this value for the same rule and period. See checker-c/pages."
+      }
+    },
+    {
+      "id": "ca1b39409045",
+      "value": "$117,045",
+      "context": "20.5 percent, up to $117,045 $20.50 $79.50 3.18 percent",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Cited page read 2026-12-04 states this value for the same rule and period. See checker-c/pages."
+      }
+    },
+    {
+      "id": "b31890e3944b",
+      "value": "$20.50",
+      "context": "20.5 percent, up to $117,045 $20.50 $79.50 3.18 percent",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Independent federal-only tax on $100 at the 2026 bracket in this row = 20.50. Illustration, not a posted rate."
+      }
+    },
+    {
+      "id": "fe46bec02ef7",
+      "value": "$79.50",
+      "context": "20.5 percent, up to $117,045 $20.50 $79.50 3.18 percent",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Independent federal-only tax on $100 at the 2026 bracket in this row = 79.50. Illustration, not a posted rate."
+      }
+    },
+    {
+      "id": "1fe1864d03f3",
+      "value": "3.18 percent",
+      "context": "20.5 percent, up to $117,045 $20.50 $79.50 3.18 percent",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Independent: 4% x (1 - 0.205) = 3.18%. Federal only. On $100 of interest the federal tax is $20.50 and $79.50 is kept. Provincial tax is not subtracted."
+      }
+    },
+    {
+      "id": "53043e4f3e00",
+      "value": "26 percent",
+      "context": "26 percent, up to $181,440 $26 $74 2.96 percent",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Cited page read 2026-12-04 states this value for the same rule and period. See checker-c/pages."
+      }
+    },
+    {
+      "id": "d0a96c1ec046",
+      "value": "$181,440",
+      "context": "26 percent, up to $181,440 $26 $74 2.96 percent",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Cited page read 2026-12-04 states this value for the same rule and period. See checker-c/pages."
+      }
+    },
+    {
+      "id": "6ce7a4663a62",
+      "value": "$26",
+      "context": "26 percent, up to $181,440 $26 $74 2.96 percent",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Independent federal-only tax on $100 at the 2026 bracket in this row = 26.00. Illustration, not a posted rate."
+      }
+    },
+    {
+      "id": "c14e6171f389",
+      "value": "$74",
+      "context": "26 percent, up to $181,440 $26 $74 2.96 percent",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Independent federal-only tax on $100 at the 2026 bracket in this row = 74.00. Illustration, not a posted rate."
+      }
+    },
+    {
+      "id": "bdced6b8bdb2",
+      "value": "2.96 percent",
+      "context": "26 percent, up to $181,440 $26 $74 2.96 percent",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Independent: 4% x (1 - 0.26) = 2.96%. Federal only. On $100 of interest the federal tax is $26.00 and $74.00 is kept. Provincial tax is not subtracted."
+      }
+    },
+    {
+      "id": "071ca5780f92",
+      "value": "29 percent",
+      "context": "29 percent, up to $258,482 $29 $71 2.84 percent",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Cited page read 2026-12-04 states this value for the same rule and period. See checker-c/pages."
+      }
+    },
+    {
+      "id": "45e3ab72eb1a",
+      "value": "$258,482",
+      "context": "29 percent, up to $258,482 $29 $71 2.84 percent",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Cited page read 2026-12-04 states this value for the same rule and period. See checker-c/pages."
+      }
+    },
+    {
+      "id": "6e7c18352222",
+      "value": "$29",
+      "context": "29 percent, up to $258,482 $29 $71 2.84 percent",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Independent federal-only tax on $100 at the 2026 bracket in this row = 29.00. Illustration, not a posted rate."
+      }
+    },
+    {
+      "id": "f2687ca0fa2b",
+      "value": "$71",
+      "context": "29 percent, up to $258,482 $29 $71 2.84 percent",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Independent federal-only tax on $100 at the 2026 bracket in this row = 71.00. Illustration, not a posted rate."
+      }
+    },
+    {
+      "id": "cf44d4fa85b7",
+      "value": "2.84 percent",
+      "context": "29 percent, up to $258,482 $29 $71 2.84 percent",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Independent: 4% x (1 - 0.29) = 2.84%. Federal only. On $100 of interest the federal tax is $29.00 and $71.00 is kept. Provincial tax is not subtracted."
+      }
+    },
+    {
+      "id": "9e7861a1aa40",
+      "value": "33 percent",
+      "context": "33 percent, above $258,482 $33 $67 2.68 percent",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Cited page read 2026-12-04 states this value for the same rule and period. See checker-c/pages."
+      }
+    },
+    {
+      "id": "7d494803773b",
+      "value": "$258,482",
+      "context": "33 percent, above $258,482 $33 $67 2.68 percent",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Cited page read 2026-12-04 states this value for the same rule and period. See checker-c/pages."
+      }
+    },
+    {
+      "id": "e5bfc4026a23",
+      "value": "$33",
+      "context": "33 percent, above $258,482 $33 $67 2.68 percent",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Independent federal-only tax on $100 at the 2026 bracket in this row = 33.00. Illustration, not a posted rate."
+      }
+    },
+    {
+      "id": "e6a9381a282e",
+      "value": "$67",
+      "context": "33 percent, above $258,482 $33 $67 2.68 percent",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Independent federal-only tax on $100 at the 2026 bracket in this row = 67.00. Illustration, not a posted rate."
+      }
+    },
+    {
+      "id": "e81de4953dfa",
+      "value": "2.68 percent",
+      "context": "33 percent, above $258,482 $33 $67 2.68 percent",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Independent: 4% x (1 - 0.33) = 2.68%. Federal only. On $100 of interest the federal tax is $33.00 and $67.00 is kept. Provincial tax is not subtracted."
+      }
+    },
+    {
+      "id": "9363fe5d5c80",
+      "value": "3.44 percent",
+      "context": "A reader in the first federal bracket does not keep 3.44 percent.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Independent: 4% x (1 - 0.14) = 3.44%. Federal only. On $100 of interest the federal tax is $14.00 and $86.00 is kept. Provincial tax is not subtracted."
+      }
+    },
+    {
+      "id": "9f5f46e373f8",
+      "value": "3.44 percent",
+      "context": "They keep 3.44 percent minus provincial tax on the same interest.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Independent: 4% x (1 - 0.14) = 3.44%. Federal only. On $100 of interest the federal tax is $14.00 and $86.00 is kept. Provincial tax is not subtracted."
+      }
+    },
+    {
+      "id": "7588ef35ae5d",
+      "value": "December 31, 2026",
+      "context": "The current-year page is where that provincial rate is printed, for the province of residence on December 31, 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Cited page read 2026-12-04 states this value for the same rule and period. See checker-c/pages."
+      }
+    },
+    {
+      "id": "9471699e23da",
+      "value": "$50",
+      "context": "Do you report interest under $50 if the bank did not issue a T5?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12100-interest-other-investment-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Cited page read 2026-12-04 states this value for the same rule and period. See checker-c/pages."
+      }
+    },
+    {
+      "id": "1e7ac15ec234",
+      "value": "$50,",
+      "context": "The line 12100 page says you may not receive a T5 for amounts under $50, and that you must still report the income.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12100-interest-other-investment-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Cited page read 2026-12-04 states this value for the same rule and period. See checker-c/pages."
+      }
+    },
+    {
+      "id": "c15d6806b751",
+      "value": "$50",
+      "context": "The T5 guide tells the issuer they do not have to prepare a slip when the total for one recipient for the year is less than $50.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4015/t5-guide-return-investment-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Cited page read 2026-12-04 states this value for the same rule and period. See checker-c/pages."
+      }
+    },
+    {
+      "id": "d5535c020343",
+      "value": "July 1, 2024",
+      "context": "Its example is a July 1, 2024 investment: interest to June 30, 2025 on the 2025 return, and interest from July 2025 to June 2026 on the 2026 return.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12100-interest-other-investment-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Cited page read 2026-12-04 states this value for the same rule and period. See checker-c/pages."
+      }
+    },
+    {
+      "id": "ceef025652c2",
+      "value": "June 30, 2025",
+      "context": "Its example is a July 1, 2024 investment: interest to June 30, 2025 on the 2025 return, and interest from July 2025 to June 2026 on the 2026 return.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12100-interest-other-investment-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-04",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-04",
+        "verifier": "cloud checker 2026-12-04 c (fresh, not the drafter)",
+        "note": "Cited page read 2026-12-04 states this value for the same rule and period. See checker-c/pages."
+      }
+    }
+  ]
+}

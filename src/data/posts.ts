@@ -12742,7 +12742,7 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
             <a href="https://canadianoptimizer.com/ebooks/" class="cta-button">Download the Complete Tax & Investment Ebook</a>
         </div>
 
-    <p><strong>Related:</strong> <a href="/blog/capital-loss-carryforward-canada/">Net capital losses: carry back, carry forward, and claim</a></p>
+    <p><strong>Related:</strong> <a href="/blog/capital-loss-carryforward-canada/">Net capital losses: carry back, carry forward, and claim</a> &middot; <a href="/blog/foreign-property-t1135-canada/">Form T1135: reporting foreign property over $100,000</a> &middot; <a href="/blog/interest-income-tax-canada/">How interest income is taxed in Canada</a></p>
 
     <div class="article-footer">
         <h3>About the Author</h3>
