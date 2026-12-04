@@ -17,8 +17,8 @@
   "ebook": "tax-guide",
   "publishDate": "2026-12-04",
   "agentChecks": {
-    "2a": { "pass": true, "by": "drafter b", "on": "2026-12-04", "note": "Direct answer states disposition at fair market value, gain reported, loss denied, and room equal to fair market value. Each question H2 and FAQ opens with the answer. Checker re-records." },
-    "4a": { "pass": true, "by": "drafter b", "on": "2026-12-04", "note": "No invented quotes, experience, or tests. The comparison table is a labelled illustration. Checker re-records." },
-    "6a": { "pass": true, "by": "drafter b", "on": "2026-12-04", "note": "Not a money page. No offers. Checker re-records." }
+    "2a": { "pass": true, "by": "cloud checker 2026-12-04 b (fresh)", "on": "2026-12-04", "note": "The paragraph under the hook answers with a TFSA disposition at fair market value, gain reported, loss denied, room equal to fair market value, and an RRSP contribution measured at fair market value with the loss made nil by the Act. Each question H2 and each FAQ opens with the answer. The hook no longer applies the TFSA reporting sentence to the RRSP." },
+    "4a": { "pass": true, "by": "cloud checker 2026-12-04 b (fresh)", "on": "2026-12-04", "note": "No invented quotes, first-person experience, tests, or statistics. The three paths are labelled an illustration holding. The RRSP gain-reporting sentence that T4040 does not print was removed from the FAQ." },
+    "6a": { "pass": true, "by": "cloud checker 2026-12-04 b (fresh)", "on": "2026-12-04", "note": "Not a money page. No offer markers and no product picks." }
   }
 }
