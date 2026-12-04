@@ -535,24 +535,26 @@ export const budgetingClusterPosts: BudgetPost[] = [
 </div>`
   ),
 
-  budgetPost(
+  {
+    ...budgetPost(
     'gic-ladder-canada',
     'How to Build a GIC Ladder in Canada',
-    'A GIC ladder rolls one rung each year. EQ Bank’s non-registered page listed 3.70% for one year and 4.25% for five years on 27 September 2026.',
+    'A GIC ladder rolls one rung each year, so only a fifth of your money meets next year’s rate. EQ Bank listed 3.70% for one year and 4.15% for five years on 3 December 2026.',
     `<div class="container">
 
     <div class="hook">
-        A GIC ladder is five term deposits, bought so one matures each year, not a bet that you know where rates go. On EQ Bank’s GIC page, reviewed <span class="highlight">27 September 2026</span>, the non-registered table listed 3.70% for one year and 4.25% for five years. The rung you reinvest next year is priced that day, not today. Once the cancellation period passes, EQ says the GIC is non-redeemable.
+        A GIC ladder in Canada is five guaranteed investment certificates (GICs), bought so one matures each year. It is not a bet on where rates go. On EQ Bank’s GIC page, reviewed <span class="highlight">3 December 2026</span>, the table listed 3.70% for one year and 4.15% for five years. The Bank of Canada raised its policy rate to 2.50% on 28 October 2026, and its next decision is 9 December 2026. A ladder means only the rung that matures meets the new rate. Once the cancellation period passes, EQ says the GIC is non-redeemable.
     </div>
 
-    <p>Cash that might be needed sooner belongs in the <a href="/blog/canadian-cash-management-guide/">cash management guide</a>, not in a locked term. The deposit rates that are not locked are <a href="/blog/best-high-interest-savings-accounts-canada/">high-interest savings accounts</a>. A fund you can sell is <a href="/blog/cash-vs-psa-vs-cbil-hisa-etf/">CASH versus PSA versus CBIL</a>. Insurance on the rungs is <a href="/blog/cdic-coverage-explained-canada/">CDIC coverage</a>, and it does not multiply because you bought five certificates.</p>
+    <p>Cash that might be needed sooner belongs in the <a href="/blog/canadian-cash-management-guide/">cash management guide</a>, not in a locked term. The deposit rates that are not locked are <a href="/blog/best-high-interest-savings-accounts-canada/">high-interest savings accounts</a>. A fund you can sell is <a href="/blog/cash-vs-psa-vs-cbil-hisa-etf/">CASH versus PSA versus CBIL</a>. Insurance on the rungs is <a href="/blog/cdic-coverage-explained-canada/">CDIC coverage</a>, and it does not multiply because you bought five certificates. Every other cash and savings guide is in the <a href="/category/budgeting-saving/">Budgeting &amp; Saving hub</a>.</p>
 
     <div class="callout">
         <strong>Key takeaways:</strong>
         <ul>
             <li>Split the amount you can lock into rungs of one through five years. Each year, the maturing rung is spent or rolled into a new five-year GIC at whatever rate is posted then.</li>
-            <li>EQ’s non-registered table on 27 September 2026: 1 year 3.70%, 15 months 3.75%, 2 years 3.85%, 27 months 4.00%, 3 years 4.10%, 4 years 4.15%, 5 years 4.25%. Short terms on the same page: 3 months 2.55%, 6 months 2.75%, 9 months 3.25%.</li>
-            <li>The same page listed 6-year, 7-year, and 10-year rates at 2.35%. A longer lock was not a higher rate. Confirm the tab, registered or not, before you buy.</li>
+            <li>EQ’s table on 3 December 2026 (the same for non-registered and TFSA/RRSP/FHSA): 1 year 3.70%, 15 months 3.80%, 2 years 4.05%, 27 months 4.00%, 3 years 4.00%, 4 years 4.10%, 5 years 4.15%. Short terms: 3 months 2.65%, 6 months 2.90%, 9 months 3.30%.</li>
+            <li>The same page listed 6 years at 4.10% and 7 and 10 years at 4.00%. A longer lock was not a higher rate, and the 2-year paid more than the 3-year. Read the row you are buying.</li>
+            <li>Our worked example: $50,000 in five $10,000 rungs earns $2,000 in the first year (4.00%). Putting all $50,000 in the five-year would earn $2,075, so the ladder costs about $75 in year one in exchange for $10,000 coming free every year.</li>
             <li>EQ’s minimum is $100. The maximum is $100,000 per GIC. Non-registered accounts are limited to 20 active GICs. Joint GICs are on EQ’s “not right for you” list.</li>
             <li>CDIC counts principal and interest together, up to $100,000 per category per member. Five GICs in one name at one member share one category with your other deposits there.</li>
         </ul>
@@ -564,12 +566,16 @@ export const budgetingClusterPosts: BudgetPost[] = [
 
     <p>That is the entire mechanism. It does not raise the rate. It spreads the date. If rates fall, the rungs you already bought keep the rate on the contract. If rates rise, the maturing rung is the piece you can reprice, and the rest of the ladder waits. People who want every dollar at the new higher rate will hate a ladder in a rising year. People who locked everything for five years will hate a ladder less, because at least one fifth comes free each year.</p>
 
+    <h2>Does a ladder still make sense when the Bank of Canada is raising rates?</h2>
+
+    <p>Yes, because a ladder is built for not knowing. The Bank of Canada held its policy rate at 2.25% from October 2025, then raised it by a quarter point to 2.50% on 28 October 2026. Its next announcement is 9 December 2026, and the 2027 schedule starts on 27 January. Nobody can tell you today what the five-year GIC will pay next December. If rates keep rising, the rung that matures each year is the piece that gets the higher rate, and four fifths of the money keeps its contract. If rates fall, the same four fifths is protected. Putting everything into one term is the bet a ladder avoids.</p>
+
     <h2>What rates were on EQ Bank’s page?</h2>
 
-    <p>One issuer is enough to show the shape. It is not a survey of the highest GIC in Canada. Oaken’s rate page did not load for this review. Another bank’s table can be higher or lower the same morning. Use EQ’s numbers as a worked card you can check, then open a second issuer before you fund anything.</p>
+    <p>One issuer is enough to show the shape. It is not a survey of the highest GIC in Canada. Oaken’s public rate page did not show its rate table when we checked on 3 December 2026. Another bank’s table can be higher or lower the same morning. Use EQ’s numbers as a worked card you can check, then open a second issuer before you fund anything.</p>
 
     <table>
-        <caption>EQ Bank GIC rates as displayed under the non-registered heading, reviewed 27 September 2026. The page also highlighted a registered five-year at 4.25%, the same five-year figure. Confirm registered versus non-registered on the live tab. EQ says rates can differ by product terms.</caption>
+        <caption>EQ Bank GIC rates as displayed on its GIC page, reviewed 3 December 2026. The non-registered and TFSA/RRSP/FHSA tables showed the same rates. EQ says rates can change at any time.</caption>
         <thead>
             <tr>
                 <th>Term</th>
@@ -579,15 +585,15 @@ export const budgetingClusterPosts: BudgetPost[] = [
         <tbody>
             <tr>
                 <td>3 months</td>
-                <td>2.55%</td>
+                <td>2.65%</td>
             </tr>
             <tr>
                 <td>6 months</td>
-                <td>2.75%</td>
+                <td>2.90%</td>
             </tr>
             <tr>
                 <td>9 months</td>
-                <td>3.25%</td>
+                <td>3.30%</td>
             </tr>
             <tr>
                 <td>1 year</td>
@@ -595,11 +601,11 @@ export const budgetingClusterPosts: BudgetPost[] = [
             </tr>
             <tr>
                 <td>15 months</td>
-                <td>3.75%</td>
+                <td>3.80%</td>
             </tr>
             <tr>
                 <td>2 years</td>
-                <td>3.85%</td>
+                <td>4.05%</td>
             </tr>
             <tr>
                 <td>27 months</td>
@@ -607,39 +613,45 @@ export const budgetingClusterPosts: BudgetPost[] = [
             </tr>
             <tr>
                 <td>3 years</td>
-                <td>4.10%</td>
+                <td>4.00%</td>
             </tr>
             <tr>
                 <td>4 years</td>
-                <td>4.15%</td>
+                <td>4.10%</td>
             </tr>
             <tr>
                 <td>5 years</td>
-                <td>4.25%</td>
+                <td>4.15%</td>
             </tr>
             <tr>
-                <td>6, 7, and 10 years</td>
-                <td>2.35% on a further table on the same page</td>
+                <td>6 years</td>
+                <td>4.10%</td>
+            </tr>
+            <tr>
+                <td>7 and 10 years</td>
+                <td>4.00%</td>
             </tr>
         </tbody>
     </table>
 
-    <p>Table as of 27 September 2026. The drop from 4.25% at five years to 2.35% at six years is what the page showed. Do not assume a longer term pays more. Do not assume your registered tab matches the non-registered column. EQ also says RRSP GICs are not available to Quebec customers, while its other GICs are.</p>
+    <p>Table as of 3 December 2026. Five years at 4.15% was the top of the table, and every longer term paid less. The 2-year at 4.05% also beat the 3-year at 4.00%. Do not assume a longer term pays more. On 27 September 2026 the same page showed 4.25% for five years, so the long end has already moved once this autumn. EQ also says RRSP GICs are not available to Quebec customers, while its other GICs are.</p>
+
+    <p>How EQ pays the interest matters for a ladder. EQ says terms under one year and the one-year pay simple interest at maturity. Terms over one year (other than 15 and 27 months) pay either annually as simple interest or at maturity, compounded annually. The 15-month and 27-month terms compound and pay only at maturity. Pick “paid annually” if you want the ladder to throw off cash each year.</p>
 
     <div class="example-box">
-        <strong>Illustration: $50,000 in five non-registered rungs, simple interest for one year</strong>
-        <p>Five slices of $10,000. Using only the one- through five-year rates above, one year of simple interest is $370, $385, $410, $415, and $425. The sum is $2,005. Divided by $50,000, that is 4.01%. That 4.01% is the average of the five posted rates. It is not cash that lands in your account in year one, because EQ’s page, in the section reviewed, does not say whether interest is paid out annually or compounded to maturity. Interest on a non-registered GIC is still reported on a T5. The illustration ignores the cancellation window, ignores a second issuer, and dies the day EQ changes the card. The one-year rung is the only slice you can reprice twelve months from now. The five-year rung keeps 4.25% only for the term you actually bought.</p>
+        <strong>Example: $50,000 in five rungs, simple interest for one year (rates from 3 December 2026)</strong>
+        <p>Five slices of $10,000. Using the one- through five-year rates above, one year of simple interest is $370, $405, $400, $410, and $415. The sum is $2,000. Divided by $50,000, that is 4.00%. Compare two all-in choices on the same day: all $50,000 in the one-year earns $1,850, and all $50,000 in the five-year earns $2,075. The ladder gives up about $75 a year against the five-year lock. What it buys is $10,000 that comes free every year, to spend or to roll into a new five-year at whatever that rate is then. Interest on a non-registered GIC is reported on a T5. The example ignores the cancellation window and a second issuer, and it changes the day EQ changes its rates.</p>
     </div>
 
     <h2>What happens on maturity, and what if you need the money?</h2>
 
-    <p>EQ says that at maturity the funds go back to the Personal Account the GIC was bought from, and that you get an email or a text. There is no paper certificate. You then buy the next rung, or you do not. If you do nothing, the money sits in the Personal Account at whatever rate that account is paying, which on 16 September 2026 was 1.00% unless the direct-deposit bonus applied. A ladder you do not roll is just a set of GICs that end.</p>
+    <p>EQ says that at maturity the funds go back to the Personal Account the GIC was bought from, and that you get an email or a text. There is no paper certificate. You then buy the next rung, or you do not. If you do nothing, the money sits in the Personal Account at whatever rate that account is paying. On 3 December 2026 EQ listed a 1.50% base rate, or 3.00% if you direct-deposit at least $2,000 a month. A ladder you do not roll is just a set of GICs that end.</p>
 
     <p>Before maturity, EQ’s answer is that you cannot redeem once the cancellation period has passed. The page tells you to read the GIC agreement for that window. This article will not invent how many days the window is. If the dollar might be the emergency fund, it does not belong on the ladder. The first layer stays in a deposit you can move, which is the test in the <a href="/blog/emergency-fund-heloc-investments-canada/">emergency-fund guide</a>. A ladder is a second or third layer for a date you can name: a tuition year, a roof, a property-tax bill you refuse to float on a card.</p>
 
     <h2>Where should the ladder live, and how is it insured?</h2>
 
-    <p>Interest on a non-registered GIC is taxable as interest. Inside a TFSA it is not, and it uses room. EQ says each TFSA, RRSP, or FHSA GIC still has a $100 minimum and a $100,000 maximum, and that you have to track contribution room yourself. The room rules are the <a href="/blog/contribution-limits/">limits table</a> and the <a href="/blog/tfsa-contribution-optimization/">TFSA contribution guide</a>. A GIC inside an FHSA matches a home date. It does not match a vague wish to “earn more than a savings account” on money you might need for something else. The home sequence is <a href="/blog/fhsa-guide/">the FHSA guide</a>.</p>
+    <p>Interest on a non-registered GIC is taxable as interest. Inside a TFSA (tax-free savings account) it is not, and it uses room. The CRA set the 2027 TFSA dollar limit at $7,500, added on 1 January 2027, so new room can hold a new rung. EQ says each TFSA, RRSP, or FHSA GIC still has a $100 minimum and a $100,000 maximum, and that you have to track contribution room yourself. The room rules are the <a href="/blog/contribution-limits/">limits table</a> and the <a href="/blog/tfsa-contribution-optimization/">TFSA contribution guide</a>. A GIC inside an FHSA matches a home date. It does not match a vague wish to “earn more than a savings account” on money you might need for something else. The home sequence is <a href="/blog/fhsa-guide/">the FHSA guide</a>.</p>
 
     <div class="warning-box">
         <strong>Five rungs are not five insurance limits:</strong>
@@ -650,9 +662,9 @@ export const budgetingClusterPosts: BudgetPost[] = [
 
     <ul>
         <li><strong>You might need the capital.</strong> Non-redeemable means non-redeemable. A HISA or a cash ETF you can sell is the alternative, with the yield and the insurance differences in the other posts.</li>
-        <li><strong>You are comparing the ladder with a debt.</strong> A five-year lock at 4.25% is not a reason to carry a credit-card balance. The fair comparison is <a href="/blog/debt-payoff-vs-investing-canada/">debt payoff versus investing</a>.</li>
-        <li><strong>You wanted the savings-account bonus and also a lock.</strong> EQ’s 2.75% Personal Account bonus is not the GIC rate. The five-year GIC was 4.25% on the day reviewed, and you cannot spend it. Pick the contract that matches the date.</li>
-        <li><strong>The long end of the table is lower.</strong> On this page, ten years at 2.35% lost to one year at 3.70%. Stretching the term to feel serious would have cut the rate. Read the row you are buying.</li>
+        <li><strong>You are comparing the ladder with a debt.</strong> A five-year lock at 4.15% is not a reason to carry a credit-card balance. The fair comparison is <a href="/blog/debt-payoff-vs-investing-canada/">debt payoff versus investing</a>.</li>
+        <li><strong>You wanted the savings-account bonus and also a lock.</strong> EQ’s 3.00% Personal Account bonus rate is not the GIC rate. The five-year GIC was 4.15% on the day reviewed, and you cannot spend it. Pick the contract that matches the date.</li>
+        <li><strong>The long end of the table is lower.</strong> On this page, ten years at 4.00% paid less than five years at 4.15%. Stretching the term to feel serious would have cut the rate. Read the row you are buying.</li>
     </ul>
 
     <h2>Frequently asked questions</h2>
@@ -661,7 +673,7 @@ export const budgetingClusterPosts: BudgetPost[] = [
     <p>Five is the usual shape: one through five years, then roll each maturity into a new five-year. Four or three also works if your date is shorter. EQ’s page happens to offer 15-month and 27-month terms. You do not need those for a plain annual ladder. What you need is a maturity every year so you are never fully locked and never fully floating.</p>
 
     <h3>Are the EQ rates the best GIC rates in Canada?</h3>
-    <p>This page does not know. They are the rates EQ displayed on 27 September 2026, under the non-registered heading, and they are high enough to be worth writing down. A second issuer can beat any line tomorrow. Compare the same term, the same registration, the same redeemability, and the same CDIC member. Do not compare a cashable GIC at one bank with a non-redeemable five-year at another and call it a rate win.</p>
+    <p>This page does not know. They are the rates EQ displayed on 3 December 2026, and they are high enough to be worth writing down. A second issuer can beat any line tomorrow. Compare the same term, the same registration, the same redeemability, and the same CDIC member. Do not compare a cashable GIC at one bank with a non-redeemable five-year at another and call it a rate win.</p>
 
     <h3>Is GIC interest taxed?</h3>
     <p>Yes, outside a registered account. EQ says the interest is included on a T5. Inside a TFSA, RRSP, or FHSA the account rules replace that T5, and the contribution room is the cost. Compounded interest you cannot spend yet can still be taxable annually on a non-registered GIC. The T5, not the maturity date, is the filing clue. The tax character of interest is <a href="/blog/tax-efficient-investing/">tax-efficient investing</a>.</p>
@@ -672,14 +684,23 @@ export const budgetingClusterPosts: BudgetPost[] = [
     <h3>What if rates rise after I lock?</h3>
     <p>The rungs you already bought keep their contract rate. Only the maturing slice can be reinvested at the new rate. That is the point of the ladder and the cost of it. Selling early is not a feature EQ offers after the cancellation period. If you need the option to chase a higher rate every month, you wanted a savings account, and you wanted its lower certainty.</p>
 
+    <h3>Should I lock a five-year GIC before the 9 December 2026 Bank of Canada decision?</h3>
+    <p>Nobody knows which way GIC rates move after an announcement, and a GIC is priced by the issuer, not by the Bank of Canada directly. A ladder takes the timing question away: buy the rungs you can fund now, and let next year’s maturing rung meet next year’s rate. If you are holding cash for a single date, match the term to that date instead of guessing the decision.</p>
+
+    <h3>Does EQ pay GIC interest every year?</h3>
+    <p>It depends on the term. EQ says terms over one year, other than 15 and 27 months, can pay simple interest annually or compound to maturity. The one-year and shorter terms pay at maturity. The 15- and 27-month terms compound and pay at maturity.</p>
+
     <h3>Does a GIC ladder replace bonds in a portfolio?</h3>
     <p>Not by itself. A GIC is a term deposit with a known end value if you hold it and the issuer pays. A bond ETF can fall when yields rise, and it can be sold. The portfolio decision, once the cash has a long horizon, is <a href="/blog/diy-etf-portfolio-asset-location-canada/">asset location</a> and <a href="/blog/how-to-invest-canada-guide/">how to invest</a>. Do not call a ladder a bond allocation because both feel safe.</p>
 
     <h2>Sources</h2>
     <ul>
-        <li><a href="https://www.eqbank.ca/personal-banking/investments/gics">EQ Bank: GICs</a>, reviewed 27 September 2026</li>
-        <li><a href="https://www.eqbank.ca/rates">EQ Bank: rates and accounts</a></li>
-        <li><a href="https://www.cdic.ca/depositors/whats-covered/">CDIC: what’s covered</a></li>
+        <li><a href="https://www.eqbank.ca/personal-banking/gics">EQ Bank: GICs</a>, reviewed 3 December 2026 (earlier review 27 September 2026)</li>
+        <li><a href="https://www.eqbank.ca/personal-banking/personal-account">EQ Bank: Personal Account</a>, base and bonus rates, reviewed 3 December 2026</li>
+        <li><a href="https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/">Bank of Canada: policy interest rate</a> and 2026–2027 announcement schedule, reviewed 3 December 2026</li>
+        <li><a href="https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html">CRA: TFSA dollar limits (2027: $7,500)</a>, reviewed 3 December 2026</li>
+        <li><a href="https://www.cdic.ca/your-coverage/whats-covered/">CDIC: what’s covered</a>, reviewed 3 December 2026</li>
+        <li><a href="https://www.cdic.ca/your-coverage/products/guaranteed-investment-certificates-gics/">CDIC: GICs</a>, reviewed 3 December 2026</li>
         <li><a href="https://www.cdic.ca/what-happens-in-a-failure/resolution-of-small-and-medium-size-banks/reimbursement-of-insured-deposits/for-depositors/">CDIC: for depositors</a>, including what happens to a GIC if a member fails</li>
     </ul>
 
@@ -695,6 +716,8 @@ export const budgetingClusterPosts: BudgetPost[] = [
 
 </div>`
   ),
+    updated: '2026-12-03',
+  },
 
   budgetPost(
     'cdic-coverage-explained-canada',
