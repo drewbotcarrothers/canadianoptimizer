@@ -93,7 +93,7 @@ const content = `<div class="container">
                 <tbody>
                     <tr>
                         <td>Illustration path 1. In kind, with a gain. Cost $4,000. Fair market value $6,000.</td>
-                        <td>The TFSA page treats the contribution as a disposition at fair market value. The gain is reported. Section 38 includes one-half. Room or the RRSP contribution is the fair market value.</td>
+                        <td>For a TFSA, the CRA page treats this as a disposition at fair market value and the gain is reported. Section 38 includes one-half. For an RRSP, Guide T4040 measures the contribution at fair market value. It does not, in the text read for this page, repeat the TFSA gain sentence.</td>
                         <td>Capital gain $2,000. Taxable capital gain $1,000. Contribution $6,000. No loss is available to deny.</td>
                     </tr>
                     <tr>
