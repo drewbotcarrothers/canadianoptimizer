@@ -112,11 +112,11 @@ const content = `<div class="container">
     <p>Read the $1,845 as the federal cost of realizing the gain, not as a combined tax bill and not as a reason to give units that are in a loss. If the $9,000 of taxable gain sat in a higher bracket, the federal gap would be larger than $1,845. If part of the gift were matched to income over $253,414, part of the credit would be at 33 percent instead of 29 percent, on both paths. Neither of those cases is the table. A gift that also triggers alternative minimum tax can narrow the advantage. That is the minimum-tax guide, not a second column here.</p>
 
     <h2 id="faq">Frequently asked questions</h2>
-    <h3>Does the zero rate apply if I sell the shares and donate the cash?</h3>
+    <h3>Does the zero rate apply if you sell the shares and donate the cash?</h3>
     <p>No. The zero taxable capital gain in paragraph 38(a.1) is for the gift of the listed security, mutual fund share or unit, segregated-fund interest, or prescribed debt. A sale is an ordinary disposition. The taxable half of that gain is computed under the ordinary rule in section 38, and the donation credit is then claimed on the cash.</p>
     <h3>Is the federal credit 15 percent on the first $200?</h3>
     <p>Not on the pages that govern a 2025 or 2026 claim. The 2025 how-much page prints 14.5 percent as the lowest federal donation rate. The 2026 brackets page prints 14 percent as the lowest federal rate, and the Act defines the appropriate percentage as that lowest rate. The consolidated Act still shows a mid-year story only through the CRA's 2025 footnote, which says the rate fell from 15 percent to 14 percent on July 1, 2025. Fifteen percent is the rate before that date, not the 2025 donation rate the CRA prints.</p>
-    <h3>Can I claim more than 75 percent of my income?</h3>
+    <h3>Can you claim more than 75 percent of your income?</h3>
     <p>Sometimes. The how-much page sets the general limit at 75 percent of net income and points to Guide P113 for the capital-property increase. The year of death, and the year before it, can use 100 percent of net income. A zero-rated securities gift does not, by itself, fill the Act's add-on, because that add-on looks at the taxable capital gain and the taxable capital gain is zero.</p>
     <h3>Do flow-through shares get the same zero rate?</h3>
     <p>Only on the gain from the gift itself. Subsection 40(12) deems a second capital gain equal to the lesser of the exemption threshold and the gain on the actual disposition. That second gain is not given the zero rate by the sentence that creates it. The CRA page does not print a dollar exemption threshold.</p>
