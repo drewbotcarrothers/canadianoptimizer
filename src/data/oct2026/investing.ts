@@ -282,6 +282,8 @@ export const oct2026InvestingPosts = [
         <li><a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/you-calculate-your-capital-gain-loss.html">CRA: how to calculate a capital gain or loss</a></li>
     </ul>
 
+    <p><strong>Related:</strong> <a href="/blog/foreign-property-t1135-canada/">Form T1135: reporting foreign property over $100,000</a></p>
+
     ${footer}
 
 </div>`

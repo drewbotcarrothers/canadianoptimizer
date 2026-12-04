@@ -1,0 +1,24 @@
+{
+  "slug": "foreign-property-t1135-canada",
+  "title": "Form T1135: Reporting Foreign Property Over $100,000",
+  "family": "core",
+  "category": "taxes",
+  "subcategory": "investment-tax",
+  "targetQuery": "t1135 foreign property reporting",
+  "secondaryQueries": [
+    "who must file form t1135",
+    "specified foreign property cost amount",
+    "t1135 simplified vs detailed reporting",
+    "t1135 penalty missed filing"
+  ],
+  "infoGain": "A does-this-count table for the $100,000 cost test, plus three illustration households: one under the line because a Canadian mutual fund trust is left out, one in the Part A band after a personal-use property and a TFSA are left out, and one forced into Part B because a foreign rental's cost amount, not the down payment, is $250,000 or more.",
+  "money": false,
+  "offers": [],
+  "ebook": "tax-guide",
+  "publishDate": "2026-12-04",
+  "agentChecks": {
+    "2a": { "pass": true, "by": "drafter c", "on": "2026-12-04", "note": "Direct answer and each question heading open with the answer." },
+    "4a": { "pass": true, "by": "drafter c", "on": "2026-12-04", "note": "No invented quotes, experience, tests, or review claims. Households are labelled illustrations." },
+    "6a": { "pass": null, "by": "", "on": "", "note": "money pages only: picks by buyer type, one CTA per pick, non-affiliate option shown" }
+  }
+}
