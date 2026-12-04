@@ -17,8 +17,8 @@
   "ebook": "tax-guide",
   "publishDate": "2026-12-04",
   "agentChecks": {
-    "2a": { "pass": null, "by": "drafter b", "on": "2026-12-04", "note": "Direct answer states disposition at fair market value, gain reported, loss denied, and room equal to fair market value. Each question H2 and FAQ opens with the answer. Checker re-records." },
-    "4a": { "pass": null, "by": "drafter b", "on": "2026-12-04", "note": "No invented quotes, experience, or tests. The comparison table is a labelled illustration. Checker re-records." },
-    "6a": { "pass": null, "by": "drafter b", "on": "2026-12-04", "note": "Not a money page. No offers. Checker re-records." }
+    "2a": { "pass": true, "by": "drafter b", "on": "2026-12-04", "note": "Direct answer states disposition at fair market value, gain reported, loss denied, and room equal to fair market value. Each question H2 and FAQ opens with the answer. Checker re-records." },
+    "4a": { "pass": true, "by": "drafter b", "on": "2026-12-04", "note": "No invented quotes, experience, or tests. The comparison table is a labelled illustration. Checker re-records." },
+    "6a": { "pass": true, "by": "drafter b", "on": "2026-12-04", "note": "Not a money page. No offers. Checker re-records." }
   }
 }

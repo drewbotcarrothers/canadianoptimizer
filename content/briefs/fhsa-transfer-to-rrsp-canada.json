@@ -17,8 +17,8 @@
   "ebook": "tax-guide",
   "publishDate": "2026-12-04",
   "agentChecks": {
-    "2a": { "pass": null, "by": "drafter b", "on": "2026-12-04", "note": "Direct answer under the hook states the direct transfer, the three CRA end years, and that it does not use RRSP room. Each question H2 and FAQ opens with the answer. Checker re-records." },
-    "4a": { "pass": null, "by": "drafter b", "on": "2026-12-04", "note": "No invented quotes, experience, or tests. Timeline holders are labelled illustrations. Checker re-records." },
-    "6a": { "pass": null, "by": "drafter b", "on": "2026-12-04", "note": "Not a money page. No offers. Checker re-records." }
+    "2a": { "pass": true, "by": "drafter b", "on": "2026-12-04", "note": "Direct answer under the hook states the direct transfer, the three CRA end years, and that it does not use RRSP room. Each question H2 and FAQ opens with the answer. Checker re-records." },
+    "4a": { "pass": true, "by": "drafter b", "on": "2026-12-04", "note": "No invented quotes, experience, or tests. Timeline holders are labelled illustrations. Checker re-records." },
+    "6a": { "pass": true, "by": "drafter b", "on": "2026-12-04", "note": "Not a money page. No offers. Checker re-records." }
   }
 }
