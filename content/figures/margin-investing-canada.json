@@ -1,0 +1,1766 @@
+{
+  "slug": "margin-investing-canada",
+  "publishDate": "2026-12-05",
+  "figures": [
+    {
+      "id": "16a950a38dd8",
+      "value": "$2.00",
+      "context": "For a listed equity eligible for margin, priced at $2.00 or more and not on the reduced-margin list, the client minimum in the August 11, 2026 rules is 50% of market value.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF, August 11, 2026, states this figure."
+      }
+    },
+    {
+      "id": "7251aab27b54",
+      "value": "August 11, 2026",
+      "context": "For a listed equity eligible for margin, priced at $2.00 or more and not on the reduced-margin list, the client minimum in the August 11, 2026 rules is 50% of market value.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF, August 11, 2026, states this figure."
+      }
+    },
+    {
+      "id": "f95282d1b3b7",
+      "value": "50%",
+      "context": "For a listed equity eligible for margin, priced at $2.00 or more and not on the reduced-margin list, the client minimum in the August 11, 2026 rules is 50% of market value.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF, August 11, 2026, states this figure."
+      }
+    },
+    {
+      "id": "700c34e951b1",
+      "value": "100%",
+      "context": "Loan value of a long position is generally 100% minus the margin rate, times the market value.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "33e94bd031b8",
+      "value": "$2.00",
+      "context": "Client long positions of $2.00 or more that qualify for the reduced-margin list are margined at 30%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "9c33a3d479bc",
+      "value": "30%",
+      "context": "Client long positions of $2.00 or more that qualify for the reduced-margin list are margined at 30%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "c305581bd2a4",
+      "value": "$2.00",
+      "context": "Other client long positions of $2.00 or more, for Canada and United States equities eligible for margin, are margined at 50%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "db755dbae6a2",
+      "value": "50%",
+      "context": "Other client long positions of $2.00 or more, for Canada and United States equities eligible for margin, are margined at 50%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "e9131a7c972a",
+      "value": "25%",
+      "context": "Dealer inventory on the reduced-margin list is 25%, which is not the client rate.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "4e74e061c9b0",
+      "value": "$1 million",
+      "context": "CIPF groups margin accounts with cash accounts, TFSAs and FHSAs in one $1 million general-account limit.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cipf.ca/cipf-coverage/about-cipf-coverage",
+      "sourceName": "Canadian Investor Protection Fund: About CIPF coverage",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "CIPF About Coverage page states this figure."
+      }
+    },
+    {
+      "id": "b0ef335f3b54",
+      "value": "August 11, 2026",
+      "context": "The copy read for this article is dated August 11, 2026 on its cover.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "f518b37a6065",
+      "value": "5100",
+      "context": "Rule 5100 says the purposes of margin are to keep the leverage extended to clients appropriate, and to set the baseline market and credit risk a dealer must meet when it lends in a client account or trades for itself.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "11e8a10c60c4",
+      "value": "100%",
+      "context": "The loan value of a long position is generally 100% minus the applicable margin rate, times the positive market value.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "a10a6e4da912",
+      "value": "100%",
+      "context": "The loan value of a short position is generally 100% plus the margin rate, times the negative market value.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "c7d69761949f",
+      "value": "August 11, 2026",
+      "context": "August 11, 2026 PDF.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "40f49fedd3c7",
+      "value": "$2.00",
+      "context": "$2.00 or more, and on CIRO's List of Securities Eligible for Reduced Margin 30% of market value.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "6653ba6c1e2e",
+      "value": "30%",
+      "context": "$2.00 or more, and on CIRO's List of Securities Eligible for Reduced Margin 30% of market value.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "4c54c90c6a93",
+      "value": "25%",
+      "context": "Dealer inventory on that same list is 25%, not 30%",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "6f83f7291b1d",
+      "value": "30%",
+      "context": "Dealer inventory on that same list is 25%, not 30%",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "6d283b4cb42a",
+      "value": "$2.00",
+      "context": "Any other position of $2.00 or more 50%",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "aca9c876e6dd",
+      "value": "50%",
+      "context": "Any other position of $2.00 or more 50%",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "433c682706e9",
+      "value": "$1.75",
+      "context": "$1.75 to $1.99 60%",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "a24631b53f0a",
+      "value": "$1.99",
+      "context": "$1.75 to $1.99 60%",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "a2664f6e5e02",
+      "value": "60%",
+      "context": "$1.75 to $1.99 60%",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "60fdf647a6d6",
+      "value": "$1.50",
+      "context": "$1.50 to $1.74 80%",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "eacd0140b14b",
+      "value": "$1.74",
+      "context": "$1.50 to $1.74 80%",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "bcdf79457e9b",
+      "value": "80%",
+      "context": "$1.50 to $1.74 80%",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "1c1cbb052a3b",
+      "value": "$1.50",
+      "context": "Below $1.50 100%",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "a8a158b12665",
+      "value": "100%",
+      "context": "Below $1.50 100%",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "5316ffeaedd3",
+      "value": "30%",
+      "context": "Short positions in section 5310 use the same 30%, 50%, 60% and 80% bands down through $1.50.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "fc660cd0074a",
+      "value": "50%",
+      "context": "Short positions in section 5310 use the same 30%, 50%, 60% and 80% bands down through $1.50.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "a76b9683a5c4",
+      "value": "60%",
+      "context": "Short positions in section 5310 use the same 30%, 50%, 60% and 80% bands down through $1.50.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "465fa915763a",
+      "value": "80%",
+      "context": "Short positions in section 5310 use the same 30%, 50%, 60% and 80% bands down through $1.50.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "b4b9cf6ab050",
+      "value": "$1.50",
+      "context": "Short positions in section 5310 use the same 30%, 50%, 60% and 80% bands down through $1.50.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "e2cf7d70b5a7",
+      "value": "$0.25",
+      "context": "From $0.25 to $1.49 the short minimum is 100%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "838eeb6fee78",
+      "value": "$1.49",
+      "context": "From $0.25 to $1.49 the short minimum is 100%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "d4666e4a9014",
+      "value": "100%",
+      "context": "From $0.25 to $1.49 the short minimum is 100%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "8f074f3de088",
+      "value": "$0.25",
+      "context": "Below $0.25 the short minimum is $0.25 per share, which can be more than the share price.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "41bdeee7af0e",
+      "value": "50%",
+      "context": "Foreign listed equities eligible for margin are 50% for both inventory and client accounts, under section 5312.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "fe7da35962c6",
+      "value": "25%",
+      "context": "Government-guaranteed equity securities are 25%, under section 5313.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "81c65d55b354",
+      "value": "100%",
+      "context": "Equities that are not eligible for margin under the sections the rule lists are 100% on long positions at every price, under section 5315.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "fc9f41b8574e",
+      "value": "30%",
+      "context": "If your stock is not on that list, do not apply the 30% client rate.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "97cc3c818c88",
+      "value": "10.00%",
+      "context": "The floor for an unhedged position is 10.00% for a broad-based index, as section 5100 defines that term, and 15.00% for a sector index.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "96ecdc3b5b09",
+      "value": "15.00%",
+      "context": "The floor for an unhedged position is 10.00% for a broad-based index, as section 5100 defines that term, and 15.00% for a sector index.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "7a00522a9c09",
+      "value": "2.00%",
+      "context": "The same subsection sets tracking-error floors of 2.00% and 3.00% for certain offset strategies.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "bb986a63b741",
+      "value": "3.00%",
+      "context": "The same subsection sets tracking-error floors of 2.00% and 3.00% for certain offset strategies.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "c2683a931d95",
+      "value": "50%",
+      "context": "Nothing in the sections read for this article publishes a house surplus, such as an extra percentage on top of 50%, that every firm adds.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "c853be03244a",
+      "value": "100",
+      "context": "Example: 100 shares at $20 are worth $2,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "bdb2b2614f8e",
+      "value": "$20",
+      "context": "Example: 100 shares at $20 are worth $2,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "00f5974eb85d",
+      "value": "$2,000",
+      "context": "Example: 100 shares at $20 are worth $2,000.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [
+        "c853be03244a",
+        "bdb2b2614f8e"
+      ],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "100 shares times example price $20 = $2,000. model.py"
+      }
+    },
+    {
+      "id": "8f1961cda5c5",
+      "value": "50%",
+      "context": "At the 50% client rate for a listed equity of $2.00 or more that is not on the reduced-margin list, loan value is $1,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "3586959c1777",
+      "value": "$2.00",
+      "context": "At the 50% client rate for a listed equity of $2.00 or more that is not on the reduced-margin list, loan value is $1,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "6cf42916f22a",
+      "value": "$1,000",
+      "context": "At the 50% client rate for a listed equity of $2.00 or more that is not on the reduced-margin list, loan value is $1,000.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [
+        "c853be03244a",
+        "bdb2b2614f8e",
+        "f95282d1b3b7"
+      ],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Loan value = (100% - 50%) * $2,000 = $1,000. Opening debit set equal to that loan value. model.py"
+      }
+    },
+    {
+      "id": "59bbac83902c",
+      "value": "$1,000",
+      "context": "If the debit stays $1,000 and the price falls to $12, loan value falls to $600 and the shortfall is $400.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [
+        "c853be03244a",
+        "bdb2b2614f8e",
+        "f95282d1b3b7"
+      ],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Loan value = (100% - 50%) * $2,000 = $1,000. Opening debit set equal to that loan value. model.py"
+      }
+    },
+    {
+      "id": "9b5038222fbf",
+      "value": "$12,",
+      "context": "If the debit stays $1,000 and the price falls to $12, loan value falls to $600 and the shortfall is $400.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "d4a743859255",
+      "value": "$600",
+      "context": "If the debit stays $1,000 and the price falls to $12, loan value falls to $600 and the shortfall is $400.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [
+        "c853be03244a",
+        "9b5038222fbf",
+        "f95282d1b3b7"
+      ],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "New loan value = (100% - 50%) * $1,200 = $600. model.py"
+      }
+    },
+    {
+      "id": "67d558e2d286",
+      "value": "$400",
+      "context": "If the debit stays $1,000 and the price falls to $12, loan value falls to $600 and the shortfall is $400.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [
+        "c853be03244a",
+        "bdb2b2614f8e",
+        "9b5038222fbf",
+        "f95282d1b3b7"
+      ],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Shortfall = $1,000 debit - $600 loan value = $400. model.py"
+      }
+    },
+    {
+      "id": "6c1bc55ff7f4",
+      "value": "50%",
+      "context": "The 50% rate is the rule, from section 5310, for that category of long position.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "7605994b3836",
+      "value": "50%",
+      "context": "Client margin rate 50%, from the table above.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "5b55c4e245c6",
+      "value": "100",
+      "context": "Example: 100 shares at $20 Market value $2,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "7fd808bac241",
+      "value": "$20",
+      "context": "Example: 100 shares at $20 Market value $2,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "02aa842d1840",
+      "value": "$2,000",
+      "context": "Example: 100 shares at $20 Market value $2,000",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [
+        "c853be03244a",
+        "bdb2b2614f8e"
+      ],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "100 shares times example price $20 = $2,000. model.py"
+      }
+    },
+    {
+      "id": "6e79bd0135f8",
+      "value": "50%",
+      "context": "Example: loan value at 50% $1,000, which is 100% minus 50%, times $2,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "2b8261fc9f75",
+      "value": "$1,000,",
+      "context": "Example: loan value at 50% $1,000, which is 100% minus 50%, times $2,000",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [
+        "c853be03244a",
+        "bdb2b2614f8e",
+        "f95282d1b3b7"
+      ],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Loan value = (100% - 50%) * $2,000 = $1,000. Opening debit set equal to that loan value. model.py"
+      }
+    },
+    {
+      "id": "bf9cf7c9d698",
+      "value": "100%",
+      "context": "Example: loan value at 50% $1,000, which is 100% minus 50%, times $2,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "d8c24c005a5e",
+      "value": "$2,000",
+      "context": "Example: loan value at 50% $1,000, which is 100% minus 50%, times $2,000",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [
+        "c853be03244a",
+        "bdb2b2614f8e"
+      ],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "100 shares times example price $20 = $2,000. model.py"
+      }
+    },
+    {
+      "id": "1a4cd44692fc",
+      "value": "$1,000,",
+      "context": "Example: debit taken at the open $1,000, equal to that loan value",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [
+        "c853be03244a",
+        "bdb2b2614f8e",
+        "f95282d1b3b7"
+      ],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Loan value = (100% - 50%) * $2,000 = $1,000. Opening debit set equal to that loan value. model.py"
+      }
+    },
+    {
+      "id": "ed1bf2b48c8e",
+      "value": "$12",
+      "context": "Example: price falls to $12 Market value $1,200",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "7c6ee75dbcf6",
+      "value": "$1,200",
+      "context": "Example: price falls to $12 Market value $1,200",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [
+        "c853be03244a",
+        "9b5038222fbf"
+      ],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "100 shares times example price $12 = $1,200. model.py"
+      }
+    },
+    {
+      "id": "452b9f98dacb",
+      "value": "50%",
+      "context": "Example: new loan value at 50% $600",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "1ca10b8b3bb3",
+      "value": "$600",
+      "context": "Example: new loan value at 50% $600",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [
+        "c853be03244a",
+        "9b5038222fbf",
+        "f95282d1b3b7"
+      ],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "New loan value = (100% - 50%) * $1,200 = $600. model.py"
+      }
+    },
+    {
+      "id": "2cfe6e2f90ad",
+      "value": "$1,000,",
+      "context": "Example: debit unchanged $1,000, which is larger than $600",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [
+        "c853be03244a",
+        "bdb2b2614f8e",
+        "f95282d1b3b7"
+      ],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Loan value = (100% - 50%) * $2,000 = $1,000. Opening debit set equal to that loan value. model.py"
+      }
+    },
+    {
+      "id": "5a3ea7ff49de",
+      "value": "$600",
+      "context": "Example: debit unchanged $1,000, which is larger than $600",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [
+        "c853be03244a",
+        "9b5038222fbf",
+        "f95282d1b3b7"
+      ],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "New loan value = (100% - 50%) * $1,200 = $600. model.py"
+      }
+    },
+    {
+      "id": "8f3ea51394b4",
+      "value": "$400",
+      "context": "Example: deposit to restore good standing $400",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [
+        "c853be03244a",
+        "bdb2b2614f8e",
+        "9b5038222fbf",
+        "f95282d1b3b7"
+      ],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Shortfall = $1,000 debit - $600 loan value = $400. model.py"
+      }
+    },
+    {
+      "id": "fcb624d9dad4",
+      "value": "$10,000",
+      "context": "Example: $10,000 borrowed for a year at an example rate of 8% costs $800 of interest.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "f78c382c0d42",
+      "value": "8%",
+      "context": "Example: $10,000 borrowed for a year at an example rate of 8% costs $800 of interest.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "b760a94e2a28",
+      "value": "$800",
+      "context": "Example: $10,000 borrowed for a year at an example rate of 8% costs $800 of interest.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [
+        "fcb624d9dad4",
+        "f78c382c0d42"
+      ],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Interest = $10,000 * 8% = $800. model.py"
+      }
+    },
+    {
+      "id": "d52088ffe7ba",
+      "value": "30%",
+      "context": "At an example marginal rate of 30%, the after-tax cost is $560 if the $800 is deductible, and it stays $800 if it is not.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "4d7165383e6c",
+      "value": "$560",
+      "context": "At an example marginal rate of 30%, the after-tax cost is $560 if the $800 is deductible, and it stays $800 if it is not.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [
+        "fcb624d9dad4",
+        "f78c382c0d42",
+        "d52088ffe7ba"
+      ],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "After-tax cost = $800 * (1 - 30%) = $560. model.py"
+      }
+    },
+    {
+      "id": "c27cf7187efe",
+      "value": "$800",
+      "context": "At an example marginal rate of 30%, the after-tax cost is $560 if the $800 is deductible, and it stays $800 if it is not.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [
+        "fcb624d9dad4",
+        "f78c382c0d42"
+      ],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Interest = $10,000 * 8% = $800. model.py"
+      }
+    },
+    {
+      "id": "9ff71b85b96c",
+      "value": "8%",
+      "context": "The 8% and the 30% are labels for the arithmetic.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "b10f3f6d1848",
+      "value": "30%",
+      "context": "The 8% and the 30% are labels for the arithmetic.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "584bce573846",
+      "value": "$1 million",
+      "context": "For an individual, the limits are generally $1 million for all general accounts combined, and the page's own examples of general accounts are cash accounts, margin accounts, TFSAs and FHSAs, plus $1 million for all registered retirement accounts combined, such as RRSPs, RRIFs and LIFs, plus $1 million for all RESPs combined where you are the subscriber.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cipf.ca/cipf-coverage/about-cipf-coverage",
+      "sourceName": "Canadian Investor Protection Fund: About CIPF coverage",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "CIPF About Coverage page states this figure."
+      }
+    },
+    {
+      "id": "6fe41bb76fb6",
+      "value": "$1 million",
+      "context": "It does not get a fourth $1 million because it is a margin account.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cipf.ca/cipf-coverage/about-cipf-coverage",
+      "sourceName": "Canadian Investor Protection Fund: About CIPF coverage",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "CIPF About Coverage page states this figure."
+      }
+    },
+    {
+      "id": "8d68e09d7046",
+      "value": "$50",
+      "context": "CIPF's own example makes the same cut: if shares were bought at $50 and are worth $30 on the insolvency date, CIPF's objective is to return the shares, and if the shares are missing the compensation uses the insolvency-date value, $30 in that example, not the $50 you paid.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cipf.ca/cipf-coverage/about-cipf-coverage",
+      "sourceName": "Canadian Investor Protection Fund: About CIPF coverage",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "CIPF About Coverage page states this figure."
+      }
+    },
+    {
+      "id": "f54c4151f115",
+      "value": "$30",
+      "context": "CIPF's own example makes the same cut: if shares were bought at $50 and are worth $30 on the insolvency date, CIPF's objective is to return the shares, and if the shares are missing the compensation uses the insolvency-date value, $30 in that example, not the $50 you paid.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cipf.ca/cipf-coverage/about-cipf-coverage",
+      "sourceName": "Canadian Investor Protection Fund: About CIPF coverage",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "CIPF About Coverage page states this figure."
+      }
+    },
+    {
+      "id": "9d39b8c36abc",
+      "value": "180",
+      "context": "Claims must be filed within 180 days of the insolvency date, on that page.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cipf.ca/cipf-coverage/about-cipf-coverage",
+      "sourceName": "Canadian Investor Protection Fund: About CIPF coverage",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "CIPF About Coverage page states this figure."
+      }
+    },
+    {
+      "id": "2ac3377bd89c",
+      "value": "5%",
+      "context": "Customers who do not qualify include anyone who materially contributed to the insolvency, directors and general partners, and some shareholders and limited partners with 5% or more.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cipf.ca/cipf-coverage/about-cipf-coverage",
+      "sourceName": "Canadian Investor Protection Fund: About CIPF coverage",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "CIPF About Coverage page states this figure."
+      }
+    },
+    {
+      "id": "b308bfef2082",
+      "value": "50%",
+      "context": "Is every stock margined at 50%?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "07d626d2e01f",
+      "value": "50%",
+      "context": "For a client long position, 50% is the section 5310 rate for a basic-margin equity of $2.00 or more that is not on the reduced-margin list.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "3b8973d3e73f",
+      "value": "$2.00",
+      "context": "For a client long position, 50% is the section 5310 rate for a basic-margin equity of $2.00 or more that is not on the reduced-margin list.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "b15c448af052",
+      "value": "30%",
+      "context": "The reduced-margin list is 30% for the client.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "714d0f9e81f6",
+      "value": "$1.75",
+      "context": "Prices from $1.75 to $1.99 are 60%, prices from $1.50 to $1.74 are 80%, and prices below $1.50 are 100%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "0977aa006068",
+      "value": "$1.99",
+      "context": "Prices from $1.75 to $1.99 are 60%, prices from $1.50 to $1.74 are 80%, and prices below $1.50 are 100%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "da94c5253985",
+      "value": "60%",
+      "context": "Prices from $1.75 to $1.99 are 60%, prices from $1.50 to $1.74 are 80%, and prices below $1.50 are 100%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "bb9617e13e18",
+      "value": "$1.50",
+      "context": "Prices from $1.75 to $1.99 are 60%, prices from $1.50 to $1.74 are 80%, and prices below $1.50 are 100%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "b5d16f2ec6af",
+      "value": "$1.74",
+      "context": "Prices from $1.75 to $1.99 are 60%, prices from $1.50 to $1.74 are 80%, and prices below $1.50 are 100%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "0139de1c7fae",
+      "value": "80%",
+      "context": "Prices from $1.75 to $1.99 are 60%, prices from $1.50 to $1.74 are 80%, and prices below $1.50 are 100%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "b0a246c6abd2",
+      "value": "100%",
+      "context": "Prices from $1.75 to $1.99 are 60%, prices from $1.50 to $1.74 are 80%, and prices below $1.50 are 100%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "e4182da6e549",
+      "value": "50%",
+      "context": "Foreign listed equities eligible for margin are 50% under section 5312.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "0d6f0377d486",
+      "value": "100%",
+      "context": "Equities that are not eligible are 100% long.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "792366986ae8",
+      "value": "$1 million",
+      "context": "CIPF puts margin accounts in the general-account group with cash accounts, TFSAs and FHSAs, generally $1 million combined.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cipf.ca/cipf-coverage/about-cipf-coverage",
+      "sourceName": "Canadian Investor Protection Fund: About CIPF coverage",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "CIPF About Coverage page states this figure."
+      }
+    },
+    {
+      "id": "dbf9eb4a48b5",
+      "value": "$1 million",
+      "context": "Registered retirement accounts are a separate $1 million.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cipf.ca/cipf-coverage/about-cipf-coverage",
+      "sourceName": "Canadian Investor Protection Fund: About CIPF coverage",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "CIPF About Coverage page states this figure."
+      }
+    },
+    {
+      "id": "8c88bc32b8d2",
+      "value": "50%",
+      "context": "Do index ETFs use the 50% stock rate?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "334e5884a456",
+      "value": "10.00%",
+      "context": "The unhedged floor is 10.00% for a broad-based index and 15.00% for a sector index.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    },
+    {
+      "id": "c31cd95b4723",
+      "value": "15.00%",
+      "context": "The unhedged floor is 10.00% for a broad-based index and 15.00% for a sector index.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "IDPC rules PDF states this figure for this margin meaning."
+      }
+    }
+  ]
+}

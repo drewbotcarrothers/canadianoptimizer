@@ -215,6 +215,8 @@ export const cipfVsCdicOnlineBrokerCanada = invPost(
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/margin-investing-canada/">Margin accounts: where they sit in the CIPF general-account limit</a></p>
+
     ${invFooter("General education about CIPF and CDIC as of October 24, 2026. Not a guarantee of coverage for your accounts. Verify on official sites. The Okonk example is illustrative.", "October 24, 2026")}
 
 </div>`,

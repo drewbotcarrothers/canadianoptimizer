@@ -565,6 +565,8 @@ const allPosts: BlogPostRecord[] = [
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/margin-investing-canada/">Margin accounts in Canada: how they work, and when the interest is deductible</a></p>
+
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about how to compare Canadian self-directed brokerages. It is not a recommendation to open, transfer, or keep an account at any firm, and it is not investment, tax, or legal advice. Commissions, foreign-exchange pricing, account availability, transfer fees, promotions, and CIPF membership and limits change. Confirm every figure on the firm's current schedule and on CIPF's own site before you act. Examples are structural, not quotes.</p>
         <div class="footer-note">Published: September 17, 2026 | Category: Investing | Author: Andrew</div>
@@ -19663,6 +19665,7 @@ But Helen's mother is 89 and declining. Helen feels obligated to be nearby. They
 <p>Downsizing makes sense if: (1) you'll stay 7+ years, (2) you're eliminating high maintenance costs, (3) you're freeing up capital you'll actually invest, or (4) you're relocating to a dramatically cheaper region.</p>
 <p>Staying in your paid-off home is often the smartest move if it's in reasonable condition and you plan to age in place. Renting makes sense if you want flexibility and have strong investment discipline. Reverse mortgages are a last resort, not a first choice.</p>
 <p>Don't let real estate agents and financial advisors push you toward a "move" you haven't fully analyzed. Your home is your largest asset — treat the decision with the seriousness it deserves.</p>
+<p><strong>Related:</strong> <a href="/blog/reverse-mortgage-canada/">Reverse mortgages in Canada: how they work, what they cost, and the alternatives</a></p>
 <div class="cta-box">
 Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retirement Guide</em> — our free 71-page ebook covering everything from CPP optimization to estate planning. <strong><a href="#">[Get the Free Ebook]</a></strong>
 </div>
@@ -21406,6 +21409,8 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/margin-investing-canada/">Margin accounts: CIRO's rates and line 22100</a> &middot; <a href="/blog/reverse-mortgage-canada/">Reverse mortgages: no monthly payment, interest added to the balance</a></p>
+
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about the Smith Manoeuvre and interest deductibility for Canadian residents. It is not tax, legal, investment, or mortgage advice, and it is not a recommendation to borrow, to invest, or to use any lender's product. Paragraph 20(1)(c), the folio positions, loan-to-value caps, and contract terms change. Dollar figures are illustrations of a spread, not projections and not rate quotes. Have a CPA and, where leverage is large, a planner review your file before you start.</p>
         <div class="footer-note">Published: September 14, 2026 | Category: Real Estate | Author: Andrew</div>
@@ -21678,6 +21683,8 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <p>Carrying charges sit on a return that also has rental income, capital gains, and brackets. The 2026 tax guide is the filing side of the same file.</p>
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
+
+    <p><strong>Related:</strong> <a href="/blog/margin-investing-canada/">Margin interest and the same direct-use test</a> &middot; <a href="/blog/reverse-mortgage-canada/">Reverse mortgages in Canada: cost, repayment and the HELOC alternative</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about interest deductibility and home equity lines of credit for Canadian residents. It is not tax, legal, or lending advice. The direct-use test is factual. Folio positions and lender terms change. The dollar figures in the cash-dam illustration are a teaching picture, not your rent and not a quote. Have a CPA review a leverage or cash-dam plan before you rely on the deduction.</p>
@@ -24432,7 +24439,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/how-to-apply-for-gis/">How to apply for the GIS and keep it coming every July</a> &middot; <a href="/blog/how-to-apply-for-cpp/">How to apply for CPP: steps, documents and when to submit</a> &middot; <a href="/blog/oas-allowance-60-64-canada/">The Allowance and the Allowance for the Survivor at 60 to 64</a></p>
+    <p><strong>Related:</strong> <a href="/blog/how-to-apply-for-gis/">How to apply for the GIS and keep it coming every July</a> &middot; <a href="/blog/how-to-apply-for-cpp/">How to apply for CPP: steps, documents and when to submit</a> &middot; <a href="/blog/oas-allowance-60-64-canada/">The Allowance and the Allowance for the Survivor at 60 to 64</a> &middot; <a href="/blog/reverse-mortgage-canada/">Reverse mortgages and the OAS and GIS sentence FCAC prints</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about how Canadian seniors' benefits read household income. It is not tax, legal, or financial advice and not a recommendation to withdraw from any account. OAS recovery thresholds, GIS tables, earnings exemptions, and line numbers change. No current payment amount is stated here. Confirm figures on Canada.ca and in CRA My Account, and have a planner model your marital status before you move income between spouses.</p>
