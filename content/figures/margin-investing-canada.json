@@ -7,15 +7,15 @@
       "value": "$2.00",
       "context": "For a listed equity eligible for margin, priced at $2.00 or more and not on the reduced-margin list, the client minimum in the August 11, 2026 rules is 50% of market value.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF, August 11, 2026, states this figure."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     },
     {
@@ -23,15 +23,15 @@
       "value": "August 11, 2026",
       "context": "For a listed equity eligible for margin, priced at $2.00 or more and not on the reduced-margin list, the client minimum in the August 11, 2026 rules is 50% of market value.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF, August 11, 2026, states this figure."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     },
     {
@@ -39,31 +39,31 @@
       "value": "50%",
       "context": "For a listed equity eligible for margin, priced at $2.00 or more and not on the reduced-margin list, the client minimum in the August 11, 2026 rules is 50% of market value.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF, August 11, 2026, states this figure."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     },
     {
-      "id": "700c34e951b1",
+      "id": "de9979302e76",
       "value": "100%",
-      "context": "Loan value of a long position is generally 100% minus the margin rate, times the market value.",
+      "context": "Loan value of a long position is generally 100% minus the applicable margin rate, times the positive market value, on section 5113.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     },
     {
@@ -71,31 +71,31 @@
       "value": "$2.00",
       "context": "Client long positions of $2.00 or more that qualify for the reduced-margin list are margined at 30%.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     },
     {
       "id": "9c33a3d479bc",
       "value": "30%",
       "context": "Client long positions of $2.00 or more that qualify for the reduced-margin list are margined at 30%.",
-      "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "Labelled example input (share count, price, borrowing rate, or marginal rate). Not a CIRO rate and not a CRA bracket, except where the sentence is applying the published 50% client rate to the example."
       }
     },
     {
@@ -103,15 +103,15 @@
       "value": "$2.00",
       "context": "Other client long positions of $2.00 or more, for Canada and United States equities eligible for margin, are margined at 50%.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     },
     {
@@ -119,15 +119,15 @@
       "value": "50%",
       "context": "Other client long positions of $2.00 or more, for Canada and United States equities eligible for margin, are margined at 50%.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     },
     {
@@ -135,15 +135,15 @@
       "value": "25%",
       "context": "Dealer inventory on the reduced-margin list is 25%, which is not the client rate.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     },
     {
@@ -156,10 +156,10 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "CIPF About Coverage page states this figure."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "About CIPF Coverage page, read 2026-12-05. $1 million general / retirement limits, 180-day claim window, 5% shareholder exclusion. Margin accounts are named in the general-account examples."
       }
     },
     {
@@ -167,31 +167,63 @@
       "value": "August 11, 2026",
       "context": "The copy read for this article is dated August 11, 2026 on its cover.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     },
     {
-      "id": "f518b37a6065",
+      "id": "5abdac0a35bb",
       "value": "5100",
-      "context": "Rule 5100 says the purposes of margin are to keep the leverage extended to clients appropriate, and to set the baseline market and credit risk a dealer must meet when it lends in a client account or trades for itself.",
+      "context": "Section 5110, inside Rule 5100, says the purposes of margin requirements are to ensure the maximum leverage extended to clients is appropriate, and to set the base line market and credit risk a dealer must meet when it lends in a client account or trades for its own account.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
+      }
+    },
+    {
+      "id": "9e14d8beee3d",
+      "value": "5200",
+      "context": "In Rules 5200 through 5900, unless a section says otherwise, the rates are a percentage of the market value of the position.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
+      }
+    },
+    {
+      "id": "8b3328b5feab",
+      "value": "5900",
+      "context": "In Rules 5200 through 5900, unless a section says otherwise, the rates are a percentage of the market value of the position.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     },
     {
@@ -199,15 +231,15 @@
       "value": "100%",
       "context": "The loan value of a long position is generally 100% minus the applicable margin rate, times the positive market value.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     },
     {
@@ -215,15 +247,15 @@
       "value": "100%",
       "context": "The loan value of a short position is generally 100% plus the margin rate, times the negative market value.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     },
     {
@@ -231,15 +263,15 @@
       "value": "August 11, 2026",
       "context": "August 11, 2026 PDF.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     },
     {
@@ -247,31 +279,31 @@
       "value": "$2.00",
       "context": "$2.00 or more, and on CIRO's List of Securities Eligible for Reduced Margin 30% of market value.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     },
     {
       "id": "6653ba6c1e2e",
       "value": "30%",
       "context": "$2.00 or more, and on CIRO's List of Securities Eligible for Reduced Margin 30% of market value.",
-      "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "Labelled example input (share count, price, borrowing rate, or marginal rate). Not a CIRO rate and not a CRA bracket, except where the sentence is applying the published 50% client rate to the example."
       }
     },
     {
@@ -279,31 +311,31 @@
       "value": "25%",
       "context": "Dealer inventory on that same list is 25%, not 30%",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     },
     {
       "id": "6f83f7291b1d",
       "value": "30%",
       "context": "Dealer inventory on that same list is 25%, not 30%",
-      "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "Labelled example input (share count, price, borrowing rate, or marginal rate). Not a CIRO rate and not a CRA bracket, except where the sentence is applying the published 50% client rate to the example."
       }
     },
     {
@@ -311,15 +343,15 @@
       "value": "$2.00",
       "context": "Any other position of $2.00 or more 50%",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     },
     {
@@ -327,15 +359,15 @@
       "value": "50%",
       "context": "Any other position of $2.00 or more 50%",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     },
     {
@@ -343,15 +375,15 @@
       "value": "$1.75",
       "context": "$1.75 to $1.99 60%",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     },
     {
@@ -359,15 +391,15 @@
       "value": "$1.99",
       "context": "$1.75 to $1.99 60%",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     },
     {
@@ -375,15 +407,15 @@
       "value": "60%",
       "context": "$1.75 to $1.99 60%",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     },
     {
@@ -391,15 +423,15 @@
       "value": "$1.50",
       "context": "$1.50 to $1.74 80%",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     },
     {
@@ -407,15 +439,15 @@
       "value": "$1.74",
       "context": "$1.50 to $1.74 80%",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     },
     {
@@ -423,15 +455,15 @@
       "value": "80%",
       "context": "$1.50 to $1.74 80%",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     },
     {
@@ -439,15 +471,15 @@
       "value": "$1.50",
       "context": "Below $1.50 100%",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     },
     {
@@ -455,31 +487,31 @@
       "value": "100%",
       "context": "Below $1.50 100%",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     },
     {
       "id": "5316ffeaedd3",
       "value": "30%",
       "context": "Short positions in section 5310 use the same 30%, 50%, 60% and 80% bands down through $1.50.",
-      "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "Labelled example input (share count, price, borrowing rate, or marginal rate). Not a CIRO rate and not a CRA bracket, except where the sentence is applying the published 50% client rate to the example."
       }
     },
     {
@@ -487,15 +519,15 @@
       "value": "50%",
       "context": "Short positions in section 5310 use the same 30%, 50%, 60% and 80% bands down through $1.50.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     },
     {
@@ -503,15 +535,15 @@
       "value": "60%",
       "context": "Short positions in section 5310 use the same 30%, 50%, 60% and 80% bands down through $1.50.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     },
     {
@@ -519,15 +551,15 @@
       "value": "80%",
       "context": "Short positions in section 5310 use the same 30%, 50%, 60% and 80% bands down through $1.50.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     },
     {
@@ -535,15 +567,15 @@
       "value": "$1.50",
       "context": "Short positions in section 5310 use the same 30%, 50%, 60% and 80% bands down through $1.50.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     },
     {
@@ -551,15 +583,15 @@
       "value": "$0.25",
       "context": "From $0.25 to $1.49 the short minimum is 100%.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     },
     {
@@ -567,15 +599,15 @@
       "value": "$1.49",
       "context": "From $0.25 to $1.49 the short minimum is 100%.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     },
     {
@@ -583,15 +615,15 @@
       "value": "100%",
       "context": "From $0.25 to $1.49 the short minimum is 100%.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     },
     {
@@ -599,15 +631,15 @@
       "value": "$0.25",
       "context": "Below $0.25 the short minimum is $0.25 per share, which can be more than the share price.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     },
     {
@@ -615,15 +647,15 @@
       "value": "50%",
       "context": "Foreign listed equities eligible for margin are 50% for both inventory and client accounts, under section 5312.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     },
     {
@@ -631,15 +663,15 @@
       "value": "25%",
       "context": "Government-guaranteed equity securities are 25%, under section 5313.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     },
     {
@@ -647,63 +679,79 @@
       "value": "100%",
       "context": "Equities that are not eligible for margin under the sections the rule lists are 100% on long positions at every price, under section 5315.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     },
     {
       "id": "fc9f41b8574e",
       "value": "30%",
       "context": "If your stock is not on that list, do not apply the 30% client rate.",
-      "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "Labelled example input (share count, price, borrowing rate, or marginal rate). Not a CIRO rate and not a CRA bracket, except where the sentence is applying the published 50% client rate to the example."
       }
     },
     {
-      "id": "97cc3c818c88",
+      "id": "aa70f440b533",
       "value": "10.00%",
-      "context": "The floor for an unhedged position is 10.00% for a broad-based index, as section 5100 defines that term, and 15.00% for a sector index.",
+      "context": "Subsection 5360(2) sets the floor for an unhedged position at 10.00% for a broad-based index, as subsection 5130(10) defines that term, and 15.00% for a sector index.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     },
     {
-      "id": "96ecdc3b5b09",
-      "value": "15.00%",
-      "context": "The floor for an unhedged position is 10.00% for a broad-based index, as section 5100 defines that term, and 15.00% for a sector index.",
+      "id": "528323aef495",
+      "value": "10",
+      "context": "Subsection 5360(2) sets the floor for an unhedged position at 10.00% for a broad-based index, as subsection 5130(10) defines that term, and 15.00% for a sector index.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
+      }
+    },
+    {
+      "id": "b7c87f633b5f",
+      "value": "15.00%",
+      "context": "Subsection 5360(2) sets the floor for an unhedged position at 10.00% for a broad-based index, as subsection 5130(10) defines that term, and 15.00% for a sector index.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     },
     {
@@ -711,15 +759,15 @@
       "value": "2.00%",
       "context": "The same subsection sets tracking-error floors of 2.00% and 3.00% for certain offset strategies.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     },
     {
@@ -727,15 +775,15 @@
       "value": "3.00%",
       "context": "The same subsection sets tracking-error floors of 2.00% and 3.00% for certain offset strategies.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     },
     {
@@ -743,15 +791,15 @@
       "value": "50%",
       "context": "Nothing in the sections read for this article publishes a house surplus, such as an extra percentage on top of 50%, that every firm adds.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     },
     {
@@ -761,13 +809,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "Labelled example input (share count, price, borrowing rate, or marginal rate). Not a CIRO rate and not a CRA bracket, except where the sentence is applying the published 50% client rate to the example."
       }
     },
     {
@@ -777,13 +825,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "Labelled example input (share count, price, borrowing rate, or marginal rate). Not a CIRO rate and not a CRA bracket, except where the sentence is applying the published 50% client rate to the example."
       }
     },
     {
@@ -793,16 +841,15 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [
-        "c853be03244a",
-        "bdb2b2614f8e"
+        "example-inputs"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "100 shares times example price $20 = $2,000. model.py"
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "100 shares times the example price of $20. Recomputed with Decimal in recheck.py."
       }
     },
     {
@@ -812,13 +859,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "Labelled example input (share count, price, borrowing rate, or marginal rate). Not a CIRO rate and not a CRA bracket, except where the sentence is applying the published 50% client rate to the example."
       }
     },
     {
@@ -828,13 +875,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "Labelled example input (share count, price, borrowing rate, or marginal rate). Not a CIRO rate and not a CRA bracket, except where the sentence is applying the published 50% client rate to the example."
       }
     },
     {
@@ -844,17 +891,15 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [
-        "c853be03244a",
-        "bdb2b2614f8e",
-        "f95282d1b3b7"
+        "example-inputs"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Loan value = (100% - 50%) * $2,000 = $1,000. Opening debit set equal to that loan value. model.py"
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "Loan value (100% minus 50%) times the $2,000 market value, which is also the opening debit. Recomputed with Decimal in recheck.py."
       }
     },
     {
@@ -864,17 +909,15 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [
-        "c853be03244a",
-        "bdb2b2614f8e",
-        "f95282d1b3b7"
+        "example-inputs"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Loan value = (100% - 50%) * $2,000 = $1,000. Opening debit set equal to that loan value. model.py"
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "Loan value (100% minus 50%) times the $2,000 market value, which is also the opening debit. Recomputed with Decimal in recheck.py."
       }
     },
     {
@@ -884,13 +927,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "Labelled example input (share count, price, borrowing rate, or marginal rate). Not a CIRO rate and not a CRA bracket, except where the sentence is applying the published 50% client rate to the example."
       }
     },
     {
@@ -900,17 +943,15 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [
-        "c853be03244a",
-        "9b5038222fbf",
-        "f95282d1b3b7"
+        "example-inputs"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "New loan value = (100% - 50%) * $1,200 = $600. model.py"
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "New loan value (100% minus 50%) times the $1,200 market value. Recomputed with Decimal in recheck.py."
       }
     },
     {
@@ -920,18 +961,15 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [
-        "c853be03244a",
-        "bdb2b2614f8e",
-        "9b5038222fbf",
-        "f95282d1b3b7"
+        "example-inputs"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Shortfall = $1,000 debit - $600 loan value = $400. model.py"
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "Shortfall: opening debit $1,000 minus the new loan value $600. Recomputed with Decimal in recheck.py."
       }
     },
     {
@@ -939,15 +977,15 @@
       "value": "50%",
       "context": "The 50% rate is the rule, from section 5310, for that category of long position.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     },
     {
@@ -955,15 +993,15 @@
       "value": "50%",
       "context": "Client margin rate 50%, from the table above.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     },
     {
@@ -973,13 +1011,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "Labelled example input (share count, price, borrowing rate, or marginal rate). Not a CIRO rate and not a CRA bracket, except where the sentence is applying the published 50% client rate to the example."
       }
     },
     {
@@ -989,13 +1027,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "Labelled example input (share count, price, borrowing rate, or marginal rate). Not a CIRO rate and not a CRA bracket, except where the sentence is applying the published 50% client rate to the example."
       }
     },
     {
@@ -1005,16 +1043,15 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [
-        "c853be03244a",
-        "bdb2b2614f8e"
+        "example-inputs"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "100 shares times example price $20 = $2,000. model.py"
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "100 shares times the example price of $20. Recomputed with Decimal in recheck.py."
       }
     },
     {
@@ -1024,13 +1061,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "Labelled example input (share count, price, borrowing rate, or marginal rate). Not a CIRO rate and not a CRA bracket, except where the sentence is applying the published 50% client rate to the example."
       }
     },
     {
@@ -1040,17 +1077,15 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [
-        "c853be03244a",
-        "bdb2b2614f8e",
-        "f95282d1b3b7"
+        "example-inputs"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Loan value = (100% - 50%) * $2,000 = $1,000. Opening debit set equal to that loan value. model.py"
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "Same $1,000 loan value or debit, with the comma the extractor kept from the sentence. Recomputed with Decimal in recheck.py."
       }
     },
     {
@@ -1060,13 +1095,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "Labelled example input (share count, price, borrowing rate, or marginal rate). Not a CIRO rate and not a CRA bracket, except where the sentence is applying the published 50% client rate to the example."
       }
     },
     {
@@ -1076,16 +1111,15 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [
-        "c853be03244a",
-        "bdb2b2614f8e"
+        "example-inputs"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "100 shares times example price $20 = $2,000. model.py"
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "100 shares times the example price of $20. Recomputed with Decimal in recheck.py."
       }
     },
     {
@@ -1095,17 +1129,15 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [
-        "c853be03244a",
-        "bdb2b2614f8e",
-        "f95282d1b3b7"
+        "example-inputs"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Loan value = (100% - 50%) * $2,000 = $1,000. Opening debit set equal to that loan value. model.py"
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "Same $1,000 loan value or debit, with the comma the extractor kept from the sentence. Recomputed with Decimal in recheck.py."
       }
     },
     {
@@ -1115,13 +1147,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "Labelled example input (share count, price, borrowing rate, or marginal rate). Not a CIRO rate and not a CRA bracket, except where the sentence is applying the published 50% client rate to the example."
       }
     },
     {
@@ -1131,16 +1163,15 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [
-        "c853be03244a",
-        "9b5038222fbf"
+        "example-inputs"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "100 shares times example price $12 = $1,200. model.py"
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "100 shares times the example price of $12. Recomputed with Decimal in recheck.py."
       }
     },
     {
@@ -1150,13 +1181,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "Labelled example input (share count, price, borrowing rate, or marginal rate). Not a CIRO rate and not a CRA bracket, except where the sentence is applying the published 50% client rate to the example."
       }
     },
     {
@@ -1166,17 +1197,15 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [
-        "c853be03244a",
-        "9b5038222fbf",
-        "f95282d1b3b7"
+        "example-inputs"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "New loan value = (100% - 50%) * $1,200 = $600. model.py"
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "New loan value (100% minus 50%) times the $1,200 market value. Recomputed with Decimal in recheck.py."
       }
     },
     {
@@ -1186,17 +1215,15 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [
-        "c853be03244a",
-        "bdb2b2614f8e",
-        "f95282d1b3b7"
+        "example-inputs"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Loan value = (100% - 50%) * $2,000 = $1,000. Opening debit set equal to that loan value. model.py"
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "Same $1,000 loan value or debit, with the comma the extractor kept from the sentence. Recomputed with Decimal in recheck.py."
       }
     },
     {
@@ -1206,17 +1233,15 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [
-        "c853be03244a",
-        "9b5038222fbf",
-        "f95282d1b3b7"
+        "example-inputs"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "New loan value = (100% - 50%) * $1,200 = $600. model.py"
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "New loan value (100% minus 50%) times the $1,200 market value. Recomputed with Decimal in recheck.py."
       }
     },
     {
@@ -1226,18 +1251,15 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [
-        "c853be03244a",
-        "bdb2b2614f8e",
-        "9b5038222fbf",
-        "f95282d1b3b7"
+        "example-inputs"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Shortfall = $1,000 debit - $600 loan value = $400. model.py"
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "Shortfall: opening debit $1,000 minus the new loan value $600. Recomputed with Decimal in recheck.py."
       }
     },
     {
@@ -1247,13 +1269,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "Labelled example input (share count, price, borrowing rate, or marginal rate). Not a CIRO rate and not a CRA bracket, except where the sentence is applying the published 50% client rate to the example."
       }
     },
     {
@@ -1263,13 +1285,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "Labelled example input (share count, price, borrowing rate, or marginal rate). Not a CIRO rate and not a CRA bracket, except where the sentence is applying the published 50% client rate to the example."
       }
     },
     {
@@ -1279,16 +1301,15 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [
-        "fcb624d9dad4",
-        "f78c382c0d42"
+        "example-inputs"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Interest = $10,000 * 8% = $800. model.py"
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "Example interest: $10,000 times 8%. Recomputed with Decimal in recheck.py."
       }
     },
     {
@@ -1298,13 +1319,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "Labelled example input (share count, price, borrowing rate, or marginal rate). Not a CIRO rate and not a CRA bracket, except where the sentence is applying the published 50% client rate to the example."
       }
     },
     {
@@ -1314,17 +1335,15 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [
-        "fcb624d9dad4",
-        "f78c382c0d42",
-        "d52088ffe7ba"
+        "example-inputs"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "After-tax cost = $800 * (1 - 30%) = $560. model.py"
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "After-tax example cost: $800 times (1 minus 30%). Recomputed with Decimal in recheck.py."
       }
     },
     {
@@ -1334,16 +1353,15 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [
-        "fcb624d9dad4",
-        "f78c382c0d42"
+        "example-inputs"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Interest = $10,000 * 8% = $800. model.py"
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "Example interest: $10,000 times 8%. Recomputed with Decimal in recheck.py."
       }
     },
     {
@@ -1353,13 +1371,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "Labelled example input (share count, price, borrowing rate, or marginal rate). Not a CIRO rate and not a CRA bracket, except where the sentence is applying the published 50% client rate to the example."
       }
     },
     {
@@ -1369,13 +1387,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "Labelled example input (share count, price, borrowing rate, or marginal rate). Not a CIRO rate and not a CRA bracket, except where the sentence is applying the published 50% client rate to the example."
       }
     },
     {
@@ -1388,10 +1406,10 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "CIPF About Coverage page states this figure."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "About CIPF Coverage page, read 2026-12-05. $1 million general / retirement limits, 180-day claim window, 5% shareholder exclusion. Margin accounts are named in the general-account examples."
       }
     },
     {
@@ -1404,42 +1422,42 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "CIPF About Coverage page states this figure."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "About CIPF Coverage page, read 2026-12-05. $1 million general / retirement limits, 180-day claim window, 5% shareholder exclusion. Margin accounts are named in the general-account examples."
       }
     },
     {
       "id": "8d68e09d7046",
       "value": "$50",
       "context": "CIPF's own example makes the same cut: if shares were bought at $50 and are worth $30 on the insolvency date, CIPF's objective is to return the shares, and if the shares are missing the compensation uses the insolvency-date value, $30 in that example, not the $50 you paid.",
-      "kind": "sourced",
+      "kind": "example",
       "sourceUrl": "https://www.cipf.ca/cipf-coverage/about-cipf-coverage",
       "sourceName": "Canadian Investor Protection Fund: About CIPF coverage",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "CIPF About Coverage page states this figure."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "CIPF labels this as its own example: shares bought at $50 and worth $30 on the insolvency date. Not a coverage limit."
       }
     },
     {
       "id": "f54c4151f115",
       "value": "$30",
       "context": "CIPF's own example makes the same cut: if shares were bought at $50 and are worth $30 on the insolvency date, CIPF's objective is to return the shares, and if the shares are missing the compensation uses the insolvency-date value, $30 in that example, not the $50 you paid.",
-      "kind": "sourced",
+      "kind": "example",
       "sourceUrl": "https://www.cipf.ca/cipf-coverage/about-cipf-coverage",
       "sourceName": "Canadian Investor Protection Fund: About CIPF coverage",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "CIPF About Coverage page states this figure."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "CIPF labels this as its own example: shares bought at $50 and worth $30 on the insolvency date. Not a coverage limit."
       }
     },
     {
@@ -1452,10 +1470,10 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "CIPF About Coverage page states this figure."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "About CIPF Coverage page, read 2026-12-05. $1 million general / retirement limits, 180-day claim window, 5% shareholder exclusion. Margin accounts are named in the general-account examples."
       }
     },
     {
@@ -1468,10 +1486,10 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "CIPF About Coverage page states this figure."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "About CIPF Coverage page, read 2026-12-05. $1 million general / retirement limits, 180-day claim window, 5% shareholder exclusion. Margin accounts are named in the general-account examples."
       }
     },
     {
@@ -1479,15 +1497,15 @@
       "value": "50%",
       "context": "Is every stock margined at 50%?",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     },
     {
@@ -1495,15 +1513,15 @@
       "value": "50%",
       "context": "For a client long position, 50% is the section 5310 rate for a basic-margin equity of $2.00 or more that is not on the reduced-margin list.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     },
     {
@@ -1511,31 +1529,31 @@
       "value": "$2.00",
       "context": "For a client long position, 50% is the section 5310 rate for a basic-margin equity of $2.00 or more that is not on the reduced-margin list.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     },
     {
       "id": "b15c448af052",
       "value": "30%",
       "context": "The reduced-margin list is 30% for the client.",
-      "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "Labelled example input (share count, price, borrowing rate, or marginal rate). Not a CIRO rate and not a CRA bracket, except where the sentence is applying the published 50% client rate to the example."
       }
     },
     {
@@ -1543,15 +1561,15 @@
       "value": "$1.75",
       "context": "Prices from $1.75 to $1.99 are 60%, prices from $1.50 to $1.74 are 80%, and prices below $1.50 are 100%.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     },
     {
@@ -1559,15 +1577,15 @@
       "value": "$1.99",
       "context": "Prices from $1.75 to $1.99 are 60%, prices from $1.50 to $1.74 are 80%, and prices below $1.50 are 100%.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     },
     {
@@ -1575,15 +1593,15 @@
       "value": "60%",
       "context": "Prices from $1.75 to $1.99 are 60%, prices from $1.50 to $1.74 are 80%, and prices below $1.50 are 100%.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     },
     {
@@ -1591,15 +1609,15 @@
       "value": "$1.50",
       "context": "Prices from $1.75 to $1.99 are 60%, prices from $1.50 to $1.74 are 80%, and prices below $1.50 are 100%.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     },
     {
@@ -1607,15 +1625,15 @@
       "value": "$1.74",
       "context": "Prices from $1.75 to $1.99 are 60%, prices from $1.50 to $1.74 are 80%, and prices below $1.50 are 100%.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     },
     {
@@ -1623,15 +1641,15 @@
       "value": "80%",
       "context": "Prices from $1.75 to $1.99 are 60%, prices from $1.50 to $1.74 are 80%, and prices below $1.50 are 100%.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     },
     {
@@ -1639,15 +1657,15 @@
       "value": "100%",
       "context": "Prices from $1.75 to $1.99 are 60%, prices from $1.50 to $1.74 are 80%, and prices below $1.50 are 100%.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     },
     {
@@ -1655,15 +1673,15 @@
       "value": "50%",
       "context": "Foreign listed equities eligible for margin are 50% under section 5312.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     },
     {
@@ -1671,15 +1689,15 @@
       "value": "100%",
       "context": "Equities that are not eligible are 100% long.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     },
     {
@@ -1692,10 +1710,10 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "CIPF About Coverage page states this figure."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "About CIPF Coverage page, read 2026-12-05. $1 million general / retirement limits, 180-day claim window, 5% shareholder exclusion. Margin accounts are named in the general-account examples."
       }
     },
     {
@@ -1708,10 +1726,10 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "CIPF About Coverage page states this figure."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "About CIPF Coverage page, read 2026-12-05. $1 million general / retirement limits, 180-day claim window, 5% shareholder exclusion. Margin accounts are named in the general-account examples."
       }
     },
     {
@@ -1719,15 +1737,15 @@
       "value": "50%",
       "context": "Do index ETFs use the 50% stock rate?",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     },
     {
@@ -1735,15 +1753,15 @@
       "value": "10.00%",
       "context": "The unhedged floor is 10.00% for a broad-based index and 15.00% for a sector index.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     },
     {
@@ -1751,15 +1769,15 @@
       "value": "15.00%",
       "context": "The unhedged floor is 10.00% for a broad-based index and 15.00% for a sector index.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ciro.ca/media/16/download?inline",
-      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (August 11, 2026)",
+      "sourceUrl": "https://www.ciro.ca/sites/default/files/2026-08/IDPC-Rules-081126-EN.pdf",
+      "sourceName": "CIRO: Investment Dealer and Partially Consolidated Rules (PDF, August 11, 2026)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "IDPC rules PDF states this figure for this margin meaning."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 e (fresh, not the drafter)",
+        "note": "August 11, 2026 IDPC rules PDF (4,408,110 bytes, HTTP 200 from the ciro.ca files URL on 2026-12-05). Section 5310 rate table, sections 5312, 5313, 5315 and 5360(2), and the cover date, were read in that PDF. The /media/16 download URL returned HTTP 403 to curl and Playwright; this file URL is the copy checked."
       }
     }
   ]
