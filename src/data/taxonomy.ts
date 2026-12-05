@@ -610,8 +610,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "The guides in this hub walk through capital gains and how to calculate them, tax-efficient investing in taxable accounts, crypto (capital versus business income), and RSUs and stock options from an employer. Each rule is tied to the CRA page for the tax year named, with worked numbers so you can check your own situation.",
       "Reporting a sale on the return is covered in the CRA forms hub; account choice and asset location are covered in the Investing hub.",
     ],
-    decisions: ["How is a capital gain calculated and reported?", "How do I carry a net capital loss back or forward?", "Do I have to file Form T1135 for foreign property?", "How is interest on a GIC or savings account taxed, and when is a compound GIC reported?", "Does giving listed shares or fund units to charity zero the capital gain?", "Does selling a home within 365 days make the profit business income?", "How does the principal residence exemption work when I sell a home or a cottage?", "Which investments belong in a taxable account?", "How are my RSUs or stock options taxed?", "Is my crypto activity capital or business income?"],
-    startHere: ["foreign-property-t1135-canada", "interest-income-tax-canada", "donating-securities-capital-gains-canada", "property-flipping-rule-canada", "capital-loss-carryforward-canada", "principal-residence-exemption-canada", "capital-gains-tax-canada", "tax-efficient-investing", "rsu-stock-options-tax-canada", "crypto-tax-canada"],
+    decisions: ["How is a capital gain calculated and reported?", "How do I carry a net capital loss back or forward?", "Do I have to file Form T1135 for foreign property?", "How is interest on a GIC or savings account taxed, and when is a compound GIC reported?", "Does giving listed shares or fund units to charity zero the capital gain?", "Does selling a home within 365 days make the profit business income?", "How does the principal residence exemption work when I sell a home or a cottage?", "Does the lifetime capital gains exemption apply to this sale of shares or farm property?", "Which investments belong in a taxable account?", "How are my RSUs or stock options taxed?", "Is my crypto activity capital or business income?"],
+    startHere: ["lifetime-capital-gains-exemption-canada", "foreign-property-t1135-canada", "interest-income-tax-canada", "donating-securities-capital-gains-canada", "property-flipping-rule-canada", "capital-loss-carryforward-canada", "principal-residence-exemption-canada", "capital-gains-tax-canada", "tax-efficient-investing", "rsu-stock-options-tax-canada", "crypto-tax-canada"],
   },
   "taxes/self-employed-business-tax": {
     intro: [
@@ -628,8 +628,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "This hub collects the guides that walk through each event in the order the CRA sees it: what changes, what to file, and what deadlines apply. Every rule links to the CRA page that sets it, and worked examples use clearly labelled illustration amounts so you can see the effect before it happens.",
       "If you are handling an estate, the CRA forms hub has the line-by-line guides for the returns; the Retirement estate hub covers wills, beneficiaries and probate.",
     ],
-    decisions: ["What changes on my return when I marry or become common-law?", "What changes when I separate or divorce, and which form do I use?", "How is income taxed when I retire?", "What tax is due when someone dies, and who files?", "Are gifts to family taxed or attributed back to me?"],
-    startHere: ["separation-divorce-taxes-canada", "life-events-tax-implications", "retirement-income-planning", "common-law-taxes-benefits-canada"],
+    decisions: ["What changes on my return when I marry or become common-law?", "What changes when I separate or divorce, and which form do I use?", "How is income taxed when I retire?", "What tax is due when someone dies, and who files?", "Are gifts to family taxed or attributed back to me?", "What is departure tax when I stop being a resident of Canada, and which forms report the deemed sale?"],
+    startHere: ["departure-tax-canada", "separation-divorce-taxes-canada", "life-events-tax-implications", "retirement-income-planning", "common-law-taxes-benefits-canada"],
   },
   "taxes/filing-cra": {
     intro: [

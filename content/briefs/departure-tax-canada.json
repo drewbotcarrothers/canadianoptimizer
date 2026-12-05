@@ -1,0 +1,24 @@
+{
+  "slug": "departure-tax-canada",
+  "title": "Departure Tax in Canada: The Deemed Sale and How to Report It",
+  "family": "core",
+  "category": "taxes",
+  "subcategory": "life-events-estates",
+  "targetQuery": "departure tax canada",
+  "secondaryQueries": [
+    "deemed disposition emigration canada",
+    "form t1161 emigrant",
+    "form t1243 departure tax",
+    "form t1244 defer departure tax security"
+  ],
+  "infoGain": "An illustration non-registered portfolio (ACB $40,000, FMV $90,000) shows a deemed capital gain of $50,000 and a taxable capital gain of $25,000, beside a which-form-when table for T1161, T1243, T1244, and T2061A.",
+  "money": false,
+  "offers": [],
+  "ebook": "tax-guide",
+  "publishDate": "2026-12-05",
+  "agentChecks": {
+    "2a": { "pass": true, "by": "drafter d", "on": "2026-12-05", "note": "Direct answer after the hook; each question H2 opens with the answer." },
+    "4a": { "pass": true, "by": "drafter d", "on": "2026-12-05", "note": "No invented quotes, experience, tests, or review claims. Illustration portfolio is labelled." },
+    "6a": { "pass": null, "by": "", "on": "", "note": "Not a money page." }
+  }
+}
