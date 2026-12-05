@@ -12,10 +12,10 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Section 122.92: $50,000 cap, one qualifying renovation in the qualifying individual's lifetime, and $50,000 is the most all taxpayers may claim for the same renovation."
       }
     },
     {
@@ -28,10 +28,10 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "CMHC rental-income page, fetched 2026-12-05: Date Published May 22, 2024. The page text does not say secondary suite."
       }
     },
     {
@@ -44,10 +44,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration amount in the post."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Illustration or the guide's own 'for example' 25/75 chart note. Suite arithmetic recomputed: 4800+1600+2000+14000=22400; 40/160=0.25; 22400*0.25=5600; 5600+900=6500; 14400-6500=7900."
       }
     },
     {
@@ -60,10 +60,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration amount in the post."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Illustration or the guide's own 'for example' 25/75 chart note. Suite arithmetic recomputed: 4800+1600+2000+14000=22400; 40/160=0.25; 22400*0.25=5600; 5600+900=6500; 14400-6500=7900."
       }
     },
     {
@@ -76,10 +76,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration amount in the post."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Illustration or the guide's own 'for example' 25/75 chart note. Suite arithmetic recomputed: 4800+1600+2000+14000=22400; 40/160=0.25; 22400*0.25=5600; 5600+900=6500; 14400-6500=7900."
       }
     },
     {
@@ -92,10 +92,10 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "T4036 definition: short-term rental is rented or offered for less than 90 consecutive days."
       }
     },
     {
@@ -108,10 +108,10 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Section 122.92: $50,000 cap, one qualifying renovation in the qualifying individual's lifetime, and $50,000 is the most all taxpayers may claim for the same renovation."
       }
     },
     {
@@ -124,10 +124,10 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Subsection 117(2), marginal note Rates for taxation years after 2024, paragraph (a): 14%. Application-provisions note is on the same page. Fetched 2026-12-05."
       }
     },
     {
@@ -140,10 +140,10 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Section 122.92: $50,000 cap, one qualifying renovation in the qualifying individual's lifetime, and $50,000 is the most all taxpayers may claim for the same renovation."
       }
     },
     {
@@ -159,29 +159,176 @@
         "233105ed9046"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "50000 * 14 / 100 = 7000. Section 122.92 cap times the lowest rate in consolidated subsection 117(2). Application provisions are not in the consolidated text."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Independent: 50000 * 14 / 100 = 7000. Cap in s.122.92 times the lowest rate in consolidated s.117(2). CRA 2026 rates page also prints 14% as the lowest rate. Not the 2025 rate."
       }
     },
     {
-      "id": "38391905150e",
-      "value": "$7,000",
-      "context": "The consolidated section says application provisions are not included in the text, so a renovation that ended in 2025 should be checked against the rate that year's return uses before $7,000 is treated as the credit on the filing.",
+      "id": "64bffd58f13d",
+      "value": "14 percent",
+      "context": "The CRA's 2026 federal rates page prints 14 percent as the lowest rate.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "CRA current-year rates page, fetched 2026-12-05: federal rate for 2026, first bracket $0 to $58,523 taxed at 14%. Page-details stamp 2026-06-25."
+      }
+    },
+    {
+      "id": "f3d52107142b",
+      "value": "14.5 percent",
+      "context": "The CRA's 2025 federal rates page prints 14.5 percent as the lowest rate, and says the federal tax rate decreased from 15 percent to 14 percent on July 1, 2025, making the tax rate 14.5 percent for 2025.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/last-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "CRA last-year rates page, fetched 2026-12-05: first bracket $0 to $57,375 at 14.5%. Footnote: rate decreased from 15% to 14% on July 1, 2025, making the tax rate 14.5% for 2025. Page-details stamp 2026-06-25."
+      }
+    },
+    {
+      "id": "eb87b1b37c32",
+      "value": "15 percent",
+      "context": "The CRA's 2025 federal rates page prints 14.5 percent as the lowest rate, and says the federal tax rate decreased from 15 percent to 14 percent on July 1, 2025, making the tax rate 14.5 percent for 2025.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/last-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "CRA 2025 rates footnote, fetched 2026-12-05: the federal tax rate decreased from 15% to 14% on July 1, 2025, making the tax rate 14.5% for 2025."
+      }
+    },
+    {
+      "id": "331139066964",
+      "value": "14 percent",
+      "context": "The CRA's 2025 federal rates page prints 14.5 percent as the lowest rate, and says the federal tax rate decreased from 15 percent to 14 percent on July 1, 2025, making the tax rate 14.5 percent for 2025.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/last-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "CRA 2025 rates footnote, fetched 2026-12-05: the federal tax rate decreased from 15% to 14% on July 1, 2025, making the tax rate 14.5% for 2025."
+      }
+    },
+    {
+      "id": "476f3f0a99c8",
+      "value": "July 1, 2025",
+      "context": "The CRA's 2025 federal rates page prints 14.5 percent as the lowest rate, and says the federal tax rate decreased from 15 percent to 14 percent on July 1, 2025, making the tax rate 14.5 percent for 2025.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/last-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "CRA 2025 rates footnote, fetched 2026-12-05: the federal tax rate decreased from 15% to 14% on July 1, 2025, making the tax rate 14.5% for 2025."
+      }
+    },
+    {
+      "id": "97903b77ca63",
+      "value": "$50,000",
+      "context": "Fourteen and a half percent of the $50,000 cap is $7,250.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-122.92.html",
+      "sourceName": "Justice Laws",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Section 122.92(3) least-of amount (a) is $50,000. Same cap used in the 14.5 percent product."
+      }
+    },
+    {
+      "id": "899cb84d0123",
+      "value": "$7,250",
+      "context": "Fourteen and a half percent of the $50,000 cap is $7,250.",
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
       "asOf": "",
       "derivedFrom": [
-        "1324ea7c9236",
-        "233105ed9046"
+        "f3d52107142b",
+        "97903b77ca63"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "50000 * 14 / 100 = 7000. Section 122.92 cap times the lowest rate in consolidated subsection 117(2). Application provisions are not in the consolidated text."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Independent: 50000 * 14.5 / 100 = 7250. This page's product of the CRA 2025 lowest rate and the s.122.92 cap. The CRA page does not print $7,250 as a credit maximum."
+      }
+    },
+    {
+      "id": "d878d8396a87",
+      "value": "$7,250",
+      "context": "That $7,250 is this page's arithmetic from the rate the CRA prints for 2025.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [
+        "f3d52107142b",
+        "97903b77ca63"
+      ],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Independent: 50000 * 14.5 / 100 = 7250. This page's product of the CRA 2025 lowest rate and the s.122.92 cap. The CRA page does not print $7,250 as a credit maximum."
+      }
+    },
+    {
+      "id": "cbaedc7bc124",
+      "value": "14.5 percent",
+      "context": "A renovation completed in 2025 is the 14.5 percent year on that page.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/last-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Same 2025 rates page: 14.5% is the lowest federal rate printed for the 2025 return."
+      }
+    },
+    {
+      "id": "a65f0cdc90f7",
+      "value": "14 percent",
+      "context": "A renovation completed in 2026 is the 14 percent year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Same 2026 rates page: lowest federal rate printed for 2026 is 14%."
       }
     },
     {
@@ -194,10 +341,10 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Section 122.92 qualifying individual: age 65 before the end of the renovation-period year, or age 18 and a section 118.3 amount ignoring paragraph 118.3(1)(c)."
       }
     },
     {
@@ -210,10 +357,10 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Section 122.92 qualifying individual: age 65 before the end of the renovation-period year, or age 18 and a section 118.3 amount ignoring paragraph 118.3(1)(c)."
       }
     },
     {
@@ -226,10 +373,10 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Section 122.92 qualifying individual: age 65 before the end of the renovation-period year, or age 18 and a section 118.3 amount ignoring paragraph 118.3(1)(c)."
       }
     },
     {
@@ -242,10 +389,10 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Section 122.92 qualifying individual: age 65 before the end of the renovation-period year, or age 18 and a section 118.3 amount ignoring paragraph 118.3(1)(c)."
       }
     },
     {
@@ -258,10 +405,10 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Section 122.92: ordinarily resides or intends to within 12 months, and the dwelling is ordinarily inhabited or reasonably expected to be within 12 months, by both the qualifying individual and a qualifying relation."
       }
     },
     {
@@ -274,10 +421,10 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Section 122.92: ordinarily resides or intends to within 12 months, and the dwelling is ordinarily inhabited or reasonably expected to be within 12 months, by both the qualifying individual and a qualifying relation."
       }
     },
     {
@@ -290,10 +437,10 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Section 122.92: $50,000 cap, one qualifying renovation in the qualifying individual's lifetime, and $50,000 is the most all taxpayers may claim for the same renovation."
       }
     },
     {
@@ -306,10 +453,10 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "CMHC rental-income page, fetched 2026-12-05: Date Published May 22, 2024. The page text does not say secondary suite."
       }
     },
     {
@@ -322,10 +469,10 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "CMHC rental-income text version, fetched 2026-12-05: owner-occupied, subject to the application, 2 units, up to 100 percent gross rental income."
       }
     },
     {
@@ -338,10 +485,10 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "CMHC rental-income text version, fetched 2026-12-05: the 3-4 unit, non-subject 2-4 unit, and non-owner-occupied subject 2-4 unit rows use up to 50 percent or the net approach. The non-subject owner-occupied 50 percent row includes principal and interest in TDS."
       }
     },
     {
@@ -354,10 +501,10 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "CMHC rental-income text version, fetched 2026-12-05: the 3-4 unit, non-subject 2-4 unit, and non-owner-occupied subject 2-4 unit rows use up to 50 percent or the net approach. The non-subject owner-occupied 50 percent row includes principal and interest in TDS."
       }
     },
     {
@@ -370,10 +517,10 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "CMHC rental-income text version, fetched 2026-12-05: the 3-4 unit, non-subject 2-4 unit, and non-owner-occupied subject 2-4 unit rows use up to 50 percent or the net approach. The non-subject owner-occupied 50 percent row includes principal and interest in TDS."
       }
     },
     {
@@ -386,10 +533,26 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "CMHC rental-income text version, fetched 2026-12-05: the 3-4 unit, non-subject 2-4 unit, and non-owner-occupied subject 2-4 unit rows use up to 50 percent or the net approach. The non-subject owner-occupied 50 percent row includes principal and interest in TDS."
+      }
+    },
+    {
+      "id": "0b3b55bd046a",
+      "value": "90",
+      "context": "The suite must be self-contained, it must comply with applicable bylaws, and it must not be rented for any period of less than 90 consecutive days.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/refinance",
+      "sourceName": "CMHC",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "CMHC Refinance page, fetched 2026-12-05: the suite must not be rented for any period of less than 90 consecutive days. No loan amount or interest rate on that page."
       }
     },
     {
@@ -402,10 +565,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration amount in the post."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Illustration or the guide's own 'for example' 25/75 chart note. Suite arithmetic recomputed: 4800+1600+2000+14000=22400; 40/160=0.25; 22400*0.25=5600; 5600+900=6500; 14400-6500=7900."
       }
     },
     {
@@ -418,10 +581,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration amount in the post."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Illustration or the guide's own 'for example' 25/75 chart note. Suite arithmetic recomputed: 4800+1600+2000+14000=22400; 40/160=0.25; 22400*0.25=5600; 5600+900=6500; 14400-6500=7900."
       }
     },
     {
@@ -434,10 +597,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration amount in the post."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Illustration or the guide's own 'for example' 25/75 chart note. Suite arithmetic recomputed: 4800+1600+2000+14000=22400; 40/160=0.25; 22400*0.25=5600; 5600+900=6500; 14400-6500=7900."
       }
     },
     {
@@ -450,10 +613,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration amount in the post."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Illustration or the guide's own 'for example' 25/75 chart note. Suite arithmetic recomputed: 4800+1600+2000+14000=22400; 40/160=0.25; 22400*0.25=5600; 5600+900=6500; 14400-6500=7900."
       }
     },
     {
@@ -466,10 +629,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration amount in the post."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Illustration or the guide's own 'for example' 25/75 chart note. Suite arithmetic recomputed: 4800+1600+2000+14000=22400; 40/160=0.25; 22400*0.25=5600; 5600+900=6500; 14400-6500=7900."
       }
     },
     {
@@ -482,10 +645,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration amount in the post."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Illustration or the guide's own 'for example' 25/75 chart note. Suite arithmetic recomputed: 4800+1600+2000+14000=22400; 40/160=0.25; 22400*0.25=5600; 5600+900=6500; 14400-6500=7900."
       }
     },
     {
@@ -498,10 +661,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration amount in the post."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Illustration or the guide's own 'for example' 25/75 chart note. Suite arithmetic recomputed: 4800+1600+2000+14000=22400; 40/160=0.25; 22400*0.25=5600; 5600+900=6500; 14400-6500=7900."
       }
     },
     {
@@ -514,10 +677,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration amount in the post."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Illustration or the guide's own 'for example' 25/75 chart note. Suite arithmetic recomputed: 4800+1600+2000+14000=22400; 40/160=0.25; 22400*0.25=5600; 5600+900=6500; 14400-6500=7900."
       }
     },
     {
@@ -530,10 +693,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration amount in the post."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Illustration or the guide's own 'for example' 25/75 chart note. Suite arithmetic recomputed: 4800+1600+2000+14000=22400; 40/160=0.25; 22400*0.25=5600; 5600+900=6500; 14400-6500=7900."
       }
     },
     {
@@ -546,10 +709,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration amount in the post."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Illustration or the guide's own 'for example' 25/75 chart note. Suite arithmetic recomputed: 4800+1600+2000+14000=22400; 40/160=0.25; 22400*0.25=5600; 5600+900=6500; 14400-6500=7900."
       }
     },
     {
@@ -562,10 +725,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration amount in the post."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Illustration or the guide's own 'for example' 25/75 chart note. Suite arithmetic recomputed: 4800+1600+2000+14000=22400; 40/160=0.25; 22400*0.25=5600; 5600+900=6500; 14400-6500=7900."
       }
     },
     {
@@ -578,10 +741,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration amount in the post."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Illustration or the guide's own 'for example' 25/75 chart note. Suite arithmetic recomputed: 4800+1600+2000+14000=22400; 40/160=0.25; 22400*0.25=5600; 5600+900=6500; 14400-6500=7900."
       }
     },
     {
@@ -594,10 +757,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration amount in the post."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Illustration or the guide's own 'for example' 25/75 chart note. Suite arithmetic recomputed: 4800+1600+2000+14000=22400; 40/160=0.25; 22400*0.25=5600; 5600+900=6500; 14400-6500=7900."
       }
     },
     {
@@ -610,10 +773,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration amount in the post."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Illustration or the guide's own 'for example' 25/75 chart note. Suite arithmetic recomputed: 4800+1600+2000+14000=22400; 40/160=0.25; 22400*0.25=5600; 5600+900=6500; 14400-6500=7900."
       }
     },
     {
@@ -626,10 +789,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration amount in the post."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Illustration or the guide's own 'for example' 25/75 chart note. Suite arithmetic recomputed: 4800+1600+2000+14000=22400; 40/160=0.25; 22400*0.25=5600; 5600+900=6500; 14400-6500=7900."
       }
     },
     {
@@ -642,10 +805,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration amount in the post."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Illustration or the guide's own 'for example' 25/75 chart note. Suite arithmetic recomputed: 4800+1600+2000+14000=22400; 40/160=0.25; 22400*0.25=5600; 5600+900=6500; 14400-6500=7900."
       }
     },
     {
@@ -658,10 +821,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration amount in the post."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Illustration or the guide's own 'for example' 25/75 chart note. Suite arithmetic recomputed: 4800+1600+2000+14000=22400; 40/160=0.25; 22400*0.25=5600; 5600+900=6500; 14400-6500=7900."
       }
     },
     {
@@ -674,10 +837,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration amount in the post."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Illustration or the guide's own 'for example' 25/75 chart note. Suite arithmetic recomputed: 4800+1600+2000+14000=22400; 40/160=0.25; 22400*0.25=5600; 5600+900=6500; 14400-6500=7900."
       }
     },
     {
@@ -690,10 +853,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration amount in the post."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Illustration or the guide's own 'for example' 25/75 chart note. Suite arithmetic recomputed: 4800+1600+2000+14000=22400; 40/160=0.25; 22400*0.25=5600; 5600+900=6500; 14400-6500=7900."
       }
     },
     {
@@ -706,10 +869,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration amount in the post."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Illustration or the guide's own 'for example' 25/75 chart note. Suite arithmetic recomputed: 4800+1600+2000+14000=22400; 40/160=0.25; 22400*0.25=5600; 5600+900=6500; 14400-6500=7900."
       }
     },
     {
@@ -722,10 +885,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration amount in the post."
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Illustration or the guide's own 'for example' 25/75 chart note. Suite arithmetic recomputed: 4800+1600+2000+14000=22400; 40/160=0.25; 22400*0.25=5600; 5600+900=6500; 14400-6500=7900."
       }
     }
   ]
