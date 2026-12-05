@@ -175,7 +175,8 @@ const earningMoreClusterPostsRaw: EarningPost[] = [
 </div>`
   ),
 
-  earningPost(
+  {
+    ...earningPost(
     'side-hustle-taxes-canada',
     'Side Hustle Taxes in Canada: T2125, GST/HST Registration, and Platform Reporting',
     'A side hustle is business income. Most people register for GST/HST only after $30,000 of taxable supplies. You still report the income below that line, on Form T2125.',
@@ -195,6 +196,7 @@ const earningMoreClusterPostsRaw: EarningPost[] = [
             <li>Cross it inside one calendar quarter and you charge GST/HST on the supply that put you over, and you register within 29 days.</li>
             <li>Cross it over four quarters, but not inside one quarter, and you generally stop being a small supplier at the end of the following month.</li>
             <li>Part XX requires many platform operators to report seller information to CRA. Their report does not replace your return.</li>
+            <li>For the 2026 tax year, a self-employed person files by June 15, 2027, but any tax owing is still due April 30, 2027. Interest starts May 1.</li>
         </ul>
     </div>
 
@@ -206,10 +208,10 @@ const earningMoreClusterPostsRaw: EarningPost[] = [
 
     <h2>When do you have to register for GST/HST?</h2>
 
-    <p>CRA's registration page, reviewed for this article in October 2026, uses $30,000 as the small-supplier threshold for most businesses. You are a small supplier if you do not go over $30,000 in any single calendar quarter and you do not go over $30,000 across the last four consecutive calendar quarters. Calendar quarters are January to March, April to June, July to September, and October to December. The total includes associates who were associated at the start of the quarter. It is worldwide taxable supplies, before expenses. Zero-rated supplies count toward the threshold even though the tax rate on them is zero. Goodwill, financial services, and sales of capital property are left out.</p>
+    <p>CRA's registration page, reviewed for this article on December 4, 2026, uses $30,000 as the small-supplier threshold for most businesses. You are a small supplier if you do not go over $30,000 in any single calendar quarter and you do not go over $30,000 across the last four consecutive calendar quarters. Calendar quarters are January to March, April to June, July to September, and October to December. The total includes associates who were associated at the start of the quarter. It is worldwide taxable supplies, before expenses. Zero-rated supplies count toward the threshold even though the tax rate on them is zero. Goodwill, financial services, and sales of capital property are left out.</p>
 
     <table>
-        <caption>Small-supplier tests for most businesses, as of October 2026. Rideshare drivers do not use this table.</caption>
+        <caption>Small-supplier tests for most businesses, as of December 2026. Rideshare drivers do not use this table.</caption>
         <thead>
             <tr>
                 <th>What happened</th>
@@ -236,7 +238,7 @@ const earningMoreClusterPostsRaw: EarningPost[] = [
         </tbody>
     </table>
 
-    <p>Table as of October 2026. Source: CRA, "When to register for and start charging the GST/HST." Public service bodies use $50,000, not $30,000. A hobby that never had a reasonable expectation of profit is a different question from a small supplier. Do not use the threshold as a reason to skip reporting income.</p>
+    <p>Table as of December 2026. Source: CRA, "When to register for and start charging the GST/HST." Public service bodies use $50,000, not $30,000. A hobby that never had a reasonable expectation of profit is a different question from a small supplier. Do not use the threshold as a reason to skip reporting income.</p>
 
     <div class="example-box">
         <strong>Illustration, not a ruling: four quiet quarters</strong>
@@ -247,17 +249,21 @@ const earningMoreClusterPostsRaw: EarningPost[] = [
 
     <p>Part XX of the Income Tax Act is Canada's version of the OECD model rules for digital platforms. A reporting platform operator collects identification and activity information about reportable sellers and files it with CRA. The return for a calendar year is due by January 31 of the next year. The operator is also supposed to give you a copy of what it reported. CRA's page for people who only buy on platforms says the rules do not apply to buyers.</p>
 
-    <p>If you sell or provide a relevant activity, your job under those rules is to give the operator the information it asks for. Your job under the Income Tax Act is still to report the income. An excluded-seller category exists. This article does not quote a dollar cutoff for that exclusion, because the figure belongs on CRA's "who is affected" page for the year you file, not in a paraphrase. Assume you are reportable until you have read that page against your own facts.</p>
+    <p>If you sell or provide a relevant activity, your job under those rules is to give the operator the information it asks for. Your job under the Income Tax Act is still to report the income. An excluded-seller category exists, but for goods it is narrow: CRA lists a seller with fewer than 30 sales of goods through the platform and no more than $2,800 in total consideration for the calendar year. That exclusion is for selling goods. It does not cover services, rides, deliveries or rentals, so a service gig is reportable from the first job. If you sell goods, count both the number of sales and the dollars before you assume you are excluded.</p>
+
+    <h2>When is the 2026 side-hustle return due?</h2>
+
+    <p>Self-employed people, and their spouses or common-law partners, generally have until June 15, 2027 to file the 2026 return. Any balance owing is still due April 30, 2027, and CRA charges interest from May 1 even if you file on time in June. If you are required to pay instalments, the 2027 dates are March 15, June 15, September 15 and December 15. A return with a T2125 is not a reason to wait until June if you expect to owe: pay what you expect by April 30. Source: CRA, 2027 tax deadlines for Canadian businesses and self-employed individuals, reviewed December 4, 2026. The <a href="/blog/late-filing-penalty-canada/">late-filing penalty guide</a> covers what a missed date costs.</p>
 
     <h2>What else is owed below the GST line?</h2>
 
-    <p>Income tax does not wait for GST registration. Net business income is included on the T1. You also pay Canada Pension Plan contributions on self-employment. For 2026, CRA's contribution table sets the employee-and-employer rate at 5.95% and the self-employed maximum at $8,460.90, on pensionable earnings up to the $74,600 YMPE after the $3,500 basic exemption. A second additional contribution applies between the YMPE and the $85,000 YAMPE. CRA lists the 2026 self-employed maximum for that second piece at $832. Employment insurance is not automatic for a self-employed person. Special benefits are an opt-in. This page does not quote that premium.</p>
+    <p>Income tax does not wait for GST registration. Net business income is included on the T1. You also pay Canada Pension Plan contributions on self-employment. For 2026, CRA's contribution table sets the employee-and-employer rate at 5.95% and the self-employed maximum at $8,460.90, on pensionable earnings up to the $74,600 YMPE after the $3,500 basic exemption. A second additional contribution applies between the YMPE and the $85,000 YAMPE. CRA lists the 2026 self-employed maximum for that second piece at $832. The <a href="/blog/cpp-contributions-employees-self-employed-canada/">CPP contributions guide</a> shows the full calculation. Employment insurance is not automatic for a self-employed person. Special benefits are an opt-in. This page does not quote that premium.</p>
 
     <p>Expenses on the T2125 have to be incurred to earn the income, and mixed costs get split. A mileage log is a log, not a round number in April. Home-office claims for a self-employed person are not the employee T2200 rules. The <a href="/blog/tax-deductions-employees/">employee deduction guide</a> is the wrong form if you are not an employee.</p>
 
     <div class="warning-box">
         <strong>GST you collect is not your revenue:</strong>
-        <p>Once you are registered, GST/HST you charge is CRA's, minus input tax credits on business expenses that themselves carried GST/HST. Spending the tax you collected is how small accounts get into trouble. The rate depends on the place of supply. As of CRA's rate table reviewed in October 2026, HST is 13% in Ontario, 14% in Nova Scotia (from April 1, 2025), and 15% in New Brunswick, Newfoundland and Labrador, and Prince Edward Island. Elsewhere the GST rate is 5%, and provincial sales tax may be a separate system. Quebec's GST is 5%. QST is Revenu Québec's tax, not HST.</p>
+        <p>Once you are registered, GST/HST you charge is CRA's, minus input tax credits on business expenses that themselves carried GST/HST. Spending the tax you collected is how small accounts get into trouble. The rate depends on the place of supply. As of CRA's rate table reviewed on December 4, 2026, HST is 13% in Ontario, 14% in Nova Scotia (from April 1, 2025), and 15% in New Brunswick, Newfoundland and Labrador, and Prince Edward Island. Elsewhere the GST rate is 5%, and provincial sales tax may be a separate system. Quebec's GST is 5%. QST is Revenu Québec's tax, not HST.</p>
     </div>
 
     <h2>Frequently asked questions</h2>
@@ -269,7 +275,7 @@ const earningMoreClusterPostsRaw: EarningPost[] = [
     <p>No. Part XX tells CRA what the operator paid or credited. Your return is where you report income and claim expenses. If the operator's copy and your books disagree, keep the records that explain the gap: refunds, fees the platform kept, and sales that were not on that app.</p>
 
     <h3>Can I register for GST/HST before I hit $30,000?</h3>
-    <p>Yes. CRA allows voluntary registration if you make taxable supplies in Canada. You then charge the tax and you can claim input tax credits. Voluntary registration is a choice, usually when your customers are businesses that can recover the tax, or when your own expenses carry a lot of GST/HST. It is a poor choice if your customers are consumers who will not pay 13% more.</p>
+    <p>Yes. CRA allows voluntary registration if you make taxable supplies in Canada. You then charge the tax and you can claim input tax credits. Voluntary registration is a choice, usually when your customers are businesses that can recover the tax, or when your own expenses carry a lot of GST/HST. If you register voluntarily, CRA says you have to charge, collect and remit the tax, file returns, and stay registered for at least one year before you can cancel (unless you stop your commercial activities). It is a poor choice if your customers are consumers who will not pay the extra tax.</p>
 
     <h3>Are associates included?</h3>
     <p>Yes. The threshold adds taxable supplies of persons associated with you at the beginning of the quarter. Two businesses you control do not get two $30,000 lines. CRA's small-supplier memorandum is the association test. Do not split a shop across family members to stay under the line.</p>
@@ -284,6 +290,9 @@ const earningMoreClusterPostsRaw: EarningPost[] = [
         <li><a href="https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/platform-economy/sharing-economy.html">CRA: sharing economy</a></li>
         <li><a href="https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/reporting-rules-digital-platforms.html">CRA: reporting rules for digital platforms (Part XX)</a></li>
         <li><a href="https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html">CRA: CPP rates and maximums</a></li>
+        <li><a href="https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/reporting-rules-digital-platforms/who-is-affected.html">CRA: who is affected by the digital platform reporting rules</a></li>
+        <li><a href="https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/account-register-voluntarily.html">CRA: register voluntarily for a GST/HST account</a></li>
+        <li><a href="https://www.canada.ca/en/services/taxes/resources-for-small-and-medium-businesses/2026-tax-deadlines-canadian-businesses-self-employed-individuals.html">Canada.ca: 2027 tax deadlines for businesses and self-employed individuals</a></li>
     </ul>
 
     <div class="cta-section">
@@ -292,12 +301,17 @@ const earningMoreClusterPostsRaw: EarningPost[] = [
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/gst-hst-registration-small-supplier-canada/">GST/HST registration and the $30,000 small-supplier rule</a> &middot; <a href="/blog/rideshare-delivery-driver-taxes-canada/">Rideshare and delivery taxes</a> &middot; <a href="/blog/self-employed-tax-guide/">Self-employed tax guide</a> &middot; <a href="/blog/quarterly-tax-instalments/">Quarterly tax instalments</a></p>
+    <p><strong>Related:</strong> <a href="/blog/gst-hst-registration-small-supplier-canada/">GST/HST registration and the $30,000 small-supplier rule</a> &middot; <a href="/blog/rideshare-delivery-driver-taxes-canada/">Rideshare and delivery taxes</a> &middot; <a href="/blog/self-employed-tax-guide/">Self-employed tax guide</a> &middot; <a href="/blog/quarterly-tax-instalments/">Quarterly tax instalments</a> &middot; <a href="/category/taxes/">All tax guides</a></p>
 
-    ${footer}
+    ${footer.replace(
+      'Published: October 3, 2026 | Category: Earning More',
+      'Published: October 3, 2026 | Updated: December 4, 2026 | Category: Earning More'
+    ).replace('as of October 2026', 'as of December 4, 2026')}
 
 </div>`
   ),
+    updated: '2026-12-04',
+  },
 
   {
     ...earningPost(
