@@ -1,0 +1,24 @@
+{
+  "slug": "canada-student-loan-repayment",
+  "title": "Canada Student Loan Repayment: Interest, RAP and Payoff",
+  "family": "core",
+  "category": "budgeting-saving",
+  "subcategory": "debt-payoff",
+  "targetQuery": "canada student loan repayment",
+  "secondaryQueries": [
+    "canada student loan interest",
+    "repayment assistance plan income threshold",
+    "line 31900 student loan interest",
+    "canada student loan forgiveness rural"
+  ],
+  "infoGain": "A labelled payoff-versus-invest example on a $12,000 federal balance at the statutory 0% rate, plus a which-portion interest table and the Canada.ca RAP thresholds set beside the lower Schedule 1 amounts.",
+  "money": false,
+  "offers": [],
+  "ebook": "tax-guide",
+  "publishDate": "2026-12-05",
+  "agentChecks": {
+    "2a": { "pass": true, "by": "drafter c", "on": "2026-12-05", "note": "Direct answer under the hook and each question heading opens with the answer." },
+    "4a": { "pass": true, "by": "drafter c", "on": "2026-12-05", "note": "No invented quotes, experience, tests, or review claims. The 4% return is labelled as an example." },
+    "6a": { "pass": null, "by": "", "on": "", "note": "Not a money page." }
+  }
+}
