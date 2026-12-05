@@ -160,6 +160,8 @@ const content = `<div class="container">
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/gifted-down-payment-canada/">Gifted down payments: the letter, the minimum and the tax</a></p>
+
     ${batchFooter(D, 'Real Estate', disclaimer)}
 
 </div>`;

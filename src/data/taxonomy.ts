@@ -547,8 +547,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the best-brokerages guide, then the head-to-head comparisons. The guides explain trading and account fees, USD accounts and conversion costs, what CIPF protection covers, and how a transfer between institutions works. Every fee comes from the brokerage's own fee page with the date it was checked, and the pages say plainly that a commission to this site never changes a ranking.",
       "Once you've picked a platform, the accounts hub covers which account to open first.",
     ],
-    decisions: ["Which brokerage is cheapest for how I invest?", "Do I need a USD account?", "What does CIPF protection cover?", "How do I transfer accounts between brokerages?"],
-    startHere: ["best-online-brokerages-canada", "wealthsimple-vs-questrade", "questrade-vs-interactive-brokers-canada", "cipf-vs-cdic-online-broker-canada"],
+    decisions: ["Which brokerage is cheapest for how I invest?", "Do I need a USD account?", "What does CIPF protection cover?", "How do I transfer accounts between brokerages?", "When is interest on a margin debit deductible?"],
+    startHere: ["best-online-brokerages-canada", "margin-investing-canada", "wealthsimple-vs-questrade", "questrade-vs-interactive-brokers-canada", "cipf-vs-cdic-online-broker-canada"],
   },
   "investing/accounts-asset-location": {
     intro: [
@@ -610,8 +610,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "The guides in this hub walk through capital gains and how to calculate them, tax-efficient investing in taxable accounts, crypto (capital versus business income), and RSUs and stock options from an employer. Each rule is tied to the CRA page for the tax year named, with worked numbers so you can check your own situation.",
       "Reporting a sale on the return is covered in the CRA forms hub; account choice and asset location are covered in the Investing hub.",
     ],
-    decisions: ["How is a capital gain calculated and reported?", "How do I carry a net capital loss back or forward?", "Do I have to file Form T1135 for foreign property?", "How is interest on a GIC or savings account taxed, and when is a compound GIC reported?", "Does giving listed shares or fund units to charity zero the capital gain?", "Does selling a home within 365 days make the profit business income?", "How does the principal residence exemption work when I sell a home or a cottage?", "Which investments belong in a taxable account?", "How are my RSUs or stock options taxed?", "Is my crypto activity capital or business income?"],
-    startHere: ["foreign-property-t1135-canada", "interest-income-tax-canada", "donating-securities-capital-gains-canada", "property-flipping-rule-canada", "capital-loss-carryforward-canada", "principal-residence-exemption-canada", "capital-gains-tax-canada", "tax-efficient-investing", "rsu-stock-options-tax-canada", "crypto-tax-canada"],
+    decisions: ["How is a capital gain calculated and reported?", "How do I carry a net capital loss back or forward?", "Do I have to file Form T1135 for foreign property?", "How is interest on a GIC or savings account taxed, and when is a compound GIC reported?", "Does giving listed shares or fund units to charity zero the capital gain?", "Does selling a home within 365 days make the profit business income?", "How does the principal residence exemption work when I sell a home or a cottage?", "Does the lifetime capital gains exemption apply to this sale of shares or farm property?", "Which investments belong in a taxable account?", "How are my RSUs or stock options taxed?", "Is my crypto activity capital or business income?"],
+    startHere: ["lifetime-capital-gains-exemption-canada", "foreign-property-t1135-canada", "interest-income-tax-canada", "donating-securities-capital-gains-canada", "property-flipping-rule-canada", "capital-loss-carryforward-canada", "principal-residence-exemption-canada", "capital-gains-tax-canada", "tax-efficient-investing", "rsu-stock-options-tax-canada", "crypto-tax-canada"],
   },
   "taxes/self-employed-business-tax": {
     intro: [
@@ -628,8 +628,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "This hub collects the guides that walk through each event in the order the CRA sees it: what changes, what to file, and what deadlines apply. Every rule links to the CRA page that sets it, and worked examples use clearly labelled illustration amounts so you can see the effect before it happens.",
       "If you are handling an estate, the CRA forms hub has the line-by-line guides for the returns; the Retirement estate hub covers wills, beneficiaries and probate.",
     ],
-    decisions: ["What changes on my return when I marry or become common-law?", "What changes when I separate or divorce, and which form do I use?", "How is income taxed when I retire?", "What tax is due when someone dies, and who files?", "Are gifts to family taxed or attributed back to me?"],
-    startHere: ["separation-divorce-taxes-canada", "life-events-tax-implications", "retirement-income-planning", "common-law-taxes-benefits-canada"],
+    decisions: ["What changes on my return when I marry or become common-law?", "What changes when I separate or divorce, and which form do I use?", "How is income taxed when I retire?", "What tax is due when someone dies, and who files?", "Are gifts to family taxed or attributed back to me?", "What is departure tax when I stop being a resident of Canada, and which forms report the deemed sale?"],
+    startHere: ["departure-tax-canada", "separation-divorce-taxes-canada", "life-events-tax-implications", "retirement-income-planning", "common-law-taxes-benefits-canada"],
   },
   "taxes/filing-cra": {
     intro: [
@@ -655,8 +655,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the first-time buyer guide, then the FHSA sequencing and HBP guides. The rent versus buy calculator and decision guide help you test whether buying makes sense at all at today's prices. Each program is linked to the CRA, CMHC or provincial page that sets it, with the year named.",
       "Closing costs and land transfer tax have their own hub, and mortgages have theirs.",
     ],
-    decisions: ["Should I use the FHSA, the HBP or both?", "What order do I save, qualify and buy in?", "Which first-time buyer rebates apply to me?", "Does buying beat renting for me?", "How much house can I afford on my income?"],
-    startHere: ["first-time-home-buyer-guide-canada", "how-much-house-can-i-afford-canada", "fhsa-home-purchase-sequencing-canada", "home-buyers-plan-hbp-guide", "rent-vs-buy-decision-canada", "first-time-home-buyers-gst-rebate"],
+    decisions: ["Should I use the FHSA, the HBP or both?", "What order do I save, qualify and buy in?", "Which first-time buyer rebates apply to me?", "Does buying beat renting for me?", "How much house can I afford on my income?", "Can a relative gift the down payment, and what letter does the lender need?"],
+    startHere: ["gifted-down-payment-canada", "first-time-home-buyer-guide-canada", "how-much-house-can-i-afford-canada", "fhsa-home-purchase-sequencing-canada", "home-buyers-plan-hbp-guide", "rent-vs-buy-decision-canada", "first-time-home-buyers-gst-rebate"],
   },
   "real-estate/mortgages-renewal": {
     intro: [
@@ -664,8 +664,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the mortgage guide, then the decision you face now: the stress test if you're qualifying, fixed versus variable if you're choosing, the renewal guide if your term is ending, or prepayment versus investing if you have extra cash. Rules come from OSFI, CMHC and the Financial Consumer Agency of Canada, and calculators show the math on your own numbers.",
       "Mortgage rates change constantly, so guides show the method and label any rate used as a scenario, not an offer.",
     ],
-    decisions: ["Fixed or variable?", "Is a 30-year amortization worth it?", "How much do I qualify for under the stress test?", "Should I prepay or invest extra cash?", "Should I renew or switch lenders?"],
-    startHere: ["mortgage-stress-test-canada", "fixed-vs-variable-mortgage-canada", "mortgage-renewal-strategy-canada", "mortgage-prepayment-calculator", "30-year-amortization-canada"],
+    decisions: ["Fixed or variable?", "Is a 30-year amortization worth it?", "How much do I qualify for under the stress test?", "Should I prepay or invest extra cash?", "Should I renew or switch lenders?", "Should I refinance the mortgage to consolidate other debt?"],
+    startHere: ["refinance-mortgage-debt-consolidation-canada", "mortgage-stress-test-canada", "fixed-vs-variable-mortgage-canada", "mortgage-renewal-strategy-canada", "mortgage-prepayment-calculator", "30-year-amortization-canada"],
   },
   "real-estate/heloc-smith-manoeuvre": {
     intro: [
@@ -691,8 +691,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with rental property deductions, then the decision guides: principal residence versus rental, REITs versus owning directly, multi-property math and where it breaks, and when incorporating a rental actually pays. Tax rules link to the CRA, and examples use labelled illustration rents and prices.",
       "Reporting rental income line by line is covered in the CRA forms hub.",
     ],
-    decisions: ["What can I deduct against rental income?", "Should I claim capital cost allowance?", "Is a rental better than a REIT for me?", "When does incorporating a rental pay?"],
-    startHere: ["rental-property-tax-deductions-canada", "primary-residence-vs-rental-property-canada", "reit-vs-direct-rental-ownership-canada", "multi-property-real-estate-math-canada", "landlord-incorporation-when-it-pays-canada"],
+    decisions: ["What can I deduct against rental income?", "What tax does selling a rental trigger?", "What changes when I rent a suite in my home?", "Should I claim capital cost allowance?", "Is a rental better than a REIT for me?", "When does incorporating a rental pay?"],
+    startHere: ["rental-property-tax-deductions-canada", "selling-rental-property-tax-canada", "secondary-suite-house-hacking-canada", "primary-residence-vs-rental-property-canada", "reit-vs-direct-rental-ownership-canada", "multi-property-real-estate-math-canada", "landlord-incorporation-when-it-pays-canada"],
   },
   "real-estate/selling-downsizing": {
     intro: [
@@ -772,8 +772,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the seven-step plan and the how-much-do-you-need guide, then planning by age. The guides on healthcare and long-term care costs cover the expenses most plans underestimate, and the retirement calculator lets you test your own numbers. Benefit amounts link to Canada.ca for the year named.",
       "Once you're close to retiring, the withdrawals hub covers turning savings into income.",
     ],
-    decisions: ["How much do I need to retire?", "What should I be doing at my age?", "Should I save in a TFSA or RRSP for retirement?", "What will healthcare and long-term care cost?"],
-    startHere: ["how-much-money-retire-canada", "retirement-planning-by-age", "canadian-retirement-calculator", "biggest-retirement-mistakes", "tfsa-retirement-strategy"],
+    decisions: ["How much do I need to retire?", "What should I be doing at my age?", "Should I save in a TFSA or RRSP for retirement?", "What will healthcare and long-term care cost?", "How does a reverse mortgage compare with a HELOC or with selling?"],
+    startHere: ["how-much-money-retire-canada", "reverse-mortgage-canada", "retirement-planning-by-age", "canadian-retirement-calculator", "biggest-retirement-mistakes", "tfsa-retirement-strategy"],
   },
   "retirement/decumulation-rrif": {
     intro: [
@@ -844,8 +844,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with debt payoff versus investing, which makes the comparison fair, then the consumer proposal versus bankruptcy guide if you need formal relief. Rules for insolvency link to the Office of the Superintendent of Bankruptcy, and examples use labelled illustration balances.",
       "Balance transfer cards are compared in the Credit Cards hub; credit scores are covered there too.",
     ],
-    decisions: ["Should I pay off debt or invest?", "Which debt should I pay first?", "Would consolidation help?", "Consumer proposal or bankruptcy?"],
-    startHere: ["debt-payoff-vs-investing-canada", "consumer-proposal-vs-bankruptcy-canada"],
+    decisions: ["Should I pay off debt or invest?", "Which debt should I pay first?", "Does my Canada Student Loan still charge interest?", "Would consolidation help?", "Consumer proposal or bankruptcy?"],
+    startHere: ["debt-payoff-vs-investing-canada", "canada-student-loan-repayment", "consumer-proposal-vs-bankruptcy-canada"],
   },
   "budgeting-saving/budgeting-systems": {
     intro: [
@@ -862,8 +862,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the emergency fund guide, which compares cash, a HELOC and investments as backstops, then the saving-rate targets guide. Examples use labelled illustration incomes and costs.",
       "Where to hold the emergency fund itself is covered in the savings accounts and GICs hub.",
     ],
-    decisions: ["How big should my emergency fund be?", "Cash, HELOC or investments as a backstop?", "What saving rate should I aim for?", "How do I save for a goal and still invest?"],
-    startHere: ["emergency-fund-heloc-investments-canada", "saving-rate-targets-canada", "emergency-fund-calculator-canada"],
+    decisions: ["How big should my emergency fund be?", "Cash, HELOC or investments as a backstop?", "What saving rate should I aim for?", "RESP, TFSA, or an informal trust for a child?", "How do I save for a goal and still invest?"],
+    startHere: ["emergency-fund-heloc-investments-canada", "saving-rate-targets-canada", "resp-vs-tfsa-vs-in-trust-account", "emergency-fund-calculator-canada"],
   },
   "earning-more/employee": {
     intro: [

@@ -1,0 +1,895 @@
+{
+  "slug": "secondary-suite-house-hacking-canada",
+  "publishDate": "2026-12-05",
+  "figures": [
+    {
+      "id": "8543cc59bbcc",
+      "value": "$50,000",
+      "context": "Section 122.92 caps qualifying expenditures at $50,000 for one renovation in the qualifying person's lifetime.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-122.92.html",
+      "sourceName": "Justice Laws",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Section 122.92: $50,000 cap, one qualifying renovation in the qualifying individual's lifetime, and $50,000 is the most all taxpayers may claim for the same renovation."
+      }
+    },
+    {
+      "id": "111491a29561",
+      "value": "May 22, 2024",
+      "context": "CMHC's rental-income page, published May 22, 2024, does not use the words secondary suite.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/rental-income",
+      "sourceName": "CMHC",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "CMHC rental-income page, fetched 2026-12-05: Date Published May 22, 2024. The page text does not say secondary suite."
+      }
+    },
+    {
+      "id": "dab8c9e35ba2",
+      "value": "25 percent",
+      "context": "The same guide's chart note uses a different wording for the personal part: if you use 25 percent of the building you live in for rental operations, the personal part is the other 75 percent.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Illustration or the guide's own 'for example' 25/75 chart note. Suite arithmetic recomputed: 4800+1600+2000+14000=22400; 40/160=0.25; 22400*0.25=5600; 5600+900=6500; 14400-6500=7900."
+      }
+    },
+    {
+      "id": "e4ffcbd4213a",
+      "value": "75 percent",
+      "context": "The same guide's chart note uses a different wording for the personal part: if you use 25 percent of the building you live in for rental operations, the personal part is the other 75 percent.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Illustration or the guide's own 'for example' 25/75 chart note. Suite arithmetic recomputed: 4800+1600+2000+14000=22400; 40/160=0.25; 22400*0.25=5600; 5600+900=6500; 14400-6500=7900."
+      }
+    },
+    {
+      "id": "5ff48a61f2c3",
+      "value": "25 percent",
+      "context": "That 25 percent is the guide's own illustration of a split, not a required ratio.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Illustration or the guide's own 'for example' 25/75 chart note. Suite arithmetic recomputed: 4800+1600+2000+14000=22400; 40/160=0.25; 22400*0.25=5600; 5600+900=6500; 14400-6500=7900."
+      }
+    },
+    {
+      "id": "1cc15834fa01",
+      "value": "90",
+      "context": "Guide T4036 defines a short-term rental as a residential property rented or offered for rent for a period of less than 90 consecutive days.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4036/rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "T4036 definition: short-term rental is rented or offered for less than 90 consecutive days."
+      }
+    },
+    {
+      "id": "507259d75d7d",
+      "value": "$50,000,",
+      "context": "Section 122.92 sets those amounts at $50,000, the individual's qualifying expenditures for a qualifying renovation that ended in the year, and nil if the individual was not resident in Canada throughout the year.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-122.92.html",
+      "sourceName": "Justice Laws",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Section 122.92: $50,000 cap, one qualifying renovation in the qualifying individual's lifetime, and $50,000 is the most all taxpayers may claim for the same renovation."
+      }
+    },
+    {
+      "id": "1324ea7c9236",
+      "value": "14 percent",
+      "context": "Subsection 117(2) , under the marginal note for taxation years after 2024, sets that lowest rate at 14 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-117.html",
+      "sourceName": "Justice Laws",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Subsection 117(2), marginal note Rates for taxation years after 2024, paragraph (a): 14%. Application-provisions note is on the same page. Fetched 2026-12-05."
+      }
+    },
+    {
+      "id": "233105ed9046",
+      "value": "$50,000",
+      "context": "Fourteen percent of the $50,000 cap is $7,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-122.92.html",
+      "sourceName": "Justice Laws",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Section 122.92: $50,000 cap, one qualifying renovation in the qualifying individual's lifetime, and $50,000 is the most all taxpayers may claim for the same renovation."
+      }
+    },
+    {
+      "id": "a11da941fe12",
+      "value": "$7,000",
+      "context": "Fourteen percent of the $50,000 cap is $7,000.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [
+        "1324ea7c9236",
+        "233105ed9046"
+      ],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Independent: 50000 * 14 / 100 = 7000. Cap in s.122.92 times the lowest rate in consolidated s.117(2). CRA 2026 rates page also prints 14% as the lowest rate. Not the 2025 rate."
+      }
+    },
+    {
+      "id": "64bffd58f13d",
+      "value": "14 percent",
+      "context": "The CRA's 2026 federal rates page prints 14 percent as the lowest rate.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "CRA current-year rates page, fetched 2026-12-05: federal rate for 2026, first bracket $0 to $58,523 taxed at 14%. Page-details stamp 2026-06-25."
+      }
+    },
+    {
+      "id": "f3d52107142b",
+      "value": "14.5 percent",
+      "context": "The CRA's 2025 federal rates page prints 14.5 percent as the lowest rate, and says the federal tax rate decreased from 15 percent to 14 percent on July 1, 2025, making the tax rate 14.5 percent for 2025.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/last-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "CRA last-year rates page, fetched 2026-12-05: first bracket $0 to $57,375 at 14.5%. Footnote: rate decreased from 15% to 14% on July 1, 2025, making the tax rate 14.5% for 2025. Page-details stamp 2026-06-25."
+      }
+    },
+    {
+      "id": "eb87b1b37c32",
+      "value": "15 percent",
+      "context": "The CRA's 2025 federal rates page prints 14.5 percent as the lowest rate, and says the federal tax rate decreased from 15 percent to 14 percent on July 1, 2025, making the tax rate 14.5 percent for 2025.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/last-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "CRA 2025 rates footnote, fetched 2026-12-05: the federal tax rate decreased from 15% to 14% on July 1, 2025, making the tax rate 14.5% for 2025."
+      }
+    },
+    {
+      "id": "331139066964",
+      "value": "14 percent",
+      "context": "The CRA's 2025 federal rates page prints 14.5 percent as the lowest rate, and says the federal tax rate decreased from 15 percent to 14 percent on July 1, 2025, making the tax rate 14.5 percent for 2025.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/last-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "CRA 2025 rates footnote, fetched 2026-12-05: the federal tax rate decreased from 15% to 14% on July 1, 2025, making the tax rate 14.5% for 2025."
+      }
+    },
+    {
+      "id": "476f3f0a99c8",
+      "value": "July 1, 2025",
+      "context": "The CRA's 2025 federal rates page prints 14.5 percent as the lowest rate, and says the federal tax rate decreased from 15 percent to 14 percent on July 1, 2025, making the tax rate 14.5 percent for 2025.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/last-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "CRA 2025 rates footnote, fetched 2026-12-05: the federal tax rate decreased from 15% to 14% on July 1, 2025, making the tax rate 14.5% for 2025."
+      }
+    },
+    {
+      "id": "97903b77ca63",
+      "value": "$50,000",
+      "context": "Fourteen and a half percent of the $50,000 cap is $7,250.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-122.92.html",
+      "sourceName": "Justice Laws",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Section 122.92(3) least-of amount (a) is $50,000. Same cap used in the 14.5 percent product."
+      }
+    },
+    {
+      "id": "899cb84d0123",
+      "value": "$7,250",
+      "context": "Fourteen and a half percent of the $50,000 cap is $7,250.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [
+        "f3d52107142b",
+        "97903b77ca63"
+      ],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Independent: 50000 * 14.5 / 100 = 7250. This page's product of the CRA 2025 lowest rate and the s.122.92 cap. The CRA page does not print $7,250 as a credit maximum."
+      }
+    },
+    {
+      "id": "d878d8396a87",
+      "value": "$7,250",
+      "context": "That $7,250 is this page's arithmetic from the rate the CRA prints for 2025.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [
+        "f3d52107142b",
+        "97903b77ca63"
+      ],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Independent: 50000 * 14.5 / 100 = 7250. This page's product of the CRA 2025 lowest rate and the s.122.92 cap. The CRA page does not print $7,250 as a credit maximum."
+      }
+    },
+    {
+      "id": "cbaedc7bc124",
+      "value": "14.5 percent",
+      "context": "A renovation completed in 2025 is the 14.5 percent year on that page.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/last-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Same 2025 rates page: 14.5% is the lowest federal rate printed for the 2025 return."
+      }
+    },
+    {
+      "id": "a65f0cdc90f7",
+      "value": "14 percent",
+      "context": "A renovation completed in 2026 is the 14 percent year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Same 2026 rates page: lowest federal rate printed for 2026 is 14%."
+      }
+    },
+    {
+      "id": "e0a57d46935f",
+      "value": "65",
+      "context": "A qualifying individual, for the year the renovation period ends, is a person who is 65 before the end of that year, or a person who is 18 before the end of that year and in respect of whom the disability tax credit under section 118.3 is deductible, ignoring the income test in paragraph 118.3(1)(c).",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-122.92.html",
+      "sourceName": "Justice Laws",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Section 122.92 qualifying individual: age 65 before the end of the renovation-period year, or age 18 and a section 118.3 amount ignoring paragraph 118.3(1)(c)."
+      }
+    },
+    {
+      "id": "63c2318a377f",
+      "value": "18",
+      "context": "A qualifying individual, for the year the renovation period ends, is a person who is 65 before the end of that year, or a person who is 18 before the end of that year and in respect of whom the disability tax credit under section 118.3 is deductible, ignoring the income test in paragraph 118.3(1)(c).",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-122.92.html",
+      "sourceName": "Justice Laws",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Section 122.92 qualifying individual: age 65 before the end of the renovation-period year, or age 18 and a section 118.3 amount ignoring paragraph 118.3(1)(c)."
+      }
+    },
+    {
+      "id": "875f940ccd39",
+      "value": "118.3",
+      "context": "A qualifying individual, for the year the renovation period ends, is a person who is 65 before the end of that year, or a person who is 18 before the end of that year and in respect of whom the disability tax credit under section 118.3 is deductible, ignoring the income test in paragraph 118.3(1)(c).",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-122.92.html",
+      "sourceName": "Justice Laws",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Section 122.92 qualifying individual: age 65 before the end of the renovation-period year, or age 18 and a section 118.3 amount ignoring paragraph 118.3(1)(c)."
+      }
+    },
+    {
+      "id": "3a3758be8359",
+      "value": "18",
+      "context": "A qualifying relation is 18 before the end of that year and, at any time in the year, is a parent, grandparent, child, grandchild, brother, sister, aunt, uncle, niece, or nephew of the qualifying individual or of that person's cohabiting spouse or common-law partner.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-122.92.html",
+      "sourceName": "Justice Laws",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Section 122.92 qualifying individual: age 65 before the end of the renovation-period year, or age 18 and a section 118.3 amount ignoring paragraph 118.3(1)(c)."
+      }
+    },
+    {
+      "id": "6b96b91dda89",
+      "value": "12",
+      "context": "That is someone who ordinarily lives in the dwelling, or intends to within 12 months after the renovation period ends, and who is the qualifying individual, their cohabiting spouse or common-law partner, or a qualifying relation.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-122.92.html",
+      "sourceName": "Justice Laws",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Section 122.92: ordinarily resides or intends to within 12 months, and the dwelling is ordinarily inhabited or reasonably expected to be within 12 months, by both the qualifying individual and a qualifying relation."
+      }
+    },
+    {
+      "id": "fdba62cc2aa4",
+      "value": "12",
+      "context": "It has to be ordinarily inhabited, or reasonably expected to be, within 12 months after the renovation ends, by both the qualifying individual and a qualifying relation.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-122.92.html",
+      "sourceName": "Justice Laws",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Section 122.92: ordinarily resides or intends to within 12 months, and the dwelling is ordinarily inhabited or reasonably expected to be within 12 months, by both the qualifying individual and a qualifying relation."
+      }
+    },
+    {
+      "id": "54fc3c6bea64",
+      "value": "$50,000",
+      "context": "All taxpayers together get one qualifying renovation in the qualifying individual's lifetime, and $50,000 is the most that can be claimed by everyone for the same renovation.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-122.92.html",
+      "sourceName": "Justice Laws",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Section 122.92: $50,000 cap, one qualifying renovation in the qualifying individual's lifetime, and $50,000 is the most all taxpayers may claim for the same renovation."
+      }
+    },
+    {
+      "id": "869a0e9783fc",
+      "value": "May 22, 2024",
+      "context": "The CMHC rental-income page , date published May 22, 2024, says CMHC offers different approaches whether the property is owner-occupied or not and whether or not it is the subject of a mortgage-loan-insurance application.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/rental-income",
+      "sourceName": "CMHC",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "CMHC rental-income page, fetched 2026-12-05: Date Published May 22, 2024. The page text does not say secondary suite."
+      }
+    },
+    {
+      "id": "f1a3e01419c5",
+      "value": "100 percent",
+      "context": "An owner-occupied property that is the subject of the application uses up to 100 percent of gross rental income when it has 2 units.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/rental-income",
+      "sourceName": "CMHC",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "CMHC rental-income text version, fetched 2026-12-05: owner-occupied, subject to the application, 2 units, up to 100 percent gross rental income."
+      }
+    },
+    {
+      "id": "9b3b60d76680",
+      "value": "50 percent",
+      "context": "The same property with 3 to 4 units uses either up to 50 percent of gross rental income or the net rental income approach.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/rental-income",
+      "sourceName": "CMHC",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "CMHC rental-income text version, fetched 2026-12-05: the 3-4 unit, non-subject 2-4 unit, and non-owner-occupied subject 2-4 unit rows use up to 50 percent or the net approach. The non-subject owner-occupied 50 percent row includes principal and interest in TDS."
+      }
+    },
+    {
+      "id": "ec73914f6eb2",
+      "value": "50 percent",
+      "context": "An owner-occupied property that is not the subject of the application, with 2 to 4 units, uses the 50 percent approach or the net approach.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/rental-income",
+      "sourceName": "CMHC",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "CMHC rental-income text version, fetched 2026-12-05: the 3-4 unit, non-subject 2-4 unit, and non-owner-occupied subject 2-4 unit rows use up to 50 percent or the net approach. The non-subject owner-occupied 50 percent row includes principal and interest in TDS."
+      }
+    },
+    {
+      "id": "57079793e9b5",
+      "value": "50 percent",
+      "context": "A property that is not owner-occupied and is the subject of the application uses the 50 percent approach or the net approach when it has 2 to 4 units, and a 1-unit property cannot proceed because it is not eligible for mortgage loan insurance.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/rental-income",
+      "sourceName": "CMHC",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "CMHC rental-income text version, fetched 2026-12-05: the 3-4 unit, non-subject 2-4 unit, and non-owner-occupied subject 2-4 unit rows use up to 50 percent or the net approach. The non-subject owner-occupied 50 percent row includes principal and interest in TDS."
+      }
+    },
+    {
+      "id": "249a44afd3a0",
+      "value": "50 percent",
+      "context": "On the \"up to 50 percent\" approach for an owner-occupied 2-to-4-unit property that is not the subject of the application, principal and interest on that property are included in the total debt service ratio.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/rental-income",
+      "sourceName": "CMHC",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "CMHC rental-income text version, fetched 2026-12-05: the 3-4 unit, non-subject 2-4 unit, and non-owner-occupied subject 2-4 unit rows use up to 50 percent or the net approach. The non-subject owner-occupied 50 percent row includes principal and interest in TDS."
+      }
+    },
+    {
+      "id": "0b3b55bd046a",
+      "value": "90",
+      "context": "The suite must be self-contained, it must comply with applicable bylaws, and it must not be rented for any period of less than 90 consecutive days.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/refinance",
+      "sourceName": "CMHC",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "CMHC Refinance page, fetched 2026-12-05: the suite must not be rented for any period of less than 90 consecutive days. No loan amount or interest rate on that page."
+      }
+    },
+    {
+      "id": "d2a30a838903",
+      "value": "160",
+      "context": "A house of 160 square metres includes a suite of 40 square metres.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Illustration or the guide's own 'for example' 25/75 chart note. Suite arithmetic recomputed: 4800+1600+2000+14000=22400; 40/160=0.25; 22400*0.25=5600; 5600+900=6500; 14400-6500=7900."
+      }
+    },
+    {
+      "id": "0808aabb22a8",
+      "value": "40",
+      "context": "A house of 160 square metres includes a suite of 40 square metres.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Illustration or the guide's own 'for example' 25/75 chart note. Suite arithmetic recomputed: 4800+1600+2000+14000=22400; 40/160=0.25; 22400*0.25=5600; 5600+900=6500; 14400-6500=7900."
+      }
+    },
+    {
+      "id": "446b29edbc37",
+      "value": "40",
+      "context": "The rented share of shared costs is 40 divided by 160, which is 25 percent.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Illustration or the guide's own 'for example' 25/75 chart note. Suite arithmetic recomputed: 4800+1600+2000+14000=22400; 40/160=0.25; 22400*0.25=5600; 5600+900=6500; 14400-6500=7900."
+      }
+    },
+    {
+      "id": "68eeec7eb17c",
+      "value": "160",
+      "context": "The rented share of shared costs is 40 divided by 160, which is 25 percent.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Illustration or the guide's own 'for example' 25/75 chart note. Suite arithmetic recomputed: 4800+1600+2000+14000=22400; 40/160=0.25; 22400*0.25=5600; 5600+900=6500; 14400-6500=7900."
+      }
+    },
+    {
+      "id": "c3b8e996cd49",
+      "value": "25 percent",
+      "context": "The rented share of shared costs is 40 divided by 160, which is 25 percent.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Illustration or the guide's own 'for example' 25/75 chart note. Suite arithmetic recomputed: 4800+1600+2000+14000=22400; 40/160=0.25; 22400*0.25=5600; 5600+900=6500; 14400-6500=7900."
+      }
+    },
+    {
+      "id": "504ddb104160",
+      "value": "$4,800,",
+      "context": "Shared bills for the year, chosen for the illustration, are property tax of $4,800, insurance of $1,600, utilities of $2,000, and mortgage interest of $14,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Illustration or the guide's own 'for example' 25/75 chart note. Suite arithmetic recomputed: 4800+1600+2000+14000=22400; 40/160=0.25; 22400*0.25=5600; 5600+900=6500; 14400-6500=7900."
+      }
+    },
+    {
+      "id": "7cb236f3c910",
+      "value": "$1,600,",
+      "context": "Shared bills for the year, chosen for the illustration, are property tax of $4,800, insurance of $1,600, utilities of $2,000, and mortgage interest of $14,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Illustration or the guide's own 'for example' 25/75 chart note. Suite arithmetic recomputed: 4800+1600+2000+14000=22400; 40/160=0.25; 22400*0.25=5600; 5600+900=6500; 14400-6500=7900."
+      }
+    },
+    {
+      "id": "1566236b12c5",
+      "value": "$2,000,",
+      "context": "Shared bills for the year, chosen for the illustration, are property tax of $4,800, insurance of $1,600, utilities of $2,000, and mortgage interest of $14,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Illustration or the guide's own 'for example' 25/75 chart note. Suite arithmetic recomputed: 4800+1600+2000+14000=22400; 40/160=0.25; 22400*0.25=5600; 5600+900=6500; 14400-6500=7900."
+      }
+    },
+    {
+      "id": "0f3ca58053d4",
+      "value": "$14,000",
+      "context": "Shared bills for the year, chosen for the illustration, are property tax of $4,800, insurance of $1,600, utilities of $2,000, and mortgage interest of $14,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Illustration or the guide's own 'for example' 25/75 chart note. Suite arithmetic recomputed: 4800+1600+2000+14000=22400; 40/160=0.25; 22400*0.25=5600; 5600+900=6500; 14400-6500=7900."
+      }
+    },
+    {
+      "id": "80ff332af274",
+      "value": "$22,400",
+      "context": "Those four bills total $22,400.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Illustration or the guide's own 'for example' 25/75 chart note. Suite arithmetic recomputed: 4800+1600+2000+14000=22400; 40/160=0.25; 22400*0.25=5600; 5600+900=6500; 14400-6500=7900."
+      }
+    },
+    {
+      "id": "6b7c32bd29e2",
+      "value": "$5,600",
+      "context": "Twenty-five percent is $5,600.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Illustration or the guide's own 'for example' 25/75 chart note. Suite arithmetic recomputed: 4800+1600+2000+14000=22400; 40/160=0.25; 22400*0.25=5600; 5600+900=6500; 14400-6500=7900."
+      }
+    },
+    {
+      "id": "54984219b5de",
+      "value": "$900",
+      "context": "A repair that is only the suite is $900 and is deducted in full.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Illustration or the guide's own 'for example' 25/75 chart note. Suite arithmetic recomputed: 4800+1600+2000+14000=22400; 40/160=0.25; 22400*0.25=5600; 5600+900=6500; 14400-6500=7900."
+      }
+    },
+    {
+      "id": "5eb1edefd4d4",
+      "value": "$500",
+      "context": "Furniture that is only in the owner's rooms is $500 and is not deducted.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Illustration or the guide's own 'for example' 25/75 chart note. Suite arithmetic recomputed: 4800+1600+2000+14000=22400; 40/160=0.25; 22400*0.25=5600; 5600+900=6500; 14400-6500=7900."
+      }
+    },
+    {
+      "id": "2d3276604d33",
+      "value": "$5,600",
+      "context": "Deductible costs in the illustration are $5,600 plus $900, which is $6,500.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Illustration or the guide's own 'for example' 25/75 chart note. Suite arithmetic recomputed: 4800+1600+2000+14000=22400; 40/160=0.25; 22400*0.25=5600; 5600+900=6500; 14400-6500=7900."
+      }
+    },
+    {
+      "id": "40a25d71f9f8",
+      "value": "$900,",
+      "context": "Deductible costs in the illustration are $5,600 plus $900, which is $6,500.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Illustration or the guide's own 'for example' 25/75 chart note. Suite arithmetic recomputed: 4800+1600+2000+14000=22400; 40/160=0.25; 22400*0.25=5600; 5600+900=6500; 14400-6500=7900."
+      }
+    },
+    {
+      "id": "11d1be802f22",
+      "value": "$6,500",
+      "context": "Deductible costs in the illustration are $5,600 plus $900, which is $6,500.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Illustration or the guide's own 'for example' 25/75 chart note. Suite arithmetic recomputed: 4800+1600+2000+14000=22400; 40/160=0.25; 22400*0.25=5600; 5600+900=6500; 14400-6500=7900."
+      }
+    },
+    {
+      "id": "b529865c145a",
+      "value": "$14,400",
+      "context": "Rent collected is $14,400.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Illustration or the guide's own 'for example' 25/75 chart note. Suite arithmetic recomputed: 4800+1600+2000+14000=22400; 40/160=0.25; 22400*0.25=5600; 5600+900=6500; 14400-6500=7900."
+      }
+    },
+    {
+      "id": "a8fcd2d783e7",
+      "value": "$14,400",
+      "context": "Net before any capital cost allowance is $14,400 minus $6,500, which is $7,900.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Illustration or the guide's own 'for example' 25/75 chart note. Suite arithmetic recomputed: 4800+1600+2000+14000=22400; 40/160=0.25; 22400*0.25=5600; 5600+900=6500; 14400-6500=7900."
+      }
+    },
+    {
+      "id": "df10e5df9015",
+      "value": "$6,500,",
+      "context": "Net before any capital cost allowance is $14,400 minus $6,500, which is $7,900.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Illustration or the guide's own 'for example' 25/75 chart note. Suite arithmetic recomputed: 4800+1600+2000+14000=22400; 40/160=0.25; 22400*0.25=5600; 5600+900=6500; 14400-6500=7900."
+      }
+    },
+    {
+      "id": "68772699854d",
+      "value": "$7,900",
+      "context": "Net before any capital cost allowance is $14,400 minus $6,500, which is $7,900.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Illustration or the guide's own 'for example' 25/75 chart note. Suite arithmetic recomputed: 4800+1600+2000+14000=22400; 40/160=0.25; 22400*0.25=5600; 5600+900=6500; 14400-6500=7900."
+      }
+    },
+    {
+      "id": "93c5902f48f5",
+      "value": "25 percent",
+      "context": "In the illustration, only 25 percent of the interest on the whole-house mortgage is in the rental column, and that percentage is the floor-area assumption, not a rule that interest is always split that way.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 a (fresh, not the drafter)",
+        "note": "Illustration or the guide's own 'for example' 25/75 chart note. Suite arithmetic recomputed: 4800+1600+2000+14000=22400; 40/160=0.25; 22400*0.25=5600; 5600+900=6500; 14400-6500=7900."
+      }
+    }
+  ]
+}

@@ -158,6 +158,8 @@ const content = `<div class="container">
         <li><a href="/blog/consumer-proposal-vs-bankruptcy-canada/">Consumer proposal versus bankruptcy</a></li>
     </ul>
 
+    <p><strong>Related:</strong> <a href="/blog/refinance-mortgage-debt-consolidation-canada/">Refinance a mortgage to consolidate debt: the 80% limit</a></p>
+
     ${batchFooter(D, 'Credit Cards', disclaimer)}
 
 </div>`;
