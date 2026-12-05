@@ -165,6 +165,8 @@ const content = `<div class="container">
         <a href="/ebooks/government-benefits-guide/" class="cta-button">See the Government Benefits Guide</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/resp-vs-tfsa-vs-in-trust-account/">Saving for kids: RESP vs TFSA vs an in-trust account</a></p>
+
     ${batchFooter(D, 'Government Benefits', disclaimer)}
 
 </div>`;
