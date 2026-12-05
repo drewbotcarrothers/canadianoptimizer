@@ -21679,6 +21679,8 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/refinance-mortgage-debt-consolidation-canada/">Refinance a mortgage to consolidate debt: the 80% limit</a></p>
+
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about interest deductibility and home equity lines of credit for Canadian residents. It is not tax, legal, or lending advice. The direct-use test is factual. Folio positions and lender terms change. The dollar figures in the cash-dam illustration are a teaching picture, not your rent and not a quote. Have a CPA review a leverage or cash-dam plan before you rely on the deduction.</p>
         <div class="footer-note">Published: September 16, 2026 | Category: Real Estate | Author: Andrew</div>
