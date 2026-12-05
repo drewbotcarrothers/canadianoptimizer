@@ -691,8 +691,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with rental property deductions, then the decision guides: principal residence versus rental, REITs versus owning directly, multi-property math and where it breaks, and when incorporating a rental actually pays. Tax rules link to the CRA, and examples use labelled illustration rents and prices.",
       "Reporting rental income line by line is covered in the CRA forms hub.",
     ],
-    decisions: ["What can I deduct against rental income?", "Should I claim capital cost allowance?", "Is a rental better than a REIT for me?", "When does incorporating a rental pay?"],
-    startHere: ["rental-property-tax-deductions-canada", "primary-residence-vs-rental-property-canada", "reit-vs-direct-rental-ownership-canada", "multi-property-real-estate-math-canada", "landlord-incorporation-when-it-pays-canada"],
+    decisions: ["What can I deduct against rental income?", "What tax does selling a rental trigger?", "What changes when I rent a suite in my home?", "Should I claim capital cost allowance?", "Is a rental better than a REIT for me?", "When does incorporating a rental pay?"],
+    startHere: ["rental-property-tax-deductions-canada", "selling-rental-property-tax-canada", "secondary-suite-house-hacking-canada", "primary-residence-vs-rental-property-canada", "reit-vs-direct-rental-ownership-canada", "multi-property-real-estate-math-canada", "landlord-incorporation-when-it-pays-canada"],
   },
   "real-estate/selling-downsizing": {
     intro: [

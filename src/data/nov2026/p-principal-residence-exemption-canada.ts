@@ -145,7 +145,7 @@ const content = `<div class="container">
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/property-flipping-rule-canada/">The residential property flipping rule: a sale within 365 days</a></p>
+    <p><strong>Related:</strong> <a href="/blog/property-flipping-rule-canada/">The residential property flipping rule: a sale within 365 days</a> &middot; <a href="/blog/selling-rental-property-tax-canada/">Selling a rental property: gain, recapture, and terminal loss</a> &middot; <a href="/blog/secondary-suite-house-hacking-canada/">Secondary suites: rent, tax, and financing rules</a></p>
 
     ${batchFooter(D, 'Taxes', disclaimer)}
 

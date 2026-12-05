@@ -1,0 +1,24 @@
+{
+  "slug": "secondary-suite-house-hacking-canada",
+  "title": "Secondary Suites in Canada: Rent, Tax and Financing Rules",
+  "family": "core",
+  "category": "real-estate",
+  "subcategory": "landlords-rental",
+  "targetQuery": "secondary suite canada rules",
+  "secondaryQueries": [
+    "renting part of your home tax canada",
+    "multigenerational home renovation tax credit",
+    "CMHC rental income secondary suite",
+    "principal residence basement suite"
+  ],
+  "infoGain": "A decision table that separates a rented suite, the multigenerational renovation credit, and CMHC unit-count ratios, plus an illustration that applies the T4036 floor-area split to stated shared bills.",
+  "money": false,
+  "offers": [],
+  "ebook": "tax-guide",
+  "publishDate": "2026-12-05",
+  "agentChecks": {
+    "2a": { "pass": true, "by": "drafter a", "on": "2026-12-05", "note": "Direct answer under the title and each question heading states the expense split, the residence test, the credit formula, the CMHC ratios, or that the federal loan terms were not published on a page that opened." },
+    "4a": { "pass": true, "by": "drafter a", "on": "2026-12-05", "note": "No invented quotes, experience, tests, or review claims. Floor areas and bills are labelled as an illustration. No loan amount is invented." },
+    "6a": { "pass": true, "by": "drafter a", "on": "2026-12-05", "note": "Not a money page. No offers." }
+  }
+}
