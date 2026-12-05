@@ -1,0 +1,31 @@
+This file is the WebFetch text read on December 5, 2026 for the rules and figures used in the draft. canada.ca returned an empty body to curl and to headless Chrome --dump-dom from this VM (HTTP/2 INTERNAL_ERROR, then a 40s timeout with 0 bytes). The body below is the readable page returned by the fetch tool the same day. It is not a raw HTML dump.
+
+Line 25400 – Capital gains deduction - Canada.ca
+Return type: Personal income tax and benefit return
+Tax year: 2025
+
+If you have a capital gain on the sale of certain properties, you may be eligible for the lifetime capital gains deduction (half of the lifetime capital gains exemption (LCGE)).
+
+You may be able to claim the capital gains deduction if you are a resident of Canada throughout 2025, you have capital gains that are eligible, and you have a capital gains deduction limit available.
+
+For the purpose of this deduction, the CRA will also consider you to be a resident throughout 2025 if you were a resident of Canada for at least part of 2025 and you were a resident of Canada throughout 2024 or 2026.
+
+Eligible taxable capital gains in 2025: dispositions of qualified small business corporation shares (QSBCS); dispositions of qualified farm or fishing property (QFFP); a reserve brought into income in 2025 from either; an allocation and designation by a trust of taxable capital gains on QSBCS or QFFP; an allocation and designation by a trust of taxable capital gains from a reserve on QSBCS or QFFP.
+
+Under proposed changes, for 2025, the lifetime capital gains exemption (LCGE) is $1,250,000 for dispositions of qualifying property. This means that the maximum capital gains deduction for qualifying properties is $625,000 (50% of $1,250,000).
+
+Previous years table, column "Lifetime capital gains limit":
+2024 (after June 24): $625,000 (50% of $1,250,000) for Period 2
+2024 (before June 25): $508,418 (50% of $1,016,813) for Period 1
+2023: $485,595 (50% of $917,190)
+and earlier years back to 2015 on the same page.
+
+The limit is indexed to inflation, using the Consumer Price Index data as reported by Statistics Canada. The page does not print a 2026 dollar amount.
+
+You can claim any amount of the capital gains deduction that you want to in a year, up to the maximum allowable amount that you calculated.
+
+Complete Form T657. If you have investment income or investment expenses in any years from 1988 to 2025, you must also complete Form T936, Calculation of Cumulative Net Investment Loss (CNIL) to December 31, 2025.
+
+After Form T657, claim the amount on line 25400.
+
+The page then gives chart instructions for partnership and trust gains that straddle June 25, 2024 (Part 1 and Part 2 of Chart 2025, and Period 1 and Period 2 of Chart 2024), depending on whether the disposition was before June 25, 2024 or after June 24, 2024.

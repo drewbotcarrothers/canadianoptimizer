@@ -10855,6 +10855,8 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
             <a href="https://canadianoptimizer.com/ebooks/" class="cta-button">Explore Canadian Optimizer →</a>
         </div>
 
+    <p><strong>Related:</strong> <a href="/blog/lifetime-capital-gains-exemption-canada/">Lifetime capital gains exemption: limits, shares, and farm property</a> &middot; <a href="/blog/salary-vs-dividends-incorporated-canada/">Salary versus dividends</a></p>
+
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This article is for informational purposes only and does not constitute professional tax advice. Consult a qualified tax professional for advice specific to your situation.</p>
         <p><em>Last updated: April 2026. Based on CRA rules and rates for the 2026 tax year.</em></p>

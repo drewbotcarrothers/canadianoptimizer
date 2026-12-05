@@ -159,6 +159,8 @@ const content = `<div class="container">
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/departure-tax-canada/">Departure tax: the deemed sale when you leave Canada</a> &middot; <a href="/blog/lifetime-capital-gains-exemption-canada/">Lifetime capital gains exemption: limits, shares, and farm property</a> &middot; <a href="/blog/capital-gains-tax-canada/">Capital gains tax in Canada</a></p>
+
     ${batchFooter(D, 'Taxes', disclaimer)}
 
 </div>`;
