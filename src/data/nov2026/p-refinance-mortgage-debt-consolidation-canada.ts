@@ -174,6 +174,7 @@ const content = `<div class="container">
         <li><a href="/blog/balance-transfer-vs-consolidation-loan-canada/">Balance transfer versus a consolidation loan</a></li>
         <li><a href="/blog/readvanceable-mortgage-canada/">Readvanceable mortgages and the 65% line</a></li>
         <li><a href="/blog/fixed-vs-variable-mortgage-canada/">Fixed versus variable: the rate you give up if you break the term</a></li>
+        <li><a href="/blog/reverse-mortgage-canada/">Reverse mortgages: no monthly payment, interest added to the balance</a></li>
     </ul>
 
     <div class="cta-section">

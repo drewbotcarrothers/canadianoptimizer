@@ -181,6 +181,7 @@ const content = `<div class="container">
     <ul>
         <li><a href="/blog/housing-decisions-retirement/">Downsize, rent or stay: housing decisions in retirement</a></li>
         <li><a href="/blog/heloc-strategies-cra-clean-canada/">HELOC strategies and the CRA interest test</a></li>
+        <li><a href="/blog/refinance-mortgage-debt-consolidation-canada/">Refinance a mortgage to consolidate debt: the 80% limit</a></li>
         <li><a href="/blog/smith-maneuver-canada-steps-risks/">The Smith Manoeuvre: steps and risks</a></li>
         <li><a href="/blog/mortgage-prepayment-vs-investing-canada/">Paying the mortgage down versus investing</a></li>
         <li><a href="/blog/oas-gis-clawback-canada/">OAS clawback and the GIS</a></li>
@@ -195,7 +196,7 @@ const content = `<div class="container">
         <a href="/ebooks/retirement-guide/" class="cta-button">See the Retirement Guide</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/housing-decisions-retirement/">Housing decisions in retirement</a> &middot; <a href="/blog/heloc-strategies-cra-clean-canada/">HELOC strategies and interest deductibility</a> &middot; <a href="/blog/oas-gis-clawback-canada/">OAS clawback and the GIS</a> &middot; <a href="/blog/retirement-withdrawal-strategy/">Which account to draw first in retirement</a></p>
+    <p><strong>Related:</strong> <a href="/blog/housing-decisions-retirement/">Housing decisions in retirement</a> &middot; <a href="/blog/heloc-strategies-cra-clean-canada/">HELOC strategies and interest deductibility</a> &middot; <a href="/blog/refinance-mortgage-debt-consolidation-canada/">Refinance a mortgage to consolidate debt: the 80% limit</a> &middot; <a href="/blog/oas-gis-clawback-canada/">OAS clawback and the GIS</a> &middot; <a href="/blog/retirement-withdrawal-strategy/">Which account to draw first in retirement</a></p>
 
     ${batchFooter(D, 'Retirement', disclaimer)}
 
