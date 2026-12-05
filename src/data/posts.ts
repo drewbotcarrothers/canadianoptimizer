@@ -7619,7 +7619,7 @@ const allPosts: BlogPostRecord[] = [
             <a href="https://canadianoptimizer.com/ebooks/" class="cta-button">Get the Free Ebook</a>
         </div>
 
-    <p><strong>Related:</strong> <a href="/blog/tfsa-withdrawal-rules/">TFSA withdrawal rules: when your room comes back</a> &middot; <a href="/blog/investing-when-leaving-canada-tfsa-rrsp/">Leaving Canada? What happens to your TFSA, RRSP and investments</a></p>
+    <p><strong>Related:</strong> <a href="/blog/tfsa-withdrawal-rules/">TFSA withdrawal rules: when your room comes back</a> &middot; <a href="/blog/investing-when-leaving-canada-tfsa-rrsp/">Leaving Canada? What happens to your TFSA, RRSP and investments</a> &middot; <a href="/blog/resp-vs-tfsa-vs-in-trust-account/">Saving for kids: RESP vs TFSA vs an in-trust account</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This article is for educational purposes only and does not constitute financial, investment, or tax advice. Consult a qualified financial advisor or tax professional before making any investment decisions. Individual circumstances vary, and what works for one person may not work for another.</p>
@@ -26291,7 +26291,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <li><a href="/blog/debt-payoff-vs-investing-canada/">Debt payoff versus investing</a> — when the "saving" should be a payment instead.</li>
     </ul>
 
-        <p><strong>Related:</strong> <a href="/blog/emergency-fund-calculator-canada/">Emergency fund calculator for Canadians, with EI built in</a> &middot; <a href="/blog/canada-student-loan-repayment/">Canada Student Loan repayment: interest, RAP and payoff</a></p>
+        <p><strong>Related:</strong> <a href="/blog/emergency-fund-calculator-canada/">Emergency fund calculator for Canadians, with EI built in</a> &middot; <a href="/blog/canada-student-loan-repayment/">Canada Student Loan repayment: interest, RAP and payoff</a> &middot; <a href="/blog/resp-vs-tfsa-vs-in-trust-account/">Saving for kids: RESP vs TFSA vs an in-trust account</a></p>
 
     <div class="cta-section">
         <p><strong>An RRSP in the numerator is a deduction on the return.</strong></p>

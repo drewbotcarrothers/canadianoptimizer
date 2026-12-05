@@ -862,8 +862,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the emergency fund guide, which compares cash, a HELOC and investments as backstops, then the saving-rate targets guide. Examples use labelled illustration incomes and costs.",
       "Where to hold the emergency fund itself is covered in the savings accounts and GICs hub.",
     ],
-    decisions: ["How big should my emergency fund be?", "Cash, HELOC or investments as a backstop?", "What saving rate should I aim for?", "How do I save for a goal and still invest?"],
-    startHere: ["emergency-fund-heloc-investments-canada", "saving-rate-targets-canada", "emergency-fund-calculator-canada"],
+    decisions: ["How big should my emergency fund be?", "Cash, HELOC or investments as a backstop?", "What saving rate should I aim for?", "RESP, TFSA, or an informal trust for a child?", "How do I save for a goal and still invest?"],
+    startHere: ["emergency-fund-heloc-investments-canada", "saving-rate-targets-canada", "resp-vs-tfsa-vs-in-trust-account", "emergency-fund-calculator-canada"],
   },
   "earning-more/employee": {
     intro: [
