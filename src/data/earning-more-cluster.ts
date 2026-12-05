@@ -311,6 +311,10 @@ const earningMoreClusterPostsRaw: EarningPost[] = [
 </div>`
   ),
     updated: '2026-12-04',
+    youtubeId: '6yrpF7s74M4',
+    youtubeTitle: 'Side Hustle Under $30,000: Do You Owe Tax?',
+    youtubeUploadDate: '2026-12-05T13:00:01-05:00',
+    youtubeDuration: 'PT5M32S',
   },
 
   {
