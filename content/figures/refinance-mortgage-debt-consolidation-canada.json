@@ -3,19 +3,19 @@
   "publishDate": "2026-12-05",
   "figures": [
     {
-      "id": "15433851941b",
+      "id": "2d509c3b42e0",
       "value": "80%",
-      "context": "A bank cannot refinance that house above 80% of its value unless the slice above 80% is insured, and breaking a closed term usually costs a penalty.",
+      "context": "A bank cannot refinance that house above 80% of its value unless a Bank Act exception applies, including insurance of the slice above 80%, and breaking a closed term usually costs a penalty.",
       "kind": "sourced",
       "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/B-1.01/section-418.html",
       "sourceName": "Justice Laws (Bank Act)",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "subsection 418(1) 80% cap, including a refinance"
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
+        "note": "Bank Act s. 418(1): the loan plus an equal or prior mortgage must not exceed 80 per cent of value, unless an exception in s. 418(2) applies, including insurance of the excess."
       }
     },
     {
@@ -28,9 +28,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "subsection 418(1) 80% cap, including a refinance"
       }
     },
@@ -44,9 +44,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "subsection 418(1) 80% cap, including a refinance"
       }
     },
@@ -60,9 +60,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "subsection 418(1) 80% cap, including a refinance"
       }
     },
@@ -76,9 +76,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "refinance premium schedule stops at the 85.01% to 90% band"
       }
     },
@@ -92,9 +92,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "FCAC's published prepayment-penalty example, not our illustration"
       }
     },
@@ -108,9 +108,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "FCAC's published prepayment-penalty example, not our illustration"
       }
     },
@@ -124,9 +124,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "FCAC's published prepayment-penalty example, not our illustration"
       }
     },
@@ -140,9 +140,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "FCAC's published prepayment-penalty example, not our illustration"
       }
     },
@@ -156,9 +156,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "FCAC's published prepayment-penalty example, not our illustration"
       }
     },
@@ -172,9 +172,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "typical unregulated discharge fee up to $400; professional fees typically $400 to $2,500"
       }
     },
@@ -188,9 +188,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "typical unregulated discharge fee up to $400; professional fees typically $400 to $2,500"
       }
     },
@@ -204,9 +204,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "typical unregulated discharge fee up to $400; professional fees typically $400 to $2,500"
       }
     },
@@ -220,9 +220,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "subsection 418(1) 80% cap, including a refinance"
       }
     },
@@ -236,9 +236,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "subsection 418(1) 80% cap, including a refinance"
       }
     },
@@ -252,9 +252,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "subsection 418(1) 80% cap, including a refinance"
       }
     },
@@ -268,9 +268,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "Act current-to date printed on the section 418 page"
       }
     },
@@ -284,9 +284,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "subsection 418(1) 80% cap, including a refinance"
       }
     },
@@ -295,15 +295,15 @@
       "value": "80%",
       "context": "By law, residential mortgages underwritten to purchase, renovate or improve a property must be insured if the loan-to-value is greater than 80%.",
       "kind": "sourced",
-      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/B-1.01/section-418.html",
-      "sourceName": "Justice Laws (Bank Act)",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/residential-mortgage-underwriting-practices-procedures-guideline-2017",
+      "sourceName": "OSFI",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "subsection 418(1) 80% cap, including a refinance"
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
+        "note": "OSFI B-20: by law, LTV greater than 80 percent must be insured when the loan purchases, renovates or improves the property."
       }
     },
     {
@@ -311,15 +311,15 @@
       "value": "80%",
       "context": "Conventional loans, at or below 80%, do not require mortgage insurance by law.",
       "kind": "sourced",
-      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/B-1.01/section-418.html",
-      "sourceName": "Justice Laws (Bank Act)",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/residential-mortgage-underwriting-practices-procedures-guideline-2017",
+      "sourceName": "OSFI",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "subsection 418(1) 80% cap, including a refinance"
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
+        "note": "OSFI B-20: conventional loans at or below 80 percent do not require mortgage insurance by law."
       }
     },
     {
@@ -332,9 +332,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "legal maximum LTV for an uninsured mortgage is 80%"
       }
     },
@@ -345,13 +345,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "labelled illustration inputs or results in the break-even box; arithmetic is in model.py and is not a lender quote"
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
+        "note": "Inside the labelled illustration, or the December 5, 2026 review date on the page."
       }
     },
     {
@@ -361,13 +361,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "labelled illustration inputs or results in the break-even box; arithmetic is in model.py and is not a lender quote"
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
+        "note": "Inside the labelled illustration, or the December 5, 2026 review date on the page."
       }
     },
     {
@@ -377,13 +377,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "labelled illustration inputs or results in the break-even box; arithmetic is in model.py and is not a lender quote"
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
+        "note": "Inside the labelled illustration, or the December 5, 2026 review date on the page."
       }
     },
     {
@@ -393,13 +393,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "labelled illustration inputs or results in the break-even box; arithmetic is in model.py and is not a lender quote"
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Independent recompute: 5,000 + 2,000."
       }
     },
     {
@@ -409,13 +409,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "labelled illustration inputs or results in the break-even box; arithmetic is in model.py and is not a lender quote"
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
+        "note": "Inside the labelled illustration, or the December 5, 2026 review date on the page."
       }
     },
     {
@@ -425,13 +425,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "labelled illustration inputs or results in the break-even box; arithmetic is in model.py and is not a lender quote"
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
+        "note": "Inside the labelled illustration, or the December 5, 2026 review date on the page."
       }
     },
     {
@@ -441,13 +441,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
+        "note": "Inside the labelled illustration, or the December 5, 2026 review date on the page."
       }
     },
     {
@@ -457,13 +457,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Independent recompute: 3,900 / 12."
       }
     },
     {
@@ -473,13 +473,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
+        "note": "Inside the labelled illustration, or the December 5, 2026 review date on the page."
       }
     },
     {
@@ -489,13 +489,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Independent recompute: 21 x 325."
       }
     },
     {
@@ -508,9 +508,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "subsection 418(1) 80% cap, including a refinance"
       }
     },
@@ -521,13 +521,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "the date this page was checked, not a program figure"
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
+        "note": "Inside the labelled illustration, or the December 5, 2026 review date on the page."
       }
     },
     {
@@ -540,9 +540,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "secondary suite must not be rented for less than 90 consecutive days"
       }
     },
@@ -556,9 +556,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "CMHC Refinance premium schedule or the 25-year surcharge"
       }
     },
@@ -567,15 +567,15 @@
       "value": "65%",
       "context": "The premium schedule on that page runs from 0.60% at a loan-to-value up to and including 65%, through 3.10% in the 85.01% to 90% band.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/home-equity-line-credit.html",
-      "sourceName": "Financial Consumer Agency of Canada",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/refinance",
+      "sourceName": "CMHC",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "FCAC: you may borrow up to 65% of value on a HELOC"
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
+        "note": "CMHC refinance premium schedule: 0.60% up to and including 65% loan-to-value. Not the HELOC borrowing cap."
       }
     },
     {
@@ -588,9 +588,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "CMHC Refinance premium schedule or the 25-year surcharge"
       }
     },
@@ -604,9 +604,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "CMHC Refinance premium schedule or the 25-year surcharge"
       }
     },
@@ -620,9 +620,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "refinance premium schedule stops at the 85.01% to 90% band"
       }
     },
@@ -636,9 +636,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "refinance premium schedule stops at the 85.01% to 90% band"
       }
     },
@@ -652,9 +652,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "CMHC Refinance premium schedule or the 25-year surcharge"
       }
     },
@@ -668,9 +668,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "CMHC Refinance premium schedule or the 25-year surcharge"
       }
     },
@@ -684,9 +684,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "subsection 418(1) 80% cap, including a refinance"
       }
     },
@@ -700,9 +700,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "FCAC's published prepayment-penalty example, not our illustration"
       }
     },
@@ -716,9 +716,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "FCAC's published prepayment-penalty example, not our illustration"
       }
     },
@@ -732,9 +732,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "FCAC's published prepayment-penalty example, not our illustration"
       }
     },
@@ -748,9 +748,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "FCAC's published prepayment-penalty example, not our illustration"
       }
     },
@@ -764,9 +764,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "FCAC's published prepayment-penalty example, not our illustration"
       }
     },
@@ -780,9 +780,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "FCAC's published prepayment-penalty example, not our illustration"
       }
     },
@@ -796,9 +796,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "FCAC's prepayment-penalty example"
       }
     },
@@ -812,9 +812,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "typical unregulated discharge fee up to $400; professional fees typically $400 to $2,500"
       }
     },
@@ -828,9 +828,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "typical unregulated discharge fee up to $400; professional fees typically $400 to $2,500"
       }
     },
@@ -844,9 +844,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "typical unregulated discharge fee up to $400; professional fees typically $400 to $2,500"
       }
     },
@@ -860,9 +860,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "balance-transfer promotional rate usually lasts 6 to 18 months"
       }
     },
@@ -873,13 +873,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "the date this page was checked, not a program figure"
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
+        "note": "Inside the labelled illustration, or the December 5, 2026 review date on the page."
       }
     },
     {
@@ -892,9 +892,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "subsection 418(1) 80% cap, including a refinance"
       }
     },
@@ -908,9 +908,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "FCAC: you may borrow up to 65% of value on a HELOC"
       }
     },
@@ -924,9 +924,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "minimum equity of more than 35% for a standalone HELOC"
       }
     },
@@ -940,9 +940,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "minimum equity of 20% when a HELOC is combined with a mortgage"
       }
     },
@@ -956,9 +956,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "non-amortizing HELOC component at or below 65%; B-20 states the same cap"
       }
     },
@@ -972,9 +972,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "legal maximum LTV for an uninsured mortgage is 80%"
       }
     },
@@ -988,9 +988,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "FCAC: you may borrow up to 65% of value on a HELOC"
       }
     },
@@ -1004,9 +1004,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "non-amortizing HELOC component at or below 65%; B-20 states the same cap"
       }
     },
@@ -1020,9 +1020,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "legal maximum LTV for an uninsured mortgage is 80%"
       }
     },
@@ -1036,9 +1036,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "banks use the higher of 5.25% and the negotiated rate plus 2%"
       }
     },
@@ -1052,42 +1052,58 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "banks use the higher of 5.25% and the negotiated rate plus 2%"
       }
     },
     {
-      "id": "f9f2e2a374c1",
-      "value": "2%",
-      "context": "OSFI's minimum qualifying rate for uninsured mortgages, modified on the page January 29, 2026, is the greater of the contract rate plus 2% or 5.25%.",
+      "id": "eb8b6072e41d",
+      "value": "January 29, 2026",
+      "context": "OSFI's minimum qualifying rate for uninsured mortgages, last modified January 29, 2026, is the greater of the contract rate plus 2% or 5.25%.",
       "kind": "sourced",
       "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/financial-institutions/banks/minimum-qualifying-rate-uninsured-mortgages",
       "sourceName": "OSFI",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "minimum qualifying rate: greater of contract plus 2% or 5.25%"
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
+        "note": "OSFI minimum qualifying rate page, date modified 2026-01-29: greater of contract rate plus 2% or 5.25%."
       }
     },
     {
-      "id": "8bea71f05c00",
-      "value": "5.25%",
-      "context": "OSFI's minimum qualifying rate for uninsured mortgages, modified on the page January 29, 2026, is the greater of the contract rate plus 2% or 5.25%.",
+      "id": "e6e56ba852c0",
+      "value": "2%",
+      "context": "OSFI's minimum qualifying rate for uninsured mortgages, last modified January 29, 2026, is the greater of the contract rate plus 2% or 5.25%.",
       "kind": "sourced",
       "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/financial-institutions/banks/minimum-qualifying-rate-uninsured-mortgages",
       "sourceName": "OSFI",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "minimum qualifying rate: greater of contract plus 2% or 5.25%"
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
+        "note": "OSFI minimum qualifying rate page, date modified 2026-01-29: greater of contract rate plus 2% or 5.25%."
+      }
+    },
+    {
+      "id": "74b4131989cf",
+      "value": "5.25%",
+      "context": "OSFI's minimum qualifying rate for uninsured mortgages, last modified January 29, 2026, is the greater of the contract rate plus 2% or 5.25%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/financial-institutions/banks/minimum-qualifying-rate-uninsured-mortgages",
+      "sourceName": "OSFI",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
+        "note": "OSFI minimum qualifying rate page, date modified 2026-01-29: greater of contract rate plus 2% or 5.25%."
       }
     },
     {
@@ -1100,9 +1116,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "minimum qualifying rate: greater of contract plus 2% or 5.25%"
       }
     },
@@ -1116,9 +1132,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "minimum qualifying rate: greater of contract plus 2% or 5.25%"
       }
     },
@@ -1132,9 +1148,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "FCAC's prepayment-penalty example"
       }
     },
@@ -1145,13 +1161,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
+        "note": "Inside the labelled illustration, or the December 5, 2026 review date on the page."
       }
     },
     {
@@ -1161,13 +1177,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
+        "note": "Inside the labelled illustration, or the December 5, 2026 review date on the page."
       }
     },
     {
@@ -1177,13 +1193,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
+        "note": "Inside the labelled illustration, or the December 5, 2026 review date on the page."
       }
     },
     {
@@ -1193,13 +1209,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
+        "note": "Inside the labelled illustration, or the December 5, 2026 review date on the page."
       }
     },
     {
@@ -1209,13 +1225,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
+        "note": "Inside the labelled illustration, or the December 5, 2026 review date on the page."
       }
     },
     {
@@ -1225,13 +1241,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
+        "note": "Inside the labelled illustration, or the December 5, 2026 review date on the page."
       }
     },
     {
@@ -1241,13 +1257,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "labelled illustration inputs or results in the break-even box; arithmetic is in model.py and is not a lender quote"
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Independent recompute: 400,000 + 30,000."
       }
     },
     {
@@ -1257,13 +1273,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
+        "note": "Inside the labelled illustration, or the December 5, 2026 review date on the page."
       }
     },
     {
@@ -1273,13 +1289,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Independent recompute: 430,000 / 640,000."
       }
     },
     {
@@ -1292,9 +1308,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "subsection 418(1) 80% cap, including a refinance"
       }
     },
@@ -1305,13 +1321,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "labelled illustration inputs or results in the break-even box; arithmetic is in model.py and is not a lender quote"
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
+        "note": "Inside the labelled illustration, or the December 5, 2026 review date on the page."
       }
     },
     {
@@ -1321,13 +1337,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "labelled illustration inputs or results in the break-even box; arithmetic is in model.py and is not a lender quote"
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Independent recompute: 0.80 x 640,000."
       }
     },
     {
@@ -1337,13 +1353,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "labelled illustration inputs or results in the break-even box; arithmetic is in model.py and is not a lender quote"
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Independent recompute: 512,000 - 400,000."
       }
     },
     {
@@ -1353,13 +1369,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "labelled illustration inputs or results in the break-even box; arithmetic is in model.py and is not a lender quote"
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
+        "note": "Inside the labelled illustration, or the December 5, 2026 review date on the page."
       }
     },
     {
@@ -1369,13 +1385,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "labelled illustration inputs or results in the break-even box; arithmetic is in model.py and is not a lender quote"
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
+        "note": "Inside the labelled illustration, or the December 5, 2026 review date on the page."
       }
     },
     {
@@ -1385,13 +1401,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "labelled illustration inputs or results in the break-even box; arithmetic is in model.py and is not a lender quote"
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
+        "note": "Inside the labelled illustration, or the December 5, 2026 review date on the page."
       }
     },
     {
@@ -1401,13 +1417,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "labelled illustration inputs or results in the break-even box; arithmetic is in model.py and is not a lender quote"
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Independent recompute: 400,000 x 0.05 x 3/12."
       }
     },
     {
@@ -1417,13 +1433,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "labelled illustration inputs or results in the break-even box; arithmetic is in model.py and is not a lender quote"
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
+        "note": "Inside the labelled illustration, or the December 5, 2026 review date on the page."
       }
     },
     {
@@ -1433,13 +1449,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "labelled illustration inputs or results in the break-even box; arithmetic is in model.py and is not a lender quote"
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Independent recompute: 5,000 + 2,000."
       }
     },
     {
@@ -1449,13 +1465,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "labelled illustration inputs or results in the break-even box; arithmetic is in model.py and is not a lender quote"
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
+        "note": "Inside the labelled illustration, or the December 5, 2026 review date on the page."
       }
     },
     {
@@ -1465,13 +1481,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "labelled illustration inputs or results in the break-even box; arithmetic is in model.py and is not a lender quote"
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
+        "note": "Inside the labelled illustration, or the December 5, 2026 review date on the page."
       }
     },
     {
@@ -1481,13 +1497,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "labelled illustration inputs or results in the break-even box; arithmetic is in model.py and is not a lender quote"
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Independent recompute: 30,000 x 0.18."
       }
     },
     {
@@ -1497,13 +1513,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "labelled illustration inputs or results in the break-even box; arithmetic is in model.py and is not a lender quote"
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
+        "note": "Inside the labelled illustration, or the December 5, 2026 review date on the page."
       }
     },
     {
@@ -1513,13 +1529,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "labelled illustration inputs or results in the break-even box; arithmetic is in model.py and is not a lender quote"
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
+        "note": "Inside the labelled illustration, or the December 5, 2026 review date on the page."
       }
     },
     {
@@ -1529,13 +1545,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "labelled illustration inputs or results in the break-even box; arithmetic is in model.py and is not a lender quote"
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Independent recompute: 30,000 x 0.05."
       }
     },
     {
@@ -1545,13 +1561,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "labelled illustration inputs or results in the break-even box; arithmetic is in model.py and is not a lender quote"
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Independent recompute: 5,400 - 1,500."
       }
     },
     {
@@ -1561,13 +1577,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "labelled illustration inputs or results in the break-even box; arithmetic is in model.py and is not a lender quote"
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Independent recompute: 3,900 / 12."
       }
     },
     {
@@ -1577,13 +1593,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
+        "note": "Inside the labelled illustration, or the December 5, 2026 review date on the page."
       }
     },
     {
@@ -1596,9 +1612,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "typical unregulated discharge fee up to $400; professional fees typically $400 to $2,500"
       }
     },
@@ -1612,9 +1628,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "typical unregulated discharge fee up to $400; professional fees typically $400 to $2,500"
       }
     },
@@ -1625,13 +1641,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
+        "note": "Inside the labelled illustration, or the December 5, 2026 review date on the page."
       }
     },
     {
@@ -1641,13 +1657,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "labelled illustration inputs or results in the break-even box; arithmetic is in model.py and is not a lender quote"
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Independent recompute: 3,900 / 12."
       }
     },
     {
@@ -1657,13 +1673,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "labelled illustration inputs or results in the break-even box; arithmetic is in model.py and is not a lender quote"
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
+        "note": "Inside the labelled illustration, or the December 5, 2026 review date on the page."
       }
     },
     {
@@ -1673,13 +1689,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "labelled illustration inputs or results in the break-even box; arithmetic is in model.py and is not a lender quote"
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Independent recompute: 21 x 325."
       }
     },
     {
@@ -1689,13 +1705,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "labelled illustration inputs or results in the break-even box; arithmetic is in model.py and is not a lender quote"
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Independent recompute: 7,000 - 6,825."
       }
     },
     {
@@ -1705,13 +1721,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "labelled illustration inputs or results in the break-even box; arithmetic is in model.py and is not a lender quote"
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Independent recompute: 5,000 + 2,000."
       }
     },
     {
@@ -1724,9 +1740,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "FCAC's prepayment-penalty example"
       }
     },
@@ -1740,9 +1756,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "subsection 418(1) 80% cap, including a refinance"
       }
     },
@@ -1756,9 +1772,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "subsection 418(1) 80% cap, including a refinance"
       }
     },
@@ -1772,9 +1788,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "subsection 418(1) 80% cap, including a refinance"
       }
     },
@@ -1788,9 +1804,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "legal maximum LTV for an uninsured mortgage is 80%"
       }
     },
@@ -1799,15 +1815,15 @@
       "value": "95%",
       "context": "Can a refinance go to 95% of the home's value the way a purchase can be insured?",
       "kind": "sourced",
-      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/refinance",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
       "sourceName": "CMHC",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "contrast with purchase insurance; refinance schedule stops at 90%"
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
+        "note": "CMHC purchase page premium schedule reaches 90.01% to 95% loan-to-value. The refinance schedule stops at 90%."
       }
     },
     {
@@ -1820,9 +1836,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "subsection 418(1) 80% cap, including a refinance"
       }
     },
@@ -1836,10 +1852,26 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "refinance premium schedule stops at the 85.01% to 90% band"
+      }
+    },
+    {
+      "id": "818adb63b953",
+      "value": "95%",
+      "context": "CMHC's purchase page insures a purchase up to 95% loan-to-value.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC",
+      "asOf": "2026-12-05",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
+        "note": "CMHC purchase page premium schedule reaches 90.01% to 95% loan-to-value. The refinance schedule stops at 90%."
       }
     },
     {
@@ -1852,9 +1884,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "subsection 418(1) 80% cap, including a refinance"
       }
     },
@@ -1868,9 +1900,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "FCAC: you may borrow up to 65% of value on a HELOC"
       }
     },
@@ -1884,9 +1916,9 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "non-amortizing HELOC component at or below 65%; B-20 states the same cap"
       }
     },
@@ -1900,42 +1932,42 @@
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
         "note": "legal maximum LTV for an uninsured mortgage is 80%"
       }
     },
     {
-      "id": "64fd96083621",
+      "id": "2c44a9464701",
       "value": "$12,000",
-      "context": "In FCAC's example the differential is $12,000 and three months' interest is $3,000, so the penalty is $12,000.",
+      "context": "In FCAC's example the differential is $12,000 and three months' interest is about $3,000, so the penalty is $12,000.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/reduce-prepayment-penalties.html",
       "sourceName": "Financial Consumer Agency of Canada",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "FCAC's published prepayment-penalty example, not our illustration"
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
+        "note": "FCAC prepayment-penalty example: approximate three-month interest $3,000 and IRD $12,000 on a $200,000 balance."
       }
     },
     {
-      "id": "95427190b482",
+      "id": "388f2378505b",
       "value": "$3,000,",
-      "context": "In FCAC's example the differential is $12,000 and three months' interest is $3,000, so the penalty is $12,000.",
+      "context": "In FCAC's example the differential is $12,000 and three months' interest is about $3,000, so the penalty is $12,000.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/reduce-prepayment-penalties.html",
       "sourceName": "Financial Consumer Agency of Canada",
       "asOf": "2026-12-05",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "FCAC's published prepayment-penalty example, not our illustration"
+        "status": "match",
+        "checkedOn": "2026-12-05",
+        "verifier": "cloud checker 2026-12-05 b (fresh, not the drafter)",
+        "note": "FCAC prepayment-penalty example: approximate three-month interest $3,000 and IRD $12,000 on a $200,000 balance."
       }
     }
   ]
