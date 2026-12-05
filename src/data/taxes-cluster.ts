@@ -288,7 +288,7 @@ export const taxesClusterPosts: TaxPost[] = [
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/capital-loss-carryforward-canada/">Net capital losses: carry back, carry forward, and claim</a> &middot; <a href="/blog/principal-residence-exemption-canada/">Principal residence exemption: how it works and how to report a sale</a> &middot; <a href="/blog/donating-securities-capital-gains-canada/">Donating stocks or ETFs to charity</a> &middot; <a href="/blog/property-flipping-rule-canada/">Residential property flipping rule</a></p>
+    <p><strong>Related:</strong> <a href="/blog/capital-loss-carryforward-canada/">Net capital losses: carry back, carry forward, and claim</a> &middot; <a href="/blog/principal-residence-exemption-canada/">Principal residence exemption: how it works and how to report a sale</a> &middot; <a href="/blog/donating-securities-capital-gains-canada/">Donating stocks or ETFs to charity</a> &middot; <a href="/blog/property-flipping-rule-canada/">Residential property flipping rule</a> &middot; <a href="/blog/lifetime-capital-gains-exemption-canada/">Lifetime capital gains exemption: limits, shares, and farm property</a> &middot; <a href="/blog/departure-tax-canada/">Departure tax: the deemed sale when you leave Canada</a></p>
 
     ${capitalGainsFooter}
 

@@ -171,7 +171,7 @@ const content = `<div class="container">
         <a href="/ebooks/investing-guide/" class="cta-button">See the Canadian Investing Guide</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/oas-living-outside-canada/">OAS and CPP if you live outside Canada</a> &middot; <a href="/blog/foreign-property-t1135-canada/">Form T1135: reporting foreign property over $100,000</a></p>
+    <p><strong>Related:</strong> <a href="/blog/oas-living-outside-canada/">OAS and CPP if you live outside Canada</a> &middot; <a href="/blog/foreign-property-t1135-canada/">Form T1135: reporting foreign property over $100,000</a> &middot; <a href="/blog/departure-tax-canada/">Departure tax: the deemed sale when you leave Canada</a></p>
 
     ${batchFooter(D, 'Investing', disclaimer, UPDATED)}
 

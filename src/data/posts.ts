@@ -32,6 +32,7 @@ import { batch20261201Posts } from './nov2026/batch-2026-12-01';
 import { batch20261202Posts } from './nov2026/batch-2026-12-02';
 import { batch20261203Posts } from './nov2026/batch-2026-12-03';
 import { batch20261204Posts } from './nov2026/batch-2026-12-04';
+import { batch20261205Posts } from './nov2026/batch-2026-12-05';
 
 const allPosts: BlogPostRecord[] = [
   {
@@ -563,6 +564,8 @@ const allPosts: BlogPostRecord[] = [
         <p>A cleaner platform does not set your bracket or your deduction. Once the account is open and the ETF is in the right place, the 2026 tax guide is the work that still moves the number.</p>
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
+
+    <p><strong>Related:</strong> <a href="/blog/margin-investing-canada/">Margin accounts in Canada: how they work, and when the interest is deductible</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about how to compare Canadian self-directed brokerages. It is not a recommendation to open, transfer, or keep an account at any firm, and it is not investment, tax, or legal advice. Commissions, foreign-exchange pricing, account availability, transfer fees, promotions, and CIPF membership and limits change. Confirm every figure on the firm's current schedule and on CIPF's own site before you act. Examples are structural, not quotes.</p>
@@ -7618,7 +7621,7 @@ const allPosts: BlogPostRecord[] = [
             <a href="https://canadianoptimizer.com/ebooks/" class="cta-button">Get the Free Ebook</a>
         </div>
 
-    <p><strong>Related:</strong> <a href="/blog/tfsa-withdrawal-rules/">TFSA withdrawal rules: when your room comes back</a> &middot; <a href="/blog/investing-when-leaving-canada-tfsa-rrsp/">Leaving Canada? What happens to your TFSA, RRSP and investments</a></p>
+    <p><strong>Related:</strong> <a href="/blog/tfsa-withdrawal-rules/">TFSA withdrawal rules: when your room comes back</a> &middot; <a href="/blog/investing-when-leaving-canada-tfsa-rrsp/">Leaving Canada? What happens to your TFSA, RRSP and investments</a> &middot; <a href="/blog/resp-vs-tfsa-vs-in-trust-account/">Saving for kids: RESP vs TFSA vs an in-trust account</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This article is for educational purposes only and does not constitute financial, investment, or tax advice. Consult a qualified financial advisor or tax professional before making any investment decisions. Individual circumstances vary, and what works for one person may not work for another.</p>
@@ -10853,6 +10856,8 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
             <p>Download our free ebook: "The Canadian Freelancer's Tax Optimization Guide" — including incorporation decision trees, salary/dividend models, and a 12-month tax planning calendar.</p>
             <a href="https://canadianoptimizer.com/ebooks/" class="cta-button">Explore Canadian Optimizer →</a>
         </div>
+
+    <p><strong>Related:</strong> <a href="/blog/lifetime-capital-gains-exemption-canada/">Lifetime capital gains exemption: limits, shares, and farm property</a> &middot; <a href="/blog/salary-vs-dividends-incorporated-canada/">Salary versus dividends</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This article is for informational purposes only and does not constitute professional tax advice. Consult a qualified tax professional for advice specific to your situation.</p>
@@ -19662,6 +19667,7 @@ But Helen's mother is 89 and declining. Helen feels obligated to be nearby. They
 <p>Downsizing makes sense if: (1) you'll stay 7+ years, (2) you're eliminating high maintenance costs, (3) you're freeing up capital you'll actually invest, or (4) you're relocating to a dramatically cheaper region.</p>
 <p>Staying in your paid-off home is often the smartest move if it's in reasonable condition and you plan to age in place. Renting makes sense if you want flexibility and have strong investment discipline. Reverse mortgages are a last resort, not a first choice.</p>
 <p>Don't let real estate agents and financial advisors push you toward a "move" you haven't fully analyzed. Your home is your largest asset — treat the decision with the seriousness it deserves.</p>
+<p><strong>Related:</strong> <a href="/blog/reverse-mortgage-canada/">Reverse mortgages in Canada: how they work, what they cost, and the alternatives</a></p>
 <div class="cta-box">
 Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retirement Guide</em> — our free 71-page ebook covering everything from CPP optimization to estate planning. <strong><a href="#">[Get the Free Ebook]</a></strong>
 </div>
@@ -21405,6 +21411,8 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/margin-investing-canada/">Margin accounts: CIRO's rates and line 22100</a> &middot; <a href="/blog/reverse-mortgage-canada/">Reverse mortgages: no monthly payment, interest added to the balance</a></p>
+
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about the Smith Manoeuvre and interest deductibility for Canadian residents. It is not tax, legal, investment, or mortgage advice, and it is not a recommendation to borrow, to invest, or to use any lender's product. Paragraph 20(1)(c), the folio positions, loan-to-value caps, and contract terms change. Dollar figures are illustrations of a spread, not projections and not rate quotes. Have a CPA and, where leverage is large, a planner review your file before you start.</p>
         <div class="footer-note">Published: September 14, 2026 | Category: Real Estate | Author: Andrew</div>
@@ -21677,6 +21685,8 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <p>Carrying charges sit on a return that also has rental income, capital gains, and brackets. The 2026 tax guide is the filing side of the same file.</p>
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
+
+    <p><strong>Related:</strong> <a href="/blog/refinance-mortgage-debt-consolidation-canada/">Refinance a mortgage to consolidate debt: the 80% limit</a> &middot; <a href="/blog/margin-investing-canada/">Margin interest and the same direct-use test</a> &middot; <a href="/blog/reverse-mortgage-canada/">Reverse mortgages in Canada: cost, repayment and the HELOC alternative</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about interest deductibility and home equity lines of credit for Canadian residents. It is not tax, legal, or lending advice. The direct-use test is factual. Folio positions and lender terms change. The dollar figures in the cash-dam illustration are a teaching picture, not your rent and not a quote. Have a CPA review a leverage or cash-dam plan before you rely on the deduction.</p>
@@ -22230,7 +22240,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/principal-residence-exemption-canada/">Principal residence exemption: how it works and how to report a sale</a> &middot; <a href="/blog/property-flipping-rule-canada/">The residential property flipping rule: a sale within 365 days</a></p>
+    <p><strong>Related:</strong> <a href="/blog/principal-residence-exemption-canada/">Principal residence exemption: how it works and how to report a sale</a> &middot; <a href="/blog/property-flipping-rule-canada/">The residential property flipping rule: a sale within 365 days</a> &middot; <a href="/blog/selling-rental-property-tax-canada/">Selling a rental property: gain, recapture, and terminal loss</a> &middot; <a href="/blog/secondary-suite-house-hacking-canada/">Secondary suites: rent, tax, and financing rules</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about the principal residence exemption and rental conversions for Canadian residents. It is not tax or legal advice. Subsection 45(2), subsection 45(3), the ordinarily-inhabited test, and CRA's administrative positions on partial changes in use are fact-specific and can change. The dollar example is an illustration of the inclusion arithmetic, not a prediction of price or of your tax. Have a CPA file the election and the designation for your property.</p>
@@ -24431,7 +24441,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/how-to-apply-for-gis/">How to apply for the GIS and keep it coming every July</a> &middot; <a href="/blog/how-to-apply-for-cpp/">How to apply for CPP: steps, documents and when to submit</a> &middot; <a href="/blog/oas-allowance-60-64-canada/">The Allowance and the Allowance for the Survivor at 60 to 64</a></p>
+    <p><strong>Related:</strong> <a href="/blog/how-to-apply-for-gis/">How to apply for the GIS and keep it coming every July</a> &middot; <a href="/blog/how-to-apply-for-cpp/">How to apply for CPP: steps, documents and when to submit</a> &middot; <a href="/blog/oas-allowance-60-64-canada/">The Allowance and the Allowance for the Survivor at 60 to 64</a> &middot; <a href="/blog/reverse-mortgage-canada/">Reverse mortgages and the OAS and GIS sentence FCAC prints</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about how Canadian seniors' benefits read household income. It is not tax, legal, or financial advice and not a recommendation to withdraw from any account. OAS recovery thresholds, GIS tables, earnings exemptions, and line numbers change. No current payment amount is stated here. Confirm figures on Canada.ca and in CRA My Account, and have a planner model your marital status before you move income between spouses.</p>
@@ -25896,7 +25906,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/balance-transfer-vs-consolidation-loan-canada/">Balance transfer vs consolidation loan: which costs less?</a></p>
+    <p><strong>Related:</strong> <a href="/blog/balance-transfer-vs-consolidation-loan-canada/">Balance transfer vs consolidation loan: which costs less?</a> &middot; <a href="/blog/canada-student-loan-repayment/">Canada Student Loan repayment: interest, RAP and payoff</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about comparing debt repayment with investing for Canadian residents. It is not tax, credit, or investment advice, and it is not a recommendation to borrow or to invest. Interest rates, deductibility, and brackets are specific to your contracts and your return. Every rate and percentage in the examples is illustrative. Confirm the APR on your statement, the coupon on your mortgage, and the use of any borrowed money with a CPA before you rely on a deduction.</p>
@@ -26290,7 +26300,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <li><a href="/blog/debt-payoff-vs-investing-canada/">Debt payoff versus investing</a> — when the "saving" should be a payment instead.</li>
     </ul>
 
-        <p><strong>Related:</strong> <a href="/blog/emergency-fund-calculator-canada/">Emergency fund calculator for Canadians, with EI built in</a></p>
+        <p><strong>Related:</strong> <a href="/blog/emergency-fund-calculator-canada/">Emergency fund calculator for Canadians, with EI built in</a> &middot; <a href="/blog/canada-student-loan-repayment/">Canada Student Loan repayment: interest, RAP and payoff</a> &middot; <a href="/blog/resp-vs-tfsa-vs-in-trust-account/">Saving for kids: RESP vs TFSA vs an in-trust account</a></p>
 
     <div class="cta-section">
         <p><strong>An RRSP in the numerator is a deduction on the return.</strong></p>
@@ -27479,6 +27489,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
   ...batch20261202Posts,
   ...batch20261203Posts,
   ...batch20261204Posts,
+  ...batch20261205Posts,
 
 ];
 

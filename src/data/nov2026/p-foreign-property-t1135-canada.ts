@@ -167,6 +167,8 @@ const content = `<div class="container">
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/departure-tax-canada/">Departure tax: the deemed sale when you leave Canada</a> &middot; <a href="/blog/investing-when-leaving-canada-tfsa-rrsp/">Leaving Canada with a TFSA and an RRSP</a></p>
+
     ${batchFooter(D, 'Taxes', disclaimer)}
 
 </div>`;

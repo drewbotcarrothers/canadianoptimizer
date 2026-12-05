@@ -197,7 +197,7 @@ const content = `<div class="container">
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/canada-training-credit-canada/">Canada training credit</a> &middot; <a href="/blog/missed-tax-credits/">Missed tax credits</a> &middot; <a href="/blog/tax-deduction-checklist/">Deduction and credit checklist</a> &middot; <a href="/blog/cra-my-account-guide/">CRA My Account</a> &middot; <a href="/blog/medical-expense-tax-credit-canada/">Medical expense tax credit</a> &middot; <a href="/blog/lifelong-learning-plan-llp-canada/">RRSP Lifelong Learning Plan: withdraw for school and repay it</a></p>
+    <p><strong>Related:</strong> <a href="/blog/canada-training-credit-canada/">Canada training credit</a> &middot; <a href="/blog/missed-tax-credits/">Missed tax credits</a> &middot; <a href="/blog/tax-deduction-checklist/">Deduction and credit checklist</a> &middot; <a href="/blog/cra-my-account-guide/">CRA My Account</a> &middot; <a href="/blog/medical-expense-tax-credit-canada/">Medical expense tax credit</a> &middot; <a href="/blog/lifelong-learning-plan-llp-canada/">RRSP Lifelong Learning Plan: withdraw for school and repay it</a> &middot; <a href="/blog/canada-student-loan-repayment/">Canada Student Loan repayment: interest, RAP and payoff</a></p>
 
     ${batchFooter(D, 'Taxes', disclaimer)}
 

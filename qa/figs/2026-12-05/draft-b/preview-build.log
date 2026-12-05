@@ -1,0 +1,5 @@
+npm run build:preview (CO_PREVIEW_SCHEDULED=1 next build)
+Compiled successfully in 3.6s
+TypeScript check passed
+Exit 0
+Checklist was run against this export before the later production build overwrote out/.
