@@ -1,0 +1,23 @@
+{
+  "slug": "reverse-mortgage-canada",
+  "title": "Reverse Mortgages in Canada: How They Work and What They Cost",
+  "family": "core",
+  "category": "retirement",
+  "subcategory": "retirement-planning",
+  "targetQuery": "reverse mortgage canada",
+  "secondaryQueries": [
+    "reverse mortgage how it works canada",
+    "reverse mortgage vs HELOC canada",
+    "does a reverse mortgage affect OAS GIS"
+  ],
+  "infoGain": "Labelled example: $100,000 with interest added once a year at an example rate of 7% is $140,255.17 after five years and $196,715.14 after ten years (100000 times 1.07 to the year, rounded to the cent), plus a comparison of FCAC's reverse mortgage, FCAC's HELOC and Ontario Municipal Act section 319.",
+  "money": false,
+  "offers": [],
+  "ebook": "retirement-guide",
+  "publishDate": "2026-12-05",
+  "agentChecks": {
+    "2a": { "pass": true, "by": "cloud checker 2026-12-05 e (fresh)", "on": "2026-12-05", "note": "The opening paragraph and each question heading answer the question in the first sentence. FCAC wording is 'do not have to make regular payments,' not a ban on voluntary payments." },
+    "4a": { "pass": true, "by": "cloud checker 2026-12-05 e (fresh)", "on": "2026-12-05", "note": "No invented quotes, experience, tests or statistics. Lender names are only the two FCAC prints. OAS/GIS is quoted as FCAC's sentence. The 7% table is labelled as an example." },
+    "6a": { "pass": null, "by": "cloud checker 2026-12-05 e (fresh)", "on": "2026-12-05", "note": "Not a money page. No offer markers and no product ranking." }
+  }
+}

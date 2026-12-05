@@ -547,8 +547,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the best-brokerages guide, then the head-to-head comparisons. The guides explain trading and account fees, USD accounts and conversion costs, what CIPF protection covers, and how a transfer between institutions works. Every fee comes from the brokerage's own fee page with the date it was checked, and the pages say plainly that a commission to this site never changes a ranking.",
       "Once you've picked a platform, the accounts hub covers which account to open first.",
     ],
-    decisions: ["Which brokerage is cheapest for how I invest?", "Do I need a USD account?", "What does CIPF protection cover?", "How do I transfer accounts between brokerages?"],
-    startHere: ["best-online-brokerages-canada", "wealthsimple-vs-questrade", "questrade-vs-interactive-brokers-canada", "cipf-vs-cdic-online-broker-canada"],
+    decisions: ["Which brokerage is cheapest for how I invest?", "Do I need a USD account?", "What does CIPF protection cover?", "How do I transfer accounts between brokerages?", "When is interest on a margin debit deductible?"],
+    startHere: ["best-online-brokerages-canada", "margin-investing-canada", "wealthsimple-vs-questrade", "questrade-vs-interactive-brokers-canada", "cipf-vs-cdic-online-broker-canada"],
   },
   "investing/accounts-asset-location": {
     intro: [
@@ -772,8 +772,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the seven-step plan and the how-much-do-you-need guide, then planning by age. The guides on healthcare and long-term care costs cover the expenses most plans underestimate, and the retirement calculator lets you test your own numbers. Benefit amounts link to Canada.ca for the year named.",
       "Once you're close to retiring, the withdrawals hub covers turning savings into income.",
     ],
-    decisions: ["How much do I need to retire?", "What should I be doing at my age?", "Should I save in a TFSA or RRSP for retirement?", "What will healthcare and long-term care cost?"],
-    startHere: ["how-much-money-retire-canada", "retirement-planning-by-age", "canadian-retirement-calculator", "biggest-retirement-mistakes", "tfsa-retirement-strategy"],
+    decisions: ["How much do I need to retire?", "What should I be doing at my age?", "Should I save in a TFSA or RRSP for retirement?", "What will healthcare and long-term care cost?", "How does a reverse mortgage compare with a HELOC or with selling?"],
+    startHere: ["how-much-money-retire-canada", "reverse-mortgage-canada", "retirement-planning-by-age", "canadian-retirement-calculator", "biggest-retirement-mistakes", "tfsa-retirement-strategy"],
   },
   "retirement/decumulation-rrif": {
     intro: [
