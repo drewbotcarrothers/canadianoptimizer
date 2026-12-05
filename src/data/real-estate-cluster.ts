@@ -439,7 +439,7 @@ export const realEstateClusterPosts: EstatePost[] = [
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/30-year-amortization-canada/">25 vs 30-year mortgage amortization: the real cost</a></p>
+    <p><strong>Related:</strong> <a href="/blog/refinance-mortgage-debt-consolidation-canada/">Refinance a mortgage to consolidate debt: the 80% limit</a> &middot; <a href="/blog/30-year-amortization-canada/">25 vs 30-year mortgage amortization: the real cost</a></p>
 
     ${footer(published)}
 
@@ -1067,7 +1067,7 @@ export const realEstateClusterPosts: EstatePost[] = [
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/30-year-amortization-canada/">25 vs 30-year mortgage amortization: the real cost</a> &middot; <a href="/blog/30-year-amortization-canada/">25 vs 30-year mortgage amortization: the real cost</a></p>
+    <p><strong>Related:</strong> <a href="/blog/refinance-mortgage-debt-consolidation-canada/">Refinance a mortgage to consolidate debt: the 80% limit</a> &middot; <a href="/blog/30-year-amortization-canada/">25 vs 30-year mortgage amortization: the real cost</a></p>
 
     ${footer(published)}
 
@@ -1196,6 +1196,8 @@ export const realEstateClusterPosts: EstatePost[] = [
         <p>Personal mortgage interest is not a carrying charge. Investment-loan interest can be. The 2026 tax guide is where that line gets filed.</p>
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
+
+    <p><strong>Related:</strong> <a href="/blog/refinance-mortgage-debt-consolidation-canada/">Refinance a mortgage to consolidate debt: the 80% limit</a></p>
 
     ${footer(published)}
 
@@ -1329,7 +1331,7 @@ export const realEstateClusterPosts: EstatePost[] = [
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/first-time-home-buyers-tax-credit-canada/">First-time home buyers' tax credit: who qualifies and how to claim</a> &middot; <a href="/blog/land-transfer-tax-ontario/">Ontario land transfer tax: rates, Toronto tax and refunds</a> &middot; <a href="/blog/property-transfer-tax-bc/">BC property transfer tax: rates, exemptions and price cliffs</a> &middot; <a href="/blog/welcome-tax-quebec/">Quebec welcome tax: how the transfer duty is calculated</a> &middot; <a href="/blog/30-year-amortization-canada/">25 vs 30-year mortgage amortization: the real cost</a></p>
+    <p><strong>Related:</strong> <a href="/blog/gifted-down-payment-canada/">Gifted down payments: the letter, the minimum and the tax</a> &middot; <a href="/blog/first-time-home-buyers-tax-credit-canada/">First-time home buyers' tax credit: who qualifies and how to claim</a> &middot; <a href="/blog/land-transfer-tax-ontario/">Ontario land transfer tax: rates, Toronto tax and refunds</a> &middot; <a href="/blog/property-transfer-tax-bc/">BC property transfer tax: rates, exemptions and price cliffs</a> &middot; <a href="/blog/welcome-tax-quebec/">Quebec welcome tax: how the transfer duty is calculated</a> &middot; <a href="/blog/30-year-amortization-canada/">25 vs 30-year mortgage amortization: the real cost</a></p>
 
     ${footer(published)}
 
@@ -1458,7 +1460,7 @@ export const realEstateClusterPosts: EstatePost[] = [
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/first-time-home-buyers-tax-credit-canada/">First-time home buyers' tax credit: line 31270, the four-year test, and the credit</a> &middot; <a href="/blog/land-transfer-tax-ontario/">Ontario land transfer tax: rates, Toronto tax and refunds</a> &middot; <a href="/blog/property-transfer-tax-bc/">BC property transfer tax: rates, exemptions and price cliffs</a> &middot; <a href="/blog/welcome-tax-quebec/">Quebec welcome tax: how the transfer duty is calculated</a> &middot; <a href="/blog/lifelong-learning-plan-llp-canada/">RRSP Lifelong Learning Plan: withdraw for school and repay it</a> &middot; <a href="/blog/fhsa-transfer-to-rrsp-canada/">Moving an unused FHSA to an RRSP: deadlines and tax</a></p>
+    <p><strong>Related:</strong> <a href="/blog/gifted-down-payment-canada/">Gifted down payments: the letter, the minimum and the tax</a> &middot; <a href="/blog/first-time-home-buyers-tax-credit-canada/">First-time home buyers' tax credit: line 31270, the four-year test, and the credit</a> &middot; <a href="/blog/land-transfer-tax-ontario/">Ontario land transfer tax: rates, Toronto tax and refunds</a> &middot; <a href="/blog/property-transfer-tax-bc/">BC property transfer tax: rates, exemptions and price cliffs</a> &middot; <a href="/blog/welcome-tax-quebec/">Quebec welcome tax: how the transfer duty is calculated</a> &middot; <a href="/blog/lifelong-learning-plan-llp-canada/">RRSP Lifelong Learning Plan: withdraw for school and repay it</a> &middot; <a href="/blog/fhsa-transfer-to-rrsp-canada/">Moving an unused FHSA to an RRSP: deadlines and tax</a></p>
 
     ${footer(published)}
 
@@ -1743,7 +1745,7 @@ export const realEstateClusterPosts: EstatePost[] = [
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/how-much-house-can-i-afford-canada/">How much house can I afford in Canada? Income, down payment and rate</a> &middot; <a href="/blog/secondary-suite-house-hacking-canada/">Secondary suites: rent, tax, and financing rules</a></p>
+    <p><strong>Related:</strong> <a href="/blog/gifted-down-payment-canada/">Gifted down payments: the letter, the minimum and the tax</a> &middot; <a href="/blog/how-much-house-can-i-afford-canada/">How much house can I afford in Canada? Income, down payment and rate</a> &middot; <a href="/blog/secondary-suite-house-hacking-canada/">Secondary suites: rent, tax, and financing rules</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about CMHC mortgage loan insurance as of October 2026. It is not a mortgage offer, a premium quote, or lending, tax, or insurance advice. Schedules, the price cap, and sales tax change. The $600,000 example is arithmetic on CMHC's published equity rule and premium bands, not a payment and not a house. Confirm the commitment and the premium on the lender's disclosure before you waive a condition.</p>

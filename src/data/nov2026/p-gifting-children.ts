@@ -172,7 +172,7 @@ const content = `<div class="container">
         <a href="/ebooks/tax-guide/" class="cta-button">See the Tax Guide</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/resp-grants-cesg-clb-canada/">RESP grants explained: CESG, the Canada Learning Bond and provincial grants</a></p>
+    <p><strong>Related:</strong> <a href="/blog/gifted-down-payment-canada/">Gifted down payments: the letter, the minimum and the tax</a> &middot; <a href="/blog/resp-grants-cesg-clb-canada/">RESP grants explained: CESG, the Canada Learning Bond and provincial grants</a></p>
 
     ${batchFooter(D, 'Taxes', disclaimer, UPDATED)}
 
