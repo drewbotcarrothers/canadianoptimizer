@@ -574,8 +574,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the withholding tax guide, which shows what is lost in each account type, then the Norbert's Gambit walkthrough for converting currency cheaply. Tax rules link to the CRA and treaty sources, and conversion costs come from the brokerages' own pages.",
       "Account choice and brokerage choice are covered in their own hubs; this hub assumes you've made those decisions.",
     ],
-    decisions: ["How much foreign withholding tax do I lose in each account?", "US-listed or Canadian-listed ETF?", "How do I convert currency cheaply?", "Do US holdings create estate issues?"],
-    startHere: ["us-withholding-tax-by-account-canada", "norberts-gambit-canada-guide"],
+    decisions: ["How much foreign withholding tax do I lose in each account?", "US-listed or Canadian-listed ETF?", "How do I convert currency cheaply?", "Do US holdings create estate issues?", "Who files a US estate tax return on US stocks or US real estate?"],
+    startHere: ["us-estate-tax-canadians", "us-withholding-tax-by-account-canada", "norberts-gambit-canada-guide"],
   },
   "taxes/brackets-basics": {
     intro: [
@@ -610,8 +610,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "The guides in this hub walk through capital gains and how to calculate them, tax-efficient investing in taxable accounts, crypto (capital versus business income), and RSUs and stock options from an employer. Each rule is tied to the CRA page for the tax year named, with worked numbers so you can check your own situation.",
       "Reporting a sale on the return is covered in the CRA forms hub; account choice and asset location are covered in the Investing hub.",
     ],
-    decisions: ["How is a capital gain calculated and reported?", "How do I carry a net capital loss back or forward?", "Do I have to file Form T1135 for foreign property?", "How is interest on a GIC or savings account taxed, and when is a compound GIC reported?", "Does giving listed shares or fund units to charity zero the capital gain?", "Does selling a home within 365 days make the profit business income?", "How does the principal residence exemption work when I sell a home or a cottage?", "Does the lifetime capital gains exemption apply to this sale of shares or farm property?", "Which investments belong in a taxable account?", "How are my RSUs or stock options taxed?", "Is my crypto activity capital or business income?"],
-    startHere: ["lifetime-capital-gains-exemption-canada", "foreign-property-t1135-canada", "interest-income-tax-canada", "donating-securities-capital-gains-canada", "property-flipping-rule-canada", "capital-loss-carryforward-canada", "principal-residence-exemption-canada", "capital-gains-tax-canada", "tax-efficient-investing", "rsu-stock-options-tax-canada", "crypto-tax-canada"],
+    decisions: ["How is a capital gain calculated and reported?", "How do I claim a foreign tax credit for tax paid abroad?", "How do I carry a net capital loss back or forward?", "Do I have to file Form T1135 for foreign property?", "How is interest on a GIC or savings account taxed, and when is a compound GIC reported?", "Does giving listed shares or fund units to charity zero the capital gain?", "Does selling a home within 365 days make the profit business income?", "How does the principal residence exemption work when I sell a home or a cottage?", "Does the lifetime capital gains exemption apply to this sale of shares or farm property?", "Which investments belong in a taxable account?", "How are my RSUs or stock options taxed?", "Is my crypto activity capital or business income?"],
+    startHere: ["foreign-tax-credit-canada", "lifetime-capital-gains-exemption-canada", "foreign-property-t1135-canada", "interest-income-tax-canada", "donating-securities-capital-gains-canada", "property-flipping-rule-canada", "capital-loss-carryforward-canada", "principal-residence-exemption-canada", "capital-gains-tax-canada", "tax-efficient-investing", "rsu-stock-options-tax-canada", "crypto-tax-canada"],
   },
   "taxes/self-employed-business-tax": {
     intro: [
