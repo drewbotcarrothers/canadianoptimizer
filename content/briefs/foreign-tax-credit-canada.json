@@ -1,0 +1,23 @@
+{
+  "slug": "foreign-tax-credit-canada",
+  "title": "Foreign Tax Credit in Canada: Claiming Tax Paid Abroad (Form T2209)",
+  "family": "core",
+  "category": "taxes",
+  "subcategory": "investment-tax",
+  "targetQuery": "foreign tax credit canada",
+  "secondaryQueries": [
+    "form t2209",
+    "form t2036 provincial foreign tax credit",
+    "subsection 20(11) 15 percent"
+  ],
+  "infoGain": "Labelled 2025 illustrations following the folio: $2,500 of foreign tax on $10,000 of property income leaves $1,000 above 15% of the income, and a separate T2209 fraction on $100,000 of worldwide income, $10,000 of foreign non-business income, $8,000 of Canadian tax, and $1,400 of foreign tax produces an $800 credit, plus an account table for taxable, RRSP, and TFSA.",
+  "money": false,
+  "offers": [],
+  "ebook": "tax-guide",
+  "publishDate": "2026-12-06",
+  "agentChecks": {
+    "2a": { "pass": true, "by": "drafter d", "on": "2026-12-06", "note": "direct answer and each question heading open with the answer" },
+    "4a": { "pass": true, "by": "drafter d", "on": "2026-12-06", "note": "no invented quotes, experience, tests, or review claims; illustration incomes are labelled" },
+    "6a": { "pass": null, "by": "", "on": "", "note": "not a money page" }
+  }
+}
