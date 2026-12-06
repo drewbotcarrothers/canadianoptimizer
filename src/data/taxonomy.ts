@@ -565,8 +565,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Guides in this hub compare the options by what they do in a portfolio, not by headline yield. Rates and fund facts come from the issuer's own page with the date checked, because they change often. For cash you will spend soon, the Budgeting & Saving hub for savings accounts and GICs is the better starting point.",
       "New guides are being added to this hub.",
     ],
-    decisions: ["How much of my portfolio should be bonds or cash?", "Bond ETF or GIC ladder?", "How is interest taxed in each account?", "Where does a high-interest savings ETF fit?"],
-    startHere: [],
+    decisions: ["How much of my portfolio should be bonds or cash?", "Bond ETF or GIC ladder?", "How is interest taxed in each account?", "Where does a high-interest savings ETF fit?", "How does a treasury bill differ from a GIC or a savings account?", "What happened when Canada stopped issuing real return bonds?"],
+    startHere: ["treasury-bills-canada", "real-return-bonds-canada"],
   },
   "investing/us-global": {
     intro: [

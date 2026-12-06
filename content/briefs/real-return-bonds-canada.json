@@ -1,0 +1,24 @@
+{
+  "slug": "real-return-bonds-canada",
+  "title": "Real Return Bonds in Canada: How They Work and Why Issuance Stopped",
+  "family": "core",
+  "category": "investing",
+  "subcategory": "fixed-income-cash",
+  "targetQuery": "real return bonds canada",
+  "secondaryQueries": [
+    "why did canada stop issuing real return bonds",
+    "real return bond inflation compensation tax",
+    "real return bond index ratio CPI",
+    "real yield vs nominal yield canada"
+  ],
+  "infoGain": "September 2026 all-items CPI of 170.0 and October 2026 of 170.4 are the reference indexes for December 1, 2026 and January 1, 2027. Interpolating to December 6 gives 170.06452, matching the Bank of Canada. An illustration $10,000 original principal at the 2050 index ratio of 1.30852 is $13,085.20. The December 31, 2025 to December 31, 2026 index-ratio change is $392.40 on that illustration, and 14 percent federal tax on that illustration is $54.94, which is not a Regulation 7001 filing figure.",
+  "money": false,
+  "offers": [],
+  "ebook": "investing-guide",
+  "publishDate": "2026-12-06",
+  "agentChecks": {
+    "2a": { "pass": true, "by": "cloud checker 2026-12-06 b (fresh)", "on": "2026-12-06", "note": "The paragraph under the hook answers what the bond does and that issuance stopped. Each question heading opens with the direct answer, including the November 3, 2022 stoppage, that outstanding bonds were not cancelled, that the cash compensation is not tax-free until maturity in a taxable account, and that $392.40 is not the amount to report." },
+    "4a": { "pass": true, "by": "cloud checker 2026-12-06 b (fresh)", "on": "2026-12-06", "note": "No first-person experience, tests, or invented statistics. The Fall Economic Statement sentence matches the annex. The $10,000 principal, $392.40 change, and $54.94 tax are labelled illustrations and the page says $392.40 is not the Regulation 7001 amount. No CRA folio is invented." },
+    "6a": { "pass": true, "by": "cloud checker 2026-12-06 b (fresh)", "on": "2026-12-06", "note": "Not a money page. No fund is named, no fee is quoted, and there are no offer markers." }
+  }
+}

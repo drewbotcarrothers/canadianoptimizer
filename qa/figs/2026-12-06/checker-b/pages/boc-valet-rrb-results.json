@@ -1,0 +1,4563 @@
+{
+  "terms": {
+    "url": "https://www.bankofcanada.ca/terms/"
+  },
+  "groupDetail": {
+    "label": "Bonds - Real Return Results",
+    "description": "Bonds - Real Return Results",
+    "link": "https://www.bankofcanada.ca/?p=224789",
+    "metadata": {}
+  },
+  "seriesDetail": {
+    "AUC_BOND_RR_AUCTION_DATE": {
+      "label": "Auction date",
+      "description": "Auction date",
+      "dimension": {
+        "key": "bond_id",
+        "name": "Dimension of Real Return Bonds"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_BOND_RR_BID_DEADLINE": {
+      "label": "Bidding deadline",
+      "description": "Bidding deadline",
+      "dimension": {
+        "key": "bond_id",
+        "name": "Dimension of Real Return Bonds"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_BOND_RR_ISSUE_DATE": {
+      "label": "Issue date",
+      "description": "Issue date",
+      "dimension": {
+        "key": "bond_id",
+        "name": "Dimension of Real Return Bonds"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_BOND_RR_TERM_YEARS": {
+      "label": "Term (years)",
+      "description": "Term (years)",
+      "dimension": {
+        "key": "bond_id",
+        "name": "Dimension of Real Return Bonds"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_BOND_RR_MATURITY_DATE": {
+      "label": "Maturity date",
+      "description": "Maturity date",
+      "dimension": {
+        "key": "bond_id",
+        "name": "Dimension of Real Return Bonds"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_BOND_RR_COUPON_RATE": {
+      "label": "Coupon rate",
+      "description": "Coupon rate",
+      "dimension": {
+        "key": "bond_id",
+        "name": "Dimension of Real Return Bonds"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_BOND_RR_ISIN": {
+      "label": "ISIN",
+      "description": "ISIN",
+      "dimension": {
+        "key": "bond_id",
+        "name": "Dimension of Real Return Bonds"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_BOND_RR_AMOUNT": {
+      "label": "Amount ($M)",
+      "description": "Amount ($M)",
+      "dimension": {
+        "key": "bond_id",
+        "name": "Dimension of Real Return Bonds"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_BOND_RR_ALLOTMENT_PRICE": {
+      "label": "Allotment price",
+      "description": "Allotment price",
+      "dimension": {
+        "key": "bond_id",
+        "name": "Dimension of Real Return Bonds"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_BOND_RR_ALLOTMENT_YIELD": {
+      "label": "Allotment yield (%)",
+      "description": "Allotment yield (%)",
+      "dimension": {
+        "key": "bond_id",
+        "name": "Dimension of Real Return Bonds"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_BOND_RR_MEDIAN_YIELD": {
+      "label": "Median yield (%)",
+      "description": "Median yield (%)",
+      "dimension": {
+        "key": "bond_id",
+        "name": "Dimension of Real Return Bonds"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_BOND_RR_LOW_5_YIELD": {
+      "label": "Low 5% yield (%)",
+      "description": "Low 5% yield (%)",
+      "dimension": {
+        "key": "bond_id",
+        "name": "Dimension of Real Return Bonds"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_BOND_RR_COVERAGE": {
+      "label": "Coverage",
+      "description": "Coverage",
+      "dimension": {
+        "key": "bond_id",
+        "name": "Dimension of Real Return Bonds"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_BOND_RR_OUTSTANDING_AFTER": {
+      "label": "Outstanding after ($M)",
+      "description": "Outstanding after ($M)",
+      "dimension": {
+        "key": "bond_id",
+        "name": "Dimension of Real Return Bonds"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_BOND_RR_ALLOTMENT_RATIO": {
+      "label": "Allotment ratio (%)",
+      "description": "Allotment ratio (%)",
+      "dimension": {
+        "key": "bond_id",
+        "name": "Dimension of Real Return Bonds"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_BOND_RR_TOTAL_SUBMITTED": {
+      "label": "Total Submitted by Distributors ($M)",
+      "description": "Total Submitted by Distributors ($M)",
+      "dimension": {
+        "key": "bond_id",
+        "name": "Dimension of Real Return Bonds"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_BOND_RR_NON_COMPETE_AMOUNT": {
+      "label": "Total Non-Comp Submitted by Distributors ($M)",
+      "description": "Total Non-Comp Submitted by Distributors ($M)",
+      "dimension": {
+        "key": "bond_id",
+        "name": "Dimension of Real Return Bonds"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_BOND_RR_PERCENT_ALLOTTED_TO_DISTRIBUTORS": {
+      "label": "Allotted to Distributors (%)",
+      "description": "Allotted to Distributors (%)",
+      "dimension": {
+        "key": "bond_id",
+        "name": "Dimension of Real Return Bonds"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_BOND_RR_PERCENT_ALLOTTED_TO_CUSTOMERS": {
+      "label": "Allotted to Customers (%)",
+      "description": "Allotted to Customers (%)",
+      "dimension": {
+        "key": "bond_id",
+        "name": "Dimension of Real Return Bonds"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_BOND_RR_PERCENT_ALLOTTED_TO_CANADIAN": {
+      "label": "Allotted to Canadian accounts (%)",
+      "description": "Allotted to Canadian accounts (%)",
+      "dimension": {
+        "key": "bond_id",
+        "name": "Dimension of Real Return Bonds"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_BOND_RR_PERCENT_ALLOTTED_TO_FOREIGN": {
+      "label": "Allotted to Foreign accounts (%)",
+      "description": "Allotted to Foreign accounts (%)",
+      "dimension": {
+        "key": "bond_id",
+        "name": "Dimension of Real Return Bonds"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    }
+  },
+  "observations": [
+    {
+      "bond_id": "HIST_BOND_RR_1",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "1998-12-02"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "1998-12-07"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2026-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "4.250"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087VS05"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "400.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "5250.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "100.983"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "4.190"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "4.110"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "4.050"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.279"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:30"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_2",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "1999-03-03"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "1999-03-08"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2031-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "4.000"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087WV25"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "400.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "400.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "94.594"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "4.310"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "4.240"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "4.130"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "1.663"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:30"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_3",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "1999-06-02"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "1999-06-08"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2031-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "4.000"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087WV25"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "300.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "700.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "98.567"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "4.080"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "4.080"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "4.000"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "3.573"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:30"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_4",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "1999-09-01"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "1999-09-07"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2031-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "4.000"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087WV25"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "300.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "1000.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "99.456"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "4.030"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "4.025"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "3.950"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.811"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:30"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_5",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "1999-12-01"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "1999-12-06"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2031-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "4.000"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087WV25"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "300.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "1300.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "99.641"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "4.020"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "4.000"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "3.980"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "3.288"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:30"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_6",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2000-03-01"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2000-03-06"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2031-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "4.000"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087WV25"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "350.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "1650.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "100.354"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "3.980"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "3.950"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "3.900"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "3.054"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:30"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_7",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2000-05-31"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2000-06-05"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2031-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "4.000"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087WV25"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "350.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "2000.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "103.842"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "3.790"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "3.778"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "3.740"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "3.285"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:30"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_8",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2000-08-30"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2000-09-05"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2031-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "4.000"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087WV25"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "350.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "2350.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "106.293"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "3.660"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "3.650"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "3.645"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "3.316"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:30"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_9",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2000-12-06"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2000-12-11"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2031-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "4.000"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087WV25"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "350.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "2700.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "110.415"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "3.450"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "3.443"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "3.410"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.887"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:30"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_10",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2001-02-28"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2001-03-05"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2031-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "4.000"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087WV25"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "350.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "3050.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "111.281"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "3.405"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "3.394"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "3.380"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.721"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:30"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_11",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2001-06-06"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2001-06-11"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2031-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "4.000"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087WV25"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "350.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "3400.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "107.558"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "3.590"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "3.580"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "3.549"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.865"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:30"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_12",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2001-09-19"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2001-09-24"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2031-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "4.000"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087WV25"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "300.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "3700.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "104.862"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "3.730"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "3.710"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "3.670"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.912"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:30"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_13",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2001-12-05"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2001-12-10"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2031-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "4.000"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087WV25"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "350.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "4050.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "104.514"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "3.748"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "3.690"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "3.655"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.384"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:30"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_14",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2002-03-13"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2002-03-18"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2031-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "4.000"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087WV25"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "350.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "4400.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "104.451"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "3.750"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "3.720"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "3.690"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.849"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:30"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_15",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2002-06-05"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2002-06-10"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2031-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "4.000"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087WV25"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "400.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "4800.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "108.954"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "3.510"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "3.480"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "3.430"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "3.263"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:30"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_16",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2002-09-11"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2002-09-16"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2031-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "4.000"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087WV25"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "300.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "5100.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "112.710"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "3.317"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "3.294"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "3.240"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "3.079"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:30"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_17",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2002-12-04"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2002-12-09"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2031-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "4.000"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087WV25"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "400.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "5500.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "110.807"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "3.410"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "3.396"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "3.389"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.998"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:30"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_18",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2003-03-12"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2003-03-17"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2031-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "4.000"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087WV25"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "300.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "5800.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "124.267"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "2.769"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "2.755"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "2.737"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "3.306"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:30"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_19",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2003-06-04"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2003-06-09"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2036-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "3.000"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087XQ21"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "400.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "400.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "101.810"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "2.915"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "2.895"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "2.875"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.914"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:30"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_20",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2003-09-10"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2003-09-15"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2036-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "3.000"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087XQ21"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "300.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "700.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "98.239"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "3.085"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "3.060"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "2.990"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.693"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:30"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_21",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2003-12-03"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2003-12-08"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2036-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "3.000"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087XQ21"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "400.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "1100.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "101.793"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "2.915"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "2.900"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "2.875"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.717"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:30"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_22",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2004-03-03"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2004-03-08"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2036-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "3.000"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087XQ21"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "300.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "1400.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "111.177"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "2.498"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "2.465"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "2.420"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "3.089"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:30"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_23",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2004-06-02"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2004-06-07"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2036-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "3.000"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087XQ21"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "400.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "1800.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "115.082"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "2.335"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "2.300"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "2.284"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.656"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:30"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_24",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2004-09-01"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2004-09-07"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2036-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "3.000"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087XQ21"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "300.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "2100.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "115.125"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "2.330"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "2.290"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "2.270"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.205"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:30"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_25",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2004-12-01"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2004-12-06"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2036-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "3.000"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087XQ21"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "400.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "2500.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "117.038"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "2.250"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "2.229"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "2.190"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.283"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:30"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_26",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2005-03-02"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2005-03-07"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2036-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "3.000"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087XQ21"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "300.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "2800.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "118.278"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "2.197"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "2.185"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "2.167"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "3.025"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:30"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_27",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2005-06-01"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2005-06-06"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2036-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "3.000"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087XQ21"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "400.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "3200.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "126.799"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "1.870"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "1.849"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "1.833"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.547"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_28",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2005-08-31"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2005-09-06"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2036-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "3.000"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087XQ21"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "300.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "3500.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "128.156"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "1.815"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "1.805"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "1.750"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.681"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_29",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2005-11-30"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2005-12-05"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2036-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "3.000"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087XQ21"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "400.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "3900.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "131.529"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "1.689"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "1.670"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "1.610"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.858"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_30",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2006-03-01"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2006-03-06"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2036-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "3.000"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087XQ21"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "350.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "4250.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "137.129"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "1.490"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "1.468"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "1.440"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.673"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_31",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2006-05-31"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2006-06-05"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2036-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "3.000"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087XQ21"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "450.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "4700.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "127.138"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "1.834"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "1.790"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "1.734"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.325"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_32",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2006-09-27"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2006-10-02"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2036-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "3.000"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087XQ21"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "300.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "5000.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "130.911"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "1.688"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "1.673"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "1.610"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "3.298"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_33",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2006-11-29"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2006-12-04"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2036-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "3.000"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087XQ21"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "450.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "5450.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "132.116"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "1.640"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "1.618"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "1.570"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.368"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_34",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2007-02-28"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2007-03-05"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2036-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "3.000"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087XQ21"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "400.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "5850.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "129.456"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "1.729"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "1.718"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "1.680"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "3.071"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_35",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2007-05-30"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2007-06-04"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2041-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "2.000"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087YK42"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "650.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "650.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "99.752"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "2.010"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "1.990"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "1.940"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.802"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_36",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2007-08-29"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2007-09-04"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2041-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "2.000"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087YK42"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "500.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "1150.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "95.672"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "2.180"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "2.150"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "2.120"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "3.011"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_37",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2007-12-05"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2007-12-10"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2041-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "2.000"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087YK42"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "600.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "1750.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "98.539"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "2.060"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "2.040"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "1.990"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "3.041"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_38",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2008-02-27"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2008-03-03"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2041-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "2.000"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087YK42"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "500.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "2250.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "100.489"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "1.980"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "1.929"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "1.890"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.826"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_39",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2008-05-28"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2008-06-02"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2041-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "2.000"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087YK42"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "600.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "2850.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "110.671"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "1.588"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "1.540"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "1.405"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "3.027"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_40",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2008-08-27"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2008-09-02"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2041-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "2.000"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087YK42"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "500.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "3350.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "112.770"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "1.510"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "1.465"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "1.425"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.794"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_41",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2008-12-03"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2008-12-08"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2041-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "2.000"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087YK42"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "600.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "3950.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "83.421"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "2.770"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "2.650"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "2.500"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.438"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_42",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2009-03-04"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2009-03-09"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2041-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "2.000"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087YK42"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "400.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "4350.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "94.230"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "2.250"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "2.197"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "2.100"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.355"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_43",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2009-05-28"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2009-06-02"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2041-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "2.000"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087YK42"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "600.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "4950.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "94.259"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "2.250"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "2.225"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "2.200"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.422"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_44",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2009-08-26"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2009-08-31"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2041-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "2.000"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087YK42"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "500.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "5450.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "103.754"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "1.845"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "1.780"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "1.740"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.543"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_45",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2009-12-02"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2009-12-07"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2041-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "2.000"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087YK42"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "700.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "6150.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "112.393"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "1.510"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "1.440"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "1.410"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.536"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_46",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2010-02-24"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2010-03-01"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2041-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "2.000"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087YK42"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "400.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "6550.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "110.507"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "1.578"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "1.480"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "1.457"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.240"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_47",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2010-05-26"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2010-05-31"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2044-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "1.500"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087ZH04"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "700.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "700.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "99.732"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "1.510"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "1.465"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "1.390"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.064"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_48",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2010-08-25"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2010-08-30"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2044-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "1.500"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087ZH04"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "400.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "1100.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "104.523"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "1.335"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "1.290"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "1.250"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.246"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_49",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2010-12-01"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2010-12-06"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2044-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "1.500"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087ZH04"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "700.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "1800.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "109.675"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "1.155"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "1.070"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "1.020"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.046"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_50",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2011-02-23"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2011-02-28"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2044-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "1.500"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087ZH04"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "400.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "2200.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "104.332"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "1.340"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "1.300"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "1.290"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.584"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_51",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2011-06-01"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2011-06-06"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2044-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "1.500"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087ZH04"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "700.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "2900.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "113.587"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "1.020"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "0.995"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "0.939"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.191"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_52",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2011-08-31"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2011-09-06"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2044-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "1.500"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087ZH04"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "400.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "3300.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "117.233"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "0.899"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "0.837"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "0.770"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.608"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_53",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2011-11-30"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2011-12-05"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2044-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "1.500"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087ZH04"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "700.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "4000.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "124.496"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "0.671"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "0.620"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "0.550"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.118"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_54",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2012-02-22"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2012-02-27"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2044-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "1.500"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087ZH04"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "400.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "4400.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "127.583"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "0.575"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "0.554"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "0.535"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.578"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_55",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2012-05-30"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2012-06-04"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2044-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "1.500"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087ZH04"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "700.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "5100.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "131.354"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "0.460"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "0.437"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "0.390"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.626"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_56",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2012-09-12"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2012-09-17"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2044-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "1.500"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087ZH04"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "400.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "5500.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "128.037"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "0.549"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "0.537"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "0.450"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "3.038"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_57",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2012-12-05"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2012-12-10"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2044-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "1.500"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087ZH04"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "700.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "6200.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "133.727"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "0.379"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "0.300"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "0.298"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.594"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_58",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2013-02-20"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2013-02-25"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2044-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "1.500"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087ZH04"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "400.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "6600.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "125.369"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "0.619"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "0.615"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "0.598"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.987"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_59",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2013-06-05"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2013-06-10"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2044-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "1.500"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087ZH04"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "700.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "7300.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "122.564"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "0.700"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "0.637"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "0.577"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.481"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_60",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2013-09-11"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2013-09-16"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2044-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "1.500"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087ZH04"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "400.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "7700.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "103.343"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "1.368"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "1.348"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "1.337"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.876"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_61",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2013-11-27"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2013-12-02"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2047-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "1.250"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087B949"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "700.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "700.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "100.554"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "1.230"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "1.190"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "1.150"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "3.206"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_62",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2014-02-26"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2014-03-03"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2047-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "1.250"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087B949"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "400.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "1100.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "106.848"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "1.010"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "1.000"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "1.000"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "3.365"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_63",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2014-06-11"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2014-06-16"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2047-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "1.250"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087B949"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "700.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "1800.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "109.667"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "0.914"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "0.894"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "0.860"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.513"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_64",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2014-08-20"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2014-08-25"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2047-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "1.250"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087B949"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "400.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "2200.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "113.465"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "0.789"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "0.740"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "0.699"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.488"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_65",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2014-12-10"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2014-12-15"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2047-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "1.250"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087B949"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "700.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "2900.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "116.549"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "0.688"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "0.640"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "0.598"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.243"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_66",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2015-03-11"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2015-03-16"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2047-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "1.250"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087B949"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "400.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "3300.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "125.032"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "0.429"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "0.358"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "0.270"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.218"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_67",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2015-06-03"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2015-06-08"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2047-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "1.250"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087B949"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "700.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "4000.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "116.905"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "0.670"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "0.659"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "0.620"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.546"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_68",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2015-09-02"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2015-09-08"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2047-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "1.250"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087B949"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "400.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "4400.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "115.625"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "0.707"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "0.694"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "0.625"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.682"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_69",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2015-12-03"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2015-12-08"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2047-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "1.250"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087B949"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "700.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "5100.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "114.347"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "0.745"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "0.739"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "0.699"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.342"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_70",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2016-03-02"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2016-03-07"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2047-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "1.250"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087B949"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "400.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "5500.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "118.187"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "0.618"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "0.589"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "0.525"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.782"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_71",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2016-06-01"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2016-06-06"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2047-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "1.250"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087B949"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "700.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "6200.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "124.455"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "0.420"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "0.390"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "0.320"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.347"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_72",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2016-09-14"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2016-09-19"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2047-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "1.250"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087B949"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "400.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "6600.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "126.949"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "0.339"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "0.329"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "0.280"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.191"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_73",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2016-12-08"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2016-12-13"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2047-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "1.250"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087B949"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "700.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "7300.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "120.855"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "0.520"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "0.445"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "0.390"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.043"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_74",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2017-02-08"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2017-02-13"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2047-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "1.250"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087B949"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "400.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "7700.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "118.933"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "0.578"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "0.550"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "0.510"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.244"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_75",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2017-05-31"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2017-06-05"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2050-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "0.500"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087G997"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "700.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "700.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "98.776"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "0.540"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "0.440"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "0.405"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "1.967"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_76",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2017-09-13"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2017-09-15"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2050-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "0.500"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087G997"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "400.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "1100.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "91.850"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "0.779"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "0.758"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "0.730"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.417"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_77",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2017-11-29"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2017-12-01"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2050-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "0.500"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087G997"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "700.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "1800.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "96.278"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "0.625"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "0.577"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "0.540"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.052"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_78",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2018-03-01"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2018-03-05"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2050-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "0.500"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087G997"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "400.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "2200.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "96.159"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "0.630"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "0.597"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "0.540"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.270"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_79",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2018-06-14"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2018-06-18"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2050-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "0.500"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087G997"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "700.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "2900.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "99.285"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "0.524"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "0.499"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "0.450"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.505"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_80",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2018-09-12"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2018-09-14"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2050-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "0.500"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087G997"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "400.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "3300.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "96.644"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "0.615"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "0.590"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "0.500"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.788"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_81",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2018-11-28"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2018-11-30"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2050-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "0.500"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087G997"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "700.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "4000.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "89.947"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "0.860"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "0.800"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "0.730"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.059"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_82",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2019-02-20"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2019-02-22"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2050-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "0.500"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087G997"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "400.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "4400.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "94.311"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "0.700"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "0.687"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "0.635"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.590"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_83",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2019-05-22"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2019-05-24"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2050-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "0.500"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087G997"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "700.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "5100.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "97.471"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "0.588"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "0.545"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "0.490"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.343"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_84",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2019-09-11"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2019-09-13"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2050-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "0.500"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087G997"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "400.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "5500.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "105.191"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "0.325"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "0.317"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "0.250"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "3.013"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_85",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2019-11-27"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2019-11-29"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2050-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "0.500"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087G997"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "700.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "6200.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "106.836"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "0.270"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "0.224"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "0.195"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.020"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_86",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2020-05-27"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2020-05-29"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2050-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "0.500"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087G997"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "400.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "6600.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "111.380"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "0.120"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "0.078"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "-0.020"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.085"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_87",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2020-09-02"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2020-09-04"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2050-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "0.500"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087G997"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "300.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "6900.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "123.050"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "-0.235"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "-0.257"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "-0.320"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.580"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_88",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2020-12-02"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2020-12-04"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2050-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "0.500"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087G997"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "400.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "7300.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "121.648"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "-0.200"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "-0.250"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "-0.300"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.186"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_89",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2021-02-10"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2021-02-12"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2050-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "0.500"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087G997"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "300.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "7600.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "115.963"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "-0.033"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "-0.050"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "-0.120"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "3.016"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_90",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2021-06-02"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2021-06-04"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2054-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "0.250"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087M433"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "400.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "400.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "100.322"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "0.240"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "0.204"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "0.110"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.359"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_91",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2021-09-01"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2021-09-03"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2054-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "0.250"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087M433"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "300.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "700.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "105.340"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "0.087"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "0.063"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "0.010"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.658"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "HIST_BOND_RR_92",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2021-12-01"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2021-12-03"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2054-12-01"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "0.250"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087M433"
+      },
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "400.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "1100.000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "108.490"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "-0.007"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "-0.039"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "-0.190"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.484"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      }
+    },
+    {
+      "bond_id": "19002005551",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2022-03-09"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2022-03-11"
+      }
+    },
+    {
+      "bond_id": "19002005551-1",
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "300.000"
+      },
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2022-03-09"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "0.250"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087M433"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2022-03-11"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2054-12-01"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "99.374"
+      },
+      "AUC_BOND_RR_ALLOTMENT_RATIO": {
+        "v": "31.20000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "0.270"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.651"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "0.140"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "0.254"
+      },
+      "AUC_BOND_RR_NON_COMPETE_AMOUNT": {
+        "v": "29.200"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "1400.000"
+      },
+      "AUC_BOND_RR_TOTAL_SUBMITTED": {
+        "v": "795.200"
+      }
+    },
+    {
+      "bond_id": "19002005910",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2022-05-26"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2022-05-30"
+      }
+    },
+    {
+      "bond_id": "19002005910-1",
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "400.000"
+      },
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2022-05-26"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "0.250"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087M433"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2022-05-30"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2054-12-01"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "76.634"
+      },
+      "AUC_BOND_RR_ALLOTMENT_RATIO": {
+        "v": "8.50000"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "1.108"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.125"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "0.970"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "1.064"
+      },
+      "AUC_BOND_RR_NON_COMPETE_AMOUNT": {
+        "v": "28.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "1800.000"
+      },
+      "AUC_BOND_RR_TOTAL_SUBMITTED": {
+        "v": "850.150"
+      }
+    },
+    {
+      "bond_id": "19002007789",
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2022-09-01"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2022-09-06"
+      }
+    },
+    {
+      "bond_id": "19002007789-1",
+      "AUC_BOND_RR_AMOUNT": {
+        "v": "300.000"
+      },
+      "AUC_BOND_RR_AUCTION_DATE": {
+        "v": "2022-09-01"
+      },
+      "AUC_BOND_RR_BID_DEADLINE": {
+        "v": "12:00"
+      },
+      "AUC_BOND_RR_COUPON_RATE": {
+        "v": "0.250"
+      },
+      "AUC_BOND_RR_ISIN": {
+        "v": "CA135087M433"
+      },
+      "AUC_BOND_RR_ISSUE_DATE": {
+        "v": "2022-09-06"
+      },
+      "AUC_BOND_RR_MATURITY_DATE": {
+        "v": "2054-12-01"
+      },
+      "AUC_BOND_RR_TERM_YEARS": {
+        "v": "30"
+      },
+      "AUC_BOND_RR_ALLOTMENT_PRICE": {
+        "v": "73.043"
+      },
+      "AUC_BOND_RR_ALLOTMENT_RATIO": {
+        "v": "3.03030"
+      },
+      "AUC_BOND_RR_ALLOTMENT_YIELD": {
+        "v": "1.272"
+      },
+      "AUC_BOND_RR_COVERAGE": {
+        "v": "2.245"
+      },
+      "AUC_BOND_RR_LOW_5_YIELD": {
+        "v": "1.170"
+      },
+      "AUC_BOND_RR_MEDIAN_YIELD": {
+        "v": "1.248"
+      },
+      "AUC_BOND_RR_NON_COMPETE_AMOUNT": {
+        "v": "30.000"
+      },
+      "AUC_BOND_RR_OUTSTANDING_AFTER": {
+        "v": "2100.000"
+      },
+      "AUC_BOND_RR_TOTAL_SUBMITTED": {
+        "v": "673.500"
+      }
+    }
+  ]
+}

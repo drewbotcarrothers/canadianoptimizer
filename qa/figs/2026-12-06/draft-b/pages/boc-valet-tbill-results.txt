@@ -1,0 +1,308 @@
+{
+  "seriesDetail": {
+    "AUC_TBILL_AUCTION_DATE": {
+      "label": "Auction date",
+      "description": "Auction date",
+      "dimension": {
+        "key": "tbill_id",
+        "name": "Dimension of Regular Treasury Bills"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_TBILL_BID_DEADLINE": {
+      "label": "Bidding deadline",
+      "description": "Bidding deadline",
+      "dimension": {
+        "key": "tbill_id",
+        "name": "Dimension of Regular Treasury Bills"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_TBILL_ISSUE_DATE": {
+      "label": "Issue date",
+      "description": "Issue date",
+      "dimension": {
+        "key": "tbill_id",
+        "name": "Dimension of Regular Treasury Bills"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_TBILL_TERM_DAYS": {
+      "label": "Term (days)",
+      "description": "Term (days)",
+      "dimension": {
+        "key": "tbill_id",
+        "name": "Dimension of Regular Treasury Bills"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_TBILL_MATURITY_DATE": {
+      "label": "Maturity date",
+      "description": "Maturity date",
+      "dimension": {
+        "key": "tbill_id",
+        "name": "Dimension of Regular Treasury Bills"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_TBILL_ISIN": {
+      "label": "ISIN",
+      "description": "ISIN",
+      "dimension": {
+        "key": "tbill_id",
+        "name": "Dimension of Regular Treasury Bills"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_TBILL_AMOUNT": {
+      "label": "Amount ($M)",
+      "description": "Amount ($M)",
+      "dimension": {
+        "key": "tbill_id",
+        "name": "Dimension of Regular Treasury Bills"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_TBILL_AVG_PRICE": {
+      "label": "Avg price",
+      "description": "Avg price",
+      "dimension": {
+        "key": "tbill_id",
+        "name": "Dimension of Regular Treasury Bills"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_TBILL_AVG_YIELD": {
+      "label": "Avg yield (%)",
+      "description": "Avg yield (%)",
+      "dimension": {
+        "key": "tbill_id",
+        "name": "Dimension of Regular Treasury Bills"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_TBILL_LOW_YIELD": {
+      "label": "Low yield (%)",
+      "description": "Low yield (%)",
+      "dimension": {
+        "key": "tbill_id",
+        "name": "Dimension of Regular Treasury Bills"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_TBILL_HIGH_YIELD": {
+      "label": "High yield (%)",
+      "description": "High yield (%)",
+      "dimension": {
+        "key": "tbill_id",
+        "name": "Dimension of Regular Treasury Bills"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_TBILL_OUTSTANDING_AFTER": {
+      "label": "Outstanding after ($M)",
+      "description": "Outstanding after ($M)",
+      "dimension": {
+        "key": "tbill_id",
+        "name": "Dimension of Regular Treasury Bills"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_TBILL_COVERAGE": {
+      "label": "Coverage",
+      "description": "Coverage",
+      "dimension": {
+        "key": "tbill_id",
+        "name": "Dimension of Regular Treasury Bills"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_TBILL_TAIL": {
+      "label": "Tail (Bps)",
+      "description": "Tail (Bps)",
+      "dimension": {
+        "key": "tbill_id",
+        "name": "Dimension of Regular Treasury Bills"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_TBILL_ALLOTMENT_RATIO": {
+      "label": "Allotment ratio (%)",
+      "description": "Allotment ratio (%)",
+      "dimension": {
+        "key": "tbill_id",
+        "name": "Dimension of Regular Treasury Bills"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_TBILL_BOC_PURCHASE": {
+      "label": "Bank of Canada purchase ($M)",
+      "description": "Bank of Canada purchase ($M)",
+      "dimension": {
+        "key": "tbill_id",
+        "name": "Dimension of Regular Treasury Bills"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_TBILL_TOTAL_SUBMITTED": {
+      "label": "Total Submitted by Distributors ($M)",
+      "description": "Total Submitted by Distributors ($M)",
+      "dimension": {
+        "key": "tbill_id",
+        "name": "Dimension of Regular Treasury Bills"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_TBILL_NON_COMPETE_AMOUNT": {
+      "label": "Total Non-Comp Submitted by Distributors ($M)",
+      "description": "Total Non-Comp Submitted by Distributors ($M)",
+      "dimension": {
+        "key": "tbill_id",
+        "name": "Dimension of Regular Treasury Bills"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_TBILL_PERCENT_ALLOTTED_TO_DISTRIBUTORS": {
+      "label": "Allotted to Distributors (%)",
+      "description": "Allotted to Distributors (%)",
+      "dimension": {
+        "key": "tbill_id",
+        "name": "Dimension of Regular Treasury Bills"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_TBILL_PERCENT_ALLOTTED_TO_CUSTOMERS": {
+      "label": "Allotted to Customers (%)",
+      "description": "Allotted to Customers (%)",
+      "dimension": {
+        "key": "tbill_id",
+        "name": "Dimension of Regular Treasury Bills"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_TBILL_PERCENT_ALLOTTED_TO_CANADIAN": {
+      "label": "Allotted to Canadian accounts (%)",
+      "description": "Allotted to Canadian accounts (%)",
+      "dimension": {
+        "key": "tbill_id",
+        "name": "Dimension of Regular Treasury Bills"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_TBILL_PERCENT_ALLOTTED_TO_FOREIGN": {
+      "label": "Allotted to Foreign accounts (%)",
+      "description": "Allotted to Foreign accounts (%)",
+      "dimension": {
+        "key": "tbill_id",
+        "name": "Dimension of Regular Treasury Bills"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    }
+  },
+  "december_1_2026": [
+    {
+      "tbill_id": "19002066721",
+      "AUC_TBILL_AUCTION_DATE": "2026-12-01",
+      "AUC_TBILL_BID_DEADLINE": "10:30",
+      "AUC_TBILL_ISSUE_DATE": "2026-12-02"
+    },
+    {
+      "tbill_id": "19002066721-1",
+      "AUC_TBILL_AUCTION_DATE": "2026-12-01",
+      "AUC_TBILL_BID_DEADLINE": "10:30",
+      "AUC_TBILL_ISSUE_DATE": "2026-12-02",
+      "AUC_TBILL_TERM_DAYS": "98",
+      "AUC_TBILL_MATURITY_DATE": "2027-03-10",
+      "AUC_TBILL_ISIN": "CA1350Z7FH21",
+      "AUC_TBILL_AMOUNT": "13400.000",
+      "AUC_TBILL_AVG_PRICE": "99.25092",
+      "AUC_TBILL_AVG_YIELD": "2.811",
+      "AUC_TBILL_LOW_YIELD": "2.795",
+      "AUC_TBILL_HIGH_YIELD": "2.822",
+      "AUC_TBILL_OUTSTANDING_AFTER": "24000.000",
+      "AUC_TBILL_COVERAGE": "1.760",
+      "AUC_TBILL_TAIL": "1.150",
+      "AUC_TBILL_ALLOTMENT_RATIO": "78.47317",
+      "AUC_TBILL_BOC_PURCHASE": "268",
+      "AUC_TBILL_TOTAL_SUBMITTED": "23582.650",
+      "AUC_TBILL_NON_COMPETE_AMOUNT": "373.000",
+      "AUC_TBILL_PERCENT_ALLOTTED_TO_DISTRIBUTORS": "53.31",
+      "AUC_TBILL_PERCENT_ALLOTTED_TO_CUSTOMERS": "44.69",
+      "AUC_TBILL_PERCENT_ALLOTTED_TO_CANADIAN": "91.79",
+      "AUC_TBILL_PERCENT_ALLOTTED_TO_FOREIGN": "8.21"
+    },
+    {
+      "tbill_id": "19002066721-2",
+      "AUC_TBILL_AUCTION_DATE": "2026-12-01",
+      "AUC_TBILL_BID_DEADLINE": "10:30",
+      "AUC_TBILL_ISSUE_DATE": "2026-12-02",
+      "AUC_TBILL_TERM_DAYS": "182",
+      "AUC_TBILL_MATURITY_DATE": "2027-06-02",
+      "AUC_TBILL_ISIN": "CA1350Z7FS85",
+      "AUC_TBILL_AMOUNT": "4800.000",
+      "AUC_TBILL_AVG_PRICE": "98.53148",
+      "AUC_TBILL_AVG_YIELD": "2.989",
+      "AUC_TBILL_LOW_YIELD": "2.970",
+      "AUC_TBILL_HIGH_YIELD": "2.995",
+      "AUC_TBILL_OUTSTANDING_AFTER": "4800.000",
+      "AUC_TBILL_COVERAGE": "1.802",
+      "AUC_TBILL_TAIL": "0.570",
+      "AUC_TBILL_ALLOTMENT_RATIO": "91.04762",
+      "AUC_TBILL_BOC_PURCHASE": "96",
+      "AUC_TBILL_TOTAL_SUBMITTED": "8648.000",
+      "AUC_TBILL_NON_COMPETE_AMOUNT": "123.000",
+      "AUC_TBILL_PERCENT_ALLOTTED_TO_DISTRIBUTORS": "52.69",
+      "AUC_TBILL_PERCENT_ALLOTTED_TO_CUSTOMERS": "45.31",
+      "AUC_TBILL_PERCENT_ALLOTTED_TO_CANADIAN": "85.00",
+      "AUC_TBILL_PERCENT_ALLOTTED_TO_FOREIGN": "15.00"
+    },
+    {
+      "tbill_id": "19002066721-3",
+      "AUC_TBILL_AUCTION_DATE": "2026-12-01",
+      "AUC_TBILL_BID_DEADLINE": "10:30",
+      "AUC_TBILL_ISSUE_DATE": "2026-12-02",
+      "AUC_TBILL_TERM_DAYS": "364",
+      "AUC_TBILL_MATURITY_DATE": "2027-12-01",
+      "AUC_TBILL_ISIN": "CA1350Z7FT68",
+      "AUC_TBILL_AMOUNT": "4800.000",
+      "AUC_TBILL_AVG_PRICE": "96.89341",
+      "AUC_TBILL_AVG_YIELD": "3.215",
+      "AUC_TBILL_LOW_YIELD": "3.195",
+      "AUC_TBILL_HIGH_YIELD": "3.225",
+      "AUC_TBILL_OUTSTANDING_AFTER": "4800.000",
+      "AUC_TBILL_COVERAGE": "2.003",
+      "AUC_TBILL_TAIL": "1.020",
+      "AUC_TBILL_ALLOTMENT_RATIO": "1.95652",
+      "AUC_TBILL_BOC_PURCHASE": "96",
+      "AUC_TBILL_TOTAL_SUBMITTED": "9616.750",
+      "AUC_TBILL_NON_COMPETE_AMOUNT": "123.000",
+      "AUC_TBILL_PERCENT_ALLOTTED_TO_DISTRIBUTORS": "47.40",
+      "AUC_TBILL_PERCENT_ALLOTTED_TO_CUSTOMERS": "50.60",
+      "AUC_TBILL_PERCENT_ALLOTTED_TO_CANADIAN": "65.03",
+      "AUC_TBILL_PERCENT_ALLOTTED_TO_FOREIGN": "34.97"
+    }
+  ]
+}
+NOTE: Full group feed was read 2026-12-06 (HTTP 200). This file keeps the December 1, November 17, and October 20, 2026 rows cited in the post. November 17 and October 20 are retained in the archive only; the published post cites the December 1, 2026 auction.
