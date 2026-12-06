@@ -1,0 +1,2022 @@
+{
+  "slug": "pension-adjustment-canada",
+  "publishDate": "2026-12-06",
+  "figures": [
+    {
+      "id": "308b14f41200",
+      "value": "52",
+      "context": "It is reported in box 52 of the T4, and it is not income and not a deduction.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4-statement-remuneration-paid.html",
+      "sourceName": "CRA T4 slip, box 52",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Box 52 is the pension adjustment. Line 20600 tells the reader to enter box 52."
+      }
+    },
+    {
+      "id": "61eabce44c87",
+      "value": "$600",
+      "context": "A defined-benefit credit is 9 times the benefit earned in the year, minus the $600 offset.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4084/pension-adjustment-guide.html",
+      "sourceName": "CRA Guide T4084",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "The defined-benefit pension credit is (9 x benefit earned) - $600. The guide says the offset leaves most members at least $600 of room for the following year."
+      }
+    },
+    {
+      "id": "ec0836ff77eb",
+      "value": "$33,810",
+      "context": "The CRA limits table prints a 2026 RRSP dollar limit of $33,810 and a 2027 RRSP dollar limit of $35,390.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "CRA limits table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "2026 RRSP dollar limit is $33,810. The deduction-limit page states the same 2026 figure."
+      }
+    },
+    {
+      "id": "3e895dc35b47",
+      "value": "$35,390",
+      "context": "The CRA limits table prints a 2026 RRSP dollar limit of $33,810 and a 2027 RRSP dollar limit of $35,390.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "CRA limits table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "2027 RRSP dollar limit is $35,390 and the 2026 money-purchase limit is $35,390."
+      }
+    },
+    {
+      "id": "c6d8da9be943",
+      "value": "$35,390",
+      "context": "The 2026 money-purchase limit is also $35,390.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "CRA limits table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "2027 RRSP dollar limit is $35,390 and the 2026 money-purchase limit is $35,390."
+      }
+    },
+    {
+      "id": "900bf024a45a",
+      "value": "$3,932.22",
+      "context": "The 2026 defined-benefit limit is $3,932.22.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "CRA limits table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "2026 defined-benefit limit is $3,932.22."
+      }
+    },
+    {
+      "id": "ee6425973bba",
+      "value": "18%",
+      "context": "T4084 says that cap is 18% of earned income, up to a dollar limit, shared across registered pension plans, deferred profit sharing plans, RRSPs and pooled plans.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributions-affect-your-rrsp-prpp-deduction-limit.html",
+      "sourceName": "CRA RRSP deduction-limit page",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "New room uses 18% of the previous year's earned income, capped by the annual RRSP limit. T4084 describes the same 18% overall limit."
+      }
+    },
+    {
+      "id": "ac234948f9ab",
+      "value": "18%",
+      "context": "Someone in a pension should not also receive a full 18% RRSP limit on top of the pension.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributions-affect-your-rrsp-prpp-deduction-limit.html",
+      "sourceName": "CRA RRSP deduction-limit page",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "New room uses 18% of the previous year's earned income, capped by the annual RRSP limit. T4084 describes the same 18% overall limit."
+      }
+    },
+    {
+      "id": "f10279f8d749",
+      "value": "$600",
+      "context": "The guide says the $600 offset inside the defined-benefit formula is there so that, in most cases, a defined-benefit member still has at least $600 of RRSP room for the following year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4084/pension-adjustment-guide.html",
+      "sourceName": "CRA Guide T4084",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "The defined-benefit pension credit is (9 x benefit earned) - $600. The guide says the offset leaves most members at least $600 of room for the following year."
+      }
+    },
+    {
+      "id": "44236b12eba3",
+      "value": "$600",
+      "context": "The illustration later in this article is built so you can see that $600 appear, and see a money-purchase member at the same earnings keep more.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4084/pension-adjustment-guide.html",
+      "sourceName": "CRA Guide T4084",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "The $600 offset in the defined-benefit pension-credit formula."
+      }
+    },
+    {
+      "id": "0c21d0009a34",
+      "value": "52",
+      "context": "In box 52 of the T4, in box 034 of a T4A if one is issued, and on line 20600 of the return.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4-statement-remuneration-paid.html",
+      "sourceName": "CRA T4 slip, box 52",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Box 52 is the pension adjustment. Line 20600 tells the reader to enter box 52."
+      }
+    },
+    {
+      "id": "ae1d1355a2c9",
+      "value": "034",
+      "context": "In box 52 of the T4, in box 034 of a T4A if one is issued, and on line 20600 of the return.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-20600-pension-adjustment.html",
+      "sourceName": "CRA line 20600",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Line 20600 says to enter box 034 of the T4A as well as box 52 of the T4."
+      }
+    },
+    {
+      "id": "a7f34e21ce36",
+      "value": "52",
+      "context": "It says you enter the total of every box 52 and every box 034.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4-statement-remuneration-paid.html",
+      "sourceName": "CRA T4 slip, box 52",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Box 52 is the pension adjustment. Line 20600 tells the reader to enter box 52."
+      }
+    },
+    {
+      "id": "f462a80cc51f",
+      "value": "034",
+      "context": "It says you enter the total of every box 52 and every box 034.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-20600-pension-adjustment.html",
+      "sourceName": "CRA line 20600",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Line 20600 says to enter box 034 of the T4A as well as box 52 of the T4."
+      }
+    },
+    {
+      "id": "b68de7fc08c5",
+      "value": "52",
+      "context": "The T4 slip page describes box 52 the same way: the value of benefits earned in the year under a registered pension plan or a deferred profit sharing plan, not income and not a deduction, entered on line 20600.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4-statement-remuneration-paid.html",
+      "sourceName": "CRA T4 slip, box 52",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Box 52 is the pension adjustment. Line 20600 tells the reader to enter box 52."
+      }
+    },
+    {
+      "id": "5218e45cc8ff",
+      "value": "February 28",
+      "context": "T4084 tells the employer to report the adjustment on the T4 filed by February 28, in box 52.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4084/pension-adjustment-guide.html",
+      "sourceName": "CRA Guide T4084",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "T4084 says to report the pension adjustment on the T4 filed by February 28."
+      }
+    },
+    {
+      "id": "46beeb0d3d4e",
+      "value": "52",
+      "context": "T4084 tells the employer to report the adjustment on the T4 filed by February 28, in box 52.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4-statement-remuneration-paid.html",
+      "sourceName": "CRA T4 slip, box 52",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Box 52 is the pension adjustment. Line 20600 tells the reader to enter box 52."
+      }
+    },
+    {
+      "id": "69cefeaf8845",
+      "value": "50",
+      "context": "The registration number of the plan goes in box 50, unless the adjustment is zero and the member contributed nothing.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4084/pension-adjustment-guide.html",
+      "sourceName": "CRA Guide T4084",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "T4084 says the plan registration number goes in box 50 unless the adjustment is zero and the member contributed nothing."
+      }
+    },
+    {
+      "id": "52b276b1b4e2",
+      "value": "18%",
+      "context": "Unused room from the end of the prior year, plus the lesser of 18% of the previous year's earned income and the annual RRSP limit, after subtracting the pension adjustment (or a prescribed amount for a connected person), plus a pension adjustment reversal, minus a net past service pension adjustment.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributions-affect-your-rrsp-prpp-deduction-limit.html",
+      "sourceName": "CRA RRSP deduction-limit page",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "New room uses 18% of the previous year's earned income, capped by the annual RRSP limit. T4084 describes the same 18% overall limit."
+      }
+    },
+    {
+      "id": "b78563bbb3b5",
+      "value": "$33,810",
+      "context": "The page states the annual RRSP limit for 2026 as $33,810.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "CRA limits table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "2026 RRSP dollar limit is $33,810. The deduction-limit page states the same 2026 figure."
+      }
+    },
+    {
+      "id": "11d5f08d5d5d",
+      "value": "$600",
+      "context": "Multiply the pension earned for that one year by 9, then subtract $600.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4084/pension-adjustment-guide.html",
+      "sourceName": "CRA Guide T4084",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "The $600 offset in the defined-benefit pension-credit formula."
+      }
+    },
+    {
+      "id": "81f89cfc5dc0",
+      "value": "$600",
+      "context": "The last step is the formula T4084 prints: 9 times the benefit earned, minus $600.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4084/pension-adjustment-guide.html",
+      "sourceName": "CRA Guide T4084",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "The defined-benefit pension credit is (9 x benefit earned) - $600. The guide says the offset leaves most members at least $600 of room for the following year."
+      }
+    },
+    {
+      "id": "4b228deca150",
+      "value": "2%",
+      "context": "The calculation sheet shows the same three lines, and it calls the benefit the \"benefit entitlement.\" One of its examples is a 2% final-average formula on earnings of $45,000, which it converts to a benefit entitlement of $900 before the 9 and the $600.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Labelled illustration benefit rate for Morgan, not a statutory rate."
+      }
+    },
+    {
+      "id": "2b82e7ebce98",
+      "value": "$45,000,",
+      "context": "The calculation sheet shows the same three lines, and it calls the benefit the \"benefit entitlement.\" One of its examples is a 2% final-average formula on earnings of $45,000, which it converts to a benefit entitlement of $900 before the 9 and the $600.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/pension-adjustement-calculation.html",
+      "sourceName": "CRA pension adjustment calculation sheet",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "CRA example 1 uses earnings of $45,000. This article does not reuse that sample as its own illustration."
+      }
+    },
+    {
+      "id": "0785f06b49ec",
+      "value": "$900",
+      "context": "The calculation sheet shows the same three lines, and it calls the benefit the \"benefit entitlement.\" One of its examples is a 2% final-average formula on earnings of $45,000, which it converts to a benefit entitlement of $900 before the 9 and the $600.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/pension-adjustement-calculation.html",
+      "sourceName": "CRA pension adjustment calculation sheet",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "CRA example: 2% of $45,000 is a benefit entitlement of $900."
+      }
+    },
+    {
+      "id": "661d2585316a",
+      "value": "$600",
+      "context": "The calculation sheet shows the same three lines, and it calls the benefit the \"benefit entitlement.\" One of its examples is a 2% final-average formula on earnings of $45,000, which it converts to a benefit entitlement of $900 before the 9 and the $600.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4084/pension-adjustment-guide.html",
+      "sourceName": "CRA Guide T4084",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "The defined-benefit pension credit is (9 x benefit earned) - $600. The guide says the offset leaves most members at least $600 of room for the following year."
+      }
+    },
+    {
+      "id": "6ce3eaf82f6f",
+      "value": "$45",
+      "context": "Another is a flat $45 a month, converted to $540 for the year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/pension-adjustement-calculation.html",
+      "sourceName": "CRA pension adjustment calculation sheet",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "CRA example 2 is a flat benefit of $45 a month."
+      }
+    },
+    {
+      "id": "3dfd5eea1c13",
+      "value": "$540",
+      "context": "Another is a flat $45 a month, converted to $540 for the year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/pension-adjustement-calculation.html",
+      "sourceName": "CRA pension adjustment calculation sheet",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "CRA example: $45 times 12 months is a benefit entitlement of $540."
+      }
+    },
+    {
+      "id": "e9de22547ea3",
+      "value": "$600",
+      "context": "If 9 times the benefit minus $600 is negative, the credit is zero.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4084/pension-adjustment-guide.html",
+      "sourceName": "CRA Guide T4084",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "The defined-benefit pension credit is (9 x benefit earned) - $600. The guide says the offset leaves most members at least $600 of room for the following year."
+      }
+    },
+    {
+      "id": "b0fa483b72ba",
+      "value": "$3,932.22",
+      "context": "The limits table prints a 2026 defined-benefit limit of $3,932.22 and a 2027 defined-benefit limit of $4,043.33.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "CRA limits table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "2026 defined-benefit limit is $3,932.22."
+      }
+    },
+    {
+      "id": "dce01becf3af",
+      "value": "$4,043.33",
+      "context": "The limits table prints a 2026 defined-benefit limit of $3,932.22 and a 2027 defined-benefit limit of $4,043.33.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "CRA limits table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "2027 defined-benefit limit is $4,043.33."
+      }
+    },
+    {
+      "id": "3bc60693ec75",
+      "value": "$1,440,",
+      "context": "The illustration below accrues $1,440, which is under the 2026 limit, so the ceiling does not change the arithmetic.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 0.02*72000=1440 benefit earned in the illustration."
+      }
+    },
+    {
+      "id": "a5777fef0455",
+      "value": "$74,600",
+      "context": "The same table prints a 2026 year's maximum pensionable earnings of $74,600.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "CRA limits table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "2026 YMPE is $74,600."
+      }
+    },
+    {
+      "id": "853679b8972c",
+      "value": "$74,600,",
+      "context": "The illustration uses a single rate on earnings below $74,600, so the split does not arise.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "CRA limits table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "2026 YMPE is $74,600."
+      }
+    },
+    {
+      "id": "d80cb9e08f4d",
+      "value": "$600",
+      "context": "There is no 9 and no $600.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4084/pension-adjustment-guide.html",
+      "sourceName": "CRA Guide T4084",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "The $600 offset in the defined-benefit pension-credit formula."
+      }
+    },
+    {
+      "id": "02ba00fc3a4a",
+      "value": "52",
+      "context": "If your only workplace plan is that kind of plan, box 52 can still be filled, and the same \"following year\" reduction applies.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4-statement-remuneration-paid.html",
+      "sourceName": "CRA T4 slip, box 52",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Box 52 is the pension adjustment. Line 20600 tells the reader to enter box 52."
+      }
+    },
+    {
+      "id": "8fa40d249582",
+      "value": "18%",
+      "context": "T4084's own money-purchase example measures the credit against the lesser of 18% of earnings and the money-purchase limit for that year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributions-affect-your-rrsp-prpp-deduction-limit.html",
+      "sourceName": "CRA RRSP deduction-limit page",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "New room uses 18% of the previous year's earned income, capped by the annual RRSP limit. T4084 describes the same 18% overall limit."
+      }
+    },
+    {
+      "id": "f4bc101a78e1",
+      "value": "$35,390",
+      "context": "The limits table prints a 2026 money-purchase limit of $35,390 and a 2027 money-purchase limit of $36,390.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "CRA limits table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "2027 RRSP dollar limit is $35,390 and the 2026 money-purchase limit is $35,390."
+      }
+    },
+    {
+      "id": "a1b0a7e81ac9",
+      "value": "$36,390",
+      "context": "The limits table prints a 2026 money-purchase limit of $35,390 and a 2027 money-purchase limit of $36,390.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "CRA limits table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "2027 money-purchase limit is $36,390."
+      }
+    },
+    {
+      "id": "b852fbe9316e",
+      "value": "$35,390,",
+      "context": "The 2027 RRSP dollar limit on that table is $35,390, the same dollars as the 2026 money-purchase limit.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "CRA limits table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "2027 RRSP dollar limit is $35,390 and the 2026 money-purchase limit is $35,390."
+      }
+    },
+    {
+      "id": "8eec07a176f3",
+      "value": "$33,810,",
+      "context": "The 2026 RRSP dollar limit is $33,810, which the deduction-limit page also states.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "CRA limits table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "2026 RRSP dollar limit is $33,810. The deduction-limit page states the same 2026 figure."
+      }
+    },
+    {
+      "id": "f86234bd7727",
+      "value": "18%",
+      "context": "A credit built from ordinary contributions at the earnings in the illustration is far under both the 18% test and the $35,390 money-purchase limit.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributions-affect-your-rrsp-prpp-deduction-limit.html",
+      "sourceName": "CRA RRSP deduction-limit page",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "New room uses 18% of the previous year's earned income, capped by the annual RRSP limit. T4084 describes the same 18% overall limit."
+      }
+    },
+    {
+      "id": "f44cc82f8999",
+      "value": "$35,390",
+      "context": "A credit built from ordinary contributions at the earnings in the illustration is far under both the 18% test and the $35,390 money-purchase limit.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "CRA limits table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "2027 RRSP dollar limit is $35,390 and the 2026 money-purchase limit is $35,390."
+      }
+    },
+    {
+      "id": "7970c966f211",
+      "value": "$72,000,",
+      "context": "At the same illustration earnings of $72,000, the defined-benefit member's new 2027 room is $600 and the money-purchase member's new 2027 room is $7,200.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Labelled illustration earnings for Morgan and Quinn, treated as earned income."
+      }
+    },
+    {
+      "id": "c90d1a71044c",
+      "value": "$600",
+      "context": "At the same illustration earnings of $72,000, the defined-benefit member's new 2027 room is $600 and the money-purchase member's new 2027 room is $7,200.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 12960-12360=600 new 2027 room, equal to the $600 offset."
+      }
+    },
+    {
+      "id": "1513808552c6",
+      "value": "$7,200",
+      "context": "At the same illustration earnings of $72,000, the defined-benefit member's new 2027 room is $600 and the money-purchase member's new 2027 room is $7,200.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 12960-5760=7200 new 2027 room."
+      }
+    },
+    {
+      "id": "1050edd129ed",
+      "value": "$72,000",
+      "context": "Both treat $72,000 as earned income, with no dues, expenses or losses taken off.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Labelled illustration earnings for Morgan and Quinn, treated as earned income."
+      }
+    },
+    {
+      "id": "c2d1455cd37b",
+      "value": "$35,390",
+      "context": "The 2027 RRSP dollar limit is $35,390.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "CRA limits table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "2027 RRSP dollar limit is $35,390 and the 2026 money-purchase limit is $35,390."
+      }
+    },
+    {
+      "id": "d3274a0a1502",
+      "value": "$72,000",
+      "context": "Eighteen percent of $72,000 is $12,960, which is under $35,390, so the dollar limit does not bind.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Labelled illustration earnings for Morgan and Quinn, treated as earned income."
+      }
+    },
+    {
+      "id": "43c6c834d6be",
+      "value": "$12,960,",
+      "context": "Eighteen percent of $72,000 is $12,960, which is under $35,390, so the dollar limit does not bind.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 9*1440=12960, and 0.18*72000=12960."
+      }
+    },
+    {
+      "id": "75c72af1d5a4",
+      "value": "$35,390,",
+      "context": "Eighteen percent of $72,000 is $12,960, which is under $35,390, so the dollar limit does not bind.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "CRA limits table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "2027 RRSP dollar limit is $35,390 and the 2026 money-purchase limit is $35,390."
+      }
+    },
+    {
+      "id": "2789c3573480",
+      "value": "2%",
+      "context": "Morgan's plan, for this illustration only, credits 2% of pensionable earnings for the year.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Labelled illustration benefit rate for Morgan, not a statutory rate."
+      }
+    },
+    {
+      "id": "64c7a0c9201b",
+      "value": "$72,000",
+      "context": "Pensionable earnings equal the $72,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Labelled illustration earnings for Morgan and Quinn, treated as earned income."
+      }
+    },
+    {
+      "id": "7d1008338dac",
+      "value": "2%",
+      "context": "Benefit earned, 2% of $72,000 $1,440",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Labelled illustration benefit rate for Morgan, not a statutory rate."
+      }
+    },
+    {
+      "id": "b617c2fd1dee",
+      "value": "$72,000",
+      "context": "Benefit earned, 2% of $72,000 $1,440",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Labelled illustration earnings for Morgan and Quinn, treated as earned income."
+      }
+    },
+    {
+      "id": "a796d331f613",
+      "value": "$1,440",
+      "context": "Benefit earned, 2% of $72,000 $1,440",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 0.02*72000=1440 benefit earned in the illustration."
+      }
+    },
+    {
+      "id": "6e694b5dd1ac",
+      "value": "$1,440",
+      "context": "9 times $1,440 $12,960",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 0.02*72000=1440 benefit earned in the illustration."
+      }
+    },
+    {
+      "id": "80659d69c7d3",
+      "value": "$12,960",
+      "context": "9 times $1,440 $12,960",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 9*1440=12960, and 0.18*72000=12960."
+      }
+    },
+    {
+      "id": "2fbba423b86c",
+      "value": "$600",
+      "context": "Minus the $600 offset $12,360",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4084/pension-adjustment-guide.html",
+      "sourceName": "CRA Guide T4084",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "The defined-benefit pension credit is (9 x benefit earned) - $600. The guide says the offset leaves most members at least $600 of room for the following year."
+      }
+    },
+    {
+      "id": "28e59a240d0c",
+      "value": "$12,360",
+      "context": "Minus the $600 offset $12,360",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: (9*1440)-600=12360 defined-benefit pension credit."
+      }
+    },
+    {
+      "id": "9d95176f31a8",
+      "value": "18%",
+      "context": "18% of $72,000 $12,960",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributions-affect-your-rrsp-prpp-deduction-limit.html",
+      "sourceName": "CRA RRSP deduction-limit page",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "New room uses 18% of the previous year's earned income, capped by the annual RRSP limit. T4084 describes the same 18% overall limit."
+      }
+    },
+    {
+      "id": "7134eeca0cba",
+      "value": "$72,000",
+      "context": "18% of $72,000 $12,960",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Labelled illustration earnings for Morgan and Quinn, treated as earned income."
+      }
+    },
+    {
+      "id": "73e7948fe061",
+      "value": "$12,960",
+      "context": "18% of $72,000 $12,960",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 9*1440=12960, and 0.18*72000=12960."
+      }
+    },
+    {
+      "id": "5d7d56e01153",
+      "value": "$12,960",
+      "context": "New 2027 room, $12,960 minus $12,360 $600",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 9*1440=12960, and 0.18*72000=12960."
+      }
+    },
+    {
+      "id": "ed1512b9082f",
+      "value": "$12,360",
+      "context": "New 2027 room, $12,960 minus $12,360 $600",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: (9*1440)-600=12360 defined-benefit pension credit."
+      }
+    },
+    {
+      "id": "08a1f7c850cd",
+      "value": "$600",
+      "context": "New 2027 room, $12,960 minus $12,360 $600",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 12960-12360=600 new 2027 room, equal to the $600 offset."
+      }
+    },
+    {
+      "id": "115471623b84",
+      "value": "4%",
+      "context": "Quinn's plan, for this illustration only, requires 4% from the member and 4% from the employer.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Labelled illustration contribution rate for Quinn, member and employer, not a statutory rate."
+      }
+    },
+    {
+      "id": "81e6f82a9a4d",
+      "value": "4%",
+      "context": "Member contributions, 4% of $72,000 $2,880",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Labelled illustration contribution rate for Quinn, member and employer, not a statutory rate."
+      }
+    },
+    {
+      "id": "f6c7e3bf32d3",
+      "value": "$72,000",
+      "context": "Member contributions, 4% of $72,000 $2,880",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Labelled illustration earnings for Morgan and Quinn, treated as earned income."
+      }
+    },
+    {
+      "id": "6d2f12c1221e",
+      "value": "$2,880",
+      "context": "Member contributions, 4% of $72,000 $2,880",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 0.04*72000=2880, each side of Quinn's illustration."
+      }
+    },
+    {
+      "id": "d77ffb5097a0",
+      "value": "4%",
+      "context": "Employer contributions, 4% of $72,000 $2,880",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Labelled illustration contribution rate for Quinn, member and employer, not a statutory rate."
+      }
+    },
+    {
+      "id": "13f051764265",
+      "value": "$72,000",
+      "context": "Employer contributions, 4% of $72,000 $2,880",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Labelled illustration earnings for Morgan and Quinn, treated as earned income."
+      }
+    },
+    {
+      "id": "e3bc261a4ed5",
+      "value": "$2,880",
+      "context": "Employer contributions, 4% of $72,000 $2,880",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 0.04*72000=2880, each side of Quinn's illustration."
+      }
+    },
+    {
+      "id": "308ff0cf054e",
+      "value": "$5,760",
+      "context": "2026 pension credit, and the pension adjustment $5,760",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 2880+2880=5760 money-purchase pension credit."
+      }
+    },
+    {
+      "id": "f346294b0e25",
+      "value": "$12,960",
+      "context": "New 2027 room, $12,960 minus $5,760 $7,200",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 9*1440=12960, and 0.18*72000=12960."
+      }
+    },
+    {
+      "id": "19810408e47c",
+      "value": "$5,760",
+      "context": "New 2027 room, $12,960 minus $5,760 $7,200",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 2880+2880=5760 money-purchase pension credit."
+      }
+    },
+    {
+      "id": "297d04f3f2c5",
+      "value": "$7,200",
+      "context": "New 2027 room, $12,960 minus $5,760 $7,200",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 12960-5760=7200 new 2027 room."
+      }
+    },
+    {
+      "id": "54912ae4407f",
+      "value": "2%",
+      "context": "Same illustration earnings, two pension adjustments: Morgan accrues 2% of $72,000, so the 2026 defined-benefit credit is $12,360 and new 2027 RRSP room is $600.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Labelled illustration benefit rate for Morgan, not a statutory rate."
+      }
+    },
+    {
+      "id": "9c9312fac4d3",
+      "value": "$72,000,",
+      "context": "Same illustration earnings, two pension adjustments: Morgan accrues 2% of $72,000, so the 2026 defined-benefit credit is $12,360 and new 2027 RRSP room is $600.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Labelled illustration earnings for Morgan and Quinn, treated as earned income."
+      }
+    },
+    {
+      "id": "8f4729e8acb0",
+      "value": "$12,360",
+      "context": "Same illustration earnings, two pension adjustments: Morgan accrues 2% of $72,000, so the 2026 defined-benefit credit is $12,360 and new 2027 RRSP room is $600.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: (9*1440)-600=12360 defined-benefit pension credit."
+      }
+    },
+    {
+      "id": "0a3ec273d869",
+      "value": "$600",
+      "context": "Same illustration earnings, two pension adjustments: Morgan accrues 2% of $72,000, so the 2026 defined-benefit credit is $12,360 and new 2027 RRSP room is $600.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 12960-12360=600 new 2027 room, equal to the $600 offset."
+      }
+    },
+    {
+      "id": "8d9c78f95ae9",
+      "value": "4%",
+      "context": "Quinn contributes 4% and the employer contributes 4%, so the 2026 money-purchase credit is $5,760 and new 2027 RRSP room is $7,200.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Labelled illustration contribution rate for Quinn, member and employer, not a statutory rate."
+      }
+    },
+    {
+      "id": "ba0739ffeba8",
+      "value": "$5,760",
+      "context": "Quinn contributes 4% and the employer contributes 4%, so the 2026 money-purchase credit is $5,760 and new 2027 RRSP room is $7,200.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 2880+2880=5760 money-purchase pension credit."
+      }
+    },
+    {
+      "id": "33c563bf4c64",
+      "value": "$7,200",
+      "context": "Quinn contributes 4% and the employer contributes 4%, so the 2026 money-purchase credit is $5,760 and new 2027 RRSP room is $7,200.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 12960-5760=7200 new 2027 room."
+      }
+    },
+    {
+      "id": "d7be1d2b5676",
+      "value": "$600",
+      "context": "The $600 Morgan has left is the offset in the defined-benefit formula, not a coincidence of the earnings chosen.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4084/pension-adjustment-guide.html",
+      "sourceName": "CRA Guide T4084",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "The defined-benefit pension credit is (9 x benefit earned) - $600. The guide says the offset leaves most members at least $600 of room for the following year."
+      }
+    },
+    {
+      "id": "465bcb25bc1e",
+      "value": "2%",
+      "context": "Morgan's benefit is 2% of $72,000, which is $1,440.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Labelled illustration benefit rate for Morgan, not a statutory rate."
+      }
+    },
+    {
+      "id": "ec4dc18e6696",
+      "value": "$72,000,",
+      "context": "Morgan's benefit is 2% of $72,000, which is $1,440.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Labelled illustration earnings for Morgan and Quinn, treated as earned income."
+      }
+    },
+    {
+      "id": "3f23a1300f4f",
+      "value": "$1,440",
+      "context": "Morgan's benefit is 2% of $72,000, which is $1,440.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 0.02*72000=1440 benefit earned in the illustration."
+      }
+    },
+    {
+      "id": "02051be6f5cf",
+      "value": "$1,440",
+      "context": "Nine times $1,440 is $12,960.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 0.02*72000=1440 benefit earned in the illustration."
+      }
+    },
+    {
+      "id": "9932cf005bfc",
+      "value": "$12,960",
+      "context": "Nine times $1,440 is $12,960.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 9*1440=12960, and 0.18*72000=12960."
+      }
+    },
+    {
+      "id": "4fb408efe9db",
+      "value": "$600",
+      "context": "Subtracting the $600 offset leaves a pension credit of $12,360.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4084/pension-adjustment-guide.html",
+      "sourceName": "CRA Guide T4084",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "The defined-benefit pension credit is (9 x benefit earned) - $600. The guide says the offset leaves most members at least $600 of room for the following year."
+      }
+    },
+    {
+      "id": "88dafa2f5d60",
+      "value": "$12,360",
+      "context": "Subtracting the $600 offset leaves a pension credit of $12,360.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: (9*1440)-600=12360 defined-benefit pension credit."
+      }
+    },
+    {
+      "id": "cd658e555a14",
+      "value": "$72,000",
+      "context": "Eighteen percent of the same $72,000 is also $12,960.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Labelled illustration earnings for Morgan and Quinn, treated as earned income."
+      }
+    },
+    {
+      "id": "04353fd57e91",
+      "value": "$12,960",
+      "context": "Eighteen percent of the same $72,000 is also $12,960.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 9*1440=12960, and 0.18*72000=12960."
+      }
+    },
+    {
+      "id": "0404d8ae1e61",
+      "value": "$600",
+      "context": "Subtracting the credit leaves $600 of new room.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 12960-12360=600 new 2027 room, equal to the $600 offset."
+      }
+    },
+    {
+      "id": "f2c2f4dde171",
+      "value": "2%",
+      "context": "That is what the offset is for, on the words in T4084 : a defined-benefit member whose accrual is 2% of earnings, and whose 18% has not hit the dollar limit, is left with the offset.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Labelled illustration benefit rate for Morgan, not a statutory rate."
+      }
+    },
+    {
+      "id": "3de55769cbc1",
+      "value": "18%",
+      "context": "That is what the offset is for, on the words in T4084 : a defined-benefit member whose accrual is 2% of earnings, and whose 18% has not hit the dollar limit, is left with the offset.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributions-affect-your-rrsp-prpp-deduction-limit.html",
+      "sourceName": "CRA RRSP deduction-limit page",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "New room uses 18% of the previous year's earned income, capped by the annual RRSP limit. T4084 describes the same 18% overall limit."
+      }
+    },
+    {
+      "id": "b5207d0daf97",
+      "value": "$600",
+      "context": "A lower accrual rate would leave more than $600.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4084/pension-adjustment-guide.html",
+      "sourceName": "CRA Guide T4084",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "The $600 offset in the defined-benefit pension-credit formula."
+      }
+    },
+    {
+      "id": "7d4c08359aac",
+      "value": "$1,440",
+      "context": "The $1,440 benefit is under the 2026 defined-benefit limit of $3,932.22, so this illustration does not test that ceiling.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 0.02*72000=1440 benefit earned in the illustration."
+      }
+    },
+    {
+      "id": "7b4010c89349",
+      "value": "$3,932.22",
+      "context": "The $1,440 benefit is under the 2026 defined-benefit limit of $3,932.22, so this illustration does not test that ceiling.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "CRA limits table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "2026 defined-benefit limit is $3,932.22."
+      }
+    },
+    {
+      "id": "cb9a45d67d2c",
+      "value": "4%",
+      "context": "Quinn's 4% plus 4% is $2,880 plus $2,880, which is $5,760.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Labelled illustration contribution rate for Quinn, member and employer, not a statutory rate."
+      }
+    },
+    {
+      "id": "c3d222b7d232",
+      "value": "$2,880",
+      "context": "Quinn's 4% plus 4% is $2,880 plus $2,880, which is $5,760.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 0.04*72000=2880, each side of Quinn's illustration."
+      }
+    },
+    {
+      "id": "123db7df07a1",
+      "value": "$2,880,",
+      "context": "Quinn's 4% plus 4% is $2,880 plus $2,880, which is $5,760.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 0.04*72000=2880, each side of Quinn's illustration."
+      }
+    },
+    {
+      "id": "baba417811bf",
+      "value": "$5,760",
+      "context": "Quinn's 4% plus 4% is $2,880 plus $2,880, which is $5,760.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 2880+2880=5760 money-purchase pension credit."
+      }
+    },
+    {
+      "id": "20216c198df0",
+      "value": "$12,960",
+      "context": "New room is $12,960 minus $5,760, which is $7,200.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 9*1440=12960, and 0.18*72000=12960."
+      }
+    },
+    {
+      "id": "7a204a230bb8",
+      "value": "$5,760,",
+      "context": "New room is $12,960 minus $5,760, which is $7,200.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 2880+2880=5760 money-purchase pension credit."
+      }
+    },
+    {
+      "id": "158b89ae9274",
+      "value": "$7,200",
+      "context": "New room is $12,960 minus $5,760, which is $7,200.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 12960-5760=7200 new 2027 room."
+      }
+    },
+    {
+      "id": "461e7dfed79d",
+      "value": "$6,600",
+      "context": "Quinn keeps $6,600 more new room than Morgan.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 7200-600=6600, Quinn's new room minus Morgan's."
+      }
+    },
+    {
+      "id": "06b2aa15132f",
+      "value": "$600",
+      "context": "That gap is our subtraction of $600 from $7,200.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 12960-12360=600 new 2027 room, equal to the $600 offset."
+      }
+    },
+    {
+      "id": "9ebc85669a80",
+      "value": "$7,200",
+      "context": "That gap is our subtraction of $600 from $7,200.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 12960-5760=7200 new 2027 room."
+      }
+    },
+    {
+      "id": "6e53586bd012",
+      "value": "$600",
+      "context": "It is not a statement that the defined-benefit pension is worth only $600.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 12960-12360=600 new 2027 room, equal to the $600 offset."
+      }
+    },
+    {
+      "id": "85455848ef6c",
+      "value": "$12,360",
+      "context": "Morgan's $12,360 and Quinn's $5,760 are already whole dollars, so the rounding rule does not move them.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: (9*1440)-600=12360 defined-benefit pension credit."
+      }
+    },
+    {
+      "id": "2468015c9a1a",
+      "value": "$5,760",
+      "context": "Morgan's $12,360 and Quinn's $5,760 are already whole dollars, so the rounding rule does not move them.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 2880+2880=5760 money-purchase pension credit."
+      }
+    },
+    {
+      "id": "6cd7ae1fba4a",
+      "value": "52",
+      "context": "If your own credit lands on a fraction of a dollar, the box 52 figure can be a dollar away from a calculator that keeps the cents.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4-statement-remuneration-paid.html",
+      "sourceName": "CRA T4 slip, box 52",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Box 52 is the pension adjustment. Line 20600 tells the reader to enter box 52."
+      }
+    },
+    {
+      "id": "fe478fcc237d",
+      "value": "52",
+      "context": "The T4 page says the CRA uses box 52 to calculate the limit for next year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4-statement-remuneration-paid.html",
+      "sourceName": "CRA T4 slip, box 52",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Box 52 is the pension adjustment. Line 20600 tells the reader to enter box 52."
+      }
+    },
+    {
+      "id": "2ae8a65317f4",
+      "value": "$33,810",
+      "context": "The deduction-limit page states that 2026 annual RRSP limit as $33,810.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "CRA limits table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "2026 RRSP dollar limit is $33,810. The deduction-limit page states the same 2026 figure."
+      }
+    },
+    {
+      "id": "f0a816fc9b06",
+      "value": "$72,000",
+      "context": "In the illustration, $72,000 of earnings and a 2% defined-benefit accrual produce a $12,360 adjustment and $600 of new 2027 room.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Labelled illustration earnings for Morgan and Quinn, treated as earned income."
+      }
+    },
+    {
+      "id": "1494a97ebffb",
+      "value": "2%",
+      "context": "In the illustration, $72,000 of earnings and a 2% defined-benefit accrual produce a $12,360 adjustment and $600 of new 2027 room.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Labelled illustration benefit rate for Morgan, not a statutory rate."
+      }
+    },
+    {
+      "id": "0ba3ab45612d",
+      "value": "$12,360",
+      "context": "In the illustration, $72,000 of earnings and a 2% defined-benefit accrual produce a $12,360 adjustment and $600 of new 2027 room.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: (9*1440)-600=12360 defined-benefit pension credit."
+      }
+    },
+    {
+      "id": "5954d785149d",
+      "value": "$600",
+      "context": "In the illustration, $72,000 of earnings and a 2% defined-benefit accrual produce a $12,360 adjustment and $600 of new 2027 room.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 12960-12360=600 new 2027 room, equal to the $600 offset."
+      }
+    },
+    {
+      "id": "77eb9dd40719",
+      "value": "4%",
+      "context": "The same earnings and 4% plus 4% money-purchase contributions produce a $5,760 adjustment and $7,200 of new 2027 room.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Labelled illustration contribution rate for Quinn, member and employer, not a statutory rate."
+      }
+    },
+    {
+      "id": "08147ad541fd",
+      "value": "$5,760",
+      "context": "The same earnings and 4% plus 4% money-purchase contributions produce a $5,760 adjustment and $7,200 of new 2027 room.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 2880+2880=5760 money-purchase pension credit."
+      }
+    },
+    {
+      "id": "3eb50e9d88d7",
+      "value": "$7,200",
+      "context": "The same earnings and 4% plus 4% money-purchase contributions produce a $5,760 adjustment and $7,200 of new 2027 room.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 12960-5760=7200 new 2027 room."
+      }
+    },
+    {
+      "id": "179ae2c4c295",
+      "value": "52",
+      "context": "What if box 52 is blank?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4-statement-remuneration-paid.html",
+      "sourceName": "CRA T4 slip, box 52",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Box 52 is the pension adjustment. Line 20600 tells the reader to enter box 52."
+      }
+    },
+    {
+      "id": "bfdd90df9a17",
+      "value": "52",
+      "context": "T4084 tells the employer to leave box 52 blank when the adjustment is zero.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4-statement-remuneration-paid.html",
+      "sourceName": "CRA T4 slip, box 52",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Box 52 is the pension adjustment. Line 20600 tells the reader to enter box 52."
+      }
+    },
+    {
+      "id": "3589f895c8d4",
+      "value": "$12,360",
+      "context": "Do not subtract your contributions a second time from the $12,360 in the illustration.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: (9*1440)-600=12360 defined-benefit pension credit."
+      }
+    }
+  ]
+}
