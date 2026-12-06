@@ -894,12 +894,12 @@ export const HUB_CONTENT: Record<string, HubContent> = {
   },
   "earning-more/career-employment-rights": {
     intro: [
-      "Employment standards set the minimums every employer must meet: overtime, statutory holiday pay, vacation, notice of termination and more. They are set by each province, or federally for federally regulated workplaces, so the rules depend on where and for whom you work.",
-      "Guides in this hub will explain those minimums with each province's own rules linked, starting with the largest provinces. Until they're published, the Employee hub covers severance negotiation and overtime pay.",
-      "New guides are being added to this hub.",
+      "Employment standards set the minimums every employer must meet: vacation pay, overtime, statutory holiday pay, notice of termination and, where the statute has one, a separate severance amount. They are set by each province, or federally for federally regulated workplaces, so the rules depend on where and for whom you work.",
+      "Start with vacation pay, which is a percentage of wages with different steps federally and in the provinces whose pages are cited, then termination notice and pay, which compares the federal, Ontario, British Columbia and Alberta week counts. Overtime, stat holiday pay and how to negotiate above the statutory floor stay in the Employee hub.",
+      "A contract or collective agreement can require more than the statute. The guides do not fill a province whose own page was not read.",
     ],
-    decisions: ["Am I owed overtime?", "What is statutory holiday pay?", "How much notice or severance am I owed?", "What must a job posting disclose?"],
-    startHere: [],
+    decisions: ["How much vacation pay am I owed?", "Am I owed overtime?", "What is statutory holiday pay?", "How much notice or termination pay am I owed?", "What must a job posting disclose?"],
+    startHere: ["vacation-pay-canada", "termination-pay-notice-canada"],
   },
   "earning-more/creator-online-income": {
     intro: [

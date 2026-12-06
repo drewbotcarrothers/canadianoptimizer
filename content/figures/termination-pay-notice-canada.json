@@ -1,0 +1,1206 @@
+{
+  "slug": "termination-pay-notice-canada",
+  "publishDate": "2026-12-06",
+  "figures": [
+    {
+      "id": "caf940443d34",
+      "value": "$2.5 million",
+      "context": "Ontario severance pay is a second amount, only at five or more years and only if the employer's global payroll is at least $2.5 million or a permanent closure severs 50 or more people in six months.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/severance-pay",
+      "sourceName": "Ontario ESA guide: severance pay",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Fetched 2026-12-06. Ontario ESA guide: severance pay states $2.5 million for this rule."
+      }
+    },
+    {
+      "id": "0d9ef3a55d74",
+      "value": "50",
+      "context": "Ontario severance pay is a second amount, only at five or more years and only if the employer's global payroll is at least $2.5 million or a permanent closure severs 50 or more people in six months.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/severance-pay",
+      "sourceName": "Ontario ESA guide: severance pay",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Fetched 2026-12-06. Ontario ESA guide: severance pay states 50 for this rule."
+      }
+    },
+    {
+      "id": "0f96f1c503dc",
+      "value": "26",
+      "context": "The cap the guide prints is 26 weeks.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/severance-pay",
+      "sourceName": "Ontario ESA guide: severance pay",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Fetched 2026-12-06. Ontario ESA guide: severance pay states 26 for this rule."
+      }
+    },
+    {
+      "id": "f4497fde2b7c",
+      "value": "10",
+      "context": "Alberta's Code notice also reaches eight weeks, at 10 years, and the Alberta page says common-law severance is not required by the Code.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/employment-standards-termination-and-lay-off",
+      "sourceName": "Alberta: termination and lay-off",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Fetched 2026-12-06. Alberta: termination and lay-off states 10 for this rule."
+      }
+    },
+    {
+      "id": "3565c7a7b5e9",
+      "value": "$860",
+      "context": "The labelled illustration uses $860 a week and four years of service so those differences show up in dollars.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Labelled illustration amount, not a published statistic."
+      }
+    },
+    {
+      "id": "8b9e13f9f1ba",
+      "value": "50",
+      "context": "Do not apply the Ontario 50-person table to a federal employer.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/termination-employment",
+      "sourceName": "Ontario ESA guide: termination of employment",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Fetched 2026-12-06. Ontario ESA guide: termination of employment states 50 for this rule."
+      }
+    },
+    {
+      "id": "a09ab62d90f1",
+      "value": "12",
+      "context": "For someone who does not work the same hours every week, regular wages for a regular work week are the average regular wages in the weeks worked during the 12 weeks before the notice.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/termination-employment",
+      "sourceName": "Ontario ESA guide: termination of employment",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Fetched 2026-12-06. Ontario ESA guide: termination of employment states 12 for this rule."
+      }
+    },
+    {
+      "id": "6b0ef164a906",
+      "value": "13",
+      "context": "The guide says a temporary layoff can last not more than 13 weeks in any period of 20 consecutive weeks, or more than 13 weeks but less than 35 weeks in any period of 52 consecutive weeks where a further condition in the guide is met.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/termination-employment",
+      "sourceName": "Ontario ESA guide: termination of employment",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Fetched 2026-12-06. Ontario ESA guide: termination of employment states 13 for this rule."
+      }
+    },
+    {
+      "id": "966ed3100139",
+      "value": "20",
+      "context": "The guide says a temporary layoff can last not more than 13 weeks in any period of 20 consecutive weeks, or more than 13 weeks but less than 35 weeks in any period of 52 consecutive weeks where a further condition in the guide is met.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/termination-employment",
+      "sourceName": "Ontario ESA guide: termination of employment",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Fetched 2026-12-06. Ontario ESA guide: termination of employment states 20 for this rule."
+      }
+    },
+    {
+      "id": "2b091484f411",
+      "value": "35",
+      "context": "The guide says a temporary layoff can last not more than 13 weeks in any period of 20 consecutive weeks, or more than 13 weeks but less than 35 weeks in any period of 52 consecutive weeks where a further condition in the guide is met.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/termination-employment",
+      "sourceName": "Ontario ESA guide: termination of employment",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Fetched 2026-12-06. Ontario ESA guide: termination of employment states 35 for this rule."
+      }
+    },
+    {
+      "id": "af48f38ccc69",
+      "value": "52",
+      "context": "The guide says a temporary layoff can last not more than 13 weeks in any period of 20 consecutive weeks, or more than 13 weeks but less than 35 weeks in any period of 52 consecutive weeks where a further condition in the guide is met.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/termination-employment",
+      "sourceName": "Ontario ESA guide: termination of employment",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Fetched 2026-12-06. Ontario ESA guide: termination of employment states 52 for this rule."
+      }
+    },
+    {
+      "id": "2352775bdb9c",
+      "value": "50",
+      "context": "The guide says special rules may apply when the employment of 50 or more employees is terminated at the employer's establishment within a four-week period.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/termination-employment",
+      "sourceName": "Ontario ESA guide: termination of employment",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Fetched 2026-12-06. Ontario ESA guide: termination of employment states 50 for this rule."
+      }
+    },
+    {
+      "id": "8e65aaf0ed02",
+      "value": "50",
+      "context": "The notice is 8 weeks if 50 to 199 employees are terminated, 12 weeks if 200 to 499 are terminated, and 16 weeks if 500 or more are terminated.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/termination-employment",
+      "sourceName": "Ontario ESA guide: termination of employment",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Fetched 2026-12-06. Ontario ESA guide: termination of employment states 50 for this rule."
+      }
+    },
+    {
+      "id": "019c384001a8",
+      "value": "199",
+      "context": "The notice is 8 weeks if 50 to 199 employees are terminated, 12 weeks if 200 to 499 are terminated, and 16 weeks if 500 or more are terminated.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/termination-employment",
+      "sourceName": "Ontario ESA guide: termination of employment",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Fetched 2026-12-06. Ontario ESA guide: termination of employment states 199 for this rule."
+      }
+    },
+    {
+      "id": "5ad3c16b856e",
+      "value": "12",
+      "context": "The notice is 8 weeks if 50 to 199 employees are terminated, 12 weeks if 200 to 499 are terminated, and 16 weeks if 500 or more are terminated.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/termination-employment",
+      "sourceName": "Ontario ESA guide: termination of employment",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Fetched 2026-12-06. Ontario ESA guide: termination of employment states 12 for this rule."
+      }
+    },
+    {
+      "id": "dadc30d1b20e",
+      "value": "200",
+      "context": "The notice is 8 weeks if 50 to 199 employees are terminated, 12 weeks if 200 to 499 are terminated, and 16 weeks if 500 or more are terminated.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/termination-employment",
+      "sourceName": "Ontario ESA guide: termination of employment",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Fetched 2026-12-06. Ontario ESA guide: termination of employment states 200 for this rule."
+      }
+    },
+    {
+      "id": "d537a9e2af84",
+      "value": "499",
+      "context": "The notice is 8 weeks if 50 to 199 employees are terminated, 12 weeks if 200 to 499 are terminated, and 16 weeks if 500 or more are terminated.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/termination-employment",
+      "sourceName": "Ontario ESA guide: termination of employment",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Fetched 2026-12-06. Ontario ESA guide: termination of employment states 499 for this rule."
+      }
+    },
+    {
+      "id": "4d966d12f3de",
+      "value": "16",
+      "context": "The notice is 8 weeks if 50 to 199 employees are terminated, 12 weeks if 200 to 499 are terminated, and 16 weeks if 500 or more are terminated.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/termination-employment",
+      "sourceName": "Ontario ESA guide: termination of employment",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Fetched 2026-12-06. Ontario ESA guide: termination of employment states 16 for this rule."
+      }
+    },
+    {
+      "id": "0e21773bdba9",
+      "value": "500",
+      "context": "The notice is 8 weeks if 50 to 199 employees are terminated, 12 weeks if 200 to 499 are terminated, and 16 weeks if 500 or more are terminated.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/termination-employment",
+      "sourceName": "Ontario ESA guide: termination of employment",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Fetched 2026-12-06. Ontario ESA guide: termination of employment states 500 for this rule."
+      }
+    },
+    {
+      "id": "2e0040f22df9",
+      "value": "October 26, 2023",
+      "context": "The guide says that, effective October 26, 2023, an employee's home is included in the establishment for that count only when the employee works from home and does not work at any other location where the employer carries on business.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/termination-employment",
+      "sourceName": "Ontario ESA guide: termination of employment",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Fetched 2026-12-06. Ontario ESA guide: termination of employment states October 26, 2023 for this rule."
+      }
+    },
+    {
+      "id": "e2b389d56f66",
+      "value": "July 1, 2025",
+      "context": "It also says that, as of July 1, 2025, the employer gives affected employees the ministry's employment-services information sheet on the first day of the notice period.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/termination-employment",
+      "sourceName": "Ontario ESA guide: termination of employment",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Fetched 2026-12-06. Ontario ESA guide: termination of employment states July 1, 2025 for this rule."
+      }
+    },
+    {
+      "id": "e890794d6dbf",
+      "value": "$2.5 million",
+      "context": "The severance guide says an employee qualifies if employment is severed and the employee has worked for the employer for five or more years, counting all time in employment with that employer whether continuous or not and whether active or not, and the employer has a global payroll of at least $2.5 million, or severed the employment of 50 or more employees in a six-month period because all or part…",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/severance-pay",
+      "sourceName": "Ontario ESA guide: severance pay",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Fetched 2026-12-06. Ontario ESA guide: severance pay states $2.5 million for this rule."
+      }
+    },
+    {
+      "id": "5964d8566a7f",
+      "value": "50",
+      "context": "The severance guide says an employee qualifies if employment is severed and the employee has worked for the employer for five or more years, counting all time in employment with that employer whether continuous or not and whether active or not, and the employer has a global payroll of at least $2.5 million, or severed the employment of 50 or more employees in a six-month period because all or part…",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/severance-pay",
+      "sourceName": "Ontario ESA guide: severance pay",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Fetched 2026-12-06. Ontario ESA guide: severance pay states 50 for this rule."
+      }
+    },
+    {
+      "id": "c91130bf3899",
+      "value": "12",
+      "context": "The amount is the employee's regular wages for a regular work week, multiplied by completed years plus completed months of an incomplete year divided by 12.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/severance-pay",
+      "sourceName": "Ontario ESA guide: severance pay",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Fetched 2026-12-06. Ontario ESA guide: severance pay states 12 for this rule."
+      }
+    },
+    {
+      "id": "06f5ae552be1",
+      "value": "26",
+      "context": "The maximum the guide prints is 26 weeks.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/severance-pay",
+      "sourceName": "Ontario ESA guide: severance pay",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Fetched 2026-12-06. Ontario ESA guide: severance pay states 26 for this rule."
+      }
+    },
+    {
+      "id": "2e38bba04a16",
+      "value": "12",
+      "context": "The section 63 interpretation page prints the statute the same way: after three consecutive months, one week's wages; after 12 consecutive months, two weeks' wages; after three consecutive years, three weeks' wages plus one additional week for each additional year, to a maximum of eight weeks' wages.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/forms-resources/igm/esa-part-8-section-63",
+      "sourceName": "British Columbia: Employment Standards Act section 63",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Fetched 2026-12-06. British Columbia: Employment Standards Act section 63 states 12 for this rule."
+      }
+    },
+    {
+      "id": "b60c50d6a436",
+      "value": "48",
+      "context": "Final wages, which the public page says may include regular wages, overtime, statutory holiday pay, compensation for length of service and vacation pay, are due within 48 hours after the last day worked when the employer ends the employment, and within 6 days after the last day when the employee quits.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/termination/quit-fired",
+      "sourceName": "British Columbia: quitting or getting fired",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Fetched 2026-12-06. British Columbia: quitting or getting fired states 48 for this rule."
+      }
+    },
+    {
+      "id": "53eabf6479f6",
+      "value": "60",
+      "context": "If the employee cannot be located, the employer pays the Director of Employment Standards within 60 days of the wages becoming payable.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/termination/quit-fired",
+      "sourceName": "British Columbia: quitting or getting fired",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Fetched 2026-12-06. British Columbia: quitting or getting fired states 60 for this rule."
+      }
+    },
+    {
+      "id": "3a77adedc7c3",
+      "value": "50",
+      "context": "Group termination of 50 or more employees at a single location within a two-month period adds a written notice to each affected employee, the Minister of Labour and any trade union.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/termination/quit-fired",
+      "sourceName": "British Columbia: quitting or getting fired",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Fetched 2026-12-06. British Columbia: quitting or getting fired states 50 for this rule."
+      }
+    },
+    {
+      "id": "018874ce5f97",
+      "value": "90",
+      "context": "More than 90 days but less than 2 years is 1 week.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/employment-standards-termination-and-lay-off",
+      "sourceName": "Alberta: termination and lay-off",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Fetched 2026-12-06. Alberta: termination and lay-off states 90 for this rule."
+      }
+    },
+    {
+      "id": "0fc5c99ae25f",
+      "value": "10",
+      "context": "Eight years but less than 10 years is 6 weeks.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/employment-standards-termination-and-lay-off",
+      "sourceName": "Alberta: termination and lay-off",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Fetched 2026-12-06. Alberta: termination and lay-off states 10 for this rule."
+      }
+    },
+    {
+      "id": "00915511f753",
+      "value": "13",
+      "context": "If wages vary, the average is the last 13 weeks in which the employee actually worked, not necessarily 13 calendar weeks in a row.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/termination-employment",
+      "sourceName": "Ontario ESA guide: termination of employment",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Fetched 2026-12-06. Ontario ESA guide: termination of employment states 13 for this rule."
+      }
+    },
+    {
+      "id": "a70be56cf6f2",
+      "value": "90",
+      "context": "Just cause, 90 days or less, and the other cases the page lists do not require notice or termination pay.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/employment-standards-termination-and-lay-off",
+      "sourceName": "Alberta: termination and lay-off",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Fetched 2026-12-06. Alberta: termination and lay-off states 90 for this rule."
+      }
+    },
+    {
+      "id": "831e412851dc",
+      "value": "10",
+      "context": "Earnings must be paid within 10 calendar days after the end of the pay period in which termination occurred, or 31 calendar days after the last day of employment.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/employment-standards-termination-and-lay-off",
+      "sourceName": "Alberta: termination and lay-off",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Fetched 2026-12-06. Alberta: termination and lay-off states 10 for this rule."
+      }
+    },
+    {
+      "id": "526be12876fe",
+      "value": "31",
+      "context": "Earnings must be paid within 10 calendar days after the end of the pay period in which termination occurred, or 31 calendar days after the last day of employment.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/employment-standards-termination-and-lay-off",
+      "sourceName": "Alberta: termination and lay-off",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Fetched 2026-12-06. Alberta: termination and lay-off states 31 for this rule."
+      }
+    },
+    {
+      "id": "42e50986ee54",
+      "value": "12",
+      "context": "Ontario weeks are the individual scale, not the 8-week, 12-week or 16-week mass scale.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/termination-employment",
+      "sourceName": "Ontario ESA guide: termination of employment",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Fetched 2026-12-06. Ontario ESA guide: termination of employment states 12 for this rule."
+      }
+    },
+    {
+      "id": "8b84518b70ea",
+      "value": "16",
+      "context": "Ontario weeks are the individual scale, not the 8-week, 12-week or 16-week mass scale.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/termination-employment",
+      "sourceName": "Ontario ESA guide: termination of employment",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Fetched 2026-12-06. Ontario ESA guide: termination of employment states 16 for this rule."
+      }
+    },
+    {
+      "id": "c8d5b4e8aa43",
+      "value": "90",
+      "context": "Under three months Section 230's first step is not yet reached The guide's notice scale starts at three months No notice and no pay at three months or less No notice at 90 days or less",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/employment-standards-termination-and-lay-off",
+      "sourceName": "Alberta: termination and lay-off",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Fetched 2026-12-06. Alberta: termination and lay-off states 90 for this rule."
+      }
+    },
+    {
+      "id": "7a07d17e749b",
+      "value": "90",
+      "context": "Three months, under one year Two weeks 1 week 1 week 1 week after more than 90 days",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/employment-standards-termination-and-lay-off",
+      "sourceName": "Alberta: termination and lay-off",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Fetched 2026-12-06. Alberta: termination and lay-off states 90 for this rule."
+      }
+    },
+    {
+      "id": "0edb8c7e42d5",
+      "value": "10",
+      "context": "Eight years, under ten years Eight weeks 8 weeks 8 weeks 6 weeks until 10 years",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/employment-standards-termination-and-lay-off",
+      "sourceName": "Alberta: termination and lay-off",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Fetched 2026-12-06. Alberta: termination and lay-off states 10 for this rule."
+      }
+    },
+    {
+      "id": "1aa5b6a831d3",
+      "value": "26",
+      "context": "Ontario and British Columbia move almost in step on this individual scale, and then diverge on the second payment: Ontario severance pay can add as many as 26 weeks after five years if the payroll or closure test is met, and British Columbia's public page does not add a Code severance amount on top of compensation for length of service.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/severance-pay",
+      "sourceName": "Ontario ESA guide: severance pay",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Fetched 2026-12-06. Ontario ESA guide: severance pay states 26 for this rule."
+      }
+    },
+    {
+      "id": "b72be82cdc37",
+      "value": "$860",
+      "context": "What do four years and an $860 week produce under each statute?",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Labelled illustration amount, not a published statistic."
+      }
+    },
+    {
+      "id": "57f54f3bcdf5",
+      "value": "$860",
+      "context": "The regular weekly wage of $860 was chosen so the arithmetic is exact.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Labelled illustration amount, not a published statistic."
+      }
+    },
+    {
+      "id": "dbdd5d812f75",
+      "value": "$860",
+      "context": "It assumes a regular week is five equal days, so one regular day is one fifth of $860.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Labelled illustration amount, not a published statistic."
+      }
+    },
+    {
+      "id": "7d829c3d1838",
+      "value": "$860",
+      "context": "Labelled illustration, not a termination letter: four years at a regular week of $860 is four weeks of notice under the federal scale, the Ontario scale, the British Columbia scale and the Alberta scale, which is $3,440 if the week is paid out and the week's pay is $860.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Labelled illustration amount, not a published statistic."
+      }
+    },
+    {
+      "id": "51c7e5af2242",
+      "value": "$3,440",
+      "context": "Labelled illustration, not a termination letter: four years at a regular week of $860 is four weeks of notice under the federal scale, the Ontario scale, the British Columbia scale and the Alberta scale, which is $3,440 if the week is paid out and the week's pay is $860.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Recomputed in checker-a/recheck.py on 2026-12-06 from the labelled inputs (wage base $52,000, or week $860 and a five-day week). $3,440 matches that arithmetic."
+      }
+    },
+    {
+      "id": "cf10eeef0b39",
+      "value": "$172,",
+      "context": "Federal severance on the same facts is eight days at $172, or $1,376, because that is greater than five days.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Recomputed in checker-a/recheck.py on 2026-12-06 from the labelled inputs (wage base $52,000, or week $860 and a five-day week). $172, matches that arithmetic."
+      }
+    },
+    {
+      "id": "ca6434edabc2",
+      "value": "$1,376,",
+      "context": "Federal severance on the same facts is eight days at $172, or $1,376, because that is greater than five days.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Recomputed in checker-a/recheck.py on 2026-12-06 from the labelled inputs (wage base $52,000, or week $860 and a five-day week). $1,376, matches that arithmetic."
+      }
+    },
+    {
+      "id": "a9a030b4b555",
+      "value": "$4,816",
+      "context": "The two federal amounts together are $4,816 before any vacation pay still owing.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Recomputed in checker-a/recheck.py on 2026-12-06 from the labelled inputs (wage base $52,000, or week $860 and a five-day week). $4,816 matches that arithmetic."
+      }
+    },
+    {
+      "id": "c312ebe0832b",
+      "value": "$860,",
+      "context": "Illustration: four years, regular week of $860, notice paid out",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Labelled illustration amount, not a published statistic."
+      }
+    },
+    {
+      "id": "e36075644f46",
+      "value": "$860",
+      "context": "One fifth of the illustration week of $860 is $172.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Labelled illustration amount, not a published statistic."
+      }
+    },
+    {
+      "id": "778ddc70c3a8",
+      "value": "$172",
+      "context": "One fifth of the illustration week of $860 is $172.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Recomputed in checker-a/recheck.py on 2026-12-06 from the labelled inputs (wage base $52,000, or week $860 and a five-day week). $172 matches that arithmetic."
+      }
+    },
+    {
+      "id": "d70c32c3c9f3",
+      "value": "$860",
+      "context": "Four times $860 is $3,440 of wages in lieu if none of the notice is worked.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Labelled illustration amount, not a published statistic."
+      }
+    },
+    {
+      "id": "dbb53d147c97",
+      "value": "$3,440",
+      "context": "Four times $860 is $3,440 of wages in lieu if none of the notice is worked.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Recomputed in checker-a/recheck.py on 2026-12-06 from the labelled inputs (wage base $52,000, or week $860 and a five-day week). $3,440 matches that arithmetic."
+      }
+    },
+    {
+      "id": "b8be6aa3eef8",
+      "value": "$172",
+      "context": "Eight times $172 is $1,376.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Recomputed in checker-a/recheck.py on 2026-12-06 from the labelled inputs (wage base $52,000, or week $860 and a five-day week). $172 matches that arithmetic."
+      }
+    },
+    {
+      "id": "42092b6610ef",
+      "value": "$1,376",
+      "context": "Eight times $172 is $1,376.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Recomputed in checker-a/recheck.py on 2026-12-06 from the labelled inputs (wage base $52,000, or week $860 and a five-day week). $1,376 matches that arithmetic."
+      }
+    },
+    {
+      "id": "6aa05e01ca76",
+      "value": "$172",
+      "context": "Five times $172 is $860.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Recomputed in checker-a/recheck.py on 2026-12-06 from the labelled inputs (wage base $52,000, or week $860 and a five-day week). $172 matches that arithmetic."
+      }
+    },
+    {
+      "id": "07eed5528981",
+      "value": "$860",
+      "context": "Five times $172 is $860.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Labelled illustration amount, not a published statistic."
+      }
+    },
+    {
+      "id": "fd493dab3aac",
+      "value": "$1,376",
+      "context": "The greater amount is $1,376.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Recomputed in checker-a/recheck.py on 2026-12-06 from the labelled inputs (wage base $52,000, or week $860 and a five-day week). $1,376 matches that arithmetic."
+      }
+    },
+    {
+      "id": "39d57c01181b",
+      "value": "$4,816",
+      "context": "Adding the wages in lieu and the severance gives $4,816.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Recomputed in checker-a/recheck.py on 2026-12-06 from the labelled inputs (wage base $52,000, or week $860 and a five-day week). $4,816 matches that arithmetic."
+      }
+    },
+    {
+      "id": "5240fbf75fc8",
+      "value": "$4,816",
+      "context": "It is not inside the $4,816.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Recomputed in checker-a/recheck.py on 2026-12-06 from the labelled inputs (wage base $52,000, or week $860 and a five-day week). $4,816 matches that arithmetic."
+      }
+    },
+    {
+      "id": "44e07be724c8",
+      "value": "$860,",
+      "context": "If the regular work week is the illustration's $860, termination pay is $3,440.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Labelled illustration amount, not a published statistic."
+      }
+    },
+    {
+      "id": "5110d2f66961",
+      "value": "$3,440",
+      "context": "If the regular work week is the illustration's $860, termination pay is $3,440.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Recomputed in checker-a/recheck.py on 2026-12-06 from the labelled inputs (wage base $52,000, or week $860 and a five-day week). $3,440 matches that arithmetic."
+      }
+    },
+    {
+      "id": "390d19ed3acc",
+      "value": "$3,440",
+      "context": "Four per cent of the illustration termination pay of $3,440 is $137.60, which is the lower Ontario vacation percentage because the illustration employee has less than five years.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Recomputed in checker-a/recheck.py on 2026-12-06 from the labelled inputs (wage base $52,000, or week $860 and a five-day week). $3,440 matches that arithmetic."
+      }
+    },
+    {
+      "id": "d36e00759b3e",
+      "value": "$137.60",
+      "context": "Four per cent of the illustration termination pay of $3,440 is $137.60, which is the lower Ontario vacation percentage because the illustration employee has less than five years.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Recomputed in checker-a/recheck.py on 2026-12-06 from the labelled inputs (wage base $52,000, or week $860 and a five-day week). $137.60 matches that arithmetic."
+      }
+    },
+    {
+      "id": "4028eec61969",
+      "value": "$137.60",
+      "context": "That $137.60 is vacation pay, not more notice.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Recomputed in checker-a/recheck.py on 2026-12-06 from the labelled inputs (wage base $52,000, or week $860 and a five-day week). $137.60 matches that arithmetic."
+      }
+    },
+    {
+      "id": "9427f19add14",
+      "value": "$860",
+      "context": "If termination pay is the wages for regular hours through that notice, and the week does not vary, four times $860 is $3,440.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Labelled illustration amount, not a published statistic."
+      }
+    },
+    {
+      "id": "6e8c387eff33",
+      "value": "$3,440",
+      "context": "If termination pay is the wages for regular hours through that notice, and the week does not vary, four times $860 is $3,440.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Recomputed in checker-a/recheck.py on 2026-12-06 from the labelled inputs (wage base $52,000, or week $860 and a five-day week). $3,440 matches that arithmetic."
+      }
+    },
+    {
+      "id": "d2398938ceb3",
+      "value": "$860",
+      "context": "If the last 8 weeks contain only the illustration wage, eight times $860 is $6,880, and $6,880 divided by 8 is $860.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Labelled illustration amount, not a published statistic."
+      }
+    },
+    {
+      "id": "dad74dd4f00e",
+      "value": "$6,880,",
+      "context": "If the last 8 weeks contain only the illustration wage, eight times $860 is $6,880, and $6,880 divided by 8 is $860.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Recomputed in checker-a/recheck.py on 2026-12-06 from the labelled inputs (wage base $52,000, or week $860 and a five-day week). $6,880, matches that arithmetic."
+      }
+    },
+    {
+      "id": "159acd70cf5c",
+      "value": "$6,880",
+      "context": "If the last 8 weeks contain only the illustration wage, eight times $860 is $6,880, and $6,880 divided by 8 is $860.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Recomputed in checker-a/recheck.py on 2026-12-06 from the labelled inputs (wage base $52,000, or week $860 and a five-day week). $6,880 matches that arithmetic."
+      }
+    },
+    {
+      "id": "50ccb4648e65",
+      "value": "$3,440",
+      "context": "Four weeks at that week's pay is $3,440.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Recomputed in checker-a/recheck.py on 2026-12-06 from the labelled inputs (wage base $52,000, or week $860 and a five-day week). $3,440 matches that arithmetic."
+      }
+    },
+    {
+      "id": "c9e74ecc41a3",
+      "value": "$3,440",
+      "context": "The illustration's $3,440 is four weeks at $860.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Recomputed in checker-a/recheck.py on 2026-12-06 from the labelled inputs (wage base $52,000, or week $860 and a five-day week). $3,440 matches that arithmetic."
+      }
+    },
+    {
+      "id": "69873e83115b",
+      "value": "$860",
+      "context": "The illustration's $3,440 is four weeks at $860.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Labelled illustration amount, not a published statistic."
+      }
+    },
+    {
+      "id": "664c91aa3947",
+      "value": "$1,376",
+      "context": "The illustration's extra $1,376 is federal severance only.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 a (fresh, not the drafter)",
+        "note": "Recomputed in checker-a/recheck.py on 2026-12-06 from the labelled inputs (wage base $52,000, or week $860 and a five-day week). $1,376 matches that arithmetic."
+      }
+    }
+  ]
+}
