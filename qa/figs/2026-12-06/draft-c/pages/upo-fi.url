@@ -1,0 +1,9 @@
+https://www.unclaimedproperties.bankofcanada.ca/app/fi-bank-balances
+chrome_exit: 0
+fetched: 2026-12-06T12:15:27Z
+bytes: 19848
+stderr_tail: ktop/DBus: unknown error type: 
+[3078:3101:1206/121527.179234:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[3078:3078:1206/121527.185824:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+
+method: headless chrome dump-dom
