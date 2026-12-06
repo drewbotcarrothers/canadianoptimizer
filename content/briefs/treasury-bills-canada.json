@@ -17,8 +17,8 @@
   "ebook": "investing-guide",
   "publishDate": "2026-12-06",
   "agentChecks": {
-    "2a": { "pass": true, "by": "drafter b", "on": "2026-12-06", "note": "The opening paragraph and every question heading start with the answer: discount security, auction terms, who bids, retail access, yield formula, interest treatment, and which yield series is which." },
-    "4a": { "pass": true, "by": "drafter b", "on": "2026-12-06", "note": "No invented quotes, experience, tests, or statistics. The $10,000 face amount and the after-tax yield are labelled illustrations. Auction figures are the Bank of Canada results read December 6, 2026." },
-    "6a": { "pass": null, "by": "drafter b", "on": "2026-12-06", "note": "Not a money page. No picks and no offer markers." }
+    "2a": { "pass": true, "by": "cloud checker 2026-12-06 b (fresh)", "on": "2026-12-06", "note": "The paragraph under the hook answers what a treasury bill is and how a retail buyer gets one. Each question heading opens with the direct answer: auction categories, who bids, retail access, the yield formula, interest on the 2025 instruction, the contract differences, and which yield series is which." },
+    "4a": { "pass": true, "by": "cloud checker 2026-12-06 b (fresh)", "on": "2026-12-06", "note": "No first-person experience, no invented quotes, tests, or statistics. The $10,000 face amount, $9,925.092 cost, and 2.417 percent after-tax yield are inside a labelled illustration. Auction figures match the December 1, 2026 results feed read today. Guide T4037 is named and not restated." },
+    "6a": { "pass": true, "by": "cloud checker 2026-12-06 b (fresh)", "on": "2026-12-06", "note": "Not a money page. No product picks, no offer markers, and no comparison that ranks a dealer or a fund." }
   }
 }

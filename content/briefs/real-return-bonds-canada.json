@@ -17,8 +17,8 @@
   "ebook": "investing-guide",
   "publishDate": "2026-12-06",
   "agentChecks": {
-    "2a": { "pass": true, "by": "drafter b", "on": "2026-12-06", "note": "The opening paragraph and every question heading start with the answer, including that issuance stopped on November 3, 2022, that outstanding bonds were not cancelled, and that the $392.40 illustration is not the amount to report." },
-    "4a": { "pass": true, "by": "drafter b", "on": "2026-12-06", "note": "No invented quotes, experience, or tests. The Fall Economic Statement sentence is quoted from the annex. The $10,000 principal, $392.40 change, and $54.94 tax are labelled illustrations and are not a completed Regulation 7001 computation." },
-    "6a": { "pass": null, "by": "drafter b", "on": "2026-12-06", "note": "Not a money page. No picks and no offer markers." }
+    "2a": { "pass": true, "by": "cloud checker 2026-12-06 b (fresh)", "on": "2026-12-06", "note": "The paragraph under the hook answers what the bond does and that issuance stopped. Each question heading opens with the direct answer, including the November 3, 2022 stoppage, that outstanding bonds were not cancelled, that the cash compensation is not tax-free until maturity in a taxable account, and that $392.40 is not the amount to report." },
+    "4a": { "pass": true, "by": "cloud checker 2026-12-06 b (fresh)", "on": "2026-12-06", "note": "No first-person experience, tests, or invented statistics. The Fall Economic Statement sentence matches the annex. The $10,000 principal, $392.40 change, and $54.94 tax are labelled illustrations and the page says $392.40 is not the Regulation 7001 amount. No CRA folio is invented." },
+    "6a": { "pass": true, "by": "cloud checker 2026-12-06 b (fresh)", "on": "2026-12-06", "note": "Not a money page. No fund is named, no fee is quoted, and there are no offer markers." }
   }
 }
