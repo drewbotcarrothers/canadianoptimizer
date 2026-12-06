@@ -1,0 +1,44 @@
+Independent recompute, checker-a, 2026-12-06
+wage base 52000; week 860; day 860/5 = 172.0
+4%=2080.0 6%=3120.0 8%=4160.0 2%=1040.0
+4 weeks=3440.0 8 days=1376.0 sum=4816.0 4% of termination pay=137.6 8*week=6880.0
+
+vacation-pay-canada: 12 derived rows
+  OK $2,080, -> 2080.0 expected 2080.0 via 52000 * 0.04
+  OK $3,120, -> 3120.0 expected 3120.0 via 52000 * 0.06
+  OK $4,160 -> 4160.0 expected 4160.0 via 52000 * 0.08
+  OK $1,040 -> 1040.0 expected 1040.0 via 52000 * 0.02
+  OK $2,080 -> 2080.0 expected 2080.0 via 52000 * 0.04
+  OK $3,120 -> 3120.0 expected 3120.0 via 52000 * 0.06
+  OK $4,160 -> 4160.0 expected 4160.0 via 52000 * 0.08
+  OK $1,040 -> 1040.0 expected 1040.0 via 52000 * 0.02
+  OK $2,080, -> 2080.0 expected 2080.0 via 52000 * 0.04
+  OK $3,120 -> 3120.0 expected 3120.0 via 52000 * 0.06
+  OK $2,080 -> 2080.0 expected 2080.0 via 52000 * 0.04
+  OK $1,040 -> 1040.0 expected 1040.0 via 52000 * 0.02
+
+termination-pay-notice-canada: 22 derived rows
+  OK $3,440 -> 3440.0 expected 3440.0 via 4 * 860
+  OK $172, -> 172.0 expected 172.0 via 860 / 5
+  OK $1,376, -> 1376.0 expected 1376.0 via 8 * (860 / 5)
+  OK $4,816 -> 4816.0 expected 4816.0 via (4 * 860) + (8 * 860 / 5)
+  OK $172 -> 172.0 expected 172.0 via 860 / 5
+  OK $3,440 -> 3440.0 expected 3440.0 via 4 * 860
+  OK $172 -> 172.0 expected 172.0 via 860 / 5
+  OK $1,376 -> 1376.0 expected 1376.0 via 8 * (860 / 5)
+  OK $172 -> 172.0 expected 172.0 via 860 / 5
+  OK $1,376 -> 1376.0 expected 1376.0 via 8 * (860 / 5)
+  OK $4,816 -> 4816.0 expected 4816.0 via (4 * 860) + (8 * 860 / 5)
+  OK $4,816 -> 4816.0 expected 4816.0 via (4 * 860) + (8 * 860 / 5)
+  OK $3,440 -> 3440.0 expected 3440.0 via 4 * 860
+  OK $3,440 -> 3440.0 expected 3440.0 via 4 * 860
+  OK $137.60 -> 137.6 expected 137.6 via (4 * 860) * 0.04
+  OK $137.60 -> 137.6 expected 137.6 via (4 * 860) * 0.04
+  OK $3,440 -> 3440.0 expected 3440.0 via 4 * 860
+  OK $6,880, -> 6880.0 expected 6880.0 via 8 * 860
+  OK $6,880 -> 6880.0 expected 6880.0 via 8 * 860
+  OK $3,440 -> 3440.0 expected 3440.0 via 4 * 860
+  OK $3,440 -> 3440.0 expected 3440.0 via 4 * 860
+  OK $1,376 -> 1376.0 expected 1376.0 via 8 * (860 / 5)
+
+PASS derived arithmetic
