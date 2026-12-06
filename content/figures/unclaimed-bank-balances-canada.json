@@ -12,10 +12,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank Act s.438: 10 years, payment not later than December 31, bank discharged."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank Act s.438: 10 years, payment not later than December 31, bank discharged. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -28,74 +28,74 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank Act s.438: 10 years, payment not later than December 31, bank discharged."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank Act s.438: 10 years, payment not later than December 31, bank discharged. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
-      "id": "c4ba48d25d0f",
-      "value": "$1,000",
-      "context": "A balance under $1,000 then stays payable for 40 years from the last activity.",
+      "id": "89af89272a37",
+      "value": "$1,000,",
+      "context": "If the amount paid was under $1,000, section 22 of the Bank of Canada Act ends the Bank's liability after 40 years.",
       "kind": "sourced",
       "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/b-2/section-22.html",
       "sourceName": "Bank of Canada Act, section 22",
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Section 22: amount paid less than $1,000, Bank not liable after at least 40 years. Confirmed on the consolidation current to 2026-11-12."
       }
     },
     {
-      "id": "cd0fa8ad4848",
+      "id": "05bb89b65d0a",
       "value": "40",
-      "context": "A balance under $1,000 then stays payable for 40 years from the last activity.",
+      "context": "If the amount paid was under $1,000, section 22 of the Bank of Canada Act ends the Bank's liability after 40 years.",
       "kind": "sourced",
       "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/b-2/section-22.html",
       "sourceName": "Bank of Canada Act, section 22",
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Section 22: at least 40 years for an amount under $1,000. Confirmed on the consolidation current to 2026-11-12."
       }
     },
     {
-      "id": "f27b4ecb5398",
+      "id": "ebe7f73cc321",
       "value": "$1,000",
-      "context": "A balance of $1,000 or more stays payable for 100 years from the day the Bank was paid.",
+      "context": "If it was $1,000 or more, liability ends 100 years after the Bank was paid.",
       "kind": "sourced",
       "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/b-2/section-22.html",
       "sourceName": "Bank of Canada Act, section 22",
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Section 22(1.3): $1,000 or more, not liable once at least 100 years have gone by since payment to the Bank."
       }
     },
     {
-      "id": "b4b21ab82aa3",
+      "id": "ad513a243230",
       "value": "100",
-      "context": "A balance of $1,000 or more stays payable for 100 years from the day the Bank was paid.",
+      "context": "If it was $1,000 or more, liability ends 100 years after the Bank was paid.",
       "kind": "sourced",
       "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/b-2/section-22.html",
       "sourceName": "Bank of Canada Act, section 22",
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Section 22(1.3): 100 years from payment to the Bank for an amount of $1,000 or more."
       }
     },
     {
@@ -108,10 +108,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -124,10 +124,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -140,10 +140,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -156,10 +156,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -172,10 +172,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank Act s.438: 10 years, payment not later than December 31, bank discharged."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank Act s.438: 10 years, payment not later than December 31, bank discharged. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -188,10 +188,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank Act s.438: 10 years, payment not later than December 31, bank discharged."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank Act s.438: 10 years, payment not later than December 31, bank discharged. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -204,10 +204,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank Act s.438: 10 years, payment not later than December 31, bank discharged."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank Act s.438: 10 years, payment not later than December 31, bank discharged. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -220,10 +220,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank Act s.438: 10 years, payment not later than December 31, bank discharged."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank Act s.438: 10 years, payment not later than December 31, bank discharged. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -236,10 +236,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Institutions page: inactive 10 years, transferred at year-end."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Institutions page: inactive 10 years, transferred at year-end. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -252,10 +252,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Info Source: custody after no activity for 10 years or more."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Info Source: custody after no activity for 10 years or more. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -268,10 +268,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -284,10 +284,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -300,10 +300,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank Act s.438: 10 years, payment not later than December 31, bank discharged."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank Act s.438: 10 years, payment not later than December 31, bank discharged. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -316,10 +316,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank of Canada Act consolidation header: current to 2026-11-12."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act consolidation header: current to 2026-11-12. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -332,10 +332,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -348,10 +348,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -364,10 +364,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -380,10 +380,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -396,10 +396,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -412,10 +412,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -428,10 +428,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -444,10 +444,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -460,10 +460,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -476,10 +476,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -492,10 +492,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Info Source sentence: less than $1,000 after 30 years unclaimed; more than $1,000 after 100 years. Not the test in s.22."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Info Source sentence: less than $1,000 after 30 years unclaimed; more than $1,000 after 100 years. Not the test in s.22. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -508,10 +508,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Info Source sentence: less than $1,000 after 30 years unclaimed; more than $1,000 after 100 years. Not the test in s.22."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Info Source sentence: less than $1,000 after 30 years unclaimed; more than $1,000 after 100 years. Not the test in s.22. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -524,10 +524,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Info Source sentence: less than $1,000 after 30 years unclaimed; more than $1,000 after 100 years. Not the test in s.22."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Info Source sentence: less than $1,000 after 30 years unclaimed; more than $1,000 after 100 years. Not the test in s.22. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -540,10 +540,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Info Source: less than $1,000 after 30 years unclaimed; more than $1,000 after 100 years. Differs from s.22."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Info Source: less than $1,000 after 30 years unclaimed; more than $1,000 after 100 years. Differs from s.22. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -556,10 +556,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Info Source: less than $1,000 after 30 years unclaimed; more than $1,000 after 100 years. Differs from s.22."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Info Source: less than $1,000 after 30 years unclaimed; more than $1,000 after 100 years. Differs from s.22. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -572,10 +572,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -588,10 +588,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -604,10 +604,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -620,10 +620,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Info Source: less than $1,000 after 30 years unclaimed; more than $1,000 after 100 years. Differs from s.22."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Info Source: less than $1,000 after 30 years unclaimed; more than $1,000 after 100 years. Differs from s.22. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -636,10 +636,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank Act s.438: 10 years, payment not later than December 31, bank discharged."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank Act s.438: 10 years, payment not later than December 31, bank discharged. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -652,10 +652,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -668,10 +668,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -681,13 +681,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Made-up last-activity date for the illustration. Not a real account."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Made-up last-activity date for the illustration. Not a real account. The post labels this date as a made-up illustration, not a published account or file."
       }
     },
     {
@@ -700,10 +700,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Info Source: less than $1,000 after 30 years unclaimed; more than $1,000 after 100 years. Differs from s.22."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Info Source: less than $1,000 after 30 years unclaimed; more than $1,000 after 100 years. Differs from s.22. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -716,10 +716,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank Act s.438: 10 years, payment not later than December 31, bank discharged."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank Act s.438: 10 years, payment not later than December 31, bank discharged. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -732,10 +732,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank Act s.438: 10 years, payment not later than December 31, bank discharged."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank Act s.438: 10 years, payment not later than December 31, bank discharged. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -748,10 +748,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -764,10 +764,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -780,10 +780,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -796,10 +796,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -812,10 +812,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -828,10 +828,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Info Source: less than $1,000 after 30 years unclaimed; more than $1,000 after 100 years. Differs from s.22."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Info Source: less than $1,000 after 30 years unclaimed; more than $1,000 after 100 years. Differs from s.22. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -844,10 +844,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Info Source: less than $1,000 after 30 years unclaimed; more than $1,000 after 100 years. Differs from s.22."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Info Source: less than $1,000 after 30 years unclaimed; more than $1,000 after 100 years. Differs from s.22. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -860,10 +860,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Info Source: less than $1,000 after 30 years unclaimed; more than $1,000 after 100 years. Differs from s.22."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Info Source: less than $1,000 after 30 years unclaimed; more than $1,000 after 100 years. Differs from s.22. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -876,10 +876,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Info Source: less than $1,000 after 30 years unclaimed; more than $1,000 after 100 years. Differs from s.22."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Info Source: less than $1,000 after 30 years unclaimed; more than $1,000 after 100 years. Differs from s.22. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -889,13 +889,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Made-up last-activity date for the illustration. Not a real account."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Made-up last-activity date for the illustration. Not a real account. The post labels this date as a made-up illustration, not a published account or file."
       }
     },
     {
@@ -905,13 +905,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Made-up last-activity date for the illustration. Not a real account."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Made-up last-activity date for the illustration. Not a real account. The post labels this date as a made-up illustration, not a published account or file."
       }
     },
     {
@@ -921,13 +921,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Made-up last-activity date for the illustration. Not a real account."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Made-up last-activity date for the illustration. Not a real account. The post labels this date as a made-up illustration, not a published account or file."
       }
     },
     {
@@ -937,13 +937,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Made-up last-activity date for the illustration. Not a real account."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Made-up last-activity date for the illustration. Not a real account. The post labels this date as a made-up illustration, not a published account or file."
       }
     },
     {
@@ -953,15 +953,15 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [
         "57e6940b5233"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "date(2016,6,1) plus 2 years; Bank Act s.439 two-year period. model.py"
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "date(2016,6,1) plus 2 years; Bank Act s.439 two-year period. model.py Recomputed in qa/figs/2026-12-06/checker-c/recheck.py (not the drafter model). Match."
       }
     },
     {
@@ -971,15 +971,15 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [
         "57e6940b5233"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "date(2016,6,1) plus 5 years; Bank Act s.439 five-year period. model.py"
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "date(2016,6,1) plus 5 years; Bank Act s.439 five-year period. model.py Recomputed in qa/figs/2026-12-06/checker-c/recheck.py (not the drafter model). Match."
       }
     },
     {
@@ -989,15 +989,15 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [
         "57e6940b5233"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "date(2016,6,1) plus 9 years; Bank Act s.439 nine-year period. model.py"
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "date(2016,6,1) plus 9 years; Bank Act s.439 nine-year period. model.py Recomputed in qa/figs/2026-12-06/checker-c/recheck.py (not the drafter model). Match."
       }
     },
     {
@@ -1010,10 +1010,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank Act s.438: 10 years, payment not later than December 31, bank discharged."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank Act s.438: 10 years, payment not later than December 31, bank discharged. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -1023,15 +1023,15 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [
         "57e6940b5233"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "date(2016,6,1) plus 10 years; Bank Act s.438. model.py"
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "date(2016,6,1) plus 10 years; Bank Act s.438. model.py Recomputed in qa/figs/2026-12-06/checker-c/recheck.py (not the drafter model). Match."
       }
     },
     {
@@ -1041,15 +1041,15 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [
         "57e6940b5233"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "December 31 of the year the 10-year mark falls (2026), the 'not later than December 31' payment day in s.438. model.py"
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "December 31 of the year the 10-year mark falls (2026), the 'not later than December 31' payment day in s.438. model.py Recomputed in qa/figs/2026-12-06/checker-c/recheck.py (not the drafter model). Match."
       }
     },
     {
@@ -1062,10 +1062,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -1078,10 +1078,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -1091,15 +1091,15 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [
         "57e6940b5233"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "date(2016,6,1) plus 40 years; Bank of Canada Act s.22 under-$1,000 clock from last activity. model.py"
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "date(2016,6,1) plus 40 years; Bank of Canada Act s.22 under-$1,000 clock from last activity. model.py Recomputed in qa/figs/2026-12-06/checker-c/recheck.py (not the drafter model). Match."
       }
     },
     {
@@ -1112,10 +1112,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -1125,15 +1125,15 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [
         "57e6940b5233"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "December 31 of the year the 10-year mark falls (2026), the 'not later than December 31' payment day in s.438. model.py"
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "December 31 of the year the 10-year mark falls (2026), the 'not later than December 31' payment day in s.438. model.py Recomputed in qa/figs/2026-12-06/checker-c/recheck.py (not the drafter model). Match."
       }
     },
     {
@@ -1146,10 +1146,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -1159,15 +1159,15 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [
         "57e6940b5233"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "December 31, 2026 plus 100 years; s.22 $1,000-or-more clock from the day paid to the Bank. model.py"
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "December 31, 2026 plus 100 years; s.22 $1,000-or-more clock from the day paid to the Bank. model.py Recomputed in qa/figs/2026-12-06/checker-c/recheck.py (not the drafter model). Match."
       }
     },
     {
@@ -1180,10 +1180,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -1196,10 +1196,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -1209,15 +1209,15 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [
         "57e6940b5233"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "date(2016,6,1) plus 40 years; Bank of Canada Act s.22 under-$1,000 clock from last activity. model.py"
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "date(2016,6,1) plus 40 years; Bank of Canada Act s.22 under-$1,000 clock from last activity. model.py Recomputed in qa/figs/2026-12-06/checker-c/recheck.py (not the drafter model). Match."
       }
     },
     {
@@ -1227,15 +1227,15 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [
         "57e6940b5233"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "December 31 of the calendar year in which the 40-year period expires (2056). s.22 pays the Receiver General within two months after that year-end. model.py"
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "December 31 of the calendar year in which the 40-year period expires (2056). s.22 pays the Receiver General within two months after that year-end. model.py Recomputed in qa/figs/2026-12-06/checker-c/recheck.py (not the drafter model). Match."
       }
     },
     {
@@ -1248,10 +1248,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -1264,10 +1264,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -1277,15 +1277,15 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [
         "57e6940b5233"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "December 31 of the year the 10-year mark falls (2026), the 'not later than December 31' payment day in s.438. model.py"
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "December 31 of the year the 10-year mark falls (2026), the 'not later than December 31' payment day in s.438. model.py Recomputed in qa/figs/2026-12-06/checker-c/recheck.py (not the drafter model). Match."
       }
     },
     {
@@ -1295,13 +1295,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Made-up last-activity date for the illustration. Not a real account."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Made-up last-activity date for the illustration. Not a real account. The post labels this date as a made-up illustration, not a published account or file."
       }
     },
     {
@@ -1314,10 +1314,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Search page: balances less than $2.00 are not searchable."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Search page: balances less than $2.00 are not searchable. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -1330,10 +1330,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Resources page: mail if over $5,000; documents within 12 months or the request is closed."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Resources page: mail if over $5,000; documents within 12 months or the request is closed. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -1346,10 +1346,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Resources page: mail if over $5,000; documents within 12 months or the request is closed."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Resources page: mail if over $5,000; documents within 12 months or the request is closed. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -1362,10 +1362,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Resources page: average processing time 120 days."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Resources page: average processing time 120 days. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -1378,10 +1378,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Inquiry form: response within 20 business days."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Inquiry form: response within 20 business days. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -1394,10 +1394,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Resources page: mail if over $5,000; documents within 12 months or the request is closed."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Resources page: mail if over $5,000; documents within 12 months or the request is closed. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -1410,10 +1410,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -1426,10 +1426,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -1442,10 +1442,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Alberta unclaimed-property page."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Alberta unclaimed-property page. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -1458,10 +1458,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Alberta unclaimed-property page."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Alberta unclaimed-property page. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -1474,10 +1474,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Alberta unclaimed-property page."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Alberta unclaimed-property page. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -1490,10 +1490,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Alberta unclaimed-property page."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Alberta unclaimed-property page. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -1506,10 +1506,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Alberta page: tangible property aggregate net value of $1,000 or more."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Alberta page: tangible property aggregate net value of $1,000 or more. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -1522,10 +1522,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Alberta unclaimed-property page."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Alberta unclaimed-property page. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -1538,10 +1538,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Alberta unclaimed-property page."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Alberta unclaimed-property page. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -1554,10 +1554,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Alberta unclaimed-property page."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Alberta unclaimed-property page. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -1570,10 +1570,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Alberta unclaimed-property page."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Alberta unclaimed-property page. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -1586,10 +1586,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Alberta unclaimed-property page."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Alberta unclaimed-property page. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -1602,10 +1602,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Alberta unclaimed-property page."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Alberta unclaimed-property page. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -1618,10 +1618,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Alberta unclaimed-property page."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Alberta unclaimed-property page. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -1634,10 +1634,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "B.C. page last updated August 28, 2025."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "B.C. page last updated August 28, 2025. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -1650,10 +1650,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Revenu Qu\u00e9bec claiming page prints form BD-81.1-V."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Revenu Qu\u00e9bec claiming page prints form BD-81.1-V. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -1666,10 +1666,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Revenu Qu\u00e9bec claiming page prints form BD-81.2-V."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Revenu Qu\u00e9bec claiming page prints form BD-81.2-V. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -1682,10 +1682,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Revenu Qu\u00e9bec claiming page prints form BD-81.3-V."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Revenu Qu\u00e9bec claiming page prints form BD-81.3-V. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -1698,10 +1698,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Revenu Qu\u00e9bec claiming page prints form BD-81.7-V."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Revenu Qu\u00e9bec claiming page prints form BD-81.7-V. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -1714,10 +1714,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Claiming page: less than $500 within 10 years of remittance to the Minister; $500 or more has no time limit."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Claiming page: less than $500 within 10 years of remittance to the Minister; $500 or more has no time limit. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -1730,10 +1730,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Claiming page: less than $500 within 10 years of remittance to the Minister; $500 or more has no time limit."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Claiming page: less than $500 within 10 years of remittance to the Minister; $500 or more has no time limit. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -1746,10 +1746,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Claiming page: less than $500 within 10 years of remittance to the Minister; $500 or more has no time limit."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Claiming page: less than $500 within 10 years of remittance to the Minister; $500 or more has no time limit. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -1762,10 +1762,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank Act s.438: 10 years, payment not later than December 31, bank discharged."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank Act s.438: 10 years, payment not later than December 31, bank discharged. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -1778,10 +1778,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -1794,10 +1794,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -1810,10 +1810,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -1826,10 +1826,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -1842,10 +1842,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -1858,10 +1858,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -1874,10 +1874,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank Act s.438: 10 years, payment not later than December 31, bank discharged."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank Act s.438: 10 years, payment not later than December 31, bank discharged. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     }
   ]

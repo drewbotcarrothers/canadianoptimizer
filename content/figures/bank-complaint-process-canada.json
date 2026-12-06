@@ -12,10 +12,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Regulations s.14: 56 days after the day the complaint is received."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Regulations s.14: 56 days after the day the complaint is received. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -28,10 +28,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Regulations s.14: 56 days after the day the complaint is received."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Regulations s.14: 56 days after the day the complaint is received. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -39,15 +39,15 @@
       "value": "56",
       "context": "You may go to the Ombudsman for Banking Services and Investments on the earlier of a written response that closes the file, or more than 56 calendar days since you filed.",
       "kind": "sourced",
-      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2021-181/section-14.html",
-      "sourceName": "Financial Consumer Protection Framework Regulations, section 14",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/complaints/file-complaint-financial-institution.html",
+      "sourceName": "FCAC: How to file a complaint with your bank",
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "The 56-day prescribed period in Regulations s.14. Nearby FCAC sentences use the same number with different surrounding words."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "The 'more than 56 calendar days since you filed' wording is on FCAC's how-to page, not in section 14. Section 14 says 56 days after the day of receipt."
       }
     },
     {
@@ -60,10 +60,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Regulations s.14: 56 days after the day the complaint is received."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Regulations s.14: 56 days after the day the complaint is received. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -71,47 +71,47 @@
       "value": "56",
       "context": "FCAC's consumer pages also say 56 days, with slightly different surrounding words.",
       "kind": "sourced",
-      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2021-181/section-14.html",
-      "sourceName": "Financial Consumer Protection Framework Regulations, section 14",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/complaints/file-complaint-financial-institution.html",
+      "sourceName": "FCAC: How to file a complaint with your bank",
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "The 56-day prescribed period in Regulations s.14. Nearby FCAC sentences use the same number with different surrounding words."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "FCAC's how-to page states the 56-day consumer wording. Re-pointed off the regulation, which does not mention FCAC's pages."
       }
     },
     {
-      "id": "edffaf40bb70",
+      "id": "7453e9cf6068",
       "value": "30",
-      "context": "Section 627.49 says OBSI must explain in writing within 30 days if the complaint is outside its terms.",
+      "context": "Section 627.49 says the external complaints body must explain in writing within 30 days if the complaint is outside its terms.",
       "kind": "sourced",
       "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/B-1.01/section-627.49.html",
       "sourceName": "Bank Act, section 627.49",
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank Act s.627.49: written reasons within 30 days after OBSI receives the complaint if it is outside the terms of reference."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Section 627.49(e): written reasons within 30 days after the day the external complaints body receives a complaint outside its terms. The section names the body, not OBSI."
       }
     },
     {
-      "id": "fdd47255ddac",
+      "id": "84b12d60e7e1",
       "value": "120",
-      "context": "A final written recommendation is due no later than 120 days after OBSI has the information it needs.",
+      "context": "A final written recommendation is due no later than 120 days after it has the information it needs.",
       "kind": "sourced",
       "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/B-1.01/section-627.49.html",
       "sourceName": "Bank Act, section 627.49",
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank Act s.627.49: final written recommendation no later than 120 days after OBSI has all information it requires."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Section 627.49(h): final written recommendation no later than 120 days after the day it has all the information it requires."
       }
     },
     {
@@ -124,10 +124,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank Act s.627.49: summary on the website within 90 days after the final recommendation."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank Act s.627.49: summary on the website within 90 days after the final recommendation. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -140,10 +140,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Guideline header: dated January 27, 2022, revised June 23, 2026, effective June 23, 2027."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Guideline header: dated January 27, 2022, revised June 23, 2026, effective June 23, 2027. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -156,10 +156,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "The 56-day prescribed period in Regulations s.14. Nearby FCAC sentences use the same number with different surrounding words."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "The 56-day prescribed period in Regulations s.14. Nearby FCAC sentences use the same number with different surrounding words. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -172,10 +172,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Regulations s.14: 56 days after the day the complaint is received."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Regulations s.14: 56 days after the day the complaint is received. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -188,10 +188,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "FCAC rights page: written final response within 56 days after the bank receives the complaint."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "FCAC rights page: written final response within 56 days after the bank receives the complaint. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -204,10 +204,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "FCAC how-to page: detailed written response within 56 calendar days from when you first made the complaint."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "FCAC how-to page: detailed written response within 56 calendar days from when you first made the complaint. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -220,10 +220,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "FCAC how-to page: detailed written response within 56 calendar days from when you first made the complaint."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "FCAC how-to page: detailed written response within 56 calendar days from when you first made the complaint. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -236,10 +236,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "FCAC external-complaints page: contact OBSI on the earlier of more than 56 calendar days or a written response that closed the file."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "FCAC external-complaints page: contact OBSI on the earlier of more than 56 calendar days or a written response that closed the file. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -252,10 +252,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank Act s.627.49: written reasons within 30 days after OBSI receives the complaint if it is outside the terms of reference."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank Act s.627.49: written reasons within 30 days after OBSI receives the complaint if it is outside the terms of reference. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -268,10 +268,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank Act s.627.49: final written recommendation no later than 120 days after OBSI has all information it requires."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank Act s.627.49: final written recommendation no later than 120 days after OBSI has all information it requires. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -284,10 +284,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank Act s.627.49: summary on the website within 90 days after the final recommendation."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank Act s.627.49: summary on the website within 90 days after the final recommendation. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -300,10 +300,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Regulations s.14: 56 days after the day the complaint is received."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Regulations s.14: 56 days after the day the complaint is received. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -316,10 +316,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "FCAC how-to page: detailed written response within 56 calendar days from when you first made the complaint."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "FCAC how-to page: detailed written response within 56 calendar days from when you first made the complaint. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -332,10 +332,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "The 56-day prescribed period in Regulations s.14. Nearby FCAC sentences use the same number with different surrounding words."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "The 56-day prescribed period in Regulations s.14. Nearby FCAC sentences use the same number with different surrounding words. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -345,13 +345,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Made-up complaint receipt date. Not a real file."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Made-up complaint receipt date. Not a real file. The post labels this date as a made-up illustration, not a published account or file."
       }
     },
     {
@@ -364,10 +364,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Guideline header: dated January 27, 2022, revised June 23, 2026, effective June 23, 2027."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Guideline header: dated January 27, 2022, revised June 23, 2026, effective June 23, 2027. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -377,13 +377,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Made-up complaint receipt date. Not a real file."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Made-up complaint receipt date. Not a real file. The post labels this date as a made-up illustration, not a published account or file."
       }
     },
     {
@@ -396,10 +396,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Regulations s.14: 56 days after the day the complaint is received."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Regulations s.14: 56 days after the day the complaint is received. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -409,13 +409,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Made-up complaint receipt date. Not a real file."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Made-up complaint receipt date. Not a real file. The post labels this date as a made-up illustration, not a published account or file."
       }
     },
     {
@@ -425,15 +425,15 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [
         "9e41038790c4"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "date(2026,1,6) plus 56 days; Regulations s.14 '56 days after the day'. model.py"
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "date(2026,1,6) plus 56 days; Regulations s.14 '56 days after the day'. model.py Recomputed in qa/figs/2026-12-06/checker-c/recheck.py (not the drafter model). Match."
       }
     },
     {
@@ -443,13 +443,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Made-up complaint receipt date. Not a real file."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Made-up complaint receipt date. Not a real file. The post labels this date as a made-up illustration, not a published account or file."
       }
     },
     {
@@ -462,10 +462,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "FCAC how-to page: detailed written response within 56 calendar days from when you first made the complaint."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "FCAC how-to page: detailed written response within 56 calendar days from when you first made the complaint. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -475,15 +475,15 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [
         "9e41038790c4"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "date(2026,1,6) plus 56 days; Regulations s.14 '56 days after the day'. model.py"
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "date(2026,1,6) plus 56 days; Regulations s.14 '56 days after the day'. model.py Recomputed in qa/figs/2026-12-06/checker-c/recheck.py (not the drafter model). Match."
       }
     },
     {
@@ -496,10 +496,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Guideline header: dated January 27, 2022, revised June 23, 2026, effective June 23, 2027."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Guideline header: dated January 27, 2022, revised June 23, 2026, effective June 23, 2027. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -512,10 +512,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Guideline header: dated January 27, 2022, revised June 23, 2026, effective June 23, 2027."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Guideline header: dated January 27, 2022, revised June 23, 2026, effective June 23, 2027. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -528,10 +528,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Guideline header: dated January 27, 2022, revised June 23, 2026, effective June 23, 2027."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Guideline header: dated January 27, 2022, revised June 23, 2026, effective June 23, 2027. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -544,10 +544,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Guideline header: dated January 27, 2022, revised June 23, 2026, effective June 23, 2027."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Guideline header: dated January 27, 2022, revised June 23, 2026, effective June 23, 2027. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -555,15 +555,15 @@
       "value": "56",
       "context": "It also says FCAC expects the 56-day prescribed period not to be paused.",
       "kind": "sourced",
-      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2021-181/section-14.html",
-      "sourceName": "Financial Consumer Protection Framework Regulations, section 14",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/industry/commissioner-guidance/complaint-handling-procedures-banks.html",
+      "sourceName": "FCAC guideline on complaint-handling procedures for banks",
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Regulations s.14: 56 days after the day the complaint is received."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Guideline paragraph 27.1: FCAC expects the 56-day prescribed period will not be paused. Effective June 23, 2027, not already in force."
       }
     },
     {
@@ -571,15 +571,15 @@
       "value": "56",
       "context": "One date is when it has been more than 56 calendar days since you first filed with the bank.",
       "kind": "sourced",
-      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2021-181/section-14.html",
-      "sourceName": "Financial Consumer Protection Framework Regulations, section 14",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/complaints/file-complaint-financial-institution.html",
+      "sourceName": "FCAC: How to file a complaint with your bank",
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "The 56-day prescribed period in Regulations s.14. Nearby FCAC sentences use the same number with different surrounding words."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "How-to page: more than 56 calendar days since you first filed the complaint with your bank. Same sentence on the external-complaints page."
       }
     },
     {
@@ -592,10 +592,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "The 56-day prescribed period in Regulations s.14. Nearby FCAC sentences use the same number with different surrounding words."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "The 56-day prescribed period in Regulations s.14. Nearby FCAC sentences use the same number with different surrounding words. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -608,10 +608,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank Act s.627.49: written reasons within 30 days after OBSI receives the complaint if it is outside the terms of reference."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank Act s.627.49: written reasons within 30 days after OBSI receives the complaint if it is outside the terms of reference. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -624,10 +624,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "FCAC how-to page: OBSI must advise in writing within 30 calendar days if outside its terms."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "FCAC how-to page: OBSI must advise in writing within 30 calendar days if outside its terms. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -640,10 +640,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank Act s.627.49: final written recommendation no later than 120 days after OBSI has all information it requires."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank Act s.627.49: final written recommendation no later than 120 days after OBSI has all information it requires. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -656,10 +656,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank Act s.627.49: summary on the website within 90 days after the final recommendation."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank Act s.627.49: summary on the website within 90 days after the final recommendation. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -672,10 +672,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "The 56-day prescribed period in Regulations s.14. Nearby FCAC sentences use the same number with different surrounding words."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "The 56-day prescribed period in Regulations s.14. Nearby FCAC sentences use the same number with different surrounding words. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -688,10 +688,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "FCAC news release datelined November 1, 2024. ADRBO completes files open as of that date. OBSI is the single ECB."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "FCAC news release datelined November 1, 2024. ADRBO completes files open as of that date. OBSI is the single ECB. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -704,10 +704,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "FCAC news release datelined November 1, 2024. ADRBO completes files open as of that date. OBSI is the single ECB."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "FCAC news release datelined November 1, 2024. ADRBO completes files open as of that date. OBSI is the single ECB. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -720,10 +720,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "FCAC news release datelined November 1, 2024. ADRBO completes files open as of that date. OBSI is the single ECB."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "FCAC news release datelined November 1, 2024. ADRBO completes files open as of that date. OBSI is the single ECB. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -736,10 +736,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "FCAC external-complaints page: contact OBSI on the earlier of more than 56 calendar days or a written response that closed the file."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "FCAC external-complaints page: contact OBSI on the earlier of more than 56 calendar days or a written response that closed the file. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -752,10 +752,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Regulations s.14: 56 days after the day the complaint is received."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Regulations s.14: 56 days after the day the complaint is received. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -768,10 +768,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank Act s.627.49: final written recommendation no later than 120 days after OBSI has all information it requires."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank Act s.627.49: final written recommendation no later than 120 days after OBSI has all information it requires. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -784,10 +784,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "FCAC how-to page: final written recommendation within 120 calendar days after OBSI receives the information needed."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "FCAC how-to page: final written recommendation within 120 calendar days after OBSI receives the information needed. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -800,10 +800,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Bank Act s.627.49: final written recommendation no later than 120 days after OBSI has all information it requires."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank Act s.627.49: final written recommendation no later than 120 days after OBSI has all information it requires. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     },
     {
@@ -816,10 +816,10 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "FCAC news release datelined November 1, 2024. ADRBO completes files open as of that date. OBSI is the single ECB."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "FCAC news release datelined November 1, 2024. ADRBO completes files open as of that date. OBSI is the single ECB. Match: the cited page, read 2026-12-06, states this value for this entity and period."
       }
     }
   ]
