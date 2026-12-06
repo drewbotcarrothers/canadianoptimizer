@@ -176,6 +176,8 @@ const content = `<div class="container">
         <a href="/ebooks/tax-guide/" class="cta-button">See the Tax Guide</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/pension-adjustment-canada/">Pension adjustment: how a workplace pension cuts RRSP room</a> &middot; <a href="/blog/rrsp-deduction-limit-explained/">How the CRA calculates the RRSP deduction limit</a></p>
+
     ${batchFooter(D, 'Taxes', disclaimer)}
 
 </div>`;

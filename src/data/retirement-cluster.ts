@@ -403,7 +403,7 @@ export const retirementClusterPosts: RetirementPost[] = [
         <li><a href="/category/retirement/">Retirement hub</a></li>
     </ul>
 
-        <p><strong>Related:</strong> <a href="/blog/rrif-withdrawal-withholding-tax-canada/">RRIF withdrawals and withholding tax</a> &middot; <a href="/blog/rrif-minimum-only-mistake/">Should you only take the RRIF minimum? The tax and OAS math</a></p>
+        <p><strong>Related:</strong> <a href="/blog/rrif-withdrawal-withholding-tax-canada/">RRIF withdrawals and withholding tax</a> &middot; <a href="/blog/rrif-minimum-only-mistake/">Should you only take the RRIF minimum? The tax and OAS math</a> &middot; <a href="/blog/lif-withdrawal-limits-canada/">LIF withdrawal limits: the minimum and the maximum</a></p>
 
     <div class="cta-section">
         <p><strong>The factor is public. The tax on the payment is your return.</strong></p>
@@ -998,6 +998,8 @@ export const retirementClusterPosts: RetirementPost[] = [
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/lif-withdrawal-limits-canada/">LIF withdrawal limits: minimums, maximums and unlocking</a></p>
+
     ${footerWithUpdate('October 28, 2026')}
 
 </div>`
@@ -1102,6 +1104,8 @@ export const retirementClusterPosts: RetirementPost[] = [
         <p>Brackets on a one-year inclusion are the part a pension quote leaves out. The 2026 tax guide is that page.</p>
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
+
+    <p><strong>Related:</strong> <a href="/blog/lif-withdrawal-limits-canada/">LIF withdrawal limits after locked-in money starts paying out</a></p>
 
     ${footer}
 

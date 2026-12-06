@@ -1,0 +1,24 @@
+{
+  "slug": "pension-adjustment-canada",
+  "title": "Pension Adjustment in Canada: How Your Pension Cuts RRSP Room",
+  "family": "core",
+  "category": "taxes",
+  "subcategory": "registered-accounts-tax",
+  "targetQuery": "pension adjustment rrsp",
+  "secondaryQueries": [
+    "pension adjustment box 52",
+    "defined benefit pension adjustment formula",
+    "money purchase pension adjustment",
+    "RRSP room after pension adjustment"
+  ],
+  "infoGain": "Same illustration earnings, two pension adjustments: Morgan accrues 2% of $72,000, so the 2026 defined-benefit credit is $12,360 and new 2027 RRSP room is $600. Quinn contributes 4% and the employer contributes 4%, so the 2026 money-purchase credit is $5,760 and new 2027 RRSP room is $7,200.",
+  "money": false,
+  "offers": [],
+  "ebook": "tax-guide",
+  "publishDate": "2026-12-06",
+  "agentChecks": {
+    "2a": { "pass": true, "by": "drafter e", "on": "2026-12-06", "note": "The paragraph under the hook defines the pension adjustment, names box 52 and line 20600, and says it reduces the following year's RRSP limit. Each question H2 opens with the answer." },
+    "4a": { "pass": true, "by": "drafter e", "on": "2026-12-06", "note": "No invented quotes, experience, tests or review claims. Morgan and Quinn are labelled illustrations." },
+    "6a": { "pass": null, "by": "", "on": "", "note": "Not a money page." }
+  }
+}

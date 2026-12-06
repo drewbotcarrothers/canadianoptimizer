@@ -164,7 +164,7 @@ const content = `<div class="container">
         <a href="/ebooks/retirement-guide/" class="cta-button">See the Retirement Guide</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/rrif-minimum-withdrawal/">RRIF minimum withdrawals</a> &middot; <a href="/blog/rrif-minimum-only-mistake/">Taking only the RRIF minimum</a> &middot; <a href="/blog/rrsp-to-rrif-conversion/">RRSP to RRIF conversion</a> &middot; <a href="/blog/pension-income-splitting-canada/">Pension income splitting</a> &middot; <a href="/blog/retirement-withdrawal-strategy/">Retirement withdrawal order</a> &middot; <a href="/blog/quarterly-tax-instalments/">Quarterly tax instalments</a></p>
+    <p><strong>Related:</strong> <a href="/blog/rrif-minimum-withdrawal/">RRIF minimum withdrawals</a> &middot; <a href="/blog/rrif-minimum-only-mistake/">Taking only the RRIF minimum</a> &middot; <a href="/blog/rrsp-to-rrif-conversion/">RRSP to RRIF conversion</a> &middot; <a href="/blog/pension-income-splitting-canada/">Pension income splitting</a> &middot; <a href="/blog/retirement-withdrawal-strategy/">Retirement withdrawal order</a> &middot; <a href="/blog/quarterly-tax-instalments/">Quarterly tax instalments</a> &middot; <a href="/blog/lif-withdrawal-limits-canada/">LIF withdrawal limits</a></p>
 
     ${batchFooter(D, 'Retirement', disclaimer)}
 

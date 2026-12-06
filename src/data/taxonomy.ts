@@ -601,8 +601,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Use the comparison guide first if you are deciding where the next dollar goes. Then read the account you picked: the RRSP playbook, TFSA strategies, the FHSA guide, spousal RRSPs and the withdrawal-tax guide each explain one account in depth, with the limits for the year named and linked to the CRA.",
       "Over-contributions are the most expensive mistake in this hub, so the penalty guide shows how the monthly tax is calculated and how to fix it before it compounds.",
     ],
-    decisions: ["Should my next dollar go to an RRSP, TFSA or FHSA?", "How much contribution room do I have, and where do I find it?", "Can a January or February contribution count for last year?", "What tax do I pay when I withdraw?", "How do I fix an over-contribution before the penalty grows?", "Can I withdraw RRSP money for school under the Lifelong Learning Plan, and when do repayments start?", "What happens to an FHSA if I never buy a home?", "What tax applies if I contribute shares or ETFs in kind to a TFSA or RRSP?"],
-    startHere: ["fhsa-transfer-to-rrsp-canada", "in-kind-contributions-tfsa-rrsp-canada", "rrsp-overcontribution-penalty-canada", "lifelong-learning-plan-llp-canada", "rrsp-vs-tfsa-vs-fhsa", "contribution-limits", "rrsp-deduction-limit-explained", "rrsp-deadline-first-60-days", "rrsp-playbook", "tfsa-strategies", "fhsa-guide"],
+    decisions: ["Should my next dollar go to an RRSP, TFSA or FHSA?", "How much contribution room do I have, and where do I find it?", "How does a pension adjustment change RRSP room?", "Can a January or February contribution count for last year?", "What tax do I pay when I withdraw?", "How do I fix an over-contribution before the penalty grows?", "Can I withdraw RRSP money for school under the Lifelong Learning Plan, and when do repayments start?", "What happens to an FHSA if I never buy a home?", "What tax applies if I contribute shares or ETFs in kind to a TFSA or RRSP?"],
+    startHere: ["pension-adjustment-canada", "fhsa-transfer-to-rrsp-canada", "in-kind-contributions-tfsa-rrsp-canada", "rrsp-overcontribution-penalty-canada", "lifelong-learning-plan-llp-canada", "rrsp-vs-tfsa-vs-fhsa", "contribution-limits", "rrsp-deduction-limit-explained", "rrsp-deadline-first-60-days", "rrsp-playbook", "tfsa-strategies", "fhsa-guide"],
   },
   "taxes/investment-tax": {
     intro: [
@@ -790,8 +790,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the defined benefit versus defined contribution guide, then the commuted value decision if you're leaving an employer. The LIRA unlocking guide explains the rules by province, linked to each pension regulator, because unlocking is set provincially or federally depending on the plan.",
       "Ask the plan administrator for your own figures before acting; these guides explain how to read them.",
     ],
-    decisions: ["What kind of pension do I have?", "Should I take the commuted value?", "Can I unlock my LIRA?", "How does my pension fit with CPP and OAS?"],
-    startHere: ["db-vs-dc-pensions-canada", "commuted-value-pension-canada", "lira-unlocking-by-province"],
+    decisions: ["What kind of pension do I have?", "Should I take the commuted value?", "Can I unlock my LIRA?", "How much can a LIF pay this year?", "How does my pension fit with CPP and OAS?"],
+    startHere: ["lif-withdrawal-limits-canada", "db-vs-dc-pensions-canada", "commuted-value-pension-canada", "lira-unlocking-by-province"],
   },
   "retirement/cpp-oas-timing": {
     intro: [
