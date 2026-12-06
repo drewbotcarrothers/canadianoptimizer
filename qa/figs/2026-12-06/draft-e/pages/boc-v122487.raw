@@ -1,0 +1,25 @@
+{
+    "terms": {
+        "url": "https://www.bankofcanada.ca/terms/"
+    },
+    "seriesDetail": {
+        "V122487": {
+            "label": "V122487",
+            "description": "Government of Canada marketable bonds - average yield - over 10 years",
+            "dimension": {
+                "key": "d",
+                "name": "Date"
+            },
+            "dateFormat": "monthly",
+            "metadata": {}
+        }
+    },
+    "observations": [
+        {
+            "d": "2025-11-01",
+            "V122487": {
+                "v": "3.49"
+            }
+        }
+    ]
+}

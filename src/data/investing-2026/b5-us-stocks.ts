@@ -200,7 +200,7 @@ export const buyingUsStocksFromCanada = invPost(
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/foreign-property-t1135-canada/">Form T1135: reporting foreign property over $100,000</a></p>
+    <p><strong>Related:</strong> <a href="/blog/foreign-property-t1135-canada/">Form T1135: reporting foreign property over $100,000</a> &middot; <a href="/blog/us-estate-tax-canadians/">US estate tax for Canadians</a> &middot; <a href="/blog/foreign-tax-credit-canada/">Foreign tax credit on Form T2209</a></p>
 
     ${invFooter("General education about buying US securities from Canada as of October 24, 2026. FX examples are illustrative. This is not tax or investment advice.", "October 24, 2026")}
 

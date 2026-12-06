@@ -1,0 +1,9 @@
+https://justepourtous.revenuquebec.ca/en/subjects/register-of-unclaimed-property
+chrome_exit: 0
+fetched: 2026-12-06T12:16:52Z
+bytes: 45157
+stderr_tail: ktop/DBus: unknown error type: 
+[6275:6298:1206/121652.392372:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[6275:6275:1206/121652.396083:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+
+method: headless chrome dump-dom

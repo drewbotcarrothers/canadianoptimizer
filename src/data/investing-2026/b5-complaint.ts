@@ -202,6 +202,8 @@ export const advisorComplaintObsiCipfCanada = invPost(
         <li><a href="/blog/fee-only-advice-only-planners-canada/">Fee-only planners</a></li>
     </ul>
 
+    <p><strong>Related:</strong> <a href="/blog/bank-complaint-process-canada/">How to complain about a bank: steps, deadlines and the ombudsman</a></p>
+
     <div class="cta-section">
         <p><strong>Document the tax cost of a forced sale before you act.</strong></p>
         <p>The 2026 tax guide covers capital gains and account transfers at a high level so you can ask better questions while a complaint runs.</p>

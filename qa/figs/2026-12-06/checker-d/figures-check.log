@@ -1,0 +1,7 @@
+=== figures check 2026-12-06T12:44:45+00:00 ===
+us-estate-tax-canadians: PASS {"numbers":80,"rows":80,"missing":0,"sourced":60,"example":5,"derived":15,"unclassified":0,"sources":6}
+foreign-tax-credit-canada: PASS {"numbers":93,"rows":89,"missing":0,"sourced":62,"example":17,"derived":10,"unclassified":0,"sources":12}
+=== recheck ===
+estate {'ratio_credit': 1486450, 'excess': 4000000, 'tax_on_excess': 1600000, 'tentative': 1945800, 'tax_after_treaty': 459350, 'tax_with_floor_only': 1932800, 'greater': 1486450, 'table_a_tax_equals_nonresident_credit': True}
+ftc {'fifteen_of_gross': 1500, 'excess_over_fifteen': 1000, 'inside_cap': 1500, 'fraction_product': 800, 'credit': 800, 'unused': 600, 'under_cap': True}
+PASS independent recompute 2026-12-06

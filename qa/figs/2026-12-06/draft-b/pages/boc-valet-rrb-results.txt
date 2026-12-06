@@ -1,0 +1,236 @@
+{
+  "seriesDetail": {
+    "AUC_BOND_RR_AUCTION_DATE": {
+      "label": "Auction date",
+      "description": "Auction date",
+      "dimension": {
+        "key": "bond_id",
+        "name": "Dimension of Real Return Bonds"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_BOND_RR_BID_DEADLINE": {
+      "label": "Bidding deadline",
+      "description": "Bidding deadline",
+      "dimension": {
+        "key": "bond_id",
+        "name": "Dimension of Real Return Bonds"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_BOND_RR_ISSUE_DATE": {
+      "label": "Issue date",
+      "description": "Issue date",
+      "dimension": {
+        "key": "bond_id",
+        "name": "Dimension of Real Return Bonds"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_BOND_RR_TERM_YEARS": {
+      "label": "Term (years)",
+      "description": "Term (years)",
+      "dimension": {
+        "key": "bond_id",
+        "name": "Dimension of Real Return Bonds"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_BOND_RR_MATURITY_DATE": {
+      "label": "Maturity date",
+      "description": "Maturity date",
+      "dimension": {
+        "key": "bond_id",
+        "name": "Dimension of Real Return Bonds"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_BOND_RR_COUPON_RATE": {
+      "label": "Coupon rate",
+      "description": "Coupon rate",
+      "dimension": {
+        "key": "bond_id",
+        "name": "Dimension of Real Return Bonds"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_BOND_RR_ISIN": {
+      "label": "ISIN",
+      "description": "ISIN",
+      "dimension": {
+        "key": "bond_id",
+        "name": "Dimension of Real Return Bonds"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_BOND_RR_AMOUNT": {
+      "label": "Amount ($M)",
+      "description": "Amount ($M)",
+      "dimension": {
+        "key": "bond_id",
+        "name": "Dimension of Real Return Bonds"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_BOND_RR_ALLOTMENT_PRICE": {
+      "label": "Allotment price",
+      "description": "Allotment price",
+      "dimension": {
+        "key": "bond_id",
+        "name": "Dimension of Real Return Bonds"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_BOND_RR_ALLOTMENT_YIELD": {
+      "label": "Allotment yield (%)",
+      "description": "Allotment yield (%)",
+      "dimension": {
+        "key": "bond_id",
+        "name": "Dimension of Real Return Bonds"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_BOND_RR_MEDIAN_YIELD": {
+      "label": "Median yield (%)",
+      "description": "Median yield (%)",
+      "dimension": {
+        "key": "bond_id",
+        "name": "Dimension of Real Return Bonds"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_BOND_RR_LOW_5_YIELD": {
+      "label": "Low 5% yield (%)",
+      "description": "Low 5% yield (%)",
+      "dimension": {
+        "key": "bond_id",
+        "name": "Dimension of Real Return Bonds"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_BOND_RR_COVERAGE": {
+      "label": "Coverage",
+      "description": "Coverage",
+      "dimension": {
+        "key": "bond_id",
+        "name": "Dimension of Real Return Bonds"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_BOND_RR_OUTSTANDING_AFTER": {
+      "label": "Outstanding after ($M)",
+      "description": "Outstanding after ($M)",
+      "dimension": {
+        "key": "bond_id",
+        "name": "Dimension of Real Return Bonds"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_BOND_RR_ALLOTMENT_RATIO": {
+      "label": "Allotment ratio (%)",
+      "description": "Allotment ratio (%)",
+      "dimension": {
+        "key": "bond_id",
+        "name": "Dimension of Real Return Bonds"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_BOND_RR_TOTAL_SUBMITTED": {
+      "label": "Total Submitted by Distributors ($M)",
+      "description": "Total Submitted by Distributors ($M)",
+      "dimension": {
+        "key": "bond_id",
+        "name": "Dimension of Real Return Bonds"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_BOND_RR_NON_COMPETE_AMOUNT": {
+      "label": "Total Non-Comp Submitted by Distributors ($M)",
+      "description": "Total Non-Comp Submitted by Distributors ($M)",
+      "dimension": {
+        "key": "bond_id",
+        "name": "Dimension of Real Return Bonds"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_BOND_RR_PERCENT_ALLOTTED_TO_DISTRIBUTORS": {
+      "label": "Allotted to Distributors (%)",
+      "description": "Allotted to Distributors (%)",
+      "dimension": {
+        "key": "bond_id",
+        "name": "Dimension of Real Return Bonds"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_BOND_RR_PERCENT_ALLOTTED_TO_CUSTOMERS": {
+      "label": "Allotted to Customers (%)",
+      "description": "Allotted to Customers (%)",
+      "dimension": {
+        "key": "bond_id",
+        "name": "Dimension of Real Return Bonds"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_BOND_RR_PERCENT_ALLOTTED_TO_CANADIAN": {
+      "label": "Allotted to Canadian accounts (%)",
+      "description": "Allotted to Canadian accounts (%)",
+      "dimension": {
+        "key": "bond_id",
+        "name": "Dimension of Real Return Bonds"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    },
+    "AUC_BOND_RR_PERCENT_ALLOTTED_TO_FOREIGN": {
+      "label": "Allotted to Foreign accounts (%)",
+      "description": "Allotted to Foreign accounts (%)",
+      "dimension": {
+        "key": "bond_id",
+        "name": "Dimension of Real Return Bonds"
+      },
+      "dateFormat": "daily",
+      "metadata": {}
+    }
+  },
+  "auction_2022-09-01": [
+    {
+      "bond_id": "19002007789-1",
+      "AUC_BOND_RR_AMOUNT": "300.000",
+      "AUC_BOND_RR_AUCTION_DATE": "2022-09-01",
+      "AUC_BOND_RR_BID_DEADLINE": "12:00",
+      "AUC_BOND_RR_COUPON_RATE": "0.250",
+      "AUC_BOND_RR_ISIN": "CA135087M433",
+      "AUC_BOND_RR_ISSUE_DATE": "2022-09-06",
+      "AUC_BOND_RR_MATURITY_DATE": "2054-12-01",
+      "AUC_BOND_RR_TERM_YEARS": "30",
+      "AUC_BOND_RR_ALLOTMENT_PRICE": "73.043",
+      "AUC_BOND_RR_ALLOTMENT_RATIO": "3.03030",
+      "AUC_BOND_RR_ALLOTMENT_YIELD": "1.272",
+      "AUC_BOND_RR_COVERAGE": "2.245",
+      "AUC_BOND_RR_LOW_5_YIELD": "1.170",
+      "AUC_BOND_RR_MEDIAN_YIELD": "1.248",
+      "AUC_BOND_RR_NON_COMPETE_AMOUNT": "30.000",
+      "AUC_BOND_RR_OUTSTANDING_AFTER": "2100.000",
+      "AUC_BOND_RR_TOTAL_SUBMITTED": "673.500"
+    }
+  ]
+}

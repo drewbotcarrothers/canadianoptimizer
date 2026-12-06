@@ -1,0 +1,7 @@
+https://www.bclaws.gov.bc.ca/civix/document/id/consol45/consol45/00_96238_01
+https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96238_01
+502
+started 2026-12-06T07:37:26-05:00
+fetched 2026-12-06T07:37:26-05:00
+curl of the current-consolidation URL https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96238_01 returned HTTP 502.
+The point-in-time consolidation https://www.bclaws.gov.bc.ca/civix/document/id/consol45/consol45/00_96238_01 was retrieved on 2026-12-06. Its header says current to January 2, 2026. Section 29 defines savings institution to include a bank and a credit union. That text is bc-interpretation-act.txt. Direct curl of the consol45 URL from this environment also returned HTTP 502.

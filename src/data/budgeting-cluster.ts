@@ -712,7 +712,7 @@ export const budgetingClusterPosts: BudgetPost[] = [
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/interest-income-tax-canada/">How interest income is taxed in Canada</a></p>
+    <p><strong>Related:</strong> <a href="/blog/treasury-bills-canada/">Treasury bills in Canada</a> &middot; <a href="/blog/real-return-bonds-canada/">Real return bonds in Canada</a> &middot; <a href="/blog/interest-income-tax-canada/">How interest income is taxed in Canada</a></p>
 
     ${footer}
 
@@ -846,7 +846,7 @@ export const budgetingClusterPosts: BudgetPost[] = [
         <li><a href="https://www.wealthsimple.com/en-ca/chequing">Wealthsimple: chequing</a>, including the trust-coverage description</li>
     </ul>
 
-        <p><strong>Related:</strong> <a href="/blog/eq-bank-review/">EQ Bank review: Personal Account, GICs and transfers</a> &middot; <a href="/blog/koho-review/">KOHO review: fees, interest and credit building</a> &middot; <a href="/blog/gic-vs-hisa-canada/">GIC vs HISA: where your cash should sit</a></p>
+        <p><strong>Related:</strong> <a href="/blog/eq-bank-review/">EQ Bank review: Personal Account, GICs and transfers</a> &middot; <a href="/blog/koho-review/">KOHO review: fees, interest and credit building</a> &middot; <a href="/blog/gic-vs-hisa-canada/">GIC vs HISA: where your cash should sit</a> &middot; <a href="/blog/unclaimed-bank-balances-canada/">Unclaimed bank balances: how to find and claim the money</a></p>
 
     <div class="cta-section">
         <p><strong>Coverage is a category. The tax on the interest is a different file.</strong></p>
@@ -1003,7 +1003,7 @@ export const budgetingClusterPosts: BudgetPost[] = [
         <li><a href="https://www.tangerine.ca/en/rates/">Tangerine: rates index</a>, which describes a no-monthly-fee chequing account without a readable interest figure in this fetch</li>
     </ul>
 
-        <p><strong>Related:</strong> <a href="/blog/koho-review/">KOHO review: fees, interest and credit building</a> &middot; <a href="/blog/eq-bank-review/">EQ Bank review: Personal Account, GICs and transfers</a></p>
+        <p><strong>Related:</strong> <a href="/blog/koho-review/">KOHO review: fees, interest and credit building</a> &middot; <a href="/blog/eq-bank-review/">EQ Bank review: Personal Account, GICs and transfers</a> &middot; <a href="/blog/unclaimed-bank-balances-canada/">Unclaimed bank balances: how to find and claim the money</a> &middot; <a href="/blog/bank-complaint-process-canada/">How to complain about a bank</a></p>
 
     <div class="cta-section">
         <p><strong>A $0 fee is not a savings plan.</strong></p>
