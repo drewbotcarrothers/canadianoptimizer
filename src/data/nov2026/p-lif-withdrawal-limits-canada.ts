@@ -153,6 +153,7 @@ const content = `<div class="container">
         <li><a href="/blog/rrif-withdrawal-withholding-tax-canada/">RRIF withdrawal withholding</a></li>
         <li><a href="/blog/commuted-value-pension-canada/">Commuted value</a></li>
         <li><a href="/blog/rrsp-to-rrif-conversion/">Converting an RRSP to a RRIF</a></li>
+        <li><a href="/blog/pension-adjustment-canada/">Pension adjustment: how a workplace pension cuts RRSP room</a></li>
     </ul>
 
     <div class="cta-section">
@@ -161,7 +162,7 @@ const content = `<div class="container">
         <a href="/ebooks/retirement-guide/" class="cta-button">See the Retirement Guide</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/lira-unlocking-by-province/">LIRA unlocking by province</a> &middot; <a href="/blog/rrif-minimum-withdrawal/">RRIF minimum withdrawals</a> &middot; <a href="/blog/rrif-withdrawal-withholding-tax-canada/">RRIF withdrawal withholding</a> &middot; <a href="/blog/commuted-value-pension-canada/">Commuted value</a> &middot; <a href="/blog/rrif-minimum-only-mistake/">Taking only the RRIF minimum</a></p>
+    <p><strong>Related:</strong> <a href="/blog/lira-unlocking-by-province/">LIRA unlocking by province</a> &middot; <a href="/blog/rrif-minimum-withdrawal/">RRIF minimum withdrawals</a> &middot; <a href="/blog/rrif-withdrawal-withholding-tax-canada/">RRIF withdrawal withholding</a> &middot; <a href="/blog/commuted-value-pension-canada/">Commuted value</a> &middot; <a href="/blog/rrif-minimum-only-mistake/">Taking only the RRIF minimum</a> &middot; <a href="/blog/pension-adjustment-canada/">Pension adjustment</a></p>
 
     ${batchFooter(D, 'Retirement', disclaimer)}
 

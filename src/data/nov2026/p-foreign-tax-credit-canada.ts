@@ -158,7 +158,7 @@ const content = `<div class="container">
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/us-withholding-tax-by-account-canada/">US withholding tax by account</a> &middot; <a href="/blog/foreign-property-t1135-canada/">Form T1135</a> &middot; <a href="/blog/interest-income-tax-canada/">Interest income</a> &middot; <a href="/blog/capital-gains-tax-canada/">Capital gains</a></p>
+    <p><strong>Related:</strong> <a href="/blog/us-withholding-tax-by-account-canada/">US withholding tax by account</a> &middot; <a href="/blog/foreign-property-t1135-canada/">Form T1135</a> &middot; <a href="/blog/interest-income-tax-canada/">Interest income</a> &middot; <a href="/blog/capital-gains-tax-canada/">Capital gains</a> &middot; <a href="/blog/us-estate-tax-canadians/">US estate tax for Canadians</a></p>
 
     ${batchFooter(D, 'Taxes', disclaimer)}
 
