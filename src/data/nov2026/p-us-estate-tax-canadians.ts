@@ -113,7 +113,7 @@ const content = `<div class="container">
     <p>Not as a lump sum. For a death in 2026 it is the citizen basic exclusion that produces the $5,945,800 credit. Article XXIX B multiplies that credit by the US share of the worldwide gross estate, and the estate also keeps the $13,000 credit if that is larger. The result cannot exceed the US estate tax.</p>
     <h3>Is the 2027 exclusion published?</h3>
     <p>Not on the Instructions for Form 706 or the What's new page read for this article. Both print 2026. The instructions say later years will be in annual revenue procedures. Until that procedure exists, the 2027 basic exclusion is not published.</p>
-    <h3>Do I file if US securities are under the $1.2 million exemption?</h3>
+    <h3>Is a return still required if US securities are under the $1.2 million exemption?</h3>
     <p>The instructions tell you how to claim the exemption on Form 706-NA: keep the exempt securities off the US-assets schedule, attach a treaty statement, and include them in the worldwide gross estate. The nonresident page still states a filing threshold of $60,000 of US-situated assets plus the gift items. Read both before deciding the return is unnecessary. US real property is not in the securities exemption.</p>
     <h3>Can the US estate tax be claimed as a Canadian foreign tax credit?</h3>
     <p>Not on the treaty's wording. Paragraph 6 allows it as a deduction from Canadian tax otherwise payable, on the slice of Canadian tax the paragraph describes, for the year of death. Form T2209 is the credit for foreign income or profits tax. The final return is where the deemed disposition is reported.</p>

@@ -109,15 +109,15 @@ const content = `<div class="container">
     <p>A change to a return that already claimed the wrong foreign tax, or omitted it, is the usual adjustment process, not a new credit invented on a letter. That process is <a href="/blog/change-tax-return-refile-t1-adj/">changing a return the CRA has assessed</a>. US estate tax on death is not this credit. The treaty treats it as a deduction from Canadian tax in the year of death. That page is <a href="/blog/us-estate-tax-canadians/">US estate tax for Canadians</a>.</p>
 
     <h2 id="faq">Frequently asked questions</h2>
-    <h3>Can I claim the full foreign tax that was withheld?</h3>
+    <h3>Can the full foreign tax that was withheld be claimed?</h3>
     <p>Only if it is eligible non-business or business tax and it is not more than the Canadian tax otherwise payable on that foreign income. The line 40500 page says you claim whichever is less. The folio's fraction is how "tax otherwise payable on that income" is computed for non-business tax. Unused non-business tax does not carry forward.</p>
     <h3>Is the 15% limit the same as the US dividend withholding rate?</h3>
     <p>No. The folio's 15% is a Canadian limit on how much foreign tax on property income, other than real property, can sit in the credit. The treaty rate on a portfolio dividend is a US limit on the tax the United States may withhold. A dividend already withheld at that treaty rate is often inside the Canadian limit. A higher withholding on property income is the subsection 20(11) case, on the folio's reading.</p>
-    <h3>Do I claim foreign tax withheld inside a TFSA or an RRSP?</h3>
+    <h3>Is foreign tax withheld inside a TFSA or an RRSP claimed on the return?</h3>
     <p>Not on the pages read here. Both accounts generally keep the investment income off the return, and line 40500 requires the income to have been included. The RRSP page says the income is usually exempt while it stays in the plan. The TFSA page says the interest, dividends, and capital gains are generally tax-free.</p>
     <h3>Does US Social Security get a foreign tax credit?</h3>
     <p>The line 25600 page gives a deduction of 15%, or 50% if the pre-1996 test is met, against benefits you reported on line 11500. The line 40500 page says income you deducted on line 25600 as treaty-exempt, and any tax withheld from it, stays out of the credit calculation. Report the gross benefit. Do not net the deduction off the slip before you enter line 11500.</p>
-    <h3>Which exchange rate do I use for a monthly foreign pension?</h3>
+    <h3>Which exchange rate is used for a monthly foreign pension?</h3>
     <p>The average annual Bank of Canada rate, on both the line 40500 page and the line 11500 page, when the pension arrived at different times during the year. A single payment uses the rate on the day you received it. The folio allows other methods for other kinds of income and says to use them consistently. This page does not print a rate.</p>
     <h3>Does Quebec use Form T2036?</h3>
     <p>No. The line 40500 page says a Quebec resident does not complete Form T2036 and refers you to Revenu Québec. The federal credit is still line 40500. This page does not describe Quebec's form.</p>
