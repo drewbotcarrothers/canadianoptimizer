@@ -207,6 +207,8 @@ const content = `<div class="container">
         <li><a href="/blog/credit-card-utilization-applications-credit-score-canada/">Credit card utilization, applications and your score</a></li>
     </ul>
 
+    <p><strong>Related:</strong> <a href="/blog/bank-complaint-process-canada/">How to complain about a bank</a> &middot; <a href="/blog/unclaimed-bank-balances-canada/">Unclaimed bank balances: how to find and claim the money</a></p>
+
     ${batchFooter(D, 'Budgeting & Saving', disclaimer)}
 
 </div>`;

@@ -230,6 +230,8 @@ const content = `<div class="container">
         <li><a href="/blog/cdic-coverage-explained-canada/">CDIC coverage explained</a></li>
     </ul>
 
+    <p><strong>Related:</strong> <a href="/blog/unclaimed-bank-balances-canada/">Unclaimed bank balances: how to find and claim the money</a> &middot; <a href="/blog/bank-complaint-process-canada/">How to complain about a bank</a></p>
+
     ${batchFooter(D, 'Budgeting & Saving', disclaimer)}
 
 </div>`;
