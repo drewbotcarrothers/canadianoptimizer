@@ -12,9 +12,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "OSFI heads the 2026 table with November 2025 series V122487 rate 3.49%."
       }
     },
@@ -28,9 +28,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "OSFI uses the November yield for the first 15 years."
       }
     },
@@ -44,42 +44,42 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "OSFI uses 6.00% for the years after the first 15."
       }
     },
     {
-      "id": "0674bc8213a6",
+      "id": "3116777a3a0c",
       "value": "6.00%",
-      "context": "Ontario uses 6.00% for those first 15 years, so its percentage is higher.",
+      "context": "Ontario uses 6.00% for those first 15 years.",
       "kind": "sourced",
       "sourceUrl": "https://www.fsrao.ca/industry/pensions/regulatory-framework/guidance-pensions/life-income-fund-lif-and-locked-retirement-income-fund-lrif-maximum-annual-income-payment-amount-table",
       "sourceName": "FSRA PE0196INF",
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "FSRA uses 6.00% for the first 15 years when the November yield is not above 6.00%."
       }
     },
     {
-      "id": "9e4c967b1306",
+      "id": "f2c8c96eafc3",
       "value": "15",
-      "context": "Ontario uses 6.00% for those first 15 years, so its percentage is higher.",
+      "context": "Ontario uses 6.00% for those first 15 years.",
       "kind": "sourced",
       "sourceUrl": "https://www.fsrao.ca/industry/pensions/regulatory-framework/guidance-pensions/life-income-fund-lif-and-locked-retirement-income-fund-lrif-maximum-annual-income-payment-amount-table",
       "sourceName": "FSRA PE0196INF",
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "FSRA applies 6.00% for the first 15 years when the bond yield is not higher."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "FSRA: 6.00% for the first 15 years, then 6.00% from the sixteenth year."
       }
     },
     {
@@ -92,9 +92,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Prescribed factor table: under 71 the factor is 1/(90-Y); age 71 is 0.0528; qualifying funds use the fraction under 72."
       }
     },
@@ -108,9 +108,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "The under-71 factor is 1 divided by (90 minus the age)."
       }
     },
@@ -124,9 +124,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "OSFI heads the 2026 table with November 2025 series V122487 rate 3.49%."
       }
     },
@@ -140,9 +140,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "OSFI uses the November yield for the first 15 years."
       }
     },
@@ -156,9 +156,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "OSFI uses 6.00% for the years after the first 15."
       }
     },
@@ -172,9 +172,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "FSRA uses 6.00% for the first 15 years when the November yield is not above 6.00%."
       }
     },
@@ -188,9 +188,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "FSRA applies 6.00% for the first 15 years when the bond yield is not higher."
       }
     },
@@ -204,9 +204,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "OSFI uses 6.00% for the years after the first 15."
       }
     },
@@ -220,9 +220,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "The 2026 table is age on December 31, 2025 and the balance as at January 1, 2026."
       }
     },
@@ -236,9 +236,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Paragraph 10 states the minimum is zero in the year the annuitant enters the fund."
       }
     },
@@ -252,9 +252,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Prescribed factor table: under 71 the factor is 1/(90-Y); age 71 is 0.0528; qualifying funds use the fraction under 72."
       }
     },
@@ -268,9 +268,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "The under-71 factor is 1 divided by (90 minus the age)."
       }
     },
@@ -284,9 +284,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Prescribed factor table: under 71 the factor is 1/(90-Y); age 71 is 0.0528; qualifying funds use the fraction under 72."
       }
     },
@@ -300,9 +300,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Prescribed factor table: under 71 the factor is 1/(90-Y); age 71 is 0.0528; qualifying funds use the fraction under 72."
       }
     },
@@ -316,9 +316,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "The under-71 factor is 1 divided by (90 minus the age)."
       }
     },
@@ -332,9 +332,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Prescribed factor table: under 71 the factor is 1/(90-Y); age 71 is 0.0528; qualifying funds use the fraction under 72."
       }
     },
@@ -348,9 +348,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Prescribed factor table: under 71 the factor is 1/(90-Y); age 71 is 0.0528; qualifying funds use the fraction under 72."
       }
     },
@@ -364,9 +364,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Paragraph 11 is the spouse-age election for the prescribed factor."
       }
     },
@@ -380,9 +380,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Paragraph 12 of IC78-18R7: a payment in the year the fund is entered exceeds the minimum and is subject to withholding."
       }
     },
@@ -396,9 +396,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "The under-71 factor is 1 divided by (90 minus the age)."
       }
     },
@@ -412,9 +412,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Section or schedule number printed on the cited page."
       }
     },
@@ -428,9 +428,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "F is the present value of a pension benefit of which the annual payment is $1."
       }
     },
@@ -444,9 +444,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "F is a pension of $1 payable each January 1 through December 31 of the year the holder reaches 90."
       }
     },
@@ -460,9 +460,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "F is a pension of $1 payable each January 1 through December 31 of the year the holder reaches 90."
       }
     },
@@ -476,9 +476,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "The annuity in F runs through the year the holder reaches 90."
       }
     },
@@ -492,9 +492,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "The annuity in F runs through the year the holder reaches 90."
       }
     },
@@ -508,9 +508,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Section or schedule number printed on the cited page."
       }
     },
@@ -524,9 +524,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "The interest ceiling for the first 15 years is the November bond yield."
       }
     },
@@ -540,9 +540,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "F is a pension of $1 payable each January 1 through December 31 of the year the holder reaches 90."
       }
     },
@@ -556,9 +556,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "The regulation describes bonds of maturity over 10 years. The word monthly in the same sentence is the yield, not a month count."
       }
     },
@@ -572,9 +572,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "The regulation caps the later-year interest rate at not more than 6%."
       }
     },
@@ -588,9 +588,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Section or schedule number printed on the cited page."
       }
     },
@@ -604,9 +604,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Section or schedule number printed on the cited page."
       }
     },
@@ -620,9 +620,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Section or schedule number printed on the cited page."
       }
     },
@@ -636,9 +636,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "OSFI uses the November yield for the first 15 years."
       }
     },
@@ -652,9 +652,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "OSFI uses 6.00% for the years after the first 15."
       }
     },
@@ -663,15 +663,15 @@
       "value": "90",
       "context": "OSFI's FAQ says sections 20.1, 20.3 and 21.1 require the November yield for those first 15 years and 6.00% for the years remaining until the end of the year the holder, or the survivor, attains 90.",
       "kind": "sourced",
-      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-87-19/section-20.1.html",
-      "sourceName": "PBSR section 20.1",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI LIF FAQ",
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "The annuity in F runs through the year the holder reaches 90."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "That 90 is OSFI's holder-or-survivor sentence, not only the holder's age in section 20.1."
       }
     },
     {
@@ -684,9 +684,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "The 2026 table is age on December 31, 2025 and the balance as at January 1, 2026."
       }
     },
@@ -700,9 +700,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "The 2026 table is age on December 31, 2025 and the balance as at January 1, 2026."
       }
     },
@@ -716,10 +716,26 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "OSFI heads the 2026 table with November 2025 series V122487 rate 3.49%."
+      }
+    },
+    {
+      "id": "61a22176e6b2",
+      "value": "December 6, 2026",
+      "context": "Selected 2026 federal maximums from OSFI, and the Ontario percentage at the same printed age from FSRA, reviewed December 6, 2026.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Review date printed on the table caption. Not a program amount. Sources and the disclaimer use the same date."
       }
     },
     {
@@ -732,9 +748,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Age on December 31, 2025, as OSFI labels the 2026 rows. The illustration uses those published rows."
       }
     },
@@ -748,9 +764,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Printed on OSFI's 2026 table or the 2025 comparison table on the same page."
       }
     },
@@ -764,9 +780,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Printed in the Ontario maximum percentage table."
       }
     },
@@ -777,13 +793,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "model.py percentage-point gaps: Ontario percent minus federal percent at the same printed age (55, 65, 71, 80)."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: Ontario percent minus federal percent at printed age 55."
       }
     },
     {
@@ -796,9 +812,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Age on December 31, 2025, as OSFI labels the 2026 rows. The illustration uses those published rows."
       }
     },
@@ -812,9 +828,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Printed on OSFI's 2026 table or the 2025 comparison table on the same page."
       }
     },
@@ -828,9 +844,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Printed in the Ontario maximum percentage table."
       }
     },
@@ -841,13 +857,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "model.py percentage-point gaps: Ontario percent minus federal percent at the same printed age (55, 65, 71, 80)."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: Ontario percent minus federal percent at printed age 65."
       }
     },
     {
@@ -860,9 +876,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Age on December 31, 2025, as OSFI labels the 2026 rows. The illustration uses those published rows."
       }
     },
@@ -876,9 +892,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Printed on OSFI's 2026 table or the 2025 comparison table on the same page."
       }
     },
@@ -892,9 +908,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Printed in the Ontario maximum percentage table."
       }
     },
@@ -905,13 +921,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "model.py percentage-point gaps: Ontario percent minus federal percent at the same printed age (55, 65, 71, 80)."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: Ontario percent minus federal percent at printed age 71."
       }
     },
     {
@@ -924,9 +940,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Age on December 31, 2025, as OSFI labels the 2026 rows. The illustration uses those published rows."
       }
     },
@@ -940,9 +956,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Printed on OSFI's 2026 table or the 2025 comparison table on the same page."
       }
     },
@@ -956,9 +972,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Printed in the Ontario maximum percentage table."
       }
     },
@@ -969,13 +985,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "model.py percentage-point gaps: Ontario percent minus federal percent at the same printed age (55, 65, 71, 80)."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: Ontario percent minus federal percent at printed age 80."
       }
     },
     {
@@ -988,9 +1004,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Printed on OSFI's 2026 table or the 2025 comparison table on the same page."
       }
     },
@@ -1004,9 +1020,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Printed on OSFI's 2026 table or the 2025 comparison table on the same page."
       }
     },
@@ -1020,42 +1036,74 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Printed on OSFI's 2026 table or the 2025 comparison table on the same page."
       }
     },
     {
-      "id": "3b21eab3c32b",
+      "id": "5d4c7a979ebf",
+      "value": "80",
+      "context": "Within those four rows the gap shrinks toward age 80, because more of F sits in the years that both regimes price at 6.00% or at the 6% ceiling.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI 2026 LIF table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Printed age 80 is a row on OSFI's 2026 table (11.6128%) and on the FSRA table (11.96160%). The sentence is about that comparison row."
+      }
+    },
+    {
+      "id": "4e4d9fae0507",
       "value": "6.00%",
-      "context": "The gap shrinks toward the older ages because more of F sits in the years that both regimes price at 6.00% or at the 6% ceiling.",
+      "context": "Within those four rows the gap shrinks toward age 80, because more of F sits in the years that both regimes price at 6.00% or at the 6% ceiling.",
       "kind": "sourced",
       "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
       "sourceName": "OSFI LIF table",
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "OSFI uses 6.00% for the years after the first 15."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "OSFI uses 6.00% after the first 15 years."
       }
     },
     {
-      "id": "5d96a5ab1cf0",
+      "id": "45d10b905230",
       "value": "6%",
-      "context": "The gap shrinks toward the older ages because more of F sits in the years that both regimes price at 6.00% or at the 6% ceiling.",
+      "context": "Within those four rows the gap shrinks toward age 80, because more of F sits in the years that both regimes price at 6.00% or at the 6% ceiling.",
       "kind": "sourced",
       "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-87-19/section-20.1.html",
-      "sourceName": "Pension Benefits Standards Regulations, 1985, section 20.1",
+      "sourceName": "PBSR section 20.1",
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "The regulation caps the later-year interest rate at not more than 6%."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Section 20.1 caps the later-year interest rate at not more than 6%."
+      }
+    },
+    {
+      "id": "ad0c423ce765",
+      "value": "80",
+      "context": "It is not a second annuity calculation, and it does not describe printed ages past 80, where the federal percentage is not always the smaller one.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI 2026 LIF table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Same printed age 80 as the comparison row. The sentence says the four-row pattern does not run past that row."
       }
     },
     {
@@ -1068,9 +1116,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "OSFI heads the 2026 table with November 2025 series V122487 rate 3.49%."
       }
     },
@@ -1084,9 +1132,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "November 2025 monthly observation is 3.49."
       }
     },
@@ -1100,9 +1148,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Series description: marketable bonds, average yield, over 10 years. The regulation uses the same maturity."
       }
     },
@@ -1116,9 +1164,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Printed on OSFI's 2026 table or the 2025 comparison table on the same page."
       }
     },
@@ -1132,9 +1180,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "The 2026 table is age on December 31, 2025 and the balance as at January 1, 2026."
       }
     },
@@ -1148,9 +1196,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "The 2026 table is age on December 31, 2025 and the balance as at January 1, 2026."
       }
     },
@@ -1164,9 +1212,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "FSRA applies 6.00% for the first 15 years when the bond yield is not higher."
       }
     },
@@ -1180,9 +1228,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "FSRA uses 6.00% for the first 15 years when the November yield is not above 6.00%."
       }
     },
@@ -1196,9 +1244,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Guidance effective January 1, 2021."
       }
     },
@@ -1212,26 +1260,26 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "FSRA says the maximum rules were harmonized on January 1, 2011."
       }
     },
     {
-      "id": "cbe2cdbdd024",
+      "id": "5e6520162c29",
       "value": "December 31, 2008",
-      "context": "New purchases of a pre-2009 LIF or an LRIF stopped after December 31, 2008.",
+      "context": "New purchases of a pre-2009 LIF or an LRIF stopped after December 31, 2008, and FSRA says money could not be transferred into an existing pre-2009 LIF or LRIF after that date.",
       "kind": "sourced",
       "sourceUrl": "https://www.fsrao.ca/industry/pensions/regulatory-framework/guidance-pensions/life-income-fund-lif-and-locked-retirement-income-fund-lrif-maximum-annual-income-payment-amount-table",
       "sourceName": "FSRA PE0196INF",
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "FSRA says new pre-2009 LIF and LRIF purchases stopped after December 31, 2008."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "FSRA: after December 31, 2008, no new pre-2009 LIF or LRIF, and no transfers into existing ones."
       }
     },
     {
@@ -1244,9 +1292,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Ontario measures a fiscal year to December 31 and F through the year the owner reaches 90."
       }
     },
@@ -1260,9 +1308,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "F runs to December 31 of the year the owner reaches 90."
       }
     },
@@ -1276,9 +1324,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "FSRA uses 6.00% for the first 15 years when the November yield is not above 6.00%."
       }
     },
@@ -1292,9 +1340,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "OSFI uses 6.00% for the years after the first 15."
       }
     },
@@ -1308,9 +1356,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "OSFI uses 6.00% for the years after the first 15."
       }
     },
@@ -1324,9 +1372,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "FSRA uses 6.00% for the first 15 years when the November yield is not above 6.00%."
       }
     },
@@ -1340,9 +1388,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "FSRA applies 6.00% for the first 15 years when the bond yield is not higher."
       }
     },
@@ -1356,9 +1404,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "November 2025 monthly observation is 3.49."
       }
     },
@@ -1372,9 +1420,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "FSRA uses 6.00% for the first 15 years when the November yield is not above 6.00%."
       }
     },
@@ -1388,9 +1436,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Ontario measures a fiscal year to December 31 and F through the year the owner reaches 90."
       }
     },
@@ -1404,9 +1452,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Ontario measures a fiscal year to December 31 and F through the year the owner reaches 90."
       }
     },
@@ -1420,9 +1468,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Age on December 31, 2025, as OSFI labels the 2026 rows. The illustration uses those published rows."
       }
     },
@@ -1436,9 +1484,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "The 2026 table is age on December 31, 2025 and the balance as at January 1, 2026."
       }
     },
@@ -1452,9 +1500,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Age 66 is a row on the Ontario table (age attained during the year). The illustration attains 66 in 2026 and uses that row, 7.37988%."
       }
     },
@@ -1468,9 +1516,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Printed on OSFI's 2026 table or the 2025 comparison table on the same page."
       }
     },
@@ -1484,9 +1532,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Printed in the Ontario maximum percentage table."
       }
     },
@@ -1500,9 +1548,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Printed in the Ontario maximum percentage table."
       }
     },
@@ -1513,12 +1561,12 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Labelled illustration balance for Riley, not a published account."
       }
     },
@@ -1529,13 +1577,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "model.py: minimum=200000/25; federal=200000*0.060272; ontario age 66=200000*0.0737988; gaps are those maximums minus 8000; first year=12054.40*10/12 rounded to the cent."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 1/(90-65)=1/25=0.04; 0.04*200000=8000. Illustration balance."
       }
     },
     {
@@ -1545,13 +1593,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "model.py: minimum=200000/25; federal=200000*0.060272; ontario age 66=200000*0.0737988; gaps are those maximums minus 8000; first year=12054.40*10/12 rounded to the cent."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 200000*0.060272=12054.40. OSFI age-65 percentage on the illustration balance."
       }
     },
     {
@@ -1561,13 +1609,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "model.py: minimum=200000/25; federal=200000*0.060272; ontario age 66=200000*0.0737988; gaps are those maximums minus 8000; first year=12054.40*10/12 rounded to the cent."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 200000*0.0737988=14759.76. FSRA age-66 percentage on the illustration balance."
       }
     },
     {
@@ -1580,9 +1628,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Age on December 31, 2025, as OSFI labels the 2026 rows. The illustration uses those published rows."
       }
     },
@@ -1596,9 +1644,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "The 2026 table is age on December 31, 2025 and the balance as at January 1, 2026."
       }
     },
@@ -1612,9 +1660,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Age 66 is a row on the Ontario table (age attained during the year). The illustration attains 66 in 2026 and uses that row, 7.37988%."
       }
     },
@@ -1628,9 +1676,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "The 2026 table is age on December 31, 2025 and the balance as at January 1, 2026."
       }
     },
@@ -1641,12 +1689,12 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Labelled illustration balance for Riley, not a published account."
       }
     },
@@ -1660,9 +1708,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "The 2026 table is age on December 31, 2025 and the balance as at January 1, 2026."
       }
     },
@@ -1673,12 +1721,12 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Labelled illustration balance for Riley, not a published account."
       }
     },
@@ -1692,9 +1740,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Prescribed factor table: under 71 the factor is 1/(90-Y); age 71 is 0.0528; qualifying funds use the fraction under 72."
       }
     },
@@ -1708,9 +1756,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Age on December 31, 2025, as OSFI labels the 2026 rows. The illustration uses those published rows."
       }
     },
@@ -1724,9 +1772,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "The under-71 factor is 1 divided by (90 minus the age)."
       }
     },
@@ -1740,9 +1788,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Age on December 31, 2025, as OSFI labels the 2026 rows. The illustration uses those published rows."
       }
     },
@@ -1753,13 +1801,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Section 7308 under-71 factor 1/(90-65)=1/25=0.04, shown as 4%."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 1/25=0.04, written as 4%."
       }
     },
     {
@@ -1769,13 +1817,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Section 7308 under-71 factor 1/(90-65)=1/25=0.04, shown as 4%."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 1/25=0.04, written as 4%."
       }
     },
     {
@@ -1785,12 +1833,12 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Labelled illustration balance for Riley, not a published account."
       }
     },
@@ -1801,13 +1849,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "model.py: minimum=200000/25; federal=200000*0.060272; ontario age 66=200000*0.0737988; gaps are those maximums minus 8000; first year=12054.40*10/12 rounded to the cent."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 1/(90-65)=1/25=0.04; 0.04*200000=8000. Illustration balance."
       }
     },
     {
@@ -1820,9 +1868,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Age on December 31, 2025, as OSFI labels the 2026 rows. The illustration uses those published rows."
       }
     },
@@ -1836,9 +1884,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "The 2026 table is age on December 31, 2025 and the balance as at January 1, 2026."
       }
     },
@@ -1852,9 +1900,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Printed on OSFI's 2026 table or the 2025 comparison table on the same page."
       }
     },
@@ -1865,13 +1913,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "model.py: minimum=200000/25; federal=200000*0.060272; ontario age 66=200000*0.0737988; gaps are those maximums minus 8000; first year=12054.40*10/12 rounded to the cent."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 200000*0.060272=12054.40. OSFI age-65 percentage on the illustration balance."
       }
     },
     {
@@ -1884,9 +1932,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Age attained during the year, as the Ontario table labels its rows."
       }
     },
@@ -1900,9 +1948,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Printed in the Ontario maximum percentage table."
       }
     },
@@ -1913,13 +1961,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "model.py: minimum=200000/25; federal=200000*0.060272; ontario age 66=200000*0.0737988; gaps are those maximums minus 8000; first year=12054.40*10/12 rounded to the cent."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 200000*0.0737988=14759.76. FSRA age-66 percentage on the illustration balance."
       }
     },
     {
@@ -1932,9 +1980,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Age on December 31, 2025, as OSFI labels the 2026 rows. The illustration uses those published rows."
       }
     },
@@ -1948,9 +1996,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "The 2026 table is age on December 31, 2025 and the balance as at January 1, 2026."
       }
     },
@@ -1964,9 +2012,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Age 66 is a row on the Ontario table (age attained during the year). The illustration attains 66 in 2026 and uses that row, 7.37988%."
       }
     },
@@ -1977,12 +2025,12 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Labelled illustration balance for Riley, not a published account."
       }
     },
@@ -1996,9 +2044,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "The 2026 table is age on December 31, 2025 and the balance as at January 1, 2026."
       }
     },
@@ -2009,13 +2057,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "model.py: minimum=200000/25; federal=200000*0.060272; ontario age 66=200000*0.0737988; gaps are those maximums minus 8000; first year=12054.40*10/12 rounded to the cent."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 1/(90-65)=1/25=0.04; 0.04*200000=8000. Illustration balance."
       }
     },
     {
@@ -2025,13 +2073,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "model.py: minimum=200000/25; federal=200000*0.060272; ontario age 66=200000*0.0737988; gaps are those maximums minus 8000; first year=12054.40*10/12 rounded to the cent."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 200000*0.060272=12054.40. OSFI age-65 percentage on the illustration balance."
       }
     },
     {
@@ -2041,13 +2089,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "model.py: minimum=200000/25; federal=200000*0.060272; ontario age 66=200000*0.0737988; gaps are those maximums minus 8000; first year=12054.40*10/12 rounded to the cent."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 200000*0.0737988=14759.76. FSRA age-66 percentage on the illustration balance."
       }
     },
     {
@@ -2057,13 +2105,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "model.py: minimum=200000/25; federal=200000*0.060272; ontario age 66=200000*0.0737988; gaps are those maximums minus 8000; first year=12054.40*10/12 rounded to the cent."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 200000*0.0737988=14759.76. FSRA age-66 percentage on the illustration balance."
       }
     },
     {
@@ -2073,13 +2121,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Section 7308 under-71 factor 1/(90-65)=1/25=0.04, shown as 4%."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 90-65=25, the denominator of the under-71 factor."
       }
     },
     {
@@ -2092,9 +2140,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "The under-71 factor is 1 divided by (90 minus the age)."
       }
     },
@@ -2108,9 +2156,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Age on December 31, 2025, as OSFI labels the 2026 rows. The illustration uses those published rows."
       }
     },
@@ -2121,13 +2169,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Section 7308 under-71 factor 1/(90-65)=1/25=0.04, shown as 4%."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 1/25=0.04, written as 4%."
       }
     },
     {
@@ -2140,9 +2188,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Prescribed factor table: under 71 the factor is 1/(90-Y); age 71 is 0.0528; qualifying funds use the fraction under 72."
       }
     },
@@ -2153,12 +2201,12 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Labelled illustration balance for Riley, not a published account."
       }
     },
@@ -2169,13 +2217,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "model.py: minimum=200000/25; federal=200000*0.060272; ontario age 66=200000*0.0737988; gaps are those maximums minus 8000; first year=12054.40*10/12 rounded to the cent."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 1/(90-65)=1/25=0.04; 0.04*200000=8000. Illustration balance."
       }
     },
     {
@@ -2188,9 +2236,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Printed on OSFI's 2026 table or the 2025 comparison table on the same page."
       }
     },
@@ -2204,9 +2252,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Age on December 31, 2025, as OSFI labels the 2026 rows. The illustration uses those published rows."
       }
     },
@@ -2220,9 +2268,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "The 2026 table is age on December 31, 2025 and the balance as at January 1, 2026."
       }
     },
@@ -2233,12 +2281,12 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Labelled illustration balance for Riley, not a published account."
       }
     },
@@ -2249,13 +2297,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "model.py: minimum=200000/25; federal=200000*0.060272; ontario age 66=200000*0.0737988; gaps are those maximums minus 8000; first year=12054.40*10/12 rounded to the cent."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 200000*0.060272=12054.40. OSFI age-65 percentage on the illustration balance."
       }
     },
     {
@@ -2268,9 +2316,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Printed in the Ontario maximum percentage table."
       }
     },
@@ -2284,9 +2332,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Age attained during the year, as the Ontario table labels its rows."
       }
     },
@@ -2297,12 +2345,12 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Labelled illustration balance for Riley, not a published account."
       }
     },
@@ -2313,13 +2361,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "model.py: minimum=200000/25; federal=200000*0.060272; ontario age 66=200000*0.0737988; gaps are those maximums minus 8000; first year=12054.40*10/12 rounded to the cent."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 200000*0.0737988=14759.76. FSRA age-66 percentage on the illustration balance."
       }
     },
     {
@@ -2329,13 +2377,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "model.py: minimum=200000/25; federal=200000*0.060272; ontario age 66=200000*0.0737988; gaps are those maximums minus 8000; first year=12054.40*10/12 rounded to the cent."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 12054.40-8000=4054.40."
       }
     },
     {
@@ -2345,13 +2393,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "model.py: minimum=200000/25; federal=200000*0.060272; ontario age 66=200000*0.0737988; gaps are those maximums minus 8000; first year=12054.40*10/12 rounded to the cent."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 14759.76-8000=6759.76."
       }
     },
     {
@@ -2361,13 +2409,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "model.py: minimum=200000/25; federal=200000*0.060272; ontario age 66=200000*0.0737988; gaps are those maximums minus 8000; first year=12054.40*10/12 rounded to the cent."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 200000*0.0737988=14759.76. FSRA age-66 percentage on the illustration balance."
       }
     },
     {
@@ -2380,9 +2428,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Paragraph 20.1(1)(e) divides by 12. FSRA prorates a short first fiscal year the same way."
       }
     },
@@ -2396,9 +2444,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Section or schedule number printed on the cited page."
       }
     },
@@ -2412,9 +2460,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Paragraph 20.1(1)(e) divides by 12. FSRA prorates a short first fiscal year the same way."
       }
     },
@@ -2428,9 +2476,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Section or schedule number printed on the cited page."
       }
     },
@@ -2444,9 +2492,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "F is a pension of $1 payable each January 1 through December 31 of the year the holder reaches 90."
       }
     },
@@ -2460,9 +2508,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "F is a pension of $1 payable each January 1 through December 31 of the year the holder reaches 90."
       }
     },
@@ -2473,12 +2521,12 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Labelled illustration balance for Riley, not a published account."
       }
     },
@@ -2489,13 +2537,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Illustration month count: a contract entered in March counts March through December as 10 months, because a partial month counts as a full month."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: March through December is 10 months. Paragraph 20.1(1)(e) counts a partial month, and the first-year amount is the full-year maximum times 10/12."
       }
     },
     {
@@ -2505,13 +2553,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "model.py: minimum=200000/25; federal=200000*0.060272; ontario age 66=200000*0.0737988; gaps are those maximums minus 8000; first year=12054.40*10/12 rounded to the cent."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 200000*0.060272=12054.40. OSFI age-65 percentage on the illustration balance."
       }
     },
     {
@@ -2521,13 +2569,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Illustration month count: a contract entered in March counts March through December as 10 months, because a partial month counts as a full month."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: March through December is 10 months. Paragraph 20.1(1)(e) counts a partial month, and the first-year amount is the full-year maximum times 10/12."
       }
     },
     {
@@ -2540,9 +2588,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Paragraph 20.1(1)(e) divides by 12. FSRA prorates a short first fiscal year the same way."
       }
     },
@@ -2553,13 +2601,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "model.py: minimum=200000/25; federal=200000*0.060272; ontario age 66=200000*0.0737988; gaps are those maximums minus 8000; first year=12054.40*10/12 rounded to the cent."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 200000*0.060272=12054.40. OSFI age-65 percentage on the illustration balance."
       }
     },
     {
@@ -2569,13 +2617,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Illustration month count: a contract entered in March counts March through December as 10 months, because a partial month counts as a full month."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: March through December is 10 months. Paragraph 20.1(1)(e) counts a partial month, and the first-year amount is the full-year maximum times 10/12."
       }
     },
     {
@@ -2585,13 +2633,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "model.py: minimum=200000/25; federal=200000*0.060272; ontario age 66=200000*0.0737988; gaps are those maximums minus 8000; first year=12054.40*10/12 rounded to the cent."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 200000*0.060272=12054.40. OSFI age-65 percentage on the illustration balance."
       }
     },
     {
@@ -2601,13 +2649,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Illustration month count: a contract entered in March counts March through December as 10 months, because a partial month counts as a full month."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: March through December is 10 months. Paragraph 20.1(1)(e) counts a partial month, and the first-year amount is the full-year maximum times 10/12."
       }
     },
     {
@@ -2620,9 +2668,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Paragraph 20.1(1)(e) divides by 12. FSRA prorates a short first fiscal year the same way."
       }
     },
@@ -2633,13 +2681,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "model.py: minimum=200000/25; federal=200000*0.060272; ontario age 66=200000*0.0737988; gaps are those maximums minus 8000; first year=12054.40*10/12 rounded to the cent."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 12054.40*10/12=10045.333..., rounded half up to the cent."
       }
     },
     {
@@ -2649,13 +2697,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "model.py: minimum=200000/25; federal=200000*0.060272; ontario age 66=200000*0.0737988; gaps are those maximums minus 8000; first year=12054.40*10/12 rounded to the cent."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 12054.40*10/12=10045.333..., rounded half up to the cent."
       }
     },
     {
@@ -2665,13 +2713,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "model.py: minimum=200000/25; federal=200000*0.060272; ontario age 66=200000*0.0737988; gaps are those maximums minus 8000; first year=12054.40*10/12 rounded to the cent."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 200000*0.060272=12054.40. OSFI age-65 percentage on the illustration balance."
       }
     },
     {
@@ -2681,13 +2729,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Illustration month count: a contract entered in March counts March through December as 10 months, because a partial month counts as a full month."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: March through December is 10 months. Paragraph 20.1(1)(e) counts a partial month, and the first-year amount is the full-year maximum times 10/12."
       }
     },
     {
@@ -2700,9 +2748,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Paragraph 20.1(1)(e) divides by 12. FSRA prorates a short first fiscal year the same way."
       }
     },
@@ -2713,93 +2761,109 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "model.py: minimum=200000/25; federal=200000*0.060272; ontario age 66=200000*0.0737988; gaps are those maximums minus 8000; first year=12054.40*10/12 rounded to the cent."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 12054.40*10/12=10045.333..., rounded half up to the cent."
       }
     },
     {
-      "id": "6de0c9f5868a",
+      "id": "0cf8a11ee24d",
       "value": "55",
-      "context": "Section 20.1 allows a lump sum in the year the holder reaches 55, or in a later year, if the holder certifies that the total value of all of the holder's federally locked-in accounts is less than or equal to 50% of the year's maximum pensionable earnings, and if the holder gives the financial institution the forms the paragraph names.",
+      "context": "Section 20.1 allows a lump sum in the year the holder reaches 55, or in a later year, if the holder certifies that the total value of the locked-in RRSPs, life income funds, restricted locked-in savings plans and restricted life income funds the paragraph lists, created by the transfers it names, is less than or equal to 50% of the year's maximum pensionable earnings, and if the holder gives the f\u2026",
       "kind": "sourced",
-      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
-      "sourceName": "OSFI 2026 LIF table",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-87-19/section-20.1.html",
+      "sourceName": "PBSR section 20.1",
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Age on December 31, 2025, as OSFI labels the 2026 rows. The illustration uses those published rows."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Paragraph 20.1(1)(l): lump sum in the year the holder reaches 55, or later. Not the OSFI age-55 percentage row."
       }
     },
     {
-      "id": "078ae780882c",
+      "id": "e48c61cf61ff",
       "value": "50%",
-      "context": "Section 20.1 allows a lump sum in the year the holder reaches 55, or in a later year, if the holder certifies that the total value of all of the holder's federally locked-in accounts is less than or equal to 50% of the year's maximum pensionable earnings, and if the holder gives the financial institution the forms the paragraph names.",
+      "context": "Section 20.1 allows a lump sum in the year the holder reaches 55, or in a later year, if the holder certifies that the total value of the locked-in RRSPs, life income funds, restricted locked-in savings plans and restricted life income funds the paragraph lists, created by the transfers it names, is less than or equal to 50% of the year's maximum pensionable earnings, and if the holder gives the f\u2026",
       "kind": "sourced",
       "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-87-19/section-20.1.html",
       "sourceName": "PBSR section 20.1",
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Small-balance lump sum test: total locked-in assets at or under 50% of the YMPE."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Paragraph 20.1(1)(l): total value at or under 50% of the YMPE, for the accounts the paragraph lists."
       }
     },
     {
-      "id": "7fb4fda5d0c4",
-      "value": "1.1",
-      "context": "It also allows a financial-hardship withdrawal whose dollar formula is in subsection 20(1.1).",
+      "id": "f6887e530d48",
+      "value": "20.1",
+      "context": "Paragraph 20.1(1)(m) also allows a withdrawal capped by the formula in subsection 20(1.1), and it requires a physician's certificate in the case that paragraph describes.",
       "kind": "sourced",
-      "sourceUrl": "https://www.fsrao.ca/industry/pensions/regulatory-framework/guidance-pensions/life-income-fund-lif-and-locked-retirement-income-fund-lrif-maximum-annual-income-payment-amount-table",
-      "sourceName": "FSRA PE0196INF",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-87-19/section-20.1.html",
+      "sourceName": "PBSR section 20.1",
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Section or schedule number printed on the cited page."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Paragraph 20.1(1)(m) is the withdrawal that uses the formula in subsection 20(1.1)."
       }
     },
     {
-      "id": "823c66b0b4fc",
+      "id": "df04a51ace0d",
+      "value": "1.1",
+      "context": "Paragraph 20.1(1)(m) also allows a withdrawal capped by the formula in subsection 20(1.1), and it requires a physician's certificate in the case that paragraph describes.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-87-19/section-20.1.html",
+      "sourceName": "PBSR section 20.1",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "The page names subsection 20(1.1). Not FSRA Schedule 1.1."
+      }
+    },
+    {
+      "id": "3b31f421d132",
       "value": "December 31, 2025",
-      "context": "The federal maximum table is headed by the holder's age on December 31, 2025, and by the survivor's age in OSFI's interest-rate sentence when the survivor is the person whose age 90 ends the annuity.",
+      "context": "The federal maximum table is headed \"Age on December 31, 2025.\" OSFI's interest-rate sentence also names the survivor when the survivor is the person whose age 90 ends the annuity.",
       "kind": "sourced",
       "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
       "sourceName": "OSFI 2026 LIF table",
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "The 2026 table is age on December 31, 2025 and the balance as at January 1, 2026."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "OSFI heads the 2026 table 'Age on December 31, 2025'."
       }
     },
     {
-      "id": "1d2e7c4ff76c",
+      "id": "ef64454dc3a2",
       "value": "90",
-      "context": "The federal maximum table is headed by the holder's age on December 31, 2025, and by the survivor's age in OSFI's interest-rate sentence when the survivor is the person whose age 90 ends the annuity.",
+      "context": "The federal maximum table is headed \"Age on December 31, 2025.\" OSFI's interest-rate sentence also names the survivor when the survivor is the person whose age 90 ends the annuity.",
       "kind": "sourced",
-      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-87-19/section-20.1.html",
-      "sourceName": "PBSR section 20.1",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI LIF FAQ",
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "The annuity in F runs through the year the holder reaches 90."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "OSFI's interest-rate sentence runs to the year the holder or the survivor attains 90."
       }
     },
     {
@@ -2812,9 +2876,9 @@
       "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
         "note": "Age on December 31, 2025, as OSFI labels the 2026 rows. The illustration uses those published rows."
       }
     },
@@ -2825,13 +2889,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "model.py: minimum=200000/25; federal=200000*0.060272; ontario age 66=200000*0.0737988; gaps are those maximums minus 8000; first year=12054.40*10/12 rounded to the cent."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 1/(90-65)=1/25=0.04; 0.04*200000=8000. Illustration balance."
       }
     },
     {
@@ -2841,13 +2905,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "model.py: minimum=200000/25; federal=200000*0.060272; ontario age 66=200000*0.0737988; gaps are those maximums minus 8000; first year=12054.40*10/12 rounded to the cent."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 200000*0.060272=12054.40. OSFI age-65 percentage on the illustration balance."
       }
     },
     {
@@ -2857,13 +2921,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-06",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "model.py: minimum=200000/25; federal=200000*0.060272; ontario age 66=200000*0.0737988; gaps are those maximums minus 8000; first year=12054.40*10/12 rounded to the cent."
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 200000*0.0737988=14759.76. FSRA age-66 percentage on the illustration balance."
       }
     }
   ]
