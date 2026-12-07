@@ -340,21 +340,50 @@ const allPosts: BlogPostRecord[] = [
     categorySlug: "investing",
     author: "Andrew",
     date: "2026-09-17",
-    updated: "2026-09-17",
+    updated: "2026-12-06",
     excerpt: "Compare Canadian brokers on commissions, foreign exchange, registered accounts, and research — then verify the live fee schedule before you transfer.",
     image: "/images/blog/best-online-brokerages-canada.png",
     content: `<div class="container">
 
     <div class="hook">
-        There is no best online brokerage in Canada in 2026. There is a best <span class="highlight">structure</span> for the portfolio you already designed: the foreign-exchange cost you will actually pay, the registered accounts you need, and a transfer-out fee you have read. A zero-commission headline is not a cost.
+        As of December 6, 2026, two bank-owned dealers charge <span class="highlight">$0</span> per online stock or ETF trade in Canada: BMO InvestorLine (since September 14, 2026) and National Bank Direct Brokerage. RBC Direct Investing ($9.95), TD Direct Investing ($9.99), Scotia iTRADE ($9.99) and CIBC Investor's Edge ($6.95) still charge per trade outside their free-ETF lists. There is still no single best online brokerage: the best one is the structure that fits the portfolio you already designed, including the foreign-exchange cost you will pay, the registered accounts you need, and a transfer-out fee you have read.
     </div>
 
-    <p>A generation of Canadian brokers cut the sticker price on stock and ETF trades. That was useful. It also pushed the real cost into the lines the advertisement does not lead with: converting Canadian dollars into US dollars, market data, assisted trades, idle cash, and the fee for leaving. This is a comparison of those structures. It is not a price list, not a ranking, and not a referral. Names you already see elsewhere on this site — Wealthsimple, Questrade, Interactive Brokers, and the bank-owned dealers — are examples. They are not a winner's podium. Dated September 2026 fees for Wealthsimple and Questrade, and the rest of the cluster, are in <a href="/blog/how-to-invest-canada-guide/">how to invest in Canada</a>.</p>
+    <p>A generation of Canadian brokers cut the sticker price on stock and ETF trades. That was useful. It also pushed the real cost into the lines the advertisement does not lead with: converting Canadian dollars into US dollars, market data, assisted trades, idle cash, and the fee for leaving. This is a comparison of those structures. It is not a price list, not a ranking, and not a referral. Names you already see elsewhere on this site — Wealthsimple, Questrade, Interactive Brokers, and the bank-owned dealers — are examples. They are not a winner's podium. Dated September 2026 fees for Wealthsimple and Questrade, and the rest of the cluster, are in <a href="/blog/how-to-invest-canada-guide/">how to invest in Canada</a>. The FX-only comparison is <a href="/blog/wealthsimple-vs-questrade/">Wealthsimple versus Questrade</a>, and every investing guide is on the <a href="/category/investing/">Investing hub</a>.</p>
 
     <div class="callout">
         <strong>Verify the schedule you are about to sign:</strong>
-        <p>Commissions, foreign-exchange spreads, account menus, and transfer promotions change without updating the blog that quoted them. Nothing below is a current rate. Open the firm's own fee schedule and the list of account types on the day you apply. If a page elsewhere promises a special rate, it is not real until that firm's page shows it.</p>
+        <p>Commissions, foreign-exchange spreads, account menus, and transfer promotions change without updating the blog that quoted them. The dated snapshot below was checked on each firm's own page on December 6, 2026. Nothing else on this page is a current rate. Open the firm's own fee schedule and the list of account types on the day you apply. If a page elsewhere promises a special rate, it is not real until that firm's page shows it.</p>
     </div>
+
+    <h2>What do Canadian bank brokerages charge per trade in December 2026?</h2>
+
+    <p>Five of the nine Canadian self-directed dealers below charge $0 for a standard online stock or ETF trade. Among the big five banks, only BMO InvestorLine does. Figures are the standard online tier (fewer than 150 trades a quarter), in Canadian dollars, from each firm's own pricing page, checked December 6, 2026. U.S. trades are often charged in U.S. dollars, and every firm lists exceptions.</p>
+
+    <table>
+        <thead>
+            <tr><th>Dealer</th><th>Online stock or ETF trade</th><th>Worth knowing (from the firm's page)</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>BMO InvestorLine (self-directed)</td><td>$0</td><td>Unlimited $0 stock and ETF trades and no account administration fees since September 14, 2026 (<a href="https://newsroom.bmo.com/2026-09-09-BMO-Commission-Free-Stock-and-ETF-Trades-with-BMO-InvestorLine" rel="noopener" target="_blank">BMO</a>)</td></tr>
+            <tr><td>National Bank Direct Brokerage</td><td>$0</td><td>$100 annual administration fee unless an exemption applies, such as $20,000 of eligible assets; $150 per account to transfer out (<a href="https://www.nbc.ca/en/direct-brokerage/pricing.html" rel="noopener" target="_blank">NBDB</a>)</td></tr>
+            <tr><td>Desjardins Online Brokerage (Disnat)</td><td>$0</td><td>$30 a quarter inactivity fee unless waived; $150 to transfer a whole account out (<a href="https://www.disnat.com/en/platforms-and-fees/pricing" rel="noopener" target="_blank">Disnat</a>)</td></tr>
+            <tr><td>Questrade</td><td>$0</td><td>No annual or inactivity fee; $9.95 per online journaling request (<a href="https://www.questrade.com/pricing/self-directed-commissions-plans-fees/" rel="noopener" target="_blank">Questrade</a>)</td></tr>
+            <tr><td>Wealthsimple</td><td>$0</td><td>1.5% currency conversion fee on U.S.-listed trades in a CAD account; $0 to transfer out (<a href="https://www.wealthsimple.com/en-ca/legal/fees/trade" rel="noopener" target="_blank">Wealthsimple</a>)</td></tr>
+            <tr><td>CIBC Investor's Edge</td><td>$6.95</td><td>Over 200 ETFs commission-free; $100 annual fee when all accounts total $10,000 or less (<a href="https://www.investorsedge.cibc.com/en/pricing.html" rel="noopener" target="_blank">CIBC</a>)</td></tr>
+            <tr><td>RBC Direct Investing</td><td>$9.95</td><td>Over 50 ETFs at $0; 50 free stock and ETF trades a year in GoSmart TFSA, FHSA and RRSP accounts (<a href="https://www.rbcdirectinvesting.com/pricing/" rel="noopener" target="_blank">RBC</a>)</td></tr>
+            <tr><td>TD Direct Investing</td><td>$9.99</td><td>Select ETFs at $0 online; $25 a quarter maintenance fee under $15,000 unless waived (<a href="https://www.td.com/ca/en/investing/direct-investing/pricing" rel="noopener" target="_blank">TD</a>)</td></tr>
+            <tr><td>Scotia iTRADE</td><td>$9.99</td><td>Up to 100 commission-free trades a year with select Scotiabank accounts; commission-free ETFs available (<a href="https://www.scotiaitrade.com/en/home/pricing.html" rel="noopener" target="_blank">Scotia iTRADE</a>)</td></tr>
+        </tbody>
+    </table>
+
+    <h2>What do 12 monthly ETF buys cost at each broker?</h2>
+
+    <p><strong>Example (illustrative):</strong> you buy one ETF that is not on your dealer's free list once a month, 12 online trades a year, at the standard tier. Commissions alone come to $119.88 a year at TD or Scotia iTRADE (12 × $9.99), $119.40 at RBC (12 × $9.95), $83.40 at CIBC (12 × $6.95), and $0 at BMO InvestorLine, National Bank, Desjardins, Questrade or Wealthsimple. If the ETF is on your dealer's commission-free list, or a bank package covers the trades, the paid rows can also fall to $0. Check the list before you switch.</p>
+
+    <h2>Do $0-commission brokers still charge fees?</h2>
+
+    <p>Yes. A $0 commission removes one line, not every line. Small-account fees ($100 a year at National Bank unless an exemption applies, $100 at CIBC at or under $10,000, $25 a quarter at TD under $15,000), inactivity fees, foreign-exchange conversion (1.5% on U.S.-listed trades in a Wealthsimple CAD account) and transfer-out fees ($150 per account at National Bank and Disnat) are where the cost moves. The sections below show where to read each one.</p>
 
     <h2>The costs that survive a zero-commission headline</h2>
 
@@ -425,7 +454,7 @@ const allPosts: BlogPostRecord[] = [
 
     <h3>The bank you already log into</h3>
 
-    <p>RBC Direct Investing, TD Direct Investing, BMO InvestorLine, Scotia iTRADE, CIBC Investor's Edge, National Bank Direct Brokerage, Desjardins Disnat, and their peers are the convenience structure. The chequing account, the mortgage, and the brokerage can sit behind one login, and moving cash is boring in the best way. The risk is paying for a logo out of habit. Several bank-owned dealers have cut online equity and ETF commissions. Some lines have not. At least one has competed by advertising zero-dollar online equity trades. Confirm that the zero, if it is still on the page, covers the order you will place, and read the exclusions: options, mutual funds, assisted orders, and markets outside Canada are the usual footnotes. Research tools are sometimes included. They are worth something only if you will open them.</p>
+    <p>RBC Direct Investing, TD Direct Investing, BMO InvestorLine, Scotia iTRADE, CIBC Investor's Edge, National Bank Direct Brokerage, Desjardins Disnat, and their peers are the convenience structure. The chequing account, the mortgage, and the brokerage can sit behind one login, and moving cash is boring in the best way. The risk is paying for a logo out of habit. As of December 6, 2026, BMO InvestorLine and National Bank Direct Brokerage charge $0 for online stock and ETF trades, and the other big-bank dealers charge $6.95 to $9.99 outside their commission-free ETF lists (see the table above). Confirm that the zero, if it is still on the page, covers the order you will place, and read the exclusions: options, mutual funds, assisted orders, and markets outside Canada are the usual footnotes. Research tools are sometimes included. They are worth something only if you will open them.</p>
 
     <h2>Registered accounts are the filter</h2>
 
@@ -559,6 +588,23 @@ const allPosts: BlogPostRecord[] = [
         <li><strong>Confirm CIPF membership and the current coverage limit</strong> with CIPF, not with a screenshot.</li>
     </ul>
 
+    <h2 id="faq">Frequently asked questions</h2>
+
+    <h3>Which big bank brokerage has $0 commissions in Canada?</h3>
+    <p>As of December 6, 2026, BMO InvestorLine is the only big-five bank dealer with unlimited $0 online stock and ETF trades (since September 14, 2026). National Bank Direct Brokerage also charges $0.</p>
+
+    <h3>How much does a monthly ETF purchase cost at RBC, TD, Scotia or CIBC?</h3>
+    <p>At the standard online tier, 12 trades a year cost $119.40 at RBC, $119.88 at TD or Scotia iTRADE, and $83.40 at CIBC, unless the ETF is on that dealer's commission-free list or a package covers the trades.</p>
+
+    <h3>Is a $0-commission broker free?</h3>
+    <p>No. Check annual or small-account fees, inactivity fees, currency conversion on U.S.-listed trades, and the transfer-out fee on the firm's own schedule.</p>
+
+    <h3>How much does it cost to move a TFSA or RRSP to another broker?</h3>
+    <p>The firm you leave sets the fee. National Bank and Disnat list $150 per account; Wealthsimple lists $0. Use the registered transfer form, not a withdrawal, and ask the receiving firm in writing whether it reimburses the fee.</p>
+
+    <h3>Is my money protected if a brokerage fails?</h3>
+    <p>Client property at a member of the Canadian Investor Protection Fund is covered within the limits CIPF publishes when a member firm fails. It is not protection against market losses. Check membership and limits on <a href="https://www.cipf.ca/" rel="noopener" target="_blank">cipf.ca</a>.</p>
+
     <div class="cta-section">
         <p><strong>The broker is the pipe. Tax is the pressure.</strong></p>
         <p>A cleaner platform does not set your bracket or your deduction. Once the account is open and the ETF is in the right place, the 2026 tax guide is the work that still moves the number.</p>
@@ -569,7 +615,7 @@ const allPosts: BlogPostRecord[] = [
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about how to compare Canadian self-directed brokerages. It is not a recommendation to open, transfer, or keep an account at any firm, and it is not investment, tax, or legal advice. Commissions, foreign-exchange pricing, account availability, transfer fees, promotions, and CIPF membership and limits change. Confirm every figure on the firm's current schedule and on CIPF's own site before you act. Examples are structural, not quotes.</p>
-        <div class="footer-note">Published: September 17, 2026 | Category: Investing | Author: Andrew</div>
+        <div class="footer-note">Published: September 17, 2026 | Updated: December 6, 2026 | Category: Investing | Author: Andrew</div>
     </div>
 
 </div>`
