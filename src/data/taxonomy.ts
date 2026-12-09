@@ -922,11 +922,11 @@ export const HUB_CONTENT: Record<string, HubContent> = {
   "insurance/income-protection": {
     intro: [
       "For most working Canadians, the ability to earn is the biggest asset they own. This hub is for anyone who wants to know what happens to their income if illness or injury stops them working.",
-      "Start with the disability insurance guide, which explains own-occupation definitions, waiting periods and group plan traps, then critical illness insurance and the self-employed guide. Policy terms come from insurers' own documents with the date checked.",
+      "Start with the disability insurance guide, which explains own-occupation definitions, waiting periods and group plan traps, then whether a long-term disability payment is taxable and how employer short-term disability lines up with EI sickness. Policy terms come from insurers' own documents with the date checked.",
       "Government disability programs are covered in the Government Benefits disability hub.",
     ],
-    decisions: ["How would I pay the bills if I couldn't work?", "Is my group disability plan enough?", "Do I need critical illness insurance?", "Which is the bigger gap, lost income or a lump-sum need?", "What can I get if I'm self-employed?"],
-    startHere: ["disability-insurance-canada-guide", "critical-illness-insurance-canada", "critical-illness-vs-disability-insurance-canada", "disability-insurance-self-employed-canada"],
+    decisions: ["How would I pay the bills if I couldn't work?", "Are long-term disability benefits taxable?", "Does short-term disability or EI sickness pay first?", "Is my group disability plan enough?", "Do I need critical illness insurance?", "Which is the bigger gap, lost income or a lump-sum need?", "What can I get if I'm self-employed?"],
+    startHere: ["long-term-disability-benefits-taxable-canada", "short-term-disability-vs-ei-sickness-canada", "disability-insurance-canada-guide", "critical-illness-insurance-canada", "critical-illness-vs-disability-insurance-canada", "disability-insurance-self-employed-canada"],
   },
   "insurance/health-dental": {
     intro: [

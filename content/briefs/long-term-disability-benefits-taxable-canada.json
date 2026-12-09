@@ -1,0 +1,39 @@
+{
+  "slug": "long-term-disability-benefits-taxable-canada",
+  "title": "Are Long-Term Disability Benefits Taxable in Canada?",
+  "family": "qa",
+  "category": "insurance",
+  "subcategory": "income-protection",
+  "targetQuery": "is long term disability taxable in canada",
+  "secondaryQueries": [
+    "are ltd benefits taxable canada",
+    "t4a box 107 wage loss replacement",
+    "employee paid disability premiums deduction",
+    "retroactive disability lump sum tax canada"
+  ],
+  "infoGain": "A table mapping who paid the premiums to paragraph 6(1)(f), T4A box 107 and line 10400, and the contribution subtraction, plus an illustration $2,000 monthly payment for a full year with a $7,200 never-reported contribution pool, taxed only with the 2026 federal 14% bracket up to $58,523.",
+  "money": false,
+  "offers": [],
+  "ebook": "insurance-guide",
+  "publishDate": "2026-12-09",
+  "agentChecks": {
+    "2a": {
+      "pass": true,
+      "by": "drafter e",
+      "on": "2026-12-09",
+      "note": "Opening answer states the employer-contribution test, the not-taxable employee-pay-all case, the contribution subtraction and T4A box 107. Each question H2 and each FAQ answer opens with the answer."
+    },
+    "4a": {
+      "pass": true,
+      "by": "drafter e",
+      "on": "2026-12-09",
+      "note": "No invented quotes, tests or experience. The $2,000 month and $7,200 contributions are labelled illustrations. No reviewed-by claim."
+    },
+    "6a": {
+      "pass": null,
+      "by": "drafter e",
+      "on": "2026-12-09",
+      "note": "Not a money page. No offer markers."
+    }
+  }
+}
