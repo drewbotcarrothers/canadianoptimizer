@@ -771,6 +771,22 @@
       }
     },
     {
+      "id": "4c8a6891309a",
+      "value": "December 9, 2026",
+      "context": "Reviewed December 9, 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/laws/regulation/100034",
+      "sourceName": "Ontario Regulation 34/10, Statutory Accident Benefits Schedule",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 c (fresh, not the drafter)",
+        "note": "Review date printed in the caption after the schedule and the FSRA pages were re-read on 2026-12-09. It is not a date the regulation prints. The consolidation currency date remains November 27, 2026."
+      }
+    },
+    {
       "id": "119f01aa2144",
       "value": "July 1, 2026",
       "context": "Benefit Before July 1, 2026 On or after July 1, 2026",
@@ -1571,9 +1587,9 @@
       }
     },
     {
-      "id": "4908069fc1bd",
+      "id": "0fc880692f52",
       "value": "208",
-      "context": "If entitlement first arises on or after the 65th birthday, the benefit lasts not more than 208 weeks, and the weekly amount is multiplied by 1.0 for less than 52 weeks, 0.8 from 52 weeks up to 104, 0.6 from 104 weeks up to 156, and 0.3 from 156 weeks up to 208.",
+      "context": "If entitlement first arises on or after the 65th birthday, the benefit lasts not more than 208 weeks.",
       "kind": "sourced",
       "sourceUrl": "https://www.ontario.ca/laws/regulation/100034",
       "sourceName": "Ontario Regulation 34/10, Statutory Accident Benefits Schedule",
@@ -1587,9 +1603,9 @@
       }
     },
     {
-      "id": "192495440a96",
+      "id": "69e6a3a4be6c",
       "value": "1.0",
-      "context": "If entitlement first arises on or after the 65th birthday, the benefit lasts not more than 208 weeks, and the weekly amount is multiplied by 1.0 for less than 52 weeks, 0.8 from 52 weeks up to 104, 0.6 from 104 weeks up to 156, and 0.3 from 156 weeks up to 208.",
+      "context": "The weekly amount otherwise determined under section 7, before the deductions in subsection 7 (3), is multiplied by 1.0 when fewer than 52 weeks have elapsed, by 0.8 at 52 weeks or more but less than 104, by 0.6 at 104 weeks or more but less than 156, and by 0.3 at 156 weeks or more but less than 208.",
       "kind": "sourced",
       "sourceUrl": "https://www.ontario.ca/laws/regulation/100034",
       "sourceName": "Ontario Regulation 34/10, Statutory Accident Benefits Schedule",
@@ -1603,9 +1619,9 @@
       }
     },
     {
-      "id": "81c3124ae8b8",
+      "id": "7299cc2d6672",
       "value": "52",
-      "context": "If entitlement first arises on or after the 65th birthday, the benefit lasts not more than 208 weeks, and the weekly amount is multiplied by 1.0 for less than 52 weeks, 0.8 from 52 weeks up to 104, 0.6 from 104 weeks up to 156, and 0.3 from 156 weeks up to 208.",
+      "context": "The weekly amount otherwise determined under section 7, before the deductions in subsection 7 (3), is multiplied by 1.0 when fewer than 52 weeks have elapsed, by 0.8 at 52 weeks or more but less than 104, by 0.6 at 104 weeks or more but less than 156, and by 0.3 at 156 weeks or more but less than 208.",
       "kind": "sourced",
       "sourceUrl": "https://www.ontario.ca/laws/regulation/100034",
       "sourceName": "Ontario Regulation 34/10, Statutory Accident Benefits Schedule",
@@ -1619,9 +1635,9 @@
       }
     },
     {
-      "id": "5a8deec8c306",
+      "id": "0f8ded3b6a8c",
       "value": "0.8",
-      "context": "If entitlement first arises on or after the 65th birthday, the benefit lasts not more than 208 weeks, and the weekly amount is multiplied by 1.0 for less than 52 weeks, 0.8 from 52 weeks up to 104, 0.6 from 104 weeks up to 156, and 0.3 from 156 weeks up to 208.",
+      "context": "The weekly amount otherwise determined under section 7, before the deductions in subsection 7 (3), is multiplied by 1.0 when fewer than 52 weeks have elapsed, by 0.8 at 52 weeks or more but less than 104, by 0.6 at 104 weeks or more but less than 156, and by 0.3 at 156 weeks or more but less than 208.",
       "kind": "sourced",
       "sourceUrl": "https://www.ontario.ca/laws/regulation/100034",
       "sourceName": "Ontario Regulation 34/10, Statutory Accident Benefits Schedule",
@@ -1635,9 +1651,9 @@
       }
     },
     {
-      "id": "2e61b686e2ec",
+      "id": "5d9050f2630c",
       "value": "104",
-      "context": "If entitlement first arises on or after the 65th birthday, the benefit lasts not more than 208 weeks, and the weekly amount is multiplied by 1.0 for less than 52 weeks, 0.8 from 52 weeks up to 104, 0.6 from 104 weeks up to 156, and 0.3 from 156 weeks up to 208.",
+      "context": "The weekly amount otherwise determined under section 7, before the deductions in subsection 7 (3), is multiplied by 1.0 when fewer than 52 weeks have elapsed, by 0.8 at 52 weeks or more but less than 104, by 0.6 at 104 weeks or more but less than 156, and by 0.3 at 156 weeks or more but less than 208.",
       "kind": "sourced",
       "sourceUrl": "https://www.ontario.ca/laws/regulation/100034",
       "sourceName": "Ontario Regulation 34/10, Statutory Accident Benefits Schedule",
@@ -1651,9 +1667,9 @@
       }
     },
     {
-      "id": "3e78b0e4125a",
+      "id": "26dc222b780c",
       "value": "0.6",
-      "context": "If entitlement first arises on or after the 65th birthday, the benefit lasts not more than 208 weeks, and the weekly amount is multiplied by 1.0 for less than 52 weeks, 0.8 from 52 weeks up to 104, 0.6 from 104 weeks up to 156, and 0.3 from 156 weeks up to 208.",
+      "context": "The weekly amount otherwise determined under section 7, before the deductions in subsection 7 (3), is multiplied by 1.0 when fewer than 52 weeks have elapsed, by 0.8 at 52 weeks or more but less than 104, by 0.6 at 104 weeks or more but less than 156, and by 0.3 at 156 weeks or more but less than 208.",
       "kind": "sourced",
       "sourceUrl": "https://www.ontario.ca/laws/regulation/100034",
       "sourceName": "Ontario Regulation 34/10, Statutory Accident Benefits Schedule",
@@ -1667,9 +1683,9 @@
       }
     },
     {
-      "id": "0028b75eb138",
+      "id": "4a3bfd05e4b3",
       "value": "156",
-      "context": "If entitlement first arises on or after the 65th birthday, the benefit lasts not more than 208 weeks, and the weekly amount is multiplied by 1.0 for less than 52 weeks, 0.8 from 52 weeks up to 104, 0.6 from 104 weeks up to 156, and 0.3 from 156 weeks up to 208.",
+      "context": "The weekly amount otherwise determined under section 7, before the deductions in subsection 7 (3), is multiplied by 1.0 when fewer than 52 weeks have elapsed, by 0.8 at 52 weeks or more but less than 104, by 0.6 at 104 weeks or more but less than 156, and by 0.3 at 156 weeks or more but less than 208.",
       "kind": "sourced",
       "sourceUrl": "https://www.ontario.ca/laws/regulation/100034",
       "sourceName": "Ontario Regulation 34/10, Statutory Accident Benefits Schedule",
@@ -1683,9 +1699,9 @@
       }
     },
     {
-      "id": "bfdf07229505",
+      "id": "fffd6d3e5079",
       "value": "0.3",
-      "context": "If entitlement first arises on or after the 65th birthday, the benefit lasts not more than 208 weeks, and the weekly amount is multiplied by 1.0 for less than 52 weeks, 0.8 from 52 weeks up to 104, 0.6 from 104 weeks up to 156, and 0.3 from 156 weeks up to 208.",
+      "context": "The weekly amount otherwise determined under section 7, before the deductions in subsection 7 (3), is multiplied by 1.0 when fewer than 52 weeks have elapsed, by 0.8 at 52 weeks or more but less than 104, by 0.6 at 104 weeks or more but less than 156, and by 0.3 at 156 weeks or more but less than 208.",
       "kind": "sourced",
       "sourceUrl": "https://www.ontario.ca/laws/regulation/100034",
       "sourceName": "Ontario Regulation 34/10, Statutory Accident Benefits Schedule",
@@ -3015,8 +3031,8 @@
       "value": "$6,000",
       "context": "The minor-injury cap of $3,500 plus applicable HST, the combined ceilings of $65,000 and $1,000,000 plus applicable HST, and the monthly attendant-care ceilings of $3,000 and $6,000 plus applicable HST are still in sections 18 and 19 for accidents on or after June 3, 2019.",
       "kind": "sourced",
-      "sourceUrl": "https://www.fsrao.ca/consumers/auto-insurance/purchasing-your-policy/customize-your-liability-and-accident-benefits-coverage",
-      "sourceName": "FSRA: Customize your liability and accident benefits coverage",
+      "sourceUrl": "https://www.ontario.ca/laws/regulation/100034",
+      "sourceName": "Ontario Regulation 34/10, Statutory Accident Benefits Schedule",
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
