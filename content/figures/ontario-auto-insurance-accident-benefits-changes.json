@@ -755,6 +755,22 @@
       }
     },
     {
+      "id": "4c8a6891309a",
+      "value": "December 9, 2026",
+      "context": "Reviewed December 9, 2026.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 c (fresh, not the drafter)",
+        "note": "Review date printed in the caption. Not a figure taken from a regulator."
+      }
+    },
+    {
       "id": "119f01aa2144",
       "value": "July 1, 2026",
       "context": "Benefit Before July 1, 2026 On or after July 1, 2026",
@@ -1795,12 +1811,12 @@
       }
     },
     {
-      "id": "5990717c94e7",
+      "id": "3604de8bf745",
       "value": "July 1, 2026",
-      "context": "The Q&A says the July 1, 2026 changes apply to all customers, not only to new business, and it encourages insurers to list drivers on the policy so the list is not a surprise.",
+      "context": "The Q&A says the July 1, 2026 changes apply to all customers, not only to new business, and it encourages insurers to ensure that all drivers are listed on the vehicle or the policy to support clarity and transparency.",
       "kind": "sourced",
       "sourceUrl": "https://www.fsrao.ca/industry/auto-insurance/changes-statutory-accident-benefits-coverage-ontario-july-1-2026/fsra-auto-reform-accident-benefits-optionality-qa-insurers",
-      "sourceName": "FSRA: accident benefits optionality Q&A for insurers, updated October 14, 2026",
+      "sourceName": "FSRA: auto reform accident benefits optionality Q&A for insurers",
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {

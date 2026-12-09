@@ -8,7 +8,7 @@ No dead links.
 
 **Verdict: PASS**
 
-Figures: 205 rows. Sourced 153, all match. Derived 11, all match (recomputed in `recheck.py`: 52000/52 = 1000, 0.70 × 1000 = 700, 700 − 500 = 200, min(200, 400) = 200, 78000/52 = 1500, 0.70 × 1500 = 1050, min(1050, 1000) = 1000). Example 41, all match; they sit in the labelled illustration or the paragraph that follows it. Distinct sources in the log: 6. `figures.mjs check --date 2026-12-09` PASS (log: `figures-check.log`).
+Figures: 206 rows. Sourced 153, all match. Derived 11, all match (recomputed in `recheck.py`: 52000/52 = 1000, 0.70 × 1000 = 700, 700 − 500 = 200, min(200, 400) = 200, 78000/52 = 1500, 0.70 × 1500 = 1050, min(1050, 1000) = 1000). Example 42, all match. Forty-one sit in the labelled illustration or the paragraph that follows it. One is the caption's review date, December 9, 2026, which is not a regulator statistic. Distinct sources in the log: 6. `figures.mjs check --date 2026-12-09` PASS (log: `figures-check.log`).
 
 Sources re-read today, all HTTP 200:
 
@@ -29,6 +29,8 @@ Mismatches found and fixed:
 4. Section 19 (3) was summarized as applying "if the higher optional medical benefits have not been purchased." The $3,000 / $6,000 pair is the cap when paragraph 4 or 5 of subsection 28 (1) has not been purchased. Paragraph 3 (the $130,000 option) does not lift that monthly cap. The post now names paragraphs 4 and 5.
 5. The economic-loss cap on attendant care was limited to a family member or friend. Section 19 (3) applies to any provider who does not provide the care in the course of the work they ordinarily do for pay. The post now says that, and still names a family member or friend as included.
 6. One illustration quotient, $1,000 = 52,000 / 52, was logged as an example. It is recomputed as derived.
+7. The Q&A says insurers are encouraged to ensure that all drivers are listed on the vehicle or the policy to support clarity and transparency. The post had said the point was "so the list is not a surprise." It now uses the Q&A's wording. The premium sentence now says the premium for each optional coverage or bundle should be clear on the quote, which is the Q&A's sentence. The accelerated-filing sentence now says all existing limits are offered to new business. The OPCF 47R sentence now says the endorsement is added for a mid-term change before renewal, or when the policy renews.
+8. The disclaimer and the table caption now say "Reviewed December 9, 2026", as the Sources list already did.
 
 Checklist: 17 PASS, item 14 MANUAL, items 6 and 20 N/A, 0 FAIL. Report verdict "PASS (manual items open)".
 
@@ -45,7 +47,7 @@ Nothing left unresolved. No premium saving is printed on any page read today, an
 
 **Verdict: PASS**
 
-Figures: 93 rows. Sourced 57, all match. Derived 13, all match (recomputed in `recheck.py`: 8000 × 0.5 = 4000, 8000 × 0 = 0, 8000 − 500 = 7500, 4000 − 500 = 3500). Example 23, all match; the $8,000 repair and the shares taken from it are labelled as this page's illustration. Distinct sources in the log: 4. `figures.mjs check --date 2026-12-09` PASS.
+Figures: 94 rows. Sourced 57, all match. Derived 13, all match (recomputed in `recheck.py`: 8000 × 0.5 = 4000, 8000 × 0 = 0, 8000 − 500 = 7500, 4000 − 500 = 3500). Example 24, all match. Twenty-three are the $8,000 repair and the shares taken from it. One is the caption's review date, December 9, 2026, which is not a regulator statistic. Distinct sources in the log: 4. `figures.mjs check --date 2026-12-09` PASS.
 
 Sources re-read today, all HTTP 200:
 
@@ -60,6 +62,7 @@ Mismatches found and fixed:
 
 1. Several statutory figures were logged as examples, so they were not tied to a source URL: the section 4 (2) 100 and 50 per cent override, Regulation 668's own number in the table caption, Regulation 664's number, the $20,000 contents threshold, the section 6 (2) 100 per cent assignment in the FAQ, and the FAQ's $500 / September 1, 2010 rule. They are now sourced to the regulation that prints them. The $8,000 repair and the shares computed from it stay examples or derived.
 2. The opening of the illustration section stated the whole-repair / half / nothing split before it said the split was this page's reading. It now says "On this page's reading" in that first sentence. The Act still does not print the multiplication. Subsection 263 (2) recovers "as though the insured were a third party" and subsection (3) bases recovery on the insured's degree of fault. The dollar table remains labelled as this page's arithmetic.
+3. The deductible section called $500 "the classification amount." Subsection 14.1 (2) calls it the amount of the reduction. The post now says that. The disclaimer and the table caption now say "Reviewed December 9, 2026", as the Sources list already did.
 
 Checklist: 17 PASS, item 14 MANUAL, items 6 and 20 N/A, 0 FAIL. Report verdict "PASS (manual items open)".
 

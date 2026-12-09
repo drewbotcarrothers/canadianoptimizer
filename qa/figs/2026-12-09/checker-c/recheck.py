@@ -183,8 +183,20 @@ def reclass(slug: str, f: dict) -> None:
             f.update(kind="sourced", sourceUrl=R664, sourceName=R664_NAME, asOf=CHECKED, derivedFrom=[])
         elif c.startswith("Fault assignments from Regulation 668") and f["value"] == "668":
             f.update(kind="sourced", sourceUrl=FDR, sourceName=FDR_NAME, asOf=CHECKED, derivedFrom=[])
+        elif "amount of that reduction" in c and f["value"] == "$500":
+            f.update(kind="sourced", sourceUrl=R664, sourceName=R664_NAME, asOf=CHECKED, derivedFrom=[])
     if "accident-benefits" in slug and f["value"] in {"$1,000", "$1,000,"} and c.startswith("Divided by 52"):
         f.update(kind="derived", sourceUrl="", sourceName="", asOf="", derivedFrom=[])
+    if "accident-benefits" in slug and f["value"] == "July 1, 2026" and "all drivers are listed" in c:
+        f.update(
+            kind="sourced",
+            sourceUrl=FSRA_QA,
+            sourceName="FSRA: auto reform accident benefits optionality Q&A for insurers",
+            asOf=CHECKED,
+            derivedFrom=[],
+        )
+    if f["value"] == "December 9, 2026" and c.strip() == "Reviewed December 9, 2026.":
+        f.update(kind="example", sourceUrl="", sourceName="", asOf=CHECKED, derivedFrom=[])
 
 
 def stamp(slug: str, pages: dict[str, str]) -> dict:
@@ -253,12 +265,16 @@ def stamp(slug: str, pages: dict[str, str]) -> dict:
                 "already has $500 a week",
                 "would collect only the cap",
                 "percentages that add to 100",
+                "Reviewed December 9, 2026.",
             )
             if not ok and any(s in f["context"] for s in labelled_follow):
                 ok = True
             if not ok and re.search(r"\$52,000|\$78,000|\$8,000|workplace|illustration|cap of \$", f["context"], re.I):
                 ok = True
             note = "Illustration amount. The post labels the household, the repair, or this sentence's section as an illustration, not a published statistic."
+            if f["value"] == "December 9, 2026":
+                ok = True
+                note = "Review date printed in the caption. Not a figure taken from a regulator."
             if not ok:
                 problems.append(f"EXAMPLE {f['value']!r} context not labelled :: {f['context'][:140]}")
                 note = "Example row whose sentence does not label itself as an illustration."

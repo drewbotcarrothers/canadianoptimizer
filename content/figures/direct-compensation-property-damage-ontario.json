@@ -467,6 +467,22 @@
       }
     },
     {
+      "id": "4c8a6891309a",
+      "value": "December 9, 2026",
+      "context": "Reviewed December 9, 2026.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 c (fresh, not the drafter)",
+        "note": "Review date printed in the caption. Not a figure taken from a regulator."
+      }
+    },
+    {
       "id": "aa74c550fb53",
       "value": "100",
       "context": "The other driver is 100 per cent at fault. $8,000",
@@ -691,9 +707,9 @@
       }
     },
     {
-      "id": "661fcd82944e",
+      "id": "5ee2c251a70b",
       "value": "$500",
-      "context": "Only if the contract says so, and the regulation names $500 as the classification amount unless the contract states a different one.",
+      "context": "Only if the contract says so, and the regulation names $500 as the amount of that reduction unless the contract states a different one.",
       "kind": "sourced",
       "sourceUrl": "https://www.ontario.ca/laws/regulation/900664",
       "sourceName": "R.R.O. 1990, Regulation 664, Automobile Insurance",
