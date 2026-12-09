@@ -1019,6 +1019,8 @@ export const insuranceClusterPosts: InsurancePost[] = [
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/provincial-health-coverage-waiting-period-canada/">Provincial health coverage waiting periods for newcomers and movers</a> &middot; <a href="/blog/snowbird-health-coverage-absence-rules-canada/">How long you can leave Canada and keep provincial health coverage</a></p>
+
     ${footer(published)}
 
 </div>`

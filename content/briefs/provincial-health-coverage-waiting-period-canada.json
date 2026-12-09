@@ -1,0 +1,23 @@
+{
+  "slug": "provincial-health-coverage-waiting-period-canada",
+  "title": "Provincial Health Coverage Waiting Periods for Newcomers and Movers",
+  "family": "core",
+  "category": "insurance",
+  "subcategory": "health-dental",
+  "targetQuery": "health card waiting period canada",
+  "secondaryQueries": [
+    "OHIP waiting period new residents",
+    "MSP wait period moving to BC",
+    "provincial health coverage when you move"
+  ],
+  "infoGain": "A 13-row table of newcomer and interprovincial health-card waits from each government's page, plus a labelled January 15 Ontario-to-B.C. timeline.",
+  "money": false,
+  "offers": [],
+  "ebook": "insurance-guide",
+  "publishDate": "2026-12-09",
+  "agentChecks": {
+    "2a": { "pass": true, "by": "drafter b", "on": "2026-12-09", "note": "direct answer and question H2s open with the answer" },
+    "4a": { "pass": true, "by": "drafter b", "on": "2026-12-09", "note": "no invented quotes, experience, tests or review claims" },
+    "6a": { "pass": null, "by": "", "on": "", "note": "not a money page" }
+  }
+}
