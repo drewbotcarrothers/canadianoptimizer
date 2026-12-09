@@ -1,6 +1,6 @@
 | Post | Family | Words | Verdict | Fails |
 |---|---|---|---|---|
-| `ontario-auto-insurance-accident-benefits-changes` | core | 5599 | PASS (manual items open) | — |
+| `ontario-auto-insurance-accident-benefits-changes` | core | 5639 | PASS (manual items open) | — |
 | `direct-compensation-property-damage-ontario` | how-to | 3851 | PASS (manual items open) | — |
 
 ### Ontario Auto Insurance Changes: Which Accident Benefits Became Optional (`ontario-auto-insurance-accident-benefits-changes`, 2026-12-09)
@@ -24,7 +24,7 @@
 | 15 | No duplicate here or on sister sites | PASS | checked against 1986 sister-site URLs |
 | 16 | Byline "Andrew" only | PASS | author "Andrew"; footer "Published: December 9, 2026 \| Category: Insurance \| Author: Andrew" |
 | 17 | /how-we-use-ai/ live and linked | PASS | page true, footer true, about true |
-| 18 | Length ≥ 2000 words (core) | PASS | 5599 words before Sources |
+| 18 | Length ≥ 2000 words (core) | PASS | 5639 words before Sources |
 | 19 | en-CA, date guard, live ebook | PASS | end CTA: insurance-guide |
 | 20 | Pilot gate | N/A | family core |
 | 2a | Agent: answers read as answers | PASS | agent: cloud checker 2026-12-09 c (fresh) 2026-12-09 Each question heading opens with the answer: the schedule split, the benefits still included, what became optional, which dollars are safe to quote, the 70 per cent formula, the other-plan offset, the four covered groups, and the two illustration results. FAQ answers open with No, Not by the calendar, the gross-base rule, No, section 61, or the Q&A. |

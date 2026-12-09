@@ -195,6 +195,8 @@ def reclass(slug: str, f: dict) -> None:
             asOf=CHECKED,
             derivedFrom=[],
         )
+    if "65th birthday" in c and f["value"] in {"208", "1.0", "52", "0.8", "104", "0.6", "156", "0.3"}:
+        f.update(kind="sourced", sourceUrl=SABS, sourceName=SABS_NAME, asOf=CHECKED, derivedFrom=[])
     if f["value"] == "December 9, 2026" and c.strip() == "Reviewed December 9, 2026.":
         f.update(kind="example", sourceUrl="", sourceName="", asOf=CHECKED, derivedFrom=[])
 
