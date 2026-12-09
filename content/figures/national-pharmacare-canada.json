@@ -1,0 +1,806 @@
+{
+  "slug": "national-pharmacare-canada",
+  "publishDate": "2026-12-09",
+  "figures": [
+    {
+      "id": "75d8a172ce00",
+      "value": "24",
+      "context": "The Pharmacare Act , cited on Justice Laws as S.C. 2024, c. 24, does not by itself pay a pharmacy claim.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/P-13.2/FullText.html",
+      "sourceName": "Justice Laws, Pharmacare Act",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "d7c4aa8d22df",
+      "value": "24",
+      "context": "The consolidated Pharmacare Act on Justice Laws is cited there as S.C. 2024, c. 24, assented to on October 10, 2024.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/P-13.2/FullText.html",
+      "sourceName": "Justice Laws, Pharmacare Act",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "ad028e75e16a",
+      "value": "October 10, 2024",
+      "context": "The consolidated Pharmacare Act on Justice Laws is cited there as S.C. 2024, c. 24, assented to on October 10, 2024.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/P-13.2/FullText.html",
+      "sourceName": "Justice Laws, Pharmacare Act",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "0b57f8463c75",
+      "value": "November 26, 2026",
+      "context": "The page's date-modified line is November 26, 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/P-13.2/FullText.html",
+      "sourceName": "Justice Laws, Pharmacare Act",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "82f96a16536a",
+      "value": "30",
+      "context": "Section 11 requires a committee of experts within 30 days of royal assent, and a written report to the Minister by the first anniversary.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/health-canada/services/health-services-benefits/national-pharmacare/about.html",
+      "sourceName": "Health Canada, about national pharmacare",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "d026ee6adb56",
+      "value": "3.8",
+      "context": "The same page gives Health Canada's own cost context, which is an estimate, not a claim form: about 3.8 million people in Canada have been diagnosed with diabetes; costs to the health system related to diabetes were estimated at $27 billion in 2018 and could surpass $39 billion by 2028.",
+      "kind": "example",
+      "sourceUrl": "https://www.canada.ca/en/health-canada/services/health-services-benefits/national-pharmacare/about.html",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled example or the publisher's own worked example, inside an example block."
+      }
+    },
+    {
+      "id": "6d5cd5b764a5",
+      "value": "$27 billion",
+      "context": "The same page gives Health Canada's own cost context, which is an estimate, not a claim form: about 3.8 million people in Canada have been diagnosed with diabetes; costs to the health system related to diabetes were estimated at $27 billion in 2018 and could surpass $39 billion by 2028.",
+      "kind": "example",
+      "sourceUrl": "https://www.canada.ca/en/health-canada/services/health-services-benefits/national-pharmacare/about.html",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled example or the publisher's own worked example, inside an example block."
+      }
+    },
+    {
+      "id": "2c21970ea373",
+      "value": "$39 billion",
+      "context": "The same page gives Health Canada's own cost context, which is an estimate, not a claim form: about 3.8 million people in Canada have been diagnosed with diabetes; costs to the health system related to diabetes were estimated at $27 billion in 2018 and could surpass $39 billion by 2028.",
+      "kind": "example",
+      "sourceUrl": "https://www.canada.ca/en/health-canada/services/health-services-benefits/national-pharmacare/about.html",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled example or the publisher's own worked example, inside an example block."
+      }
+    },
+    {
+      "id": "c8b7f3de3df7",
+      "value": "$100",
+      "context": "It says someone in an agreeing province will generally have free access to drugs such as metformin, which can cost about $100 a year, insulin, which can cost between $900 and $1,700 a year, and sulfonylureas and SGLT-2 inhibitors, which can cost from $100 to over $1,000 a year.",
+      "kind": "example",
+      "sourceUrl": "https://www.canada.ca/en/health-canada/services/health-services-benefits/national-pharmacare/about.html",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled example or the publisher's own worked example, inside an example block."
+      }
+    },
+    {
+      "id": "ba15f7fa3dfb",
+      "value": "$900",
+      "context": "It says someone in an agreeing province will generally have free access to drugs such as metformin, which can cost about $100 a year, insulin, which can cost between $900 and $1,700 a year, and sulfonylureas and SGLT-2 inhibitors, which can cost from $100 to over $1,000 a year.",
+      "kind": "example",
+      "sourceUrl": "https://www.canada.ca/en/health-canada/services/health-services-benefits/national-pharmacare/about.html",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled example or the publisher's own worked example, inside an example block."
+      }
+    },
+    {
+      "id": "629b8b185583",
+      "value": "$1,700",
+      "context": "It says someone in an agreeing province will generally have free access to drugs such as metformin, which can cost about $100 a year, insulin, which can cost between $900 and $1,700 a year, and sulfonylureas and SGLT-2 inhibitors, which can cost from $100 to over $1,000 a year.",
+      "kind": "example",
+      "sourceUrl": "https://www.canada.ca/en/health-canada/services/health-services-benefits/national-pharmacare/about.html",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled example or the publisher's own worked example, inside an example block."
+      }
+    },
+    {
+      "id": "bdfcd74f835d",
+      "value": "$1,000",
+      "context": "It says someone in an agreeing province will generally have free access to drugs such as metformin, which can cost about $100 a year, insulin, which can cost between $900 and $1,700 a year, and sulfonylureas and SGLT-2 inhibitors, which can cost from $100 to over $1,000 a year.",
+      "kind": "example",
+      "sourceUrl": "https://www.canada.ca/en/health-canada/services/health-services-benefits/national-pharmacare/about.html",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled example or the publisher's own worked example, inside an example block."
+      }
+    },
+    {
+      "id": "2665a567c5b6",
+      "value": "March 6, 2025",
+      "context": "Status read from the signed agreements and Yukon's own launch notice: British Columbia signed March 6, 2025 and set coverage for March 1, 2026; Manitoba signed February 27, 2025 and set April 15, 2025; Prince Edward Island signed March 5 and March 7, 2025, with coverage from May 1, 2025; Yukon signed March 19 and March 20, 2025, and the territory announced a launch on April 15, 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/national-pharmacare-bilateral-agreements/british-columbia.html",
+      "sourceName": "Health Canada, Canada\u2013British Columbia pharmacare agreement",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "ec178d1c8040",
+      "value": "March 1, 2026",
+      "context": "Status read from the signed agreements and Yukon's own launch notice: British Columbia signed March 6, 2025 and set coverage for March 1, 2026; Manitoba signed February 27, 2025 and set April 15, 2025; Prince Edward Island signed March 5 and March 7, 2025, with coverage from May 1, 2025; Yukon signed March 19 and March 20, 2025, and the territory announced a launch on April 15, 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/national-pharmacare-bilateral-agreements/british-columbia.html",
+      "sourceName": "Health Canada, Canada\u2013British Columbia pharmacare agreement",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "0a311b607b6e",
+      "value": "February 27, 2025",
+      "context": "Status read from the signed agreements and Yukon's own launch notice: British Columbia signed March 6, 2025 and set coverage for March 1, 2026; Manitoba signed February 27, 2025 and set April 15, 2025; Prince Edward Island signed March 5 and March 7, 2025, with coverage from May 1, 2025; Yukon signed March 19 and March 20, 2025, and the territory announced a launch on April 15, 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/national-pharmacare-bilateral-agreements/british-columbia.html",
+      "sourceName": "Health Canada, Canada\u2013British Columbia pharmacare agreement",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "4b563c2d82b6",
+      "value": "April 15, 2025",
+      "context": "Status read from the signed agreements and Yukon's own launch notice: British Columbia signed March 6, 2025 and set coverage for March 1, 2026; Manitoba signed February 27, 2025 and set April 15, 2025; Prince Edward Island signed March 5 and March 7, 2025, with coverage from May 1, 2025; Yukon signed March 19 and March 20, 2025, and the territory announced a launch on April 15, 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/national-pharmacare-bilateral-agreements/british-columbia.html",
+      "sourceName": "Health Canada, Canada\u2013British Columbia pharmacare agreement",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "0469c6b23906",
+      "value": "March 5",
+      "context": "Status read from the signed agreements and Yukon's own launch notice: British Columbia signed March 6, 2025 and set coverage for March 1, 2026; Manitoba signed February 27, 2025 and set April 15, 2025; Prince Edward Island signed March 5 and March 7, 2025, with coverage from May 1, 2025; Yukon signed March 19 and March 20, 2025, and the territory announced a launch on April 15, 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/national-pharmacare-bilateral-agreements/british-columbia.html",
+      "sourceName": "Health Canada, Canada\u2013British Columbia pharmacare agreement",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "3e9164c5ba03",
+      "value": "March 7, 2025",
+      "context": "Status read from the signed agreements and Yukon's own launch notice: British Columbia signed March 6, 2025 and set coverage for March 1, 2026; Manitoba signed February 27, 2025 and set April 15, 2025; Prince Edward Island signed March 5 and March 7, 2025, with coverage from May 1, 2025; Yukon signed March 19 and March 20, 2025, and the territory announced a launch on April 15, 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/national-pharmacare-bilateral-agreements/british-columbia.html",
+      "sourceName": "Health Canada, Canada\u2013British Columbia pharmacare agreement",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "79a36794e3b6",
+      "value": "May 1, 2025",
+      "context": "Status read from the signed agreements and Yukon's own launch notice: British Columbia signed March 6, 2025 and set coverage for March 1, 2026; Manitoba signed February 27, 2025 and set April 15, 2025; Prince Edward Island signed March 5 and March 7, 2025, with coverage from May 1, 2025; Yukon signed March 19 and March 20, 2025, and the territory announced a launch on April 15, 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/national-pharmacare-bilateral-agreements/british-columbia.html",
+      "sourceName": "Health Canada, Canada\u2013British Columbia pharmacare agreement",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "6498e08050af",
+      "value": "March 19",
+      "context": "Status read from the signed agreements and Yukon's own launch notice: British Columbia signed March 6, 2025 and set coverage for March 1, 2026; Manitoba signed February 27, 2025 and set April 15, 2025; Prince Edward Island signed March 5 and March 7, 2025, with coverage from May 1, 2025; Yukon signed March 19 and March 20, 2025, and the territory announced a launch on April 15, 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/national-pharmacare-bilateral-agreements/british-columbia.html",
+      "sourceName": "Health Canada, Canada\u2013British Columbia pharmacare agreement",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "aa5d74187261",
+      "value": "March 20, 2025",
+      "context": "Status read from the signed agreements and Yukon's own launch notice: British Columbia signed March 6, 2025 and set coverage for March 1, 2026; Manitoba signed February 27, 2025 and set April 15, 2025; Prince Edward Island signed March 5 and March 7, 2025, with coverage from May 1, 2025; Yukon signed March 19 and March 20, 2025, and the territory announced a launch on April 15, 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/national-pharmacare-bilateral-agreements/british-columbia.html",
+      "sourceName": "Health Canada, Canada\u2013British Columbia pharmacare agreement",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "d71702d6e789",
+      "value": "April 15, 2026",
+      "context": "Status read from the signed agreements and Yukon's own launch notice: British Columbia signed March 6, 2025 and set coverage for March 1, 2026; Manitoba signed February 27, 2025 and set April 15, 2025; Prince Edward Island signed March 5 and March 7, 2025, with coverage from May 1, 2025; Yukon signed March 19 and March 20, 2025, and the territory announced a launch on April 15, 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/national-pharmacare-bilateral-agreements/british-columbia.html",
+      "sourceName": "Health Canada, Canada\u2013British Columbia pharmacare agreement",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "e096c63421c3",
+      "value": "December 9, 2026",
+      "context": "Pharmacare agreements as of December 9, 2026.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Review date printed by this article on the table caption. Not a program parameter."
+      }
+    },
+    {
+      "id": "ceb829aa897a",
+      "value": "March 6, 2025",
+      "context": "British Columbia Both parties signed March 6, 2025 March 1, 2026 Universal, single-payer, first-dollar coverage of annex contraception and diabetes products.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/national-pharmacare-bilateral-agreements/british-columbia.html",
+      "sourceName": "Health Canada, Canada\u2013British Columbia pharmacare agreement",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "64f2a4766eb7",
+      "value": "March 1, 2026",
+      "context": "British Columbia Both parties signed March 6, 2025 March 1, 2026 Universal, single-payer, first-dollar coverage of annex contraception and diabetes products.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/national-pharmacare-bilateral-agreements/british-columbia.html",
+      "sourceName": "Health Canada, Canada\u2013British Columbia pharmacare agreement",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "411e1b43bf43",
+      "value": "February 27, 2025",
+      "context": "Manitoba Both parties signed February 27, 2025 April 15, 2025 The same first-dollar structure for annex products.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/national-pharmacare-bilateral-agreements/manitoba.html",
+      "sourceName": "Health Canada, Canada\u2013Manitoba pharmacare agreement",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "2f05e7bd4371",
+      "value": "April 15, 2025",
+      "context": "Manitoba Both parties signed February 27, 2025 April 15, 2025 The same first-dollar structure for annex products.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/national-pharmacare-bilateral-agreements/manitoba.html",
+      "sourceName": "Health Canada, Canada\u2013Manitoba pharmacare agreement",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "9eae7eb2a7c8",
+      "value": "April 15, 2025",
+      "context": "Manitoba's pharmacare page says the Enhanced Pharmacare Program was implemented effective April 15, 2025.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/national-pharmacare-bilateral-agreements/manitoba.html",
+      "sourceName": "Health Canada, Canada\u2013Manitoba pharmacare agreement",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "a460f7f6f5c3",
+      "value": "March 5, 2025",
+      "context": "Prince Edward Island The province signed March 5, 2025.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/national-pharmacare-bilateral-agreements/prince-edward-island.html",
+      "sourceName": "Health Canada, Canada\u2013Prince Edward Island pharmacare agreement",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "fc708f979b37",
+      "value": "March 7, 2025",
+      "context": "Canada signed March 7, 2025.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/national-pharmacare-bilateral-agreements/prince-edward-island.html",
+      "sourceName": "Health Canada, Canada\u2013Prince Edward Island pharmacare agreement",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "f47f4e739549",
+      "value": "May 1, 2025",
+      "context": "May 1, 2025 First-dollar coverage of annex products.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/national-pharmacare-bilateral-agreements/prince-edward-island.html",
+      "sourceName": "Health Canada, Canada\u2013Prince Edward Island pharmacare agreement",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "0d8806527df2",
+      "value": "March 19, 2025",
+      "context": "Yukon The territory signed March 19, 2025.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/national-pharmacare-bilateral-agreements/yukon.html",
+      "sourceName": "Health Canada, Canada\u2013Yukon pharmacare agreement",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "9d6630431ec3",
+      "value": "March 20, 2025",
+      "context": "Canada signed March 20, 2025.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/national-pharmacare-bilateral-agreements/yukon.html",
+      "sourceName": "Health Canada, Canada\u2013Yukon pharmacare agreement",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "5032a7f6a73e",
+      "value": "April 15",
+      "context": "The agreement set a window of April 15 to May 5, 2026, with written confirmation at least 45 days ahead.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/national-pharmacare-bilateral-agreements/yukon.html",
+      "sourceName": "Health Canada, Canada\u2013Yukon pharmacare agreement",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "9f5a02d1f851",
+      "value": "May 5, 2026",
+      "context": "The agreement set a window of April 15 to May 5, 2026, with written confirmation at least 45 days ahead.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/national-pharmacare-bilateral-agreements/yukon.html",
+      "sourceName": "Health Canada, Canada\u2013Yukon pharmacare agreement",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "8a227bc0bc4b",
+      "value": "45",
+      "context": "The agreement set a window of April 15 to May 5, 2026, with written confirmation at least 45 days ahead.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/national-pharmacare-bilateral-agreements/yukon.html",
+      "sourceName": "Health Canada, Canada\u2013Yukon pharmacare agreement",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "d8a8207f5255",
+      "value": "April 15, 2026",
+      "context": "Yukon's news release , published April 15, 2026, says the program launches that day.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/national-pharmacare-bilateral-agreements/yukon.html",
+      "sourceName": "Health Canada, Canada\u2013Yukon pharmacare agreement",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "993ca8452383",
+      "value": "March 31, 2029",
+      "context": "British Columbia's agreement , and the Manitoba, Prince Edward Island and Yukon agreements linked in the table, each end on March 31, 2029 unless terminated earlier under their own sections.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/national-pharmacare-bilateral-agreements/british-columbia.html",
+      "sourceName": "Health Canada, Canada\u2013British Columbia pharmacare agreement",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "618a4892eb7c",
+      "value": "October 19, 2026",
+      "context": "Yukon's own program page , updated October 19, 2026, is blunter about exclusions.",
+      "kind": "sourced",
+      "sourceUrl": "https://yukon.ca/en/health-and-wellness/care-services/learn-about-yukon-national-pharmacare-program",
+      "sourceName": "Government of Yukon, Yukon National Pharmacare Program",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "c6907d417b53",
+      "value": "100",
+      "context": "Fills are limited to a 100-day supply, with a refill once 66 percent has been used.",
+      "kind": "sourced",
+      "sourceUrl": "https://yukon.ca/en/health-and-wellness/care-services/learn-about-yukon-national-pharmacare-program",
+      "sourceName": "Government of Yukon, Yukon National Pharmacare Program",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "c5c55bcb9f4a",
+      "value": "66 percent",
+      "context": "Fills are limited to a 100-day supply, with a refill once 66 percent has been used.",
+      "kind": "sourced",
+      "sourceUrl": "https://yukon.ca/en/health-and-wellness/care-services/learn-about-yukon-national-pharmacare-program",
+      "sourceName": "Government of Yukon, Yukon National Pharmacare Program",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "baa188e41c28",
+      "value": "March 1, 2026",
+      "context": "British Columbia's agreement says that, effective March 1, 2026, the province will provide free public coverage of hormone replacement therapies it identifies for menopausal symptoms, for all residents.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/national-pharmacare-bilateral-agreements/british-columbia.html",
+      "sourceName": "Health Canada, Canada\u2013British Columbia pharmacare agreement",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "24f4680f3d1d",
+      "value": "24",
+      "context": "Justice Laws cites the Pharmacare Act as S.C. 2024, c. 24, assented to on October 10, 2024.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/P-13.2/FullText.html",
+      "sourceName": "Justice Laws, Pharmacare Act",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "60ce73a8a657",
+      "value": "October 10, 2024",
+      "context": "Justice Laws cites the Pharmacare Act as S.C. 2024, c. 24, assented to on October 10, 2024.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/P-13.2/FullText.html",
+      "sourceName": "Justice Laws, Pharmacare Act",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "87bd87cd98ed",
+      "value": "March 1, 2026",
+      "context": "British Columbia's agreement sets March 1, 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/national-pharmacare-bilateral-agreements/british-columbia.html",
+      "sourceName": "Health Canada, Canada\u2013British Columbia pharmacare agreement",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "cc6165d938cd",
+      "value": "April 15, 2025",
+      "context": "Manitoba's sets April 15, 2025, and the province's pharmacare page uses the same day for the Enhanced Pharmacare Program.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/national-pharmacare-bilateral-agreements/british-columbia.html",
+      "sourceName": "Health Canada, Canada\u2013British Columbia pharmacare agreement",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "5ef4e5a80d0a",
+      "value": "May 1, 2025",
+      "context": "Prince Edward Island's sets May 1, 2025.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/national-pharmacare-bilateral-agreements/british-columbia.html",
+      "sourceName": "Health Canada, Canada\u2013British Columbia pharmacare agreement",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "af8a33943d41",
+      "value": "April 15",
+      "context": "Yukon's agreement set a window from April 15 to May 5, 2026, and the territory's news release says the program launches April 15, 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/national-pharmacare-bilateral-agreements/british-columbia.html",
+      "sourceName": "Health Canada, Canada\u2013British Columbia pharmacare agreement",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "1c656e24231c",
+      "value": "May 5, 2026",
+      "context": "Yukon's agreement set a window from April 15 to May 5, 2026, and the territory's news release says the program launches April 15, 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/national-pharmacare-bilateral-agreements/british-columbia.html",
+      "sourceName": "Health Canada, Canada\u2013British Columbia pharmacare agreement",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "dd854e688f09",
+      "value": "April 15, 2026",
+      "context": "Yukon's agreement set a window from April 15 to May 5, 2026, and the territory's news release says the program launches April 15, 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/national-pharmacare-bilateral-agreements/british-columbia.html",
+      "sourceName": "Health Canada, Canada\u2013British Columbia pharmacare agreement",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    }
+  ]
+}
