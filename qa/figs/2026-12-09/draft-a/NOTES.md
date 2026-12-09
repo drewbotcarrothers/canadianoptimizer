@@ -19,7 +19,7 @@ Drafter A. Checker has not stamped `verify.status`. Item 3 of the checklist fail
 
 - Title: National Pharmacare in Canada: What the Pharmacare Act Covers So Far
 - Family: core. Subcategory: insurance / health-dental
-- Words before Sources: 3,446
+- Words before Sources: 3,447
 - Figures: 42 sourced, 0 derived, 8 example (50 rows). The two "as of December 9, 2026" captions are example rows because they are this article's review date, not a program parameter.
 - Sources: Justice Laws Pharmacare Act (P-13.2, S.C. 2024, c. 24, assented to 2024-10-10, date modified 2026-11-26); Health Canada about, what's covered, who's covered, and the agreements index; the B.C., Manitoba, PEI and Yukon funding agreements; Yukon launch release (April 15, 2026) and the Yukon program page (updated October 19, 2026); Manitoba Pharmacare home page for the April 15, 2025 enhanced-program line.
 - Signed and start dates used: B.C. both parties March 6, 2025, implementation March 1, 2026. Manitoba both parties February 27, 2025, implementation April 15, 2025. PEI signed March 5, 2025 and Canada March 7, 2025, implementation May 1, 2025. Yukon signed March 19, 2025 and Canada March 20, 2025. The agreement set April 15 to May 5, 2026 and required written confirmation; Yukon's news release says the program launches April 15, 2026. Each agreement ends March 31, 2029 unless terminated earlier.
