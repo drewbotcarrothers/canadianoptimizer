@@ -952,8 +952,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the province-by-province guide, then how to lower your premium. Rules link to each province's insurer or regulator, and discount ranges come from the regulator's or insurer's own pages with the date checked.",
       "Province pages are added where each province's own rules and numbers justify a separate page.",
     ],
-    decisions: ["Is my province's system public or private?", "How can I lower my premium?", "Which discounts apply to me?", "Which deductible makes sense?"],
-    startHere: ["car-insurance-by-province-canada", "lower-car-insurance-canada"],
+    decisions: ["Is my province's system public or private?", "How can I lower my premium?", "Which Ontario accident benefits are still mandatory?", "How does direct compensation pay for car damage?", "Which discounts apply to me?", "Which deductible makes sense?"],
+    startHere: ["car-insurance-by-province-canada", "lower-car-insurance-canada", "ontario-auto-insurance-accident-benefits-changes", "direct-compensation-property-damage-ontario"],
   },
   "insurance/home-tenant": {
     intro: [
@@ -1190,6 +1190,8 @@ export const SUBCATEGORY_ASSIGNMENTS: Record<string, string> = {
   // insurance
   "car-insurance-by-province-canada": "auto-insurance",
   "lower-car-insurance-canada": "auto-insurance",
+  "ontario-auto-insurance-accident-benefits-changes": "auto-insurance",
+  "direct-compensation-property-damage-ontario": "auto-insurance",
   "private-health-dental-insurance-canada": "health-dental",
   "home-tenant-insurance-coverage-gaps-canada": "home-tenant",
   "critical-illness-insurance-canada": "income-protection",
