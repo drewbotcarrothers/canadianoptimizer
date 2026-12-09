@@ -1,0 +1,18 @@
+recomputed {'received': '24000', 'included_shared': '16800', 'tax_employer': '3360.00', 'tax_shared': '2352.00', 'ei_week': '572.00', 'no_plan': '11440.00', 'plan_pay': '5600.00', 'ei_after': '6864.00', 'combined': '12464.00', 'half_sick': '350.00', 'ei_left': '222.00', 'week_total': '922.00', 'ei_under_ceiling': 'True'}
+arithmetic ok
+recomputed {'received': '24000', 'included_shared': '16800', 'tax_employer': '3360.00', 'tax_shared': '2352.00', 'ei_week': '572.00', 'no_plan': '11440.00', 'plan_pay': '5600.00', 'ei_after': '6864.00', 'combined': '12464.00', 'half_sick': '350.00', 'ei_left': '222.00', 'week_total': '922.00', 'ei_under_ceiling': 'True'}
+arithmetic ok
+long-term-disability-benefits-taxable-canada rows 67 {'sourced': 48, 'derived': 10, 'example': 9} match 67
+short-term-disability-vs-ei-sickness-canada rows 132 {'sourced': 96, 'derived': 19, 'example': 17} match 131
+PROBLEMS 1
+  short-term-disability-vs-ei-sickness-canada: UNLABELLED 20 :: It is not a substitute for reading the short-term booklet before a 20-week absen
+recomputed {'received': '24000', 'included_shared': '16800', 'tax_employer': '3360.00', 'tax_shared': '2352.00', 'ei_week': '572.00', 'no_plan': '11440.00', 'plan_pay': '5600.00', 'ei_after': '6864.00', 'combined': '12464.00', 'half_sick': '350.00', 'ei_left': '222.00', 'week_total': '922.00', 'ei_under_ceiling': 'True'}
+arithmetic ok
+long-term-disability-benefits-taxable-canada rows 67 {'sourced': 48, 'derived': 10, 'example': 9} match 67
+short-term-disability-vs-ei-sickness-canada rows 132 {'sourced': 96, 'derived': 19, 'example': 17} match 132
+stamp ok
+recomputed {'received': '24000', 'included_shared': '16800', 'tax_employer': '3360.00', 'tax_shared': '2352.00', 'ei_week': '572.00', 'no_plan': '11440.00', 'plan_pay': '5600.00', 'ei_after': '6864.00', 'combined': '12464.00', 'half_sick': '350.00', 'ei_left': '222.00', 'week_total': '922.00', 'ei_under_ceiling': 'True'}
+arithmetic ok
+long-term-disability-benefits-taxable-canada rows 67 {'sourced': 48, 'derived': 10, 'example': 9} match 67
+short-term-disability-vs-ei-sickness-canada rows 132 {'sourced': 96, 'derived': 19, 'example': 17} match 132
+stamp ok
