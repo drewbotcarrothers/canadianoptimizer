@@ -11,7 +11,7 @@ Word counts are above the 2,200–3,000 aim because each post is a 13-jurisdicti
 - Title: Provincial Health Coverage Waiting Periods for Newcomers and Movers
 - Family: core
 - Subcategory: health-dental (`/category/insurance/health-dental/`)
-- Words before Sources: 4,095
+- Words before Sources: 4,092
 - Figures: 34 sourced, 0 derived, 4 example (the labelled January 15 / April 1 Ontario-to-B.C. dates)
 - Hero: yes. Blank health cards, a house key and a moving box on a sunlit floor. No text.
 - Ebook: `/ebooks/insurance-guide/` ($29)
