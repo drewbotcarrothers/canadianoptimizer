@@ -934,8 +934,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the provincial drug-plan comparison and the pharmacare page, then the private health and dental guide for the self-employed and early retirees. Plan details come from governments' and insurers' own pages with the date checked.",
       "The Canadian Dental Care Plan is covered in the Government Benefits hub for credits and low-income benefits.",
     ],
-    decisions: ["Which public drug plan applies in my province?", "Does national pharmacare cover my prescription?", "What doesn't my provincial plan cover?", "Do I need private health and dental insurance?", "What happens when I leave my workplace plan?", "How do I compare plans?"],
-    startHere: ["provincial-drug-plans-canada", "national-pharmacare-canada", "private-health-dental-insurance-canada"],
+    decisions: ["Which public drug plan applies in my province?", "Does national pharmacare cover my prescription?", "What doesn't my provincial plan cover?", "How long is the health-card wait if I move?", "Do I need private health and dental insurance?", "What happens when I leave my workplace plan?", "How do I compare plans?"],
+    startHere: ["provincial-drug-plans-canada", "national-pharmacare-canada", "provincial-health-coverage-waiting-period-canada", "private-health-dental-insurance-canada"],
   },
   "insurance/travel-insurance": {
     intro: [
@@ -943,8 +943,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the travel medical guide, which explains provincial gaps, pre-existing condition stability clauses and long-stay coverage. Credit card travel insurance is compared in the premium cards hub. Policy terms come from insurers' own wording with the date checked.",
       "Read the stability clause before you buy; it is the most common reason claims are denied.",
     ],
-    decisions: ["What does my provincial plan cover outside Canada?", "What is a stability clause?", "Is my credit card coverage enough?", "What do snowbirds need?"],
-    startHere: ["travel-medical-insurance-canada"],
+    decisions: ["What does my provincial plan cover outside Canada?", "How long can I be away and keep my health card?", "What is a stability clause?", "Is my credit card coverage enough?", "What do snowbirds need?"],
+    startHere: ["snowbird-health-coverage-absence-rules-canada", "travel-medical-insurance-canada"],
   },
   "insurance/auto-insurance": {
     intro: [

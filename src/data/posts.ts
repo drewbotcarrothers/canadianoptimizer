@@ -23856,6 +23856,8 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/provincial-health-coverage-waiting-period-canada/">Provincial health coverage waiting periods for newcomers and movers</a> &middot; <a href="/blog/snowbird-health-coverage-absence-rules-canada/">How long you can leave Canada and keep provincial health coverage</a></p>
+
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about travel medical, cancellation and interruption coverage for Canadians. It is not insurance, medical or tax advice, and it is not a quote. Provincial out-of-country rates and presence rules were checked on the ministry pages listed above on November 2, 2026 and can change. Confirm this year's page and read your certificate before you travel. The three-day ICU table is our arithmetic on Quebec's published example and is illustrative.</p>
         <div class="footer-note">Published: September 21, 2026 | Updated: November 2, 2026 | Category: Insurance | Author: Andrew</div>
@@ -27331,6 +27333,8 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <p>Residency and the brackets are the tax line. The 2026 tax guide is that line, after you know the job is real.</p>
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
+
+    <p><strong>Related:</strong> <a href="/blog/provincial-health-coverage-waiting-period-canada/">Provincial health coverage waiting periods for newcomers and movers</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about earning and living in different Canadian places. It is not tax, employment, or health-coverage advice. Residency tests, payroll rules, waiting periods, and brackets change. The tax and rent figures in the example are an illustration of a method, not the rates or rents of any province. Confirm tax with the current official tables, coverage with the provincial plan, and your employer's ability to pay you before you move.</p>
