@@ -769,7 +769,7 @@ export const insuranceClusterPosts: InsurancePost[] = [
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/ei-sickness-benefits-canada/">EI sickness benefits: eligibility, weeks and how to apply</a> &middot; <a href="/blog/ontario-auto-insurance-accident-benefits-changes/">Ontario auto insurance changes: which accident benefits became optional</a></p>
+    <p><strong>Related:</strong> <a href="/blog/ei-sickness-benefits-canada/">EI sickness benefits: eligibility, weeks and how to apply</a> &middot; <a href="/blog/ontario-auto-insurance-accident-benefits-changes/">Ontario auto insurance changes: which accident benefits became optional</a> &middot; <a href="/blog/long-term-disability-benefits-taxable-canada/">Are long-term disability benefits taxable in Canada?</a> &middot; <a href="/blog/short-term-disability-vs-ei-sickness-canada/">Short-term disability vs EI sickness: which pays and when</a></p>
 
     ${footer(published)}
 
