@@ -17,8 +17,8 @@
   "ebook": "insurance-guide",
   "publishDate": "2026-12-09",
   "agentChecks": {
-    "2a": { "pass": true, "by": "drafter a", "on": "2026-12-09", "note": "direct answer and question headings open with the answer" },
-    "4a": { "pass": true, "by": "drafter a", "on": "2026-12-09", "note": "no invented quotes, experience, tests or review claims" },
-    "6a": { "pass": null, "by": "", "on": "", "note": "not a money page" }
+    "2a": { "pass": true, "by": "cloud checker 2026-12-09 a (fresh)", "on": "2026-12-09", "note": "The opening and every question heading start with the direct answer." },
+    "4a": { "pass": true, "by": "cloud checker 2026-12-09 a (fresh)", "on": "2026-12-09", "note": "No invented quotes, experience, tests or statistics. Health Canada cost ranges are quoted as that page's estimates." },
+    "6a": { "pass": null, "by": "cloud checker 2026-12-09 a (fresh)", "on": "2026-12-09", "note": "Not a money page. No offer markers. Ebook CTA is the Insurance Guide." }
   }
 }

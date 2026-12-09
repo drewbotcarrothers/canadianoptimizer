@@ -12,10 +12,10 @@
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 a (fresh, not the drafter)",
+        "note": "Page states this value for the same program and period."
       }
     },
     {
@@ -28,10 +28,10 @@
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 a (fresh, not the drafter)",
+        "note": "Page states this value for the same program and period."
       }
     },
     {
@@ -44,10 +44,10 @@
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 a (fresh, not the drafter)",
+        "note": "Page states this value for the same program and period."
       }
     },
     {
@@ -60,10 +60,10 @@
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 a (fresh, not the drafter)",
+        "note": "Page states this value for the same program and period."
       }
     },
     {
@@ -71,127 +71,127 @@
       "value": "30",
       "context": "Section 11 requires a committee of experts within 30 days of royal assent, and a written report to the Minister by the first anniversary.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/health-canada/services/health-services-benefits/national-pharmacare/about.html",
-      "sourceName": "Health Canada, about national pharmacare",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/P-13.2/FullText.html",
+      "sourceName": "Justice Laws: Pharmacare Act",
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 a (fresh, not the drafter)",
+        "note": "Page states this value for the same program and period."
       }
     },
     {
       "id": "d026ee6adb56",
       "value": "3.8",
       "context": "The same page gives Health Canada's own cost context, which is an estimate, not a claim form: about 3.8 million people in Canada have been diagnosed with diabetes; costs to the health system related to diabetes were estimated at $27 billion in 2018 and could surpass $39 billion by 2028.",
-      "kind": "example",
+      "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/health-canada/services/health-services-benefits/national-pharmacare/about.html",
-      "sourceName": "",
-      "asOf": "",
+      "sourceName": "Health Canada: About national pharmacare",
+      "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled example or the publisher's own worked example, inside an example block."
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 a (fresh, not the drafter)",
+        "note": "Page states this value for the same program and period."
       }
     },
     {
       "id": "6d5cd5b764a5",
       "value": "$27 billion",
       "context": "The same page gives Health Canada's own cost context, which is an estimate, not a claim form: about 3.8 million people in Canada have been diagnosed with diabetes; costs to the health system related to diabetes were estimated at $27 billion in 2018 and could surpass $39 billion by 2028.",
-      "kind": "example",
+      "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/health-canada/services/health-services-benefits/national-pharmacare/about.html",
-      "sourceName": "",
-      "asOf": "",
+      "sourceName": "Health Canada: About national pharmacare",
+      "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled example or the publisher's own worked example, inside an example block."
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 a (fresh, not the drafter)",
+        "note": "Page states this value for the same program and period."
       }
     },
     {
       "id": "2c21970ea373",
       "value": "$39 billion",
       "context": "The same page gives Health Canada's own cost context, which is an estimate, not a claim form: about 3.8 million people in Canada have been diagnosed with diabetes; costs to the health system related to diabetes were estimated at $27 billion in 2018 and could surpass $39 billion by 2028.",
-      "kind": "example",
+      "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/health-canada/services/health-services-benefits/national-pharmacare/about.html",
-      "sourceName": "",
-      "asOf": "",
+      "sourceName": "Health Canada: About national pharmacare",
+      "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled example or the publisher's own worked example, inside an example block."
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 a (fresh, not the drafter)",
+        "note": "Page states this value for the same program and period."
       }
     },
     {
       "id": "c8b7f3de3df7",
       "value": "$100",
       "context": "It says someone in an agreeing province will generally have free access to drugs such as metformin, which can cost about $100 a year, insulin, which can cost between $900 and $1,700 a year, and sulfonylureas and SGLT-2 inhibitors, which can cost from $100 to over $1,000 a year.",
-      "kind": "example",
+      "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/health-canada/services/health-services-benefits/national-pharmacare/about.html",
-      "sourceName": "",
-      "asOf": "",
+      "sourceName": "Health Canada: About national pharmacare",
+      "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled example or the publisher's own worked example, inside an example block."
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 a (fresh, not the drafter)",
+        "note": "Page states this value for the same program and period."
       }
     },
     {
       "id": "ba15f7fa3dfb",
       "value": "$900",
       "context": "It says someone in an agreeing province will generally have free access to drugs such as metformin, which can cost about $100 a year, insulin, which can cost between $900 and $1,700 a year, and sulfonylureas and SGLT-2 inhibitors, which can cost from $100 to over $1,000 a year.",
-      "kind": "example",
+      "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/health-canada/services/health-services-benefits/national-pharmacare/about.html",
-      "sourceName": "",
-      "asOf": "",
+      "sourceName": "Health Canada: About national pharmacare",
+      "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled example or the publisher's own worked example, inside an example block."
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 a (fresh, not the drafter)",
+        "note": "Page states this value for the same program and period."
       }
     },
     {
       "id": "629b8b185583",
       "value": "$1,700",
       "context": "It says someone in an agreeing province will generally have free access to drugs such as metformin, which can cost about $100 a year, insulin, which can cost between $900 and $1,700 a year, and sulfonylureas and SGLT-2 inhibitors, which can cost from $100 to over $1,000 a year.",
-      "kind": "example",
+      "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/health-canada/services/health-services-benefits/national-pharmacare/about.html",
-      "sourceName": "",
-      "asOf": "",
+      "sourceName": "Health Canada: About national pharmacare",
+      "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled example or the publisher's own worked example, inside an example block."
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 a (fresh, not the drafter)",
+        "note": "Page states this value for the same program and period."
       }
     },
     {
       "id": "bdfcd74f835d",
       "value": "$1,000",
       "context": "It says someone in an agreeing province will generally have free access to drugs such as metformin, which can cost about $100 a year, insulin, which can cost between $900 and $1,700 a year, and sulfonylureas and SGLT-2 inhibitors, which can cost from $100 to over $1,000 a year.",
-      "kind": "example",
+      "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/health-canada/services/health-services-benefits/national-pharmacare/about.html",
-      "sourceName": "",
-      "asOf": "",
+      "sourceName": "Health Canada: About national pharmacare",
+      "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled example or the publisher's own worked example, inside an example block."
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 a (fresh, not the drafter)",
+        "note": "Page states this value for the same program and period."
       }
     },
     {
@@ -204,10 +204,10 @@
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 a (fresh, not the drafter)",
+        "note": "Page states this value for the same program and period."
       }
     },
     {
@@ -220,10 +220,10 @@
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 a (fresh, not the drafter)",
+        "note": "Page states this value for the same program and period."
       }
     },
     {
@@ -231,15 +231,15 @@
       "value": "February 27, 2025",
       "context": "Status read from the signed agreements and Yukon's own launch notice: British Columbia signed March 6, 2025 and set coverage for March 1, 2026; Manitoba signed February 27, 2025 and set April 15, 2025; Prince Edward Island signed March 5 and March 7, 2025, with coverage from May 1, 2025; Yukon signed March 19 and March 20, 2025, and the territory announced a launch on April 15, 2026.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/national-pharmacare-bilateral-agreements/british-columbia.html",
-      "sourceName": "Health Canada, Canada\u2013British Columbia pharmacare agreement",
+      "sourceUrl": "https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/national-pharmacare-bilateral-agreements/manitoba.html",
+      "sourceName": "Health Canada: Canada\u2013Manitoba pharmacare agreement",
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 a (fresh, not the drafter)",
+        "note": "Page states this value for the same program and period."
       }
     },
     {
@@ -247,15 +247,15 @@
       "value": "April 15, 2025",
       "context": "Status read from the signed agreements and Yukon's own launch notice: British Columbia signed March 6, 2025 and set coverage for March 1, 2026; Manitoba signed February 27, 2025 and set April 15, 2025; Prince Edward Island signed March 5 and March 7, 2025, with coverage from May 1, 2025; Yukon signed March 19 and March 20, 2025, and the territory announced a launch on April 15, 2026.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/national-pharmacare-bilateral-agreements/british-columbia.html",
-      "sourceName": "Health Canada, Canada\u2013British Columbia pharmacare agreement",
+      "sourceUrl": "https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/national-pharmacare-bilateral-agreements/manitoba.html",
+      "sourceName": "Health Canada: Canada\u2013Manitoba pharmacare agreement",
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 a (fresh, not the drafter)",
+        "note": "Page states this value for the same program and period."
       }
     },
     {
@@ -263,15 +263,15 @@
       "value": "March 5",
       "context": "Status read from the signed agreements and Yukon's own launch notice: British Columbia signed March 6, 2025 and set coverage for March 1, 2026; Manitoba signed February 27, 2025 and set April 15, 2025; Prince Edward Island signed March 5 and March 7, 2025, with coverage from May 1, 2025; Yukon signed March 19 and March 20, 2025, and the territory announced a launch on April 15, 2026.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/national-pharmacare-bilateral-agreements/british-columbia.html",
-      "sourceName": "Health Canada, Canada\u2013British Columbia pharmacare agreement",
+      "sourceUrl": "https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/national-pharmacare-bilateral-agreements/prince-edward-island.html",
+      "sourceName": "Health Canada: Canada\u2013Prince Edward Island pharmacare agreement",
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 a (fresh, not the drafter)",
+        "note": "Page states this value for the same program and period."
       }
     },
     {
@@ -279,15 +279,15 @@
       "value": "March 7, 2025",
       "context": "Status read from the signed agreements and Yukon's own launch notice: British Columbia signed March 6, 2025 and set coverage for March 1, 2026; Manitoba signed February 27, 2025 and set April 15, 2025; Prince Edward Island signed March 5 and March 7, 2025, with coverage from May 1, 2025; Yukon signed March 19 and March 20, 2025, and the territory announced a launch on April 15, 2026.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/national-pharmacare-bilateral-agreements/british-columbia.html",
-      "sourceName": "Health Canada, Canada\u2013British Columbia pharmacare agreement",
+      "sourceUrl": "https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/national-pharmacare-bilateral-agreements/prince-edward-island.html",
+      "sourceName": "Health Canada: Canada\u2013Prince Edward Island pharmacare agreement",
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 a (fresh, not the drafter)",
+        "note": "Page states this value for the same program and period."
       }
     },
     {
@@ -295,15 +295,15 @@
       "value": "May 1, 2025",
       "context": "Status read from the signed agreements and Yukon's own launch notice: British Columbia signed March 6, 2025 and set coverage for March 1, 2026; Manitoba signed February 27, 2025 and set April 15, 2025; Prince Edward Island signed March 5 and March 7, 2025, with coverage from May 1, 2025; Yukon signed March 19 and March 20, 2025, and the territory announced a launch on April 15, 2026.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/national-pharmacare-bilateral-agreements/british-columbia.html",
-      "sourceName": "Health Canada, Canada\u2013British Columbia pharmacare agreement",
+      "sourceUrl": "https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/national-pharmacare-bilateral-agreements/prince-edward-island.html",
+      "sourceName": "Health Canada: Canada\u2013Prince Edward Island pharmacare agreement",
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 a (fresh, not the drafter)",
+        "note": "Page states this value for the same program and period."
       }
     },
     {
@@ -311,15 +311,15 @@
       "value": "March 19",
       "context": "Status read from the signed agreements and Yukon's own launch notice: British Columbia signed March 6, 2025 and set coverage for March 1, 2026; Manitoba signed February 27, 2025 and set April 15, 2025; Prince Edward Island signed March 5 and March 7, 2025, with coverage from May 1, 2025; Yukon signed March 19 and March 20, 2025, and the territory announced a launch on April 15, 2026.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/national-pharmacare-bilateral-agreements/british-columbia.html",
-      "sourceName": "Health Canada, Canada\u2013British Columbia pharmacare agreement",
+      "sourceUrl": "https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/national-pharmacare-bilateral-agreements/yukon.html",
+      "sourceName": "Health Canada: Canada\u2013Yukon pharmacare agreement",
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 a (fresh, not the drafter)",
+        "note": "Page states this value for the same program and period."
       }
     },
     {
@@ -327,15 +327,15 @@
       "value": "March 20, 2025",
       "context": "Status read from the signed agreements and Yukon's own launch notice: British Columbia signed March 6, 2025 and set coverage for March 1, 2026; Manitoba signed February 27, 2025 and set April 15, 2025; Prince Edward Island signed March 5 and March 7, 2025, with coverage from May 1, 2025; Yukon signed March 19 and March 20, 2025, and the territory announced a launch on April 15, 2026.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/national-pharmacare-bilateral-agreements/british-columbia.html",
-      "sourceName": "Health Canada, Canada\u2013British Columbia pharmacare agreement",
+      "sourceUrl": "https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/national-pharmacare-bilateral-agreements/yukon.html",
+      "sourceName": "Health Canada: Canada\u2013Yukon pharmacare agreement",
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 a (fresh, not the drafter)",
+        "note": "Page states this value for the same program and period."
       }
     },
     {
@@ -343,15 +343,15 @@
       "value": "April 15, 2026",
       "context": "Status read from the signed agreements and Yukon's own launch notice: British Columbia signed March 6, 2025 and set coverage for March 1, 2026; Manitoba signed February 27, 2025 and set April 15, 2025; Prince Edward Island signed March 5 and March 7, 2025, with coverage from May 1, 2025; Yukon signed March 19 and March 20, 2025, and the territory announced a launch on April 15, 2026.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/national-pharmacare-bilateral-agreements/british-columbia.html",
-      "sourceName": "Health Canada, Canada\u2013British Columbia pharmacare agreement",
+      "sourceUrl": "https://yukon.ca/en/news/yukon-launches-national-pharmacare-program-improving-access-contraception-and-diabetes-medication",
+      "sourceName": "Government of Yukon: pharmacare launch news release",
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 a (fresh, not the drafter)",
+        "note": "Page states this value for the same program and period."
       }
     },
     {
@@ -364,10 +364,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Review date printed by this article on the table caption. Not a program parameter."
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 a (fresh, not the drafter)",
+        "note": "Illustration or review-date caption. Arithmetic, where any, recomputed in recheck.py. The post labels it as an example or illustration."
       }
     },
     {
@@ -380,10 +380,10 @@
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 a (fresh, not the drafter)",
+        "note": "Page states this value for the same program and period."
       }
     },
     {
@@ -396,10 +396,10 @@
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 a (fresh, not the drafter)",
+        "note": "Page states this value for the same program and period."
       }
     },
     {
@@ -412,10 +412,10 @@
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 a (fresh, not the drafter)",
+        "note": "Page states this value for the same program and period."
       }
     },
     {
@@ -428,10 +428,10 @@
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 a (fresh, not the drafter)",
+        "note": "Page states this value for the same program and period."
       }
     },
     {
@@ -439,15 +439,15 @@
       "value": "April 15, 2025",
       "context": "Manitoba's pharmacare page says the Enhanced Pharmacare Program was implemented effective April 15, 2025.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/national-pharmacare-bilateral-agreements/manitoba.html",
-      "sourceName": "Health Canada, Canada\u2013Manitoba pharmacare agreement",
+      "sourceUrl": "https://www.gov.mb.ca/health/pharmacare/index.html",
+      "sourceName": "Government of Manitoba: Pharmacare Program",
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 a (fresh, not the drafter)",
+        "note": "Page states this value for the same program and period."
       }
     },
     {
@@ -460,10 +460,10 @@
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 a (fresh, not the drafter)",
+        "note": "Page states this value for the same program and period."
       }
     },
     {
@@ -476,10 +476,10 @@
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 a (fresh, not the drafter)",
+        "note": "Page states this value for the same program and period."
       }
     },
     {
@@ -492,10 +492,10 @@
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 a (fresh, not the drafter)",
+        "note": "Page states this value for the same program and period."
       }
     },
     {
@@ -508,10 +508,10 @@
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 a (fresh, not the drafter)",
+        "note": "Page states this value for the same program and period."
       }
     },
     {
@@ -524,10 +524,10 @@
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 a (fresh, not the drafter)",
+        "note": "Page states this value for the same program and period."
       }
     },
     {
@@ -540,10 +540,10 @@
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 a (fresh, not the drafter)",
+        "note": "Page states this value for the same program and period."
       }
     },
     {
@@ -556,10 +556,10 @@
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 a (fresh, not the drafter)",
+        "note": "Page states this value for the same program and period."
       }
     },
     {
@@ -572,10 +572,10 @@
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 a (fresh, not the drafter)",
+        "note": "Page states this value for the same program and period."
       }
     },
     {
@@ -583,15 +583,15 @@
       "value": "April 15, 2026",
       "context": "Yukon's news release , published April 15, 2026, says the program launches that day.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/national-pharmacare-bilateral-agreements/yukon.html",
-      "sourceName": "Health Canada, Canada\u2013Yukon pharmacare agreement",
+      "sourceUrl": "https://yukon.ca/en/news/yukon-launches-national-pharmacare-program-improving-access-contraception-and-diabetes-medication",
+      "sourceName": "Government of Yukon: pharmacare launch news release",
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 a (fresh, not the drafter)",
+        "note": "Page states this value for the same program and period."
       }
     },
     {
@@ -604,10 +604,10 @@
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 a (fresh, not the drafter)",
+        "note": "Page states this value for the same program and period."
       }
     },
     {
@@ -620,10 +620,10 @@
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 a (fresh, not the drafter)",
+        "note": "Page states this value for the same program and period."
       }
     },
     {
@@ -636,10 +636,10 @@
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 a (fresh, not the drafter)",
+        "note": "Page states this value for the same program and period."
       }
     },
     {
@@ -652,10 +652,10 @@
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 a (fresh, not the drafter)",
+        "note": "Page states this value for the same program and period."
       }
     },
     {
@@ -668,10 +668,10 @@
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 a (fresh, not the drafter)",
+        "note": "Page states this value for the same program and period."
       }
     },
     {
@@ -684,10 +684,10 @@
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 a (fresh, not the drafter)",
+        "note": "Page states this value for the same program and period."
       }
     },
     {
@@ -700,10 +700,10 @@
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 a (fresh, not the drafter)",
+        "note": "Page states this value for the same program and period."
       }
     },
     {
@@ -716,10 +716,10 @@
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 a (fresh, not the drafter)",
+        "note": "Page states this value for the same program and period."
       }
     },
     {
@@ -727,15 +727,15 @@
       "value": "April 15, 2025",
       "context": "Manitoba's sets April 15, 2025, and the province's pharmacare page uses the same day for the Enhanced Pharmacare Program.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/national-pharmacare-bilateral-agreements/british-columbia.html",
-      "sourceName": "Health Canada, Canada\u2013British Columbia pharmacare agreement",
+      "sourceUrl": "https://www.gov.mb.ca/health/pharmacare/index.html",
+      "sourceName": "Government of Manitoba: Pharmacare Program",
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 a (fresh, not the drafter)",
+        "note": "Page states this value for the same program and period."
       }
     },
     {
@@ -743,15 +743,15 @@
       "value": "May 1, 2025",
       "context": "Prince Edward Island's sets May 1, 2025.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/national-pharmacare-bilateral-agreements/british-columbia.html",
-      "sourceName": "Health Canada, Canada\u2013British Columbia pharmacare agreement",
+      "sourceUrl": "https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/national-pharmacare-bilateral-agreements/prince-edward-island.html",
+      "sourceName": "Health Canada: Canada\u2013Prince Edward Island pharmacare agreement",
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 a (fresh, not the drafter)",
+        "note": "Page states this value for the same program and period."
       }
     },
     {
@@ -759,15 +759,15 @@
       "value": "April 15",
       "context": "Yukon's agreement set a window from April 15 to May 5, 2026, and the territory's news release says the program launches April 15, 2026.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/national-pharmacare-bilateral-agreements/british-columbia.html",
-      "sourceName": "Health Canada, Canada\u2013British Columbia pharmacare agreement",
+      "sourceUrl": "https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/national-pharmacare-bilateral-agreements/yukon.html",
+      "sourceName": "Health Canada: Canada\u2013Yukon pharmacare agreement",
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 a (fresh, not the drafter)",
+        "note": "Page states this value for the same program and period."
       }
     },
     {
@@ -775,15 +775,15 @@
       "value": "May 5, 2026",
       "context": "Yukon's agreement set a window from April 15 to May 5, 2026, and the territory's news release says the program launches April 15, 2026.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/national-pharmacare-bilateral-agreements/british-columbia.html",
-      "sourceName": "Health Canada, Canada\u2013British Columbia pharmacare agreement",
+      "sourceUrl": "https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/national-pharmacare-bilateral-agreements/yukon.html",
+      "sourceName": "Health Canada: Canada\u2013Yukon pharmacare agreement",
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 a (fresh, not the drafter)",
+        "note": "Page states this value for the same program and period."
       }
     },
     {
@@ -791,15 +791,15 @@
       "value": "April 15, 2026",
       "context": "Yukon's agreement set a window from April 15 to May 5, 2026, and the territory's news release says the program launches April 15, 2026.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/health-canada/corporate/transparency/health-agreements/national-pharmacare-bilateral-agreements/british-columbia.html",
-      "sourceName": "Health Canada, Canada\u2013British Columbia pharmacare agreement",
+      "sourceUrl": "https://yukon.ca/en/news/yukon-launches-national-pharmacare-program-improving-access-contraception-and-diabetes-medication",
+      "sourceName": "Government of Yukon: pharmacare launch news release",
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 a (fresh, not the drafter)",
+        "note": "Page states this value for the same program and period."
       }
     }
   ]
