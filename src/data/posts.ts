@@ -19092,6 +19092,8 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
 <a class="cta-button" href="https://canadianoptimizer.com/ebooks/">Get the Free Ebook →</a>
 </div>
 
+<p><strong>Related:</strong> <a href="/blog/provincial-drug-plans-canada/">Provincial drug plans: who's covered and what you pay</a> &middot; <a href="/blog/national-pharmacare-canada/">National pharmacare: what the Pharmacare Act covers so far</a></p>
+
 <div class="article-footer">
 <p><strong>Disclaimer:</strong> This guide is for informational purposes only and does not constitute financial, legal, or tax advice. Canadian retirement rules are complex and subject to change. Always consult with a qualified financial planner or tax professional before making major retirement decisions.</p>
 <p><em>Last updated: March 2026. Based on 2026 CRA and Service Canada thresholds.</em></p>
@@ -25048,7 +25050,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/ontario-trillium-benefit-guide/">Ontario Trillium Benefit: OEPTC, NOEC and the sales tax credit explained</a> &middot; <a href="/blog/first-home-buyer-grants-beyond-fhsa-canada/">First-home buyer programs beyond the FHSA</a></p>
+    <p><strong>Related:</strong> <a href="/blog/ontario-trillium-benefit-guide/">Ontario Trillium Benefit: OEPTC, NOEC and the sales tax credit explained</a> &middot; <a href="/blog/first-home-buyer-grants-beyond-fhsa-canada/">First-home buyer programs beyond the FHSA</a> &middot; <a href="/blog/provincial-drug-plans-canada/">Provincial drug plans: who's covered and what you pay</a> &middot; <a href="/blog/national-pharmacare-canada/">National pharmacare: what the Pharmacare Act covers so far</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about how to sort provincial and territorial benefit programs. It is not a complete directory, and it is not legal, tax, or benefits advice. Program names used here are examples of categories. Rules, exemptions, and dollar amounts change and are not stated as current rates. Confirm eligibility with the ministry that administers the program, and get advice before you transfer assets to qualify or to avoid a clawback.</p>
