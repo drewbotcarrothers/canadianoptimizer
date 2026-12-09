@@ -23539,6 +23539,8 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/overland-flood-insurance-canada/">Overland flood insurance in Canada: what's covered and what isn't</a> &middot; <a href="/blog/condo-insurance-canada/">Condo insurance in Canada: corporation policy versus yours</a></p>
+
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about common gaps in Canadian home, tenant, condo, and landlord policies. It is not insurance, legal, or tax advice, and it is not a quote or a recommendation of any insurer. Wordings, deductibles, flood eligibility, and condo declarations differ. Dollar examples are illustrative patterns, not rebuild costs, deductibles, or premiums. Read your policy and the declarations page, and have a licensed broker confirm endorsements before you rely on them.</p>
         <div class="footer-note">Published: September 20, 2026 | Category: Insurance | Author: Andrew</div>
@@ -24118,7 +24120,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/critical-illness-vs-disability-insurance-canada/">Critical illness vs disability insurance: which gap is bigger?</a> &middot; <a href="/blog/ontario-auto-insurance-accident-benefits-changes/">Ontario auto insurance changes: which accident benefits became optional</a> &middot; <a href="/blog/direct-compensation-property-damage-ontario/">Direct compensation (DCPD) in Ontario: how your insurer pays</a></p>
+    <p><strong>Related:</strong> <a href="/blog/critical-illness-vs-disability-insurance-canada/">Critical illness vs disability insurance: which gap is bigger?</a> &middot; <a href="/blog/ontario-auto-insurance-accident-benefits-changes/">Ontario auto insurance changes: which accident benefits became optional</a> &middot; <a href="/blog/direct-compensation-property-damage-ontario/">Direct compensation (DCPD) in Ontario: how your insurer pays</a> &middot; <a href="/blog/overland-flood-insurance-canada/">Overland flood insurance in Canada: what's covered and what isn't</a> &middot; <a href="/blog/condo-insurance-canada/">Condo insurance in Canada: corporation policy versus yours</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about how to sequence Canadian insurance and avoid duplicate coverage. It is not insurance, tax, or legal advice, and it is not a recommendation to buy, cancel, or replace a policy. Public benefits, group booklets, and contracts change. Carrier names are examples, not endorsements, and this page has no affiliate links. Dollar references elsewhere in this series are illustrative. Have a licensed advisor review your booklet and your policies before you drop coverage you might not be able to replace.</p>

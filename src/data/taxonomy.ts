@@ -958,11 +958,11 @@ export const HUB_CONTENT: Record<string, HubContent> = {
   "insurance/home-tenant": {
     intro: [
       "Home and tenant insurance protect your belongings, your building and your liability, but the gaps — especially around water damage and rentals — are where claims get denied. This hub is for homeowners, condo owners and renters.",
-      "Start with the coverage gaps guide, which walks through dwelling, contents, liability, water and rental exclusions. Policy terms come from insurers' own wording with the date checked.",
+      "Start with overland flood if the question is which water event a policy or a disaster program pays, then condo insurance if the question is the corporation's policy versus yours. The coverage gaps guide is the wider map of dwelling, contents, liability, and rental exclusions. Rules below are from statutes and government pages with the date checked.",
       "Landlords should also read the landlords hub in Real Estate for the tax side of a rental.",
     ],
-    decisions: ["What does my home or tenant policy not cover?", "Am I covered for water damage?", "How much liability coverage do I need?", "What changes if I rent out my place?"],
-    startHere: ["home-tenant-insurance-coverage-gaps-canada"],
+    decisions: ["What does my home or tenant policy not cover?", "Does my policy cover overland flood, or only a burst pipe?", "Who pays the condo corporation's deductible?", "What changes if I rent out my place?"],
+    startHere: ["overland-flood-insurance-canada", "condo-insurance-canada", "home-tenant-insurance-coverage-gaps-canada"],
   },
   "government-benefits/family-child": {
     intro: [
