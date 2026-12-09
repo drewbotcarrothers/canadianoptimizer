@@ -931,11 +931,11 @@ export const HUB_CONTENT: Record<string, HubContent> = {
   "insurance/health-dental": {
     intro: [
       "Provincial health plans cover doctors and hospitals, but not most prescriptions, dental care, vision or paramedical services for adults. This hub is for Canadians who don't have a workplace plan, or are losing one, and want to fill the gap.",
-      "Start with the private health and dental guide for the self-employed and early retirees. Plan details come from insurers' own pages with the date checked, and provincial coverage links to the province's own site.",
+      "Start with the provincial drug-plan comparison and the pharmacare page, then the private health and dental guide for the self-employed and early retirees. Plan details come from governments' and insurers' own pages with the date checked.",
       "The Canadian Dental Care Plan is covered in the Government Benefits hub for credits and low-income benefits.",
     ],
-    decisions: ["What doesn't my provincial plan cover?", "Do I need private health and dental insurance?", "What happens when I leave my workplace plan?", "How do I compare plans?"],
-    startHere: ["private-health-dental-insurance-canada"],
+    decisions: ["Which public drug plan applies in my province?", "Does national pharmacare cover my prescription?", "What doesn't my provincial plan cover?", "Do I need private health and dental insurance?", "What happens when I leave my workplace plan?", "How do I compare plans?"],
+    startHere: ["provincial-drug-plans-canada", "national-pharmacare-canada", "private-health-dental-insurance-canada"],
   },
   "insurance/travel-insurance": {
     intro: [
@@ -1191,6 +1191,8 @@ export const SUBCATEGORY_ASSIGNMENTS: Record<string, string> = {
   "car-insurance-by-province-canada": "auto-insurance",
   "lower-car-insurance-canada": "auto-insurance",
   "private-health-dental-insurance-canada": "health-dental",
+  "provincial-drug-plans-canada": "health-dental",
+  "national-pharmacare-canada": "health-dental",
   "home-tenant-insurance-coverage-gaps-canada": "home-tenant",
   "critical-illness-insurance-canada": "income-protection",
   "disability-insurance-canada-guide": "income-protection",
