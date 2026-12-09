@@ -1,0 +1,17 @@
+
+> site@0.1.0 content:figures
+> node scripts/content/figures.mjs extract long-term-disability-benefits-taxable-canada short-term-disability-vs-ei-sickness-canada
+
+long-term-disability-benefits-taxable-canada: 67 figures logged (0 unclassified), 0 stale rows dropped → content/figures/long-term-disability-benefits-taxable-canada.json
+short-term-disability-vs-ei-sickness-canada: 132 figures logged (2 unclassified), 2 stale rows dropped → content/figures/short-term-disability-vs-ei-sickness-canada.json
+
+> site@0.1.0 content:figures
+> node scripts/content/figures.mjs extract short-term-disability-vs-ei-sickness-canada
+
+short-term-disability-vs-ei-sickness-canada: 132 figures logged (0 unclassified), 1 stale rows dropped → content/figures/short-term-disability-vs-ei-sickness-canada.json
+
+> site@0.1.0 content:figures
+> node scripts/content/figures.mjs extract long-term-disability-benefits-taxable-canada short-term-disability-vs-ei-sickness-canada
+
+long-term-disability-benefits-taxable-canada: 67 figures logged (0 unclassified), 0 stale rows dropped → content/figures/long-term-disability-benefits-taxable-canada.json
+short-term-disability-vs-ei-sickness-canada: 132 figures logged (2 unclassified), 2 stale rows dropped → content/figures/short-term-disability-vs-ei-sickness-canada.json

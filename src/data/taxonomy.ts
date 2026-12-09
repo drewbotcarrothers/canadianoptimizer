@@ -922,20 +922,20 @@ export const HUB_CONTENT: Record<string, HubContent> = {
   "insurance/income-protection": {
     intro: [
       "For most working Canadians, the ability to earn is the biggest asset they own. This hub is for anyone who wants to know what happens to their income if illness or injury stops them working.",
-      "Start with the disability insurance guide, which explains own-occupation definitions, waiting periods and group plan traps, then critical illness insurance and the self-employed guide. Policy terms come from insurers' own documents with the date checked.",
+      "Start with the disability insurance guide, which explains own-occupation definitions, waiting periods and group plan traps, then whether a long-term disability payment is taxable and how employer short-term disability lines up with EI sickness. Policy terms come from insurers' own documents with the date checked.",
       "Government disability programs are covered in the Government Benefits disability hub.",
     ],
-    decisions: ["How would I pay the bills if I couldn't work?", "Is my group disability plan enough?", "Do I need critical illness insurance?", "Which is the bigger gap, lost income or a lump-sum need?", "What can I get if I'm self-employed?"],
-    startHere: ["disability-insurance-canada-guide", "critical-illness-insurance-canada", "critical-illness-vs-disability-insurance-canada", "disability-insurance-self-employed-canada"],
+    decisions: ["How would I pay the bills if I couldn't work?", "Are long-term disability benefits taxable?", "Does short-term disability or EI sickness pay first?", "Is my group disability plan enough?", "Do I need critical illness insurance?", "Which is the bigger gap, lost income or a lump-sum need?", "What can I get if I'm self-employed?"],
+    startHere: ["long-term-disability-benefits-taxable-canada", "short-term-disability-vs-ei-sickness-canada", "disability-insurance-canada-guide", "critical-illness-insurance-canada", "critical-illness-vs-disability-insurance-canada", "disability-insurance-self-employed-canada"],
   },
   "insurance/health-dental": {
     intro: [
       "Provincial health plans cover doctors and hospitals, but not most prescriptions, dental care, vision or paramedical services for adults. This hub is for Canadians who don't have a workplace plan, or are losing one, and want to fill the gap.",
-      "Start with the private health and dental guide for the self-employed and early retirees. Plan details come from insurers' own pages with the date checked, and provincial coverage links to the province's own site.",
+      "Start with the provincial drug-plan comparison and the pharmacare page, then the private health and dental guide for the self-employed and early retirees. Plan details come from governments' and insurers' own pages with the date checked.",
       "The Canadian Dental Care Plan is covered in the Government Benefits hub for credits and low-income benefits.",
     ],
-    decisions: ["What doesn't my provincial plan cover?", "Do I need private health and dental insurance?", "What happens when I leave my workplace plan?", "How do I compare plans?"],
-    startHere: ["private-health-dental-insurance-canada"],
+    decisions: ["Which public drug plan applies in my province?", "Does national pharmacare cover my prescription?", "What doesn't my provincial plan cover?", "How long is the health-card wait if I move?", "Do I need private health and dental insurance?", "What happens when I leave my workplace plan?", "How do I compare plans?"],
+    startHere: ["provincial-drug-plans-canada", "national-pharmacare-canada", "provincial-health-coverage-waiting-period-canada", "private-health-dental-insurance-canada"],
   },
   "insurance/travel-insurance": {
     intro: [
@@ -943,8 +943,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the travel medical guide, which explains provincial gaps, pre-existing condition stability clauses and long-stay coverage. Credit card travel insurance is compared in the premium cards hub. Policy terms come from insurers' own wording with the date checked.",
       "Read the stability clause before you buy; it is the most common reason claims are denied.",
     ],
-    decisions: ["What does my provincial plan cover outside Canada?", "What is a stability clause?", "Is my credit card coverage enough?", "What do snowbirds need?"],
-    startHere: ["travel-medical-insurance-canada"],
+    decisions: ["What does my provincial plan cover outside Canada?", "How long can I be away and keep my health card?", "What is a stability clause?", "Is my credit card coverage enough?", "What do snowbirds need?"],
+    startHere: ["snowbird-health-coverage-absence-rules-canada", "travel-medical-insurance-canada"],
   },
   "insurance/auto-insurance": {
     intro: [
@@ -952,17 +952,17 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the province-by-province guide, then how to lower your premium. Rules link to each province's insurer or regulator, and discount ranges come from the regulator's or insurer's own pages with the date checked.",
       "Province pages are added where each province's own rules and numbers justify a separate page.",
     ],
-    decisions: ["Is my province's system public or private?", "How can I lower my premium?", "Which discounts apply to me?", "Which deductible makes sense?"],
-    startHere: ["car-insurance-by-province-canada", "lower-car-insurance-canada"],
+    decisions: ["Is my province's system public or private?", "How can I lower my premium?", "Which Ontario accident benefits are still mandatory?", "How does direct compensation pay for car damage?", "Which discounts apply to me?", "Which deductible makes sense?"],
+    startHere: ["car-insurance-by-province-canada", "lower-car-insurance-canada", "ontario-auto-insurance-accident-benefits-changes", "direct-compensation-property-damage-ontario"],
   },
   "insurance/home-tenant": {
     intro: [
       "Home and tenant insurance protect your belongings, your building and your liability, but the gaps — especially around water damage and rentals — are where claims get denied. This hub is for homeowners, condo owners and renters.",
-      "Start with the coverage gaps guide, which walks through dwelling, contents, liability, water and rental exclusions. Policy terms come from insurers' own wording with the date checked.",
+      "Start with overland flood if the question is which water event a policy or a disaster program pays, then condo insurance if the question is the corporation's policy versus yours. The coverage gaps guide is the wider map of dwelling, contents, liability, and rental exclusions. Rules below are from statutes and government pages with the date checked.",
       "Landlords should also read the landlords hub in Real Estate for the tax side of a rental.",
     ],
-    decisions: ["What does my home or tenant policy not cover?", "Am I covered for water damage?", "How much liability coverage do I need?", "What changes if I rent out my place?"],
-    startHere: ["home-tenant-insurance-coverage-gaps-canada"],
+    decisions: ["What does my home or tenant policy not cover?", "Does my policy cover overland flood, or only a burst pipe?", "Who pays the condo corporation's deductible?", "What changes if I rent out my place?"],
+    startHere: ["overland-flood-insurance-canada", "condo-insurance-canada", "home-tenant-insurance-coverage-gaps-canada"],
   },
   "government-benefits/family-child": {
     intro: [
@@ -1190,7 +1190,11 @@ export const SUBCATEGORY_ASSIGNMENTS: Record<string, string> = {
   // insurance
   "car-insurance-by-province-canada": "auto-insurance",
   "lower-car-insurance-canada": "auto-insurance",
+  "ontario-auto-insurance-accident-benefits-changes": "auto-insurance",
+  "direct-compensation-property-damage-ontario": "auto-insurance",
   "private-health-dental-insurance-canada": "health-dental",
+  "provincial-drug-plans-canada": "health-dental",
+  "national-pharmacare-canada": "health-dental",
   "home-tenant-insurance-coverage-gaps-canada": "home-tenant",
   "critical-illness-insurance-canada": "income-protection",
   "disability-insurance-canada-guide": "income-protection",

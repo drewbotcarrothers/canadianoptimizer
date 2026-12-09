@@ -32,6 +32,7 @@ import { batch20261201Posts } from './nov2026/batch-2026-12-01';
 import { batch20261202Posts } from './nov2026/batch-2026-12-02';
 import { batch20261203Posts } from './nov2026/batch-2026-12-03';
 import { batch20261204Posts } from './nov2026/batch-2026-12-04';
+import { batch20261209Posts } from './nov2026/batch-2026-12-09';
 import { batch20261205Posts } from './nov2026/batch-2026-12-05';
 
 const allPosts: BlogPostRecord[] = [
@@ -19091,6 +19092,8 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
 <a class="cta-button" href="https://canadianoptimizer.com/ebooks/">Get the Free Ebook →</a>
 </div>
 
+<p><strong>Related:</strong> <a href="/blog/provincial-drug-plans-canada/">Provincial drug plans: who's covered and what you pay</a> &middot; <a href="/blog/national-pharmacare-canada/">National pharmacare: what the Pharmacare Act covers so far</a></p>
+
 <div class="article-footer">
 <p><strong>Disclaimer:</strong> This guide is for informational purposes only and does not constitute financial, legal, or tax advice. Canadian retirement rules are complex and subject to change. Always consult with a qualified financial planner or tax professional before making major retirement decisions.</p>
 <p><em>Last updated: March 2026. Based on 2026 CRA and Service Canada thresholds.</em></p>
@@ -23278,7 +23281,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/ei-sickness-benefits-canada/">EI sickness benefits: eligibility, weeks and how to apply</a> &middot; <a href="/blog/cpp-disability-benefit-canada/">CPP disability benefit: who qualifies, how much and how to apply</a> &middot; <a href="/blog/critical-illness-vs-disability-insurance-canada/">Critical illness vs disability insurance: which gap is bigger?</a></p>
+    <p><strong>Related:</strong> <a href="/blog/ei-sickness-benefits-canada/">EI sickness benefits: eligibility, weeks and how to apply</a> &middot; <a href="/blog/cpp-disability-benefit-canada/">CPP disability benefit: who qualifies, how much and how to apply</a> &middot; <a href="/blog/critical-illness-vs-disability-insurance-canada/">Critical illness vs disability insurance: which gap is bigger?</a> &middot; <a href="/blog/ontario-auto-insurance-accident-benefits-changes/">Ontario auto insurance changes: which accident benefits became optional</a> &middot; <a href="/blog/long-term-disability-benefits-taxable-canada/">Are long-term disability benefits taxable in Canada?</a> &middot; <a href="/blog/short-term-disability-vs-ei-sickness-canada/">Short-term disability vs EI sickness: which pays and when</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about disability insurance in Canada. It is not insurance, tax, medical, or employment advice, and it is not a recommendation to buy a policy or to change who pays a group premium. Definitions, tax treatment, EI and CPP rules, and issue limits change and depend on the contract and your facts. Dollar examples are illustrative. They are not your spending, not a benefit quote, and not a premium. Read the specimen contract and have a licensed advisor and a tax professional confirm the taxable-benefit treatment before you rely on it.</p>
@@ -23535,6 +23538,8 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <p>Change of use, a suite, and a principal residence claim are tax. The 2026 tax guide is that side of the house.</p>
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
+
+    <p><strong>Related:</strong> <a href="/blog/overland-flood-insurance-canada/">Overland flood insurance in Canada: what's covered and what isn't</a> &middot; <a href="/blog/condo-insurance-canada/">Condo insurance in Canada: corporation policy versus yours</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about common gaps in Canadian home, tenant, condo, and landlord policies. It is not insurance, legal, or tax advice, and it is not a quote or a recommendation of any insurer. Wordings, deductibles, flood eligibility, and condo declarations differ. Dollar examples are illustrative patterns, not rebuild costs, deductibles, or premiums. Read your policy and the declarations page, and have a licensed broker confirm endorsements before you rely on them.</p>
@@ -23853,6 +23858,8 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/provincial-health-coverage-waiting-period-canada/">Provincial health coverage waiting periods for newcomers and movers</a> &middot; <a href="/blog/snowbird-health-coverage-absence-rules-canada/">How long you can leave Canada and keep provincial health coverage</a></p>
+
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about travel medical, cancellation and interruption coverage for Canadians. It is not insurance, medical or tax advice, and it is not a quote. Provincial out-of-country rates and presence rules were checked on the ministry pages listed above on November 2, 2026 and can change. Confirm this year's page and read your certificate before you travel. The three-day ICU table is our arithmetic on Quebec's published example and is illustrative.</p>
         <div class="footer-note">Published: September 21, 2026 | Updated: November 2, 2026 | Category: Insurance | Author: Andrew</div>
@@ -24113,7 +24120,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/critical-illness-vs-disability-insurance-canada/">Critical illness vs disability insurance: which gap is bigger?</a></p>
+    <p><strong>Related:</strong> <a href="/blog/critical-illness-vs-disability-insurance-canada/">Critical illness vs disability insurance: which gap is bigger?</a> &middot; <a href="/blog/ontario-auto-insurance-accident-benefits-changes/">Ontario auto insurance changes: which accident benefits became optional</a> &middot; <a href="/blog/direct-compensation-property-damage-ontario/">Direct compensation (DCPD) in Ontario: how your insurer pays</a> &middot; <a href="/blog/overland-flood-insurance-canada/">Overland flood insurance in Canada: what's covered and what isn't</a> &middot; <a href="/blog/condo-insurance-canada/">Condo insurance in Canada: corporation policy versus yours</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about how to sequence Canadian insurance and avoid duplicate coverage. It is not insurance, tax, or legal advice, and it is not a recommendation to buy, cancel, or replace a policy. Public benefits, group booklets, and contracts change. Carrier names are examples, not endorsements, and this page has no affiliate links. Dollar references elsewhere in this series are illustrative. Have a licensed advisor review your booklet and your policies before you drop coverage you might not be able to replace.</p>
@@ -24742,7 +24749,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <li><a href="/blog/government-benefits-stacking-map-canada/">Benefits stacking map</a> — where EI sits among the other tests.</li>
     </ul>
 
-        <p><strong>Related:</strong> <a href="/blog/emergency-fund-calculator-canada/">Emergency fund calculator for Canadians, with EI built in</a> &middot; <a href="/blog/maternity-parental-benefits-standard-vs-extended/">EI maternity and parental benefits: standard vs extended</a> &middot; <a href="/blog/ei-sickness-benefits-canada/">EI sickness benefits: eligibility, weeks and how to apply</a> &middot; <a href="/blog/ei-caregiving-benefits-canada/">EI caregiving benefits: compassionate care vs family caregiver</a> &middot; <a href="/blog/cpp-disability-benefit-canada/">CPP disability benefit: who qualifies, how much and how to apply</a></p>
+        <p><strong>Related:</strong> <a href="/blog/emergency-fund-calculator-canada/">Emergency fund calculator for Canadians, with EI built in</a> &middot; <a href="/blog/maternity-parental-benefits-standard-vs-extended/">EI maternity and parental benefits: standard vs extended</a> &middot; <a href="/blog/ei-sickness-benefits-canada/">EI sickness benefits: eligibility, weeks and how to apply</a> &middot; <a href="/blog/ei-caregiving-benefits-canada/">EI caregiving benefits: compassionate care vs family caregiver</a> &middot; <a href="/blog/cpp-disability-benefit-canada/">CPP disability benefit: who qualifies, how much and how to apply</a> &middot; <a href="/blog/short-term-disability-vs-ei-sickness-canada/">Short-term disability vs EI sickness: which pays and when</a></p>
 
     <div class="cta-section">
         <p><strong>EI lands on a T4E, and then on your return.</strong></p>
@@ -25047,7 +25054,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/ontario-trillium-benefit-guide/">Ontario Trillium Benefit: OEPTC, NOEC and the sales tax credit explained</a> &middot; <a href="/blog/first-home-buyer-grants-beyond-fhsa-canada/">First-home buyer programs beyond the FHSA</a></p>
+    <p><strong>Related:</strong> <a href="/blog/ontario-trillium-benefit-guide/">Ontario Trillium Benefit: OEPTC, NOEC and the sales tax credit explained</a> &middot; <a href="/blog/first-home-buyer-grants-beyond-fhsa-canada/">First-home buyer programs beyond the FHSA</a> &middot; <a href="/blog/provincial-drug-plans-canada/">Provincial drug plans: who's covered and what you pay</a> &middot; <a href="/blog/national-pharmacare-canada/">National pharmacare: what the Pharmacare Act covers so far</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about how to sort provincial and territorial benefit programs. It is not a complete directory, and it is not legal, tax, or benefits advice. Program names used here are examples of categories. Rules, exemptions, and dollar amounts change and are not stated as current rates. Confirm eligibility with the ministry that administers the program, and get advice before you transfer assets to qualify or to avoid a clawback.</p>
@@ -27329,6 +27336,8 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/provincial-health-coverage-waiting-period-canada/">Provincial health coverage waiting periods for newcomers and movers</a></p>
+
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about earning and living in different Canadian places. It is not tax, employment, or health-coverage advice. Residency tests, payroll rules, waiting periods, and brackets change. The tax and rent figures in the example are an illustration of a method, not the rates or rents of any province. Confirm tax with the current official tables, coverage with the provincial plan, and your employer's ability to pay you before you move.</p>
         <div class="footer-note">Published: September 23, 2026 | Updated: October 15, 2026 | Category: Earning More | Author: Andrew</div>
@@ -27489,6 +27498,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
   ...batch20261202Posts,
   ...batch20261203Posts,
   ...batch20261204Posts,
+  ...batch20261209Posts,
   ...batch20261205Posts,
 
 ];

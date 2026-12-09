@@ -1,0 +1,7 @@
+https://www.ontario.ca/laws/statute/98c19
+HTTP chrome
+method chrome
+fetched 2026-12-09T12:12:28Z
+bytes_html 0
+bytes_text 0
+stderr_tail Command '['google-chrome', '--headless=new', '--disable-gpu', '--no-sandbox', '--disable-dev-shm-usage', '--virtual-time-budget=35000', '--timeout=45000', '--dump-dom', 'https://www.ontario.ca/laws/statute/98c19']' timed out after 70 seconds

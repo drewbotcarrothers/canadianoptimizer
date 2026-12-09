@@ -1,0 +1,23 @@
+YT LABELS ['Skip to main content', 'Français', 'Menu', 'Home', 'Health and wellness', 'Care services', '2SLGBTQIA+ health, wellness and social services', 'Animals', 'At work', "Babies and children's health", 'Care services', 'Access 24-hour health advice: 811', 'Access the Yukon Telehealth Network', 'Aging in place: living as long as possible in your home as a senior', 'Apply for a Yukon health care card', 'Apply for care at Constellation Health Centre', 'Apply for medical travel support for fertility treatment', 'Apply for the Yukon Dental Program', 'Cannot care for yourself: get temporary financial protection', 'Find a hospital or health centre', 'Find a primary care provider', 'Find decision-making and legal tools for adults', 'Find information about extended health care benefits and Pharmacare for seniors', 'Find information about medical assistance in dying', 'Find information on long-term care', 'Find information on palliative care', 'Find out about the Government of Canada’s investment in health in the Yukon', 'Find out about your health care coverage', 'Find resources for caregivers', 'Find services if you have a disability', 'Get hearing tests and supports', 'Get help with costs if you have a chronic disease or disability', 'Get nurse educator support for chronic conditions', 'Get occupational therapy or physiotherapy for your disabled child', 'Get someone to help you make decisions', 'Get someone to make your financial and personal decisions', 'Get technology to self-manage your chronic condition', 'Get walk-in medical services in Whitehorse', 'Give feedback about continuing care services', "Guide to Yukon seniors' programs and services"]
+yt click Check if you’re eligible Locator.click: Timeout 2500ms exceeded.
+Call log:
+  - waiting for get_
+yt click Find out what’s covered Locator.click: Timeout 2500ms exceeded.
+Call log:
+  - waiting for get_
+yt click Get your prescription filled Locator.click: Timeout 2500ms exceeded.
+Call log:
+  - waiting for get_
+yt click Medication and travel supply limits Locator.click: Timeout 2500ms exceeded.
+Call log:
+  - waiting for get_
+yt click What is not covered Locator.click: Timeout 2500ms exceeded.
+Call log:
+  - waiting for get_
+yt click Travel supply Locator.click: Timeout 2500ms exceeded.
+Call log:
+  - waiting for get_
+yt 200 chars 28912
+nu 403 chars 261
+pdf 403 5513 text/html; charset=UTF-8
+HARD_DONE:0
