@@ -91,7 +91,7 @@ const content = `<div class="container">
             </tr>
             <tr>
                 <td><a href="${MBLEAVE}">Manitoba</a></td>
-                <td>Report a temporary absence of 90 days or more in a 12-month period, ideally 6 to 8 weeks before you leave. Vacation inside Canada may continue coverage for up to six months. Vacation outside Canada, for 90 days or more in a 12-month period, may continue coverage for up to seven months if you report it before departure.</td>
+                <td>Report a temporary absence of 90 days or more in a 12-month period. The page says the request should be made 6 to 8 weeks before you leave. Vacation inside Canada may continue coverage for up to six months. Vacation outside Canada, for 90 days or more in a 12-month period, may continue coverage for up to seven months if you report it before departure.</td>
                 <td><a href="${MBOUT}">Emergency hospital care</a> outside Canada is paid on an average daily rate the ministry sets. The page does not print that rate in dollars. Doctors are paid at the rate a Manitoba doctor would receive for a similar service. The amount above what is covered is yours.</td>
             </tr>
             <tr>
@@ -106,7 +106,7 @@ const content = `<div class="container">
             </tr>
             <tr>
                 <td><a href="${NBMED}">New Brunswick</a></td>
-                <td>Regulation 84-20 treats a vacation or visit as a temporary absence only when it does not exceed 212 days in a 12-month period. A business engagement uses 182 days in a 12-month period. The Minister may enlarge the time. <a href="${NBHOSP}">Hospital regulation 84-167</a> uses the same 212-day vacation line and the same 182-day business line.</td>
+                <td>Regulation 84-20 treats a vacation or visit as a temporary absence only when it does not exceed 212 days in a 12-month period. A business engagement uses 182 days in a 12-month period. The Director may enlarge that time. <a href="${NBHOSP}">Hospital regulation 84-167</a> uses the same 212-day vacation line and the same 182-day business line. It does not repeat the Director's power to enlarge the time.</td>
                 <td>Regulation 84-167 pays $100 a day for inpatient services rendered outside Canada, and $50 a day for outpatient services rendered outside Canada, at an approved acute general hospital. Payment outside Canada is for an emergency, or for services not available in Canada that the Minister has authorized.</td>
             </tr>
             <tr>

@@ -3,19 +3,83 @@
   "publishDate": "2026-12-09",
   "figures": [
     {
-      "id": "bcd9aa42f9a2",
+      "id": "18cc562509f5",
       "value": "153",
-      "context": "You do not have to finish the 153-day presence test before you apply.",
+      "context": "The presence tests remain: 153 days in any 12-month period, and at least 153 of the first 183 days after you begin living in Ontario.",
       "kind": "sourced",
       "sourceUrl": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
       "sourceName": "Government of Ontario: Apply for OHIP and get a health card",
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "OHIP presence tests on the apply page."
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Apply page minimum qualifications: 153 days in any 12-month period and 153 of the first 183 days."
+      }
+    },
+    {
+      "id": "4a471d75de64",
+      "value": "12",
+      "context": "The presence tests remain: 153 days in any 12-month period, and at least 153 of the first 183 days after you begin living in Ontario.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
+      "sourceName": "Government of Ontario: Apply for OHIP and get a health card",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Apply page minimum qualifications: 153 days in any 12-month period and 153 of the first 183 days."
+      }
+    },
+    {
+      "id": "aabe5b2649d0",
+      "value": "183",
+      "context": "The presence tests remain: 153 days in any 12-month period, and at least 153 of the first 183 days after you begin living in Ontario.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
+      "sourceName": "Government of Ontario: Apply for OHIP and get a health card",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Apply page minimum qualifications: 153 days in any 12-month period and 153 of the first 183 days."
+      }
+    },
+    {
+      "id": "0ae678e95e2c",
+      "value": "153",
+      "context": "The sentences that you can apply as soon as you arrive, and that you do not have to be present for 153 days before you apply, are in the emergency-authorization section of that page, including the Canada-Ukraine Authorization for Emergency Travel.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
+      "sourceName": "Government of Ontario: Apply for OHIP and get a health card",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Apply page states this in the emergency-authorization section, including CUAET, not as the general how-to-apply rule."
+      }
+    },
+    {
+      "id": "1b673ed86acd",
+      "value": "16",
+      "context": "Children under 16 do not need proof of residency or identity under that section.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
+      "sourceName": "Government of Ontario: Apply for OHIP and get a health card",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Emergency-authorization section: children under 16 do not require proof of residency or identity."
       }
     },
     {
@@ -28,10 +92,10 @@
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same rule, read 2026-12-09."
       }
     },
     {
@@ -44,10 +108,10 @@
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same rule, read 2026-12-09."
       }
     },
     {
@@ -60,10 +124,10 @@
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same rule, read 2026-12-09."
       }
     },
     {
@@ -76,10 +140,10 @@
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same rule, read 2026-12-09."
       }
     },
     {
@@ -92,10 +156,10 @@
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same rule, read 2026-12-09."
       }
     },
     {
@@ -108,10 +172,10 @@
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same rule, read 2026-12-09."
       }
     },
     {
@@ -124,10 +188,10 @@
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Children under 18 are exempt from the RAMQ newcomer wait."
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same rule, read 2026-12-09."
       }
     },
     {
@@ -140,26 +204,26 @@
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same rule, read 2026-12-09."
       }
     },
     {
-      "id": "9bf6b4b26975",
+      "id": "a128d2683ff3",
       "value": "June 17, 2010",
-      "context": "New Brunswick As of June 17, 2010, newcomers and Canadian citizens returning from another country may be entitled from the first day of arrival, if Medicare is satisfied they have established permanent residence and they are not keeping permanent residence elsewhere.",
+      "context": "New Brunswick As of June 17, 2010, newcomers and Canadian citizens returning from another country may be entitled from the first day of arrival, if they meet the eligibility requirements and the Director deems that they have established a permanent residence in New Brunswick.",
       "kind": "sourced",
       "sourceUrl": "https://www2.gnb.ca/content/gnb/en/departments/health/DrugPlans/content/medicare/ApplyingforaCard.html",
-      "sourceName": "Government of New Brunswick: Applying for Medicare",
+      "sourceName": "Government of New Brunswick: Applying for Medicare coverage",
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "New Brunswick Medicare page: as of June 17, 2010, day-one coverage if the Director deems permanent residence established."
       }
     },
     {
@@ -168,14 +232,14 @@
       "context": "New Brunswick's example is a July 20 move and an October 1 start.",
       "kind": "sourced",
       "sourceUrl": "https://www2.gnb.ca/content/gnb/en/departments/health/DrugPlans/content/medicare/ApplyingforaCard.html",
-      "sourceName": "Government of New Brunswick: Applying for Medicare",
+      "sourceName": "Government of New Brunswick: Applying for Medicare coverage",
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same rule, read 2026-12-09."
       }
     },
     {
@@ -184,14 +248,14 @@
       "context": "New Brunswick's example is a July 20 move and an October 1 start.",
       "kind": "sourced",
       "sourceUrl": "https://www2.gnb.ca/content/gnb/en/departments/health/DrugPlans/content/medicare/ApplyingforaCard.html",
-      "sourceName": "Government of New Brunswick: Applying for Medicare",
+      "sourceName": "Government of New Brunswick: Applying for Medicare coverage",
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same rule, read 2026-12-09."
       }
     },
     {
@@ -204,26 +268,26 @@
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same rule, read 2026-12-09."
       }
     },
     {
-      "id": "c23758a63714",
+      "id": "17628983ed99",
       "value": "April 23, 2022",
-      "context": "Prince Edward Island The hospital regulations, consolidated to April 23, 2022, entitle a landed immigrant, a repatriated or returning Canadian, and a Canadian citizen or spouse assuming residence in Canada for the first time, from the date permanent residence is established, if the registration section is met.",
+      "context": "The hospital-regulations PDF , an office consolidation current to April 23, 2022, is marked revoked on the copy read today, so its first-day-of-the-third-month formula and its day-one rule for landed immigrants are not used here as the current rule.",
       "kind": "sourced",
       "sourceUrl": "https://www.princeedwardisland.ca/sites/default/files/legislation/h08g-hospital_and_diagnostic_services_insurance_act_regulations.pdf",
-      "sourceName": "Prince Edward Island hospital insurance regulations",
+      "sourceName": "Prince Edward Island: Hospital and Diagnostic Services Insurance Act regulations (office consolidation, marked revoked)",
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "PDF says the office consolidation is current to April 23, 2022 and that the regulation was revoked. The post does not use the revoked start-date formulas as the current rule."
       }
     },
     {
@@ -236,10 +300,10 @@
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same rule, read 2026-12-09."
       }
     },
     {
@@ -252,10 +316,10 @@
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same rule, read 2026-12-09."
       }
     },
     {
@@ -268,10 +332,10 @@
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same rule, read 2026-12-09."
       }
     },
     {
@@ -280,14 +344,14 @@
       "context": "Dated from the pages linked here: Ontario prints no OHIP wait; B.C. prints the rest of the arrival month plus two months; Alberta's own interprovincial example is residency on July 12 and coverage on October 1; Manitoba's is April 29 and July 1; New Brunswick's is July 20 and October 1; Nova Scotia's is 27 September and 1 December.",
       "kind": "sourced",
       "sourceUrl": "https://www2.gnb.ca/content/gnb/en/departments/health/DrugPlans/content/medicare/ApplyingforaCard.html",
-      "sourceName": "Government of New Brunswick: Applying for Medicare",
+      "sourceName": "Government of New Brunswick: Applying for Medicare coverage",
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same rule, read 2026-12-09."
       }
     },
     {
@@ -300,10 +364,10 @@
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same rule, read 2026-12-09."
       }
     },
     {
@@ -316,10 +380,10 @@
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same rule, read 2026-12-09."
       }
     },
     {
@@ -328,14 +392,14 @@
       "context": "Dated from the pages linked here: Ontario prints no OHIP wait; B.C. prints the rest of the arrival month plus two months; Alberta's own interprovincial example is residency on July 12 and coverage on October 1; Manitoba's is April 29 and July 1; New Brunswick's is July 20 and October 1; Nova Scotia's is 27 September and 1 December.",
       "kind": "sourced",
       "sourceUrl": "https://www2.gnb.ca/content/gnb/en/departments/health/DrugPlans/content/medicare/ApplyingforaCard.html",
-      "sourceName": "Government of New Brunswick: Applying for Medicare",
+      "sourceName": "Government of New Brunswick: Applying for Medicare coverage",
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same rule, read 2026-12-09."
       }
     },
     {
@@ -348,10 +412,10 @@
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same rule, read 2026-12-09."
       }
     },
     {
@@ -364,10 +428,10 @@
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same rule, read 2026-12-09."
       }
     },
     {
@@ -377,13 +441,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration dates for an Ontario-to-B.C. move. Not a ministry decision."
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Labelled illustration in the post (Ontario-to-B.C. household). Not an official start date."
       }
     },
     {
@@ -393,13 +457,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration dates for an Ontario-to-B.C. move. Not a ministry decision."
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Labelled illustration in the post (Ontario-to-B.C. household). Not an official start date."
       }
     },
     {
@@ -409,13 +473,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration dates for an Ontario-to-B.C. move. Not a ministry decision."
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Labelled illustration in the post (Ontario-to-B.C. household). Not an official start date."
       }
     },
     {
@@ -425,93 +489,93 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration dates for an Ontario-to-B.C. move. Not a ministry decision."
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Labelled illustration in the post (Ontario-to-B.C. household). Not an official start date."
       }
     },
     {
-      "id": "1e5226e72c51",
+      "id": "123edb78f226",
       "value": "153",
-      "context": "Ontario says there is no longer a waiting period, you can apply as soon as you arrive, and you do not need to be physically present for 153 days before you apply.",
+      "context": "You still have to meet the presence tests: physically in Ontario for 153 days in any 12-month period, and for at least 153 of the first 183 days after you begin living there.",
       "kind": "sourced",
       "sourceUrl": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
       "sourceName": "Government of Ontario: Apply for OHIP and get a health card",
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "OHIP presence tests on the apply page."
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Apply page minimum qualifications: 153 days in any 12-month period and 153 of the first 183 days."
       }
     },
     {
-      "id": "afdb14e2d361",
-      "value": "153",
-      "context": "You still have to meet the presence tests to be eligible: physically in Ontario for 153 days in any 12-month period, and for at least 153 of the first 183 days after you begin living there.",
-      "kind": "sourced",
-      "sourceUrl": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
-      "sourceName": "Government of Ontario: Apply for OHIP and get a health card",
-      "asOf": "2026-12-09",
-      "derivedFrom": [],
-      "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "OHIP presence tests on the apply page."
-      }
-    },
-    {
-      "id": "aed6e2fca71a",
+      "id": "496159adc380",
       "value": "12",
-      "context": "You still have to meet the presence tests to be eligible: physically in Ontario for 153 days in any 12-month period, and for at least 153 of the first 183 days after you begin living there.",
+      "context": "You still have to meet the presence tests: physically in Ontario for 153 days in any 12-month period, and for at least 153 of the first 183 days after you begin living there.",
       "kind": "sourced",
       "sourceUrl": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
       "sourceName": "Government of Ontario: Apply for OHIP and get a health card",
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Apply page minimum qualifications: 153 days in any 12-month period and 153 of the first 183 days."
       }
     },
     {
-      "id": "0643bcdee686",
+      "id": "1dd99fe5931a",
       "value": "183",
-      "context": "You still have to meet the presence tests to be eligible: physically in Ontario for 153 days in any 12-month period, and for at least 153 of the first 183 days after you begin living there.",
+      "context": "You still have to meet the presence tests: physically in Ontario for 153 days in any 12-month period, and for at least 153 of the first 183 days after you begin living there.",
       "kind": "sourced",
       "sourceUrl": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
       "sourceName": "Government of Ontario: Apply for OHIP and get a health card",
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "OHIP presence tests on the apply page."
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Apply page minimum qualifications: 153 days in any 12-month period and 153 of the first 183 days."
       }
     },
     {
-      "id": "a4a84253eca6",
+      "id": "8ba67ee4f254",
+      "value": "153",
+      "context": "In the emergency-authorization section of the same page, including the Canada-Ukraine Authorization for Emergency Travel, the page says you do not need to be physically present for 153 days before you apply, and that you can apply as soon as you arrive.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
+      "sourceName": "Government of Ontario: Apply for OHIP and get a health card",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Apply page states this in the emergency-authorization section, including CUAET, not as the general how-to-apply rule."
+      }
+    },
+    {
+      "id": "716aeff2c9de",
       "value": "June 17, 2010",
-      "context": "New Brunswick says that, as of June 17, 2010, newcomers and returning citizens may be entitled from the first day of arrival if the director is satisfied permanent residence has been established.",
+      "context": "New Brunswick says that, as of June 17, 2010, newcomers and returning citizens may be entitled from the first day of arrival if the Director deems that permanent residence has been established.",
       "kind": "sourced",
       "sourceUrl": "https://www2.gnb.ca/content/gnb/en/departments/health/DrugPlans/content/medicare/ApplyingforaCard.html",
-      "sourceName": "Government of New Brunswick: Applying for Medicare",
+      "sourceName": "Government of New Brunswick: Applying for Medicare coverage",
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "New Brunswick Medicare page: as of June 17, 2010, day-one coverage if the Director deems permanent residence established."
       }
     },
     {
@@ -524,10 +588,10 @@
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Children under 18 are exempt from the RAMQ newcomer wait."
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same rule, read 2026-12-09."
       }
     },
     {
@@ -540,10 +604,10 @@
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same rule, read 2026-12-09."
       }
     },
     {
@@ -556,10 +620,10 @@
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same rule, read 2026-12-09."
       }
     },
     {
@@ -572,10 +636,10 @@
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same rule, read 2026-12-09."
       }
     },
     {
@@ -588,26 +652,42 @@
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "OHIP presence tests on the apply page."
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Apply page minimum qualifications: 153 days in any 12-month period and 153 of the first 183 days."
       }
     },
     {
-      "id": "9fc93163c5d7",
+      "id": "2dbe75e99862",
+      "value": "153",
+      "context": "The statement that you do not have to finish those 153 days before you apply is in the emergency-authorization section of that page.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
+      "sourceName": "Government of Ontario: Apply for OHIP and get a health card",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Apply page states this in the emergency-authorization section, including CUAET, not as the general how-to-apply rule."
+      }
+    },
+    {
+      "id": "0626c3148db4",
       "value": "12",
-      "context": "Alberta says coverage for a spouse and dependants who join you within 12 months is effective on the first day of the third month after they arrive, or on the first day of the thirteenth month for the person who arrived first, whichever comes first.",
+      "context": "Alberta says that if a spouse and dependants join you before 12 months, coverage for everyone is effective on the first day of the third month after they arrive, or on the first day of the thirteenth month for the person who arrived first, whichever comes first.",
       "kind": "sourced",
       "sourceUrl": "https://www.alberta.ca/ahcip-moving-to-alberta",
       "sourceName": "Government of Alberta: Apply for AHCIP if you move to Alberta",
       "asOf": "2026-12-09",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Alberta move page: if spouse and dependants join before 12 months, coverage for everyone switches on the earlier of the two dates."
       }
     }
   ]
