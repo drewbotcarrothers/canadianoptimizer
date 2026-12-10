@@ -12,10 +12,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Equifax dispute page read 2026-12-10 states this value for this claim. Canada Post numbers 1-866-828-5961 and 1-800-871-3250 are in the page HTML."
       }
     },
     {
@@ -28,10 +28,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Equifax dispute page read 2026-12-10 states this value for this claim. Canada Post numbers 1-866-828-5961 and 1-800-871-3250 are in the page HTML."
       }
     },
     {
@@ -44,10 +44,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Equifax dispute page read 2026-12-10 states this value for this claim. Canada Post numbers 1-866-828-5961 and 1-800-871-3250 are in the page HTML."
       }
     },
     {
@@ -60,10 +60,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "TransUnion dispute page read 2026-12-10 states this value for this claim."
       }
     },
     {
@@ -76,10 +76,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Equifax dispute page read 2026-12-10 states this value for this claim. Canada Post numbers 1-866-828-5961 and 1-800-871-3250 are in the page HTML."
       }
     },
     {
@@ -92,10 +92,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "TransUnion dispute page read 2026-12-10 states this value for this claim."
       }
     },
     {
@@ -108,10 +108,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "TransUnion dispute page read 2026-12-10 states this value for this claim."
       }
     },
     {
@@ -121,15 +121,15 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-10",
       "derivedFrom": [
         "jurisdiction-count"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "10 provinces + 3 territories = 13 rows in the jurisdiction table."
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "10 provinces + 3 territories = 13. Recomputed in recheck.py. Not a published statistic."
       }
     },
     {
@@ -142,10 +142,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "TransUnion dispute page read 2026-12-10 states this value for this claim."
       }
     },
     {
@@ -158,10 +158,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Ontario credit-reports page, updated June 30, 2026, states this value."
       }
     },
     {
@@ -174,10 +174,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Equifax dispute page read 2026-12-10 states this value for this claim. Canada Post numbers 1-866-828-5961 and 1-800-871-3250 are in the page HTML."
       }
     },
     {
@@ -190,10 +190,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Equifax dispute page read 2026-12-10 states this value for this claim. Canada Post numbers 1-866-828-5961 and 1-800-871-3250 are in the page HTML."
       }
     },
     {
@@ -206,10 +206,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Equifax dispute page read 2026-12-10 states this value for this claim. Canada Post numbers 1-866-828-5961 and 1-800-871-3250 are in the page HTML."
       }
     },
     {
@@ -222,10 +222,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Equifax dispute page read 2026-12-10 states this value for this claim. Canada Post numbers 1-866-828-5961 and 1-800-871-3250 are in the page HTML."
       }
     },
     {
@@ -238,10 +238,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Equifax dispute page read 2026-12-10 states this value for this claim. Canada Post numbers 1-866-828-5961 and 1-800-871-3250 are in the page HTML."
       }
     },
     {
@@ -251,15 +251,15 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-10",
       "derivedFrom": [
         "review-date"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Review date is the day the cited pages were read, 2026-12-10."
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Review date is the day the cited pages were read, 2026-12-10. Recomputed in recheck.py as that calendar date."
       }
     },
     {
@@ -272,10 +272,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Equifax dispute page read 2026-12-10 states this value for this claim. Canada Post numbers 1-866-828-5961 and 1-800-871-3250 are in the page HTML."
       }
     },
     {
@@ -288,10 +288,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "TransUnion dispute page read 2026-12-10 states this value for this claim."
       }
     },
     {
@@ -304,26 +304,26 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "TransUnion dispute page read 2026-12-10 states this value for this claim."
       }
     },
     {
-      "id": "060321b5bb3c",
+      "id": "434371aaf54d",
       "value": "30",
-      "context": "English hours are Monday to Friday, 8 am to 8 pm Eastern, and French hours are Monday to Friday, 8:30 am to 5 pm Eastern, excluding major holidays.",
+      "context": "French hours are Monday to Friday, 8:30 am to 5 pm Eastern, excluding major holidays.",
       "kind": "sourced",
       "sourceUrl": "https://www.transunion.ca/consumer/credit-disputes",
       "sourceName": "TransUnion Canada: Credit file disputes",
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "TransUnion dispute page: French hours Monday through Friday 8:30 a.m.–5 p.m. ET, excluding major holidays. The English 8 a.m.–8 p.m. line does not itself say excluding holidays."
       }
     },
     {
@@ -336,10 +336,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "TransUnion dispute page read 2026-12-10 states this value for this claim."
       }
     },
     {
@@ -352,10 +352,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "TransUnion dispute page read 2026-12-10 states this value for this claim."
       }
     },
     {
@@ -368,10 +368,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "TransUnion dispute page read 2026-12-10 states this value for this claim."
       }
     },
     {
@@ -384,10 +384,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "TransUnion dispute page read 2026-12-10 states this value for this claim."
       }
     },
     {
@@ -400,10 +400,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "TransUnion dispute page read 2026-12-10 states this value for this claim."
       }
     },
     {
@@ -413,15 +413,15 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-10",
       "derivedFrom": [
         "review-date"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Review date is the day the cited pages were read, 2026-12-10."
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Review date is the day the cited pages were read, 2026-12-10. Recomputed in recheck.py as that calendar date."
       }
     },
     {
@@ -434,10 +434,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Equifax dispute page read 2026-12-10 states this value for this claim. Canada Post numbers 1-866-828-5961 and 1-800-871-3250 are in the page HTML."
       }
     },
     {
@@ -450,10 +450,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Equifax dispute page read 2026-12-10 states this value for this claim. Canada Post numbers 1-866-828-5961 and 1-800-871-3250 are in the page HTML."
       }
     },
     {
@@ -466,10 +466,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Equifax dispute page read 2026-12-10 states this value for this claim. Canada Post numbers 1-866-828-5961 and 1-800-871-3250 are in the page HTML."
       }
     },
     {
@@ -482,94 +482,94 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "TransUnion dispute page read 2026-12-10 states this value for this claim."
       }
     },
     {
       "id": "1d425215d837",
       "value": "13",
-      "context": "Did you know: of the 13 jurisdictions checked on December 10, 2026, only some print a consumer-reporting statute with a correction duty, and the clocks that are printed do not match: Equifax's own page says about 15 to 20 days online, TransUnion says 30 days, and Quebec's regulator also says 30 days, while Yukon, the Northwest Territories and Nunavut had no credit-reporting part on the statute tex…",
+      "context": "Did you know: of the 13 jurisdictions checked on December 10, 2026, only some print a consumer-reporting statute with a correction duty, and the clocks that are printed do not match: Equifax's own page says about 15 to 20 days online, TransUnion says 30 days, and Quebec's regulator also says 30 days.",
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-10",
       "derivedFrom": [
         "jurisdiction-count"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "10 provinces + 3 territories = 13 rows in the jurisdiction table."
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "10 provinces + 3 territories = 13. Recomputed in recheck.py. Not a published statistic."
       }
     },
     {
       "id": "013e3d89f9ce",
       "value": "December 10, 2026",
-      "context": "Did you know: of the 13 jurisdictions checked on December 10, 2026, only some print a consumer-reporting statute with a correction duty, and the clocks that are printed do not match: Equifax's own page says about 15 to 20 days online, TransUnion says 30 days, and Quebec's regulator also says 30 days, while Yukon, the Northwest Territories and Nunavut had no credit-reporting part on the statute tex…",
+      "context": "Did you know: of the 13 jurisdictions checked on December 10, 2026, only some print a consumer-reporting statute with a correction duty, and the clocks that are printed do not match: Equifax's own page says about 15 to 20 days online, TransUnion says 30 days, and Quebec's regulator also says 30 days.",
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-10",
       "derivedFrom": [
         "review-date"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Review date is the day the cited pages were read, 2026-12-10."
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Review date is the day the cited pages were read, 2026-12-10. Recomputed in recheck.py as that calendar date."
       }
     },
     {
       "id": "4025b31de516",
       "value": "15",
-      "context": "Did you know: of the 13 jurisdictions checked on December 10, 2026, only some print a consumer-reporting statute with a correction duty, and the clocks that are printed do not match: Equifax's own page says about 15 to 20 days online, TransUnion says 30 days, and Quebec's regulator also says 30 days, while Yukon, the Northwest Territories and Nunavut had no credit-reporting part on the statute tex…",
+      "context": "Did you know: of the 13 jurisdictions checked on December 10, 2026, only some print a consumer-reporting statute with a correction duty, and the clocks that are printed do not match: Equifax's own page says about 15 to 20 days online, TransUnion says 30 days, and Quebec's regulator also says 30 days.",
       "kind": "sourced",
       "sourceUrl": "https://www.equifax.ca/personal/dispute-credit-report/",
       "sourceName": "Equifax Canada: How to dispute information on your Equifax credit report",
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Equifax dispute page read 2026-12-10 states this value for this claim. Canada Post numbers 1-866-828-5961 and 1-800-871-3250 are in the page HTML."
       }
     },
     {
       "id": "288e95dd9471",
       "value": "20",
-      "context": "Did you know: of the 13 jurisdictions checked on December 10, 2026, only some print a consumer-reporting statute with a correction duty, and the clocks that are printed do not match: Equifax's own page says about 15 to 20 days online, TransUnion says 30 days, and Quebec's regulator also says 30 days, while Yukon, the Northwest Territories and Nunavut had no credit-reporting part on the statute tex…",
+      "context": "Did you know: of the 13 jurisdictions checked on December 10, 2026, only some print a consumer-reporting statute with a correction duty, and the clocks that are printed do not match: Equifax's own page says about 15 to 20 days online, TransUnion says 30 days, and Quebec's regulator also says 30 days.",
       "kind": "sourced",
       "sourceUrl": "https://www.equifax.ca/personal/dispute-credit-report/",
       "sourceName": "Equifax Canada: How to dispute information on your Equifax credit report",
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Equifax dispute page read 2026-12-10 states this value for this claim. Canada Post numbers 1-866-828-5961 and 1-800-871-3250 are in the page HTML."
       }
     },
     {
       "id": "09e6b998e80e",
       "value": "30",
-      "context": "Did you know: of the 13 jurisdictions checked on December 10, 2026, only some print a consumer-reporting statute with a correction duty, and the clocks that are printed do not match: Equifax's own page says about 15 to 20 days online, TransUnion says 30 days, and Quebec's regulator also says 30 days, while Yukon, the Northwest Territories and Nunavut had no credit-reporting part on the statute tex…",
+      "context": "Did you know: of the 13 jurisdictions checked on December 10, 2026, only some print a consumer-reporting statute with a correction duty, and the clocks that are printed do not match: Equifax's own page says about 15 to 20 days online, TransUnion says 30 days, and Quebec's regulator also says 30 days.",
       "kind": "sourced",
       "sourceUrl": "https://www.transunion.ca/consumer/credit-disputes",
       "sourceName": "TransUnion Canada: Credit file disputes",
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "TransUnion dispute page read 2026-12-10 states this value for this claim."
       }
     },
     {
@@ -579,15 +579,15 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-10",
       "derivedFrom": [
         "review-date"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Review date is the day the cited pages were read, 2026-12-10."
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Review date is the day the cited pages were read, 2026-12-10. Recomputed in recheck.py as that calendar date."
       }
     },
     {
@@ -600,10 +600,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Consumer Protection BC credit-reporting page (step text in the HTML) states the 100-word statement."
       }
     },
     {
@@ -616,10 +616,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Ontario credit-reports page, updated June 30, 2026, states this value."
       }
     },
     {
@@ -632,10 +632,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "PEI Consumer Reporting Act office consolidation current to March 30, 2026 states this value."
       }
     },
     {
@@ -648,10 +648,26 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "PEI Consumer Reporting Act office consolidation current to March 30, 2026 states this value."
+      }
+    },
+    {
+      "id": "56bf2e4cb5e2",
+      "value": "October 15, 2026",
+      "context": "Quebec Credit Assessment Agents Act, official PDF updated to October 15, 2026 Autorité des marchés financiers.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.legisquebec.gouv.qc.ca/en/pdf/cs/A-8.2.pdf",
+      "sourceName": "Québec Official Publisher: Credit Assessment Agents Act (PDF updated to October 15, 2026)",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Québec Official Publisher PDF header: Updated to October 15, 2026. The HTML viewer said the document was not intact."
       }
     },
     {
@@ -664,10 +680,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "AMF credit-report page read 2026-12-10 states this value. A freeze is currently free of charge on that page."
       }
     },
     {
@@ -680,42 +696,46 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Saskatchewan FCAA page read 2026-12-10 states this value, including the 12-month notice."
       }
     },
     {
-      "id": "76ea3981e962",
-      "value": "40",
-      "context": "Yukon Consumers Protection Act, unofficial consolidation, RSY 2002, c. 40, amended by SY 2023, c. 3 A credit-reporting regulator is not named in that consolidation The consolidation read does not contain the phrases credit report, consumer report or reporting agency.",
-      "kind": "sourced",
-      "sourceUrl": "https://laws.yukon.ca/cms/images/LEGISLATION/PRINCIPAL/2002/2002-0040/2002-0040_2.pdf",
-      "sourceName": "Yukon: Consumers Protection Act, unofficial consolidation",
+      "id": "0022712ba29a",
+      "value": "December 10, 2026",
+      "context": "Yukon Consumers Protection Act page did not return the statute text on December 10, 2026 Not stated on a page that loaded This article does not quote the consolidation, because the laws site did not return the PDF.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
       "asOf": "2026-12-10",
-      "derivedFrom": [],
+      "derivedFrom": [
+        "review-date"
+      ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Review date is the day the cited pages were read, 2026-12-10. Recomputed in recheck.py as that calendar date."
       }
     },
     {
-      "id": "1cce1ce7f8b2",
-      "value": "June 3, 2025",
-      "context": "C-160, consolidation date June 3, 2025, text read on CanLII Not named for credit reporting in that text The consolidation does not contain the phrases credit report, consumer report or reporting agency.",
-      "kind": "sourced",
-      "sourceUrl": "https://www.canlii.org/en/nu/laws/stat/csnu-c-c-160/latest/csnu-c-c-160.html",
-      "sourceName": "Nunavut: Consumer Protection Act, official consolidation",
+      "id": "0933286a3243",
+      "value": "December 10, 2026",
+      "context": "Nunavut Consumer Protection Act page on CanLII did not return the statute text on December 10, 2026 Not stated on a page that loaded This article does not quote the consolidation, because that page did not return the text.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
       "asOf": "2026-12-10",
-      "derivedFrom": [],
+      "derivedFrom": [
+        "review-date"
+      ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Review date is the day the cited pages were read, 2026-12-10. Recomputed in recheck.py as that calendar date."
       }
     },
     {
@@ -728,10 +748,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Consumer Protection BC credit-reporting page (step text in the HTML) states the 100-word statement."
       }
     },
     {
@@ -744,10 +764,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Equifax dispute page read 2026-12-10 states this value for this claim. Canada Post numbers 1-866-828-5961 and 1-800-871-3250 are in the page HTML."
       }
     },
     {
@@ -757,13 +777,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration amount, not a bureau figure."
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Labelled illustration in the post. The page does not present this amount as a bureau figure."
       }
     },
     {
@@ -773,13 +793,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration amount, not a bureau figure."
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Labelled illustration in the post. The page does not present this amount as a bureau figure."
       }
     },
     {
@@ -789,15 +809,15 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-10",
       "derivedFrom": [
         "review-date"
       ],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Review date is the day the cited pages were read, 2026-12-10."
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Review date is the day the cited pages were read, 2026-12-10. Recomputed in recheck.py as that calendar date."
       }
     },
     {
@@ -810,10 +830,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Ontario credit-reports page, updated June 30, 2026, states this value."
       }
     },
     {
@@ -826,10 +846,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Ontario credit-reports page, updated June 30, 2026, states this value."
       }
     },
     {
@@ -842,10 +862,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Ontario credit-reports page, updated June 30, 2026, states this value."
       }
     },
     {
@@ -858,10 +878,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Ontario credit-reports page, updated June 30, 2026, states this value."
       }
     },
     {
@@ -874,10 +894,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Ontario credit-reports page, updated June 30, 2026, states this value."
       }
     },
     {
@@ -890,10 +910,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Canadian Anti-Fraud Centre report page: Monday to Friday, 10 am to 4:45 pm Eastern, closed on holidays."
       }
     },
     {
@@ -906,10 +926,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Canadian Anti-Fraud Centre report page: Monday to Friday, 10 am to 4:45 pm Eastern, closed on holidays."
       }
     },
     {
@@ -922,10 +942,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Ontario filing-a-complaint page: the ministry contacts you within 15 business days."
       }
     },
     {
@@ -938,26 +958,26 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "AMF credit-report page read 2026-12-10 states this value. A freeze is currently free of charge on that page."
       }
     },
     {
-      "id": "baa4f82c62ab",
+      "id": "cf2d1bd92e59",
       "value": "60",
-      "context": "Conciliation or mediation at the AMF may not run more than 60 days after the first session unless the parties agree, under the Act.",
+      "context": "Section 42 of the Act says conciliation or mediation may not continue for more than 60 days after the first session unless the parties consent to it.",
       "kind": "sourced",
-      "sourceUrl": "https://www.legisquebec.gouv.qc.ca/fr/document/lc/A-8.2?langCont=en",
-      "sourceName": "Québec: Credit Assessment Agents Act",
+      "sourceUrl": "https://www.legisquebec.gouv.qc.ca/en/pdf/cs/A-8.2.pdf",
+      "sourceName": "Québec Official Publisher: Credit Assessment Agents Act (PDF updated to October 15, 2026)",
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Credit Assessment Agents Act s. 42, official PDF updated to October 15, 2026: conciliation or mediation may not continue more than 60 days after the first session unless the parties consent."
       }
     },
     {
@@ -970,10 +990,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "PEI Consumer Reporting Act office consolidation current to March 30, 2026 states this value."
       }
     },
     {
@@ -986,10 +1006,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Equifax dispute page read 2026-12-10 states this value for this claim. Canada Post numbers 1-866-828-5961 and 1-800-871-3250 are in the page HTML."
       }
     },
     {
@@ -1002,10 +1022,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Equifax dispute page read 2026-12-10 states this value for this claim. Canada Post numbers 1-866-828-5961 and 1-800-871-3250 are in the page HTML."
       }
     },
     {
@@ -1018,10 +1038,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Equifax dispute page read 2026-12-10 states this value for this claim. Canada Post numbers 1-866-828-5961 and 1-800-871-3250 are in the page HTML."
       }
     },
     {
@@ -1034,10 +1054,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "TransUnion dispute page read 2026-12-10 states this value for this claim."
       }
     },
     {
@@ -1050,10 +1070,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "AMF credit-report page read 2026-12-10 states this value. A freeze is currently free of charge on that page."
       }
     },
     {
@@ -1066,10 +1086,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Equifax dispute page read 2026-12-10 states this value for this claim. Canada Post numbers 1-866-828-5961 and 1-800-871-3250 are in the page HTML."
       }
     },
     {
@@ -1082,10 +1102,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "TransUnion dispute page read 2026-12-10 states this value for this claim."
       }
     },
     {
@@ -1098,10 +1118,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "TransUnion dispute page read 2026-12-10 states this value for this claim."
       }
     },
     {
@@ -1114,10 +1134,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Ontario credit-reports page, updated June 30, 2026, states this value."
       }
     },
     {
@@ -1130,10 +1150,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Consumer Protection BC credit-reporting page (step text in the HTML) states the 100-word statement."
       }
     },
     {
@@ -1146,10 +1166,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Ontario credit-reports page, updated June 30, 2026, states this value."
       }
     },
     {
@@ -1162,10 +1182,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Equifax dispute page read 2026-12-10 states this value for this claim. Canada Post numbers 1-866-828-5961 and 1-800-871-3250 are in the page HTML."
       }
     },
     {
@@ -1178,10 +1198,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "TransUnion dispute page read 2026-12-10 states this value for this claim."
       }
     }
   ]
