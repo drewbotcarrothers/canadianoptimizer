@@ -196,7 +196,7 @@ const content = `<div class="container">
         <a href="/ebooks/retirement-guide/" class="cta-button">See the Retirement Guide</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/housing-decisions-retirement/">Housing decisions in retirement</a> &middot; <a href="/blog/heloc-strategies-cra-clean-canada/">HELOC strategies and interest deductibility</a> &middot; <a href="/blog/refinance-mortgage-debt-consolidation-canada/">Refinance a mortgage to consolidate debt: the 80% limit</a> &middot; <a href="/blog/oas-gis-clawback-canada/">OAS clawback and the GIS</a> &middot; <a href="/blog/retirement-withdrawal-strategy/">Which account to draw first in retirement</a></p>
+    <p><strong>Related:</strong> <a href="/blog/housing-decisions-retirement/">Housing decisions in retirement</a> &middot; <a href="/blog/heloc-strategies-cra-clean-canada/">HELOC strategies and interest deductibility</a> &middot; <a href="/blog/refinance-mortgage-debt-consolidation-canada/">Refinance a mortgage to consolidate debt: the 80% limit</a> &middot; <a href="/blog/oas-gis-clawback-canada/">OAS clawback and the GIS</a> &middot; <a href="/blog/retirement-withdrawal-strategy/">Which account to draw first in retirement</a> &middot; <a href="/blog/downsizing-home-retirement-canada/">Downsizing instead of borrowing: tax, OAS, and the next home</a></p>
 
     ${batchFooter(D, 'Retirement', disclaimer)}
 

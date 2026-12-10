@@ -697,11 +697,11 @@ export const HUB_CONTENT: Record<string, HubContent> = {
   "real-estate/selling-downsizing": {
     intro: [
       "Selling a home raises its own questions: what the principal residence exemption covers, what selling costs to expect, and how to time a move or a downsize. This hub is for Canadians on the selling side of a transaction.",
-      "Guides in this hub will cover each step with the CRA and provincial rules linked. Until they're published, the Retirement hub's housing guide covers downsizing decisions and the landlords hub covers selling a property that isn't your principal residence.",
+      "Start with the seller's bill, line by line, then the downsizing page if the next question is tax, Old Age Security, and the cash left after buying a smaller home. The principal residence formula, a rental sale, and buyer land transfer tax live in their own guides and are linked rather than repeated.",
       "New guides are being added to this hub.",
     ],
-    decisions: ["Does the principal residence exemption cover my sale?", "What does selling cost?", "When should I downsize?", "What happens when I sell a former rental?"],
-    startHere: [],
+    decisions: ["What does selling a house cost, line by line?", "Does the principal residence exemption cover my sale?", "What happens to OAS and the next home's land transfer tax if I downsize?", "What happens when I sell a former rental?"],
+    startHere: ["cost-of-selling-a-house-canada", "downsizing-home-retirement-canada"],
   },
   "credit-cards/cash-back": {
     intro: [
