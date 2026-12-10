@@ -17314,7 +17314,7 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
 <a class="cta-button" href="/ebooks/retirement-guide/">See the Retirement Guide</a>
 </div>
 
-    <p><strong>Related:</strong> <a href="/blog/working-while-collecting-cpp/">Working while collecting CPP: the post-retirement benefit</a> &middot; <a href="/blog/oas-living-outside-canada/">OAS and CPP if you live outside Canada</a> &middot; <a href="/blog/oas-increase-age-75-canada/">OAS increase at 75: the 10% and current amounts</a></p>
+    <p><strong>Related:</strong> <a href="/blog/working-while-collecting-cpp/">Working while collecting CPP: the post-retirement benefit</a> &middot; <a href="/blog/oas-living-outside-canada/">OAS and CPP if you live outside Canada</a> &middot; <a href="/blog/oas-increase-age-75-canada/">OAS increase at 75: the 10% and current amounts</a> &middot; <a href="/blog/downsizing-home-retirement-canada/">Downsizing a home: exempt proceeds versus the income they later earn</a></p>
 
 <div class="article-footer">
 <p><strong>Disclaimer:</strong> This guide is for informational purposes only and does not constitute financial, legal, or tax advice. Canadian retirement rules are complex and subject to change. Always consult with a qualified financial planner or tax professional before making major retirement decisions.</p>
@@ -19671,7 +19671,7 @@ But Helen's mother is 89 and declining. Helen feels obligated to be nearby. They
 <p>Downsizing makes sense if: (1) you'll stay 7+ years, (2) you're eliminating high maintenance costs, (3) you're freeing up capital you'll actually invest, or (4) you're relocating to a dramatically cheaper region.</p>
 <p>Staying in your paid-off home is often the smartest move if it's in reasonable condition and you plan to age in place. Renting makes sense if you want flexibility and have strong investment discipline. Reverse mortgages are a last resort, not a first choice.</p>
 <p>Don't let real estate agents and financial advisors push you toward a "move" you haven't fully analyzed. Your home is your largest asset — treat the decision with the seriousness it deserves.</p>
-<p><strong>Related:</strong> <a href="/blog/reverse-mortgage-canada/">Reverse mortgages in Canada: how they work, what they cost, and the alternatives</a></p>
+<p><strong>Related:</strong> <a href="/blog/reverse-mortgage-canada/">Reverse mortgages in Canada: how they work, what they cost, and the alternatives</a> &middot; <a href="/blog/downsizing-home-retirement-canada/">Downsizing in retirement: tax, OAS, and cash left after the next home</a> &middot; <a href="/blog/cost-of-selling-a-house-canada/">Seller fees line by line, from pages that print the rules</a></p>
 <div class="cta-box">
 Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retirement Guide</em> — our free 71-page ebook covering everything from CPP optimization to estate planning. <strong><a href="#">[Get the Free Ebook]</a></strong>
 </div>
@@ -22126,7 +22126,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/land-transfer-tax-ontario/">Ontario land transfer tax: rates, Toronto tax and refunds</a> &middot; <a href="/blog/property-transfer-tax-bc/">BC property transfer tax: rates, exemptions and price cliffs</a> &middot; <a href="/blog/welcome-tax-quebec/">Quebec welcome tax: how the transfer duty is calculated</a></p>
+    <p><strong>Related:</strong> <a href="/blog/land-transfer-tax-ontario/">Ontario land transfer tax: rates, Toronto tax and refunds</a> &middot; <a href="/blog/property-transfer-tax-bc/">BC property transfer tax: rates, exemptions and price cliffs</a> &middot; <a href="/blog/welcome-tax-quebec/">Quebec welcome tax: how the transfer duty is calculated</a> &middot; <a href="/blog/cost-of-selling-a-house-canada/">What the seller pays, which is not this purchase tax</a> &middot; <a href="/blog/downsizing-home-retirement-canada/">Land transfer tax on the smaller home after a downsize</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about Canadian land transfer taxes and closing costs as of November 29, 2026. It is not legal, tax, or lending advice. Brackets, municipal rates, rebates, and foreign-buyer surtaxes change. The $700,000 and $800,000 figures are labelled examples using the rates linked above, with price equal to value. They are not an assessment of your home. Have the closing lawyer confirm cash to close for your property and your buyers.</p>
