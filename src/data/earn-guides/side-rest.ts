@@ -282,6 +282,8 @@ export const platformContent = `<div class="container">
 
     ${cta('Next step: report the profit, not the slip, and check the tax with the income tax calculator. The 2026 tax guide is the longer version of a year with platform income and a job.')}
 
+    <p><strong>Related:</strong> <a href="/blog/w-8ben-form-canadians/">W-8BEN for Canadians paid by US platforms</a> &middot; <a href="/blog/influencer-gifts-free-products-tax-canada/">When free products are taxable for influencers</a> &middot; <a href="/blog/content-creator-income-canada/">Creator income, sponsorships and perks</a></p>
+
     ${footer}
 </div>`;
 
@@ -556,6 +558,8 @@ export const creatorContent = `<div class="container">
     ])}
 
     ${cta('Next step: add cash fees and the fair market value of perks, then estimate the tax in the calculator before you spend the fee. The 2026 tax guide is the longer personal return for that mix.')}
+
+    <p><strong>Related:</strong> <a href="/blog/influencer-gifts-free-products-tax-canada/">Are free products taxable for Canadian influencers?</a> &middot; <a href="/blog/w-8ben-form-canadians/">W-8BEN for Canadians on YouTube and Amazon</a> &middot; <a href="/blog/gst-hst-registration-small-supplier-canada/">GST/HST registration and the small-supplier line</a></p>
 
     ${footer}
 </div>`;

@@ -212,6 +212,8 @@ const content = `<div class="container">
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/influencer-gifts-free-products-tax-canada/">Are free products taxable for Canadian influencers?</a> &middot; <a href="/blog/w-8ben-form-canadians/">W-8BEN for Canadians on YouTube and Amazon</a> &middot; <a href="/blog/side-hustle-taxes-canada/">Side-hustle taxes</a></p>
+
     ${batchFooter(D, 'Taxes', disclaimer)}
 
 </div>`;
