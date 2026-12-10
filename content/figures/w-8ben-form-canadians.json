@@ -1,0 +1,1382 @@
+{
+  "slug": "w-8ben-form-canadians",
+  "publishDate": "2026-12-10",
+  "figures": [
+    {
+      "id": "cb69c94e56f2",
+      "value": "30%",
+      "context": "The IRS instructions set the default tax on US-source royalties at 30%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/pub/irs-pdf/iw8ben.pdf",
+      "sourceName": "IRS: Instructions for Form W-8BEN (Rev. October 2021)",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "07d3eaec0b20",
+      "value": "0%",
+      "context": "IRS treaty Table 1, revised May 2023, lists Canada's copyright-royalty rate at 0% and its film and television royalty rate at 10%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/pub/irs-lbi/tax-treaty-table-1.pdf",
+      "sourceName": "IRS: Table 1, tax treaty withholding rates (Rev. May 2023)",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "0733bcbf646f",
+      "value": "10%",
+      "context": "IRS treaty Table 1, revised May 2023, lists Canada's copyright-royalty rate at 0% and its film and television royalty rate at 10%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/pub/irs-lbi/tax-treaty-table-1.pdf",
+      "sourceName": "IRS: Table 1, tax treaty withholding rates (Rev. May 2023)",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "98ea8f9e9236",
+      "value": "30%",
+      "context": "Without a valid form, the instructions say the payer may have to withhold at 30%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/pub/irs-pdf/iw8ben.pdf",
+      "sourceName": "IRS: Instructions for Form W-8BEN (Rev. October 2021)",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "2351e04df2fb",
+      "value": "24%",
+      "context": "YouTube's help page describes a harsher backup result, up to 24% of worldwide earnings, if an individual does not submit tax info.",
+      "kind": "sourced",
+      "sourceUrl": "https://support.google.com/youtube/answer/10391362?hl=en",
+      "sourceName": "YouTube Help: US tax requirements for YouTube earnings",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "YouTube help page, read 2026-12-10: if no US tax info is provided, an individual account has 24% of total earnings worldwide withheld."
+      }
+    },
+    {
+      "id": "eed105d397be",
+      "value": "30%",
+      "context": "October 2021) say foreign persons are subject to US tax at a 30% rate on US-source income that includes interest, dividends, rents, royalties, premiums, annuities, compensation for services, and certain other fixed or determinable income.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/pub/irs-pdf/iw8ben.pdf",
+      "sourceName": "IRS: Instructions for Form W-8BEN (Rev. October 2021)",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "26f81dffdcb6",
+      "value": "30",
+      "context": "The form says you will submit a new form within 30 days if any certification becomes incorrect.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/pub/irs-pdf/fw8ben.pdf",
+      "sourceName": "IRS: Form W-8BEN (Rev. October 2021)",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "437398d058a6",
+      "value": "30",
+      "context": "The instructions repeat that 30-day notice when circumstances change, including a move to the United States or out of the country where you have been claiming treaty benefits.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/pub/irs-pdf/iw8ben.pdf",
+      "sourceName": "IRS: Instructions for Form W-8BEN (Rev. October 2021)",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "91e17102cd08",
+      "value": "1940",
+      "context": "They then list income for which an ITIN is not required: dividends and interest from stocks and debt that are actively traded; dividends from a mutual fund registered under the Investment Company Act of 1940; dividends, interest, or royalties from units of a publicly offered unit investment trust; and income from loans of those securities.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/pub/irs-pdf/iw8ben.pdf",
+      "sourceName": "IRS: Instructions for Form W-8BEN (Rev. October 2021)",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "43dfb9eb2499",
+      "value": "707",
+      "context": "One more instructions threshold, easy to miss because platforms rarely mention it: if you are related to the withholding agent within the meaning of section 267(b) or 707(b) and the aggregate amount subject to withholding in the calendar year exceeds $500,000, you are generally required to file Form 8833.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/pub/irs-pdf/iw8ben.pdf",
+      "sourceName": "IRS: Instructions for Form W-8BEN (Rev. October 2021)",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "3f9c89ce76e9",
+      "value": "$500,000,",
+      "context": "One more instructions threshold, easy to miss because platforms rarely mention it: if you are related to the withholding agent within the meaning of section 267(b) or 707(b) and the aggregate amount subject to withholding in the calendar year exceeds $500,000, you are generally required to file Form 8833.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/pub/irs-pdf/iw8ben.pdf",
+      "sourceName": "IRS: Instructions for Form W-8BEN (Rev. October 2021)",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "6f426b1c8eba",
+      "value": "0%",
+      "context": "Copyright royalties for a literary, dramatic, musical, or artistic work, other than motion pictures and works on film, videotape, or other means of reproduction for use in connection with television Article XII, paragraph 3(a): taxable only in the country of residence 0% in the copyrights column.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/pub/irs-lbi/tax-treaty-table-1.pdf",
+      "sourceName": "IRS: Table 1, tax treaty withholding rates (Rev. May 2023)",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "3a8d410db083",
+      "value": "12",
+      "context": "The table cites article 12(2), (3), as amended by the fifth protocol",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/pub/irs-lbi/tax-treaty-table-1.pdf",
+      "sourceName": "IRS: Table 1, tax treaty withholding rates (Rev. May 2023)",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "96474294b9ef",
+      "value": "0%",
+      "context": "Computer software, and patents or industrial, commercial, or scientific information that is not provided under a rental or franchise agreement Article XII, paragraphs 3(b) and 3(c): taxable only in the country of residence 0% in the patents column and in the know-how and other industrial royalties column",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/pub/irs-lbi/tax-treaty-table-1.pdf",
+      "sourceName": "IRS: Table 1, tax treaty withholding rates (Rev. May 2023)",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "3fb0748086b9",
+      "value": "10%",
+      "context": "Motion pictures and works on film, videotape, or other means of reproduction for use in connection with television Left under Article XII, paragraph 2, which caps the source-country tax at 10% of the gross amount when the beneficial owner is a resident of the other country 10% in the film and television column",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/department-finance/programs/tax-policy/tax-treaties/country/united-states-america-convention-consolidated-1980-1983-1984-1995-1997-2007.html",
+      "sourceName": "Department of Finance Canada: consolidated Canada\u2013United States convention",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "413457c77968",
+      "value": "10%",
+      "context": "Royalties for the use of tangible personal property, which is the industrial-equipment column on the IRS table Inside the Article XII definition of royalties, and not in the paragraph 3 list, so the paragraph 2 cap applies 10% in the industrial-equipment column",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/pub/irs-lbi/tax-treaty-table-1.pdf",
+      "sourceName": "IRS: Table 1, tax treaty withholding rates (Rev. May 2023)",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "41016d08803f",
+      "value": "0%",
+      "context": "Paragraph 6(a) lets the United States tax contingent interest that does not qualify as portfolio interest, at a rate not exceeding the rate in Article X, paragraph 2(b) 0% in the general interest column, with footnote jj.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/pub/irs-lbi/tax-treaty-table-1.pdf",
+      "sourceName": "IRS: Table 1, tax treaty withholding rates (Rev. May 2023)",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "70ed70487632",
+      "value": "15%",
+      "context": "That footnote puts contingent interest that does not qualify as portfolio interest at 15%",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/pub/irs-lbi/tax-treaty-table-1.pdf",
+      "sourceName": "IRS: Table 1, tax treaty withholding rates (Rev. May 2023)",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "666a4dc56973",
+      "value": "15%",
+      "context": "Dividends from a US corporation, general case for an individual Article X, paragraph 2(b): 15% of the gross amount.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/department-finance/programs/tax-policy/tax-treaties/country/united-states-america-convention-consolidated-1980-1983-1984-1995-1997-2007.html",
+      "sourceName": "Department of Finance Canada: consolidated Canada\u2013United States convention",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "504e8d627b68",
+      "value": "5%",
+      "context": "Paragraph 2(a) is 5%, and only if the beneficial owner is a company that owns at least 10% of the voting stock.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/department-finance/programs/tax-policy/tax-treaties/country/united-states-america-convention-consolidated-1980-1983-1984-1995-1997-2007.html",
+      "sourceName": "Department of Finance Canada: consolidated Canada\u2013United States convention",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "25e47fa66929",
+      "value": "10%",
+      "context": "Paragraph 2(a) is 5%, and only if the beneficial owner is a company that owns at least 10% of the voting stock.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/department-finance/programs/tax-policy/tax-treaties/country/united-states-america-convention-consolidated-1980-1983-1984-1995-1997-2007.html",
+      "sourceName": "Department of Finance Canada: consolidated Canada\u2013United States convention",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "a237441a9f01",
+      "value": "15%",
+      "context": "Paragraph 7 sets further limits for regulated investment companies and real estate investment trusts 15% in the general dividends column and 5% in the direct-dividend column.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/pub/irs-lbi/tax-treaty-table-1.pdf",
+      "sourceName": "IRS: Table 1, tax treaty withholding rates (Rev. May 2023)",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "a08ea15752ad",
+      "value": "5%",
+      "context": "Paragraph 7 sets further limits for regulated investment companies and real estate investment trusts 15% in the general dividends column and 5% in the direct-dividend column.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/pub/irs-lbi/tax-treaty-table-1.pdf",
+      "sourceName": "IRS: Table 1, tax treaty withholding rates (Rev. May 2023)",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "b0218c960d18",
+      "value": "$1,000",
+      "context": "Take an illustration amount of $1,000 of US-source copyright royalties for a literary work, the category Article XII, paragraph 3(a), describes.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Labelled illustration in the post. Products recomputed here: 1000*0.30=300 paid 700; 1000*0=0 paid 1000; 1000*0.10=100 paid 900. Not a real royalty."
+      }
+    },
+    {
+      "id": "fdf835070628",
+      "value": "30%",
+      "context": "In this illustration, no treaty claim is on file, so the 30% rate in the IRS instructions applies: 30% of $1,000 is $300 withheld, and $700 is paid.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Labelled illustration in the post. Products recomputed here: 1000*0.30=300 paid 700; 1000*0=0 paid 1000; 1000*0.10=100 paid 900. Not a real royalty."
+      }
+    },
+    {
+      "id": "3506669f2668",
+      "value": "$1,000",
+      "context": "In this illustration, no treaty claim is on file, so the 30% rate in the IRS instructions applies: 30% of $1,000 is $300 withheld, and $700 is paid.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Labelled illustration in the post. Products recomputed here: 1000*0.30=300 paid 700; 1000*0=0 paid 1000; 1000*0.10=100 paid 900. Not a real royalty."
+      }
+    },
+    {
+      "id": "5b9f895dee1c",
+      "value": "$300",
+      "context": "In this illustration, no treaty claim is on file, so the 30% rate in the IRS instructions applies: 30% of $1,000 is $300 withheld, and $700 is paid.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Labelled illustration in the post. Products recomputed here: 1000*0.30=300 paid 700; 1000*0=0 paid 1000; 1000*0.10=100 paid 900. Not a real royalty."
+      }
+    },
+    {
+      "id": "a13d6c15317c",
+      "value": "$700",
+      "context": "In this illustration, no treaty claim is on file, so the 30% rate in the IRS instructions applies: 30% of $1,000 is $300 withheld, and $700 is paid.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Labelled illustration in the post. Products recomputed here: 1000*0.30=300 paid 700; 1000*0=0 paid 1000; 1000*0.10=100 paid 900. Not a real royalty."
+      }
+    },
+    {
+      "id": "b2f014bb9ead",
+      "value": "0%",
+      "context": "In this illustration, a claim at the 0% copyright rate on the Canada row of IRS Table 1 leaves $0 withheld and $1,000 paid.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Labelled illustration in the post. Products recomputed here: 1000*0.30=300 paid 700; 1000*0=0 paid 1000; 1000*0.10=100 paid 900. Not a real royalty."
+      }
+    },
+    {
+      "id": "b0ee0ae4f867",
+      "value": "$0",
+      "context": "In this illustration, a claim at the 0% copyright rate on the Canada row of IRS Table 1 leaves $0 withheld and $1,000 paid.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Labelled illustration in the post. Products recomputed here: 1000*0.30=300 paid 700; 1000*0=0 paid 1000; 1000*0.10=100 paid 900. Not a real royalty."
+      }
+    },
+    {
+      "id": "d1b491e6f795",
+      "value": "$1,000",
+      "context": "In this illustration, a claim at the 0% copyright rate on the Canada row of IRS Table 1 leaves $0 withheld and $1,000 paid.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Labelled illustration in the post. Products recomputed here: 1000*0.30=300 paid 700; 1000*0=0 paid 1000; 1000*0.10=100 paid 900. Not a real royalty."
+      }
+    },
+    {
+      "id": "3177eab17f8a",
+      "value": "$1,000",
+      "context": "In this illustration, the same $1,000 treated as film or television royalties, under the 10% cap in Article XII, paragraph 2, produces $100 withheld and $900 paid.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Labelled illustration in the post. Products recomputed here: 1000*0.30=300 paid 700; 1000*0=0 paid 1000; 1000*0.10=100 paid 900. Not a real royalty."
+      }
+    },
+    {
+      "id": "8f17aa0cc237",
+      "value": "10%",
+      "context": "In this illustration, the same $1,000 treated as film or television royalties, under the 10% cap in Article XII, paragraph 2, produces $100 withheld and $900 paid.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Labelled illustration in the post. Products recomputed here: 1000*0.30=300 paid 700; 1000*0=0 paid 1000; 1000*0.10=100 paid 900. Not a real royalty."
+      }
+    },
+    {
+      "id": "0bbd0d204f9b",
+      "value": "$100",
+      "context": "In this illustration, the same $1,000 treated as film or television royalties, under the 10% cap in Article XII, paragraph 2, produces $100 withheld and $900 paid.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Labelled illustration in the post. Products recomputed here: 1000*0.30=300 paid 700; 1000*0=0 paid 1000; 1000*0.10=100 paid 900. Not a real royalty."
+      }
+    },
+    {
+      "id": "6699731ab0a0",
+      "value": "$900",
+      "context": "In this illustration, the same $1,000 treated as film or television royalties, under the 10% cap in Article XII, paragraph 2, produces $100 withheld and $900 paid.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Labelled illustration in the post. Products recomputed here: 1000*0.30=300 paid 700; 1000*0=0 paid 1000; 1000*0.10=100 paid 900. Not a real royalty."
+      }
+    },
+    {
+      "id": "b80ef93cc7f2",
+      "value": "$700",
+      "context": "The gap between $700 and $1,000 in this illustration is US withholding only.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Labelled illustration in the post. Products recomputed here: 1000*0.30=300 paid 700; 1000*0=0 paid 1000; 1000*0.10=100 paid 900. Not a real royalty."
+      }
+    },
+    {
+      "id": "5014d7d5948e",
+      "value": "$1,000",
+      "context": "The gap between $700 and $1,000 in this illustration is US withholding only.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Labelled illustration in the post. Products recomputed here: 1000*0.30=300 paid 700; 1000*0=0 paid 1000; 1000*0.10=100 paid 900. Not a real royalty."
+      }
+    },
+    {
+      "id": "319fb723351b",
+      "value": "10%",
+      "context": "Paragraph 3(a) exempts copyright royalties for a literary, dramatic, musical, or artistic work at source, and it carves out motion pictures and works on film, videotape, or other means of reproduction for use in connection with television, which stay under the 10% cap in paragraph 2.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/department-finance/programs/tax-policy/tax-treaties/country/united-states-america-convention-consolidated-1980-1983-1984-1995-1997-2007.html",
+      "sourceName": "Department of Finance Canada: consolidated Canada\u2013United States convention",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "556a5e301f58",
+      "value": "0%",
+      "context": "Do not type 0% on line 10 merely because the copyrights column of the IRS table says 0%, unless the income you are certifying is the paragraph 3(a) kind.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/pub/irs-lbi/tax-treaty-table-1.pdf",
+      "sourceName": "IRS: Table 1, tax treaty withholding rates (Rev. May 2023)",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "b78cfd2e3c8b",
+      "value": "10%",
+      "context": "Do not type 10% merely because a video might be \"film.\" The form asks you to specify the type of income.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/department-finance/programs/tax-policy/tax-treaties/country/united-states-america-convention-consolidated-1980-1983-1984-1995-1997-2007.html",
+      "sourceName": "Department of Finance Canada: consolidated Canada\u2013United States convention",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "2d6f594fee75",
+      "value": "0%",
+      "context": "For creators outside the United States who have submitted tax info, YouTube says withholding rates are between 0% and 30% on earnings from US viewers, depending on whether the country has a treaty and on whether the account is an individual or a business.",
+      "kind": "sourced",
+      "sourceUrl": "https://support.google.com/youtube/answer/10391362?hl=en",
+      "sourceName": "YouTube Help: US tax requirements for YouTube earnings",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "f5f92a9740c9",
+      "value": "30%",
+      "context": "For creators outside the United States who have submitted tax info, YouTube says withholding rates are between 0% and 30% on earnings from US viewers, depending on whether the country has a treaty and on whether the account is an individual or a business.",
+      "kind": "sourced",
+      "sourceUrl": "https://support.google.com/youtube/answer/10391362?hl=en",
+      "sourceName": "YouTube Help: US tax requirements for YouTube earnings",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "b466587a5417",
+      "value": "24%",
+      "context": "If no US tax info is provided, YouTube says an individual account is subject to backup withholding of 24% of total earnings worldwide, and a business account outside the United States is subject to a default rate of 30% of US earnings.",
+      "kind": "sourced",
+      "sourceUrl": "https://support.google.com/youtube/answer/10391362?hl=en",
+      "sourceName": "YouTube Help: US tax requirements for YouTube earnings",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "5f26cd5a0fd7",
+      "value": "30%",
+      "context": "If no US tax info is provided, YouTube says an individual account is subject to backup withholding of 24% of total earnings worldwide, and a business account outside the United States is subject to a default rate of 30% of US earnings.",
+      "kind": "sourced",
+      "sourceUrl": "https://support.google.com/youtube/answer/10391362?hl=en",
+      "sourceName": "YouTube Help: US tax requirements for YouTube earnings",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "b25bb3617a5d",
+      "value": "December 10",
+      "context": "YouTube also says that if tax info is not provided by December 10, Google may have to deduct up to 24% of total earnings worldwide.",
+      "kind": "sourced",
+      "sourceUrl": "https://support.google.com/youtube/answer/10391362?hl=en",
+      "sourceName": "YouTube Help: US tax requirements for YouTube earnings",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "c0985ba949a8",
+      "value": "24%",
+      "context": "YouTube also says that if tax info is not provided by December 10, Google may have to deduct up to 24% of total earnings worldwide.",
+      "kind": "sourced",
+      "sourceUrl": "https://support.google.com/youtube/answer/10391362?hl=en",
+      "sourceName": "YouTube Help: US tax requirements for YouTube earnings",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "a6ef98bf0eb3",
+      "value": "30%",
+      "context": "They are harsher than \"30% of the US portion,\" and they are not a Canada treaty rate.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/pub/irs-pdf/iw8ben.pdf",
+      "sourceName": "IRS: Instructions for Form W-8BEN (Rev. October 2021)",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "e2cc4882eb7e",
+      "value": "$1,000",
+      "context": "Of a hypothetical YouTube sets at $1,000 of earnings, $100 comes from US viewers.",
+      "kind": "sourced",
+      "sourceUrl": "https://support.google.com/youtube/answer/10391362?hl=en",
+      "sourceName": "YouTube Help: US tax requirements for YouTube earnings",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "56a343f83a1a",
+      "value": "$100",
+      "context": "Of a hypothetical YouTube sets at $1,000 of earnings, $100 comes from US viewers.",
+      "kind": "sourced",
+      "sourceUrl": "https://support.google.com/youtube/answer/10391362?hl=en",
+      "sourceName": "YouTube Help: US tax requirements for YouTube earnings",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "4b958a336f81",
+      "value": "$240,",
+      "context": "With no tax info, YouTube's deduction in the hypothetical is $240, which it ties to a rate of up to 24% of worldwide earnings.",
+      "kind": "sourced",
+      "sourceUrl": "https://support.google.com/youtube/answer/10391362?hl=en",
+      "sourceName": "YouTube Help: US tax requirements for YouTube earnings",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "13c2494b65d7",
+      "value": "24%",
+      "context": "With no tax info, YouTube's deduction in the hypothetical is $240, which it ties to a rate of up to 24% of worldwide earnings.",
+      "kind": "sourced",
+      "sourceUrl": "https://support.google.com/youtube/answer/10391362?hl=en",
+      "sourceName": "YouTube Help: US tax requirements for YouTube earnings",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "15c98dd5e8f8",
+      "value": "$15,",
+      "context": "With a treaty benefit, YouTube's deduction in the hypothetical is $15, which it ties to a 15% rate on the US portion under the India relationship.",
+      "kind": "sourced",
+      "sourceUrl": "https://support.google.com/youtube/answer/10391362?hl=en",
+      "sourceName": "YouTube Help: US tax requirements for YouTube earnings",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "44ff7998f1e8",
+      "value": "15%",
+      "context": "With a treaty benefit, YouTube's deduction in the hypothetical is $15, which it ties to a 15% rate on the US portion under the India relationship.",
+      "kind": "sourced",
+      "sourceUrl": "https://support.google.com/youtube/answer/10391362?hl=en",
+      "sourceName": "YouTube Help: US tax requirements for YouTube earnings",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "4f6079848906",
+      "value": "$30,",
+      "context": "With tax info but no treaty benefit, the deduction in the hypothetical is $30, which it ties to 30% of the US portion.",
+      "kind": "sourced",
+      "sourceUrl": "https://support.google.com/youtube/answer/10391362?hl=en",
+      "sourceName": "YouTube Help: US tax requirements for YouTube earnings",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "91994c8f868b",
+      "value": "30%",
+      "context": "With tax info but no treaty benefit, the deduction in the hypothetical is $30, which it ties to 30% of the US portion.",
+      "kind": "sourced",
+      "sourceUrl": "https://support.google.com/youtube/answer/10391362?hl=en",
+      "sourceName": "YouTube Help: US tax requirements for YouTube earnings",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "5e270afdd833",
+      "value": "15%",
+      "context": "Copying the 15% line onto a Canadian channel is a misreading of YouTube's own example.",
+      "kind": "sourced",
+      "sourceUrl": "https://support.google.com/youtube/answer/10391362?hl=en",
+      "sourceName": "YouTube Help: US tax requirements for YouTube earnings",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "537418b97dfd",
+      "value": "0%",
+      "context": "Canada's copyrights column is 0%, and its film and television column is 10%, on the IRS table cited above.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/pub/irs-lbi/tax-treaty-table-1.pdf",
+      "sourceName": "IRS: Table 1, tax treaty withholding rates (Rev. May 2023)",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "dae23626cf6c",
+      "value": "10%",
+      "context": "Canada's copyrights column is 0%, and its film and television column is 10%, on the IRS table cited above.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/pub/irs-lbi/tax-treaty-table-1.pdf",
+      "sourceName": "IRS: Table 1, tax treaty withholding rates (Rev. May 2023)",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "0b611ec48b93",
+      "value": "December 10",
+      "context": "YouTube also says tax forms expire at the end of the third full calendar year after the year of signing, that creators should submit tax info and claim a treaty benefit by December 10 each year, and that Google may refund withholding if an updated W-8 with a lower rate is provided in time.",
+      "kind": "sourced",
+      "sourceUrl": "https://support.google.com/youtube/answer/10391362?hl=en",
+      "sourceName": "YouTube Help: US tax requirements for YouTube earnings",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "b348f82e7b39",
+      "value": "April 14",
+      "context": "Year-end forms such as Form 1042-S are described as arriving on or before April 14 for the previous year's withholding.",
+      "kind": "sourced",
+      "sourceUrl": "https://support.google.com/youtube/answer/10391362?hl=en",
+      "sourceName": "YouTube Help: US tax requirements for YouTube earnings",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "97666f355ec1",
+      "value": "30%",
+      "context": "It says royalty payments for eBook sales on Amazon.com, and for print book sales on Amazon.com, Amazon.co.jp, Amazon.com.au, and Amazon.ca, are subject to 30% US tax withholding, including payments from the KDP Select Global Fund.",
+      "kind": "sourced",
+      "sourceUrl": "https://kdp.amazon.com/en_US/help/topic/G201274690",
+      "sourceName": "Kindle Direct Publishing Help: Tax withholding",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "6ab4a364d2e6",
+      "value": "0%",
+      "context": "The IRS table's copyrights column for Canada is 0%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/pub/irs-lbi/tax-treaty-table-1.pdf",
+      "sourceName": "IRS: Table 1, tax treaty withholding rates (Rev. May 2023)",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "99a3cb6d7eff",
+      "value": "0%",
+      "context": "Amazon's page does not print that 0%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/pub/irs-lbi/tax-treaty-table-1.pdf",
+      "sourceName": "IRS: Table 1, tax treaty withholding rates (Rev. May 2023)",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "c014146f7be6",
+      "value": "10%",
+      "context": "For non-Singapore publishers it states a 10% Singaporean withholding, with a possible treaty reduction that is not the Canada\u2013United States convention.",
+      "kind": "sourced",
+      "sourceUrl": "https://kdp.amazon.com/en_US/help/topic/G201274690",
+      "sourceName": "Kindle Direct Publishing Help: Tax withholding",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "e67681be9d5b",
+      "value": "10%",
+      "context": "That 10% is not the film-and-television rate in Article XII.",
+      "kind": "sourced",
+      "sourceUrl": "https://kdp.amazon.com/en_US/help/topic/G201274690",
+      "sourceName": "Kindle Direct Publishing Help: Tax withholding",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "675f9ce3fd0f",
+      "value": "September 30, 2015",
+      "context": "Their example: a form signed on September 30, 2015, remains valid through December 31, 2018.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/pub/irs-pdf/iw8ben.pdf",
+      "sourceName": "IRS: Instructions for Form W-8BEN (Rev. October 2021)",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "5a083a9f8111",
+      "value": "December 31, 2018",
+      "context": "Their example: a form signed on September 30, 2015, remains valid through December 31, 2018.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/pub/irs-pdf/iw8ben.pdf",
+      "sourceName": "IRS: Instructions for Form W-8BEN (Rev. October 2021)",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "16eb5b4267a2",
+      "value": "September 30, 2018",
+      "context": "KDP uses the same rule and its own example: a Form W-8 signed on September 30, 2018, is valid through December 31, 2021.",
+      "kind": "sourced",
+      "sourceUrl": "https://kdp.amazon.com/en_US/help/topic/G201274690",
+      "sourceName": "Kindle Direct Publishing Help: Tax withholding",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "cb0a1de5d061",
+      "value": "December 31, 2021",
+      "context": "KDP uses the same rule and its own example: a Form W-8 signed on September 30, 2018, is valid through December 31, 2021.",
+      "kind": "sourced",
+      "sourceUrl": "https://kdp.amazon.com/en_US/help/topic/G201274690",
+      "sourceName": "Kindle Direct Publishing Help: Tax withholding",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "e2687be1c7ad",
+      "value": "30%",
+      "context": "KDP then says a reduced country rate defaults back to 30% if you let the form expire.",
+      "kind": "sourced",
+      "sourceUrl": "https://kdp.amazon.com/en_US/help/topic/G201274690",
+      "sourceName": "Kindle Direct Publishing Help: Tax withholding",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "fac6065f70e6",
+      "value": "December 10",
+      "context": "YouTube's wording is \"the end of the third full calendar year, after the year of signing,\" and it adds the December 10 practical deadline described above.",
+      "kind": "sourced",
+      "sourceUrl": "https://support.google.com/youtube/answer/10391362?hl=en",
+      "sourceName": "YouTube Help: US tax requirements for YouTube earnings",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "383a73327046",
+      "value": "30%",
+      "context": "If you do not provide the form, the instructions say the withholding agent may have to withhold at the 30% rate under chapters 3 and 4, at the backup withholding rate, or at the rate under section 1446.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/pub/irs-pdf/iw8ben.pdf",
+      "sourceName": "IRS: Instructions for Form W-8BEN (Rev. October 2021)",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "946dfdaebac8",
+      "value": "24%",
+      "context": "YouTube's page is the place that puts a number on backup withholding for an individual who does not submit tax info: 24% of worldwide earnings.",
+      "kind": "sourced",
+      "sourceUrl": "https://support.google.com/youtube/answer/10391362?hl=en",
+      "sourceName": "YouTube Help: US tax requirements for YouTube earnings",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "YouTube help page, read 2026-12-10: if no US tax info is provided, an individual account has 24% of total earnings worldwide withheld."
+      }
+    },
+    {
+      "id": "6201d3edacbd",
+      "value": "30%",
+      "context": "KDP's page puts the no-treaty result at 30% for the royalties it lists.",
+      "kind": "sourced",
+      "sourceUrl": "https://kdp.amazon.com/en_US/help/topic/G201274690",
+      "sourceName": "Kindle Direct Publishing Help: Tax withholding",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "50ef07932651",
+      "value": "30",
+      "context": "The instructions say to notify the payer within 30 days and that you may have to provide Form W-9.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/pub/irs-pdf/iw8ben.pdf",
+      "sourceName": "IRS: Instructions for Form W-8BEN (Rev. October 2021)",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "e43f54072098",
+      "value": "0%",
+      "context": "First, a 0% treaty claim that results in no US tax produces no credit, because there is no foreign tax you actually paid.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/pub/irs-lbi/tax-treaty-table-1.pdf",
+      "sourceName": "IRS: Table 1, tax treaty withholding rates (Rev. May 2023)",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "6f409c1b9a4c",
+      "value": "0%",
+      "context": "Article XII, paragraph 3(a), covers copyright royalties for a literary work, other than the film and television carve-out, and the IRS table's copyrights column for Canada is 0%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/pub/irs-lbi/tax-treaty-table-1.pdf",
+      "sourceName": "IRS: Table 1, tax treaty withholding rates (Rev. May 2023)",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "8b1bc87fb4ad",
+      "value": "0%",
+      "context": "KDP does not print that 0% itself.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/pub/irs-lbi/tax-treaty-table-1.pdf",
+      "sourceName": "IRS: Table 1, tax treaty withholding rates (Rev. May 2023)",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "abf43398515b",
+      "value": "0%",
+      "context": "YouTube says creators outside the United States who have filed tax info are between 0% and 30% on US-viewer earnings, and it tells you to read the rate in AdSense.",
+      "kind": "sourced",
+      "sourceUrl": "https://support.google.com/youtube/answer/10391362?hl=en",
+      "sourceName": "YouTube Help: US tax requirements for YouTube earnings",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "ea8ac42330ff",
+      "value": "30%",
+      "context": "YouTube says creators outside the United States who have filed tax info are between 0% and 30% on US-viewer earnings, and it tells you to read the rate in AdSense.",
+      "kind": "sourced",
+      "sourceUrl": "https://support.google.com/youtube/answer/10391362?hl=en",
+      "sourceName": "YouTube Help: US tax requirements for YouTube earnings",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "a451e999b022",
+      "value": "30%",
+      "context": "The IRS instructions say the payer may withhold at 30%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/pub/irs-pdf/iw8ben.pdf",
+      "sourceName": "IRS: Instructions for Form W-8BEN (Rev. October 2021)",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "9b44116456d2",
+      "value": "24%",
+      "context": "YouTube says an individual who does not submit tax info can have 24% of worldwide earnings withheld.",
+      "kind": "sourced",
+      "sourceUrl": "https://support.google.com/youtube/answer/10391362?hl=en",
+      "sourceName": "YouTube Help: US tax requirements for YouTube earnings",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "YouTube help page, read 2026-12-10: if no US tax info is provided, an individual account has 24% of total earnings worldwide withheld."
+      }
+    },
+    {
+      "id": "42867804b137",
+      "value": "30%",
+      "context": "KDP says the royalties it lists are subject to 30% until a treaty rate is in the profile, and that an expired reduced rate goes back to 30%.",
+      "kind": "sourced",
+      "sourceUrl": "https://kdp.amazon.com/en_US/help/topic/G201274690",
+      "sourceName": "Kindle Direct Publishing Help: Tax withholding",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "40a694f29f62",
+      "value": "September 30, 2015",
+      "context": "Generally by the end of the third calendar year after the year you signed, using the IRS example of a September 30, 2015 signature lasting through December 31, 2018.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/pub/irs-pdf/iw8ben.pdf",
+      "sourceName": "IRS: Instructions for Form W-8BEN (Rev. October 2021)",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "5fba5c4ae3fa",
+      "value": "December 31, 2018",
+      "context": "Generally by the end of the third calendar year after the year you signed, using the IRS example of a September 30, 2015 signature lasting through December 31, 2018.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/pub/irs-pdf/iw8ben.pdf",
+      "sourceName": "IRS: Instructions for Form W-8BEN (Rev. October 2021)",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    },
+    {
+      "id": "8c70a0ce7973",
+      "value": "30",
+      "context": "Also within 30 days after a change that makes the certificate wrong, including leaving the treaty country you named.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/pub/irs-pdf/iw8ben.pdf",
+      "sourceName": "IRS: Instructions for Form W-8BEN (Rev. October 2021)",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 c (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-10 for this entity and period (IRS Rev. October 2021 or Table 1 Rev. May 2023, the consolidated convention, YouTube, KDP, or the CRA 2025 line 40500 / SIN page)."
+      }
+    }
+  ]
+}

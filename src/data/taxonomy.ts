@@ -904,11 +904,11 @@ export const HUB_CONTENT: Record<string, HubContent> = {
   "earning-more/creator-online-income": {
     intro: [
       "Creator and online income — ad revenue, sponsorships, digital products, memberships — is real income with its own costs and rules. This hub is for Canadians earning, or planning to earn, online.",
-      "Guides in this hub will cover how each income stream works and what it takes to earn from it, with platform terms linked to the platform's own pages. Until they're published, the Side Hustles hub covers creator income alongside other extra income.",
+      "Start with the W-8BEN page if a US platform is asking for a tax certificate, and with the free-products page if a brand sent goods or a trip instead of a cheque. Platform terms are linked to the platform's own pages. The Side Hustles hub still covers creator income alongside other extra income.",
       "New guides are being added to this hub.",
     ],
-    decisions: ["How do creators actually earn?", "Which platform terms affect my income?", "Should I sell digital products?", "What does the CRA expect from online income?"],
-    startHere: [],
+    decisions: ["How do creators actually earn?", "Which treaty line goes on a W-8BEN?", "When is a free product income?", "Which platform terms affect my income?", "What does the CRA expect from online income?"],
+    startHere: ["w-8ben-form-canadians", "influencer-gifts-free-products-tax-canada"],
   },
   "insurance/life-insurance": {
     intro: [

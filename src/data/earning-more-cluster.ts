@@ -301,7 +301,7 @@ const earningMoreClusterPostsRaw: EarningPost[] = [
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/gst-hst-registration-small-supplier-canada/">GST/HST registration and the $30,000 small-supplier rule</a> &middot; <a href="/blog/rideshare-delivery-driver-taxes-canada/">Rideshare and delivery taxes</a> &middot; <a href="/blog/self-employed-tax-guide/">Self-employed tax guide</a> &middot; <a href="/blog/quarterly-tax-instalments/">Quarterly tax instalments</a> &middot; <a href="/blog/t4a-slip-explained-canada/">T4A slip: fees for services and commissions</a></p>
+    <p><strong>Related:</strong> <a href="/blog/gst-hst-registration-small-supplier-canada/">GST/HST registration and the $30,000 small-supplier rule</a> &middot; <a href="/blog/rideshare-delivery-driver-taxes-canada/">Rideshare and delivery taxes</a> &middot; <a href="/blog/self-employed-tax-guide/">Self-employed tax guide</a> &middot; <a href="/blog/quarterly-tax-instalments/">Quarterly tax instalments</a> &middot; <a href="/blog/t4a-slip-explained-canada/">T4A slip: fees for services and commissions</a> &middot; <a href="/blog/influencer-gifts-free-products-tax-canada/">When free products are taxable for influencers</a> &middot; <a href="/blog/w-8ben-form-canadians/">W-8BEN for Canadians paid by US platforms</a> &middot; <a href="/category/taxes/">All tax guides</a></p>
 
     ${footer.replace(
       'Published: October 3, 2026 | Category: Earning More',
