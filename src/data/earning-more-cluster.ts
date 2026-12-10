@@ -301,7 +301,7 @@ const earningMoreClusterPostsRaw: EarningPost[] = [
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/gst-hst-registration-small-supplier-canada/">GST/HST registration and the $30,000 small-supplier rule</a> &middot; <a href="/blog/rideshare-delivery-driver-taxes-canada/">Rideshare and delivery taxes</a> &middot; <a href="/blog/self-employed-tax-guide/">Self-employed tax guide</a> &middot; <a href="/blog/quarterly-tax-instalments/">Quarterly tax instalments</a> &middot; <a href="/category/taxes/">All tax guides</a></p>
+    <p><strong>Related:</strong> <a href="/blog/gst-hst-registration-small-supplier-canada/">GST/HST registration and the $30,000 small-supplier rule</a> &middot; <a href="/blog/rideshare-delivery-driver-taxes-canada/">Rideshare and delivery taxes</a> &middot; <a href="/blog/self-employed-tax-guide/">Self-employed tax guide</a> &middot; <a href="/blog/quarterly-tax-instalments/">Quarterly tax instalments</a> &middot; <a href="/blog/t4a-slip-explained-canada/">T4A slip: fees for services and commissions</a></p>
 
     ${footer.replace(
       'Published: October 3, 2026 | Category: Earning More',

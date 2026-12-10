@@ -231,7 +231,7 @@ export const returnOfCapitalT3T5SlipsCanada = invPost(
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/interest-income-tax-canada/">How interest income is taxed in Canada</a></p>
+    <p><strong>Related:</strong> <a href="/blog/interest-income-tax-canada/">How interest income is taxed in Canada</a> &middot; <a href="/blog/t4-slip-explained-canada/">T4 slip: what every box means</a> &middot; <a href="/blog/t4a-slip-explained-canada/">T4A slip: box 020, 048 and other codes</a> &middot; <a href="/blog/t5008-slip-cost-base-canada/">The T5008 slip and your cost base</a></p>
 
     ${invFooter("General education about the taxation of investment distributions as of October 23, 2026. Box numbers and rules are from the CRA pages listed; RioCan and VDY figures are from their own pages. Examples are illustrative. It is not tax advice.")}
 

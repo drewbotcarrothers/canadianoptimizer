@@ -168,6 +168,8 @@ const content = `<div class="container">
         <a href="/ebooks/government-benefits-guide/" class="cta-button">See the Government Benefits Guide</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/t4-slip-explained-canada/">T4 slip explained: boxes 16, 16A and the return lines</a> &middot; <a href="/blog/ei-premiums-maximum-insurable-earnings-canada/">EI premiums and maximum insurable earnings</a> &middot; <a href="/blog/cpp-enhancement-explained-canada/">The CPP enhancement</a> &middot; <a href="/blog/working-while-collecting-cpp/">Working while collecting CPP</a></p>
+
     ${batchFooter(D, 'Government Benefits', disclaimer)}
 
 </div>`;
