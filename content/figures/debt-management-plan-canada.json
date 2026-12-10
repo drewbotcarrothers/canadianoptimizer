@@ -12,9 +12,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
       }
     },
@@ -28,10 +28,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Cent-rounded monthly interest is round(start_balance * annual_rate/12, 2). Minimum is max(round(0.03*start_balance, 2), 10). Payment is min(minimum, start_balance+interest). End balance is round(start_balance+interest-payment, 2). qa/figs/2026-12-10/draft-b/model.py runs that loop. Alberta fee pieces: 0.15*10000=1500; 0.15*250=37.50; 1500+250=1750. Combined balances 5106.85+3509.52=8616.37. Combined 12-month interest 1115.19+866.68=1981.87. Lifetime interest 7232.35+6682.13=13914.48. First minimums 180+120=300. 12*250=3000; 10000-3000=7000; 10000/250=40. Inputs are labelled example rates and balances."
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
       }
     },
     {
@@ -44,9 +44,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
       }
     },
@@ -60,9 +60,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
       }
     },
@@ -76,9 +76,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
       }
     },
@@ -92,10 +92,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Cent-rounded monthly interest is round(start_balance * annual_rate/12, 2). Minimum is max(round(0.03*start_balance, 2), 10). Payment is min(minimum, start_balance+interest). End balance is round(start_balance+interest-payment, 2). qa/figs/2026-12-10/draft-b/model.py runs that loop. Alberta fee pieces: 0.15*10000=1500; 0.15*250=37.50; 1500+250=1750. Combined balances 5106.85+3509.52=8616.37. Combined 12-month interest 1115.19+866.68=1981.87. Lifetime interest 7232.35+6682.13=13914.48. First minimums 180+120=300. 12*250=3000; 10000-3000=7000; 10000/250=40. Inputs are labelled example rates and balances."
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
       }
     },
     {
@@ -108,9 +108,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "FCAC says you will usually repay 100% of the debts"
       }
     },
@@ -124,9 +124,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "debt-settlement upfront limit of $50"
       }
     },
@@ -140,9 +140,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "10% one-time settlement cap"
       }
     },
@@ -156,9 +156,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "15% of the debt for each payment in a series"
       }
     },
@@ -172,9 +172,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "15% of payments received for distribution"
       }
     },
@@ -188,9 +188,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "10% of the debt for a one-time settlement"
       }
     },
@@ -204,9 +204,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "review date written by this page, not a figure from a publisher"
       }
     },
@@ -220,9 +220,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "less than 30% of available credit"
       }
     },
@@ -236,9 +236,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "review date written by this page, not a figure from a publisher"
       }
     },
@@ -252,9 +252,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
       }
     },
@@ -268,9 +268,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
       }
     },
@@ -284,9 +284,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
       }
     },
@@ -300,9 +300,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
       }
     },
@@ -316,9 +316,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
       }
     },
@@ -332,9 +332,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
       }
     },
@@ -348,9 +348,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
       }
     },
@@ -364,10 +364,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Cent-rounded monthly interest is round(start_balance * annual_rate/12, 2). Minimum is max(round(0.03*start_balance, 2), 10). Payment is min(minimum, start_balance+interest). End balance is round(start_balance+interest-payment, 2). qa/figs/2026-12-10/draft-b/model.py runs that loop. Alberta fee pieces: 0.15*10000=1500; 0.15*250=37.50; 1500+250=1750. Combined balances 5106.85+3509.52=8616.37. Combined 12-month interest 1115.19+866.68=1981.87. Lifetime interest 7232.35+6682.13=13914.48. First minimums 180+120=300. 12*250=3000; 10000-3000=7000; 10000/250=40. Inputs are labelled example rates and balances."
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
       }
     },
     {
@@ -380,9 +380,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
       }
     },
@@ -396,10 +396,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Cent-rounded monthly interest is round(start_balance * annual_rate/12, 2). Minimum is max(round(0.03*start_balance, 2), 10). Payment is min(minimum, start_balance+interest). End balance is round(start_balance+interest-payment, 2). qa/figs/2026-12-10/draft-b/model.py runs that loop. Alberta fee pieces: 0.15*10000=1500; 0.15*250=37.50; 1500+250=1750. Combined balances 5106.85+3509.52=8616.37. Combined 12-month interest 1115.19+866.68=1981.87. Lifetime interest 7232.35+6682.13=13914.48. First minimums 180+120=300. 12*250=3000; 10000-3000=7000; 10000/250=40. Inputs are labelled example rates and balances."
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
       }
     },
     {
@@ -412,9 +412,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
       }
     },
@@ -428,9 +428,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
       }
     },
@@ -444,9 +444,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
       }
     },
@@ -460,10 +460,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Cent-rounded monthly interest is round(start_balance * annual_rate/12, 2). Minimum is max(round(0.03*start_balance, 2), 10). Payment is min(minimum, start_balance+interest). End balance is round(start_balance+interest-payment, 2). qa/figs/2026-12-10/draft-b/model.py runs that loop. Alberta fee pieces: 0.15*10000=1500; 0.15*250=37.50; 1500+250=1750. Combined balances 5106.85+3509.52=8616.37. Combined 12-month interest 1115.19+866.68=1981.87. Lifetime interest 7232.35+6682.13=13914.48. First minimums 180+120=300. 12*250=3000; 10000-3000=7000; 10000/250=40. Inputs are labelled example rates and balances."
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
       }
     },
     {
@@ -476,10 +476,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Assumed 0% freeze makes monthly interest round(balance*0/12, 2)=0. See model.py."
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
       }
     },
     {
@@ -492,9 +492,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
       }
     },
@@ -508,9 +508,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
       }
     },
@@ -524,9 +524,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
       }
     },
@@ -540,9 +540,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "15% of payments received for distribution"
       }
     },
@@ -556,10 +556,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Cent-rounded monthly interest is round(start_balance * annual_rate/12, 2). Minimum is max(round(0.03*start_balance, 2), 10). Payment is min(minimum, start_balance+interest). End balance is round(start_balance+interest-payment, 2). qa/figs/2026-12-10/draft-b/model.py runs that loop. Alberta fee pieces: 0.15*10000=1500; 0.15*250=37.50; 1500+250=1750. Combined balances 5106.85+3509.52=8616.37. Combined 12-month interest 1115.19+866.68=1981.87. Lifetime interest 7232.35+6682.13=13914.48. First minimums 180+120=300. 12*250=3000; 10000-3000=7000; 10000/250=40. Inputs are labelled example rates and balances."
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
       }
     },
     {
@@ -572,10 +572,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Cent-rounded monthly interest is round(start_balance * annual_rate/12, 2). Minimum is max(round(0.03*start_balance, 2), 10). Payment is min(minimum, start_balance+interest). End balance is round(start_balance+interest-payment, 2). qa/figs/2026-12-10/draft-b/model.py runs that loop. Alberta fee pieces: 0.15*10000=1500; 0.15*250=37.50; 1500+250=1750. Combined balances 5106.85+3509.52=8616.37. Combined 12-month interest 1115.19+866.68=1981.87. Lifetime interest 7232.35+6682.13=13914.48. First minimums 180+120=300. 12*250=3000; 10000-3000=7000; 10000/250=40. Inputs are labelled example rates and balances."
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
       }
     },
     {
@@ -588,9 +588,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
       }
     },
@@ -604,9 +604,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
       }
     },
@@ -620,9 +620,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
       }
     },
@@ -636,9 +636,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
       }
     },
@@ -652,9 +652,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
       }
     },
@@ -668,9 +668,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
       }
     },
@@ -684,9 +684,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
       }
     },
@@ -700,10 +700,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Cent-rounded monthly interest is round(start_balance * annual_rate/12, 2). Minimum is max(round(0.03*start_balance, 2), 10). Payment is min(minimum, start_balance+interest). End balance is round(start_balance+interest-payment, 2). qa/figs/2026-12-10/draft-b/model.py runs that loop. Alberta fee pieces: 0.15*10000=1500; 0.15*250=37.50; 1500+250=1750. Combined balances 5106.85+3509.52=8616.37. Combined 12-month interest 1115.19+866.68=1981.87. Lifetime interest 7232.35+6682.13=13914.48. First minimums 180+120=300. 12*250=3000; 10000-3000=7000; 10000/250=40. Inputs are labelled example rates and balances."
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
       }
     },
     {
@@ -716,10 +716,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Cent-rounded monthly interest is round(start_balance * annual_rate/12, 2). Minimum is max(round(0.03*start_balance, 2), 10). Payment is min(minimum, start_balance+interest). End balance is round(start_balance+interest-payment, 2). qa/figs/2026-12-10/draft-b/model.py runs that loop. Alberta fee pieces: 0.15*10000=1500; 0.15*250=37.50; 1500+250=1750. Combined balances 5106.85+3509.52=8616.37. Combined 12-month interest 1115.19+866.68=1981.87. Lifetime interest 7232.35+6682.13=13914.48. First minimums 180+120=300. 12*250=3000; 10000-3000=7000; 10000/250=40. Inputs are labelled example rates and balances."
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
       }
     },
     {
@@ -732,10 +732,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Cent-rounded monthly interest is round(start_balance * annual_rate/12, 2). Minimum is max(round(0.03*start_balance, 2), 10). Payment is min(minimum, start_balance+interest). End balance is round(start_balance+interest-payment, 2). qa/figs/2026-12-10/draft-b/model.py runs that loop. Alberta fee pieces: 0.15*10000=1500; 0.15*250=37.50; 1500+250=1750. Combined balances 5106.85+3509.52=8616.37. Combined 12-month interest 1115.19+866.68=1981.87. Lifetime interest 7232.35+6682.13=13914.48. First minimums 180+120=300. 12*250=3000; 10000-3000=7000; 10000/250=40. Inputs are labelled example rates and balances."
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
       }
     },
     {
@@ -748,9 +748,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
       }
     },
@@ -764,10 +764,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Cent-rounded monthly interest is round(start_balance * annual_rate/12, 2). Minimum is max(round(0.03*start_balance, 2), 10). Payment is min(minimum, start_balance+interest). End balance is round(start_balance+interest-payment, 2). qa/figs/2026-12-10/draft-b/model.py runs that loop. Alberta fee pieces: 0.15*10000=1500; 0.15*250=37.50; 1500+250=1750. Combined balances 5106.85+3509.52=8616.37. Combined 12-month interest 1115.19+866.68=1981.87. Lifetime interest 7232.35+6682.13=13914.48. First minimums 180+120=300. 12*250=3000; 10000-3000=7000; 10000/250=40. Inputs are labelled example rates and balances."
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
       }
     },
     {
@@ -780,42 +780,42 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Cent-rounded monthly interest is round(start_balance * annual_rate/12, 2). Minimum is max(round(0.03*start_balance, 2), 10). Payment is min(minimum, start_balance+interest). End balance is round(start_balance+interest-payment, 2). qa/figs/2026-12-10/draft-b/model.py runs that loop. Alberta fee pieces: 0.15*10000=1500; 0.15*250=37.50; 1500+250=1750. Combined balances 5106.85+3509.52=8616.37. Combined 12-month interest 1115.19+866.68=1981.87. Lifetime interest 7232.35+6682.13=13914.48. First minimums 180+120=300. 12*250=3000; 10000-3000=7000; 10000/250=40. Inputs are labelled example rates and balances."
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
       }
     },
     {
-      "id": "dd6d40a19b63",
+      "id": "05b16a5e7c09",
       "value": "265",
-      "context": "Paying only that minimum, the balance reaches zero in month 265, and the interest charged over the whole run is $7,232.35.",
+      "context": "Paying only that minimum, the balance reaches zero in month 265, and the interest charged over the whole run is $7,232.34.",
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Cent-rounded monthly interest is round(start_balance * annual_rate/12, 2). Minimum is max(round(0.03*start_balance, 2), 10). Payment is min(minimum, start_balance+interest). End balance is round(start_balance+interest-payment, 2). qa/figs/2026-12-10/draft-b/model.py runs that loop. Alberta fee pieces: 0.15*10000=1500; 0.15*250=37.50; 1500+250=1750. Combined balances 5106.85+3509.52=8616.37. Combined 12-month interest 1115.19+866.68=1981.87. Lifetime interest 7232.35+6682.13=13914.48. First minimums 180+120=300. 12*250=3000; 10000-3000=7000; 10000/250=40. Inputs are labelled example rates and balances."
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py. Month 265 is card A at 19.99% on $6,000; month 282 is card B at 22.99% on $4,000. Both clear. Lifetime interest 7232.34 and 6682.09."
       }
     },
     {
-      "id": "2ccd23653484",
-      "value": "$7,232.35",
-      "context": "Paying only that minimum, the balance reaches zero in month 265, and the interest charged over the whole run is $7,232.35.",
+      "id": "ac2ada246a28",
+      "value": "$7,232.34",
+      "context": "Paying only that minimum, the balance reaches zero in month 265, and the interest charged over the whole run is $7,232.34.",
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Cent-rounded monthly interest is round(start_balance * annual_rate/12, 2). Minimum is max(round(0.03*start_balance, 2), 10). Payment is min(minimum, start_balance+interest). End balance is round(start_balance+interest-payment, 2). qa/figs/2026-12-10/draft-b/model.py runs that loop. Alberta fee pieces: 0.15*10000=1500; 0.15*250=37.50; 1500+250=1750. Combined balances 5106.85+3509.52=8616.37. Combined 12-month interest 1115.19+866.68=1981.87. Lifetime interest 7232.35+6682.13=13914.48. First minimums 180+120=300. 12*250=3000; 10000-3000=7000; 10000/250=40. Inputs are labelled example rates and balances."
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
       }
     },
     {
@@ -828,9 +828,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
       }
     },
@@ -844,9 +844,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
       }
     },
@@ -860,10 +860,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Cent-rounded monthly interest is round(start_balance * annual_rate/12, 2). Minimum is max(round(0.03*start_balance, 2), 10). Payment is min(minimum, start_balance+interest). End balance is round(start_balance+interest-payment, 2). qa/figs/2026-12-10/draft-b/model.py runs that loop. Alberta fee pieces: 0.15*10000=1500; 0.15*250=37.50; 1500+250=1750. Combined balances 5106.85+3509.52=8616.37. Combined 12-month interest 1115.19+866.68=1981.87. Lifetime interest 7232.35+6682.13=13914.48. First minimums 180+120=300. 12*250=3000; 10000-3000=7000; 10000/250=40. Inputs are labelled example rates and balances."
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
       }
     },
     {
@@ -876,10 +876,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Cent-rounded monthly interest is round(start_balance * annual_rate/12, 2). Minimum is max(round(0.03*start_balance, 2), 10). Payment is min(minimum, start_balance+interest). End balance is round(start_balance+interest-payment, 2). qa/figs/2026-12-10/draft-b/model.py runs that loop. Alberta fee pieces: 0.15*10000=1500; 0.15*250=37.50; 1500+250=1750. Combined balances 5106.85+3509.52=8616.37. Combined 12-month interest 1115.19+866.68=1981.87. Lifetime interest 7232.35+6682.13=13914.48. First minimums 180+120=300. 12*250=3000; 10000-3000=7000; 10000/250=40. Inputs are labelled example rates and balances."
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
       }
     },
     {
@@ -892,10 +892,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Cent-rounded monthly interest is round(start_balance * annual_rate/12, 2). Minimum is max(round(0.03*start_balance, 2), 10). Payment is min(minimum, start_balance+interest). End balance is round(start_balance+interest-payment, 2). qa/figs/2026-12-10/draft-b/model.py runs that loop. Alberta fee pieces: 0.15*10000=1500; 0.15*250=37.50; 1500+250=1750. Combined balances 5106.85+3509.52=8616.37. Combined 12-month interest 1115.19+866.68=1981.87. Lifetime interest 7232.35+6682.13=13914.48. First minimums 180+120=300. 12*250=3000; 10000-3000=7000; 10000/250=40. Inputs are labelled example rates and balances."
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
       }
     },
     {
@@ -908,9 +908,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
       }
     },
@@ -924,10 +924,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Cent-rounded monthly interest is round(start_balance * annual_rate/12, 2). Minimum is max(round(0.03*start_balance, 2), 10). Payment is min(minimum, start_balance+interest). End balance is round(start_balance+interest-payment, 2). qa/figs/2026-12-10/draft-b/model.py runs that loop. Alberta fee pieces: 0.15*10000=1500; 0.15*250=37.50; 1500+250=1750. Combined balances 5106.85+3509.52=8616.37. Combined 12-month interest 1115.19+866.68=1981.87. Lifetime interest 7232.35+6682.13=13914.48. First minimums 180+120=300. 12*250=3000; 10000-3000=7000; 10000/250=40. Inputs are labelled example rates and balances."
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
       }
     },
     {
@@ -940,42 +940,42 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Cent-rounded monthly interest is round(start_balance * annual_rate/12, 2). Minimum is max(round(0.03*start_balance, 2), 10). Payment is min(minimum, start_balance+interest). End balance is round(start_balance+interest-payment, 2). qa/figs/2026-12-10/draft-b/model.py runs that loop. Alberta fee pieces: 0.15*10000=1500; 0.15*250=37.50; 1500+250=1750. Combined balances 5106.85+3509.52=8616.37. Combined 12-month interest 1115.19+866.68=1981.87. Lifetime interest 7232.35+6682.13=13914.48. First minimums 180+120=300. 12*250=3000; 10000-3000=7000; 10000/250=40. Inputs are labelled example rates and balances."
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
       }
     },
     {
-      "id": "7575e6b2107e",
+      "id": "6a0225fcb8c4",
       "value": "282",
-      "context": "The balance reaches zero in month 282, and the interest charged over the whole run is $6,682.13.",
+      "context": "The balance reaches zero in month 282, and the interest charged over the whole run is $6,682.09.",
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Cent-rounded monthly interest is round(start_balance * annual_rate/12, 2). Minimum is max(round(0.03*start_balance, 2), 10). Payment is min(minimum, start_balance+interest). End balance is round(start_balance+interest-payment, 2). qa/figs/2026-12-10/draft-b/model.py runs that loop. Alberta fee pieces: 0.15*10000=1500; 0.15*250=37.50; 1500+250=1750. Combined balances 5106.85+3509.52=8616.37. Combined 12-month interest 1115.19+866.68=1981.87. Lifetime interest 7232.35+6682.13=13914.48. First minimums 180+120=300. 12*250=3000; 10000-3000=7000; 10000/250=40. Inputs are labelled example rates and balances."
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py. Month 265 is card A at 19.99% on $6,000; month 282 is card B at 22.99% on $4,000. Both clear. Lifetime interest 7232.34 and 6682.09."
       }
     },
     {
-      "id": "9e5d02fd86b7",
-      "value": "$6,682.13",
-      "context": "The balance reaches zero in month 282, and the interest charged over the whole run is $6,682.13.",
+      "id": "bd2dcaf8126b",
+      "value": "$6,682.09",
+      "context": "The balance reaches zero in month 282, and the interest charged over the whole run is $6,682.09.",
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Cent-rounded monthly interest is round(start_balance * annual_rate/12, 2). Minimum is max(round(0.03*start_balance, 2), 10). Payment is min(minimum, start_balance+interest). End balance is round(start_balance+interest-payment, 2). qa/figs/2026-12-10/draft-b/model.py runs that loop. Alberta fee pieces: 0.15*10000=1500; 0.15*250=37.50; 1500+250=1750. Combined balances 5106.85+3509.52=8616.37. Combined 12-month interest 1115.19+866.68=1981.87. Lifetime interest 7232.35+6682.13=13914.48. First minimums 180+120=300. 12*250=3000; 10000-3000=7000; 10000/250=40. Inputs are labelled example rates and balances."
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
       }
     },
     {
@@ -988,10 +988,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Cent-rounded monthly interest is round(start_balance * annual_rate/12, 2). Minimum is max(round(0.03*start_balance, 2), 10). Payment is min(minimum, start_balance+interest). End balance is round(start_balance+interest-payment, 2). qa/figs/2026-12-10/draft-b/model.py runs that loop. Alberta fee pieces: 0.15*10000=1500; 0.15*250=37.50; 1500+250=1750. Combined balances 5106.85+3509.52=8616.37. Combined 12-month interest 1115.19+866.68=1981.87. Lifetime interest 7232.35+6682.13=13914.48. First minimums 180+120=300. 12*250=3000; 10000-3000=7000; 10000/250=40. Inputs are labelled example rates and balances."
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
       }
     },
     {
@@ -1004,9 +1004,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
       }
     },
@@ -1020,10 +1020,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Cent-rounded monthly interest is round(start_balance * annual_rate/12, 2). Minimum is max(round(0.03*start_balance, 2), 10). Payment is min(minimum, start_balance+interest). End balance is round(start_balance+interest-payment, 2). qa/figs/2026-12-10/draft-b/model.py runs that loop. Alberta fee pieces: 0.15*10000=1500; 0.15*250=37.50; 1500+250=1750. Combined balances 5106.85+3509.52=8616.37. Combined 12-month interest 1115.19+866.68=1981.87. Lifetime interest 7232.35+6682.13=13914.48. First minimums 180+120=300. 12*250=3000; 10000-3000=7000; 10000/250=40. Inputs are labelled example rates and balances."
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
       }
     },
     {
@@ -1036,42 +1036,42 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Cent-rounded monthly interest is round(start_balance * annual_rate/12, 2). Minimum is max(round(0.03*start_balance, 2), 10). Payment is min(minimum, start_balance+interest). End balance is round(start_balance+interest-payment, 2). qa/figs/2026-12-10/draft-b/model.py runs that loop. Alberta fee pieces: 0.15*10000=1500; 0.15*250=37.50; 1500+250=1750. Combined balances 5106.85+3509.52=8616.37. Combined 12-month interest 1115.19+866.68=1981.87. Lifetime interest 7232.35+6682.13=13914.48. First minimums 180+120=300. 12*250=3000; 10000-3000=7000; 10000/250=40. Inputs are labelled example rates and balances."
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
       }
     },
     {
-      "id": "00128d3d394a",
-      "value": "$13,914.48",
-      "context": "If each card is left on its own minimum until it is gone, the interest charged on the two cards adds to $13,914.48, and the second card is still running in month 282.",
+      "id": "48b97cc3d4a1",
+      "value": "$13,914.43",
+      "context": "If each card is left on its own minimum until it is gone, the interest charged on the two cards adds to $13,914.43, and the second card is still running in month 282.",
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Cent-rounded monthly interest is round(start_balance * annual_rate/12, 2). Minimum is max(round(0.03*start_balance, 2), 10). Payment is min(minimum, start_balance+interest). End balance is round(start_balance+interest-payment, 2). qa/figs/2026-12-10/draft-b/model.py runs that loop. Alberta fee pieces: 0.15*10000=1500; 0.15*250=37.50; 1500+250=1750. Combined balances 5106.85+3509.52=8616.37. Combined 12-month interest 1115.19+866.68=1981.87. Lifetime interest 7232.35+6682.13=13914.48. First minimums 180+120=300. 12*250=3000; 10000-3000=7000; 10000/250=40. Inputs are labelled example rates and balances."
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
       }
     },
     {
-      "id": "79ad6320e471",
+      "id": "d607bcbf0d44",
       "value": "282",
-      "context": "If each card is left on its own minimum until it is gone, the interest charged on the two cards adds to $13,914.48, and the second card is still running in month 282.",
+      "context": "If each card is left on its own minimum until it is gone, the interest charged on the two cards adds to $13,914.43, and the second card is still running in month 282.",
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Cent-rounded monthly interest is round(start_balance * annual_rate/12, 2). Minimum is max(round(0.03*start_balance, 2), 10). Payment is min(minimum, start_balance+interest). End balance is round(start_balance+interest-payment, 2). qa/figs/2026-12-10/draft-b/model.py runs that loop. Alberta fee pieces: 0.15*10000=1500; 0.15*250=37.50; 1500+250=1750. Combined balances 5106.85+3509.52=8616.37. Combined 12-month interest 1115.19+866.68=1981.87. Lifetime interest 7232.35+6682.13=13914.48. First minimums 180+120=300. 12*250=3000; 10000-3000=7000; 10000/250=40. Inputs are labelled example rates and balances."
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py. Month 265 is card A at 19.99% on $6,000; month 282 is card B at 22.99% on $4,000. Both clear. Lifetime interest 7232.34 and 6682.09."
       }
     },
     {
@@ -1084,9 +1084,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
       }
     },
@@ -1100,9 +1100,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
       }
     },
@@ -1116,9 +1116,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
       }
     },
@@ -1132,9 +1132,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
       }
     },
@@ -1148,9 +1148,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
       }
     },
@@ -1164,9 +1164,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
       }
     },
@@ -1180,10 +1180,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Cent-rounded monthly interest is round(start_balance * annual_rate/12, 2). Minimum is max(round(0.03*start_balance, 2), 10). Payment is min(minimum, start_balance+interest). End balance is round(start_balance+interest-payment, 2). qa/figs/2026-12-10/draft-b/model.py runs that loop. Alberta fee pieces: 0.15*10000=1500; 0.15*250=37.50; 1500+250=1750. Combined balances 5106.85+3509.52=8616.37. Combined 12-month interest 1115.19+866.68=1981.87. Lifetime interest 7232.35+6682.13=13914.48. First minimums 180+120=300. 12*250=3000; 10000-3000=7000; 10000/250=40. Inputs are labelled example rates and balances."
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
       }
     },
     {
@@ -1196,10 +1196,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Assumed 0% freeze makes monthly interest round(balance*0/12, 2)=0. See model.py."
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
       }
     },
     {
@@ -1212,9 +1212,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
       }
     },
@@ -1228,9 +1228,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
       }
     },
@@ -1244,10 +1244,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Cent-rounded monthly interest is round(start_balance * annual_rate/12, 2). Minimum is max(round(0.03*start_balance, 2), 10). Payment is min(minimum, start_balance+interest). End balance is round(start_balance+interest-payment, 2). qa/figs/2026-12-10/draft-b/model.py runs that loop. Alberta fee pieces: 0.15*10000=1500; 0.15*250=37.50; 1500+250=1750. Combined balances 5106.85+3509.52=8616.37. Combined 12-month interest 1115.19+866.68=1981.87. Lifetime interest 7232.35+6682.13=13914.48. First minimums 180+120=300. 12*250=3000; 10000-3000=7000; 10000/250=40. Inputs are labelled example rates and balances."
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
       }
     },
     {
@@ -1260,10 +1260,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Cent-rounded monthly interest is round(start_balance * annual_rate/12, 2). Minimum is max(round(0.03*start_balance, 2), 10). Payment is min(minimum, start_balance+interest). End balance is round(start_balance+interest-payment, 2). qa/figs/2026-12-10/draft-b/model.py runs that loop. Alberta fee pieces: 0.15*10000=1500; 0.15*250=37.50; 1500+250=1750. Combined balances 5106.85+3509.52=8616.37. Combined 12-month interest 1115.19+866.68=1981.87. Lifetime interest 7232.35+6682.13=13914.48. First minimums 180+120=300. 12*250=3000; 10000-3000=7000; 10000/250=40. Inputs are labelled example rates and balances."
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
       }
     },
     {
@@ -1276,9 +1276,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
       }
     },
@@ -1292,9 +1292,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
       }
     },
@@ -1308,9 +1308,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "15% of payments received for distribution"
       }
     },
@@ -1324,9 +1324,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
       }
     },
@@ -1340,9 +1340,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "15% of payments received for distribution"
       }
     },
@@ -1356,10 +1356,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Cent-rounded monthly interest is round(start_balance * annual_rate/12, 2). Minimum is max(round(0.03*start_balance, 2), 10). Payment is min(minimum, start_balance+interest). End balance is round(start_balance+interest-payment, 2). qa/figs/2026-12-10/draft-b/model.py runs that loop. Alberta fee pieces: 0.15*10000=1500; 0.15*250=37.50; 1500+250=1750. Combined balances 5106.85+3509.52=8616.37. Combined 12-month interest 1115.19+866.68=1981.87. Lifetime interest 7232.35+6682.13=13914.48. First minimums 180+120=300. 12*250=3000; 10000-3000=7000; 10000/250=40. Inputs are labelled example rates and balances."
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
       }
     },
     {
@@ -1372,10 +1372,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Cent-rounded monthly interest is round(start_balance * annual_rate/12, 2). Minimum is max(round(0.03*start_balance, 2), 10). Payment is min(minimum, start_balance+interest). End balance is round(start_balance+interest-payment, 2). qa/figs/2026-12-10/draft-b/model.py runs that loop. Alberta fee pieces: 0.15*10000=1500; 0.15*250=37.50; 1500+250=1750. Combined balances 5106.85+3509.52=8616.37. Combined 12-month interest 1115.19+866.68=1981.87. Lifetime interest 7232.35+6682.13=13914.48. First minimums 180+120=300. 12*250=3000; 10000-3000=7000; 10000/250=40. Inputs are labelled example rates and balances."
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
       }
     },
     {
@@ -1388,9 +1388,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
       }
     },
@@ -1404,10 +1404,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Cent-rounded monthly interest is round(start_balance * annual_rate/12, 2). Minimum is max(round(0.03*start_balance, 2), 10). Payment is min(minimum, start_balance+interest). End balance is round(start_balance+interest-payment, 2). qa/figs/2026-12-10/draft-b/model.py runs that loop. Alberta fee pieces: 0.15*10000=1500; 0.15*250=37.50; 1500+250=1750. Combined balances 5106.85+3509.52=8616.37. Combined 12-month interest 1115.19+866.68=1981.87. Lifetime interest 7232.35+6682.13=13914.48. First minimums 180+120=300. 12*250=3000; 10000-3000=7000; 10000/250=40. Inputs are labelled example rates and balances."
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
       }
     },
     {
@@ -1420,10 +1420,10 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Cent-rounded monthly interest is round(start_balance * annual_rate/12, 2). Minimum is max(round(0.03*start_balance, 2), 10). Payment is min(minimum, start_balance+interest). End balance is round(start_balance+interest-payment, 2). qa/figs/2026-12-10/draft-b/model.py runs that loop. Alberta fee pieces: 0.15*10000=1500; 0.15*250=37.50; 1500+250=1750. Combined balances 5106.85+3509.52=8616.37. Combined 12-month interest 1115.19+866.68=1981.87. Lifetime interest 7232.35+6682.13=13914.48. First minimums 180+120=300. 12*250=3000; 10000-3000=7000; 10000/250=40. Inputs are labelled example rates and balances."
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
       }
     },
     {
@@ -1436,26 +1436,26 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "10% of the debt for a one-time settlement"
       }
     },
     {
-      "id": "2ab728d874a8",
-      "value": "$13,914.48",
-      "context": "In this illustration the minimum-payment path charges $13,914.48 of interest, and the labelled freeze charges none, so a fee has a wide gap to fill before it costs more than the interest.",
+      "id": "17a896b04ee0",
+      "value": "$13,914.43",
+      "context": "In this illustration the minimum-payment path charges $13,914.43 of interest, and the labelled freeze charges none, so a fee has a wide gap to fill before it costs more than the interest.",
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Cent-rounded monthly interest is round(start_balance * annual_rate/12, 2). Minimum is max(round(0.03*start_balance, 2), 10). Payment is min(minimum, start_balance+interest). End balance is round(start_balance+interest-payment, 2). qa/figs/2026-12-10/draft-b/model.py runs that loop. Alberta fee pieces: 0.15*10000=1500; 0.15*250=37.50; 1500+250=1750. Combined balances 5106.85+3509.52=8616.37. Combined 12-month interest 1115.19+866.68=1981.87. Lifetime interest 7232.35+6682.13=13914.48. First minimums 180+120=300. 12*250=3000; 10000-3000=7000; 10000/250=40. Inputs are labelled example rates and balances."
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
       }
     },
     {
@@ -1468,9 +1468,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "OPD interest reduced to 5%"
       }
     },
@@ -1484,9 +1484,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "OPD interest reduced to 5%"
       }
     },
@@ -1500,9 +1500,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "written report within 15 days"
       }
     },
@@ -1516,9 +1516,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "FCAC says you will usually repay 100% of the debts"
       }
     },
@@ -1532,9 +1532,9 @@
       "asOf": "2026-12-10",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
         "note": "debt-settlement upfront limit of $50"
       }
     }
