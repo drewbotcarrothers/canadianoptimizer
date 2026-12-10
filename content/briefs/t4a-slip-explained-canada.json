@@ -1,0 +1,19 @@
+{
+  "slug": "t4a-slip-explained-canada",
+  "title": "T4A Slip Explained: Box 020, 048 and Other Income Codes",
+  "family": "forms",
+  "category": "taxes",
+  "subcategory": "forms-slips",
+  "targetQuery": "t4a slip",
+  "secondaryQueries": ["t4a box 048", "t4a box 020", "t4a box 105 scholarship exemption", "who issues a t4a"],
+  "infoGain": "A code-to-line table dated December 10, 2026 from the CRA T4A page, plus a labelled illustration of one person with a box 048 fee and a box 105 scholarship. Following the part-time chart on the line 13010 page, a $2,400 illustration award and $900 of illustration tuition and materials produce a $1,400 exemption and $1,000 to report.",
+  "money": false,
+  "offers": [],
+  "ebook": "tax-guide",
+  "publishDate": "2026-12-10",
+  "agentChecks": {
+    "2a": { "pass": true, "by": "drafter a", "on": "2026-12-10", "note": "Direct answer under the hook and each question heading opens with the answer." },
+    "4a": { "pass": true, "by": "drafter a", "on": "2026-12-10", "note": "No invented quotes or experience. Sofia is the CRA's own example on the line 13010 page. Evan is a labelled illustration." },
+    "6a": { "pass": null, "by": "", "on": "", "note": "not a money page" }
+  }
+}
