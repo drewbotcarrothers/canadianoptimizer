@@ -646,8 +646,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "These pages are reference material for filing season. If you need the strategy behind a form — whether to claim, when to file, what it costs you — follow the link at the top of each guide to the hub where that decision lives.",
       "New form guides are added a few at a time, so check back during filing season.",
     ],
-    decisions: ["Which line or form does this amount go on?", "What does each box on this slip mean?", "Which mistakes on this form trigger a CRA letter?", "Where is the official form on Canada.ca?"],
-    startHere: [],
+    decisions: ["Which line or form does this amount go on?", "What does each box on this slip mean?", "Which T4 box is income, and which box is already inside it?", "Which T4A code is a pension, a fee for services, or a scholarship?", "Where is the official form on Canada.ca?"],
+    startHere: ["t4-slip-explained-canada", "t4a-slip-explained-canada"],
   },
   "real-estate/first-time-buyers": {
     intro: [
@@ -697,11 +697,11 @@ export const HUB_CONTENT: Record<string, HubContent> = {
   "real-estate/selling-downsizing": {
     intro: [
       "Selling a home raises its own questions: what the principal residence exemption covers, what selling costs to expect, and how to time a move or a downsize. This hub is for Canadians on the selling side of a transaction.",
-      "Guides in this hub will cover each step with the CRA and provincial rules linked. Until they're published, the Retirement hub's housing guide covers downsizing decisions and the landlords hub covers selling a property that isn't your principal residence.",
+      "Start with the seller's bill, line by line, then the downsizing page if the next question is tax, Old Age Security, and the cash left after buying a smaller home. The principal residence formula, a rental sale, and buyer land transfer tax live in their own guides and are linked rather than repeated.",
       "New guides are being added to this hub.",
     ],
-    decisions: ["Does the principal residence exemption cover my sale?", "What does selling cost?", "When should I downsize?", "What happens when I sell a former rental?"],
-    startHere: [],
+    decisions: ["What does selling a house cost, line by line?", "Does the principal residence exemption cover my sale?", "What happens to OAS and the next home's land transfer tax if I downsize?", "What happens when I sell a former rental?"],
+    startHere: ["cost-of-selling-a-house-canada", "downsizing-home-retirement-canada"],
   },
   "credit-cards/cash-back": {
     intro: [
@@ -736,8 +736,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "The guides explain what moves a score — utilization, payment history, new applications — and what doesn't. Rules come from the bureaus' own pages and the Financial Consumer Agency of Canada, and worked examples use labelled illustration balances.",
       "If you're choosing a first card, the no-fee, student and newcomer hub shows what you can qualify for.",
     ],
-    decisions: ["What actually moves my credit score?", "How much of my limit should I use?", "How do new applications affect my score?", "How do I rebuild after missed payments?"],
-    startHere: ["credit-score-canada-guide", "credit-card-utilization-applications-credit-score-canada", "best-secured-credit-cards-canada"],
+    decisions: ["What actually moves my credit score?", "How do I get my free credit report from both bureaus?", "How do I dispute an error on my credit report?", "How much of my limit should I use?", "How do I rebuild after missed payments?"],
+    startHere: ["free-credit-report-canada", "credit-report-error-dispute-canada", "credit-score-canada-guide", "credit-card-utilization-applications-credit-score-canada", "best-secured-credit-cards-canada"],
   },
   "credit-cards/premium-travel-perks": {
     intro: [
@@ -844,8 +844,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with debt payoff versus investing, which makes the comparison fair, then the consumer proposal versus bankruptcy guide if you need formal relief. Rules for insolvency link to the Office of the Superintendent of Bankruptcy, and examples use labelled illustration balances.",
       "Balance transfer cards are compared in the Credit Cards hub; credit scores are covered there too.",
     ],
-    decisions: ["Should I pay off debt or invest?", "Which debt should I pay first?", "Does my Canada Student Loan still charge interest?", "Would consolidation help?", "Consumer proposal or bankruptcy?"],
-    startHere: ["debt-payoff-vs-investing-canada", "canada-student-loan-repayment", "consumer-proposal-vs-bankruptcy-canada"],
+    decisions: ["Should I pay off debt or invest?", "Which debt should I pay first?", "Does my Canada Student Loan still charge interest?", "Would consolidation help?", "Is a debt management plan a consumer proposal?", "What can a collection agency do?", "Consumer proposal or bankruptcy?"],
+    startHere: ["debt-management-plan-canada", "debt-collection-rules-canada", "debt-payoff-vs-investing-canada", "canada-student-loan-repayment", "consumer-proposal-vs-bankruptcy-canada"],
   },
   "budgeting-saving/budgeting-systems": {
     intro: [
@@ -904,11 +904,11 @@ export const HUB_CONTENT: Record<string, HubContent> = {
   "earning-more/creator-online-income": {
     intro: [
       "Creator and online income — ad revenue, sponsorships, digital products, memberships — is real income with its own costs and rules. This hub is for Canadians earning, or planning to earn, online.",
-      "Guides in this hub will cover how each income stream works and what it takes to earn from it, with platform terms linked to the platform's own pages. Until they're published, the Side Hustles hub covers creator income alongside other extra income.",
+      "Start with the W-8BEN page if a US platform is asking for a tax certificate, and with the free-products page if a brand sent goods or a trip instead of a cheque. Platform terms are linked to the platform's own pages. The Side Hustles hub still covers creator income alongside other extra income.",
       "New guides are being added to this hub.",
     ],
-    decisions: ["How do creators actually earn?", "Which platform terms affect my income?", "Should I sell digital products?", "What does the CRA expect from online income?"],
-    startHere: [],
+    decisions: ["How do creators actually earn?", "Which treaty line goes on a W-8BEN?", "When is a free product income?", "Which platform terms affect my income?", "What does the CRA expect from online income?"],
+    startHere: ["w-8ben-form-canadians", "influencer-gifts-free-products-tax-canada"],
   },
   "insurance/life-insurance": {
     intro: [

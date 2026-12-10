@@ -166,7 +166,7 @@ const content = `<div class="container">
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/rental-property-tax-deductions-canada/">Rental property tax deductions: expenses, CCA, and recapture</a> &middot; <a href="/blog/principal-residence-exemption-canada/">Principal residence exemption: how it works and how to report a sale</a> &middot; <a href="/blog/primary-residence-vs-rental-property-canada/">Principal residence versus a rental</a> &middot; <a href="/blog/property-flipping-rule-canada/">The residential property flipping rule</a> &middot; <a href="/blog/capital-loss-carryforward-canada/">Capital loss carryforward</a> &middot; <a href="/blog/secondary-suite-house-hacking-canada/">Secondary suites: rent, tax, and financing rules</a></p>
+    <p><strong>Related:</strong> <a href="/blog/rental-property-tax-deductions-canada/">Rental property tax deductions: expenses, CCA, and recapture</a> &middot; <a href="/blog/principal-residence-exemption-canada/">Principal residence exemption: how it works and how to report a sale</a> &middot; <a href="/blog/primary-residence-vs-rental-property-canada/">Principal residence versus a rental</a> &middot; <a href="/blog/property-flipping-rule-canada/">The residential property flipping rule</a> &middot; <a href="/blog/capital-loss-carryforward-canada/">Capital loss carryforward</a> &middot; <a href="/blog/secondary-suite-house-hacking-canada/">Secondary suites: rent, tax, and financing rules</a> &middot; <a href="/blog/cost-of-selling-a-house-canada/">Seller costs on a house sale: commission, HST, and the penalty</a></p>
 
     ${batchFooter(D, 'Real Estate', disclaimer)}
 

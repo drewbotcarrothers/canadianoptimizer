@@ -1,0 +1,21 @@
+url: https://fcnb.ca/en/credit-reporting-agencies
+http_status: 200
+fetched_at: 2026-12-10T12:28:08Z
+bytes: 5471
+method: google-chrome --headless=new --dump-dom; status via curl -sI -L
+--- curl headers ---
+HTTP/1.1 200 OK
+Date: Thu, 10 Dec 2026 12:28:08 GMT
+Server: Apache/2.4.58 (Ubuntu)
+Cache-Control: must-revalidate, no-cache, private
+X-Drupal-Dynamic-Cache: HIT
+Content-language: en
+X-Content-Type-Options: nosniff
+X-Frame-Options: SAMEORIGIN
+Expires: Sun, 19 Nov 1978 05:00:00 GMT
+X-Generator: Drupal 11 (https://www.drupal.org)
+Content-Length: 52118
+Vary: Accept-Encoding
+Content-Type: text/html; charset=utf-8
+
+

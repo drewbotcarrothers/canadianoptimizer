@@ -1,0 +1,7 @@
+url: https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/check-errors.html
+http_status: 000
+fetched_at: 2026-12-10T12:14:53Z
+bytes: 17537
+method: google-chrome --headless=new --dump-dom; status via curl -sI -L
+--- curl headers ---
+

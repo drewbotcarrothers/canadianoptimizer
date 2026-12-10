@@ -1,0 +1,17 @@
+url: https://www.consumerprotectionbc.ca/consumer-help/credit-reporting/
+http_status: 200
+fetched_at: 2026-12-10T12:26:12Z
+bytes: 11853
+method: google-chrome --headless=new --dump-dom; status via curl -sI -L
+--- curl headers ---
+HTTP/1.1 200 OK
+Cache-Control: max-age=3, must-revalidate
+Content-Length: 94003
+Content-Type: text/html; charset=UTF-8
+Last-Modified: Thu, 10 Dec 2026 12:14:08 GMT
+Vary: Accept-Encoding, Cookie
+Server: 
+X-Powered-By: PHP/8.6.0
+Strict-Transport-Security: max-age=31536000
+X-Powered-By: ASP.NET
+Content-Security-Policy:      default-src 'self' 'unsafe-inline' blob: data:;     connect-src https: https://www.google-analytics.com https://translate.googleapis.com;     script-src 'unsafe-inline' 'unsafe-eval' https: data:;     frame-src https: https://www.google.com 'self' blob: data:;     font-src https: data: https://use.typekit.net;     img-src 'self' https://fonts.gstatic.com/ https://alb.reddit.com/ https://www.google.ca/ https://www.googletagmanager.com https://googleads.g.doubleclick.net/ ht
