@@ -1,0 +1,1048 @@
+{
+  "slug": "free-credit-report-canada",
+  "publishDate": "2026-12-10",
+  "figures": [
+    {
+      "id": "0d726d8d510e",
+      "value": "December 10, 2026",
+      "context": "This how-to sits in our credit scores and rebuilding hub and uses bureau and FCAC pages read on December 10, 2026.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [
+        "review-date"
+      ],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Review date is the day the cited pages were read, 2026-12-10. Recomputed in recheck.py as that calendar date."
+      }
+    },
+    {
+      "id": "7e51428ea8d5",
+      "value": "10",
+      "context": "Equifax's phone line requires a social insurance number and then mails the report in 5 to 10 days.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.equifax.ca/personal/education/credit-report/articles/-/learn/how-to-get-a-free-credit-report/",
+      "sourceName": "Equifax Canada: How to get a credit report for free",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Equifax how-to page read 2026-12-10 states this value. The page says three offices; the text names Halifax and Charlottetown, and Charlottetown hours end June 30, 2025."
+      }
+    },
+    {
+      "id": "7f115d99167b",
+      "value": "10",
+      "context": "Mail to Equifax uses the same 5 to 10 day window.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.equifax.ca/personal/education/credit-report/articles/-/learn/how-to-get-a-free-credit-report/",
+      "sourceName": "Equifax Canada: How to get a credit report for free",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Equifax how-to page read 2026-12-10 states this value. The page says three offices; the text names Halifax and Charlottetown, and Charlottetown hours end June 30, 2025."
+      }
+    },
+    {
+      "id": "2c1a3e358459",
+      "value": "300",
+      "context": "The FCAC says scores usually run from 300 to 900 and that the number you see can differ from the number a lender uses.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/credit-report-score-basics.html",
+      "sourceName": "Financial Consumer Agency of Canada: Credit report and score basics",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "FCAC basics page read 2026-12-10 states this value."
+      }
+    },
+    {
+      "id": "ba6f27a9ed71",
+      "value": "900",
+      "context": "The FCAC says scores usually run from 300 to 900 and that the number you see can differ from the number a lender uses.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/credit-report-score-basics.html",
+      "sourceName": "Financial Consumer Agency of Canada: Credit report and score basics",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "FCAC basics page read 2026-12-10 states this value."
+      }
+    },
+    {
+      "id": "0bb6de160abd",
+      "value": "10",
+      "context": "After the identity check, Equifax mails the report to your home address by Canada Post within 5 to 10 days.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.equifax.ca/personal/education/credit-report/articles/-/learn/how-to-get-a-free-credit-report/",
+      "sourceName": "Equifax Canada: How to get a credit report for free",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Equifax how-to page read 2026-12-10 states this value. The page says three offices; the text names Halifax and Charlottetown, and Charlottetown hours end June 30, 2025."
+      }
+    },
+    {
+      "id": "a62316bcc143",
+      "value": "90",
+      "context": "If neither piece shows the current address, add a document under 90 days old, such as a utility bill, phone bill or bank statement, and black out transactions.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.equifax.ca/personal/education/credit-report/articles/-/learn/how-to-get-a-free-credit-report/",
+      "sourceName": "Equifax Canada: How to get a credit report for free",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Equifax how-to page read 2026-12-10 states this value. The page says three offices; the text names Halifax and Charlottetown, and Charlottetown hours end June 30, 2025."
+      }
+    },
+    {
+      "id": "f7be6f47714c",
+      "value": "190",
+      "context": "Mail the package to Equifax Canada Co., National Consumer Relations, Box 190, Montreal, Quebec H1S 2Z2, and allow 5 to 10 days for delivery.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.equifax.ca/personal/education/credit-report/articles/-/learn/how-to-get-a-free-credit-report/",
+      "sourceName": "Equifax Canada: How to get a credit report for free",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Equifax how-to page read 2026-12-10 states this value. The page says three offices; the text names Halifax and Charlottetown, and Charlottetown hours end June 30, 2025."
+      }
+    },
+    {
+      "id": "6a3e250f0ef0",
+      "value": "10",
+      "context": "Mail the package to Equifax Canada Co., National Consumer Relations, Box 190, Montreal, Quebec H1S 2Z2, and allow 5 to 10 days for delivery.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.equifax.ca/personal/education/credit-report/articles/-/learn/how-to-get-a-free-credit-report/",
+      "sourceName": "Equifax Canada: How to get a credit report for free",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Equifax how-to page read 2026-12-10 states this value. The page says three offices; the text names Halifax and Charlottetown, and Charlottetown hours end June 30, 2025."
+      }
+    },
+    {
+      "id": "d020f7d52b76",
+      "value": "90",
+      "context": "Bring originals, not photocopies or photos of ID: one current photo ID and proof of address under 90 days old that arrived by mail.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.equifax.ca/personal/education/credit-report/articles/-/learn/how-to-get-a-free-credit-report/",
+      "sourceName": "Equifax Canada: How to get a credit report for free",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Equifax how-to page: in-person proof of address must be less than 90 days old and received by mail, with one photo ID. Equifax calls that at least two forms of identification."
+      }
+    },
+    {
+      "id": "3de1e0256af3",
+      "value": "December 10, 2026",
+      "context": "The page text read on December 10, 2026 names two of those offices.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [
+        "review-date"
+      ],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Review date is the day the cited pages were read, 2026-12-10. Recomputed in recheck.py as that calendar date."
+      }
+    },
+    {
+      "id": "ec159d267878",
+      "value": "1718",
+      "context": "Halifax is Lyle Tilley Davidson, Chartered Professional Accountants, 1718 Argyle Street, Suite 720, 9:00 am to 4:30 pm.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.equifax.ca/personal/education/credit-report/articles/-/learn/how-to-get-a-free-credit-report/",
+      "sourceName": "Equifax Canada: How to get a credit report for free",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Equifax how-to page read 2026-12-10 states this value. The page says three offices; the text names Halifax and Charlottetown, and Charlottetown hours end June 30, 2025."
+      }
+    },
+    {
+      "id": "d2446867894e",
+      "value": "720",
+      "context": "Halifax is Lyle Tilley Davidson, Chartered Professional Accountants, 1718 Argyle Street, Suite 720, 9:00 am to 4:30 pm.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.equifax.ca/personal/education/credit-report/articles/-/learn/how-to-get-a-free-credit-report/",
+      "sourceName": "Equifax Canada: How to get a credit report for free",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Equifax how-to page read 2026-12-10 states this value. The page says three offices; the text names Halifax and Charlottetown, and Charlottetown hours end June 30, 2025."
+      }
+    },
+    {
+      "id": "01d181e1f1ed",
+      "value": "00",
+      "context": "Halifax is Lyle Tilley Davidson, Chartered Professional Accountants, 1718 Argyle Street, Suite 720, 9:00 am to 4:30 pm.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.equifax.ca/personal/education/credit-report/articles/-/learn/how-to-get-a-free-credit-report/",
+      "sourceName": "Equifax Canada: How to get a credit report for free",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Equifax how-to page read 2026-12-10 states this value. The page says three offices; the text names Halifax and Charlottetown, and Charlottetown hours end June 30, 2025."
+      }
+    },
+    {
+      "id": "2eaefb2d56fd",
+      "value": "30",
+      "context": "Halifax is Lyle Tilley Davidson, Chartered Professional Accountants, 1718 Argyle Street, Suite 720, 9:00 am to 4:30 pm.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.equifax.ca/personal/education/credit-report/articles/-/learn/how-to-get-a-free-credit-report/",
+      "sourceName": "Equifax Canada: How to get a credit report for free",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Equifax how-to page read 2026-12-10 states this value. The page says three offices; the text names Halifax and Charlottetown, and Charlottetown hours end June 30, 2025."
+      }
+    },
+    {
+      "id": "7844056d0394",
+      "value": "155",
+      "context": "Charlottetown is BDO Canada LLP, 155 Belvedere Avenue, Suite 200, with hours printed only through June 30, 2025.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.equifax.ca/personal/education/credit-report/articles/-/learn/how-to-get-a-free-credit-report/",
+      "sourceName": "Equifax Canada: How to get a credit report for free",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Equifax how-to page read 2026-12-10 states this value. The page says three offices; the text names Halifax and Charlottetown, and Charlottetown hours end June 30, 2025."
+      }
+    },
+    {
+      "id": "64b170ff3c1d",
+      "value": "200",
+      "context": "Charlottetown is BDO Canada LLP, 155 Belvedere Avenue, Suite 200, with hours printed only through June 30, 2025.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.equifax.ca/personal/education/credit-report/articles/-/learn/how-to-get-a-free-credit-report/",
+      "sourceName": "Equifax Canada: How to get a credit report for free",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Equifax how-to page read 2026-12-10 states this value. The page says three offices; the text names Halifax and Charlottetown, and Charlottetown hours end June 30, 2025."
+      }
+    },
+    {
+      "id": "b97c4d7ff141",
+      "value": "June 30, 2025",
+      "context": "Charlottetown is BDO Canada LLP, 155 Belvedere Avenue, Suite 200, with hours printed only through June 30, 2025.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.equifax.ca/personal/education/credit-report/articles/-/learn/how-to-get-a-free-credit-report/",
+      "sourceName": "Equifax Canada: How to get a credit report for free",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Equifax how-to page read 2026-12-10 states this value. The page says three offices; the text names Halifax and Charlottetown, and Charlottetown hours end June 30, 2025."
+      }
+    },
+    {
+      "id": "b713725f27ae",
+      "value": "338",
+      "context": "Box 338, LCD1, Hamilton, Ontario L8L 7W2.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.transunion.ca/product/consumer-disclosure",
+      "sourceName": "TransUnion Canada: Your consumer disclosure",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "TransUnion consumer-disclosure page read 2026-12-10 states this value. Ontario in-person service ended July 1, 2026. PEI in-person service ended September 30, 2026."
+      }
+    },
+    {
+      "id": "f67d3c28d11f",
+      "value": "July 1, 2026",
+      "context": "In-person service in Ontario ended on July 1, 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.transunion.ca/product/consumer-disclosure",
+      "sourceName": "TransUnion Canada: Your consumer disclosure",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "TransUnion consumer-disclosure page read 2026-12-10 states this value. Ontario in-person service ended July 1, 2026. PEI in-person service ended September 30, 2026."
+      }
+    },
+    {
+      "id": "998d3843286e",
+      "value": "September 30, 2026",
+      "context": "Prince Edward Island in-person service ended on September 30, 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.transunion.ca/product/consumer-disclosure",
+      "sourceName": "TransUnion Canada: Your consumer disclosure",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "TransUnion consumer-disclosure page read 2026-12-10 states this value. Ontario in-person service ended July 1, 2026. PEI in-person service ended September 30, 2026."
+      }
+    },
+    {
+      "id": "3aa9e1ba29d0",
+      "value": "1718",
+      "context": "The page still lists a Halifax walk-in at Lyle Tilley Davidson, 1718 Argyle Street, Suite 720, 9 am to 5 pm Atlantic time on weekdays, for a copy of the disclosure only, and it asks for two pieces of identification.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.transunion.ca/product/consumer-disclosure",
+      "sourceName": "TransUnion Canada: Your consumer disclosure",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "TransUnion consumer-disclosure page read 2026-12-10 states this value. Ontario in-person service ended July 1, 2026. PEI in-person service ended September 30, 2026."
+      }
+    },
+    {
+      "id": "e29ddf1f6255",
+      "value": "720",
+      "context": "The page still lists a Halifax walk-in at Lyle Tilley Davidson, 1718 Argyle Street, Suite 720, 9 am to 5 pm Atlantic time on weekdays, for a copy of the disclosure only, and it asks for two pieces of identification.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.transunion.ca/product/consumer-disclosure",
+      "sourceName": "TransUnion Canada: Your consumer disclosure",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "TransUnion consumer-disclosure page read 2026-12-10 states this value. Ontario in-person service ended July 1, 2026. PEI in-person service ended September 30, 2026."
+      }
+    },
+    {
+      "id": "d75f8ffbdbf3",
+      "value": "10",
+      "context": "Did you know: Equifax prints a 5 to 10 day mail window to Box 190 in Montreal and requires a social insurance number on its phone line, while TransUnion mails every province's disclosure from one Hamilton post office box and does not print a delivery-day count on the consumer disclosure page read December 10, 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.equifax.ca/personal/education/credit-report/articles/-/learn/how-to-get-a-free-credit-report/",
+      "sourceName": "Equifax Canada: How to get a credit report for free",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Equifax how-to page read 2026-12-10 states this value. The page says three offices; the text names Halifax and Charlottetown, and Charlottetown hours end June 30, 2025."
+      }
+    },
+    {
+      "id": "98c92ee284ab",
+      "value": "190",
+      "context": "Did you know: Equifax prints a 5 to 10 day mail window to Box 190 in Montreal and requires a social insurance number on its phone line, while TransUnion mails every province's disclosure from one Hamilton post office box and does not print a delivery-day count on the consumer disclosure page read December 10, 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.equifax.ca/personal/education/credit-report/articles/-/learn/how-to-get-a-free-credit-report/",
+      "sourceName": "Equifax Canada: How to get a credit report for free",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Equifax how-to page read 2026-12-10 states this value. The page says three offices; the text names Halifax and Charlottetown, and Charlottetown hours end June 30, 2025."
+      }
+    },
+    {
+      "id": "4b005cfae5b2",
+      "value": "December 10, 2026",
+      "context": "Did you know: Equifax prints a 5 to 10 day mail window to Box 190 in Montreal and requires a social insurance number on its phone line, while TransUnion mails every province's disclosure from one Hamilton post office box and does not print a delivery-day count on the consumer disclosure page read December 10, 2026.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [
+        "review-date"
+      ],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Review date is the day the cited pages were read, 2026-12-10. Recomputed in recheck.py as that calendar date."
+      }
+    },
+    {
+      "id": "258bc15c17a3",
+      "value": "December 10, 2026",
+      "context": "How to request the free file, from Equifax and TransUnion pages and the FCAC order page, read December 10, 2026",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [
+        "review-date"
+      ],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Review date is the day the cited pages were read, 2026-12-10. Recomputed in recheck.py as that calendar date."
+      }
+    },
+    {
+      "id": "9b6cb772c86d",
+      "value": "10",
+      "context": "Report mailed within 5 to 10 days. 1-800-663-9980.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.equifax.ca/personal/education/credit-report/articles/-/learn/how-to-get-a-free-credit-report/",
+      "sourceName": "Equifax Canada: How to get a credit report for free",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Equifax how-to page read 2026-12-10 states this value. The page says three offices; the text names Halifax and Charlottetown, and Charlottetown hours end June 30, 2025."
+      }
+    },
+    {
+      "id": "100fe3cda44e",
+      "value": "90",
+      "context": "One must show the current address, or add a document under 90 days old.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.equifax.ca/personal/education/credit-report/articles/-/learn/how-to-get-a-free-credit-report/",
+      "sourceName": "Equifax Canada: How to get a credit report for free",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Equifax how-to page read 2026-12-10 states this value. The page says three offices; the text names Halifax and Charlottetown, and Charlottetown hours end June 30, 2025."
+      }
+    },
+    {
+      "id": "28bb04354481",
+      "value": "190",
+      "context": "Mail address Equifax Canada Co., National Consumer Relations, Box 190, Montreal, Quebec H1S 2Z2.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.equifax.ca/personal/education/credit-report/articles/-/learn/how-to-get-a-free-credit-report/",
+      "sourceName": "Equifax Canada: How to get a credit report for free",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Equifax how-to page read 2026-12-10 states this value. The page says three offices; the text names Halifax and Charlottetown, and Charlottetown hours end June 30, 2025."
+      }
+    },
+    {
+      "id": "b3b9d8f891de",
+      "value": "10",
+      "context": "Mail timing Allow 5 to 10 days.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.equifax.ca/personal/education/credit-report/articles/-/learn/how-to-get-a-free-credit-report/",
+      "sourceName": "Equifax Canada: How to get a credit report for free",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Equifax how-to page read 2026-12-10 states this value. The page says three offices; the text names Halifax and Charlottetown, and Charlottetown hours end June 30, 2025."
+      }
+    },
+    {
+      "id": "94d60b9c4937",
+      "value": "December 10, 2026",
+      "context": "In person on December 10, 2026 Page says three offices.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [
+        "review-date"
+      ],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Review date is the day the cited pages were read, 2026-12-10. Recomputed in recheck.py as that calendar date."
+      }
+    },
+    {
+      "id": "7ea54cbe5622",
+      "value": "00",
+      "context": "Text names Halifax (9:00 am to 4:30 pm) and Charlottetown (hours printed only through June 30, 2025).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.equifax.ca/personal/education/credit-report/articles/-/learn/how-to-get-a-free-credit-report/",
+      "sourceName": "Equifax Canada: How to get a credit report for free",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Equifax how-to page read 2026-12-10 states this value. The page says three offices; the text names Halifax and Charlottetown, and Charlottetown hours end June 30, 2025."
+      }
+    },
+    {
+      "id": "2839d497daea",
+      "value": "30",
+      "context": "Text names Halifax (9:00 am to 4:30 pm) and Charlottetown (hours printed only through June 30, 2025).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.equifax.ca/personal/education/credit-report/articles/-/learn/how-to-get-a-free-credit-report/",
+      "sourceName": "Equifax Canada: How to get a credit report for free",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Equifax how-to page read 2026-12-10 states this value. The page says three offices; the text names Halifax and Charlottetown, and Charlottetown hours end June 30, 2025."
+      }
+    },
+    {
+      "id": "070b77d395b8",
+      "value": "June 30, 2025",
+      "context": "Text names Halifax (9:00 am to 4:30 pm) and Charlottetown (hours printed only through June 30, 2025).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.equifax.ca/personal/education/credit-report/articles/-/learn/how-to-get-a-free-credit-report/",
+      "sourceName": "Equifax Canada: How to get a credit report for free",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Equifax how-to page read 2026-12-10 states this value. The page says three offices; the text names Halifax and Charlottetown, and Charlottetown hours end June 30, 2025."
+      }
+    },
+    {
+      "id": "ed0e3fed05cc",
+      "value": "July 1, 2026",
+      "context": "Ontario desks ended July 1, 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.transunion.ca/product/consumer-disclosure",
+      "sourceName": "TransUnion Canada: Your consumer disclosure",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "TransUnion consumer-disclosure page read 2026-12-10 states this value. Ontario in-person service ended July 1, 2026. PEI in-person service ended September 30, 2026."
+      }
+    },
+    {
+      "id": "03af3693675f",
+      "value": "September 30, 2026",
+      "context": "PEI ended September 30, 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.transunion.ca/product/consumer-disclosure",
+      "sourceName": "TransUnion Canada: Your consumer disclosure",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "TransUnion consumer-disclosure page read 2026-12-10 states this value. Ontario in-person service ended July 1, 2026. PEI in-person service ended September 30, 2026."
+      }
+    },
+    {
+      "id": "5b9b5a6d6292",
+      "value": "$2,000",
+      "context": "One illustration card has a limit of $2,000 and a balance of $400.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Labelled illustration in the post. The page does not present this amount as a bureau figure."
+      }
+    },
+    {
+      "id": "fd214ddad9b9",
+      "value": "$400",
+      "context": "One illustration card has a limit of $2,000 and a balance of $400.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Labelled illustration in the post. The page does not present this amount as a bureau figure."
+      }
+    },
+    {
+      "id": "7dcc2d1d2065",
+      "value": "10",
+      "context": "The FCAC says Equifax keeps open accounts that are paid as agreed for as long as they stay open, and closed accounts for up to 10 years.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/information-credit-report.html",
+      "sourceName": "Financial Consumer Agency of Canada: How long information stays on your credit report",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "FCAC retention page read 2026-12-10 states this period for this item. It is not averaged with a bureau page that prints a different clock."
+      }
+    },
+    {
+      "id": "6f333418a9c3",
+      "value": "20",
+      "context": "TransUnion keeps information for up to 20 years even after you close the account.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/information-credit-report.html",
+      "sourceName": "Financial Consumer Agency of Canada: How long information stays on your credit report",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "FCAC retention page read 2026-12-10 states this period for this item. It is not averaged with a bureau page that prints a different clock."
+      }
+    },
+    {
+      "id": "f66b8c7776be",
+      "value": "20",
+      "context": "TransUnion's dispute page is more precise on the adverse case: an account with no adverse information stays 20 years from the last date of activity, and an account that was not paid as agreed reports for 6 years from the first delinquency.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.transunion.ca/consumer/credit-disputes",
+      "sourceName": "TransUnion Canada: Credit file disputes",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "TransUnion dispute page read 2026-12-10 states this value for this claim."
+      }
+    },
+    {
+      "id": "b16fcdd4abf1",
+      "value": "10",
+      "context": "That 6-year sentence is not the same as the FCAC's \"up to 10 years\" for a closed account paid in full.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/information-credit-report.html",
+      "sourceName": "Financial Consumer Agency of Canada: How long information stays on your credit report",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "FCAC retention page read 2026-12-10 states this period for this item. It is not averaged with a bureau page that prints a different clock."
+      }
+    },
+    {
+      "id": "0565a100ea82",
+      "value": "December 10, 2026",
+      "context": "Both sentences were on the pages read on December 10, 2026.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [
+        "review-date"
+      ],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Review date is the day the cited pages were read, 2026-12-10. Recomputed in recheck.py as that calendar date."
+      }
+    },
+    {
+      "id": "9e47438db07d",
+      "value": "36",
+      "context": "Other FCAC periods, which match Equifax's dispute page on the items Equifax spells out: lender inquiries stay 3 years at Equifax (Equifax says 36 months, which is the same span) and 6 years at TransUnion.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.equifax.ca/personal/education/credit-report/articles/-/learn/what-information-is-in-a-credit-report/",
+      "sourceName": "Equifax Canada: What information is on a credit report",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Equifax what-is-on-a-report page read 2026-12-10: hard inquiries may remain 36 months."
+      }
+    },
+    {
+      "id": "c339487a64c2",
+      "value": "14",
+      "context": "A second bankruptcy stays 14 years.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/information-credit-report.html",
+      "sourceName": "Financial Consumer Agency of Canada: How long information stays on your credit report",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "FCAC retention page read 2026-12-10 states this period for this item. It is not averaged with a bureau page that prints a different clock."
+      }
+    },
+    {
+      "id": "ae6fe8ba12f1",
+      "value": "10",
+      "context": "TransUnion keeps them 7 years in Newfoundland and Labrador, Ontario and Quebec, and 10 years in Prince Edward Island.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/information-credit-report.html",
+      "sourceName": "Financial Consumer Agency of Canada: How long information stays on your credit report",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "FCAC retention page read 2026-12-10 states this period for this item. It is not averaged with a bureau page that prints a different clock."
+      }
+    },
+    {
+      "id": "6435978bc3bf",
+      "value": "36",
+      "context": "Equifax says hard inquiries may stay on the report for 36 months and can affect scores.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.equifax.ca/personal/education/credit-report/articles/-/learn/what-information-is-in-a-credit-report/",
+      "sourceName": "Equifax Canada: What information is on a credit report",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Equifax what-is-on-a-report page read 2026-12-10: hard inquiries may remain 36 months."
+      }
+    },
+    {
+      "id": "f86f4f2462ef",
+      "value": "14",
+      "context": "Its separate hard-inquiry page says shopping inquiries for the same type of loan, such as a mortgage, are generally counted as one inquiry for scoring when they fall inside a window of 14 to 45 days, depending on the scoring model, and that this exception does not apply to credit cards.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.equifax.ca/personal/education/credit-report/articles/-/learn/understanding-hard-inquiries-on-credit-report/",
+      "sourceName": "Equifax Canada: Hard inquiries on your credit report",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Equifax hard-inquiry page read 2026-12-10: rate-shopping window 14 to 45 days, and the exception does not apply to credit cards."
+      }
+    },
+    {
+      "id": "a08a0fbdf85e",
+      "value": "45",
+      "context": "Its separate hard-inquiry page says shopping inquiries for the same type of loan, such as a mortgage, are generally counted as one inquiry for scoring when they fall inside a window of 14 to 45 days, depending on the scoring model, and that this exception does not apply to credit cards.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.equifax.ca/personal/education/credit-report/articles/-/learn/understanding-hard-inquiries-on-credit-report/",
+      "sourceName": "Equifax Canada: Hard inquiries on your credit report",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Equifax hard-inquiry page read 2026-12-10: rate-shopping window 14 to 45 days, and the exception does not apply to credit cards."
+      }
+    },
+    {
+      "id": "d18061f231c6",
+      "value": "December 10, 2026",
+      "context": "Four pages read on December 10, 2026 state a rule that is easy to miss if you only read the bureau marketing line.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [
+        "review-date"
+      ],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Review date is the day the cited pages were read, 2026-12-10. Recomputed in recheck.py as that calendar date."
+      }
+    },
+    {
+      "id": "3e68952c7325",
+      "value": "June 30, 2026",
+      "context": "The Consumer Reporting Act page, updated June 30, 2026, says you can get a report from any agency online once a month at no charge.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/credit-reports",
+      "sourceName": "Ontario: Credit reports",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Ontario credit-reports page footer: Updated: June 30, 2026. The same page splits the free online monthly report from the Equifax/TransUnion online-monthly or phone-or-mail twice-yearly score path."
+      }
+    },
+    {
+      "id": "d38b292e7110",
+      "value": "$5",
+      "context": "Requests beyond what the Act prescribes may cost up to $5.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/credit-reports",
+      "sourceName": "Ontario: Credit reports",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Ontario credit-reports page, updated June 30, 2026, states this value."
+      }
+    },
+    {
+      "id": "6d7ec61d7ae4",
+      "value": "February 1, 2021",
+      "context": "The Autorité des marchés financiers, which has administered the Credit Assessment Agents Act since February 1, 2021, says there is no fee to view the report online and that you do not have to provide a credit card number.",
+      "kind": "sourced",
+      "sourceUrl": "https://lautorite.qc.ca/en/general-public/personal-finances/credit-report",
+      "sourceName": "Autorité des marchés financiers: Understanding your credit report",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "AMF credit-report page read 2026-12-10 states this value. A freeze is currently free of charge on that page."
+      }
+    },
+    {
+      "id": "8d6ee81178b5",
+      "value": "October 15, 2026",
+      "context": "The Act text used here is the Québec Official Publisher PDF, updated to October 15, 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.legisquebec.gouv.qc.ca/en/pdf/cs/A-8.2.pdf",
+      "sourceName": "Québec Official Publisher: Credit Assessment Agents Act (PDF updated to October 15, 2026)",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Québec Official Publisher PDF header: Updated to October 15, 2026. The HTML viewer said the document was not intact."
+      }
+    },
+    {
+      "id": "a97012e74a2b",
+      "value": "March 30, 2026",
+      "context": "Prince Edward Island's Consumer Reporting Act, in the office consolidation current to March 30, 2026, says the agency must disclose the file without charge on a written request during normal business hours.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.princeedwardisland.ca/sites/default/files/legislation/C-20-Consumer%20Reporting%20Act.pdf",
+      "sourceName": "Prince Edward Island: Consumer Reporting Act",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "PEI Consumer Reporting Act office consolidation current to March 30, 2026 states this value."
+      }
+    },
+    {
+      "id": "4722e97e4d1d",
+      "value": "December 10, 2026",
+      "context": "Equifax's request page does not spell out a parallel estate procedure in the text read on December 10, 2026.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [
+        "review-date"
+      ],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Review date is the day the cited pages were read, 2026-12-10. Recomputed in recheck.py as that calendar date."
+      }
+    },
+    {
+      "id": "224dbc39ef00",
+      "value": "10",
+      "context": "Equifax's page says to allow 5 to 10 days for a phone or mail request.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.equifax.ca/personal/education/credit-report/articles/-/learn/how-to-get-a-free-credit-report/",
+      "sourceName": "Equifax Canada: How to get a credit report for free",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Equifax how-to page read 2026-12-10 states this value. The page says three offices; the text names Halifax and Charlottetown, and Charlottetown hours end June 30, 2025."
+      }
+    },
+    {
+      "id": "b64051081b7c",
+      "value": "1718",
+      "context": "Both bureaus name Lyle Tilley Davidson at 1718 Argyle Street, Suite 720.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.equifax.ca/personal/education/credit-report/articles/-/learn/how-to-get-a-free-credit-report/",
+      "sourceName": "Equifax Canada: How to get a credit report for free",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Equifax how-to page read 2026-12-10 states this value. The page says three offices; the text names Halifax and Charlottetown, and Charlottetown hours end June 30, 2025."
+      }
+    },
+    {
+      "id": "e2f90378b683",
+      "value": "720",
+      "context": "Both bureaus name Lyle Tilley Davidson at 1718 Argyle Street, Suite 720.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.equifax.ca/personal/education/credit-report/articles/-/learn/how-to-get-a-free-credit-report/",
+      "sourceName": "Equifax Canada: How to get a credit report for free",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Equifax how-to page read 2026-12-10 states this value. The page says three offices; the text names Halifax and Charlottetown, and Charlottetown hours end June 30, 2025."
+      }
+    },
+    {
+      "id": "8767b52100bc",
+      "value": "00",
+      "context": "Equifax prints 9:00 am to 4:30 pm.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.equifax.ca/personal/education/credit-report/articles/-/learn/how-to-get-a-free-credit-report/",
+      "sourceName": "Equifax Canada: How to get a credit report for free",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Equifax how-to page read 2026-12-10 states this value. The page says three offices; the text names Halifax and Charlottetown, and Charlottetown hours end June 30, 2025."
+      }
+    },
+    {
+      "id": "9ea11eeaf2f2",
+      "value": "30",
+      "context": "Equifax prints 9:00 am to 4:30 pm.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.equifax.ca/personal/education/credit-report/articles/-/learn/how-to-get-a-free-credit-report/",
+      "sourceName": "Equifax Canada: How to get a credit report for free",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Equifax how-to page read 2026-12-10 states this value. The page says three offices; the text names Halifax and Charlottetown, and Charlottetown hours end June 30, 2025."
+      }
+    },
+    {
+      "id": "43300ef10610",
+      "value": "90",
+      "context": "Equifax asks for originals: one current photo ID and proof of address under 90 days old that arrived by mail, which it counts as at least two forms of identification.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.equifax.ca/personal/education/credit-report/articles/-/learn/how-to-get-a-free-credit-report/",
+      "sourceName": "Equifax Canada: How to get a credit report for free",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Equifax how-to page: in-person proof of address must be less than 90 days old and received by mail, with one photo ID. Equifax calls that at least two forms of identification."
+      }
+    },
+    {
+      "id": "dac305cd0252",
+      "value": "December 10, 2026",
+      "context": "On December 10, 2026 the Yukon laws PDF and the CanLII copy of the Nunavut Act did not return the statute text, so this article does not describe what those consolidations contain.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [
+        "review-date"
+      ],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 e (fresh, not the drafter)",
+        "note": "Review date is the day the cited pages were read, 2026-12-10. Recomputed in recheck.py as that calendar date."
+      }
+    }
+  ]
+}

@@ -736,8 +736,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "The guides explain what moves a score — utilization, payment history, new applications — and what doesn't. Rules come from the bureaus' own pages and the Financial Consumer Agency of Canada, and worked examples use labelled illustration balances.",
       "If you're choosing a first card, the no-fee, student and newcomer hub shows what you can qualify for.",
     ],
-    decisions: ["What actually moves my credit score?", "How much of my limit should I use?", "How do new applications affect my score?", "How do I rebuild after missed payments?"],
-    startHere: ["credit-score-canada-guide", "credit-card-utilization-applications-credit-score-canada", "best-secured-credit-cards-canada"],
+    decisions: ["What actually moves my credit score?", "How do I get my free credit report from both bureaus?", "How do I dispute an error on my credit report?", "How much of my limit should I use?", "How do I rebuild after missed payments?"],
+    startHere: ["free-credit-report-canada", "credit-report-error-dispute-canada", "credit-score-canada-guide", "credit-card-utilization-applications-credit-score-canada", "best-secured-credit-cards-canada"],
   },
   "credit-cards/premium-travel-perks": {
     intro: [
