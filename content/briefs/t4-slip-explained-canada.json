@@ -1,0 +1,19 @@
+{
+  "slug": "t4-slip-explained-canada",
+  "title": "T4 Slip Explained: What Every Box Means on Your Canadian Tax Return",
+  "family": "forms",
+  "category": "taxes",
+  "subcategory": "forms-slips",
+  "targetQuery": "t4 slip explained",
+  "secondaryQueries": ["t4 box 14", "t4 box 16 cpp", "t4 slip deadline", "two t4 slips cpp overpayment"],
+  "infoGain": "A box-to-line-to-check table from the CRA T4 page and RC4120 as read on December 10, 2026, plus a labelled illustration of two 2025 T4s whose box 16 amounts total $4,900, which is $865.90 above the published 2025 employee CPP maximum of $4,034.10.",
+  "money": false,
+  "offers": [],
+  "ebook": "tax-guide",
+  "publishDate": "2026-12-10",
+  "agentChecks": {
+    "2a": { "pass": true, "by": "drafter a", "on": "2026-12-10", "note": "Direct answer under the hook and each question heading opens with the answer." },
+    "4a": { "pass": true, "by": "drafter a", "on": "2026-12-10", "note": "No invented quotes, experience, tests or review claims. Nadia is a labelled illustration." },
+    "6a": { "pass": null, "by": "", "on": "", "note": "not a money page" }
+  }
+}
