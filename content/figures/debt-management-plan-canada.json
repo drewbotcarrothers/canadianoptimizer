@@ -1,0 +1,1542 @@
+{
+  "slug": "debt-management-plan-canada",
+  "publishDate": "2026-12-10",
+  "figures": [
+    {
+      "id": "e444b0f726ce",
+      "value": "$10,000",
+      "context": "In the labelled illustration below, minimum payments on $10,000 at the assumed rates still leave $8,616.37 owing after 12 months.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
+      }
+    },
+    {
+      "id": "7b0394ef3f9f",
+      "value": "$8,616.37",
+      "context": "In the labelled illustration below, minimum payments on $10,000 at the assumed rates still leave $8,616.37 owing after 12 months.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
+      }
+    },
+    {
+      "id": "91c230b8ad7f",
+      "value": "12",
+      "context": "In the labelled illustration below, minimum payments on $10,000 at the assumed rates still leave $8,616.37 owing after 12 months.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
+      }
+    },
+    {
+      "id": "a4d01b4bd512",
+      "value": "$250",
+      "context": "A labelled $250 payment at a labelled zero-interest freeze clears $10,000 in 40 months, before any agency fee.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
+      }
+    },
+    {
+      "id": "88fd85c3dfd7",
+      "value": "$10,000",
+      "context": "A labelled $250 payment at a labelled zero-interest freeze clears $10,000 in 40 months, before any agency fee.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
+      }
+    },
+    {
+      "id": "c677acbf383f",
+      "value": "40",
+      "context": "A labelled $250 payment at a labelled zero-interest freeze clears $10,000 in 40 months, before any agency fee.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
+      }
+    },
+    {
+      "id": "c1b3103bceae",
+      "value": "100%",
+      "context": "You will usually have to repay 100% of the debts in the plan.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-help.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "FCAC says you will usually repay 100% of the debts"
+      }
+    },
+    {
+      "id": "b1ea142c0c8b",
+      "value": "$50",
+      "context": "The page says a debt settlement agency is not allowed to ask for more than $50 upfront before you sign a services agreement or make your first debt payment, to charge more than 10% of your debt for a one-time settlement payment, or to charge more than 15% of your debt for each debt payment in a series.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/stop-collection-agency-calls",
+      "sourceName": "Government of Ontario",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "debt-settlement upfront limit of $50"
+      }
+    },
+    {
+      "id": "d9966a0722d8",
+      "value": "10%",
+      "context": "The page says a debt settlement agency is not allowed to ask for more than $50 upfront before you sign a services agreement or make your first debt payment, to charge more than 10% of your debt for a one-time settlement payment, or to charge more than 15% of your debt for each debt payment in a series.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/stop-collection-agency-calls",
+      "sourceName": "Government of Ontario",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "10% one-time settlement cap"
+      }
+    },
+    {
+      "id": "c2e08a5c72ec",
+      "value": "15%",
+      "context": "The page says a debt settlement agency is not allowed to ask for more than $50 upfront before you sign a services agreement or make your first debt payment, to charge more than 10% of your debt for a one-time settlement payment, or to charge more than 15% of your debt for each debt payment in a series.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/stop-collection-agency-calls",
+      "sourceName": "Government of Ontario",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "15% of the debt for each payment in a series"
+      }
+    },
+    {
+      "id": "f5160c84fc7d",
+      "value": "15%",
+      "context": "For a repayment agreement with a schedule of payments, the tips say the one-time administration fee cannot be more than the average monthly payment set out in the agreement, and the agency can also charge 15% of the gross amount of the payments received from you for distribution to your creditors.",
+      "kind": "sourced",
+      "sourceUrl": "https://open.alberta.ca/dataset/6ae58d1b-6d85-40f7-91e7-886b60329bb8/resource/ecc5bdb2-dcf3-41bb-8d31-52b35ca33af0/download/sa-bill-collection-and-debt-repayment-2022-10.pdf",
+      "sourceName": "Service Alberta",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "15% of payments received for distribution"
+      }
+    },
+    {
+      "id": "04d55d162c26",
+      "value": "10%",
+      "context": "A one-time settlement that you accept can carry a single fee of no more than 10% of the debt owed, and only after that settlement is negotiated.",
+      "kind": "sourced",
+      "sourceUrl": "https://open.alberta.ca/dataset/6ae58d1b-6d85-40f7-91e7-886b60329bb8/resource/ecc5bdb2-dcf3-41bb-8d31-52b35ca33af0/download/sa-bill-collection-and-debt-repayment-2022-10.pdf",
+      "sourceName": "Service Alberta",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "10% of the debt for a one-time settlement"
+      }
+    },
+    {
+      "id": "0f68f555bbba",
+      "value": "December 10, 2026",
+      "context": "The pages read on December 10, 2026 do not agree on one national clock, so this section quotes each publisher separately.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "review date written by this page, not a figure from a publisher"
+      }
+    },
+    {
+      "id": "8df29ba08a64",
+      "value": "30%",
+      "context": "The same page says a score can be rebuilt by paying creditors on time, using less than 30% of available credit, and keeping those habits.",
+      "kind": "sourced",
+      "sourceUrl": "https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/en/you-owe-money/compare-debt-solutions",
+      "sourceName": "Office of the Superintendent of Bankruptcy",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "less than 30% of available credit"
+      }
+    },
+    {
+      "id": "a9dc96590880",
+      "value": "December 10, 2026",
+      "context": "Debt management plan, consumer proposal and consolidation loan, from OSB and FCAC pages read on December 10, 2026",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "review date written by this page, not a figure from a publisher"
+      }
+    },
+    {
+      "id": "fe6338d2e21c",
+      "value": "3%",
+      "context": "The balances, the two interest rates, the 3% minimum and the $250 payment were chosen so the arithmetic is exact.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
+      }
+    },
+    {
+      "id": "d781e55bd26e",
+      "value": "$250",
+      "context": "The balances, the two interest rates, the 3% minimum and the $250 payment were chosen so the arithmetic is exact.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
+      }
+    },
+    {
+      "id": "5dabec7c08a1",
+      "value": "$6,000",
+      "context": "Labelled illustration, not a creditor offer: $6,000 at an assumed 19.99% and $4,000 at an assumed 22.99%, with an assumed minimum of 3% of the starting balance each month, still owe $8,616.37 after 12 months and have cost $1,981.87 in interest.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
+      }
+    },
+    {
+      "id": "e73460af92fc",
+      "value": "19.99%",
+      "context": "Labelled illustration, not a creditor offer: $6,000 at an assumed 19.99% and $4,000 at an assumed 22.99%, with an assumed minimum of 3% of the starting balance each month, still owe $8,616.37 after 12 months and have cost $1,981.87 in interest.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
+      }
+    },
+    {
+      "id": "e44c1426d142",
+      "value": "$4,000",
+      "context": "Labelled illustration, not a creditor offer: $6,000 at an assumed 19.99% and $4,000 at an assumed 22.99%, with an assumed minimum of 3% of the starting balance each month, still owe $8,616.37 after 12 months and have cost $1,981.87 in interest.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
+      }
+    },
+    {
+      "id": "28a463ef073d",
+      "value": "22.99%",
+      "context": "Labelled illustration, not a creditor offer: $6,000 at an assumed 19.99% and $4,000 at an assumed 22.99%, with an assumed minimum of 3% of the starting balance each month, still owe $8,616.37 after 12 months and have cost $1,981.87 in interest.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
+      }
+    },
+    {
+      "id": "78c8e99abe65",
+      "value": "3%",
+      "context": "Labelled illustration, not a creditor offer: $6,000 at an assumed 19.99% and $4,000 at an assumed 22.99%, with an assumed minimum of 3% of the starting balance each month, still owe $8,616.37 after 12 months and have cost $1,981.87 in interest.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
+      }
+    },
+    {
+      "id": "1f0b3f8a5bce",
+      "value": "$8,616.37",
+      "context": "Labelled illustration, not a creditor offer: $6,000 at an assumed 19.99% and $4,000 at an assumed 22.99%, with an assumed minimum of 3% of the starting balance each month, still owe $8,616.37 after 12 months and have cost $1,981.87 in interest.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
+      }
+    },
+    {
+      "id": "59ec3de12eaf",
+      "value": "12",
+      "context": "Labelled illustration, not a creditor offer: $6,000 at an assumed 19.99% and $4,000 at an assumed 22.99%, with an assumed minimum of 3% of the starting balance each month, still owe $8,616.37 after 12 months and have cost $1,981.87 in interest.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
+      }
+    },
+    {
+      "id": "28dd257bff6f",
+      "value": "$1,981.87",
+      "context": "Labelled illustration, not a creditor offer: $6,000 at an assumed 19.99% and $4,000 at an assumed 22.99%, with an assumed minimum of 3% of the starting balance each month, still owe $8,616.37 after 12 months and have cost $1,981.87 in interest.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
+      }
+    },
+    {
+      "id": "8ff384b13ada",
+      "value": "0%",
+      "context": "A labelled debt management plan that freezes interest at 0% and takes $250 a month clears the same $10,000 in 40 months with $0 of interest, before any agency fee.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
+      }
+    },
+    {
+      "id": "7aa2d40492e4",
+      "value": "$250",
+      "context": "A labelled debt management plan that freezes interest at 0% and takes $250 a month clears the same $10,000 in 40 months with $0 of interest, before any agency fee.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
+      }
+    },
+    {
+      "id": "3cd9f66b6dae",
+      "value": "$10,000",
+      "context": "A labelled debt management plan that freezes interest at 0% and takes $250 a month clears the same $10,000 in 40 months with $0 of interest, before any agency fee.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
+      }
+    },
+    {
+      "id": "fd345241ef12",
+      "value": "40",
+      "context": "A labelled debt management plan that freezes interest at 0% and takes $250 a month clears the same $10,000 in 40 months with $0 of interest, before any agency fee.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
+      }
+    },
+    {
+      "id": "1a84c47b350f",
+      "value": "$0",
+      "context": "A labelled debt management plan that freezes interest at 0% and takes $250 a month clears the same $10,000 in 40 months with $0 of interest, before any agency fee.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
+      }
+    },
+    {
+      "id": "2355519d74e8",
+      "value": "$10,000",
+      "context": "On Service Alberta's fee description, if $10,000 is the gross amount received for distribution and the average monthly payment in the agreement is $250, the administration fee cannot exceed $250 and 15% of the $10,000 is $1,500, so the fee ceiling on that illustration is $1,750.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
+      }
+    },
+    {
+      "id": "9355c304eebe",
+      "value": "$250,",
+      "context": "On Service Alberta's fee description, if $10,000 is the gross amount received for distribution and the average monthly payment in the agreement is $250, the administration fee cannot exceed $250 and 15% of the $10,000 is $1,500, so the fee ceiling on that illustration is $1,750.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
+      }
+    },
+    {
+      "id": "eaf16dc5151d",
+      "value": "$250",
+      "context": "On Service Alberta's fee description, if $10,000 is the gross amount received for distribution and the average monthly payment in the agreement is $250, the administration fee cannot exceed $250 and 15% of the $10,000 is $1,500, so the fee ceiling on that illustration is $1,750.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
+      }
+    },
+    {
+      "id": "91048adcbc24",
+      "value": "15%",
+      "context": "On Service Alberta's fee description, if $10,000 is the gross amount received for distribution and the average monthly payment in the agreement is $250, the administration fee cannot exceed $250 and 15% of the $10,000 is $1,500, so the fee ceiling on that illustration is $1,750.",
+      "kind": "sourced",
+      "sourceUrl": "https://open.alberta.ca/dataset/6ae58d1b-6d85-40f7-91e7-886b60329bb8/resource/ecc5bdb2-dcf3-41bb-8d31-52b35ca33af0/download/sa-bill-collection-and-debt-repayment-2022-10.pdf",
+      "sourceName": "Service Alberta",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "15% of payments received for distribution"
+      }
+    },
+    {
+      "id": "36da03c1ec73",
+      "value": "$1,500,",
+      "context": "On Service Alberta's fee description, if $10,000 is the gross amount received for distribution and the average monthly payment in the agreement is $250, the administration fee cannot exceed $250 and 15% of the $10,000 is $1,500, so the fee ceiling on that illustration is $1,750.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
+      }
+    },
+    {
+      "id": "39cfe5c1c3c7",
+      "value": "$1,750",
+      "context": "On Service Alberta's fee description, if $10,000 is the gross amount received for distribution and the average monthly payment in the agreement is $250, the administration fee cannot exceed $250 and 15% of the $10,000 is $1,500, so the fee ceiling on that illustration is $1,750.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
+      }
+    },
+    {
+      "id": "0b6d2874a4d0",
+      "value": "3%",
+      "context": "The assumed minimum is the greater of 3% of that starting balance, also rounded to the cent, and $10.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
+      }
+    },
+    {
+      "id": "e5f768388290",
+      "value": "$10",
+      "context": "The assumed minimum is the greater of 3% of that starting balance, also rounded to the cent, and $10.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
+      }
+    },
+    {
+      "id": "b2c4f50f9e51",
+      "value": "3%",
+      "context": "The 3% is not a legal minimum.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
+      }
+    },
+    {
+      "id": "182d2e9d8d11",
+      "value": "19.99%",
+      "context": "The 19.99% and 22.99% rates are not copied from a card agreement.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
+      }
+    },
+    {
+      "id": "70da94933e05",
+      "value": "22.99%",
+      "context": "The 19.99% and 22.99% rates are not copied from a card agreement.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
+      }
+    },
+    {
+      "id": "0c988f9f4620",
+      "value": "$6,000",
+      "context": "On the $6,000 balance at 19.99%, the first month's interest is $99.95 and the minimum is $180, so the balance becomes $5,919.95.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
+      }
+    },
+    {
+      "id": "8579ca9cffa4",
+      "value": "19.99%",
+      "context": "On the $6,000 balance at 19.99%, the first month's interest is $99.95 and the minimum is $180, so the balance becomes $5,919.95.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
+      }
+    },
+    {
+      "id": "40cb99811766",
+      "value": "$99.95",
+      "context": "On the $6,000 balance at 19.99%, the first month's interest is $99.95 and the minimum is $180, so the balance becomes $5,919.95.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
+      }
+    },
+    {
+      "id": "54bd86c10023",
+      "value": "$180,",
+      "context": "On the $6,000 balance at 19.99%, the first month's interest is $99.95 and the minimum is $180, so the balance becomes $5,919.95.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
+      }
+    },
+    {
+      "id": "8139d0d5f2c1",
+      "value": "$5,919.95",
+      "context": "On the $6,000 balance at 19.99%, the first month's interest is $99.95 and the minimum is $180, so the balance becomes $5,919.95.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
+      }
+    },
+    {
+      "id": "526b2d88b142",
+      "value": "12",
+      "context": "After 12 months the balance is $5,106.85 and the interest charged over those months is $1,115.19.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
+      }
+    },
+    {
+      "id": "7953dcd5df58",
+      "value": "$5,106.85",
+      "context": "After 12 months the balance is $5,106.85 and the interest charged over those months is $1,115.19.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
+      }
+    },
+    {
+      "id": "e110f3a3641b",
+      "value": "$1,115.19",
+      "context": "After 12 months the balance is $5,106.85 and the interest charged over those months is $1,115.19.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
+      }
+    },
+    {
+      "id": "05b16a5e7c09",
+      "value": "265",
+      "context": "Paying only that minimum, the balance reaches zero in month 265, and the interest charged over the whole run is $7,232.34.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py. Month 265 is card A at 19.99% on $6,000; month 282 is card B at 22.99% on $4,000. Both clear. Lifetime interest 7232.34 and 6682.09."
+      }
+    },
+    {
+      "id": "ac2ada246a28",
+      "value": "$7,232.34",
+      "context": "Paying only that minimum, the balance reaches zero in month 265, and the interest charged over the whole run is $7,232.34.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
+      }
+    },
+    {
+      "id": "ddbca4933791",
+      "value": "$4,000",
+      "context": "On the $4,000 balance at 22.99%, the first month's interest is $76.63 and the minimum is $120, so the balance becomes $3,956.63.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
+      }
+    },
+    {
+      "id": "1c69cbb09c1b",
+      "value": "22.99%",
+      "context": "On the $4,000 balance at 22.99%, the first month's interest is $76.63 and the minimum is $120, so the balance becomes $3,956.63.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
+      }
+    },
+    {
+      "id": "4b14153c1c94",
+      "value": "$76.63",
+      "context": "On the $4,000 balance at 22.99%, the first month's interest is $76.63 and the minimum is $120, so the balance becomes $3,956.63.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
+      }
+    },
+    {
+      "id": "ff66de67546e",
+      "value": "$120,",
+      "context": "On the $4,000 balance at 22.99%, the first month's interest is $76.63 and the minimum is $120, so the balance becomes $3,956.63.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
+      }
+    },
+    {
+      "id": "a4c129d16d96",
+      "value": "$3,956.63",
+      "context": "On the $4,000 balance at 22.99%, the first month's interest is $76.63 and the minimum is $120, so the balance becomes $3,956.63.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
+      }
+    },
+    {
+      "id": "1b192a2aaae2",
+      "value": "12",
+      "context": "After 12 months the balance is $3,509.52 and the interest charged is $866.68.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
+      }
+    },
+    {
+      "id": "66571d306e29",
+      "value": "$3,509.52",
+      "context": "After 12 months the balance is $3,509.52 and the interest charged is $866.68.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
+      }
+    },
+    {
+      "id": "6e2583e9e2eb",
+      "value": "$866.68",
+      "context": "After 12 months the balance is $3,509.52 and the interest charged is $866.68.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
+      }
+    },
+    {
+      "id": "6a0225fcb8c4",
+      "value": "282",
+      "context": "The balance reaches zero in month 282, and the interest charged over the whole run is $6,682.09.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py. Month 265 is card A at 19.99% on $6,000; month 282 is card B at 22.99% on $4,000. Both clear. Lifetime interest 7232.34 and 6682.09."
+      }
+    },
+    {
+      "id": "bd2dcaf8126b",
+      "value": "$6,682.09",
+      "context": "The balance reaches zero in month 282, and the interest charged over the whole run is $6,682.09.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
+      }
+    },
+    {
+      "id": "be45ed1ee0c8",
+      "value": "$300",
+      "context": "Together, the first month's minimums are $300.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
+      }
+    },
+    {
+      "id": "85609887ce7c",
+      "value": "12",
+      "context": "After 12 months the two balances add to $8,616.37 and the interest charged adds to $1,981.87.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
+      }
+    },
+    {
+      "id": "124370e17b6f",
+      "value": "$8,616.37",
+      "context": "After 12 months the two balances add to $8,616.37 and the interest charged adds to $1,981.87.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
+      }
+    },
+    {
+      "id": "9027f8901a2c",
+      "value": "$1,981.87",
+      "context": "After 12 months the two balances add to $8,616.37 and the interest charged adds to $1,981.87.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
+      }
+    },
+    {
+      "id": "48b97cc3d4a1",
+      "value": "$13,914.43",
+      "context": "If each card is left on its own minimum until it is gone, the interest charged on the two cards adds to $13,914.43, and the second card is still running in month 282.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
+      }
+    },
+    {
+      "id": "d607bcbf0d44",
+      "value": "282",
+      "context": "If each card is left on its own minimum until it is gone, the interest charged on the two cards adds to $13,914.43, and the second card is still running in month 282.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py. Month 265 is card A at 19.99% on $6,000; month 282 is card B at 22.99% on $4,000. Both clear. Lifetime interest 7232.34 and 6682.09."
+      }
+    },
+    {
+      "id": "4e91f8ce3ee9",
+      "value": "$10,000",
+      "context": "Illustration: the same $10,000 on a labelled plan, then an Alberta fee ceiling",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
+      }
+    },
+    {
+      "id": "dada23b545d1",
+      "value": "0%",
+      "context": "Assume both creditors accept a freeze at 0% interest and a single payment of $250 a month, and that the whole $10,000 is in the plan.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
+      }
+    },
+    {
+      "id": "c59ce823943b",
+      "value": "$250",
+      "context": "Assume both creditors accept a freeze at 0% interest and a single payment of $250 a month, and that the whole $10,000 is in the plan.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
+      }
+    },
+    {
+      "id": "a6d683369548",
+      "value": "$10,000",
+      "context": "Assume both creditors accept a freeze at 0% interest and a single payment of $250 a month, and that the whole $10,000 is in the plan.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
+      }
+    },
+    {
+      "id": "6012b48114ae",
+      "value": "$250",
+      "context": "At $250 a month, $10,000 takes 40 months, which is inside the OSB's 1-to-5-year range and is not guaranteed by it.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
+      }
+    },
+    {
+      "id": "3c64941b1f47",
+      "value": "$10,000",
+      "context": "At $250 a month, $10,000 takes 40 months, which is inside the OSB's 1-to-5-year range and is not guaranteed by it.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
+      }
+    },
+    {
+      "id": "609fa500d2b4",
+      "value": "40",
+      "context": "At $250 a month, $10,000 takes 40 months, which is inside the OSB's 1-to-5-year range and is not guaranteed by it.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
+      }
+    },
+    {
+      "id": "8cfb2776f7b7",
+      "value": "$0",
+      "context": "Interest charged on the plan, under the freeze assumption, is $0.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
+      }
+    },
+    {
+      "id": "461164182ce1",
+      "value": "12",
+      "context": "After 12 payments of $250, $3,000 has been paid and $7,000 remains.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
+      }
+    },
+    {
+      "id": "8126b7f20e3c",
+      "value": "$250,",
+      "context": "After 12 payments of $250, $3,000 has been paid and $7,000 remains.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
+      }
+    },
+    {
+      "id": "dc94e9cd5263",
+      "value": "$3,000",
+      "context": "After 12 payments of $250, $3,000 has been paid and $7,000 remains.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
+      }
+    },
+    {
+      "id": "c0fc3a2da596",
+      "value": "$7,000",
+      "context": "After 12 payments of $250, $3,000 has been paid and $7,000 remains.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
+      }
+    },
+    {
+      "id": "9a597a433710",
+      "value": "$250,",
+      "context": "If that average is $250, the administration fee cannot exceed $250.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
+      }
+    },
+    {
+      "id": "8f9a865a557b",
+      "value": "$250",
+      "context": "If that average is $250, the administration fee cannot exceed $250.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
+      }
+    },
+    {
+      "id": "ee3ce0019f5e",
+      "value": "15%",
+      "context": "The agency can also charge 15% of the gross amount of the payments received for distribution to creditors.",
+      "kind": "sourced",
+      "sourceUrl": "https://open.alberta.ca/dataset/6ae58d1b-6d85-40f7-91e7-886b60329bb8/resource/ecc5bdb2-dcf3-41bb-8d31-52b35ca33af0/download/sa-bill-collection-and-debt-repayment-2022-10.pdf",
+      "sourceName": "Service Alberta",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "15% of payments received for distribution"
+      }
+    },
+    {
+      "id": "be180f978b13",
+      "value": "$10,000,",
+      "context": "If that gross amount is $10,000, 15% is $1,500, which is $37.50 on each $250 received for distribution across 40 payments.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
+      }
+    },
+    {
+      "id": "0d7c5f7ea6f0",
+      "value": "15%",
+      "context": "If that gross amount is $10,000, 15% is $1,500, which is $37.50 on each $250 received for distribution across 40 payments.",
+      "kind": "sourced",
+      "sourceUrl": "https://open.alberta.ca/dataset/6ae58d1b-6d85-40f7-91e7-886b60329bb8/resource/ecc5bdb2-dcf3-41bb-8d31-52b35ca33af0/download/sa-bill-collection-and-debt-repayment-2022-10.pdf",
+      "sourceName": "Service Alberta",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "15% of payments received for distribution"
+      }
+    },
+    {
+      "id": "7e7a1975cb1e",
+      "value": "$1,500,",
+      "context": "If that gross amount is $10,000, 15% is $1,500, which is $37.50 on each $250 received for distribution across 40 payments.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
+      }
+    },
+    {
+      "id": "0b8a40df266f",
+      "value": "$37.50",
+      "context": "If that gross amount is $10,000, 15% is $1,500, which is $37.50 on each $250 received for distribution across 40 payments.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
+      }
+    },
+    {
+      "id": "c9a382b4c2ea",
+      "value": "$250",
+      "context": "If that gross amount is $10,000, 15% is $1,500, which is $37.50 on each $250 received for distribution across 40 payments.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "labelled illustration input, or the month-12 checkpoint chosen for the illustration"
+      }
+    },
+    {
+      "id": "c5ef388abb71",
+      "value": "40",
+      "context": "If that gross amount is $10,000, 15% is $1,500, which is $37.50 on each $250 received for distribution across 40 payments.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
+      }
+    },
+    {
+      "id": "e3d49d82ebb5",
+      "value": "$1,750",
+      "context": "The two pieces add to $1,750.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
+      }
+    },
+    {
+      "id": "4bb340732a40",
+      "value": "10%",
+      "context": "A one-time settlement uses the tips' other cap, 10% of the debt owed, and this illustration is not a settlement.",
+      "kind": "sourced",
+      "sourceUrl": "https://open.alberta.ca/dataset/6ae58d1b-6d85-40f7-91e7-886b60329bb8/resource/ecc5bdb2-dcf3-41bb-8d31-52b35ca33af0/download/sa-bill-collection-and-debt-repayment-2022-10.pdf",
+      "sourceName": "Service Alberta",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "10% of the debt for a one-time settlement"
+      }
+    },
+    {
+      "id": "17a896b04ee0",
+      "value": "$13,914.43",
+      "context": "In this illustration the minimum-payment path charges $13,914.43 of interest, and the labelled freeze charges none, so a fee has a wide gap to fill before it costs more than the interest.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Independent decimal half-up loop in qa/figs/2026-12-10/checker-b/recheck.py: interest = round(start * annual/12, 2), minimum = max(round(0.03*start, 2), 10), payment = min(minimum, start+interest). Card A lifetime interest 7232.34 over 265 months; card B 6682.09 over 282 months; combined 13914.43. Float rounding in the drafter model was 1 to 4 cents high on the lifetime totals and was replaced. 12-month balances and interest matched. 10000/250=40; 0.15*10000=1500; 1500/40=37.50; 1500+250=1750."
+      }
+    },
+    {
+      "id": "4127d44925a0",
+      "value": "5%",
+      "context": "Under it, Money Mentors applies for the consolidation order, payments are distributed pro rata to unsecured creditors, the order protects you from some legal actions, and the interest rate is reduced to 5%.",
+      "kind": "sourced",
+      "sourceUrl": "https://open.alberta.ca/dataset/6ae58d1b-6d85-40f7-91e7-886b60329bb8/resource/ecc5bdb2-dcf3-41bb-8d31-52b35ca33af0/download/sa-bill-collection-and-debt-repayment-2022-10.pdf",
+      "sourceName": "Service Alberta",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "OPD interest reduced to 5%"
+      }
+    },
+    {
+      "id": "69392b86fbbb",
+      "value": "5%",
+      "context": "A debt repayment agency's voluntary plan, described above, does not by itself produce that order or that 5% rate.",
+      "kind": "sourced",
+      "sourceUrl": "https://open.alberta.ca/dataset/6ae58d1b-6d85-40f7-91e7-886b60329bb8/resource/ecc5bdb2-dcf3-41bb-8d31-52b35ca33af0/download/sa-bill-collection-and-debt-repayment-2022-10.pdf",
+      "sourceName": "Service Alberta",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "OPD interest reduced to 5%"
+      }
+    },
+    {
+      "id": "6697817dc16f",
+      "value": "15",
+      "context": "Ontario's debt-settlement rules, which are not the credit-counselling rules, require a copy of the agreement and, if you ask, a written report within 15 days.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/stop-collection-agency-calls",
+      "sourceName": "Government of Ontario",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "written report within 15 days"
+      }
+    },
+    {
+      "id": "3e68233fe4d2",
+      "value": "100%",
+      "context": "The FCAC says you will usually have to repay 100% of the debts.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-help.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "FCAC says you will usually repay 100% of the debts"
+      }
+    },
+    {
+      "id": "543a356d1154",
+      "value": "$50",
+      "context": "Ontario's page caps debt-settlement fees, including a $50 upfront limit, and it treats debt settlement as distinct from credit counselling.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/stop-collection-agency-calls",
+      "sourceName": "Government of Ontario",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "debt-settlement upfront limit of $50"
+      }
+    }
+  ]
+}
