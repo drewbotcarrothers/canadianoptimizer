@@ -160,6 +160,8 @@ const content = `<div class="container">
 
     <p><strong>Related:</strong> <a href="/blog/refinance-mortgage-debt-consolidation-canada/">Refinance a mortgage to consolidate debt: the 80% limit</a></p>
 
+    <p><strong>Related:</strong> <a href="/blog/free-credit-report-canada/">How to get your free credit report in Canada</a> &middot; <a href="/blog/credit-report-error-dispute-canada/">How to fix an error on your credit report in Canada</a></p>
+
     ${batchFooter(D, 'Credit Cards', disclaimer)}
 
 </div>`;

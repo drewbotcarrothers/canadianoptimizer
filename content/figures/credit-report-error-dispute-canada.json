@@ -1,0 +1,1188 @@
+{
+  "slug": "credit-report-error-dispute-canada",
+  "publishDate": "2026-12-10",
+  "figures": [
+    {
+      "id": "1579291964a5",
+      "value": "15",
+      "context": "Equifax says it processes an online dispute in about 15 to 20 days and a mailed dispute in about 20 to 25 days.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.equifax.ca/personal/dispute-credit-report/",
+      "sourceName": "Equifax Canada: How to dispute information on your Equifax credit report",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "21eaad372d6c",
+      "value": "20",
+      "context": "Equifax says it processes an online dispute in about 15 to 20 days and a mailed dispute in about 20 to 25 days.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.equifax.ca/personal/dispute-credit-report/",
+      "sourceName": "Equifax Canada: How to dispute information on your Equifax credit report",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "f8e11fbd3234",
+      "value": "25",
+      "context": "Equifax says it processes an online dispute in about 15 to 20 days and a mailed dispute in about 20 to 25 days.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.equifax.ca/personal/dispute-credit-report/",
+      "sourceName": "Equifax Canada: How to dispute information on your Equifax credit report",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "b2445a43fb67",
+      "value": "30",
+      "context": "TransUnion says an investigation is typically concluded within 30 days of receiving the request.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.transunion.ca/consumer/credit-disputes",
+      "sourceName": "TransUnion Canada: Credit file disputes",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "ceb7ee9ce005",
+      "value": "800",
+      "context": "Equifax's consumer statement is up to 800 characters.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.equifax.ca/personal/dispute-credit-report/",
+      "sourceName": "Equifax Canada: How to dispute information on your Equifax credit report",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "c8c80045e875",
+      "value": "100",
+      "context": "TransUnion's is 100 words, or 200 words in Saskatchewan, and TransUnion keeps it for 6 years unless you ask to remove it.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.transunion.ca/consumer/credit-disputes",
+      "sourceName": "TransUnion Canada: Credit file disputes",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "a29c00f67866",
+      "value": "200",
+      "context": "TransUnion's is 100 words, or 200 words in Saskatchewan, and TransUnion keeps it for 6 years unless you ask to remove it.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.transunion.ca/consumer/credit-disputes",
+      "sourceName": "TransUnion Canada: Credit file disputes",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "f62978c0e97b",
+      "value": "13",
+      "context": "13 jurisdictions",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [
+        "jurisdiction-count"
+      ],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "10 provinces + 3 territories = 13 rows in the jurisdiction table."
+      }
+    },
+    {
+      "id": "209ab106a75e",
+      "value": "20",
+      "context": "TransUnion says an account that was not paid as agreed reports for 6 years from the first delinquency, while an account with no adverse information can remain 20 years from the last activity.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.transunion.ca/consumer/credit-disputes",
+      "sourceName": "TransUnion Canada: Credit file disputes",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "a205ae53f9d7",
+      "value": "10",
+      "context": "You have a 10-day cooling-off period that starts when you receive the contract, and a right to cancel within 1 year if they never gave you a written contract.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/credit-reports",
+      "sourceName": "Ontario: Credit reports",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "e28f876e9c56",
+      "value": "190",
+      "context": "By mail, send the form and copies of the documents to Equifax Canada Co., National Consumer Relations, Box 190, Montreal, Quebec H1S 2Z2.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.equifax.ca/personal/dispute-credit-report/",
+      "sourceName": "Equifax Canada: How to dispute information on your Equifax credit report",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "78f3e853831e",
+      "value": "15",
+      "context": "It says it processes an online dispute in about 15 to 20 days and a mailed dispute in about 20 to 25 days, and that it will tell you if it needs more.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.equifax.ca/personal/dispute-credit-report/",
+      "sourceName": "Equifax Canada: How to dispute information on your Equifax credit report",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "d557c97cb88d",
+      "value": "20",
+      "context": "It says it processes an online dispute in about 15 to 20 days and a mailed dispute in about 20 to 25 days, and that it will tell you if it needs more.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.equifax.ca/personal/dispute-credit-report/",
+      "sourceName": "Equifax Canada: How to dispute information on your Equifax credit report",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "2260ebf7bbe8",
+      "value": "25",
+      "context": "It says it processes an online dispute in about 15 to 20 days and a mailed dispute in about 20 to 25 days, and that it will tell you if it needs more.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.equifax.ca/personal/dispute-credit-report/",
+      "sourceName": "Equifax Canada: How to dispute information on your Equifax credit report",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "28a3d9b6b88e",
+      "value": "90",
+      "context": "For personal information, Equifax asks for two valid government IDs, front and back, showing your legal name, date of birth or current address, plus a proof of address under 90 days old if the ID does not show the address.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.equifax.ca/personal/dispute-credit-report/",
+      "sourceName": "Equifax Canada: How to dispute information on your Equifax credit report",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "2c25f5c2a347",
+      "value": "December 10, 2026",
+      "context": "On December 10, 2026 the same page carried two Canada Post disruption notices.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [
+        "review-date"
+      ],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Review date is the day the cited pages were read, 2026-12-10."
+      }
+    },
+    {
+      "id": "0dbb851d96d2",
+      "value": "800",
+      "context": "If the investigation does not resolve the dispute, Equifax says you may add a statement of 800 characters or less, free, explaining the dispute.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.equifax.ca/personal/dispute-credit-report/",
+      "sourceName": "Equifax Canada: How to dispute information on your Equifax credit report",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "3b4d724296d4",
+      "value": "30",
+      "context": "Investigations are typically concluded within 30 days of the date TransUnion receives the request.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.transunion.ca/consumer/credit-disputes",
+      "sourceName": "TransUnion Canada: Credit file disputes",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "df6010184cc5",
+      "value": "514",
+      "context": "French speakers call 1-877-713-3393, or 514-335-0374 in Montreal.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.transunion.ca/consumer/credit-disputes",
+      "sourceName": "TransUnion Canada: Credit file disputes",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "060321b5bb3c",
+      "value": "30",
+      "context": "English hours are Monday to Friday, 8 am to 8 pm Eastern, and French hours are Monday to Friday, 8:30 am to 5 pm Eastern, excluding major holidays.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.transunion.ca/consumer/credit-disputes",
+      "sourceName": "TransUnion Canada: Credit file disputes",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "b713725f27ae",
+      "value": "338",
+      "context": "Box 338, LCD1, Hamilton, Ontario L8L 7W2.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.transunion.ca/consumer/credit-disputes",
+      "sourceName": "TransUnion Canada: Credit file disputes",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "cc3194bea64a",
+      "value": "100",
+      "context": "If the investigation finds the line is accurate, you may add a 100-word statement, or 200 words in Saskatchewan.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.transunion.ca/consumer/credit-disputes",
+      "sourceName": "TransUnion Canada: Credit file disputes",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "4bf2af1f9229",
+      "value": "200",
+      "context": "If the investigation finds the line is accurate, you may add a 100-word statement, or 200 words in Saskatchewan.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.transunion.ca/consumer/credit-disputes",
+      "sourceName": "TransUnion Canada: Credit file disputes",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "a73e40b5c9c3",
+      "value": "3115",
+      "context": "Quebec complaint mail goes to TransUnion of Canada Inc., Quebec Complaints, 3115 Harvester Road, Suite 201, Burlington, Ontario L7N 3N8, or by email to the address on that page.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.transunion.ca/consumer/credit-disputes",
+      "sourceName": "TransUnion Canada: Credit file disputes",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "51e46597b1e5",
+      "value": "201",
+      "context": "Quebec complaint mail goes to TransUnion of Canada Inc., Quebec Complaints, 3115 Harvester Road, Suite 201, Burlington, Ontario L7N 3N8, or by email to the address on that page.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.transunion.ca/consumer/credit-disputes",
+      "sourceName": "TransUnion Canada: Credit file disputes",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "8688c3112cc6",
+      "value": "December 10, 2026",
+      "context": "The legal duty sits in provincial and territorial law, and the pages read on December 10, 2026 do not all print a dispute deadline.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [
+        "review-date"
+      ],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Review date is the day the cited pages were read, 2026-12-10."
+      }
+    },
+    {
+      "id": "e949629595d2",
+      "value": "15",
+      "context": "Equifax's 15 to 20 and 20 to 25 days, and TransUnion's 30 days, still apply to their own investigations.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.equifax.ca/personal/dispute-credit-report/",
+      "sourceName": "Equifax Canada: How to dispute information on your Equifax credit report",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "8b53818e559d",
+      "value": "20",
+      "context": "Equifax's 15 to 20 and 20 to 25 days, and TransUnion's 30 days, still apply to their own investigations.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.equifax.ca/personal/dispute-credit-report/",
+      "sourceName": "Equifax Canada: How to dispute information on your Equifax credit report",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "b3884acd4efc",
+      "value": "25",
+      "context": "Equifax's 15 to 20 and 20 to 25 days, and TransUnion's 30 days, still apply to their own investigations.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.equifax.ca/personal/dispute-credit-report/",
+      "sourceName": "Equifax Canada: How to dispute information on your Equifax credit report",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "1a0387f92f9e",
+      "value": "30",
+      "context": "Equifax's 15 to 20 and 20 to 25 days, and TransUnion's 30 days, still apply to their own investigations.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.transunion.ca/consumer/credit-disputes",
+      "sourceName": "TransUnion Canada: Credit file disputes",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "1d425215d837",
+      "value": "13",
+      "context": "Did you know: of the 13 jurisdictions checked on December 10, 2026, only some print a consumer-reporting statute with a correction duty, and the clocks that are printed do not match: Equifax's own page says about 15 to 20 days online, TransUnion says 30 days, and Quebec's regulator also says 30 days, while Yukon, the Northwest Territories and Nunavut had no credit-reporting part on the statute tex…",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [
+        "jurisdiction-count"
+      ],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "10 provinces + 3 territories = 13 rows in the jurisdiction table."
+      }
+    },
+    {
+      "id": "013e3d89f9ce",
+      "value": "December 10, 2026",
+      "context": "Did you know: of the 13 jurisdictions checked on December 10, 2026, only some print a consumer-reporting statute with a correction duty, and the clocks that are printed do not match: Equifax's own page says about 15 to 20 days online, TransUnion says 30 days, and Quebec's regulator also says 30 days, while Yukon, the Northwest Territories and Nunavut had no credit-reporting part on the statute tex…",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [
+        "review-date"
+      ],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Review date is the day the cited pages were read, 2026-12-10."
+      }
+    },
+    {
+      "id": "4025b31de516",
+      "value": "15",
+      "context": "Did you know: of the 13 jurisdictions checked on December 10, 2026, only some print a consumer-reporting statute with a correction duty, and the clocks that are printed do not match: Equifax's own page says about 15 to 20 days online, TransUnion says 30 days, and Quebec's regulator also says 30 days, while Yukon, the Northwest Territories and Nunavut had no credit-reporting part on the statute tex…",
+      "kind": "sourced",
+      "sourceUrl": "https://www.equifax.ca/personal/dispute-credit-report/",
+      "sourceName": "Equifax Canada: How to dispute information on your Equifax credit report",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "288e95dd9471",
+      "value": "20",
+      "context": "Did you know: of the 13 jurisdictions checked on December 10, 2026, only some print a consumer-reporting statute with a correction duty, and the clocks that are printed do not match: Equifax's own page says about 15 to 20 days online, TransUnion says 30 days, and Quebec's regulator also says 30 days, while Yukon, the Northwest Territories and Nunavut had no credit-reporting part on the statute tex…",
+      "kind": "sourced",
+      "sourceUrl": "https://www.equifax.ca/personal/dispute-credit-report/",
+      "sourceName": "Equifax Canada: How to dispute information on your Equifax credit report",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "09e6b998e80e",
+      "value": "30",
+      "context": "Did you know: of the 13 jurisdictions checked on December 10, 2026, only some print a consumer-reporting statute with a correction duty, and the clocks that are printed do not match: Equifax's own page says about 15 to 20 days online, TransUnion says 30 days, and Quebec's regulator also says 30 days, while Yukon, the Northwest Territories and Nunavut had no credit-reporting part on the statute tex…",
+      "kind": "sourced",
+      "sourceUrl": "https://www.transunion.ca/consumer/credit-disputes",
+      "sourceName": "TransUnion Canada: Credit file disputes",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "cd9f87f2fa20",
+      "value": "December 10, 2026",
+      "context": "Consumer reporting law and regulator, from pages read December 10, 2026",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [
+        "review-date"
+      ],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Review date is the day the cited pages were read, 2026-12-10."
+      }
+    },
+    {
+      "id": "bb809772d33e",
+      "value": "100",
+      "context": "You may add a 100-word statement.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.consumerprotectionbc.ca/consumer-help/credit-reporting/",
+      "sourceName": "Consumer Protection BC: Credit reporting",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "b7d369598567",
+      "value": "200",
+      "context": "A 200-word explanatory statement is free and expires after 6 years.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/credit-reports",
+      "sourceName": "Ontario: Credit reports",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "2286a397b8a3",
+      "value": "March 30, 2026",
+      "context": "Prince Edward Island Consumer Reporting Act, office consolidation current to March 30, 2026 Registrar, an employee of the Department of Justice and Public Safety designated by the Minister Disclosure without charge, with a right to protest.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.princeedwardisland.ca/sites/default/files/legislation/C-20-Consumer%20Reporting%20Act.pdf",
+      "sourceName": "Prince Edward Island: Consumer Reporting Act",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "e39f5369754e",
+      "value": "60",
+      "context": "After a correction, the agency notifies the Registrar and everyone who received the report in the 60 days before the change.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.princeedwardisland.ca/sites/default/files/legislation/C-20-Consumer%20Reporting%20Act.pdf",
+      "sourceName": "Prince Edward Island: Consumer Reporting Act",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "debfbdd95adb",
+      "value": "30",
+      "context": "The Commission d'accès à l'information handles a refused correction The AMF says Equifax and TransUnion must reply within 30 days.",
+      "kind": "sourced",
+      "sourceUrl": "https://lautorite.qc.ca/en/general-public/personal-finances/credit-report",
+      "sourceName": "Autorité des marchés financiers: Understanding your credit report",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "131ece6b77e6",
+      "value": "12",
+      "context": "The Registrar can order a deletion If the agency cannot confirm the item, it updates the file and notifies everyone who received the report in the previous 12 months, unless you opt out.",
+      "kind": "sourced",
+      "sourceUrl": "https://fcaa.gov.sk.ca/regulated-businesses-persons/businesses/credit-reporting-agencies/general-information",
+      "sourceName": "Saskatchewan Financial and Consumer Affairs Authority: Credit reporting agencies",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "76ea3981e962",
+      "value": "40",
+      "context": "Yukon Consumers Protection Act, unofficial consolidation, RSY 2002, c. 40, amended by SY 2023, c. 3 A credit-reporting regulator is not named in that consolidation The consolidation read does not contain the phrases credit report, consumer report or reporting agency.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws.yukon.ca/cms/images/LEGISLATION/PRINCIPAL/2002/2002-0040/2002-0040_2.pdf",
+      "sourceName": "Yukon: Consumers Protection Act, unofficial consolidation",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "1cce1ce7f8b2",
+      "value": "June 3, 2025",
+      "context": "C-160, consolidation date June 3, 2025, text read on CanLII Not named for credit reporting in that text The consolidation does not contain the phrases credit report, consumer report or reporting agency.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canlii.org/en/nu/laws/stat/csnu-c-c-160/latest/csnu-c-c-160.html",
+      "sourceName": "Nunavut: Consumer Protection Act, official consolidation",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "ebc34f5ac3b0",
+      "value": "100",
+      "context": "The 100-word statement is a separate right if the debt is real and you want context.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.consumerprotectionbc.ca/consumer-help/credit-reporting/",
+      "sourceName": "Consumer Protection BC: Credit reporting",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "37ee52997a49",
+      "value": "90",
+      "context": "Add proof of address under 90 days old if the ID lacks the current address.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.equifax.ca/personal/dispute-credit-report/",
+      "sourceName": "Equifax Canada: How to dispute information on your Equifax credit report",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "08c8ab36f099",
+      "value": "1234",
+      "context": "Illustration: \"The card ending 1234 is marked 30 days late in March 2024.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount, not a bureau figure."
+      }
+    },
+    {
+      "id": "691ffb939d21",
+      "value": "30",
+      "context": "Illustration: \"The card ending 1234 is marked 30 days late in March 2024.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration amount, not a bureau figure."
+      }
+    },
+    {
+      "id": "328e01136e4c",
+      "value": "December 10, 2026",
+      "context": "The AMF page and the Act were both read on December 10, 2026.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [
+        "review-date"
+      ],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Review date is the day the cited pages were read, 2026-12-10."
+      }
+    },
+    {
+      "id": "20d510e4b9ea",
+      "value": "June 30, 2026",
+      "context": "Ontario's page, updated June 30, 2026, says a security freeze is free, including as a precaution before any fraud.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/credit-reports",
+      "sourceName": "Ontario: Credit reports",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "8f7dffa996e9",
+      "value": "15",
+      "context": "An electronic request must be in place within 2 business days, a phone request within 5 business days, and a mail request within 15 business days.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/credit-reports",
+      "sourceName": "Ontario: Credit reports",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "1c4590b1dd4f",
+      "value": "July 1, 2027",
+      "context": "The same clocks apply to a temporary lift, which the page says is available after July 1, 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/credit-reports",
+      "sourceName": "Ontario: Credit reports",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "8da0934f9a99",
+      "value": "$5,",
+      "context": "An alert is separate: every agency must add one as soon as practicable, may charge up to $5, and the alert expires 6 years after it is added unless you remove it sooner.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/credit-reports",
+      "sourceName": "Ontario: Credit reports",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "0021e4c77e9a",
+      "value": "200",
+      "context": "Ontario also gives you a 200-word explanatory statement, free, which expires after 6 years.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/credit-reports",
+      "sourceName": "Ontario: Credit reports",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "3d335228995c",
+      "value": "10",
+      "context": "It answers Monday to Friday from 10 am to 4:45 pm Eastern time and is closed on holidays.",
+      "kind": "sourced",
+      "sourceUrl": "https://antifraudcentre-centreantifraude.ca/report-signalez-eng.htm",
+      "sourceName": "Canadian Anti-Fraud Centre: Report fraud and cybercrime",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "8441d81b1d15",
+      "value": "45",
+      "context": "It answers Monday to Friday from 10 am to 4:45 pm Eastern time and is closed on holidays.",
+      "kind": "sourced",
+      "sourceUrl": "https://antifraudcentre-centreantifraude.ca/report-signalez-eng.htm",
+      "sourceName": "Canadian Anti-Fraud Centre: Report fraud and cybercrime",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "616a893327f8",
+      "value": "15",
+      "context": "The ministry's general complaint page says it contacts you within 15 business days.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/filing-consumer-complaint",
+      "sourceName": "Ontario: Filing a consumer complaint",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "8e06172526eb",
+      "value": "30",
+      "context": "If there is no reply within 30 days, or the request is denied, the AMF points you to the Commission d'accès à l'information.",
+      "kind": "sourced",
+      "sourceUrl": "https://lautorite.qc.ca/en/general-public/personal-finances/credit-report",
+      "sourceName": "Autorité des marchés financiers: Understanding your credit report",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "baa4f82c62ab",
+      "value": "60",
+      "context": "Conciliation or mediation at the AMF may not run more than 60 days after the first session unless the parties agree, under the Act.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.legisquebec.gouv.qc.ca/fr/document/lc/A-8.2?langCont=en",
+      "sourceName": "Québec: Credit Assessment Agents Act",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "c2e6aa7c5547",
+      "value": "30",
+      "context": "A licensing appeal to the Island Regulatory and Appeals Commission is a 30-day clock for the business, not your dispute.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.princeedwardisland.ca/sites/default/files/legislation/C-20-Consumer%20Reporting%20Act.pdf",
+      "sourceName": "Prince Edward Island: Consumer Reporting Act",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "45c82b80f0b2",
+      "value": "15",
+      "context": "Equifax says about 15 to 20 days online and about 20 to 25 days by mail.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.equifax.ca/personal/dispute-credit-report/",
+      "sourceName": "Equifax Canada: How to dispute information on your Equifax credit report",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "ad104db26349",
+      "value": "20",
+      "context": "Equifax says about 15 to 20 days online and about 20 to 25 days by mail.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.equifax.ca/personal/dispute-credit-report/",
+      "sourceName": "Equifax Canada: How to dispute information on your Equifax credit report",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "d5e5e0608fb8",
+      "value": "25",
+      "context": "Equifax says about 15 to 20 days online and about 20 to 25 days by mail.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.equifax.ca/personal/dispute-credit-report/",
+      "sourceName": "Equifax Canada: How to dispute information on your Equifax credit report",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "a188715eae75",
+      "value": "30",
+      "context": "TransUnion says typically within 30 days of receiving the request.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.transunion.ca/consumer/credit-disputes",
+      "sourceName": "TransUnion Canada: Credit file disputes",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "440fbbba3eba",
+      "value": "30",
+      "context": "The AMF says Equifax and TransUnion must reply within 30 days in Quebec.",
+      "kind": "sourced",
+      "sourceUrl": "https://lautorite.qc.ca/en/general-public/personal-finances/credit-report",
+      "sourceName": "Autorité des marchés financiers: Understanding your credit report",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "4efbc0eade04",
+      "value": "800",
+      "context": "You can add Equifax's 800-character statement or TransUnion's 100-word statement, 200 words in Saskatchewan.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.equifax.ca/personal/dispute-credit-report/",
+      "sourceName": "Equifax Canada: How to dispute information on your Equifax credit report",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "7d7dc25165f2",
+      "value": "100",
+      "context": "You can add Equifax's 800-character statement or TransUnion's 100-word statement, 200 words in Saskatchewan.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.transunion.ca/consumer/credit-disputes",
+      "sourceName": "TransUnion Canada: Credit file disputes",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "afd99efca7a3",
+      "value": "200",
+      "context": "You can add Equifax's 800-character statement or TransUnion's 100-word statement, 200 words in Saskatchewan.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.transunion.ca/consumer/credit-disputes",
+      "sourceName": "TransUnion Canada: Credit file disputes",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "b2e6c353c441",
+      "value": "200",
+      "context": "Ontario allows 200 words.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/credit-reports",
+      "sourceName": "Ontario: Credit reports",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "8b4536af23bf",
+      "value": "100",
+      "context": "British Columbia allows 100 words.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.consumerprotectionbc.ca/consumer-help/credit-reporting/",
+      "sourceName": "Consumer Protection BC: Credit reporting",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "25640d5f202d",
+      "value": "15",
+      "context": "Ontario's freeze clocks are 2 business days online, 5 by phone and 15 by mail.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/credit-reports",
+      "sourceName": "Ontario: Credit reports",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "0ae48d26d07a",
+      "value": "190",
+      "context": "Equifax accepts the mailed form at Box 190 in Montreal, with the Canada Post caveat on its dispute page.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.equifax.ca/personal/dispute-credit-report/",
+      "sourceName": "Equifax Canada: How to dispute information on your Equifax credit report",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "f36ee838c335",
+      "value": "338",
+      "context": "Box 338, LCD1, Hamilton.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.transunion.ca/consumer/credit-disputes",
+      "sourceName": "TransUnion Canada: Credit file disputes",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    }
+  ]
+}
