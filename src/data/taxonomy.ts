@@ -835,8 +835,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the no-fee chequing guide, then the CDIC coverage guide, which explains how deposit insurance works and how to protect more than the per-category limit. Fees and features come from the bank's own pages with the date checked, and CDIC rules link to CDIC.",
       "For savings rather than spending money, see the savings accounts and GICs hub.",
     ],
-    decisions: ["Which chequing account has no fees for me?", "Is my money covered by CDIC?", "Online bank or big bank?", "How do I protect more than the coverage limit?"],
-    startHere: ["best-no-fee-chequing-account-canada", "cdic-coverage-explained-canada", "koho-review"],
+    decisions: ["Which chequing account has no fees for me?", "Who qualifies for a no-cost bank account?", "How long can a bank hold a cheque?", "Is my money covered by CDIC?", "Online bank or big bank?", "How do I protect more than the coverage limit?"],
+    startHere: ["low-cost-bank-account-canada", "cheque-hold-periods-canada", "best-no-fee-chequing-account-canada", "cdic-coverage-explained-canada", "koho-review"],
   },
   "budgeting-saving/debt-payoff": {
     intro: [
