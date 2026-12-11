@@ -3215,6 +3215,8 @@ const allPosts: BlogPostRecord[] = [
 
     <p><strong>Related:</strong> <a href="/blog/balance-transfer-vs-consolidation-loan-canada/">Balance transfer vs consolidation loan: which costs less?</a> &middot; <a href="/blog/free-credit-report-canada/">How to get your free credit report in Canada</a> &middot; <a href="/blog/credit-report-error-dispute-canada/">How to fix an error on your credit report in Canada</a></p>
 
+    <p><strong>Related:</strong> <a href="/blog/credit-card-grace-period-canada/">Credit card grace period: how the 21-day rule works</a> &middot; <a href="/blog/credit-card-minimum-payment-canada/">Credit card minimum payments: rules and real payoff time</a></p>
+
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about Canadian credit reports and card-application behaviour. It is not credit advice, not a guarantee of approval or score outcomes, and not a recommendation of any card. Scoring models, bureau contents, and issuer underwriting change. Confirm details with Equifax, TransUnion, the issuer, and the Financial Consumer Agency of Canada as appropriate.</p>
         <div class="footer-note">Published: September 21, 2026 | Category: Credit Cards | Author: Andrew</div>
@@ -25916,6 +25918,8 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
     </div>
 
     <p><strong>Related:</strong> <a href="/blog/balance-transfer-vs-consolidation-loan-canada/">Balance transfer vs consolidation loan: which costs less?</a> &middot; <a href="/blog/canada-student-loan-repayment/">Canada Student Loan repayment: interest, RAP and payoff</a> &middot; <a href="/blog/debt-management-plan-canada/">Debt management plans: how credit counselling works</a> &middot; <a href="/blog/debt-collection-rules-canada/">Debt collection rules: what collectors can and cannot do</a></p>
+
+    <p><strong>Related:</strong> <a href="/blog/credit-card-grace-period-canada/">Credit card grace period: how the 21-day rule works</a> &middot; <a href="/blog/credit-card-minimum-payment-canada/">Credit card minimum payments: rules and real payoff time</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about comparing debt repayment with investing for Canadian residents. It is not tax, credit, or investment advice, and it is not a recommendation to borrow or to invest. Interest rates, deductibility, and brackets are specific to your contracts and your return. Every rate and percentage in the examples is illustrative. Confirm the APR on your statement, the coupon on your mortgage, and the use of any borrowed money with a CPA before you rely on a deduction.</p>

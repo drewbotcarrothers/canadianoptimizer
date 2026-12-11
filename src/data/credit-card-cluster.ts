@@ -1597,6 +1597,8 @@ export const creditCardClusterPosts: CardPost[] = [
 
     <p><strong>Related:</strong> <a href="/blog/balance-transfer-vs-consolidation-loan-canada/">Balance transfer vs consolidation loan: which costs less?</a></p>
 
+    <p><strong>Related:</strong> <a href="/blog/credit-card-grace-period-canada/">Credit card grace period: how the 21-day rule works</a> &middot; <a href="/blog/credit-card-minimum-payment-canada/">Credit card minimum payments: rules and real payoff time</a></p>
+
     ${footer('September 27, 2026', 'October 30, 2026')}
 
 </div>`

@@ -754,8 +754,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "The guides show the total cost of a transfer, including the fee, the promotional rate, the rate after the promotion ends, and what happens to new purchases. Terms come from the issuer's own page with the date checked, and examples use labelled balances.",
       "For a full payoff plan, including consolidation loans and consumer proposals, see the debt payoff hub in Budgeting & Saving.",
     ],
-    decisions: ["Will a balance transfer actually save me money?", "What does the transfer fee cost?", "What happens when the promotional rate ends?", "Is a low-interest card or a loan cheaper?"],
-    startHere: ["best-balance-transfer-credit-cards-canada", "balance-transfer-vs-consolidation-loan-canada"],
+    decisions: ["Will a balance transfer actually save me money?", "What does the transfer fee cost?", "What happens when the promotional rate ends?", "Is a low-interest card or a loan cheaper?", "How does the 21-day grace period work if I do not pay in full?", "How long does paying only the minimum actually take?"],
+    startHere: ["credit-card-grace-period-canada", "credit-card-minimum-payment-canada", "best-balance-transfer-credit-cards-canada", "balance-transfer-vs-consolidation-loan-canada"],
   },
   "credit-cards/card-strategy": {
     intro: [
