@@ -1,0 +1,30 @@
+
+basic-personal-amount-canada: sourced 209 match 209, derived 5 match 5, example 6 match 6
+
+quebec-abatement-canada: sourced 93 match 93, derived 16 match 16, example 1 match 1
+
+repointed 11
+ REPOINT basic-personal-amount-canada $181,440 -> https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html
+    Above $181,440 and below $258,482 of net income the amount shrinks.
+ REPOINT basic-personal-amount-canada $258,482 -> https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html
+    Above $181,440 and below $258,482 of net income the amount shrinks.
+ REPOINT basic-personal-amount-canada 14% -> https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html
+    If 14% of your basic personal amount is larger than your federal tax before that credit, the unused 
+ REPOINT basic-personal-amount-canada 29% -> https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html
+    The factor that grinds the enhancement down is nil when income is less than or equal to the first do
+ REPOINT basic-personal-amount-canada 33% -> https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html
+    The factor is capped at 1, and the enhancement is fully ground down, once income reaches the first d
+ REPOINT basic-personal-amount-canada $13,094 -> https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/td1nl/td1nl-26e.pdf
+    It is not a second annual amount to average with the $13,094 on the form.
+ REPOINT basic-personal-amount-canada $15,000 -> https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-27e.pdf
+    That same guide says the 2027 basic personal amount is $15,000 plus indexation, resulting in $15,495
+ REPOINT basic-personal-amount-canada $11,188 -> https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-27e.pdf
+    That same guide says the 2027 basic personal amount is $15,000 plus indexation, resulting in $15,495
+ REPOINT basic-personal-amount-canada $13,094 -> https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-27e.pdf
+    That same guide says the 2027 basic personal amount is $15,000 plus indexation, resulting in $15,495
+ REPOINT basic-personal-amount-canada $13,094 -> https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/td1nl/td1nl-26e.pdf
+    Do not average the $13,094 on the form with the $15,000 prorated payroll figure.
+ REPOINT quebec-abatement-canada 3% -> https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-120.html
+    It deems a payment equal to 3% of tax otherwise payable, prorated by income earned in a province tha
+
+problems 0

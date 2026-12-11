@@ -1,0 +1,83 @@
+
+> site@0.1.0 content:figures
+> node scripts/content/figures.mjs check mortgage-pre-approval-canada --date 2026-12-11
+
+mortgage-pre-approval-canada: FAIL {"numbers":97,"rows":97,"missing":0,"sourced":48,"example":19,"derived":30,"unclassified":0,"sources":5}
+  - [f62808eba4cf] 60: verification status is "unverified"
+  - [f0266316a5a3] 130: verification status is "unverified"
+  - [494f0e0fbf92] 60: verification status is "unverified"
+  - [82e4896acd1a] 130: verification status is "unverified"
+  - [b007a782f533] 5.25%: verification status is "unverified"
+  - [51899f69b11f] 2%: verification status is "unverified"
+  - [f8a177d2997b] 39%: verification status is "unverified"
+  - [19021894fa60] 44%: verification status is "unverified"
+  - [79b5e49c30b2] 60: verification status is "unverified"
+  - [f579d60b49c2] 130: verification status is "unverified"
+  - [00b70e024a2f] 60: verification status is "unverified"
+  - [0ede33452a99] 130: verification status is "unverified"
+  - [0d258de9a892] 5.25%: verification status is "unverified"
+  - [7e6b368e050e] 5.25%: verification status is "unverified"
+  - [864056ebaaea] 2%: verification status is "unverified"
+  - [2f19959d065b] January 29, 2026: verification status is "unverified"
+  - [67d0e140cb01] 2%: verification status is "unverified"
+  - [b76cda688e88] 5.25%: verification status is "unverified"
+  - [aefe9d178efe] 2%: verification status is "unverified"
+  - [fe85e1409d9a] 5.25%: verification status is "unverified"
+  - [fd869fe7311c] 39%: verification status is "unverified"
+  - [90ec14c491e9] 44%: verification status is "unverified"
+  - [8004ffa897a2] 50%: verification status is "unverified"
+  - [d7365d6c9846] 39%: verification status is "unverified"
+  - [157595bd034a] 44%: verification status is "unverified"
+  - [6513689ef02c] 2%: verification status is "unverified"
+  - [7d09069f526e] 5.25%: verification status is "unverified"
+  - [bcdbaca6dba4] 39%: verification status is "unverified"
+  - [3b7fa1721306] 44%: verification status is "unverified"
+  - [4fd48366ee9c] $610,341,: arithmetic not re-checked
+  - [7e068134dc0e] 6%: arithmetic not re-checked
+  - [8322bb25c021] 6%: arithmetic not re-checked
+  - [31134d22f960] 4%: verification status is "unverified"
+  - [75aaa750f39a] $610,341: arithmetic not re-checked
+  - [6edee17e7a51] 4%: verification status is "unverified"
+  - [8293d0c9f67e] $3,210.52: arithmetic not re-checked
+  - [43b0d2b247c3] $12,000: arithmetic not re-checked
+  - [f3498afad588] 4%: verification status is "unverified"
+  - [1cfac5bf2020] 25: verification status is "unverified"
+  - [fdf2747bb6bf] 30: verification status is "unverified"
+  - [c05f61f6616c] 4%: verification status is "unverified"
+  - [caa0046b3352] 6%: arithmetic not re-checked
+  - [bb49ba5217f7] 5.25%: verification status is "unverified"
+  - [8e03d2411da8] 4%: verification status is "unverified"
+  - [c3bb88c6d2a9] 39%: verification status is "unverified"
+  - [bfe36675bf78] $12,000: arithmetic not re-checked
+  - [963999e3b8a2] $4,680: arithmetic not re-checked
+  - [c5c1086a36af] 44%: verification status is "unverified"
+  - [61a92c92cabb] $12,000: arithmetic not re-checked
+  - [59ef4f2d10d3] $5,280: arithmetic not re-checked
+  - [856d62d645c7] $4,480: arithmetic not re-checked
+  - [0fdab93c1441] $4,680: arithmetic not re-checked
+  - [fda00a8a7f95] $4,480: arithmetic not re-checked
+  - [b5be0fe3dbcd] $4,480,: arithmetic not re-checked
+  - [2ec8b06b57c5] $575: arithmetic not re-checked
+  - [99130100e334] $3,905: arithmetic not re-checked
+  - [019e14335c44] 6%: arithmetic not re-checked
+  - [927e910f790e] $3,905: arithmetic not re-checked
+  - [08f5b50b3c24] $610,340.66: arithmetic not re-checked
+  - [6cb03239bde7] $610,341: arithmetic not re-checked
+  - [bfcfcc343e70] $610,341: arithmetic not re-checked
+  - [425775386f51] $3,905.00: arithmetic not re-checked
+  - [6daf6f8eaf1a] 4%: verification status is "unverified"
+  - [f6394c7ff21c] $3,210.52: arithmetic not re-checked
+  - [714ebf50f8b7] $694.48: arithmetic not re-checked
+  - [fd2174201569] 6%: arithmetic not re-checked
+  - [fdcc867c086d] 3.25%: arithmetic not re-checked
+  - [a9023e2f6073] 5.25%: verification status is "unverified"
+  - [b20067aeff1a] $4,480: arithmetic not re-checked
+  - [6598d81a1d39] $610,341: arithmetic not re-checked
+  - [4d1da8052592] 20%: verification status is "unverified"
+  - [2d6e41af1fab] 600: verification status is "unverified"
+  - [96d7ad0e106e] 60: verification status is "unverified"
+  - [9da5893e7b9f] 130: verification status is "unverified"
+  - [5d2d96b50827] 5.25%: verification status is "unverified"
+  - [d1fff490a513] 4%: verification status is "unverified"
+  - [a92de1a9e897] 6%: arithmetic not re-checked
+  - [a73f36bfca73] 4%: verification status is "unverified"

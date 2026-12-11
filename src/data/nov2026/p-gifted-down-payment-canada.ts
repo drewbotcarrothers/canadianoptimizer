@@ -187,6 +187,8 @@ const content = `<div class="container">
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/minimum-down-payment-canada/">Minimum down payment in Canada: the 5/10/20 rule</a> &middot; <a href="/blog/mortgage-pre-approval-canada/">Mortgage pre-approval: what it locks, and what it does not</a></p>
+
     ${batchFooter(D, 'Real Estate', disclaimer)}
 
 </div>`;

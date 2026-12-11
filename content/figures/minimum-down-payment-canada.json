@@ -1,0 +1,4262 @@
+{
+  "slug": "minimum-down-payment-canada",
+  "publishDate": "2026-12-11",
+  "figures": [
+    {
+      "id": "526628aaf04d",
+      "value": "$500,000",
+      "context": "Past $500,000 the minimum down payment steps up, and at $1.5 million it becomes 20%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC down-payment table: 5% to $500,000, then the upper tier, and 20% at $1.5 million or more."
+      }
+    },
+    {
+      "id": "9974cc040c4b",
+      "value": "$1.5 million",
+      "context": "Past $500,000 the minimum down payment steps up, and at $1.5 million it becomes 20%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC down-payment table: 5% to $500,000, then the upper tier, and 20% at $1.5 million or more."
+      }
+    },
+    {
+      "id": "8340f20aef66",
+      "value": "20%",
+      "context": "Past $500,000 the minimum down payment steps up, and at $1.5 million it becomes 20%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC down-payment table: 5% to $500,000, then the upper tier, and 20% at $1.5 million or more."
+      }
+    },
+    {
+      "id": "c1f3fc875fed",
+      "value": "5%",
+      "context": "The minimum down payment in Canada is 5% of the price at $500,000 or less, then 5% of the first $500,000 plus 10% of the amount above $500,000, and 20% once the price is $1.5 million or more.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC table rows."
+      }
+    },
+    {
+      "id": "d59637b76dc3",
+      "value": "$500,000",
+      "context": "The minimum down payment in Canada is 5% of the price at $500,000 or less, then 5% of the first $500,000 plus 10% of the amount above $500,000, and 20% once the price is $1.5 million or more.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC table rows."
+      }
+    },
+    {
+      "id": "80e837ed0839",
+      "value": "10%",
+      "context": "The minimum down payment in Canada is 5% of the price at $500,000 or less, then 5% of the first $500,000 plus 10% of the amount above $500,000, and 20% once the price is $1.5 million or more.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC table rows."
+      }
+    },
+    {
+      "id": "ae4f09c1be9b",
+      "value": "$500,000,",
+      "context": "The minimum down payment in Canada is 5% of the price at $500,000 or less, then 5% of the first $500,000 plus 10% of the amount above $500,000, and 20% once the price is $1.5 million or more.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC table rows."
+      }
+    },
+    {
+      "id": "cfece89db0d5",
+      "value": "20%",
+      "context": "The minimum down payment in Canada is 5% of the price at $500,000 or less, then 5% of the first $500,000 plus 10% of the amount above $500,000, and 20% once the price is $1.5 million or more.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC table rows."
+      }
+    },
+    {
+      "id": "bd1d3563780b",
+      "value": "$1.5 million",
+      "context": "The minimum down payment in Canada is 5% of the price at $500,000 or less, then 5% of the first $500,000 plus 10% of the amount above $500,000, and 20% once the price is $1.5 million or more.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC table rows."
+      }
+    },
+    {
+      "id": "cf629d699c8d",
+      "value": "20%",
+      "context": "A down payment under 20% usually means mortgage loan insurance.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC: under 20% you typically need mortgage loan insurance."
+      }
+    },
+    {
+      "id": "796a49970ee8",
+      "value": "5%",
+      "context": "FCAC prints 5% up to $500,000, 5% of the first $500,000 plus 10% of the rest up to $1.5 million, and 20% from $1.5 million.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC table rows."
+      }
+    },
+    {
+      "id": "837877ff1e32",
+      "value": "$500,000,",
+      "context": "FCAC prints 5% up to $500,000, 5% of the first $500,000 plus 10% of the rest up to $1.5 million, and 20% from $1.5 million.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC table rows."
+      }
+    },
+    {
+      "id": "38380f0129d5",
+      "value": "$500,000",
+      "context": "FCAC prints 5% up to $500,000, 5% of the first $500,000 plus 10% of the rest up to $1.5 million, and 20% from $1.5 million.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC table rows."
+      }
+    },
+    {
+      "id": "88cd81f588b6",
+      "value": "10%",
+      "context": "FCAC prints 5% up to $500,000, 5% of the first $500,000 plus 10% of the rest up to $1.5 million, and 20% from $1.5 million.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC table rows."
+      }
+    },
+    {
+      "id": "7b0a1b114cfc",
+      "value": "$1.5 million",
+      "context": "FCAC prints 5% up to $500,000, 5% of the first $500,000 plus 10% of the rest up to $1.5 million, and 20% from $1.5 million.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC table rows."
+      }
+    },
+    {
+      "id": "55be057e21b2",
+      "value": "20%",
+      "context": "FCAC prints 5% up to $500,000, 5% of the first $500,000 plus 10% of the rest up to $1.5 million, and 20% from $1.5 million.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC table rows."
+      }
+    },
+    {
+      "id": "d4f7b0a46cf3",
+      "value": "$1.5 million",
+      "context": "At the minimum, every illustration price below $1.5 million stays above 90% loan-to-value.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC third row starts at $1.5 million."
+      }
+    },
+    {
+      "id": "fd89274ca109",
+      "value": "90%",
+      "context": "At the minimum, every illustration price below $1.5 million stays above 90% loan-to-value.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "lowest illustration LTV is 91.7857%, which stays above 90%"
+      }
+    },
+    {
+      "id": "98ba96151d93",
+      "value": "4.00%",
+      "context": "CMHC Purchase prices that band at 4.00% of the base loan, or 4.50% if the down payment is non-traditional.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "CMHC Purchase premium schedule, 90.01% to 95% band."
+      }
+    },
+    {
+      "id": "2bd94689238b",
+      "value": "4.50%",
+      "context": "CMHC Purchase prices that band at 4.00% of the base loan, or 4.50% if the down payment is non-traditional.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "CMHC Purchase premium schedule, 90.01% to 95% band."
+      }
+    },
+    {
+      "id": "d51245f58f7c",
+      "value": "December 15, 2024",
+      "context": "Finance Canada's high-ratio cap, for applications on or after December 15, 2024, is a property value under $1.5 million.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/department-finance/news/2024/09/delivering-the-boldest-mortgage-reforms-in-decades.html",
+      "sourceName": "Department of Finance Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Finance backgrounder: applications on or after December 15, 2024; value less than $1.5 million."
+      }
+    },
+    {
+      "id": "213ec384072d",
+      "value": "$1.5 million",
+      "context": "Finance Canada's high-ratio cap, for applications on or after December 15, 2024, is a property value under $1.5 million.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/department-finance/news/2024/09/delivering-the-boldest-mortgage-reforms-in-decades.html",
+      "sourceName": "Department of Finance Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Finance backgrounder: applications on or after December 15, 2024; value less than $1.5 million."
+      }
+    },
+    {
+      "id": "3c17062b0c74",
+      "value": "$1 million",
+      "context": "FCAC's page still names $1 million.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC still says insurance is unavailable at $1 million or more."
+      }
+    },
+    {
+      "id": "fef407615b45",
+      "value": "20%",
+      "context": "The 20% line",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Heading restates the FCAC tier."
+      }
+    },
+    {
+      "id": "b6d73eb28e00",
+      "value": "5%",
+      "context": "It is a tiered percentage of the purchase price, not a flat 5%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC table is not a flat 5%."
+      }
+    },
+    {
+      "id": "cd054df0f6d1",
+      "value": "December 11, 2026",
+      "context": "Its table, reviewed December 11, 2026, has three rows.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "review date printed in the post, not a program parameter"
+      }
+    },
+    {
+      "id": "7fa7a599a61e",
+      "value": "$500,000",
+      "context": "At a purchase price of $500,000 or less, the minimum is 5% of the purchase price.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC first row."
+      }
+    },
+    {
+      "id": "d111db74aee8",
+      "value": "5%",
+      "context": "At a purchase price of $500,000 or less, the minimum is 5% of the purchase price.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC first row."
+      }
+    },
+    {
+      "id": "a930cf91c275",
+      "value": "$400,000",
+      "context": "FCAC's own example is a $400,000 home, where 5% is $20,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC's published $400,000 example: 5% is $20,000."
+      }
+    },
+    {
+      "id": "1d8aa2af6eb5",
+      "value": "5%",
+      "context": "FCAC's own example is a $400,000 home, where 5% is $20,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC's published $400,000 example: 5% is $20,000."
+      }
+    },
+    {
+      "id": "bcc541299fe3",
+      "value": "$20,000",
+      "context": "FCAC's own example is a $400,000 home, where 5% is $20,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC's published $400,000 example: 5% is $20,000."
+      }
+    },
+    {
+      "id": "a7e09f069ee9",
+      "value": "$500,000",
+      "context": "From $500,000 to $1.5 million, the minimum is 5% of the first $500,000 plus 10% of the portion above $500,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC middle row."
+      }
+    },
+    {
+      "id": "ad55058014c7",
+      "value": "$1.5 million",
+      "context": "From $500,000 to $1.5 million, the minimum is 5% of the first $500,000 plus 10% of the portion above $500,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC middle row."
+      }
+    },
+    {
+      "id": "c9749f26271d",
+      "value": "5%",
+      "context": "From $500,000 to $1.5 million, the minimum is 5% of the first $500,000 plus 10% of the portion above $500,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC middle row."
+      }
+    },
+    {
+      "id": "52c9a4f53783",
+      "value": "10%",
+      "context": "From $500,000 to $1.5 million, the minimum is 5% of the first $500,000 plus 10% of the portion above $500,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC middle row."
+      }
+    },
+    {
+      "id": "eed5868b53f7",
+      "value": "$600,000",
+      "context": "FCAC's own example is a $600,000 home: 5% of $500,000 is $25,000, 10% of the remaining $100,000 is $10,000, and the total is $35,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC's published $600,000 example: $25,000 + $10,000 = $35,000."
+      }
+    },
+    {
+      "id": "9d8027bfb797",
+      "value": "5%",
+      "context": "FCAC's own example is a $600,000 home: 5% of $500,000 is $25,000, 10% of the remaining $100,000 is $10,000, and the total is $35,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC's published $600,000 example: $25,000 + $10,000 = $35,000."
+      }
+    },
+    {
+      "id": "15569e407295",
+      "value": "$500,000",
+      "context": "FCAC's own example is a $600,000 home: 5% of $500,000 is $25,000, 10% of the remaining $100,000 is $10,000, and the total is $35,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC's published $600,000 example: $25,000 + $10,000 = $35,000."
+      }
+    },
+    {
+      "id": "2bc13201350a",
+      "value": "$25,000,",
+      "context": "FCAC's own example is a $600,000 home: 5% of $500,000 is $25,000, 10% of the remaining $100,000 is $10,000, and the total is $35,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC's published $600,000 example: $25,000 + $10,000 = $35,000."
+      }
+    },
+    {
+      "id": "4e0270ce1445",
+      "value": "10%",
+      "context": "FCAC's own example is a $600,000 home: 5% of $500,000 is $25,000, 10% of the remaining $100,000 is $10,000, and the total is $35,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC's published $600,000 example: $25,000 + $10,000 = $35,000."
+      }
+    },
+    {
+      "id": "b428838105d4",
+      "value": "$100,000",
+      "context": "FCAC's own example is a $600,000 home: 5% of $500,000 is $25,000, 10% of the remaining $100,000 is $10,000, and the total is $35,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC's published $600,000 example: $25,000 + $10,000 = $35,000."
+      }
+    },
+    {
+      "id": "fdce39b706e0",
+      "value": "$10,000,",
+      "context": "FCAC's own example is a $600,000 home: 5% of $500,000 is $25,000, 10% of the remaining $100,000 is $10,000, and the total is $35,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC's published $600,000 example: $25,000 + $10,000 = $35,000."
+      }
+    },
+    {
+      "id": "c4597cead576",
+      "value": "$35,000",
+      "context": "FCAC's own example is a $600,000 home: 5% of $500,000 is $25,000, 10% of the remaining $100,000 is $10,000, and the total is $35,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC's published $600,000 example: $25,000 + $10,000 = $35,000."
+      }
+    },
+    {
+      "id": "81e09c2ed7ef",
+      "value": "$1.5 million",
+      "context": "At $1.5 million or more, the minimum is 20% of the purchase price.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC third row."
+      }
+    },
+    {
+      "id": "be9b6532e46a",
+      "value": "20%",
+      "context": "At $1.5 million or more, the minimum is 20% of the purchase price.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC third row."
+      }
+    },
+    {
+      "id": "ec376f226e18",
+      "value": "September 24, 2024",
+      "context": "Those consumer rows line up with the parameters the Department of Finance Canada published on September 24, 2024 for high-ratio insurance.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/department-finance/news/2024/09/delivering-the-boldest-mortgage-reforms-in-decades.html",
+      "sourceName": "Department of Finance Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Finance backgrounder dated September 24, 2024."
+      }
+    },
+    {
+      "id": "4734fcbf4a4b",
+      "value": "80%",
+      "context": "High-ratio means a loan-to-value above 80%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/department-finance/news/2024/09/delivering-the-boldest-mortgage-reforms-in-decades.html",
+      "sourceName": "Department of Finance Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Finance: high loan-to-value means above 80%."
+      }
+    },
+    {
+      "id": "62db9da90161",
+      "value": "December 15, 2024",
+      "context": "For mortgage insurance applications that lenders submit to an insurer on or after December 15, 2024, the down payment is 5% on the portion of the price up to $500,000 and 10% on the portion between $500,000 and $1.5 million, and the property value must be less than $1.5 million.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/department-finance/news/2024/09/delivering-the-boldest-mortgage-reforms-in-decades.html",
+      "sourceName": "Department of Finance Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Finance parameters: 5% up to $500,000 and 10% between $500,000 and $1.5 million."
+      }
+    },
+    {
+      "id": "95eb9596e167",
+      "value": "5%",
+      "context": "For mortgage insurance applications that lenders submit to an insurer on or after December 15, 2024, the down payment is 5% on the portion of the price up to $500,000 and 10% on the portion between $500,000 and $1.5 million, and the property value must be less than $1.5 million.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/department-finance/news/2024/09/delivering-the-boldest-mortgage-reforms-in-decades.html",
+      "sourceName": "Department of Finance Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Finance parameters: 5% up to $500,000 and 10% between $500,000 and $1.5 million."
+      }
+    },
+    {
+      "id": "bcbd9f0697f9",
+      "value": "$500,000",
+      "context": "For mortgage insurance applications that lenders submit to an insurer on or after December 15, 2024, the down payment is 5% on the portion of the price up to $500,000 and 10% on the portion between $500,000 and $1.5 million, and the property value must be less than $1.5 million.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/department-finance/news/2024/09/delivering-the-boldest-mortgage-reforms-in-decades.html",
+      "sourceName": "Department of Finance Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Finance parameters: 5% up to $500,000 and 10% between $500,000 and $1.5 million."
+      }
+    },
+    {
+      "id": "963400e1df9a",
+      "value": "10%",
+      "context": "For mortgage insurance applications that lenders submit to an insurer on or after December 15, 2024, the down payment is 5% on the portion of the price up to $500,000 and 10% on the portion between $500,000 and $1.5 million, and the property value must be less than $1.5 million.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/department-finance/news/2024/09/delivering-the-boldest-mortgage-reforms-in-decades.html",
+      "sourceName": "Department of Finance Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Finance parameters: 5% up to $500,000 and 10% between $500,000 and $1.5 million."
+      }
+    },
+    {
+      "id": "60270adf5491",
+      "value": "$1.5 million",
+      "context": "For mortgage insurance applications that lenders submit to an insurer on or after December 15, 2024, the down payment is 5% on the portion of the price up to $500,000 and 10% on the portion between $500,000 and $1.5 million, and the property value must be less than $1.5 million.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/department-finance/news/2024/09/delivering-the-boldest-mortgage-reforms-in-decades.html",
+      "sourceName": "Department of Finance Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Finance parameters: 5% up to $500,000 and 10% between $500,000 and $1.5 million."
+      }
+    },
+    {
+      "id": "d9290a479643",
+      "value": "$500,000",
+      "context": "At a price of exactly $500,000 the two formulas agree: 5% is $25,000, and 5% of $500,000 plus 10% of zero is also $25,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC tiers used as the inputs."
+      }
+    },
+    {
+      "id": "47a491b6fa98",
+      "value": "5%",
+      "context": "At a price of exactly $500,000 the two formulas agree: 5% is $25,000, and 5% of $500,000 plus 10% of zero is also $25,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC tiers used as the inputs."
+      }
+    },
+    {
+      "id": "b2ea8d5242a1",
+      "value": "$25,000,",
+      "context": "At a price of exactly $500,000 the two formulas agree: 5% is $25,000, and 5% of $500,000 plus 10% of zero is also $25,000.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "5% of $500,000 is $25,000, and 5% of $500,000 plus 10% of zero is the same"
+      }
+    },
+    {
+      "id": "8018938b2bba",
+      "value": "10%",
+      "context": "At a price of exactly $500,000 the two formulas agree: 5% is $25,000, and 5% of $500,000 plus 10% of zero is also $25,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC tiers used as the inputs."
+      }
+    },
+    {
+      "id": "93bbca85bd6e",
+      "value": "$25,000",
+      "context": "At a price of exactly $500,000 the two formulas agree: 5% is $25,000, and 5% of $500,000 plus 10% of zero is also $25,000.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "5% of $500,000 is $25,000, and 5% of $500,000 plus 10% of zero is the same"
+      }
+    },
+    {
+      "id": "8ae9619c3829",
+      "value": "5%",
+      "context": "CMHC Purchase states the equity rule for a homeowner loan on a 1- or 2-unit property as 5% of the first $500,000 of lending value and 10% of the remainder, with a maximum loan-to-value of 95%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "CMHC Purchase minimum equity and 95% LTV cap for 1- to 2-unit homeowner loans."
+      }
+    },
+    {
+      "id": "abfb1591da5b",
+      "value": "$500,000",
+      "context": "CMHC Purchase states the equity rule for a homeowner loan on a 1- or 2-unit property as 5% of the first $500,000 of lending value and 10% of the remainder, with a maximum loan-to-value of 95%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "CMHC Purchase minimum equity and 95% LTV cap for 1- to 2-unit homeowner loans."
+      }
+    },
+    {
+      "id": "c8c6b45ff2a8",
+      "value": "10%",
+      "context": "CMHC Purchase states the equity rule for a homeowner loan on a 1- or 2-unit property as 5% of the first $500,000 of lending value and 10% of the remainder, with a maximum loan-to-value of 95%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "CMHC Purchase minimum equity and 95% LTV cap for 1- to 2-unit homeowner loans."
+      }
+    },
+    {
+      "id": "16df36200d0e",
+      "value": "95%",
+      "context": "CMHC Purchase states the equity rule for a homeowner loan on a 1- or 2-unit property as 5% of the first $500,000 of lending value and 10% of the remainder, with a maximum loan-to-value of 95%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "CMHC Purchase minimum equity and 95% LTV cap for 1- to 2-unit homeowner loans."
+      }
+    },
+    {
+      "id": "cf2860bfa244",
+      "value": "10%",
+      "context": "A 3- or 4-unit homeowner loan is a different rule: minimum equity of 10%, and a maximum loan-to-value of 90%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "CMHC Purchase: 3- to 4-unit minimum equity 10%, maximum LTV 90%."
+      }
+    },
+    {
+      "id": "75d1a257c9ac",
+      "value": "90%",
+      "context": "A 3- or 4-unit homeowner loan is a different rule: minimum equity of 10%, and a maximum loan-to-value of 90%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "CMHC Purchase: 3- to 4-unit minimum equity 10%, maximum LTV 90%."
+      }
+    },
+    {
+      "id": "f41ddaa8d1a0",
+      "value": "4.00%",
+      "context": "The cash is the tiered minimum in the table, and the premium on that minimum is 4.00% of the base loan when the down payment is traditional, or 4.50% when it is non-traditional.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "CMHC Purchase premium schedule: 4.00% and 4.50% in the 90.01% to 95% band."
+      }
+    },
+    {
+      "id": "2273c71838a5",
+      "value": "4.50%",
+      "context": "The cash is the tiered minimum in the table, and the premium on that minimum is 4.00% of the base loan when the down payment is traditional, or 4.50% when it is non-traditional.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "CMHC Purchase premium schedule: 4.00% and 4.50% in the 90.01% to 95% band."
+      }
+    },
+    {
+      "id": "b2db50c558e5",
+      "value": "90.01%",
+      "context": "On CMHC's Purchase premium schedule , a loan-to-value from 90.01% to 95% costs 4.00% of the total loan amount when the down payment is traditional, and 4.50% of the total loan amount when the down payment is non-traditional.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "CMHC Purchase premium schedule."
+      }
+    },
+    {
+      "id": "e738f5c1f43b",
+      "value": "95%",
+      "context": "On CMHC's Purchase premium schedule , a loan-to-value from 90.01% to 95% costs 4.00% of the total loan amount when the down payment is traditional, and 4.50% of the total loan amount when the down payment is non-traditional.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "CMHC Purchase premium schedule."
+      }
+    },
+    {
+      "id": "49387776047d",
+      "value": "4.00%",
+      "context": "On CMHC's Purchase premium schedule , a loan-to-value from 90.01% to 95% costs 4.00% of the total loan amount when the down payment is traditional, and 4.50% of the total loan amount when the down payment is non-traditional.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "CMHC Purchase premium schedule."
+      }
+    },
+    {
+      "id": "ec13a914d52a",
+      "value": "4.50%",
+      "context": "On CMHC's Purchase premium schedule , a loan-to-value from 90.01% to 95% costs 4.00% of the total loan amount when the down payment is traditional, and 4.50% of the total loan amount when the down payment is non-traditional.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "CMHC Purchase premium schedule."
+      }
+    },
+    {
+      "id": "e07de01be6e8",
+      "value": "90%",
+      "context": "What this page adds: at all eight illustration prices below, the minimum for a 1- or 2-unit home leaves the loan above 90% of the price, so the Purchase premium stays in the top band.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "lowest illustration LTV is 91.7857%, which stays above 90%"
+      }
+    },
+    {
+      "id": "c172676ba97e",
+      "value": "4.00%",
+      "context": "The dollar premiums are 4.00% and 4.50% of each base loan.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "CMHC Purchase 4.00% and 4.50% rates applied in the table."
+      }
+    },
+    {
+      "id": "b67a77ff1787",
+      "value": "4.50%",
+      "context": "The dollar premiums are 4.00% and 4.50% of each base loan.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "CMHC Purchase 4.00% and 4.50% rates applied in the table."
+      }
+    },
+    {
+      "id": "e90fcbf4856e",
+      "value": "$760,000",
+      "context": "CMHC's own $760,000 example is $51,000 down, and the same arithmetic produces that figure.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "CMHC Purchase page example: $760,000 down payment is $51,000."
+      }
+    },
+    {
+      "id": "ddbde3d7a644",
+      "value": "$51,000",
+      "context": "CMHC's own $760,000 example is $51,000 down, and the same arithmetic produces that figure.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "CMHC Purchase page example: $760,000 down payment is $51,000."
+      }
+    },
+    {
+      "id": "dd01ab195caf",
+      "value": "December 11, 2026",
+      "context": "Down payments, base loans and loan-to-value figures are our arithmetic on the FCAC tiers, reviewed December 11, 2026.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "review date printed in the post, not a program parameter"
+      }
+    },
+    {
+      "id": "671d00fe3fe1",
+      "value": "90.01%",
+      "context": "Premium dollars are that base loan times the CMHC Purchase rate for a loan-to-value from 90.01% to 95%: 4.00% if the down payment is traditional, 4.50% if it is non-traditional.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "CMHC Purchase premium schedule, 90.01% to 95%."
+      }
+    },
+    {
+      "id": "639c5b281b2c",
+      "value": "95%",
+      "context": "Premium dollars are that base loan times the CMHC Purchase rate for a loan-to-value from 90.01% to 95%: 4.00% if the down payment is traditional, 4.50% if it is non-traditional.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "CMHC Purchase premium schedule, 90.01% to 95%."
+      }
+    },
+    {
+      "id": "9505b28dfaee",
+      "value": "4.00%",
+      "context": "Premium dollars are that base loan times the CMHC Purchase rate for a loan-to-value from 90.01% to 95%: 4.00% if the down payment is traditional, 4.50% if it is non-traditional.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "CMHC Purchase premium schedule, 90.01% to 95%."
+      }
+    },
+    {
+      "id": "4b51caf6b8c8",
+      "value": "4.50%",
+      "context": "Premium dollars are that base loan times the CMHC Purchase rate for a loan-to-value from 90.01% to 95%: 4.00% if the down payment is traditional, 4.50% if it is non-traditional.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "CMHC Purchase premium schedule, 90.01% to 95%."
+      }
+    },
+    {
+      "id": "f30dfd7e03bf",
+      "value": "$760,000",
+      "context": "The $760,000 down payment matches the example CMHC prints on the Purchase page.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "CMHC Purchase example price."
+      }
+    },
+    {
+      "id": "810c23d01781",
+      "value": "4.00%",
+      "context": "Purchase price Minimum down payment Base loan Loan-to-value Premium at 4.00% Premium at 4.50%",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Column headers name the CMHC Purchase rates used in the table."
+      }
+    },
+    {
+      "id": "aa2a4120b3ee",
+      "value": "4.50%",
+      "context": "Purchase price Minimum down payment Base loan Loan-to-value Premium at 4.00% Premium at 4.50%",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Column headers name the CMHC Purchase rates used in the table."
+      }
+    },
+    {
+      "id": "043d3883c5bc",
+      "value": "$350,000",
+      "context": "$350,000 $17,500 $332,500 95.0000% $13,300 $14,962.50",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "one of the eight prices the table caption labels as illustration prices"
+      }
+    },
+    {
+      "id": "4bec03042fe9",
+      "value": "$17,500",
+      "context": "$350,000 $17,500 $332,500 95.0000% $13,300 $14,962.50",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "table row $350,000: down payment, base loan or premium recomputed"
+      }
+    },
+    {
+      "id": "15551d01341c",
+      "value": "$332,500",
+      "context": "$350,000 $17,500 $332,500 95.0000% $13,300 $14,962.50",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "table row $350,000: down payment, base loan or premium recomputed"
+      }
+    },
+    {
+      "id": "82add18ee3ef",
+      "value": "95.0000%",
+      "context": "$350,000 $17,500 $332,500 95.0000% $13,300 $14,962.50",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "table row $350,000: loan/price rounded half-up to 4 d.p. is 95.0000%"
+      }
+    },
+    {
+      "id": "52cd10836d93",
+      "value": "$13,300",
+      "context": "$350,000 $17,500 $332,500 95.0000% $13,300 $14,962.50",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "table row $350,000: down payment, base loan or premium recomputed"
+      }
+    },
+    {
+      "id": "b4210ad9f6bb",
+      "value": "$14,962.50",
+      "context": "$350,000 $17,500 $332,500 95.0000% $13,300 $14,962.50",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "table row $350,000: down payment, base loan or premium recomputed"
+      }
+    },
+    {
+      "id": "d43ce8ed2432",
+      "value": "$500,000",
+      "context": "$500,000 $25,000 $475,000 95.0000% $19,000 $21,375",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "one of the eight prices the table caption labels as illustration prices"
+      }
+    },
+    {
+      "id": "2fa952e2c02e",
+      "value": "$25,000",
+      "context": "$500,000 $25,000 $475,000 95.0000% $19,000 $21,375",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "table row $500,000: down payment, base loan or premium recomputed"
+      }
+    },
+    {
+      "id": "e0054ab3b756",
+      "value": "$475,000",
+      "context": "$500,000 $25,000 $475,000 95.0000% $19,000 $21,375",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "table row $500,000: down payment, base loan or premium recomputed"
+      }
+    },
+    {
+      "id": "de13070cd7b5",
+      "value": "95.0000%",
+      "context": "$500,000 $25,000 $475,000 95.0000% $19,000 $21,375",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "table row $500,000: loan/price rounded half-up to 4 d.p. is 95.0000%"
+      }
+    },
+    {
+      "id": "52a4bc6f6fe4",
+      "value": "$19,000",
+      "context": "$500,000 $25,000 $475,000 95.0000% $19,000 $21,375",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "table row $500,000: down payment, base loan or premium recomputed"
+      }
+    },
+    {
+      "id": "f450b0fa02c8",
+      "value": "$21,375",
+      "context": "$500,000 $25,000 $475,000 95.0000% $19,000 $21,375",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "table row $500,000: down payment, base loan or premium recomputed"
+      }
+    },
+    {
+      "id": "b2cd277de93f",
+      "value": "$650,000",
+      "context": "$650,000 $40,000 $610,000 93.8462% $24,400 $27,450",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "one of the eight prices the table caption labels as illustration prices"
+      }
+    },
+    {
+      "id": "73852796406d",
+      "value": "$40,000",
+      "context": "$650,000 $40,000 $610,000 93.8462% $24,400 $27,450",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "table row $650,000: down payment, base loan or premium recomputed"
+      }
+    },
+    {
+      "id": "903ca87ef2ac",
+      "value": "$610,000",
+      "context": "$650,000 $40,000 $610,000 93.8462% $24,400 $27,450",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "table row $650,000: down payment, base loan or premium recomputed"
+      }
+    },
+    {
+      "id": "6cfff289ca0f",
+      "value": "93.8462%",
+      "context": "$650,000 $40,000 $610,000 93.8462% $24,400 $27,450",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "table row $650,000: loan/price rounded half-up to 4 d.p. is 93.8462%"
+      }
+    },
+    {
+      "id": "fb99ea65c12a",
+      "value": "$24,400",
+      "context": "$650,000 $40,000 $610,000 93.8462% $24,400 $27,450",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "table row $650,000: down payment, base loan or premium recomputed"
+      }
+    },
+    {
+      "id": "9cb605f5ca55",
+      "value": "$27,450",
+      "context": "$650,000 $40,000 $610,000 93.8462% $24,400 $27,450",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "table row $650,000: down payment, base loan or premium recomputed"
+      }
+    },
+    {
+      "id": "69aa7fd76816",
+      "value": "$760,000",
+      "context": "$760,000 $51,000 $709,000 93.2895% $28,360 $31,905",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "one of the eight prices the table caption labels as illustration prices"
+      }
+    },
+    {
+      "id": "40da0e060c7a",
+      "value": "$51,000",
+      "context": "$760,000 $51,000 $709,000 93.2895% $28,360 $31,905",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "table row $760,000: down payment, base loan or premium recomputed"
+      }
+    },
+    {
+      "id": "bcff6eac9191",
+      "value": "$709,000",
+      "context": "$760,000 $51,000 $709,000 93.2895% $28,360 $31,905",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "table row $760,000: down payment, base loan or premium recomputed"
+      }
+    },
+    {
+      "id": "fc634a824532",
+      "value": "93.2895%",
+      "context": "$760,000 $51,000 $709,000 93.2895% $28,360 $31,905",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "table row $760,000: loan/price rounded half-up to 4 d.p. is 93.2895%"
+      }
+    },
+    {
+      "id": "00a1ffb72096",
+      "value": "$28,360",
+      "context": "$760,000 $51,000 $709,000 93.2895% $28,360 $31,905",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "table row $760,000: down payment, base loan or premium recomputed"
+      }
+    },
+    {
+      "id": "a6778d8d3780",
+      "value": "$31,905",
+      "context": "$760,000 $51,000 $709,000 93.2895% $28,360 $31,905",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "table row $760,000: down payment, base loan or premium recomputed"
+      }
+    },
+    {
+      "id": "f41042740fab",
+      "value": "$875,000",
+      "context": "$875,000 $62,500 $812,500 92.8571% $32,500 $36,562.50",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "one of the eight prices the table caption labels as illustration prices"
+      }
+    },
+    {
+      "id": "6d9820d005e6",
+      "value": "$62,500",
+      "context": "$875,000 $62,500 $812,500 92.8571% $32,500 $36,562.50",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "table row $875,000: down payment, base loan or premium recomputed"
+      }
+    },
+    {
+      "id": "3661a4cc965f",
+      "value": "$812,500",
+      "context": "$875,000 $62,500 $812,500 92.8571% $32,500 $36,562.50",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "table row $875,000: down payment, base loan or premium recomputed"
+      }
+    },
+    {
+      "id": "44cae14b5f2f",
+      "value": "92.8571%",
+      "context": "$875,000 $62,500 $812,500 92.8571% $32,500 $36,562.50",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "table row $875,000: loan/price rounded half-up to 4 d.p. is 92.8571%"
+      }
+    },
+    {
+      "id": "772d48a3b799",
+      "value": "$32,500",
+      "context": "$875,000 $62,500 $812,500 92.8571% $32,500 $36,562.50",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "table row $875,000: down payment, base loan or premium recomputed"
+      }
+    },
+    {
+      "id": "5135f2ae073a",
+      "value": "$36,562.50",
+      "context": "$875,000 $62,500 $812,500 92.8571% $32,500 $36,562.50",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "table row $875,000: down payment, base loan or premium recomputed"
+      }
+    },
+    {
+      "id": "09180a9fcd3d",
+      "value": "$1,000,000",
+      "context": "$1,000,000 $75,000 $925,000 92.5000% $37,000 $41,625",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "one of the eight prices the table caption labels as illustration prices"
+      }
+    },
+    {
+      "id": "1f7322cffbce",
+      "value": "$75,000",
+      "context": "$1,000,000 $75,000 $925,000 92.5000% $37,000 $41,625",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "table row $1,000,000: down payment, base loan or premium recomputed"
+      }
+    },
+    {
+      "id": "83fe0e1461e1",
+      "value": "$925,000",
+      "context": "$1,000,000 $75,000 $925,000 92.5000% $37,000 $41,625",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "table row $1,000,000: down payment, base loan or premium recomputed"
+      }
+    },
+    {
+      "id": "99c05b154e3e",
+      "value": "92.5000%",
+      "context": "$1,000,000 $75,000 $925,000 92.5000% $37,000 $41,625",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "table row $1,000,000: loan/price rounded half-up to 4 d.p. is 92.5000%"
+      }
+    },
+    {
+      "id": "0859d839405d",
+      "value": "$37,000",
+      "context": "$1,000,000 $75,000 $925,000 92.5000% $37,000 $41,625",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "table row $1,000,000: down payment, base loan or premium recomputed"
+      }
+    },
+    {
+      "id": "8babe52a0ff0",
+      "value": "$41,625",
+      "context": "$1,000,000 $75,000 $925,000 92.5000% $37,000 $41,625",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "table row $1,000,000: down payment, base loan or premium recomputed"
+      }
+    },
+    {
+      "id": "d4f2b4b01c9a",
+      "value": "$1,250,000",
+      "context": "$1,250,000 $100,000 $1,150,000 92.0000% $46,000 $51,750",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "one of the eight prices the table caption labels as illustration prices"
+      }
+    },
+    {
+      "id": "bbcd3f8d06d9",
+      "value": "$100,000",
+      "context": "$1,250,000 $100,000 $1,150,000 92.0000% $46,000 $51,750",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "table row $1,250,000: down payment, base loan or premium recomputed"
+      }
+    },
+    {
+      "id": "a34a28265a9c",
+      "value": "$1,150,000",
+      "context": "$1,250,000 $100,000 $1,150,000 92.0000% $46,000 $51,750",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "table row $1,250,000: down payment, base loan or premium recomputed"
+      }
+    },
+    {
+      "id": "44dc9b800c70",
+      "value": "92.0000%",
+      "context": "$1,250,000 $100,000 $1,150,000 92.0000% $46,000 $51,750",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "table row $1,250,000: loan/price rounded half-up to 4 d.p. is 92.0000%"
+      }
+    },
+    {
+      "id": "3ae185f19163",
+      "value": "$46,000",
+      "context": "$1,250,000 $100,000 $1,150,000 92.0000% $46,000 $51,750",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "table row $1,250,000: down payment, base loan or premium recomputed"
+      }
+    },
+    {
+      "id": "2c7a901c3288",
+      "value": "$51,750",
+      "context": "$1,250,000 $100,000 $1,150,000 92.0000% $46,000 $51,750",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "table row $1,250,000: down payment, base loan or premium recomputed"
+      }
+    },
+    {
+      "id": "f62b7be66c70",
+      "value": "$1,400,000",
+      "context": "$1,400,000 $115,000 $1,285,000 91.7857% $51,400 $57,825",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "one of the eight prices the table caption labels as illustration prices"
+      }
+    },
+    {
+      "id": "a02ea6e6e9fb",
+      "value": "$115,000",
+      "context": "$1,400,000 $115,000 $1,285,000 91.7857% $51,400 $57,825",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "table row $1,400,000: down payment, base loan or premium recomputed"
+      }
+    },
+    {
+      "id": "9b47c165ea42",
+      "value": "$1,285,000",
+      "context": "$1,400,000 $115,000 $1,285,000 91.7857% $51,400 $57,825",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "table row $1,400,000: down payment, base loan or premium recomputed"
+      }
+    },
+    {
+      "id": "4863781b7dba",
+      "value": "91.7857%",
+      "context": "$1,400,000 $115,000 $1,285,000 91.7857% $51,400 $57,825",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "table row $1,400,000: loan/price rounded half-up to 4 d.p. is 91.7857%"
+      }
+    },
+    {
+      "id": "fed1aabd5794",
+      "value": "$51,400",
+      "context": "$1,400,000 $115,000 $1,285,000 91.7857% $51,400 $57,825",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "table row $1,400,000: down payment, base loan or premium recomputed"
+      }
+    },
+    {
+      "id": "2c143c743d33",
+      "value": "$57,825",
+      "context": "$1,400,000 $115,000 $1,285,000 91.7857% $51,400 $57,825",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "table row $1,400,000: down payment, base loan or premium recomputed"
+      }
+    },
+    {
+      "id": "3fc492e1af09",
+      "value": "95%",
+      "context": "Loan-to-value at the minimum is 95% at $500,000 and still 91.7857% at $1,400,000.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "500000 loan / price = 95%"
+      }
+    },
+    {
+      "id": "5663fdac7cb6",
+      "value": "$500,000",
+      "context": "Loan-to-value at the minimum is 95% at $500,000 and still 91.7857% at $1,400,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "one of the eight prices the table caption labels as illustration prices"
+      }
+    },
+    {
+      "id": "96dc91467fae",
+      "value": "91.7857%",
+      "context": "Loan-to-value at the minimum is 95% at $500,000 and still 91.7857% at $1,400,000.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "1400000 minimum LTV recomputed"
+      }
+    },
+    {
+      "id": "5af627cdea74",
+      "value": "$1,400,000",
+      "context": "Loan-to-value at the minimum is 95% at $500,000 and still 91.7857% at $1,400,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "one of the eight prices the table caption labels as illustration prices"
+      }
+    },
+    {
+      "id": "57d306ecd447",
+      "value": "90%",
+      "context": "It does not fall through 90% anywhere in this range, so a buyer who puts down only the minimum is in the most expensive Purchase band at every one of these prices.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "lowest illustration LTV is 91.7857%, which stays above 90%"
+      }
+    },
+    {
+      "id": "9fe03bfaf85d",
+      "value": "$350,000",
+      "context": "On the $350,000 illustration, adding the traditional premium to the mortgage turns a $332,500 base loan into $345,800.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "sentence labels the amount as an illustration or an assumption"
+      }
+    },
+    {
+      "id": "bbff889dd58a",
+      "value": "$332,500",
+      "context": "On the $350,000 illustration, adding the traditional premium to the mortgage turns a $332,500 base loan into $345,800.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "350000 base 332500.00 plus 4% premium 13300.00 = 345800.00"
+      }
+    },
+    {
+      "id": "b4afd6abbc28",
+      "value": "$345,800",
+      "context": "On the $350,000 illustration, adding the traditional premium to the mortgage turns a $332,500 base loan into $345,800.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "350000 base 332500.00 plus 4% premium 13300.00 = 345800.00"
+      }
+    },
+    {
+      "id": "39016c5bc16c",
+      "value": "30",
+      "context": "CMHC Home Start , the 30-year product for a first-time buyer or a buyer of a newly built home, prices 90.01% to 95% at 4.20% of the total loan, and at 4.70% in that band when the down payment is non-traditional.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/home-start",
+      "sourceName": "CMHC Home Start",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "CMHC Home Start: 30-year amortization; 4.20% and 4.70% in the 90.01% to 95% band."
+      }
+    },
+    {
+      "id": "4e2e42de1559",
+      "value": "90.01%",
+      "context": "CMHC Home Start , the 30-year product for a first-time buyer or a buyer of a newly built home, prices 90.01% to 95% at 4.20% of the total loan, and at 4.70% in that band when the down payment is non-traditional.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/home-start",
+      "sourceName": "CMHC Home Start",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "CMHC Home Start: 30-year amortization; 4.20% and 4.70% in the 90.01% to 95% band."
+      }
+    },
+    {
+      "id": "3d501e960097",
+      "value": "95%",
+      "context": "CMHC Home Start , the 30-year product for a first-time buyer or a buyer of a newly built home, prices 90.01% to 95% at 4.20% of the total loan, and at 4.70% in that band when the down payment is non-traditional.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/home-start",
+      "sourceName": "CMHC Home Start",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "CMHC Home Start: 30-year amortization; 4.20% and 4.70% in the 90.01% to 95% band."
+      }
+    },
+    {
+      "id": "51da528f5632",
+      "value": "4.20%",
+      "context": "CMHC Home Start , the 30-year product for a first-time buyer or a buyer of a newly built home, prices 90.01% to 95% at 4.20% of the total loan, and at 4.70% in that band when the down payment is non-traditional.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/home-start",
+      "sourceName": "CMHC Home Start",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "CMHC Home Start: 30-year amortization; 4.20% and 4.70% in the 90.01% to 95% band."
+      }
+    },
+    {
+      "id": "67003214c9fc",
+      "value": "4.70%",
+      "context": "CMHC Home Start , the 30-year product for a first-time buyer or a buyer of a newly built home, prices 90.01% to 95% at 4.20% of the total loan, and at 4.70% in that band when the down payment is non-traditional.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/home-start",
+      "sourceName": "CMHC Home Start",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "CMHC Home Start: 30-year amortization; 4.20% and 4.70% in the 90.01% to 95% band."
+      }
+    },
+    {
+      "id": "08abd0184222",
+      "value": "80%",
+      "context": "Home Start is only for loans above 80% loan-to-value, which the minimum is, and the price must be below $1,500,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/home-start",
+      "sourceName": "CMHC Home Start",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Home Start is for LTV above 80% and a price below $1,500,000."
+      }
+    },
+    {
+      "id": "7723e9bd8949",
+      "value": "$1,500,000",
+      "context": "Home Start is only for loans above 80% loan-to-value, which the minimum is, and the price must be below $1,500,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/home-start",
+      "sourceName": "CMHC Home Start",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Home Start is for LTV above 80% and a price below $1,500,000."
+      }
+    },
+    {
+      "id": "762210129269",
+      "value": "25",
+      "context": "The Purchase page says the maximum amortization is 25 years, and that a buyer may qualify for 30 years through Home Start.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Purchase HTML: maximum amortization is 25 years, and buyers may qualify for 30 years through Home Start."
+      }
+    },
+    {
+      "id": "67cd41091b3d",
+      "value": "30",
+      "context": "The Purchase page says the maximum amortization is 25 years, and that a buyer may qualify for 30 years through Home Start.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Purchase HTML: maximum amortization is 25 years, and buyers may qualify for 30 years through Home Start."
+      }
+    },
+    {
+      "id": "75f290db01ee",
+      "value": "25",
+      "context": "The \u00a92025 fact sheet says the maximum is 25 years, or 30 years on Purchase itself when loan-to-value is above 80% and the borrower is a first-time buyer or is buying a newly built home.",
+      "kind": "sourced",
+      "sourceUrl": "https://assets.cmhc-schl.gc.ca/sf/project/cmhc/pdfs/factsheets/new/cmhc-purchase-fact-sheet.pdf?rev=c7bf0dc5-a6e0-4a07-b094-bfbef6d1ee11",
+      "sourceName": "CMHC Purchase fact sheet",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Fact sheet: 25 years, or 30 years when LTV is above 80% and the buyer is a first-time buyer or is buying a newly built home."
+      }
+    },
+    {
+      "id": "5f0c5c7da0c4",
+      "value": "30",
+      "context": "The \u00a92025 fact sheet says the maximum is 25 years, or 30 years on Purchase itself when loan-to-value is above 80% and the borrower is a first-time buyer or is buying a newly built home.",
+      "kind": "sourced",
+      "sourceUrl": "https://assets.cmhc-schl.gc.ca/sf/project/cmhc/pdfs/factsheets/new/cmhc-purchase-fact-sheet.pdf?rev=c7bf0dc5-a6e0-4a07-b094-bfbef6d1ee11",
+      "sourceName": "CMHC Purchase fact sheet",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Fact sheet: 25 years, or 30 years when LTV is above 80% and the buyer is a first-time buyer or is buying a newly built home."
+      }
+    },
+    {
+      "id": "275188b2ac19",
+      "value": "80%",
+      "context": "The \u00a92025 fact sheet says the maximum is 25 years, or 30 years on Purchase itself when loan-to-value is above 80% and the borrower is a first-time buyer or is buying a newly built home.",
+      "kind": "sourced",
+      "sourceUrl": "https://assets.cmhc-schl.gc.ca/sf/project/cmhc/pdfs/factsheets/new/cmhc-purchase-fact-sheet.pdf?rev=c7bf0dc5-a6e0-4a07-b094-bfbef6d1ee11",
+      "sourceName": "CMHC Purchase fact sheet",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Fact sheet: 25 years, or 30 years when LTV is above 80% and the buyer is a first-time buyer or is buying a newly built home."
+      }
+    },
+    {
+      "id": "75275693a68c",
+      "value": "25",
+      "context": "The premium page also says an amortization period beyond 25 years is subject to a 0.20% surcharge.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/premium-information-for-homeowner-and-small-rental-loans",
+      "sourceName": "CMHC premium schedule",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "CMHC premium page: amortization beyond 25 years is subject to a 0.20% surcharge."
+      }
+    },
+    {
+      "id": "d1415a6935bf",
+      "value": "0.20%",
+      "context": "The premium page also says an amortization period beyond 25 years is subject to a 0.20% surcharge.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/premium-information-for-homeowner-and-small-rental-loans",
+      "sourceName": "CMHC premium schedule",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "CMHC premium page: amortization beyond 25 years is subject to a 0.20% surcharge."
+      }
+    },
+    {
+      "id": "e4fc3e8459ab",
+      "value": "0.20",
+      "context": "That sentence is 0.20 percentage points, the same gap as 4.20% minus 4.00%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/premium-information-for-homeowner-and-small-rental-loans",
+      "sourceName": "CMHC premium schedule",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The printed surcharge is 0.20%. The same gap is 4.20 minus 4.00."
+      }
+    },
+    {
+      "id": "e20cb46778a2",
+      "value": "4.20%",
+      "context": "That sentence is 0.20 percentage points, the same gap as 4.20% minus 4.00%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/home-start",
+      "sourceName": "CMHC Home Start",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Home Start 4.20% and Purchase 4.00% in the top band."
+      }
+    },
+    {
+      "id": "ea92d5e9cc5c",
+      "value": "4.00%",
+      "context": "That sentence is 0.20 percentage points, the same gap as 4.20% minus 4.00%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Home Start 4.20% and Purchase 4.00% in the top band."
+      }
+    },
+    {
+      "id": "6d1eca784fad",
+      "value": "25",
+      "context": "The payment difference between 25 and 30 years is the amortization guide .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Purchase HTML states a 25-year maximum; Home Start states 30 years."
+      }
+    },
+    {
+      "id": "124bf6b4e490",
+      "value": "30",
+      "context": "The payment difference between 25 and 30 years is the amortization guide .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/home-start",
+      "sourceName": "CMHC Home Start",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Purchase HTML states a 25-year maximum; Home Start states 30 years."
+      }
+    },
+    {
+      "id": "f2b80900e3e6",
+      "value": "December 11, 2026",
+      "context": "Read on December 11, 2026, four official texts are in circulation.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "review date printed in the post, not a program parameter"
+      }
+    },
+    {
+      "id": "d9bce7751b6d",
+      "value": "September 24, 2024",
+      "context": "The Department of Finance backgrounder of September 24, 2024 says the insured price cap rises from $1 million to $1.5 million for high loan-to-value mortgages, effective for insurance applications lenders submit on or after December 15, 2024.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/department-finance/news/2024/09/delivering-the-boldest-mortgage-reforms-in-decades.html",
+      "sourceName": "Department of Finance Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Finance backgrounder, September 24, 2024, cap from $1 million to $1.5 million, effective December 15, 2024."
+      }
+    },
+    {
+      "id": "b91cd49a6150",
+      "value": "$1 million",
+      "context": "The Department of Finance backgrounder of September 24, 2024 says the insured price cap rises from $1 million to $1.5 million for high loan-to-value mortgages, effective for insurance applications lenders submit on or after December 15, 2024.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/department-finance/news/2024/09/delivering-the-boldest-mortgage-reforms-in-decades.html",
+      "sourceName": "Department of Finance Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Finance backgrounder, September 24, 2024, cap from $1 million to $1.5 million, effective December 15, 2024."
+      }
+    },
+    {
+      "id": "5c0e51d55710",
+      "value": "$1.5 million",
+      "context": "The Department of Finance backgrounder of September 24, 2024 says the insured price cap rises from $1 million to $1.5 million for high loan-to-value mortgages, effective for insurance applications lenders submit on or after December 15, 2024.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/department-finance/news/2024/09/delivering-the-boldest-mortgage-reforms-in-decades.html",
+      "sourceName": "Department of Finance Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Finance backgrounder, September 24, 2024, cap from $1 million to $1.5 million, effective December 15, 2024."
+      }
+    },
+    {
+      "id": "41b293f9a02a",
+      "value": "December 15, 2024",
+      "context": "The Department of Finance backgrounder of September 24, 2024 says the insured price cap rises from $1 million to $1.5 million for high loan-to-value mortgages, effective for insurance applications lenders submit on or after December 15, 2024.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/department-finance/news/2024/09/delivering-the-boldest-mortgage-reforms-in-decades.html",
+      "sourceName": "Department of Finance Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Finance backgrounder, September 24, 2024, cap from $1 million to $1.5 million, effective December 15, 2024."
+      }
+    },
+    {
+      "id": "79a8d11a80c6",
+      "value": "$1.5 million",
+      "context": "The property value must be less than $1.5 million, and the loan-to-value must be greater than 80%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/department-finance/news/2024/09/delivering-the-boldest-mortgage-reforms-in-decades.html",
+      "sourceName": "Department of Finance Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Finance high-ratio parameters."
+      }
+    },
+    {
+      "id": "9d3bbcbadaf8",
+      "value": "80%",
+      "context": "The property value must be less than $1.5 million, and the loan-to-value must be greater than 80%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/department-finance/news/2024/09/delivering-the-boldest-mortgage-reforms-in-decades.html",
+      "sourceName": "Department of Finance Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Finance high-ratio parameters."
+      }
+    },
+    {
+      "id": "f5296d313d54",
+      "value": "$1,000,000",
+      "context": "The purchase price, lending value or as-improved value must be less than $1,000,000 when loan-to-value is 80% or lower, and less than $1,500,000 when loan-to-value is above 80%.",
+      "kind": "sourced",
+      "sourceUrl": "https://assets.cmhc-schl.gc.ca/sf/project/cmhc/pdfs/factsheets/new/cmhc-purchase-fact-sheet.pdf?rev=c7bf0dc5-a6e0-4a07-b094-bfbef6d1ee11",
+      "sourceName": "CMHC Purchase fact sheet",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Fact sheet: less than $1,000,000 if LTV is 80% or lower; less than $1,500,000 if LTV is above 80%."
+      }
+    },
+    {
+      "id": "fe52575d1e3f",
+      "value": "80%",
+      "context": "The purchase price, lending value or as-improved value must be less than $1,000,000 when loan-to-value is 80% or lower, and less than $1,500,000 when loan-to-value is above 80%.",
+      "kind": "sourced",
+      "sourceUrl": "https://assets.cmhc-schl.gc.ca/sf/project/cmhc/pdfs/factsheets/new/cmhc-purchase-fact-sheet.pdf?rev=c7bf0dc5-a6e0-4a07-b094-bfbef6d1ee11",
+      "sourceName": "CMHC Purchase fact sheet",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Fact sheet: less than $1,000,000 if LTV is 80% or lower; less than $1,500,000 if LTV is above 80%."
+      }
+    },
+    {
+      "id": "bd1c090db8db",
+      "value": "$1,500,000",
+      "context": "The purchase price, lending value or as-improved value must be less than $1,000,000 when loan-to-value is 80% or lower, and less than $1,500,000 when loan-to-value is above 80%.",
+      "kind": "sourced",
+      "sourceUrl": "https://assets.cmhc-schl.gc.ca/sf/project/cmhc/pdfs/factsheets/new/cmhc-purchase-fact-sheet.pdf?rev=c7bf0dc5-a6e0-4a07-b094-bfbef6d1ee11",
+      "sourceName": "CMHC Purchase fact sheet",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Fact sheet: less than $1,000,000 if LTV is 80% or lower; less than $1,500,000 if LTV is above 80%."
+      }
+    },
+    {
+      "id": "ec96dd8ccfa2",
+      "value": "80%",
+      "context": "A minimum-down-payment file is the second bullet, because the loan is above 80% of the price.",
+      "kind": "sourced",
+      "sourceUrl": "https://assets.cmhc-schl.gc.ca/sf/project/cmhc/pdfs/factsheets/new/cmhc-purchase-fact-sheet.pdf?rev=c7bf0dc5-a6e0-4a07-b094-bfbef6d1ee11",
+      "sourceName": "CMHC Purchase fact sheet",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Fact sheet high-ratio bullet is LTV above 80%."
+      }
+    },
+    {
+      "id": "2d7ff1df5a63",
+      "value": "$1,000,000",
+      "context": "A price of $1,000,000 at the minimum is a 92.5000% loan, which is above 80% and below the $1,500,000 line, so the fact sheet's high-ratio cap still covers it.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "one of the eight prices the table caption labels as illustration prices"
+      }
+    },
+    {
+      "id": "5813c0fcc08e",
+      "value": "92.5000%",
+      "context": "A price of $1,000,000 at the minimum is a 92.5000% loan, which is above 80% and below the $1,500,000 line, so the fact sheet's high-ratio cap still covers it.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "925000 / 1000000 = 92.5000%"
+      }
+    },
+    {
+      "id": "6a6e0130a835",
+      "value": "80%",
+      "context": "A price of $1,000,000 at the minimum is a 92.5000% loan, which is above 80% and below the $1,500,000 line, so the fact sheet's high-ratio cap still covers it.",
+      "kind": "sourced",
+      "sourceUrl": "https://assets.cmhc-schl.gc.ca/sf/project/cmhc/pdfs/factsheets/new/cmhc-purchase-fact-sheet.pdf?rev=c7bf0dc5-a6e0-4a07-b094-bfbef6d1ee11",
+      "sourceName": "CMHC Purchase fact sheet",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Fact-sheet caps: $1,000,000 at LTV 80% or below, $1,500,000 when LTV is above 80%."
+      }
+    },
+    {
+      "id": "886b46955896",
+      "value": "$1,500,000",
+      "context": "A price of $1,000,000 at the minimum is a 92.5000% loan, which is above 80% and below the $1,500,000 line, so the fact sheet's high-ratio cap still covers it.",
+      "kind": "sourced",
+      "sourceUrl": "https://assets.cmhc-schl.gc.ca/sf/project/cmhc/pdfs/factsheets/new/cmhc-purchase-fact-sheet.pdf?rev=c7bf0dc5-a6e0-4a07-b094-bfbef6d1ee11",
+      "sourceName": "CMHC Purchase fact sheet",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Fact-sheet caps: $1,000,000 at LTV 80% or below, $1,500,000 when LTV is above 80%."
+      }
+    },
+    {
+      "id": "f3d9d9eb731a",
+      "value": "$1,500,000",
+      "context": "A price of exactly $1,500,000 is not less than $1,500,000, so it is outside that bullet.",
+      "kind": "sourced",
+      "sourceUrl": "https://assets.cmhc-schl.gc.ca/sf/project/cmhc/pdfs/factsheets/new/cmhc-purchase-fact-sheet.pdf?rev=c7bf0dc5-a6e0-4a07-b094-bfbef6d1ee11",
+      "sourceName": "CMHC Purchase fact sheet",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Fact sheet: price must be less than $1,500,000 when LTV is above 80%."
+      }
+    },
+    {
+      "id": "ed3b1e760c32",
+      "value": "$1,500,000,",
+      "context": "A price of exactly $1,500,000 is not less than $1,500,000, so it is outside that bullet.",
+      "kind": "sourced",
+      "sourceUrl": "https://assets.cmhc-schl.gc.ca/sf/project/cmhc/pdfs/factsheets/new/cmhc-purchase-fact-sheet.pdf?rev=c7bf0dc5-a6e0-4a07-b094-bfbef6d1ee11",
+      "sourceName": "CMHC Purchase fact sheet",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Fact sheet: price must be less than $1,500,000 when LTV is above 80%."
+      }
+    },
+    {
+      "id": "7a0335f939de",
+      "value": "$1,500,000",
+      "context": "The CMHC Purchase HTML page , the same day, says the maximum purchase price or lending value must be below $1,500,000 for homeowner loans.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "CMHC Purchase HTML: below $1,500,000 for homeowner loans."
+      }
+    },
+    {
+      "id": "b48eb837e14f",
+      "value": "$1,000,000",
+      "context": "It does not repeat the fact sheet's $1,000,000 line for loans at 80% loan-to-value or below.",
+      "kind": "sourced",
+      "sourceUrl": "https://assets.cmhc-schl.gc.ca/sf/project/cmhc/pdfs/factsheets/new/cmhc-purchase-fact-sheet.pdf?rev=c7bf0dc5-a6e0-4a07-b094-bfbef6d1ee11",
+      "sourceName": "CMHC Purchase fact sheet",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Fact sheet $1,000,000 line for LTV of 80% or below."
+      }
+    },
+    {
+      "id": "5f8a4fa443e8",
+      "value": "80%",
+      "context": "It does not repeat the fact sheet's $1,000,000 line for loans at 80% loan-to-value or below.",
+      "kind": "sourced",
+      "sourceUrl": "https://assets.cmhc-schl.gc.ca/sf/project/cmhc/pdfs/factsheets/new/cmhc-purchase-fact-sheet.pdf?rev=c7bf0dc5-a6e0-4a07-b094-bfbef6d1ee11",
+      "sourceName": "CMHC Purchase fact sheet",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Fact sheet $1,000,000 line for LTV of 80% or below."
+      }
+    },
+    {
+      "id": "1563ebf334cd",
+      "value": "$1,500,000",
+      "context": "Home Start also says the maximum is below $1,500,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/home-start",
+      "sourceName": "CMHC Home Start",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Home Start: maximum price below $1,500,000."
+      }
+    },
+    {
+      "id": "d208334aeca5",
+      "value": "$1 million",
+      "context": "The FCAC down-payment page , whose details line shows a modification in 2025, still says mortgage loan insurance is not available if the purchase price is $1 million or more, or if the loan does not meet the insurer's standards.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC: insurance is not available if the purchase price is $1 million or more."
+      }
+    },
+    {
+      "id": "5bb2098eaf34",
+      "value": "$1 million",
+      "context": "That $1 million sentence does not match Finance Canada's December 15, 2024 parameters or CMHC's $1,500,000 line for loans above 80% loan-to-value.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The conflict: FCAC's $1 million sentence versus Finance's December 15, 2024 parameters."
+      }
+    },
+    {
+      "id": "7ab3e88b5e31",
+      "value": "December 15, 2024",
+      "context": "That $1 million sentence does not match Finance Canada's December 15, 2024 parameters or CMHC's $1,500,000 line for loans above 80% loan-to-value.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/department-finance/news/2024/09/delivering-the-boldest-mortgage-reforms-in-decades.html",
+      "sourceName": "Department of Finance Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The conflict: FCAC's $1 million sentence versus Finance's December 15, 2024 parameters."
+      }
+    },
+    {
+      "id": "5534511efc32",
+      "value": "$1,500,000",
+      "context": "That $1 million sentence does not match Finance Canada's December 15, 2024 parameters or CMHC's $1,500,000 line for loans above 80% loan-to-value.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "CMHC's below-$1,500,000 line for loans above 80% loan-to-value."
+      }
+    },
+    {
+      "id": "89c60678c9ee",
+      "value": "80%",
+      "context": "That $1 million sentence does not match Finance Canada's December 15, 2024 parameters or CMHC's $1,500,000 line for loans above 80% loan-to-value.",
+      "kind": "sourced",
+      "sourceUrl": "https://assets.cmhc-schl.gc.ca/sf/project/cmhc/pdfs/factsheets/new/cmhc-purchase-fact-sheet.pdf?rev=c7bf0dc5-a6e0-4a07-b094-bfbef6d1ee11",
+      "sourceName": "CMHC Purchase fact sheet",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Fact sheet: less than $1,500,000 when LTV is above 80%. The Purchase HTML states a $1,500,000 homeowner cap and does not attach it to the 80% line."
+      }
+    },
+    {
+      "id": "8105ad87d52f",
+      "value": "$1.5 million",
+      "context": "At a price of $1.5 million or more, FCAC's third row is 20%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC third row."
+      }
+    },
+    {
+      "id": "e1efdc806798",
+      "value": "20%",
+      "context": "At a price of $1.5 million or more, FCAC's third row is 20%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC third row."
+      }
+    },
+    {
+      "id": "4ad044d40922",
+      "value": "$1.5 million",
+      "context": "On a price of exactly $1.5 million, 20% is $300,000 and the loan is 80% of the price.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC 20% row at $1.5 million or more."
+      }
+    },
+    {
+      "id": "6531ff56370c",
+      "value": "20%",
+      "context": "On a price of exactly $1.5 million, 20% is $300,000 and the loan is 80% of the price.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC 20% row at $1.5 million or more."
+      }
+    },
+    {
+      "id": "ddec7bbe25ef",
+      "value": "$300,000",
+      "context": "On a price of exactly $1.5 million, 20% is $300,000 and the loan is 80% of the price.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "0.20 * 1500000 = 300000"
+      }
+    },
+    {
+      "id": "a8ef6068a118",
+      "value": "80%",
+      "context": "On a price of exactly $1.5 million, 20% is $300,000 and the loan is 80% of the price.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "loan / 1500000 = 80%"
+      }
+    },
+    {
+      "id": "0a4a728356d3",
+      "value": "$1,000,000",
+      "context": "That file is outside the high-ratio parameters, and the fact sheet's low-ratio cap is a price less than $1,000,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://assets.cmhc-schl.gc.ca/sf/project/cmhc/pdfs/factsheets/new/cmhc-purchase-fact-sheet.pdf?rev=c7bf0dc5-a6e0-4a07-b094-bfbef6d1ee11",
+      "sourceName": "CMHC Purchase fact sheet",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Fact sheet low-ratio cap."
+      }
+    },
+    {
+      "id": "2efc929ddad1",
+      "value": "4.00%",
+      "context": "There is no 4.00% premium to compute, because the top band is for loans above 90% loan-to-value and this loan is not in it.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The 4.00% band starts at 90.01% loan-to-value."
+      }
+    },
+    {
+      "id": "d83e30767c4b",
+      "value": "90%",
+      "context": "There is no 4.00% premium to compute, because the top band is for loans above 90% loan-to-value and this loan is not in it.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The 4.00% band starts at 90.01% loan-to-value."
+      }
+    },
+    {
+      "id": "698b9db031fd",
+      "value": "80%",
+      "context": "Whether a lender will insure an 80% loan at $1.5 million is not published as a yes on the fact sheet.",
+      "kind": "sourced",
+      "sourceUrl": "https://assets.cmhc-schl.gc.ca/sf/project/cmhc/pdfs/factsheets/new/cmhc-purchase-fact-sheet.pdf?rev=c7bf0dc5-a6e0-4a07-b094-bfbef6d1ee11",
+      "sourceName": "CMHC Purchase fact sheet",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Fact sheet does not print insurance for an 80% loan at $1.5 million."
+      }
+    },
+    {
+      "id": "8a0b8fa08475",
+      "value": "$1.5 million",
+      "context": "Whether a lender will insure an 80% loan at $1.5 million is not published as a yes on the fact sheet.",
+      "kind": "sourced",
+      "sourceUrl": "https://assets.cmhc-schl.gc.ca/sf/project/cmhc/pdfs/factsheets/new/cmhc-purchase-fact-sheet.pdf?rev=c7bf0dc5-a6e0-4a07-b094-bfbef6d1ee11",
+      "sourceName": "CMHC Purchase fact sheet",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Fact sheet does not print insurance for an 80% loan at $1.5 million."
+      }
+    },
+    {
+      "id": "c3abe8f3404c",
+      "value": "20%",
+      "context": "When does the down payment have to be 20%?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Heading restates the FCAC tier."
+      }
+    },
+    {
+      "id": "9128875bf297",
+      "value": "$1.5 million",
+      "context": "When the price is $1.5 million or more, FCAC's table says the minimum is 20%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC third row."
+      }
+    },
+    {
+      "id": "b65301ce3c96",
+      "value": "20%",
+      "context": "When the price is $1.5 million or more, FCAC's table says the minimum is 20%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC third row."
+      }
+    },
+    {
+      "id": "238b773eb64e",
+      "value": "20%",
+      "context": "Below that price, 20% is not the legal minimum.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC: 20% is the insurance threshold below $1.5 million, not the minimum."
+      }
+    },
+    {
+      "id": "572b7779cc69",
+      "value": "20%",
+      "context": "FCAC says a down payment under 20% of the price typically means you need that insurance, and that the insurance protects the lender if you cannot pay.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC down-payment page on the 20% insurance line."
+      }
+    },
+    {
+      "id": "124748e773b3",
+      "value": "20%",
+      "context": "FCAC also says a lender may still require the insurance even with 20% down, usually if you are self-employed or your credit history is poor.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC down-payment page on the 20% insurance line."
+      }
+    },
+    {
+      "id": "6e1f2533fbfb",
+      "value": "20%",
+      "context": "A 20% down payment is the usual way off the high-ratio schedule.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC down-payment page on the 20% insurance line."
+      }
+    },
+    {
+      "id": "1a0d504f6f01",
+      "value": "95%",
+      "context": "CMHC Purchase caps a 1- or 2-unit homeowner loan at 95% loan-to-value, which is the 5% down payment at $500,000 or less.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "CMHC Purchase: up to 95% LTV on 1- to 2-unit homeowner loans."
+      }
+    },
+    {
+      "id": "e0b3e7862a3f",
+      "value": "5%",
+      "context": "CMHC Purchase caps a 1- or 2-unit homeowner loan at 95% loan-to-value, which is the 5% down payment at $500,000 or less.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "CMHC Purchase: up to 95% LTV on 1- to 2-unit homeowner loans."
+      }
+    },
+    {
+      "id": "3c866c4508a3",
+      "value": "$500,000",
+      "context": "CMHC Purchase caps a 1- or 2-unit homeowner loan at 95% loan-to-value, which is the 5% down payment at $500,000 or less.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "CMHC Purchase: up to 95% LTV on 1- to 2-unit homeowner loans."
+      }
+    },
+    {
+      "id": "860d092cf921",
+      "value": "$500,000",
+      "context": "Between $500,000 and the $1.5 million line, the 10% slice on the upper portion pulls the loan-to-value down from 95%, but, as the table shows, not down to 90%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC tiers and CMHC 95% cap."
+      }
+    },
+    {
+      "id": "f47f9be16e67",
+      "value": "$1.5 million",
+      "context": "Between $500,000 and the $1.5 million line, the 10% slice on the upper portion pulls the loan-to-value down from 95%, but, as the table shows, not down to 90%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC tiers and CMHC 95% cap."
+      }
+    },
+    {
+      "id": "0b1e84062644",
+      "value": "10%",
+      "context": "Between $500,000 and the $1.5 million line, the 10% slice on the upper portion pulls the loan-to-value down from 95%, but, as the table shows, not down to 90%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC tiers and CMHC 95% cap."
+      }
+    },
+    {
+      "id": "5ae8153950d3",
+      "value": "95%",
+      "context": "Between $500,000 and the $1.5 million line, the 10% slice on the upper portion pulls the loan-to-value down from 95%, but, as the table shows, not down to 90%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC tiers and CMHC 95% cap."
+      }
+    },
+    {
+      "id": "6e38f2dcc4e0",
+      "value": "90%",
+      "context": "Between $500,000 and the $1.5 million line, the 10% slice on the upper portion pulls the loan-to-value down from 95%, but, as the table shows, not down to 90%.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "lowest illustration LTV is 91.7857%, which stays above 90%"
+      }
+    },
+    {
+      "id": "f71e0bfdb787",
+      "value": "90%",
+      "context": "A 3- or 4-unit homeowner loan stops at 90% loan-to-value with 10% equity.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "CMHC Purchase: 3- to 4-unit maximum LTV 90% and 10% minimum equity."
+      }
+    },
+    {
+      "id": "96d04a114a2b",
+      "value": "10%",
+      "context": "A 3- or 4-unit homeowner loan stops at 90% loan-to-value with 10% equity.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "CMHC Purchase: 3- to 4-unit maximum LTV 90% and 10% minimum equity."
+      }
+    },
+    {
+      "id": "505f54555350",
+      "value": "90%",
+      "context": "Exactly 90% sits in the 85.01% to 90% band, which is 3.10% on that schedule, not the 4.00% band that starts at 90.01%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "CMHC Purchase bands: 85.01% to 90% is 3.10%; 4.00% starts at 90.01%."
+      }
+    },
+    {
+      "id": "e3835cc8ef4b",
+      "value": "85.01%",
+      "context": "Exactly 90% sits in the 85.01% to 90% band, which is 3.10% on that schedule, not the 4.00% band that starts at 90.01%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "CMHC Purchase bands: 85.01% to 90% is 3.10%; 4.00% starts at 90.01%."
+      }
+    },
+    {
+      "id": "e113c769da5e",
+      "value": "3.10%",
+      "context": "Exactly 90% sits in the 85.01% to 90% band, which is 3.10% on that schedule, not the 4.00% band that starts at 90.01%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "CMHC Purchase bands: 85.01% to 90% is 3.10%; 4.00% starts at 90.01%."
+      }
+    },
+    {
+      "id": "f88edb647974",
+      "value": "4.00%",
+      "context": "Exactly 90% sits in the 85.01% to 90% band, which is 3.10% on that schedule, not the 4.00% band that starts at 90.01%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "CMHC Purchase bands: 85.01% to 90% is 3.10%; 4.00% starts at 90.01%."
+      }
+    },
+    {
+      "id": "7421332339a6",
+      "value": "90.01%",
+      "context": "Exactly 90% sits in the 85.01% to 90% band, which is 3.10% on that schedule, not the 4.00% band that starts at 90.01%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "CMHC Purchase bands: 85.01% to 90% is 3.10%; 4.00% starts at 90.01%."
+      }
+    },
+    {
+      "id": "32a907a1c5eb",
+      "value": "39%",
+      "context": "CMHC caps gross debt service at 39% and total debt service at 44%, both calculated at the greater of the contract rate plus 2% or 5.25%, and it wants a credit score of at least 600 for one borrower or guarantor.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "CMHC Purchase: GDS 39%, TDS 44%, qualifying rate, credit score 600."
+      }
+    },
+    {
+      "id": "54d12325d959",
+      "value": "44%",
+      "context": "CMHC caps gross debt service at 39% and total debt service at 44%, both calculated at the greater of the contract rate plus 2% or 5.25%, and it wants a credit score of at least 600 for one borrower or guarantor.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "CMHC Purchase: GDS 39%, TDS 44%, qualifying rate, credit score 600."
+      }
+    },
+    {
+      "id": "2a0a1b79c9c6",
+      "value": "2%",
+      "context": "CMHC caps gross debt service at 39% and total debt service at 44%, both calculated at the greater of the contract rate plus 2% or 5.25%, and it wants a credit score of at least 600 for one borrower or guarantor.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "CMHC Purchase: GDS 39%, TDS 44%, qualifying rate, credit score 600."
+      }
+    },
+    {
+      "id": "6ad395e1c872",
+      "value": "5.25%",
+      "context": "CMHC caps gross debt service at 39% and total debt service at 44%, both calculated at the greater of the contract rate plus 2% or 5.25%, and it wants a credit score of at least 600 for one borrower or guarantor.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "CMHC Purchase: GDS 39%, TDS 44%, qualifying rate, credit score 600."
+      }
+    },
+    {
+      "id": "1245003fab4a",
+      "value": "600",
+      "context": "CMHC caps gross debt service at 39% and total debt service at 44%, both calculated at the greater of the contract rate plus 2% or 5.25%, and it wants a credit score of at least 600 for one borrower or guarantor.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "CMHC Purchase: GDS 39%, TDS 44%, qualifying rate, credit score 600."
+      }
+    },
+    {
+      "id": "7058054c48de",
+      "value": "90.01%",
+      "context": "That row is only for 1- or 2-unit properties, only from 90.01% to 95% loan-to-value, and only for borrowers with a strong history of managing credit.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "CMHC non-traditional down payment band."
+      }
+    },
+    {
+      "id": "d7048cf05e69",
+      "value": "95%",
+      "context": "That row is only for 1- or 2-unit properties, only from 90.01% to 95% loan-to-value, and only for borrowers with a strong history of managing credit.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "CMHC non-traditional down payment band."
+      }
+    },
+    {
+      "id": "c583901b1925",
+      "value": "4.50%",
+      "context": "Every minimum in the table above is inside that loan-to-value band, which is why the 4.50% column exists.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Non-traditional premium in the 90.01% to 95% band is 4.50%."
+      }
+    },
+    {
+      "id": "a010b074dfa0",
+      "value": "$60,000,",
+      "context": "The withdrawal limit is currently $60,000, and the same page allows a qualifying FHSA withdrawal for that home if each withdrawal meets its own test.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/what-home-buyers-plan.html",
+      "sourceName": "Canada Revenue Agency, Home Buyers' Plan",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "CRA: HBP withdrawal limit is currently $60,000."
+      }
+    },
+    {
+      "id": "d0bc01b7841e",
+      "value": "$8,000",
+      "context": "The FHSA overview says participation room in the first year you open the account is $8,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account.html",
+      "sourceName": "Canada Revenue Agency, FHSA",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "CRA FHSA overview: first-year participation room is $8,000."
+      }
+    },
+    {
+      "id": "a6bee5cb96a7",
+      "value": "80%",
+      "context": "The bands stop at 80% loan-to-value: 1.45% up to and including 65%, 2.00% from 65.01% to 75%, and 2.90% from 75.01% to 80%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/premium-information-for-homeowner-and-small-rental-loans",
+      "sourceName": "CMHC premium schedule",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Small-rental premium schedule stops at 80% LTV: 1.45%, 2.00%, 2.90%."
+      }
+    },
+    {
+      "id": "38a789bc08e9",
+      "value": "1.45%",
+      "context": "The bands stop at 80% loan-to-value: 1.45% up to and including 65%, 2.00% from 65.01% to 75%, and 2.90% from 75.01% to 80%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/premium-information-for-homeowner-and-small-rental-loans",
+      "sourceName": "CMHC premium schedule",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Small-rental premium schedule stops at 80% LTV: 1.45%, 2.00%, 2.90%."
+      }
+    },
+    {
+      "id": "0ad2aad6165a",
+      "value": "65%",
+      "context": "The bands stop at 80% loan-to-value: 1.45% up to and including 65%, 2.00% from 65.01% to 75%, and 2.90% from 75.01% to 80%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/premium-information-for-homeowner-and-small-rental-loans",
+      "sourceName": "CMHC premium schedule",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Small-rental premium schedule stops at 80% LTV: 1.45%, 2.00%, 2.90%."
+      }
+    },
+    {
+      "id": "73061dc5da7b",
+      "value": "2.00%",
+      "context": "The bands stop at 80% loan-to-value: 1.45% up to and including 65%, 2.00% from 65.01% to 75%, and 2.90% from 75.01% to 80%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/premium-information-for-homeowner-and-small-rental-loans",
+      "sourceName": "CMHC premium schedule",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Small-rental premium schedule stops at 80% LTV: 1.45%, 2.00%, 2.90%."
+      }
+    },
+    {
+      "id": "7007090dd62c",
+      "value": "65.01%",
+      "context": "The bands stop at 80% loan-to-value: 1.45% up to and including 65%, 2.00% from 65.01% to 75%, and 2.90% from 75.01% to 80%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/premium-information-for-homeowner-and-small-rental-loans",
+      "sourceName": "CMHC premium schedule",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Small-rental premium schedule stops at 80% LTV: 1.45%, 2.00%, 2.90%."
+      }
+    },
+    {
+      "id": "6ac517d05a51",
+      "value": "75%",
+      "context": "The bands stop at 80% loan-to-value: 1.45% up to and including 65%, 2.00% from 65.01% to 75%, and 2.90% from 75.01% to 80%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/premium-information-for-homeowner-and-small-rental-loans",
+      "sourceName": "CMHC premium schedule",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Small-rental premium schedule stops at 80% LTV: 1.45%, 2.00%, 2.90%."
+      }
+    },
+    {
+      "id": "75118212be35",
+      "value": "2.90%",
+      "context": "The bands stop at 80% loan-to-value: 1.45% up to and including 65%, 2.00% from 65.01% to 75%, and 2.90% from 75.01% to 80%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/premium-information-for-homeowner-and-small-rental-loans",
+      "sourceName": "CMHC premium schedule",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Small-rental premium schedule stops at 80% LTV: 1.45%, 2.00%, 2.90%."
+      }
+    },
+    {
+      "id": "e630e6de4a73",
+      "value": "75.01%",
+      "context": "The bands stop at 80% loan-to-value: 1.45% up to and including 65%, 2.00% from 65.01% to 75%, and 2.90% from 75.01% to 80%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/premium-information-for-homeowner-and-small-rental-loans",
+      "sourceName": "CMHC premium schedule",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Small-rental premium schedule stops at 80% LTV: 1.45%, 2.00%, 2.90%."
+      }
+    },
+    {
+      "id": "5e866ae56436",
+      "value": "90%",
+      "context": "There is no 90% band and no 95% band on that table.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/premium-information-for-homeowner-and-small-rental-loans",
+      "sourceName": "CMHC premium schedule",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The small-rental schedule has no row above 80%."
+      }
+    },
+    {
+      "id": "cf6fdaf4a0e1",
+      "value": "95%",
+      "context": "There is no 90% band and no 95% band on that table.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/premium-information-for-homeowner-and-small-rental-loans",
+      "sourceName": "CMHC premium schedule",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The small-rental schedule has no row above 80%."
+      }
+    },
+    {
+      "id": "5797a98feaa0",
+      "value": "80%",
+      "context": "It is not a premium CMHC prints for a small rental above 80% loan-to-value.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/premium-information-for-homeowner-and-small-rental-loans",
+      "sourceName": "CMHC premium schedule",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Small-rental schedule maximum printed LTV is 80%."
+      }
+    },
+    {
+      "id": "b568aeda02ff",
+      "value": "20%",
+      "context": "FCAC's \"under 20%, you typically need mortgage loan insurance\" sentence, paired with a schedule that does not price a loan above 80% for that rental, is why a pure rental is usually a 20% conversation.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC's under-20% sentence and the rental schedule that stops at 80%."
+      }
+    },
+    {
+      "id": "309a15a44f30",
+      "value": "80%",
+      "context": "FCAC's \"under 20%, you typically need mortgage loan insurance\" sentence, paired with a schedule that does not price a loan above 80% for that rental, is why a pure rental is usually a 20% conversation.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/premium-information-for-homeowner-and-small-rental-loans",
+      "sourceName": "CMHC premium schedule",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC's under-20% sentence and the rental schedule that stops at 80%."
+      }
+    },
+    {
+      "id": "216c2a34a6c3",
+      "value": "20%",
+      "context": "The pages do not print the words \"rentals require 20% down\" as a single rule.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The 20% figure is FCAC's insurance threshold. The pages do not print a single rental rule in those words."
+      }
+    },
+    {
+      "id": "708395a96032",
+      "value": "5%",
+      "context": "Is the minimum down payment 5%?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Heading restates the FCAC tier."
+      }
+    },
+    {
+      "id": "c7e894b39494",
+      "value": "$500,000",
+      "context": "Only when the price is $500,000 or less.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC first row."
+      }
+    },
+    {
+      "id": "25c53e7923d2",
+      "value": "10%",
+      "context": "Above that, FCAC adds 10% of the portion over $500,000, until the price reaches $1.5 million, where the row becomes 20%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC middle and third rows."
+      }
+    },
+    {
+      "id": "2f5c08c14d3e",
+      "value": "$500,000,",
+      "context": "Above that, FCAC adds 10% of the portion over $500,000, until the price reaches $1.5 million, where the row becomes 20%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC middle and third rows."
+      }
+    },
+    {
+      "id": "dd6e4564866b",
+      "value": "$1.5 million",
+      "context": "Above that, FCAC adds 10% of the portion over $500,000, until the price reaches $1.5 million, where the row becomes 20%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC middle and third rows."
+      }
+    },
+    {
+      "id": "310eb07d0df3",
+      "value": "20%",
+      "context": "Above that, FCAC adds 10% of the portion over $500,000, until the price reaches $1.5 million, where the row becomes 20%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC middle and third rows."
+      }
+    },
+    {
+      "id": "a2b198905b98",
+      "value": "$760,000",
+      "context": "CMHC's $760,000 example is $51,000 down, which is more than 5% of $760,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "CMHC's $760,000 example is $51,000 down."
+      }
+    },
+    {
+      "id": "d2ec901382e9",
+      "value": "$51,000",
+      "context": "CMHC's $760,000 example is $51,000 down, which is more than 5% of $760,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "CMHC's $760,000 example is $51,000 down."
+      }
+    },
+    {
+      "id": "d7569c1a1fe9",
+      "value": "5%",
+      "context": "CMHC's $760,000 example is $51,000 down, which is more than 5% of $760,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "CMHC's $760,000 example is $51,000 down."
+      }
+    },
+    {
+      "id": "c85f69e46c32",
+      "value": "20%",
+      "context": "Does 20% down remove the need for default insurance?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC 20% insurance threshold, restated in the FAQ heading."
+      }
+    },
+    {
+      "id": "d6a9fd08dc05",
+      "value": "20%",
+      "context": "FCAC says a lender may still require mortgage loan insurance with 20% down if you are self-employed or your credit history is poor.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC down-payment page on the 20% insurance line."
+      }
+    },
+    {
+      "id": "6ffef33cfaa0",
+      "value": "80%",
+      "context": "CMHC still publishes premiums at 80% loan-to-value and below, because some lower-ratio loans are insured.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "CMHC Purchase schedule includes bands at 80% LTV and below."
+      }
+    },
+    {
+      "id": "1ab5b15071d4",
+      "value": "$350,000",
+      "context": "On the $350,000 illustration, a traditional premium of $13,300 added to the $332,500 base loan produces a balance of $345,800 before that tax.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "sentence labels the amount as an illustration or an assumption"
+      }
+    },
+    {
+      "id": "ca0d529447da",
+      "value": "$13,300",
+      "context": "On the $350,000 illustration, a traditional premium of $13,300 added to the $332,500 base loan produces a balance of $345,800 before that tax.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "350000 base 332500.00 plus 4% premium 13300.00 = 345800.00"
+      }
+    },
+    {
+      "id": "dfb4f51f2bbd",
+      "value": "$332,500",
+      "context": "On the $350,000 illustration, a traditional premium of $13,300 added to the $332,500 base loan produces a balance of $345,800 before that tax.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "350000 base 332500.00 plus 4% premium 13300.00 = 345800.00"
+      }
+    },
+    {
+      "id": "e9a051551bef",
+      "value": "$345,800",
+      "context": "On the $350,000 illustration, a traditional premium of $13,300 added to the $332,500 base loan produces a balance of $345,800 before that tax.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "350000 base 332500.00 plus 4% premium 13300.00 = 345800.00"
+      }
+    },
+    {
+      "id": "0918f3e84482",
+      "value": "80%",
+      "context": "The small-rental schedule that does exist is for 2 to 4 units and stops at 80% loan-to-value.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/premium-information-for-homeowner-and-small-rental-loans",
+      "sourceName": "CMHC premium schedule",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Small-rental schedule maximum printed LTV is 80%."
+      }
+    },
+    {
+      "id": "4ddddfa0bc88",
+      "value": "4.00%",
+      "context": "CMHC lists a non-repayable financial gift from a relative as a traditional source, which keeps the file on the 4.00% rate in the top band rather than the 4.50% non-traditional rate.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Traditional premium 4.00%; non-traditional 4.50% in the top band."
+      }
+    },
+    {
+      "id": "5f8fd0926ca5",
+      "value": "4.50%",
+      "context": "CMHC lists a non-repayable financial gift from a relative as a traditional source, which keeps the file on the 4.00% rate in the top band rather than the 4.50% non-traditional rate.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+      "sourceName": "CMHC Purchase",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Traditional premium 4.00%; non-traditional 4.50% in the top band."
+      }
+    },
+    {
+      "id": "c2806973c427",
+      "value": "$1.5 million",
+      "context": "What is the minimum at exactly $1.5 million?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Heading restates the FCAC tier."
+      }
+    },
+    {
+      "id": "a3e24c4c90b1",
+      "value": "$1.5 million",
+      "context": "FCAC's row for $1.5 million or more is 20%, which is $300,000 on a price of $1.5 million.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC 20% row."
+      }
+    },
+    {
+      "id": "82e8ff61364a",
+      "value": "20%",
+      "context": "FCAC's row for $1.5 million or more is 20%, which is $300,000 on a price of $1.5 million.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC 20% row."
+      }
+    },
+    {
+      "id": "78aa416d851e",
+      "value": "$300,000",
+      "context": "FCAC's row for $1.5 million or more is 20%, which is $300,000 on a price of $1.5 million.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "0.20 * 1500000 = 300000"
+      }
+    },
+    {
+      "id": "8e9bc0071236",
+      "value": "$1.5 million",
+      "context": "Finance Canada's high-ratio parameters require a property value less than $1.5 million.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/department-finance/news/2024/09/delivering-the-boldest-mortgage-reforms-in-decades.html",
+      "sourceName": "Department of Finance Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Property value must be less than $1.5 million."
+      }
+    },
+    {
+      "id": "fb5a7c25ae50",
+      "value": "$1,500,000",
+      "context": "The fact sheet's high-ratio cap is also a price less than $1,500,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://assets.cmhc-schl.gc.ca/sf/project/cmhc/pdfs/factsheets/new/cmhc-purchase-fact-sheet.pdf?rev=c7bf0dc5-a6e0-4a07-b094-bfbef6d1ee11",
+      "sourceName": "CMHC Purchase fact sheet",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Fact sheet: less than $1,500,000 when LTV is above 80%."
+      }
+    },
+    {
+      "id": "7d46bc6e3669",
+      "value": "20%",
+      "context": "At that exact price you are on the 20% row, outside the top premium band.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC 20% row at $1.5 million or more."
+      }
+    }
+  ]
+}

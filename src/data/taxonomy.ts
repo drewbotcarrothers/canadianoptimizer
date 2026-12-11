@@ -583,8 +583,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "The guides in this hub explain how the layers stack, how to read take-home pay by province, why a bonus or severance cheque looks over-taxed at source and then settles on the return, and when the alternative minimum tax applies. Every rate is tied to the CRA or the province's own page for the tax year named, and the income tax calculator lets you run your own numbers.",
       "Read this hub before the account and credit hubs: once you know your marginal rate, the RRSP-versus-TFSA question and the value of each credit become arithmetic instead of opinion.",
     ],
-    decisions: ["What is my marginal tax rate in my province?", "How much of a raise or bonus do I actually keep?", "Why was so much withheld from my bonus or severance?", "Could the alternative minimum tax apply to me?"],
-    startHere: ["federal-tax-brackets", "provincial-tax-rates", "canada-income-tax-calculator", "salary-after-tax-by-province-canada"],
+    decisions: ["What is my marginal tax rate in my province?", "How much of a raise or bonus do I actually keep?", "Why was so much withheld from my bonus or severance?", "Could the alternative minimum tax apply to me?", "What is the basic personal amount worth on my return?", "Does the Quebec abatement reduce my federal tax?"],
+    startHere: ["basic-personal-amount-canada", "quebec-abatement-canada", "federal-tax-brackets", "provincial-tax-rates", "canada-income-tax-calculator", "salary-after-tax-by-province-canada"],
   },
   "taxes/credits-deductions": {
     intro: [
@@ -655,8 +655,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the first-time buyer guide, then the FHSA sequencing and HBP guides. The rent versus buy calculator and decision guide help you test whether buying makes sense at all at today's prices. Each program is linked to the CRA, CMHC or provincial page that sets it, with the year named.",
       "Closing costs and land transfer tax have their own hub, and mortgages have theirs.",
     ],
-    decisions: ["Should I use the FHSA, the HBP or both?", "What order do I save, qualify and buy in?", "Which first-time buyer rebates apply to me?", "Does buying beat renting for me?", "How much house can I afford on my income?", "Can a relative gift the down payment, and what letter does the lender need?"],
-    startHere: ["gifted-down-payment-canada", "first-time-home-buyer-guide-canada", "how-much-house-can-i-afford-canada", "fhsa-home-purchase-sequencing-canada", "home-buyers-plan-hbp-guide", "rent-vs-buy-decision-canada", "first-time-home-buyers-gst-rebate"],
+    decisions: ["Should I use the FHSA, the HBP or both?", "What order do I save, qualify and buy in?", "Which first-time buyer rebates apply to me?", "Does buying beat renting for me?", "How much house can I afford on my income?", "Can a relative gift the down payment, and what letter does the lender need?", "What is the minimum down payment at this price, and what does a pre-approval actually lock?"],
+    startHere: ["minimum-down-payment-canada", "mortgage-pre-approval-canada", "gifted-down-payment-canada", "first-time-home-buyer-guide-canada", "how-much-house-can-i-afford-canada", "fhsa-home-purchase-sequencing-canada", "home-buyers-plan-hbp-guide", "rent-vs-buy-decision-canada", "first-time-home-buyers-gst-rebate"],
   },
   "real-estate/mortgages-renewal": {
     intro: [
@@ -754,8 +754,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "The guides show the total cost of a transfer, including the fee, the promotional rate, the rate after the promotion ends, and what happens to new purchases. Terms come from the issuer's own page with the date checked, and examples use labelled balances.",
       "For a full payoff plan, including consolidation loans and consumer proposals, see the debt payoff hub in Budgeting & Saving.",
     ],
-    decisions: ["Will a balance transfer actually save me money?", "What does the transfer fee cost?", "What happens when the promotional rate ends?", "Is a low-interest card or a loan cheaper?"],
-    startHere: ["best-balance-transfer-credit-cards-canada", "balance-transfer-vs-consolidation-loan-canada"],
+    decisions: ["Will a balance transfer actually save me money?", "What does the transfer fee cost?", "What happens when the promotional rate ends?", "Is a low-interest card or a loan cheaper?", "How does the 21-day grace period work if I do not pay in full?", "How long does paying only the minimum actually take?"],
+    startHere: ["credit-card-grace-period-canada", "credit-card-minimum-payment-canada", "best-balance-transfer-credit-cards-canada", "balance-transfer-vs-consolidation-loan-canada"],
   },
   "credit-cards/card-strategy": {
     intro: [
@@ -835,8 +835,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the no-fee chequing guide, then the CDIC coverage guide, which explains how deposit insurance works and how to protect more than the per-category limit. Fees and features come from the bank's own pages with the date checked, and CDIC rules link to CDIC.",
       "For savings rather than spending money, see the savings accounts and GICs hub.",
     ],
-    decisions: ["Which chequing account has no fees for me?", "Is my money covered by CDIC?", "Online bank or big bank?", "How do I protect more than the coverage limit?"],
-    startHere: ["best-no-fee-chequing-account-canada", "cdic-coverage-explained-canada", "koho-review"],
+    decisions: ["Which chequing account has no fees for me?", "Who qualifies for a no-cost bank account?", "How long can a bank hold a cheque?", "Is my money covered by CDIC?", "Online bank or big bank?", "How do I protect more than the coverage limit?"],
+    startHere: ["low-cost-bank-account-canada", "cheque-hold-periods-canada", "best-no-fee-chequing-account-canada", "cdic-coverage-explained-canada", "koho-review"],
   },
   "budgeting-saving/debt-payoff": {
     intro: [
@@ -1015,8 +1015,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the provincial benefits map, which explains how the tests work rather than listing every program. Province pages are added where each province's own programs and amounts justify a separate page, each linked to the province's own site.",
       "First-home programs beyond the FHSA are covered here because most of them are provincial.",
     ],
-    decisions: ["Which provincial programs apply to me?", "How much is the Ontario Trillium Benefit?", "How do provincial income tests work?", "Are there first-home programs in my province?", "How do provincial and federal benefits stack?"],
-    startHere: ["provincial-benefits-programs-canada", "ontario-trillium-benefit-guide", "first-home-buyer-grants-beyond-fhsa-canada"],
+    decisions: ["Which provincial programs apply to me?", "How much is the Ontario Trillium Benefit?", "How much is the B.C. family benefit for July 2026 to June 2027?", "How much is the Alberta child and family benefit, and when is it paid?", "How do provincial income tests work?", "Are there first-home programs in my province?", "How do provincial and federal benefits stack?"],
+    startHere: ["provincial-benefits-programs-canada", "ontario-trillium-benefit-guide", "bc-family-benefit-guide", "alberta-child-and-family-benefit-guide", "first-home-buyer-grants-beyond-fhsa-canada"],
   },
 };
 

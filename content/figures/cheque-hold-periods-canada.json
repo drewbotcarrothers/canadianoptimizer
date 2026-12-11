@@ -1,0 +1,2102 @@
+{
+  "slug": "cheque-hold-periods-canada",
+  "publishDate": "2026-12-11",
+  "figures": [
+    {
+      "id": "59d3d682ca4d",
+      "value": "$100",
+      "context": "Federal rules cap how long a bank can hold an eligible Canadian cheque, and they make the first $100 available sooner than the rest.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/cashing-cheques.html",
+      "sourceName": "FCAC: Cashing a cheque",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "0da8ecfb0025",
+      "value": "$1,500",
+      "context": "For an eligible cheque, FCAC states a maximum hold of 4 business days after an in-person deposit of $1,500 or less, 5 business days if you deposit another way, and 7 or 8 business days when the cheque is over $1,500.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/cashing-cheques.html",
+      "sourceName": "FCAC: Cashing a cheque",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "05156aae9542",
+      "value": "$100",
+      "context": "The first $100 has to be available immediately in person, or the next business day otherwise.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/cashing-cheques.html",
+      "sourceName": "FCAC: Cashing a cheque",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "e944b2a7ead2",
+      "value": "$1,500",
+      "context": "The regulations set the threshold at $1,500.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/cashing-cheques.html",
+      "sourceName": "FCAC: Cashing a cheque",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "7e4f63db73d8",
+      "value": "$100",
+      "context": "The first $100 is a separate rule from the rest of the hold.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/cashing-cheques.html",
+      "sourceName": "FCAC: Cashing a cheque",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "7113a888b886",
+      "value": "$100",
+      "context": "The Bank Act and the Access to Funds Regulations describe the first $100 of all funds deposited by cheque.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/cashing-cheques.html",
+      "sourceName": "FCAC: Cashing a cheque",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "b4cf26d479b0",
+      "value": "$100",
+      "context": "One cheque on one day is $100 either way.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/cashing-cheques.html",
+      "sourceName": "FCAC: Cashing a cheque",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "68a2d0bc187b",
+      "value": "90",
+      "context": "A new account, under 90 days, and a suspected fraud are named reasons to hold longer.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/cashing-cheques.html",
+      "sourceName": "FCAC: Cashing a cheque",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "88c4fabf6922",
+      "value": "$100",
+      "context": "The first $100",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/cashing-cheques.html",
+      "sourceName": "FCAC: Cashing a cheque",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "e97a267eee2a",
+      "value": "$100",
+      "context": "To get the first $100 and the maximum hold, FCAC says the cheque must be in Canadian dollars, drawn on an account at a financial institution's branch in Canada, paper-based (including a cheque deposited with a mobile device), encoded with magnetic ink on the number line at the bottom, readable by a processing machine and not damaged, endorsed only once, and deposited within 6 months of its date.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/cashing-cheques.html",
+      "sourceName": "FCAC: Cashing a cheque",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "44d2750a7de4",
+      "value": "$100",
+      "context": "Miss one of those and the bank may hold the cheque longer and may refuse the first $100.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/cashing-cheques.html",
+      "sourceName": "FCAC: Cashing a cheque",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "b6a3fff9e6b8",
+      "value": "90",
+      "context": "The page adds two more reasons that are about the account rather than the paper: the account has been open for less than 90 days, or the bank has reasonable grounds to suspect the cheque is for illegal or fraudulent reasons.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/cashing-cheques.html",
+      "sourceName": "FCAC: Cashing a cheque",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "70af515c9ddc",
+      "value": "November 29, 2026",
+      "context": "The Access to Funds Regulations say the same eligibility in legislative language, and they are current to November 29, 2026, last amended on June 29, 2022.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2012-24/FullText.html",
+      "sourceName": "Access to Funds Regulations",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "d0f375f8c365",
+      "value": "June 29, 2022",
+      "context": "The Access to Funds Regulations say the same eligibility in legislative language, and they are current to November 29, 2026, last amended on June 29, 2022.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2012-24/FullText.html",
+      "sourceName": "Access to Funds Regulations",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "3e90ff88bd95",
+      "value": "$1 million",
+      "context": "An eligible enterprise, in the definitions, is a business with authorized credit of less than $1 million, fewer than 500 employees and annual revenues of less than $50 million.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2012-24/FullText.html",
+      "sourceName": "Access to Funds Regulations",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "53899dc15995",
+      "value": "500",
+      "context": "An eligible enterprise, in the definitions, is a business with authorized credit of less than $1 million, fewer than 500 employees and annual revenues of less than $50 million.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2012-24/FullText.html",
+      "sourceName": "Access to Funds Regulations",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "3e3a01a33f4d",
+      "value": "$50 million",
+      "context": "An eligible enterprise, in the definitions, is a business with authorized credit of less than $1 million, fewer than 500 employees and annual revenues of less than $50 million.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2012-24/FullText.html",
+      "sourceName": "Access to Funds Regulations",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "c9b4d8c5ecfd",
+      "value": "$100",
+      "context": "When do you get the first $100?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/cashing-cheques.html",
+      "sourceName": "FCAC: Cashing a cheque",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "32b9c8dbc925",
+      "value": "$100",
+      "context": "Bank Act section 627.22 says the institution shall make the prescribed amount of funds available or, if there is no prescribed amount, the first $100 of all funds deposited by a cheque or other instrument into a retail deposit account.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/B-1.01/section-627.22.html",
+      "sourceName": "Bank Act section 627.22",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "152b6400a626",
+      "value": "$1,500",
+      "context": "Section 9 of those regulations sets $1,500 for the hold threshold in section 627.21, which is a different subsection.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2021-181/section-9.html",
+      "sourceName": "Justice Laws: Financial Consumer Protection Framework Regulations, section 9",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "f0b2e5218207",
+      "value": "$100",
+      "context": "The $100 default is what section 627.22 prints when no prescribed amount replaces it.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/B-1.01/section-627.22.html",
+      "sourceName": "Bank Act section 627.22",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "61aad1246a93",
+      "value": "$100,",
+      "context": "If the cheque is more than $100, you have access to $100.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/cashing-cheques.html",
+      "sourceName": "FCAC: Cashing a cheque",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "c9dcbcb3efb9",
+      "value": "$100",
+      "context": "If the cheque is more than $100, you have access to $100.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/cashing-cheques.html",
+      "sourceName": "FCAC: Cashing a cheque",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "3689cb691de0",
+      "value": "$100",
+      "context": "If the cheque is $100 or less, you have access to the total amount.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/cashing-cheques.html",
+      "sourceName": "FCAC: Cashing a cheque",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "30cedd0782ef",
+      "value": "$100",
+      "context": "The page says the bank must give immediate access to the first $100 for each cheque you deposit in person, and access by the next business day if you deposit another way.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/cashing-cheques.html",
+      "sourceName": "FCAC: Cashing a cheque",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "fce6c41dff97",
+      "value": "$100",
+      "context": "Access to Funds Regulations section 4 is narrower in one direction: the first $100 of all funds deposited by cheque or other instrument on any one day, to a retail deposit account, immediately if deposited in person with an employee, and on the business day following the day of the deposit otherwise.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2012-24/FullText.html",
+      "sourceName": "Access to Funds Regulations section 4",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "e3a6f7e54322",
+      "value": "$100,",
+      "context": "\"On any one day\" can be read as a daily cap of $100, not $100 on every cheque.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2012-24/FullText.html",
+      "sourceName": "Access to Funds Regulations section 4",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "56bff8623ab4",
+      "value": "$100",
+      "context": "\"On any one day\" can be read as a daily cap of $100, not $100 on every cheque.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2012-24/FullText.html",
+      "sourceName": "Access to Funds Regulations section 4",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "01148179e1cd",
+      "value": "$100",
+      "context": "FCAC's \"for each cheque\" can be read as $100 times the number of cheques.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/cashing-cheques.html",
+      "sourceName": "FCAC: Cashing a cheque",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "e1c31762798f",
+      "value": "$100",
+      "context": "A single cheque on a single day is $100 under both sentences.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/cashing-cheques.html",
+      "sourceName": "FCAC: Cashing a cheque",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "f1d54e6f35ee",
+      "value": "$1,500",
+      "context": "Section 9 of the Financial Consumer Protection Framework Regulations says that for Bank Act section 627.21 the prescribed amount is $1,500.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2021-181/section-9.html",
+      "sourceName": "Justice Laws: Financial Consumer Protection Framework Regulations, section 9",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "4fe97e41fe92",
+      "value": "November 29, 2026",
+      "context": "The regulations are current to November 29, 2026 and were last amended on March 12, 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2012-24/FullText.html",
+      "sourceName": "Access to Funds Regulations",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "a4a636c063e2",
+      "value": "March 12, 2026",
+      "context": "The regulations are current to November 29, 2026 and were last amended on March 12, 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2021-181/section-9.html",
+      "sourceName": "Justice Laws: Financial Consumer Protection Framework Regulations, section 9",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "e41b75a50ee8",
+      "value": "$1,500,",
+      "context": "If the cheque is greater than $1,500, the counts are 7 business days in person and 8 business days any other way, again unless a prescribed period replaces them.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/cashing-cheques.html",
+      "sourceName": "FCAC: Cashing a cheque",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "e578dc2ef51b",
+      "value": "$1,500",
+      "context": "For cheques of $1,500 or less, 4 business days after the deposit for the remaining funds if you deposited in person with an employee, and 5 business days if you deposited another way, such as at an ATM.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/cashing-cheques.html",
+      "sourceName": "FCAC: Cashing a cheque",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "9c8fcdca2996",
+      "value": "$1,500,",
+      "context": "For cheques over $1,500, 7 business days in person and 8 business days another way.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/cashing-cheques.html",
+      "sourceName": "FCAC: Cashing a cheque",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "2f3d5fe8e5cf",
+      "value": "$100",
+      "context": "The first $100 is already dealt with by the earlier rule.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/cashing-cheques.html",
+      "sourceName": "FCAC: Cashing a cheque",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "cf7c4574a646",
+      "value": "$100",
+      "context": "The 4, 5, 7 or 8 days are the deadline for the rest, measured after the day of the deposit, not after the day you received the first $100.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/cashing-cheques.html",
+      "sourceName": "FCAC: Cashing a cheque",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "e12dda590ac2",
+      "value": "$1,500",
+      "context": "Access to Funds Regulations section 3 prints the same $1,500 split and the same 4, 5, 7 and 8 business days, for the institutions that regulation still covers.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2012-24/FullText.html",
+      "sourceName": "Access to Funds Regulations section 3",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "b44aa6e9733c",
+      "value": "December 14, 2026",
+      "context": "Each cheque is deposited on Monday, December 14, 2026.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Labelled as an example or illustration in the post. Not a published fee or a statutory amount."
+      }
+    },
+    {
+      "id": "1a01b70e0a1e",
+      "value": "December 15",
+      "context": "It assumes no holiday on December 15, 16, 17, 18, 21, 22, 23 or 24.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Labelled as an example or illustration in the post. Not a published fee or a statutory amount."
+      }
+    },
+    {
+      "id": "bd4f506fcc69",
+      "value": "16",
+      "context": "It assumes no holiday on December 15, 16, 17, 18, 21, 22, 23 or 24.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Labelled as an example or illustration in the post. Not a published fee or a statutory amount."
+      }
+    },
+    {
+      "id": "7cab96a5bbd2",
+      "value": "17",
+      "context": "It assumes no holiday on December 15, 16, 17, 18, 21, 22, 23 or 24.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Labelled as an example or illustration in the post. Not a published fee or a statutory amount."
+      }
+    },
+    {
+      "id": "cc07bd6678f7",
+      "value": "18",
+      "context": "It assumes no holiday on December 15, 16, 17, 18, 21, 22, 23 or 24.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Labelled as an example or illustration in the post. Not a published fee or a statutory amount."
+      }
+    },
+    {
+      "id": "49b753324938",
+      "value": "21",
+      "context": "It assumes no holiday on December 15, 16, 17, 18, 21, 22, 23 or 24.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Labelled as an example or illustration in the post. Not a published fee or a statutory amount."
+      }
+    },
+    {
+      "id": "2d722276dbf5",
+      "value": "22",
+      "context": "It assumes no holiday on December 15, 16, 17, 18, 21, 22, 23 or 24.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Labelled as an example or illustration in the post. Not a published fee or a statutory amount."
+      }
+    },
+    {
+      "id": "9fe5e9f2fb9d",
+      "value": "23",
+      "context": "It assumes no holiday on December 15, 16, 17, 18, 21, 22, 23 or 24.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Labelled as an example or illustration in the post. Not a published fee or a statutory amount."
+      }
+    },
+    {
+      "id": "94f514d7ddc1",
+      "value": "24",
+      "context": "It assumes no holiday on December 15, 16, 17, 18, 21, 22, 23 or 24.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Labelled as an example or illustration in the post. Not a published fee or a statutory amount."
+      }
+    },
+    {
+      "id": "15fbd933b9b8",
+      "value": "December 25, 2026",
+      "context": "Christmas Day, December 25, 2026, is outside these windows, so this example does not apply a holiday rule to it.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Labelled as an example or illustration in the post. Not a published fee or a statutory amount."
+      }
+    },
+    {
+      "id": "122f4237df9a",
+      "value": "$100",
+      "context": "One cheque per day, so the per-cheque reading and the per-day reading of the first $100 give the same $100.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/cashing-cheques.html",
+      "sourceName": "FCAC: Cashing a cheque",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "6b3b195c92a6",
+      "value": "$400",
+      "context": "Labelled example, not your hold: a $400 cheque handed to an employee on Monday, December 14 has $100 immediately that day and the other $300 by Friday, December 18, which is 4 business days later on this weekday count.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Labelled as an example or illustration in the post. Not a published fee or a statutory amount."
+      }
+    },
+    {
+      "id": "9671f2ee04a1",
+      "value": "December 14",
+      "context": "Labelled example, not your hold: a $400 cheque handed to an employee on Monday, December 14 has $100 immediately that day and the other $300 by Friday, December 18, which is 4 business days later on this weekday count.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Labelled as an example or illustration in the post. Not a published fee or a statutory amount."
+      }
+    },
+    {
+      "id": "532455c4c5e0",
+      "value": "$100",
+      "context": "Labelled example, not your hold: a $400 cheque handed to an employee on Monday, December 14 has $100 immediately that day and the other $300 by Friday, December 18, which is 4 business days later on this weekday count.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/cashing-cheques.html",
+      "sourceName": "FCAC: Cashing a cheque",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "9a6e79f55986",
+      "value": "$300",
+      "context": "Labelled example, not your hold: a $400 cheque handed to an employee on Monday, December 14 has $100 immediately that day and the other $300 by Friday, December 18, which is 4 business days later on this weekday count.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recheck.py: 400-100=300 and 2000-100=1900. Weekdays after Monday 2026-12-14, skipping Saturday and Sunday: day 4 is 2026-12-18, day 5 is 2026-12-21, day 7 is 2026-12-23, day 8 is 2026-12-24."
+      }
+    },
+    {
+      "id": "573a2e9da26a",
+      "value": "December 18",
+      "context": "Labelled example, not your hold: a $400 cheque handed to an employee on Monday, December 14 has $100 immediately that day and the other $300 by Friday, December 18, which is 4 business days later on this weekday count.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Labelled as an example or illustration in the post. Not a published fee or a statutory amount."
+      }
+    },
+    {
+      "id": "e2189df14734",
+      "value": "$400",
+      "context": "The same $400 at an ATM that Monday has $100 on Tuesday, December 15 and the other $300 by Monday, December 21, which is 5 business days later.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Labelled as an example or illustration in the post. Not a published fee or a statutory amount."
+      }
+    },
+    {
+      "id": "220bfac4675c",
+      "value": "$100",
+      "context": "The same $400 at an ATM that Monday has $100 on Tuesday, December 15 and the other $300 by Monday, December 21, which is 5 business days later.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/cashing-cheques.html",
+      "sourceName": "FCAC: Cashing a cheque",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "d96ec97d4a07",
+      "value": "December 15",
+      "context": "The same $400 at an ATM that Monday has $100 on Tuesday, December 15 and the other $300 by Monday, December 21, which is 5 business days later.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Labelled as an example or illustration in the post. Not a published fee or a statutory amount."
+      }
+    },
+    {
+      "id": "fdf0374f03b5",
+      "value": "$300",
+      "context": "The same $400 at an ATM that Monday has $100 on Tuesday, December 15 and the other $300 by Monday, December 21, which is 5 business days later.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recheck.py: 400-100=300 and 2000-100=1900. Weekdays after Monday 2026-12-14, skipping Saturday and Sunday: day 4 is 2026-12-18, day 5 is 2026-12-21, day 7 is 2026-12-23, day 8 is 2026-12-24."
+      }
+    },
+    {
+      "id": "b1d60afce35d",
+      "value": "December 21",
+      "context": "The same $400 at an ATM that Monday has $100 on Tuesday, December 15 and the other $300 by Monday, December 21, which is 5 business days later.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Labelled as an example or illustration in the post. Not a published fee or a statutory amount."
+      }
+    },
+    {
+      "id": "f5612cc34cb3",
+      "value": "$2,000",
+      "context": "A $2,000 cheque handed to an employee that Monday is over $1,500, so the $100 is still immediate and the other $1,900 is due by Wednesday, December 23, which is 7 business days later.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Labelled as an example or illustration in the post. Not a published fee or a statutory amount."
+      }
+    },
+    {
+      "id": "65a7ff5f1565",
+      "value": "$1,500,",
+      "context": "A $2,000 cheque handed to an employee that Monday is over $1,500, so the $100 is still immediate and the other $1,900 is due by Wednesday, December 23, which is 7 business days later.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/cashing-cheques.html",
+      "sourceName": "FCAC: Cashing a cheque",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "755706f75e14",
+      "value": "$100",
+      "context": "A $2,000 cheque handed to an employee that Monday is over $1,500, so the $100 is still immediate and the other $1,900 is due by Wednesday, December 23, which is 7 business days later.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/cashing-cheques.html",
+      "sourceName": "FCAC: Cashing a cheque",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "019ccdde3753",
+      "value": "$1,900",
+      "context": "A $2,000 cheque handed to an employee that Monday is over $1,500, so the $100 is still immediate and the other $1,900 is due by Wednesday, December 23, which is 7 business days later.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recheck.py: 400-100=300 and 2000-100=1900. Weekdays after Monday 2026-12-14, skipping Saturday and Sunday: day 4 is 2026-12-18, day 5 is 2026-12-21, day 7 is 2026-12-23, day 8 is 2026-12-24."
+      }
+    },
+    {
+      "id": "4c906a937f5c",
+      "value": "December 23",
+      "context": "A $2,000 cheque handed to an employee that Monday is over $1,500, so the $100 is still immediate and the other $1,900 is due by Wednesday, December 23, which is 7 business days later.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Labelled as an example or illustration in the post. Not a published fee or a statutory amount."
+      }
+    },
+    {
+      "id": "652091bdfd41",
+      "value": "$100",
+      "context": "Example deposit Amount Method First $100 Rest of the cheque",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/cashing-cheques.html",
+      "sourceName": "FCAC: Cashing a cheque",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "9483e46d687d",
+      "value": "$400",
+      "context": "One $400 In person with an employee, Monday, December 14, 2026 Immediately, December 14 $300 by Friday, December 18 (4 business days after the deposit)",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Labelled as an example or illustration in the post. Not a published fee or a statutory amount."
+      }
+    },
+    {
+      "id": "c90483c373b3",
+      "value": "December 14, 2026",
+      "context": "One $400 In person with an employee, Monday, December 14, 2026 Immediately, December 14 $300 by Friday, December 18 (4 business days after the deposit)",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Labelled as an example or illustration in the post. Not a published fee or a statutory amount."
+      }
+    },
+    {
+      "id": "0b540c576e43",
+      "value": "December 14",
+      "context": "One $400 In person with an employee, Monday, December 14, 2026 Immediately, December 14 $300 by Friday, December 18 (4 business days after the deposit)",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Labelled as an example or illustration in the post. Not a published fee or a statutory amount."
+      }
+    },
+    {
+      "id": "db94ec877282",
+      "value": "$300",
+      "context": "One $400 In person with an employee, Monday, December 14, 2026 Immediately, December 14 $300 by Friday, December 18 (4 business days after the deposit)",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recheck.py: 400-100=300 and 2000-100=1900. Weekdays after Monday 2026-12-14, skipping Saturday and Sunday: day 4 is 2026-12-18, day 5 is 2026-12-21, day 7 is 2026-12-23, day 8 is 2026-12-24."
+      }
+    },
+    {
+      "id": "f9fa8ae0a45d",
+      "value": "December 18",
+      "context": "One $400 In person with an employee, Monday, December 14, 2026 Immediately, December 14 $300 by Friday, December 18 (4 business days after the deposit)",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Labelled as an example or illustration in the post. Not a published fee or a statutory amount."
+      }
+    },
+    {
+      "id": "ae63e8ac59d2",
+      "value": "$400",
+      "context": "Two $400 ATM, Monday, December 14, 2026 Tuesday, December 15 $300 by Monday, December 21 (5 business days after the deposit)",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Labelled as an example or illustration in the post. Not a published fee or a statutory amount."
+      }
+    },
+    {
+      "id": "db8f7bdac16d",
+      "value": "December 14, 2026",
+      "context": "Two $400 ATM, Monday, December 14, 2026 Tuesday, December 15 $300 by Monday, December 21 (5 business days after the deposit)",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Labelled as an example or illustration in the post. Not a published fee or a statutory amount."
+      }
+    },
+    {
+      "id": "c86ce0520de0",
+      "value": "December 15",
+      "context": "Two $400 ATM, Monday, December 14, 2026 Tuesday, December 15 $300 by Monday, December 21 (5 business days after the deposit)",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Labelled as an example or illustration in the post. Not a published fee or a statutory amount."
+      }
+    },
+    {
+      "id": "845928fd7c0a",
+      "value": "$300",
+      "context": "Two $400 ATM, Monday, December 14, 2026 Tuesday, December 15 $300 by Monday, December 21 (5 business days after the deposit)",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recheck.py: 400-100=300 and 2000-100=1900. Weekdays after Monday 2026-12-14, skipping Saturday and Sunday: day 4 is 2026-12-18, day 5 is 2026-12-21, day 7 is 2026-12-23, day 8 is 2026-12-24."
+      }
+    },
+    {
+      "id": "0569d63372ae",
+      "value": "December 21",
+      "context": "Two $400 ATM, Monday, December 14, 2026 Tuesday, December 15 $300 by Monday, December 21 (5 business days after the deposit)",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Labelled as an example or illustration in the post. Not a published fee or a statutory amount."
+      }
+    },
+    {
+      "id": "6d25bd014ad3",
+      "value": "$2,000",
+      "context": "Three $2,000 In person with an employee, Monday, December 14, 2026 Immediately, December 14 $1,900 by Wednesday, December 23 (7 business days after the deposit)",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Labelled as an example or illustration in the post. Not a published fee or a statutory amount."
+      }
+    },
+    {
+      "id": "75f854dcd2c8",
+      "value": "December 14, 2026",
+      "context": "Three $2,000 In person with an employee, Monday, December 14, 2026 Immediately, December 14 $1,900 by Wednesday, December 23 (7 business days after the deposit)",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Labelled as an example or illustration in the post. Not a published fee or a statutory amount."
+      }
+    },
+    {
+      "id": "ab530c856be8",
+      "value": "December 14",
+      "context": "Three $2,000 In person with an employee, Monday, December 14, 2026 Immediately, December 14 $1,900 by Wednesday, December 23 (7 business days after the deposit)",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Labelled as an example or illustration in the post. Not a published fee or a statutory amount."
+      }
+    },
+    {
+      "id": "8b3c5ab191f8",
+      "value": "$1,900",
+      "context": "Three $2,000 In person with an employee, Monday, December 14, 2026 Immediately, December 14 $1,900 by Wednesday, December 23 (7 business days after the deposit)",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recheck.py: 400-100=300 and 2000-100=1900. Weekdays after Monday 2026-12-14, skipping Saturday and Sunday: day 4 is 2026-12-18, day 5 is 2026-12-21, day 7 is 2026-12-23, day 8 is 2026-12-24."
+      }
+    },
+    {
+      "id": "8b8fcfac468f",
+      "value": "December 23",
+      "context": "Three $2,000 In person with an employee, Monday, December 14, 2026 Immediately, December 14 $1,900 by Wednesday, December 23 (7 business days after the deposit)",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Labelled as an example or illustration in the post. Not a published fee or a statutory amount."
+      }
+    },
+    {
+      "id": "bd74c69fc5d1",
+      "value": "$300",
+      "context": "The $300 in the first two rows is $400 minus $100.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recheck.py: 400-100=300 and 2000-100=1900. Weekdays after Monday 2026-12-14, skipping Saturday and Sunday: day 4 is 2026-12-18, day 5 is 2026-12-21, day 7 is 2026-12-23, day 8 is 2026-12-24."
+      }
+    },
+    {
+      "id": "0a15a0e14d11",
+      "value": "$400",
+      "context": "The $300 in the first two rows is $400 minus $100.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Labelled as an example or illustration in the post. Not a published fee or a statutory amount."
+      }
+    },
+    {
+      "id": "5fa6f51692eb",
+      "value": "$100",
+      "context": "The $300 in the first two rows is $400 minus $100.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/cashing-cheques.html",
+      "sourceName": "FCAC: Cashing a cheque",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "496aba3d3741",
+      "value": "$1,900",
+      "context": "The $1,900 in the third row is $2,000 minus $100.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recheck.py: 400-100=300 and 2000-100=1900. Weekdays after Monday 2026-12-14, skipping Saturday and Sunday: day 4 is 2026-12-18, day 5 is 2026-12-21, day 7 is 2026-12-23, day 8 is 2026-12-24."
+      }
+    },
+    {
+      "id": "74b752aa11d5",
+      "value": "$2,000",
+      "context": "The $1,900 in the third row is $2,000 minus $100.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Labelled as an example or illustration in the post. Not a published fee or a statutory amount."
+      }
+    },
+    {
+      "id": "bcf4198b3bec",
+      "value": "$100",
+      "context": "The $1,900 in the third row is $2,000 minus $100.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/cashing-cheques.html",
+      "sourceName": "FCAC: Cashing a cheque",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "60e2e3c31f0b",
+      "value": "$2,000",
+      "context": "A deposit of the same $2,000 at an ATM would use the 8-business-day column.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Labelled as an example or illustration in the post. Not a published fee or a statutory amount."
+      }
+    },
+    {
+      "id": "105c4f8d6e06",
+      "value": "December 15",
+      "context": "Counting Tuesday, December 15 as day 1 and skipping the weekend, day 8 is Thursday, December 24.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Labelled as an example or illustration in the post. Not a published fee or a statutory amount."
+      }
+    },
+    {
+      "id": "418a82fc699a",
+      "value": "December 24",
+      "context": "Counting Tuesday, December 15 as day 1 and skipping the weekend, day 8 is Thursday, December 24.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Labelled as an example or illustration in the post. Not a published fee or a statutory amount."
+      }
+    },
+    {
+      "id": "d1c76a834511",
+      "value": "December 18",
+      "context": "Do not reuse December 18 or December 23 as if they were attached to every Monday.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Labelled as an example or illustration in the post. Not a published fee or a statutory amount."
+      }
+    },
+    {
+      "id": "62d0cfd6e692",
+      "value": "December 23",
+      "context": "Do not reuse December 18 or December 23 as if they were attached to every Monday.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Labelled as an example or illustration in the post. Not a published fee or a statutory amount."
+      }
+    },
+    {
+      "id": "3f3ae8756269",
+      "value": "$100,",
+      "context": "FCAC says the bank may hold longer, and may deny the first $100, if the cheque misses the eligibility list, if the account has been open for less than 90 days, or if the bank has reasonable grounds to suspect illegal or fraudulent reasons.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/cashing-cheques.html",
+      "sourceName": "FCAC: Cashing a cheque",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "f3a3383be0cb",
+      "value": "90",
+      "context": "FCAC says the bank may hold longer, and may deny the first $100, if the cheque misses the eligibility list, if the account has been open for less than 90 days, or if the bank has reasonable grounds to suspect illegal or fraudulent reasons.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/cashing-cheques.html",
+      "sourceName": "FCAC: Cashing a cheque",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "e7583a3e14dc",
+      "value": "90",
+      "context": "Access to Funds Regulations section 6 says sections 3 and 4 do not apply to a deposit the institution has reasonable grounds to believe is for illegal or fraudulent purposes in relation to the depositor's account, an account open for less than 90 days, a cheque or other instrument endorsed more than once, or a cheque deposited at least six months after the date on the cheque.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2012-24/FullText.html",
+      "sourceName": "Access to Funds Regulations section 6",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "c61b1d092885",
+      "value": "$100",
+      "context": "An institution that relies on that section to refuse the maximum or the first $100 must give the depositor a written notice of the refusal and a statement that the depositor may contact FCAC, including FCAC's contact information.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/cashing-cheques.html",
+      "sourceName": "FCAC: Cashing a cheque",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "ff394b270419",
+      "value": "$100",
+      "context": "Section 5 of those regulations is only about an eligible enterprise, and it only switches off the maximum hold in section 3, not the first $100 in section 4.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2012-24/FullText.html",
+      "sourceName": "Access to Funds Regulations section 4",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "6eff60534013",
+      "value": "90",
+      "context": "An account opened so you can deposit one cheque is the fact pattern the 90-day exception describes.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/cashing-cheques.html",
+      "sourceName": "FCAC: Cashing a cheque",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "dc71c6d96255",
+      "value": "30",
+      "context": "FCAC says a cheque drawn on a financial institution outside Canada may take longer to clear, and that banks often hold foreign cheques for 30 days.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/cashing-cheques.html",
+      "sourceName": "FCAC: Cashing a cheque",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "0477dc5dc9d2",
+      "value": "30",
+      "context": "\"Often\" and \"30 days\" are FCAC's description of practice, not a second statutory maximum this page found in section 627.21.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/cashing-cheques.html",
+      "sourceName": "FCAC: Cashing a cheque",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "bb37197625b7",
+      "value": "60",
+      "context": "FCAC says the bank must post a notice in each branch for at least 60 days before a change takes effect, explaining the change, and, if you receive account statements, send a written notice at least 30 days before the change, to you or to the person you chose to receive it.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/cashing-cheques.html",
+      "sourceName": "FCAC: Cashing a cheque",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "d2a3cf17bd86",
+      "value": "30",
+      "context": "FCAC says the bank must post a notice in each branch for at least 60 days before a change takes effect, explaining the change, and, if you receive account statements, send a written notice at least 30 days before the change, to you or to the person you chose to receive it.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/cashing-cheques.html",
+      "sourceName": "FCAC: Cashing a cheque",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "b0be384a6f6a",
+      "value": "60",
+      "context": "Access to Funds Regulations section 9 matches those two periods: at least 60 days of posted notice before the effective date, and at least 30 days of written notice to the customer.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2012-24/FullText.html",
+      "sourceName": "Access to Funds Regulations section 9",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "998bf492d195",
+      "value": "30",
+      "context": "Access to Funds Regulations section 9 matches those two periods: at least 60 days of posted notice before the effective date, and at least 30 days of written notice to the customer.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2012-24/FullText.html",
+      "sourceName": "Access to Funds Regulations section 9",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "62c951cd21e2",
+      "value": "June 29, 2022",
+      "context": "Justice Laws marks SOR/2003-184 repealed by SOR/2021-181, section 122, dated June 29, 2022, in a consolidation current to November 29, 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2003-184/FullText.html",
+      "sourceName": "Access to Basic Banking Services Regulations (repealed)",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "4f442c921dce",
+      "value": "November 29, 2026",
+      "context": "Justice Laws marks SOR/2003-184 repealed by SOR/2021-181, section 122, dated June 29, 2022, in a consolidation current to November 29, 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2003-184/FullText.html",
+      "sourceName": "Access to Basic Banking Services Regulations (repealed)",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "25db5beb2a78",
+      "value": "627.65",
+      "context": "Section 627.19 requires a written statement that the account will not be opened, plus the complaint information in paragraphs 627.65(a) to (c).",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/B-1.01/section-627.19.html",
+      "sourceName": "Bank Act section 627.19",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "3ae1b7bce727",
+      "value": "$100,",
+      "context": "FCAC's cheque page says that if the bank refuses the maximum hold periods, or will not let you withdraw the first $100, it must give you a written notice.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/cashing-cheques.html",
+      "sourceName": "FCAC: Cashing a cheque",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "8d667fb5f161",
+      "value": "56",
+      "context": "The bank must provide a detailed written response within 56 calendar days from when you first made the complaint.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/complaints/file-complaint-financial-institution.html",
+      "sourceName": "FCAC: How to file a complaint with your bank",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "506de3abb10d",
+      "value": "56",
+      "context": "You may go to the Ombudsman for Banking Services and Investments on the earlier of two dates: more than 56 calendar days since you first filed with the bank, or the day the bank provided a detailed written response and closed the file.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/complaints/file-complaint-financial-institution.html",
+      "sourceName": "FCAC: How to file a complaint with your bank",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "536c35c00326",
+      "value": "30",
+      "context": "If the complaint is outside the ombudsman's terms of reference, it must tell you in writing within 30 calendar days.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/complaints/file-complaint-financial-institution.html",
+      "sourceName": "FCAC: How to file a complaint with your bank",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "a8754d7f7cd6",
+      "value": "120",
+      "context": "It must make a final written recommendation within 120 calendar days after it has the information it needs.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/complaints/file-complaint-financial-institution.html",
+      "sourceName": "FCAC: How to file a complaint with your bank",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "fbbc2ea4f0b9",
+      "value": "$1,500",
+      "context": "Monday's in-person deposit of $1,500 or less is not available in full on Monday, except for the first $100.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/cashing-cheques.html",
+      "sourceName": "FCAC: Cashing a cheque",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "de6a03dfa994",
+      "value": "$100",
+      "context": "Monday's in-person deposit of $1,500 or less is not available in full on Monday, except for the first $100.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/cashing-cheques.html",
+      "sourceName": "FCAC: Cashing a cheque",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "5f009d9b6fe9",
+      "value": "December 14",
+      "context": "On the weekday count in the example, four business days after Monday, December 14 is Friday, December 18.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Labelled as an example or illustration in the post. Not a published fee or a statutory amount."
+      }
+    },
+    {
+      "id": "b0c957725fea",
+      "value": "December 18",
+      "context": "On the weekday count in the example, four business days after Monday, December 14 is Friday, December 18.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Labelled as an example or illustration in the post. Not a published fee or a statutory amount."
+      }
+    },
+    {
+      "id": "860fa6da9c9f",
+      "value": "$1,500",
+      "context": "That is 5 business days up to $1,500 and 8 business days above $1,500, for the remaining funds, not the 4-day and 7-day in-person columns.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/cashing-cheques.html",
+      "sourceName": "FCAC: Cashing a cheque",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "7a50067e2fb6",
+      "value": "$1,500,",
+      "context": "That is 5 business days up to $1,500 and 8 business days above $1,500, for the remaining funds, not the 4-day and 7-day in-person columns.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/cashing-cheques.html",
+      "sourceName": "FCAC: Cashing a cheque",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "d07e9d9e0aac",
+      "value": "$100",
+      "context": "Do you get $100 on every cheque you deposit the same day?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/cashing-cheques.html",
+      "sourceName": "FCAC: Cashing a cheque",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "b7c3a969ec8c",
+      "value": "$100",
+      "context": "FCAC says the first $100 for each cheque deposited in person.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/cashing-cheques.html",
+      "sourceName": "FCAC: Cashing a cheque",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "65262dd45f9d",
+      "value": "$100",
+      "context": "Access to Funds Regulations section 4 says the first $100 of all funds deposited by cheque on any one day.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2012-24/FullText.html",
+      "sourceName": "Access to Funds Regulations section 4",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "5536a39e52c6",
+      "value": "$100",
+      "context": "Bank Act section 627.22 says the first $100 of all funds deposited by cheque if no other amount is prescribed.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/B-1.01/section-627.22.html",
+      "sourceName": "Bank Act section 627.22",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "3c2c96094078",
+      "value": "$100",
+      "context": "One cheque is $100 on all three texts.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/cashing-cheques.html",
+      "sourceName": "FCAC: Cashing a cheque",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "9082e30d76c8",
+      "value": "90",
+      "context": "Yes, if the account has been open for less than 90 days.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/cashing-cheques.html",
+      "sourceName": "FCAC: Cashing a cheque",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "3d92559baf7b",
+      "value": "$100",
+      "context": "Both FCAC and Access to Funds Regulations section 6 say the maximum hold and the first $100 do not have to be given in that case.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/cashing-cheques.html",
+      "sourceName": "FCAC: Cashing a cheque",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "39b628e5d911",
+      "value": "$1,750",
+      "context": "What is the $1,750 figure in the same regulations?",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/XML/SOR-2021-181.xml",
+      "sourceName": "Justice Laws XML: Financial Consumer Protection Framework Regulations, section 10",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "762c982bb9df",
+      "value": "$1,750",
+      "context": "Section 10 of the Financial Consumer Protection Framework Regulations sets $1,750 as the prescribed amount for paragraph 627.25(1)(c) of the Bank Act, under the heading \"Cashing.\" FCAC's cheque page says different rules may apply to a Government of Canada cheque.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/XML/SOR-2021-181.xml",
+      "sourceName": "Justice Laws XML: Financial Consumer Protection Framework Regulations, section 10",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "2a976501dd1b",
+      "value": "627.25",
+      "context": "Section 10 of the Financial Consumer Protection Framework Regulations sets $1,750 as the prescribed amount for paragraph 627.25(1)(c) of the Bank Act, under the heading \"Cashing.\" FCAC's cheque page says different rules may apply to a Government of Canada cheque.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/XML/SOR-2021-181.xml",
+      "sourceName": "Justice Laws XML: Financial Consumer Protection Framework Regulations, section 10",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "bfc55c1953b9",
+      "value": "627.25",
+      "context": "This page does not walk through paragraph 627.25(1)(c).",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/XML/SOR-2021-181.xml",
+      "sourceName": "Justice Laws XML: Financial Consumer Protection Framework Regulations, section 10",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "dc1380a1b8f4",
+      "value": "$1,750",
+      "context": "Do not use $1,750 as the hold threshold.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/XML/SOR-2021-181.xml",
+      "sourceName": "Justice Laws XML: Financial Consumer Protection Framework Regulations, section 10",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    },
+    {
+      "id": "2fa9049ffa11",
+      "value": "$1,500",
+      "context": "The hold threshold is $1,500.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/cashing-cheques.html",
+      "sourceName": "FCAC: Cashing a cheque",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the cited page on 2026-12-11 for this claim."
+      }
+    }
+  ]
+}
