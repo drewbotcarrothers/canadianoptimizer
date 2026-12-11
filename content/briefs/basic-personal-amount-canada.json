@@ -1,0 +1,23 @@
+{
+  "slug": "basic-personal-amount-canada",
+  "title": "Basic Personal Amount in Canada: 2026 Federal and Provincial BPA",
+  "family": "core",
+  "category": "taxes",
+  "subcategory": "brackets-basics",
+  "targetQuery": "basic personal amount canada",
+  "secondaryQueries": [
+    "2026 federal basic personal amount",
+    "provincial basic personal amount 2026",
+    "basic personal amount tax credit"
+  ],
+  "infoGain": "A dated 14-row table of 2026 federal and provincial basic personal amounts from the July 1, 2026 payroll table and the 2026 TD1 forms, including Newfoundland and Labrador's two printed figures, plus a labelled illustration of the federal credit at $80,000 and $260,000 of net income.",
+  "money": false,
+  "offers": [],
+  "ebook": "tax-guide",
+  "publishDate": "2026-12-11",
+  "agentChecks": {
+    "2a": { "pass": true, "by": "drafter a", "on": "2026-12-11", "note": "the opening paragraph and each question heading lead with the answer" },
+    "4a": { "pass": true, "by": "drafter a", "on": "2026-12-11", "note": "no invented quotes, experience, tests or review claims" },
+    "6a": { "pass": null, "by": "", "on": "", "note": "not a money page" }
+  }
+}

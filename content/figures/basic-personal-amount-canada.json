@@ -1,0 +1,3222 @@
+{
+  "slug": "basic-personal-amount-canada",
+  "publishDate": "2026-12-11",
+  "figures": [
+    {
+      "id": "cb640ffd7a21",
+      "value": "$16,452",
+      "context": "For the 2026 tax year, the federal basic personal amount is $16,452 when net income is at or below $181,440, and $14,829 when net income is at or above $258,482.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+      }
+    },
+    {
+      "id": "cd6cef9f5976",
+      "value": "$181,440,",
+      "context": "For the 2026 tax year, the federal basic personal amount is $16,452 when net income is at or below $181,440, and $14,829 when net income is at or above $258,482.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+      }
+    },
+    {
+      "id": "0989e47232cb",
+      "value": "$14,829",
+      "context": "For the 2026 tax year, the federal basic personal amount is $16,452 when net income is at or below $181,440, and $14,829 when net income is at or above $258,482.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+      }
+    },
+    {
+      "id": "6cd50e7b9852",
+      "value": "$258,482",
+      "context": "For the 2026 tax year, the federal basic personal amount is $16,452 when net income is at or below $181,440, and $14,829 when net income is at or above $258,482.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+      }
+    },
+    {
+      "id": "8e83cf5c0029",
+      "value": "14%",
+      "context": "The credit is 14% of the amount that applies to you.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA 2026 tax rates page",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Lowest federal rate is 14% on the 2026 rates page and in subsection 117(2) for taxation years after 2024."
+      }
+    },
+    {
+      "id": "33503965245e",
+      "value": "14%",
+      "context": "The federal credit rate is the lowest rate in the Act for taxation years after 2024, which is 14%.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-117.html",
+      "sourceName": "Income Tax Act section 117",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Lowest federal rate is 14% on the 2026 rates page and in subsection 117(2) for taxation years after 2024."
+      }
+    },
+    {
+      "id": "2e66fc502091",
+      "value": "$16,452,",
+      "context": "On the full $16,452, the 2026 federal claim-code table prints a K1 of $2,303.28.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+      }
+    },
+    {
+      "id": "90d746de8bd3",
+      "value": "$2,303.28",
+      "context": "On the full $16,452, the 2026 federal claim-code table prints a K1 of $2,303.28.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/cc-fd-01-26e.csv",
+      "sourceName": "CRA federal claim codes, maximum BPAF",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Table 8.9 claim code 1, using maximum BPAF: total claim $16,452.00 and K1 $2,303.28."
+      }
+    },
+    {
+      "id": "22cbcbb93146",
+      "value": "$181,440",
+      "context": "Between $181,440 and $258,482 of net income the amount shrinks.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+      }
+    },
+    {
+      "id": "2bf0c49442f2",
+      "value": "$258,482",
+      "context": "Between $181,440 and $258,482 of net income the amount shrinks.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+      }
+    },
+    {
+      "id": "2381ec33be2b",
+      "value": "$1,623",
+      "context": "The chart prints a maximum enhanced amount of $1,623 for 2026, which is the gap between $16,452 and $14,829.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+      }
+    },
+    {
+      "id": "35902b6d107b",
+      "value": "$16,452",
+      "context": "The chart prints a maximum enhanced amount of $1,623 for 2026, which is the gap between $16,452 and $14,829.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+      }
+    },
+    {
+      "id": "f91aa273378d",
+      "value": "$14,829",
+      "context": "The chart prints a maximum enhanced amount of $1,623 for 2026, which is the gap between $16,452 and $14,829.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+      }
+    },
+    {
+      "id": "da1f2c86d428",
+      "value": "July 1, 2026",
+      "context": "The July 1, 2026 payroll table and the 2026 TD1 forms agree, except Newfoundland and Labrador, which prints $13,094 on the TD1 and $15,000 on that payroll table.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/payroll-deductions-t4127-payroll-deductions-formulas/t4127-jul-123rd-edition-effective-july-1-2026.html",
+      "sourceName": "CRA T4127 123rd edition effective July 1, 2026",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Edition title: effective July 1, 2026. The CSV title repeats the same date."
+      }
+    },
+    {
+      "id": "26bfe34743b7",
+      "value": "$13,094",
+      "context": "The July 1, 2026 payroll table and the 2026 TD1 forms agree, except Newfoundland and Labrador, which prints $13,094 on the TD1 and $15,000 on that payroll table.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/td1nl/td1nl-26e.pdf",
+      "sourceName": "CRA 2026 provincial TD1",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "TD1NL 2026 prints $13,094 in the basic personal amount box. The July 2026 payroll table prints a different dollar."
+      }
+    },
+    {
+      "id": "28f4f912754f",
+      "value": "$15,000",
+      "context": "The July 1, 2026 payroll table and the 2026 TD1 forms agree, except Newfoundland and Labrador, which prints $13,094 on the TD1 and $15,000 on that payroll table.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/other-rates-amounts-26e.csv",
+      "sourceName": "CRA T4127 other-rates table effective July 1, 2026",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "July 1, 2026 table prints $15,000 for Newfoundland and Labrador and for Prince Edward Island."
+      }
+    },
+    {
+      "id": "29a9c4c6ffee",
+      "value": "14%",
+      "context": "Subsection 117(2) , for taxation years after 2024, sets that lowest percentage at 14%.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-117.html",
+      "sourceName": "Income Tax Act section 117",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Lowest federal rate is 14% on the 2026 rates page and in subsection 117(2) for taxation years after 2024."
+      }
+    },
+    {
+      "id": "5cb5e206c75a",
+      "value": "$16,129",
+      "context": "It still prints the 2025 federal amounts, $16,129 and $14,538, and 2025 provincial amounts.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30000-basic-personal-amount.html",
+      "sourceName": "CRA line 30000 (tax year 2025)",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Line 30000 page, labelled tax year 2025, prints these federal amounts."
+      }
+    },
+    {
+      "id": "3671b3771194",
+      "value": "$14,538,",
+      "context": "It still prints the 2025 federal amounts, $16,129 and $14,538, and 2025 provincial amounts.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30000-basic-personal-amount.html",
+      "sourceName": "CRA line 30000 (tax year 2025)",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Line 30000 page, labelled tax year 2025, prints these federal amounts."
+      }
+    },
+    {
+      "id": "8d1fac8cfc27",
+      "value": "14%",
+      "context": "If 14% of your basic personal amount is larger than your federal tax before that credit, the unused slice is not paid out.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA 2026 tax rates page",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Lowest federal rate is 14% on the 2026 rates page and in subsection 117(2) for taxation years after 2024."
+      }
+    },
+    {
+      "id": "44369209fe05",
+      "value": "$16,452",
+      "context": "$16,452 if net income is at or below the start of the 29% bracket, and $14,829 if net income is at or above the start of the 33% bracket.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+      }
+    },
+    {
+      "id": "070812bb6506",
+      "value": "29%",
+      "context": "$16,452 if net income is at or below the start of the 29% bracket, and $14,829 if net income is at or above the start of the 33% bracket.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "The 29% and 33% brackets are named on the indexation chart and on the 2026 rates page."
+      }
+    },
+    {
+      "id": "26c2d53feeea",
+      "value": "$14,829",
+      "context": "$16,452 if net income is at or below the start of the 29% bracket, and $14,829 if net income is at or above the start of the 33% bracket.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+      }
+    },
+    {
+      "id": "5bc7128bcd98",
+      "value": "33%",
+      "context": "$16,452 if net income is at or below the start of the 29% bracket, and $14,829 if net income is at or above the start of the 33% bracket.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "The 29% and 33% brackets are named on the indexation chart and on the 2026 rates page."
+      }
+    },
+    {
+      "id": "94c82dfa2a57",
+      "value": "29%",
+      "context": "It describes the larger figure as the maximum basic personal amount for someone whose net income is less than or equal to the amount at which the 29% bracket begins.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "The 29% and 33% brackets are named on the indexation chart and on the 2026 rates page."
+      }
+    },
+    {
+      "id": "cf1aee3e9ea7",
+      "value": "33%",
+      "context": "It describes the smaller figure as the basic personal amount for someone whose net income is greater than or equal to the amount at which the 33% bracket begins.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "The 29% and 33% brackets are named on the indexation chart and on the 2026 rates page."
+      }
+    },
+    {
+      "id": "3e5ce7b7cc1d",
+      "value": "29%",
+      "context": "The same chart prints the 2026 amount at which the 29% bracket begins as $181,440, and the amount at which the 33% bracket begins as $258,482.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "The 29% and 33% brackets are named on the indexation chart and on the 2026 rates page."
+      }
+    },
+    {
+      "id": "9cdb2befafd9",
+      "value": "$181,440,",
+      "context": "The same chart prints the 2026 amount at which the 29% bracket begins as $181,440, and the amount at which the 33% bracket begins as $258,482.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+      }
+    },
+    {
+      "id": "cdbffe9f69e2",
+      "value": "33%",
+      "context": "The same chart prints the 2026 amount at which the 29% bracket begins as $181,440, and the amount at which the 33% bracket begins as $258,482.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "The 29% and 33% brackets are named on the indexation chart and on the 2026 rates page."
+      }
+    },
+    {
+      "id": "e8768857cac3",
+      "value": "$258,482",
+      "context": "The same chart prints the 2026 amount at which the 29% bracket begins as $181,440, and the amount at which the 33% bracket begins as $258,482.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+      }
+    },
+    {
+      "id": "1b6315df5854",
+      "value": "$1,623",
+      "context": "The chart also prints a maximum enhanced amount of $1,623 for 2026, described as the enhancement for someone whose net income is less than the amount at which the 33% bracket begins. $16,452 minus $14,829 is $1,623.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+      }
+    },
+    {
+      "id": "821298982292",
+      "value": "33%",
+      "context": "The chart also prints a maximum enhanced amount of $1,623 for 2026, described as the enhancement for someone whose net income is less than the amount at which the 33% bracket begins. $16,452 minus $14,829 is $1,623.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "The 29% and 33% brackets are named on the indexation chart and on the 2026 rates page."
+      }
+    },
+    {
+      "id": "585d887e8ca6",
+      "value": "$16,452",
+      "context": "The chart also prints a maximum enhanced amount of $1,623 for 2026, described as the enhancement for someone whose net income is less than the amount at which the 33% bracket begins. $16,452 minus $14,829 is $1,623.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+      }
+    },
+    {
+      "id": "88ae7b6a3355",
+      "value": "$14,829",
+      "context": "The chart also prints a maximum enhanced amount of $1,623 for 2026, described as the enhancement for someone whose net income is less than the amount at which the 33% bracket begins. $16,452 minus $14,829 is $1,623.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+      }
+    },
+    {
+      "id": "b70cb5d0cfe3",
+      "value": "$181,440",
+      "context": "Income up to $181,440 is still in the 26% band.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+      }
+    },
+    {
+      "id": "5bc667adf006",
+      "value": "26%",
+      "context": "Income up to $181,440 is still in the 26% band.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA 2026 tax rates page",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 federal or Ontario bracket on the CRA current-year rates page."
+      }
+    },
+    {
+      "id": "749e2f8799f2",
+      "value": "29%",
+      "context": "The 29% band runs from $181,440.01 to $258,482.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA 2026 tax rates page",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "The 29% and 33% brackets are named on the indexation chart and on the 2026 rates page."
+      }
+    },
+    {
+      "id": "c7dd8b7441b9",
+      "value": "$181,440.01",
+      "context": "The 29% band runs from $181,440.01 to $258,482.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA 2026 tax rates page",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 federal or Ontario bracket on the CRA current-year rates page."
+      }
+    },
+    {
+      "id": "9503bca4f9bb",
+      "value": "$258,482",
+      "context": "The 29% band runs from $181,440.01 to $258,482.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+      }
+    },
+    {
+      "id": "d98a5227ceb1",
+      "value": "33%",
+      "context": "The 33% band starts at $258,482.01.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA 2026 tax rates page",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "The 29% and 33% brackets are named on the indexation chart and on the 2026 rates page."
+      }
+    },
+    {
+      "id": "be85ebfdde2d",
+      "value": "$258,482.01",
+      "context": "The 33% band starts at $258,482.01.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA 2026 tax rates page",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 federal or Ontario bracket on the CRA current-year rates page."
+      }
+    },
+    {
+      "id": "9d51b3ac8655",
+      "value": "29%",
+      "context": "The indexation chart's phrase \"the amount at which the 29% bracket begins\" is the $181,440 on that chart.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "The 29% and 33% brackets are named on the indexation chart and on the 2026 rates page."
+      }
+    },
+    {
+      "id": "754589a9c45b",
+      "value": "$181,440",
+      "context": "The indexation chart's phrase \"the amount at which the 29% bracket begins\" is the $181,440 on that chart.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+      }
+    },
+    {
+      "id": "56e211fc411c",
+      "value": "$16,452",
+      "context": "The 2026 federal TD1 e-text tells every resident to enter a basic personal amount of $16,452.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/td1/td1-26e.pdf",
+      "sourceName": "CRA 2026 federal TD1",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 federal TD1 prints $16,452 and the greater-than $181,440 partial-claim sentence."
+      }
+    },
+    {
+      "id": "e18f0ba0a038",
+      "value": "$181,440",
+      "context": "It then says that if net income from all sources will be greater than $181,440 and you still enter $16,452, you may have an amount owing at the end of the year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+      }
+    },
+    {
+      "id": "799933c0d082",
+      "value": "$16,452,",
+      "context": "It then says that if net income from all sources will be greater than $181,440 and you still enter $16,452, you may have an amount owing at the end of the year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+      }
+    },
+    {
+      "id": "36ca42abb741",
+      "value": "$14,829",
+      "context": "It does not, on the form itself, print $14,829 or $258,482.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+      }
+    },
+    {
+      "id": "5a8906b2bbd7",
+      "value": "$258,482",
+      "context": "It does not, on the form itself, print $14,829 or $258,482.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+      }
+    },
+    {
+      "id": "68aa8403e8c0",
+      "value": "1.1",
+      "context": "Section 118(1.1) is the statutory definition.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.html",
+      "sourceName": "Income Tax Act section 118",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Subsection 118(1.1), the definition of basic personal amount, is on this section of the Act."
+      }
+    },
+    {
+      "id": "8163cbe40f78",
+      "value": "117",
+      "context": "The enhancement is nil when income is at or below the first dollar amount in paragraph 117(2)(d), which is the 29% threshold.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.html",
+      "sourceName": "Income Tax Act section 118",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Section 117 is named in the Act text (the rate section, and the BPA definition refers to paragraph 117(2))."
+      }
+    },
+    {
+      "id": "8e5fa3a0835c",
+      "value": "29%",
+      "context": "The enhancement is nil when income is at or below the first dollar amount in paragraph 117(2)(d), which is the 29% threshold.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA 2026 tax rates page",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "The 29% and 33% brackets are named on the indexation chart and on the 2026 rates page."
+      }
+    },
+    {
+      "id": "bb8fac6d2fe9",
+      "value": "117",
+      "context": "It is fully ground down, the fraction capped at 1, once income reaches the first dollar amount in paragraph 117(2)(e), which is the 33% threshold.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.html",
+      "sourceName": "Income Tax Act section 118",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Section 117 is named in the Act text (the rate section, and the BPA definition refers to paragraph 117(2))."
+      }
+    },
+    {
+      "id": "1cbc5e48bbcd",
+      "value": "33%",
+      "context": "It is fully ground down, the fraction capped at 1, once income reaches the first dollar amount in paragraph 117(2)(e), which is the 33% threshold.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA 2026 tax rates page",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "The 29% and 33% brackets are named on the indexation chart and on the 2026 rates page."
+      }
+    },
+    {
+      "id": "f4129c7d291b",
+      "value": "$16,452,",
+      "context": "The indexed results the CRA tells you to use for 2026 are the $16,452, the $14,829 and the $1,623 on the chart.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+      }
+    },
+    {
+      "id": "9e000816d9ed",
+      "value": "$14,829",
+      "context": "The indexed results the CRA tells you to use for 2026 are the $16,452, the $14,829 and the $1,623 on the chart.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+      }
+    },
+    {
+      "id": "c32b0be0fa0f",
+      "value": "$1,623",
+      "context": "The indexed results the CRA tells you to use for 2026 are the $16,452, the $14,829 and the $1,623 on the chart.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+      }
+    },
+    {
+      "id": "314239238cd7",
+      "value": "$16,879",
+      "context": "The maximum basic personal amount is $16,879 when net income is at or below the 2027 amount at which the 29% bracket begins, which the chart prints as $186,157.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 or 2027 figure in the named row."
+      }
+    },
+    {
+      "id": "0cccc04d63a0",
+      "value": "29%",
+      "context": "The maximum basic personal amount is $16,879 when net income is at or below the 2027 amount at which the 29% bracket begins, which the chart prints as $186,157.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "The 29% and 33% brackets are named on the indexation chart and on the 2026 rates page."
+      }
+    },
+    {
+      "id": "614e9eaffeba",
+      "value": "$186,157",
+      "context": "The maximum basic personal amount is $16,879 when net income is at or below the 2027 amount at which the 29% bracket begins, which the chart prints as $186,157.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 or 2027 figure in the named row."
+      }
+    },
+    {
+      "id": "5443f693c069",
+      "value": "33%",
+      "context": "The amount at or above the 2027 33% threshold, printed as $265,203, is $15,214.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "The 2027 chart names the 33% bracket. The 2026 rates page does not print 2027 rates."
+      }
+    },
+    {
+      "id": "5f50da8d4fd4",
+      "value": "$265,203,",
+      "context": "The amount at or above the 2027 33% threshold, printed as $265,203, is $15,214.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 or 2027 figure in the named row."
+      }
+    },
+    {
+      "id": "a6d573c16e05",
+      "value": "$15,214",
+      "context": "The amount at or above the 2027 33% threshold, printed as $265,203, is $15,214.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 or 2027 figure in the named row."
+      }
+    },
+    {
+      "id": "1f6125ba4423",
+      "value": "$1,665",
+      "context": "The maximum enhanced amount for 2027 is $1,665.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 or 2027 figure in the named row."
+      }
+    },
+    {
+      "id": "a7256d82ddca",
+      "value": "2.0%",
+      "context": "The 2026 indexation increase on that chart is 2.0%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 or 2027 figure in the named row."
+      }
+    },
+    {
+      "id": "e2f875580221",
+      "value": "2.6%",
+      "context": "The 2027 increase is 2.6%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 or 2027 figure in the named row."
+      }
+    },
+    {
+      "id": "a3f6696cbd57",
+      "value": "14%",
+      "context": "14% of the basic personal amount that applies to your net income.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA 2026 tax rates page",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Lowest federal rate is 14% on the 2026 rates page and in subsection 117(2) for taxation years after 2024."
+      }
+    },
+    {
+      "id": "67d8b5be235c",
+      "value": "$16,452,",
+      "context": "On the full $16,452, that is the K1 of $2,303.28 printed for federal claim code 1.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+      }
+    },
+    {
+      "id": "b4938bbd09cf",
+      "value": "$2,303.28",
+      "context": "On the full $16,452, that is the K1 of $2,303.28 printed for federal claim code 1.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/cc-fd-01-26e.csv",
+      "sourceName": "CRA federal claim codes, maximum BPAF",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Table 8.9 claim code 1, using maximum BPAF: total claim $16,452.00 and K1 $2,303.28."
+      }
+    },
+    {
+      "id": "608a65e2a564",
+      "value": "$14,829,",
+      "context": "On the reduced $14,829, 14% is $2,076.06, which is this page's multiplication and is not a second K1 the claim-code table prints.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+      }
+    },
+    {
+      "id": "3a1048456053",
+      "value": "14%",
+      "context": "On the reduced $14,829, 14% is $2,076.06, which is this page's multiplication and is not a second K1 the claim-code table prints.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA 2026 tax rates page",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Lowest federal rate is 14% on the 2026 rates page and in subsection 117(2) for taxation years after 2024."
+      }
+    },
+    {
+      "id": "a3d8d927c90b",
+      "value": "$2,076.06",
+      "context": "On the reduced $14,829, 14% is $2,076.06, which is this page's multiplication and is not a second K1 the claim-code table prints.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "14% of $14,829. model.py: Decimal(\"14829\")*Decimal(\"0.14\"). Inputs are the indexation-chart reduced BPA and the 14% lowest rate."
+      }
+    },
+    {
+      "id": "aa73697f45d3",
+      "value": "$2,303.28",
+      "context": "At two illustration incomes for the 2026 tax year, the federal credit on the basic personal amount is $2,303.28 when net income is $80,000, and $2,076.06 when net income is $260,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/cc-fd-01-26e.csv",
+      "sourceName": "CRA federal claim codes, maximum BPAF",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Table 8.9 claim code 1, using maximum BPAF: total claim $16,452.00 and K1 $2,303.28."
+      }
+    },
+    {
+      "id": "b07f7fb39b98",
+      "value": "$80,000,",
+      "context": "At two illustration incomes for the 2026 tax year, the federal credit on the basic personal amount is $2,303.28 when net income is $80,000, and $2,076.06 when net income is $260,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Illustration income, labelled in the example box. Not a published threshold."
+      }
+    },
+    {
+      "id": "918dbfef7568",
+      "value": "$2,076.06",
+      "context": "At two illustration incomes for the 2026 tax year, the federal credit on the basic personal amount is $2,303.28 when net income is $80,000, and $2,076.06 when net income is $260,000.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "14% of $14,829. model.py: Decimal(\"14829\")*Decimal(\"0.14\"). Inputs are the indexation-chart reduced BPA and the 14% lowest rate."
+      }
+    },
+    {
+      "id": "967016a00a3c",
+      "value": "$260,000",
+      "context": "At two illustration incomes for the 2026 tax year, the federal credit on the basic personal amount is $2,303.28 when net income is $80,000, and $2,076.06 when net income is $260,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Illustration income, labelled in the example box. Not a published threshold."
+      }
+    },
+    {
+      "id": "05c901b139de",
+      "value": "14%",
+      "context": "The second is 14% of the $14,829 the indexation chart prints once net income has reached the 33% threshold.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA 2026 tax rates page",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Lowest federal rate is 14% on the 2026 rates page and in subsection 117(2) for taxation years after 2024."
+      }
+    },
+    {
+      "id": "8140df29fbf6",
+      "value": "$14,829",
+      "context": "The second is 14% of the $14,829 the indexation chart prints once net income has reached the 33% threshold.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+      }
+    },
+    {
+      "id": "e31818c57cc8",
+      "value": "33%",
+      "context": "The second is 14% of the $14,829 the indexation chart prints once net income has reached the 33% threshold.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "The 29% and 33% brackets are named on the indexation chart and on the 2026 rates page."
+      }
+    },
+    {
+      "id": "0b94ce26a935",
+      "value": "$80,000",
+      "context": "Net income of $80,000 is below $181,440, so the chart's maximum applies: $16,452.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Illustration income, labelled in the example box. Not a published threshold."
+      }
+    },
+    {
+      "id": "da519ff8dfeb",
+      "value": "$181,440,",
+      "context": "Net income of $80,000 is below $181,440, so the chart's maximum applies: $16,452.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+      }
+    },
+    {
+      "id": "6136d4d412db",
+      "value": "$16,452",
+      "context": "Net income of $80,000 is below $181,440, so the chart's maximum applies: $16,452.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+      }
+    },
+    {
+      "id": "3eece55cb18b",
+      "value": "8.9",
+      "context": "Table 8.9 , federal claim codes using the maximum BPAF, in the file linked from the July 1, 2026 payroll edition, prints claim code 1 with a total claim amount of $16,452.00 and a K1 of $2,303.28.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/cc-fd-01-26e.csv",
+      "sourceName": "CRA federal claim codes, maximum BPAF",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Table number printed in the CSV title Table 8.9."
+      }
+    },
+    {
+      "id": "454a1a3a7895",
+      "value": "July 1, 2026",
+      "context": "Table 8.9 , federal claim codes using the maximum BPAF, in the file linked from the July 1, 2026 payroll edition, prints claim code 1 with a total claim amount of $16,452.00 and a K1 of $2,303.28.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/payroll-deductions-t4127-payroll-deductions-formulas/t4127-jul-123rd-edition-effective-july-1-2026.html",
+      "sourceName": "CRA T4127 123rd edition effective July 1, 2026",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Edition title: effective July 1, 2026. The CSV title repeats the same date."
+      }
+    },
+    {
+      "id": "724e4eddd0f5",
+      "value": "$16,452.00",
+      "context": "Table 8.9 , federal claim codes using the maximum BPAF, in the file linked from the July 1, 2026 payroll edition, prints claim code 1 with a total claim amount of $16,452.00 and a K1 of $2,303.28.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/cc-fd-01-26e.csv",
+      "sourceName": "CRA federal claim codes, maximum BPAF",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Table 8.9 claim code 1, using maximum BPAF: total claim $16,452.00 and K1 $2,303.28."
+      }
+    },
+    {
+      "id": "2e9a53ecedd1",
+      "value": "$2,303.28",
+      "context": "Table 8.9 , federal claim codes using the maximum BPAF, in the file linked from the July 1, 2026 payroll edition, prints claim code 1 with a total claim amount of $16,452.00 and a K1 of $2,303.28.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/cc-fd-01-26e.csv",
+      "sourceName": "CRA federal claim codes, maximum BPAF",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Table 8.9 claim code 1, using maximum BPAF: total claim $16,452.00 and K1 $2,303.28."
+      }
+    },
+    {
+      "id": "d52e1b6214e0",
+      "value": "$16,452",
+      "context": "Fourteen percent of $16,452 is the same $2,303.28.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+      }
+    },
+    {
+      "id": "8fd7d88693cf",
+      "value": "$2,303.28",
+      "context": "Fourteen percent of $16,452 is the same $2,303.28.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/cc-fd-01-26e.csv",
+      "sourceName": "CRA federal claim codes, maximum BPAF",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Table 8.9 claim code 1, using maximum BPAF: total claim $16,452.00 and K1 $2,303.28."
+      }
+    },
+    {
+      "id": "6c812b7163e9",
+      "value": "$260,000",
+      "context": "Net income of $260,000 is above $258,482, so the chart's reduced amount applies: $14,829.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Illustration income, labelled in the example box. Not a published threshold."
+      }
+    },
+    {
+      "id": "98fe574095d2",
+      "value": "$258,482,",
+      "context": "Net income of $260,000 is above $258,482, so the chart's reduced amount applies: $14,829.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+      }
+    },
+    {
+      "id": "d3e6ff5c9f73",
+      "value": "$14,829",
+      "context": "Net income of $260,000 is above $258,482, so the chart's reduced amount applies: $14,829.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+      }
+    },
+    {
+      "id": "9d9febc9296f",
+      "value": "$14,829",
+      "context": "Fourteen percent of $14,829 is $2,076.06.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+      }
+    },
+    {
+      "id": "f10911db3087",
+      "value": "$2,076.06",
+      "context": "Fourteen percent of $14,829 is $2,076.06.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "14% of $14,829. model.py: Decimal(\"14829\")*Decimal(\"0.14\"). Inputs are the indexation-chart reduced BPA and the 14% lowest rate."
+      }
+    },
+    {
+      "id": "85d3ebf8b7e7",
+      "value": "20.5%",
+      "context": "The credit is worth the lowest rate even when your next dollar of income is taxed at 20.5%, 26%, 29% or 33%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA 2026 tax rates page",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 federal or Ontario bracket on the CRA current-year rates page."
+      }
+    },
+    {
+      "id": "81ccf055aa1a",
+      "value": "26%",
+      "context": "The credit is worth the lowest rate even when your next dollar of income is taxed at 20.5%, 26%, 29% or 33%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA 2026 tax rates page",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 federal or Ontario bracket on the CRA current-year rates page."
+      }
+    },
+    {
+      "id": "1d02c11eb77a",
+      "value": "29%",
+      "context": "The credit is worth the lowest rate even when your next dollar of income is taxed at 20.5%, 26%, 29% or 33%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA 2026 tax rates page",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "The 29% and 33% brackets are named on the indexation chart and on the 2026 rates page."
+      }
+    },
+    {
+      "id": "73a67d5b27bb",
+      "value": "33%",
+      "context": "The credit is worth the lowest rate even when your next dollar of income is taxed at 20.5%, 26%, 29% or 33%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA 2026 tax rates page",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "The 29% and 33% brackets are named on the indexation chart and on the 2026 rates page."
+      }
+    },
+    {
+      "id": "6d2b55194758",
+      "value": "14%",
+      "context": "This credit is worth 14% of a fixed amount, or of the reduced amount once the income test applies.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA 2026 tax rates page",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Lowest federal rate is 14% on the 2026 rates page and in subsection 117(2) for taxation years after 2024."
+      }
+    },
+    {
+      "id": "8dd4958d238d",
+      "value": "5.05%",
+      "context": "On the 2026 rates page , Ontario's lowest rate is 5.05% on taxable income up to $53,891.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA 2026 tax rates page",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 federal or Ontario bracket on the CRA current-year rates page."
+      }
+    },
+    {
+      "id": "f9ecaaf1cf57",
+      "value": "$53,891",
+      "context": "On the 2026 rates page , Ontario's lowest rate is 5.05% on taxable income up to $53,891.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA 2026 tax rates page",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 federal or Ontario bracket on the CRA current-year rates page."
+      }
+    },
+    {
+      "id": "51dfb3cf6917",
+      "value": "$12,989",
+      "context": "The Ontario basic amount below is $12,989.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/td1on/td1on-26e.pdf",
+      "sourceName": "CRA 2026 provincial TD1",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 TD1 prints this basic amount in the line 1 box, matching the July 1, 2026 payroll table."
+      }
+    },
+    {
+      "id": "03fc42e0e952",
+      "value": "$12,989",
+      "context": "Five point zero five percent of $12,989 is $655.9445, which is $655.94 to the nearest cent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/td1on/td1on-26e.pdf",
+      "sourceName": "CRA 2026 provincial TD1",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 TD1 prints this basic amount in the line 1 box, matching the July 1, 2026 payroll table."
+      }
+    },
+    {
+      "id": "59f8012e4446",
+      "value": "$655.9445",
+      "context": "Five point zero five percent of $12,989 is $655.9445, which is $655.94 to the nearest cent.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "5.05% of $12,989. model.py: Decimal(\"12989\")*Decimal(\"0.0505\") = 655.9445, which rounds half-up to 655.94. Inputs are Ontario lowest 2026 rate and the Ontario basic amount."
+      }
+    },
+    {
+      "id": "15494d3ca1a3",
+      "value": "$655.94",
+      "context": "Five point zero five percent of $12,989 is $655.9445, which is $655.94 to the nearest cent.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "5.05% of $12,989. model.py: Decimal(\"12989\")*Decimal(\"0.0505\") = 655.9445, which rounds half-up to 655.94. Inputs are Ontario lowest 2026 rate and the Ontario basic amount."
+      }
+    },
+    {
+      "id": "68d27c293915",
+      "value": "8.2",
+      "context": "The payroll column is Table 8.2, Other rates and amounts, effective July 1, 2026 , from the archived T4127 123rd edition .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/other-rates-amounts-26e.csv",
+      "sourceName": "CRA T4127 other-rates table effective July 1, 2026",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Table number printed in the CSV title Table 8.2."
+      }
+    },
+    {
+      "id": "a0c8e4d0a1eb",
+      "value": "July 1, 2026",
+      "context": "The payroll column is Table 8.2, Other rates and amounts, effective July 1, 2026 , from the archived T4127 123rd edition .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/payroll-deductions-t4127-payroll-deductions-formulas/t4127-jul-123rd-edition-effective-july-1-2026.html",
+      "sourceName": "CRA T4127 123rd edition effective July 1, 2026",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Edition title: effective July 1, 2026. The CSV title repeats the same date."
+      }
+    },
+    {
+      "id": "d124732ff608",
+      "value": "January 1, 2026",
+      "context": "The TD1 index is the list of forms for pay received on January 1, 2026 or later.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/td1-personal-tax-credits-returns/td1-forms-pay-received-on-january-1-later.html",
+      "sourceName": "CRA 2026 TD1 index",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "TD1 index heading: forms for pay received on January 1, 2026 or later."
+      }
+    },
+    {
+      "id": "058657e1822f",
+      "value": "8.2",
+      "context": "Payroll cells are Table 8.2 effective July 1, 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/other-rates-amounts-26e.csv",
+      "sourceName": "CRA T4127 other-rates table effective July 1, 2026",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Table number printed in the CSV title Table 8.2."
+      }
+    },
+    {
+      "id": "31237910bd6e",
+      "value": "July 1, 2026",
+      "context": "Payroll cells are Table 8.2 effective July 1, 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/payroll-deductions-t4127-payroll-deductions-formulas/t4127-jul-123rd-edition-effective-july-1-2026.html",
+      "sourceName": "CRA T4127 123rd edition effective July 1, 2026",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Edition title: effective July 1, 2026. The CSV title repeats the same date."
+      }
+    },
+    {
+      "id": "977b15aa6ae5",
+      "value": "July 1, 2026",
+      "context": "Jurisdiction Payroll table, July 1, 2026 2026 TD1",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/payroll-deductions-t4127-payroll-deductions-formulas/t4127-jul-123rd-edition-effective-july-1-2026.html",
+      "sourceName": "CRA T4127 123rd edition effective July 1, 2026",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Edition title: effective July 1, 2026. The CSV title repeats the same date."
+      }
+    },
+    {
+      "id": "ba94baaf0107",
+      "value": "$16,452",
+      "context": "Federal BPAF, a code, not a dollar $16,452 , partial claim if net income will be greater than $181,440",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+      }
+    },
+    {
+      "id": "f828acaae68d",
+      "value": "$181,440",
+      "context": "Federal BPAF, a code, not a dollar $16,452 , partial claim if net income will be greater than $181,440",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+      }
+    },
+    {
+      "id": "df4b4df7212e",
+      "value": "$22,769",
+      "context": "Alberta $22,769 $22,769",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/td1ab/td1ab-26e.pdf",
+      "sourceName": "CRA 2026 provincial TD1",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 TD1 prints this basic amount in the line 1 box, matching the July 1, 2026 payroll table."
+      }
+    },
+    {
+      "id": "4a7570c43647",
+      "value": "$13,216",
+      "context": "British Columbia $13,216 $13,216",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/other-rates-amounts-26e.csv",
+      "sourceName": "CRA T4127 other-rates table effective July 1, 2026",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "British Columbia basic amount. July 2026 table, 2027 table, and TD1BC all print $13,216."
+      }
+    },
+    {
+      "id": "115af66ee849",
+      "value": "$15,780",
+      "context": "Manitoba BPAMB, a code, not a dollar $15,780 if net income is not over $200,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/td1mb/td1mb-26e.pdf",
+      "sourceName": "CRA 2026 provincial TD1",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "TD1MB 2026 prints $15,780, the $200,000 warning, and enter 0 at $400,000 or more."
+      }
+    },
+    {
+      "id": "51d6553049ed",
+      "value": "$200,000",
+      "context": "Manitoba BPAMB, a code, not a dollar $15,780 if net income is not over $200,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/td1mb/td1mb-26e.pdf",
+      "sourceName": "CRA 2026 provincial TD1",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "TD1MB 2026 prints $15,780, the $200,000 warning, and enter 0 at $400,000 or more."
+      }
+    },
+    {
+      "id": "fa5679e218aa",
+      "value": "$400,000",
+      "context": "Enter 0 if net income will be $400,000 or more.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/td1mb/td1mb-26e.pdf",
+      "sourceName": "CRA 2026 provincial TD1",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "TD1MB 2026 prints $15,780, the $200,000 warning, and enter 0 at $400,000 or more."
+      }
+    },
+    {
+      "id": "00176c640bf9",
+      "value": "$13,664",
+      "context": "New Brunswick $13,664 $13,664",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/td1nb/td1nb-26e.pdf",
+      "sourceName": "CRA 2026 provincial TD1",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 TD1 prints this basic amount in the line 1 box, matching the July 1, 2026 payroll table."
+      }
+    },
+    {
+      "id": "7e0f4072a05f",
+      "value": "$15,000",
+      "context": "Newfoundland and Labrador $15,000 $13,094",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/other-rates-amounts-26e.csv",
+      "sourceName": "CRA T4127 other-rates table effective July 1, 2026",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "July 1, 2026 table prints $15,000 for Newfoundland and Labrador and for Prince Edward Island."
+      }
+    },
+    {
+      "id": "c1cf1449b0ec",
+      "value": "$13,094",
+      "context": "Newfoundland and Labrador $15,000 $13,094",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/td1nl/td1nl-26e.pdf",
+      "sourceName": "CRA 2026 provincial TD1",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "TD1NL 2026 prints $13,094 in the basic personal amount box. The July 2026 payroll table prints a different dollar."
+      }
+    },
+    {
+      "id": "e4027ea297f4",
+      "value": "$18,198",
+      "context": "Northwest Territories $18,198 $18,198",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/td1nt/td1nt-26e.pdf",
+      "sourceName": "CRA 2026 provincial TD1",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 TD1 prints this basic amount in the line 1 box, matching the July 1, 2026 payroll table."
+      }
+    },
+    {
+      "id": "c7d2d10bb4c1",
+      "value": "$11,932",
+      "context": "Nova Scotia $11,932 $11,932",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/td1ns/td1ns-26e.pdf",
+      "sourceName": "CRA 2026 provincial TD1",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 TD1 prints this basic amount in the line 1 box, matching the July 1, 2026 payroll table."
+      }
+    },
+    {
+      "id": "335e64e80722",
+      "value": "$19,659",
+      "context": "Nunavut $19,659 $19,659",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/td1nu/td1nu-26e.pdf",
+      "sourceName": "CRA 2026 provincial TD1",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 TD1 prints this basic amount in the line 1 box, matching the July 1, 2026 payroll table."
+      }
+    },
+    {
+      "id": "6858a828b0ca",
+      "value": "$12,989",
+      "context": "Ontario $12,989 $12,989",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/td1on/td1on-26e.pdf",
+      "sourceName": "CRA 2026 provincial TD1",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 TD1 prints this basic amount in the line 1 box, matching the July 1, 2026 payroll table."
+      }
+    },
+    {
+      "id": "eff4fa487edd",
+      "value": "$15,000",
+      "context": "Prince Edward Island $15,000 $15,000",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/other-rates-amounts-26e.csv",
+      "sourceName": "CRA T4127 other-rates table effective July 1, 2026",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "July 1, 2026 table prints Prince Edward Island basic amount $15,000. The 2026 TD1PE box matches."
+      }
+    },
+    {
+      "id": "305d58e4af3e",
+      "value": "$20,381",
+      "context": "Saskatchewan $20,381 $20,381",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/td1sk/td1sk-26e.pdf",
+      "sourceName": "CRA 2026 provincial TD1",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 TD1 prints this basic amount in the line 1 box, matching the July 1, 2026 payroll table."
+      }
+    },
+    {
+      "id": "d8fc0d1671a2",
+      "value": "$16,452",
+      "context": "Yukon BPAYT, a code, not a dollar $16,452 , with the same greater-than $181,440 partial-claim sentence as the federal form",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/td1yt/td1yt-26e.pdf",
+      "sourceName": "CRA 2026 provincial TD1",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "TD1YT 2026 prints $16,452 and the greater-than $181,440 partial claim."
+      }
+    },
+    {
+      "id": "b46b374acb45",
+      "value": "$181,440",
+      "context": "Yukon BPAYT, a code, not a dollar $16,452 , with the same greater-than $181,440 partial-claim sentence as the federal form",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+      }
+    },
+    {
+      "id": "3081bacb6a40",
+      "value": "$13,094",
+      "context": "The TD1NL form prints $13,094 in the basic personal amount box.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/td1nl/td1nl-26e.pdf",
+      "sourceName": "CRA 2026 provincial TD1",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "TD1NL 2026 prints $13,094 in the basic personal amount box. The July 2026 payroll table prints a different dollar."
+      }
+    },
+    {
+      "id": "fd8628062d42",
+      "value": "8.2",
+      "context": "Table 8.2 effective July 1, 2026 prints $15,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/other-rates-amounts-26e.csv",
+      "sourceName": "CRA T4127 other-rates table effective July 1, 2026",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Table number printed in the CSV title Table 8.2."
+      }
+    },
+    {
+      "id": "215381a70a42",
+      "value": "July 1, 2026",
+      "context": "Table 8.2 effective July 1, 2026 prints $15,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/payroll-deductions-t4127-payroll-deductions-formulas/t4127-jul-123rd-edition-effective-july-1-2026.html",
+      "sourceName": "CRA T4127 123rd edition effective July 1, 2026",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Edition title: effective July 1, 2026. The CSV title repeats the same date."
+      }
+    },
+    {
+      "id": "490ea32fa3b9",
+      "value": "$15,000",
+      "context": "Table 8.2 effective July 1, 2026 prints $15,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/other-rates-amounts-26e.csv",
+      "sourceName": "CRA T4127 other-rates table effective July 1, 2026",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "July 1, 2026 table prints $15,000 for Newfoundland and Labrador and for Prince Edward Island."
+      }
+    },
+    {
+      "id": "32554dfd6b96",
+      "value": "$15,000",
+      "context": "A payer using the July formulas is on $15,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/other-rates-amounts-26e.csv",
+      "sourceName": "CRA T4127 other-rates table effective July 1, 2026",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "July 1, 2026 table prints $15,000 for Newfoundland and Labrador and for Prince Edward Island."
+      }
+    },
+    {
+      "id": "12c139ae2a1e",
+      "value": "$13,094",
+      "context": "A form that still shows $13,094 is the 2026 TD1NL in that series.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/td1nl/td1nl-26e.pdf",
+      "sourceName": "CRA 2026 provincial TD1",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "TD1NL 2026 prints $13,094 in the basic personal amount box. The July 2026 payroll table prints a different dollar."
+      }
+    },
+    {
+      "id": "b0191fe5fa1a",
+      "value": "$15,780,",
+      "context": "Manitoba's TD1 prints the income test in words: enter $15,780, but if net income from all sources will be greater than $200,000 and you enter $15,780 you may owe at the end of the year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/td1mb/td1mb-26e.pdf",
+      "sourceName": "CRA 2026 provincial TD1",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "TD1MB 2026 prints $15,780, the $200,000 warning, and enter 0 at $400,000 or more."
+      }
+    },
+    {
+      "id": "ccfe8a9ab89e",
+      "value": "$200,000",
+      "context": "Manitoba's TD1 prints the income test in words: enter $15,780, but if net income from all sources will be greater than $200,000 and you enter $15,780 you may owe at the end of the year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/td1mb/td1mb-26e.pdf",
+      "sourceName": "CRA 2026 provincial TD1",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "TD1MB 2026 prints $15,780, the $200,000 warning, and enter 0 at $400,000 or more."
+      }
+    },
+    {
+      "id": "99dbe408248f",
+      "value": "$15,780",
+      "context": "Manitoba's TD1 prints the income test in words: enter $15,780, but if net income from all sources will be greater than $200,000 and you enter $15,780 you may owe at the end of the year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/td1mb/td1mb-26e.pdf",
+      "sourceName": "CRA 2026 provincial TD1",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "TD1MB 2026 prints $15,780, the $200,000 warning, and enter 0 at $400,000 or more."
+      }
+    },
+    {
+      "id": "8c18bd422647",
+      "value": "$200,000,",
+      "context": "If net income will be greater than $200,000, the form tells you to calculate the claim on the Manitoba worksheet.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/td1mb/td1mb-26e.pdf",
+      "sourceName": "CRA 2026 provincial TD1",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "TD1MB 2026 prints $15,780, the $200,000 warning, and enter 0 at $400,000 or more."
+      }
+    },
+    {
+      "id": "77340d9b1ac6",
+      "value": "$400,000,",
+      "context": "If net income will be equal to or greater than $400,000, it tells you to enter 0.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/td1mb/td1mb-26e.pdf",
+      "sourceName": "CRA 2026 provincial TD1",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "TD1MB 2026 prints $15,780, the $200,000 warning, and enter 0 at $400,000 or more."
+      }
+    },
+    {
+      "id": "940ef87415d5",
+      "value": "$16,452,",
+      "context": "Yukon's TD1 copies the federal dollar and the federal income test: $16,452, and a partial claim if income from all sources will be greater than $181,440.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/td1yt/td1yt-26e.pdf",
+      "sourceName": "CRA 2026 provincial TD1",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "TD1YT 2026 prints $16,452 and the greater-than $181,440 partial claim."
+      }
+    },
+    {
+      "id": "a5e7262bbdeb",
+      "value": "$181,440",
+      "context": "Yukon's TD1 copies the federal dollar and the federal income test: $16,452, and a partial claim if income from all sources will be greater than $181,440.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/td1yt/td1yt-26e.pdf",
+      "sourceName": "CRA 2026 provincial TD1",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "TD1YT 2026 prints $16,452 and the greater-than $181,440 partial claim."
+      }
+    },
+    {
+      "id": "379504e94a43",
+      "value": "$14,829",
+      "context": "The federal chart's reduced amount of $14,829 is the federal figure.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+      }
+    },
+    {
+      "id": "11221cd955f6",
+      "value": "$14,829",
+      "context": "This page does not treat that $14,829 as the Yukon reduced amount, because the Yukon form does not print it.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+      }
+    },
+    {
+      "id": "11d7e925e74a",
+      "value": "8.2",
+      "context": "Table 8.2 for 2027 , linked from the T4127 124th edition effective January 1, 2027 , prints Alberta $23,225, British Columbia $13,216, New Brunswick $14,019, Newfoundland and Labrador $15,495, Nova Scotia $12,350, Northwest Territories $18,672, Nunavut $20,170, Ontario $13,261, Prince Edward Island $15,000 and Saskatchewan $21,411.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/thrrtsmnts-01-27e.csv",
+      "sourceName": "CRA T4127 other-rates table for 2027",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Table number printed in the CSV title Table 8.2."
+      }
+    },
+    {
+      "id": "f83a083b71e4",
+      "value": "January 1, 2027",
+      "context": "Table 8.2 for 2027 , linked from the T4127 124th edition effective January 1, 2027 , prints Alberta $23,225, British Columbia $13,216, New Brunswick $14,019, Newfoundland and Labrador $15,495, Nova Scotia $12,350, Northwest Territories $18,672, Nunavut $20,170, Ontario $13,261, Prince Edward Island $15,000 and Saskatchewan $21,411.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4127-payroll-deductions-formulas/t4127-jan.html",
+      "sourceName": "CRA T4127 124th edition effective January 1, 2027",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Edition title: effective January 1, 2027."
+      }
+    },
+    {
+      "id": "4994a25a32da",
+      "value": "$23,225,",
+      "context": "Table 8.2 for 2027 , linked from the T4127 124th edition effective January 1, 2027 , prints Alberta $23,225, British Columbia $13,216, New Brunswick $14,019, Newfoundland and Labrador $15,495, Nova Scotia $12,350, Northwest Territories $18,672, Nunavut $20,170, Ontario $13,261, Prince Edward Island $15,000 and Saskatchewan $21,411.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/thrrtsmnts-01-27e.csv",
+      "sourceName": "CRA T4127 other-rates table for 2027",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Table 8.2 for 2027 prints this basic amount."
+      }
+    },
+    {
+      "id": "f3e37261e087",
+      "value": "$13,216,",
+      "context": "Table 8.2 for 2027 , linked from the T4127 124th edition effective January 1, 2027 , prints Alberta $23,225, British Columbia $13,216, New Brunswick $14,019, Newfoundland and Labrador $15,495, Nova Scotia $12,350, Northwest Territories $18,672, Nunavut $20,170, Ontario $13,261, Prince Edward Island $15,000 and Saskatchewan $21,411.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/thrrtsmnts-01-27e.csv",
+      "sourceName": "CRA T4127 other-rates table for 2027",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "British Columbia basic amount. July 2026 table, 2027 table, and TD1BC all print $13,216."
+      }
+    },
+    {
+      "id": "27db452754c5",
+      "value": "$14,019,",
+      "context": "Table 8.2 for 2027 , linked from the T4127 124th edition effective January 1, 2027 , prints Alberta $23,225, British Columbia $13,216, New Brunswick $14,019, Newfoundland and Labrador $15,495, Nova Scotia $12,350, Northwest Territories $18,672, Nunavut $20,170, Ontario $13,261, Prince Edward Island $15,000 and Saskatchewan $21,411.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/thrrtsmnts-01-27e.csv",
+      "sourceName": "CRA T4127 other-rates table for 2027",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Table 8.2 for 2027 prints this basic amount."
+      }
+    },
+    {
+      "id": "8553e1d3ffa1",
+      "value": "$15,495,",
+      "context": "Table 8.2 for 2027 , linked from the T4127 124th edition effective January 1, 2027 , prints Alberta $23,225, British Columbia $13,216, New Brunswick $14,019, Newfoundland and Labrador $15,495, Nova Scotia $12,350, Northwest Territories $18,672, Nunavut $20,170, Ontario $13,261, Prince Edward Island $15,000 and Saskatchewan $21,411.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/thrrtsmnts-01-27e.csv",
+      "sourceName": "CRA T4127 other-rates table for 2027",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Table 8.2 for 2027 prints this basic amount."
+      }
+    },
+    {
+      "id": "d72a98d39961",
+      "value": "$12,350,",
+      "context": "Table 8.2 for 2027 , linked from the T4127 124th edition effective January 1, 2027 , prints Alberta $23,225, British Columbia $13,216, New Brunswick $14,019, Newfoundland and Labrador $15,495, Nova Scotia $12,350, Northwest Territories $18,672, Nunavut $20,170, Ontario $13,261, Prince Edward Island $15,000 and Saskatchewan $21,411.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/thrrtsmnts-01-27e.csv",
+      "sourceName": "CRA T4127 other-rates table for 2027",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Table 8.2 for 2027 prints this basic amount."
+      }
+    },
+    {
+      "id": "a7cff03fc1d4",
+      "value": "$18,672,",
+      "context": "Table 8.2 for 2027 , linked from the T4127 124th edition effective January 1, 2027 , prints Alberta $23,225, British Columbia $13,216, New Brunswick $14,019, Newfoundland and Labrador $15,495, Nova Scotia $12,350, Northwest Territories $18,672, Nunavut $20,170, Ontario $13,261, Prince Edward Island $15,000 and Saskatchewan $21,411.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/thrrtsmnts-01-27e.csv",
+      "sourceName": "CRA T4127 other-rates table for 2027",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Table 8.2 for 2027 prints this basic amount."
+      }
+    },
+    {
+      "id": "4f1dac001bab",
+      "value": "$20,170,",
+      "context": "Table 8.2 for 2027 , linked from the T4127 124th edition effective January 1, 2027 , prints Alberta $23,225, British Columbia $13,216, New Brunswick $14,019, Newfoundland and Labrador $15,495, Nova Scotia $12,350, Northwest Territories $18,672, Nunavut $20,170, Ontario $13,261, Prince Edward Island $15,000 and Saskatchewan $21,411.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/thrrtsmnts-01-27e.csv",
+      "sourceName": "CRA T4127 other-rates table for 2027",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Table 8.2 for 2027 prints this basic amount."
+      }
+    },
+    {
+      "id": "8fdbdb1feef7",
+      "value": "$13,261,",
+      "context": "Table 8.2 for 2027 , linked from the T4127 124th edition effective January 1, 2027 , prints Alberta $23,225, British Columbia $13,216, New Brunswick $14,019, Newfoundland and Labrador $15,495, Nova Scotia $12,350, Northwest Territories $18,672, Nunavut $20,170, Ontario $13,261, Prince Edward Island $15,000 and Saskatchewan $21,411.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/thrrtsmnts-01-27e.csv",
+      "sourceName": "CRA T4127 other-rates table for 2027",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Table 8.2 for 2027 prints this basic amount."
+      }
+    },
+    {
+      "id": "2dd4e9e9f8e2",
+      "value": "$15,000",
+      "context": "Table 8.2 for 2027 , linked from the T4127 124th edition effective January 1, 2027 , prints Alberta $23,225, British Columbia $13,216, New Brunswick $14,019, Newfoundland and Labrador $15,495, Nova Scotia $12,350, Northwest Territories $18,672, Nunavut $20,170, Ontario $13,261, Prince Edward Island $15,000 and Saskatchewan $21,411.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/thrrtsmnts-01-27e.csv",
+      "sourceName": "CRA T4127 other-rates table for 2027",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2027 table prints Prince Edward Island $15,000, same dollar as the July 2026 table."
+      }
+    },
+    {
+      "id": "b770d17ae7db",
+      "value": "$21,411",
+      "context": "Table 8.2 for 2027 , linked from the T4127 124th edition effective January 1, 2027 , prints Alberta $23,225, British Columbia $13,216, New Brunswick $14,019, Newfoundland and Labrador $15,495, Nova Scotia $12,350, Northwest Territories $18,672, Nunavut $20,170, Ontario $13,261, Prince Edward Island $15,000 and Saskatchewan $21,411.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/thrrtsmnts-01-27e.csv",
+      "sourceName": "CRA T4127 other-rates table for 2027",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Table 8.2 for 2027 prints this basic amount."
+      }
+    },
+    {
+      "id": "b1c3c3a56655",
+      "value": "$13,216",
+      "context": "British Columbia's $13,216 matches its July 2026 cell, and the 2027 index-rate cell on that row is a dash, so the table is not showing an indexed increase for that basic amount.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/thrrtsmnts-01-27e.csv",
+      "sourceName": "CRA T4127 other-rates table for 2027",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "British Columbia basic amount. July 2026 table, 2027 table, and TD1BC all print $13,216."
+      }
+    },
+    {
+      "id": "1f7cadaf9374",
+      "value": "$15,000",
+      "context": "Prince Edward Island's $15,000 is also unchanged, and its 2027 index-rate cell is a dash.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/thrrtsmnts-01-27e.csv",
+      "sourceName": "CRA T4127 other-rates table for 2027",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2027 table prints Prince Edward Island $15,000, same dollar as the July 2026 table."
+      }
+    },
+    {
+      "id": "b31d8dee8528",
+      "value": "$15,000",
+      "context": "Newfoundland and Labrador moves from the July 2026 payroll figure of $15,000 to $15,495.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/other-rates-amounts-26e.csv",
+      "sourceName": "CRA T4127 other-rates table effective July 1, 2026",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "July 1, 2026 table prints $15,000 for Newfoundland and Labrador and for Prince Edward Island."
+      }
+    },
+    {
+      "id": "72f38fcd736e",
+      "value": "$15,495",
+      "context": "Newfoundland and Labrador moves from the July 2026 payroll figure of $15,000 to $15,495.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/thrrtsmnts-01-27e.csv",
+      "sourceName": "CRA T4127 other-rates table for 2027",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Table 8.2 for 2027 prints this basic amount."
+      }
+    },
+    {
+      "id": "468cda23c135",
+      "value": "$13,094",
+      "context": "That 2027 figure is not the $13,094 on the TD1NL form.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/td1nl/td1nl-26e.pdf",
+      "sourceName": "CRA 2026 provincial TD1",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "TD1NL 2026 prints $13,094 in the basic personal amount box. The July 2026 payroll table prints a different dollar."
+      }
+    },
+    {
+      "id": "9b1c34374acc",
+      "value": "$16,879",
+      "context": "The 2027 federal personal amounts to use on a return are the indexation chart's $16,879 and $15,214, not the code BPAF.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 or 2027 figure in the named row."
+      }
+    },
+    {
+      "id": "e894d6657409",
+      "value": "$15,214,",
+      "context": "The 2027 federal personal amounts to use on a return are the indexation chart's $16,879 and $15,214, not the code BPAF.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 or 2027 figure in the named row."
+      }
+    },
+    {
+      "id": "18c806349304",
+      "value": "$16,452",
+      "context": "A second employer who also withholds as if you had a fresh $16,452 will under-withhold, and the return settles it.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+      }
+    },
+    {
+      "id": "11f8edc01016",
+      "value": "90%",
+      "context": "The question is whether 90% or more of world income will be included in determining taxable income earned in Canada in 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/td1/td1-26e.txt",
+      "sourceName": "CRA 2026 federal TD1 e-text",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 federal TD1 non-resident question: whether 90% or more of world income will be included."
+      }
+    },
+    {
+      "id": "22ea12ed03e8",
+      "value": "$16,452,",
+      "context": "The federal form carries $16,452, subject to the income test.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+      }
+    },
+    {
+      "id": "e1d8547a726d",
+      "value": "$12,989",
+      "context": "The Ontario form carries $12,989.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/td1on/td1on-26e.pdf",
+      "sourceName": "CRA 2026 provincial TD1",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 TD1 prints this basic amount in the line 1 box, matching the July 1, 2026 payroll table."
+      }
+    },
+    {
+      "id": "fdf74962e12f",
+      "value": "29%",
+      "context": "The only income test on the federal basic personal amount is the reduction between the 29% and 33% thresholds described above.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "The 29% and 33% brackets are named on the indexation chart and on the 2026 rates page."
+      }
+    },
+    {
+      "id": "98bce7faabe2",
+      "value": "33%",
+      "context": "The only income test on the federal basic personal amount is the reduction between the 29% and 33% thresholds described above.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "The 29% and 33% brackets are named on the indexation chart and on the 2026 rates page."
+      }
+    },
+    {
+      "id": "2078b61bbda8",
+      "value": "14%",
+      "context": "For 2026, the rates page prints five federal bands: 14% up to $58,523, 20.5% from $58,523.01 to $117,045, 26% from $117,045.01 to $181,440, 29% from $181,440.01 to $258,482, and 33% above $258,482.01.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA 2026 tax rates page",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "The sentence cites the 2026 rates page, which prints 14% on the first band."
+      }
+    },
+    {
+      "id": "ad0dfa56246b",
+      "value": "$58,523,",
+      "context": "For 2026, the rates page prints five federal bands: 14% up to $58,523, 20.5% from $58,523.01 to $117,045, 26% from $117,045.01 to $181,440, 29% from $181,440.01 to $258,482, and 33% above $258,482.01.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA 2026 tax rates page",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 federal or Ontario bracket on the CRA current-year rates page."
+      }
+    },
+    {
+      "id": "304bf6a0673b",
+      "value": "20.5%",
+      "context": "For 2026, the rates page prints five federal bands: 14% up to $58,523, 20.5% from $58,523.01 to $117,045, 26% from $117,045.01 to $181,440, 29% from $181,440.01 to $258,482, and 33% above $258,482.01.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA 2026 tax rates page",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 federal or Ontario bracket on the CRA current-year rates page."
+      }
+    },
+    {
+      "id": "e5165d2ccc74",
+      "value": "$58,523.01",
+      "context": "For 2026, the rates page prints five federal bands: 14% up to $58,523, 20.5% from $58,523.01 to $117,045, 26% from $117,045.01 to $181,440, 29% from $181,440.01 to $258,482, and 33% above $258,482.01.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA 2026 tax rates page",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 federal or Ontario bracket on the CRA current-year rates page."
+      }
+    },
+    {
+      "id": "95f366d2b050",
+      "value": "$117,045,",
+      "context": "For 2026, the rates page prints five federal bands: 14% up to $58,523, 20.5% from $58,523.01 to $117,045, 26% from $117,045.01 to $181,440, 29% from $181,440.01 to $258,482, and 33% above $258,482.01.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA 2026 tax rates page",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 federal or Ontario bracket on the CRA current-year rates page."
+      }
+    },
+    {
+      "id": "12b37dc36dff",
+      "value": "26%",
+      "context": "For 2026, the rates page prints five federal bands: 14% up to $58,523, 20.5% from $58,523.01 to $117,045, 26% from $117,045.01 to $181,440, 29% from $181,440.01 to $258,482, and 33% above $258,482.01.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA 2026 tax rates page",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 federal or Ontario bracket on the CRA current-year rates page."
+      }
+    },
+    {
+      "id": "89cd4e52bc0f",
+      "value": "$117,045.01",
+      "context": "For 2026, the rates page prints five federal bands: 14% up to $58,523, 20.5% from $58,523.01 to $117,045, 26% from $117,045.01 to $181,440, 29% from $181,440.01 to $258,482, and 33% above $258,482.01.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA 2026 tax rates page",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 federal or Ontario bracket on the CRA current-year rates page."
+      }
+    },
+    {
+      "id": "6c0bce56cd39",
+      "value": "$181,440,",
+      "context": "For 2026, the rates page prints five federal bands: 14% up to $58,523, 20.5% from $58,523.01 to $117,045, 26% from $117,045.01 to $181,440, 29% from $181,440.01 to $258,482, and 33% above $258,482.01.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+      }
+    },
+    {
+      "id": "d6490e3eceae",
+      "value": "29%",
+      "context": "For 2026, the rates page prints five federal bands: 14% up to $58,523, 20.5% from $58,523.01 to $117,045, 26% from $117,045.01 to $181,440, 29% from $181,440.01 to $258,482, and 33% above $258,482.01.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA 2026 tax rates page",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "The 29% and 33% brackets are named on the indexation chart and on the 2026 rates page."
+      }
+    },
+    {
+      "id": "d307c2e34454",
+      "value": "$181,440.01",
+      "context": "For 2026, the rates page prints five federal bands: 14% up to $58,523, 20.5% from $58,523.01 to $117,045, 26% from $117,045.01 to $181,440, 29% from $181,440.01 to $258,482, and 33% above $258,482.01.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA 2026 tax rates page",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 federal or Ontario bracket on the CRA current-year rates page."
+      }
+    },
+    {
+      "id": "1fe3294f646a",
+      "value": "$258,482,",
+      "context": "For 2026, the rates page prints five federal bands: 14% up to $58,523, 20.5% from $58,523.01 to $117,045, 26% from $117,045.01 to $181,440, 29% from $181,440.01 to $258,482, and 33% above $258,482.01.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+      }
+    },
+    {
+      "id": "8ace61ebb8fa",
+      "value": "33%",
+      "context": "For 2026, the rates page prints five federal bands: 14% up to $58,523, 20.5% from $58,523.01 to $117,045, 26% from $117,045.01 to $181,440, 29% from $181,440.01 to $258,482, and 33% above $258,482.01.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA 2026 tax rates page",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "The 29% and 33% brackets are named on the indexation chart and on the 2026 rates page."
+      }
+    },
+    {
+      "id": "05b1cdc618c3",
+      "value": "$258,482.01",
+      "context": "For 2026, the rates page prints five federal bands: 14% up to $58,523, 20.5% from $58,523.01 to $117,045, 26% from $117,045.01 to $181,440, 29% from $181,440.01 to $258,482, and 33% above $258,482.01.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA 2026 tax rates page",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 federal or Ontario bracket on the CRA current-year rates page."
+      }
+    },
+    {
+      "id": "b413679240d5",
+      "value": "$80,000",
+      "context": "Someone at $80,000 of taxable income is in the 20.5% band on the last dollar and still gets the basic personal amount credit at 14%, not at 20.5%.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Illustration income, labelled in the example box. Not a published threshold."
+      }
+    },
+    {
+      "id": "a692096c41a8",
+      "value": "20.5%",
+      "context": "Someone at $80,000 of taxable income is in the 20.5% band on the last dollar and still gets the basic personal amount credit at 14%, not at 20.5%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA 2026 tax rates page",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 federal or Ontario bracket on the CRA current-year rates page."
+      }
+    },
+    {
+      "id": "5903463b17f0",
+      "value": "14%",
+      "context": "Someone at $80,000 of taxable income is in the 20.5% band on the last dollar and still gets the basic personal amount credit at 14%, not at 20.5%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA 2026 tax rates page",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Lowest federal rate is 14% on the 2026 rates page and in subsection 117(2) for taxation years after 2024."
+      }
+    },
+    {
+      "id": "dbdabc4e42d8",
+      "value": "$260,000",
+      "context": "Someone at $260,000 is in the 33% band and gets the reduced amount, still credited at 14%.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Illustration income, labelled in the example box. Not a published threshold."
+      }
+    },
+    {
+      "id": "89c57047bdd6",
+      "value": "33%",
+      "context": "Someone at $260,000 is in the 33% band and gets the reduced amount, still credited at 14%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA 2026 tax rates page",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "The 29% and 33% brackets are named on the indexation chart and on the 2026 rates page."
+      }
+    },
+    {
+      "id": "89524f219336",
+      "value": "14%",
+      "context": "Someone at $260,000 is in the 33% band and gets the reduced amount, still credited at 14%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA 2026 tax rates page",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Lowest federal rate is 14% on the 2026 rates page and in subsection 117(2) for taxation years after 2024."
+      }
+    },
+    {
+      "id": "6ce34142c759",
+      "value": "$16,452,",
+      "context": "It does not, by itself, change the federal $16,452, except that Yukon's own form copies that federal dollar.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/td1yt/td1yt-26e.pdf",
+      "sourceName": "CRA 2026 provincial TD1",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "TD1YT 2026 prints $16,452 and the greater-than $181,440 partial claim."
+      }
+    },
+    {
+      "id": "0e6f5a820784",
+      "value": "$16,452",
+      "context": "Is the 2026 federal basic personal amount $16,452 for everyone?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+      }
+    },
+    {
+      "id": "4e918dd8bed2",
+      "value": "$181,440",
+      "context": "That is the maximum, for net income at or below $181,440 on the CRA indexation chart.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+      }
+    },
+    {
+      "id": "a67bffbf4dd5",
+      "value": "$258,482",
+      "context": "At or above $258,482 the chart prints $14,829.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+      }
+    },
+    {
+      "id": "a53e6930ec8f",
+      "value": "$14,829",
+      "context": "At or above $258,482 the chart prints $14,829.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+      }
+    },
+    {
+      "id": "a847fef4fcda",
+      "value": "$16,452",
+      "context": "The 2026 TD1 lets you enter $16,452 even above $181,440, and it warns that you may then owe at the end of the year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/td1/td1-26e.pdf",
+      "sourceName": "CRA 2026 federal TD1",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 federal TD1 prints $16,452 and the greater-than $181,440 partial-claim sentence."
+      }
+    },
+    {
+      "id": "92d39259f49c",
+      "value": "$181,440,",
+      "context": "The 2026 TD1 lets you enter $16,452 even above $181,440, and it warns that you may then owe at the end of the year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/td1/td1-26e.pdf",
+      "sourceName": "CRA 2026 federal TD1",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 federal TD1 prints $16,452 and the greater-than $181,440 partial-claim sentence."
+      }
+    },
+    {
+      "id": "692e38a940a9",
+      "value": "$2,303.28",
+      "context": "$2,303.28.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/cc-fd-01-26e.csv",
+      "sourceName": "CRA federal claim codes, maximum BPAF",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Table 8.9 claim code 1, using maximum BPAF: total claim $16,452.00 and K1 $2,303.28."
+      }
+    },
+    {
+      "id": "2d44739314f6",
+      "value": "14%",
+      "context": "That is the K1 for federal claim code 1 on the 2026 claim-code table that uses the maximum basic personal amount, and it is also 14% of $16,452.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA 2026 tax rates page",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Lowest federal rate is 14% on the 2026 rates page and in subsection 117(2) for taxation years after 2024."
+      }
+    },
+    {
+      "id": "7362e47bec9e",
+      "value": "$16,452",
+      "context": "That is the K1 for federal claim code 1 on the 2026 claim-code table that uses the maximum basic personal amount, and it is also 14% of $16,452.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+      }
+    },
+    {
+      "id": "8d232feaff36",
+      "value": "14%",
+      "context": "The 14% rate is the lowest federal rate for taxation years after 2024.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-117.html",
+      "sourceName": "Income Tax Act section 117",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Lowest federal rate is 14% on the 2026 rates page and in subsection 117(2) for taxation years after 2024."
+      }
+    },
+    {
+      "id": "44e70ecfb9b5",
+      "value": "$13,094",
+      "context": "The 2026 TD1NL form prints $13,094.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/td1nl/td1nl-26e.pdf",
+      "sourceName": "CRA 2026 provincial TD1",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "TD1NL 2026 prints $13,094 in the basic personal amount box. The July 2026 payroll table prints a different dollar."
+      }
+    },
+    {
+      "id": "e80ab7c9c67d",
+      "value": "$15,495",
+      "context": "The January 2027 payroll table then prints $15,495.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/thrrtsmnts-01-27e.csv",
+      "sourceName": "CRA T4127 other-rates table for 2027",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Table 8.2 for 2027 prints this basic amount."
+      }
+    },
+    {
+      "id": "5b92d2dec68d",
+      "value": "$16,129",
+      "context": "Its federal pair is $16,129 and $14,538.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30000-basic-personal-amount.html",
+      "sourceName": "CRA line 30000 (tax year 2025)",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Line 30000 page, labelled tax year 2025, prints these federal amounts."
+      }
+    },
+    {
+      "id": "1aec9d2ca3ba",
+      "value": "$14,538",
+      "context": "Its federal pair is $16,129 and $14,538.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30000-basic-personal-amount.html",
+      "sourceName": "CRA line 30000 (tax year 2025)",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Line 30000 page, labelled tax year 2025, prints these federal amounts."
+      }
+    }
+  ]
+}

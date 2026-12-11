@@ -1,0 +1,1750 @@
+{
+  "slug": "quebec-abatement-canada",
+  "publishDate": "2026-12-11",
+  "figures": [
+    {
+      "id": "d014f90e51d6",
+      "value": "16.5%",
+      "context": "The return form and the payroll tables print 16.5%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t2203/pdf-2025/t2203-e2-fill-25e.pdf",
+      "sourceName": "CRA T2203 Part 2 (2025)",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "T2203 Part 2 (2025) prints Refundable Quebec abatement rate 16.5%."
+      }
+    },
+    {
+      "id": "a254a6d3c845",
+      "value": "3%",
+      "context": "The statute, opened the same day, prints 3%.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-120.html",
+      "sourceName": "Income Tax Act section 120",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Section 120(2) deems a payment equal to 3% of tax otherwise payable, prorated by the income ratio."
+      }
+    },
+    {
+      "id": "9f86523b2dab",
+      "value": "16.5%",
+      "context": "Form T2203 Part 2 for the 2025 return prints the rate as 16.5% of a basic-federal-tax figure, after the percentage of income allocated to Quebec.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t2203/pdf-2025/t2203-e2-fill-25e.pdf",
+      "sourceName": "CRA T2203 Part 2 (2025)",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "T2203 Part 2 (2025) prints Refundable Quebec abatement rate 16.5%."
+      }
+    },
+    {
+      "id": "50aee496948c",
+      "value": "July 1, 2026",
+      "context": "The July 1, 2026 payroll table prints the same factor as 0.165.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/payroll-deductions-t4127-payroll-deductions-formulas/t4127-jul-123rd-edition-effective-july-1-2026.html",
+      "sourceName": "CRA T4127 123rd edition effective July 1, 2026",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Edition effective July 1, 2026."
+      }
+    },
+    {
+      "id": "2dd076d475fc",
+      "value": "0.165",
+      "context": "The July 1, 2026 payroll table prints the same factor as 0.165.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/other-rates-amounts-26e.csv",
+      "sourceName": "CRA T4127 other-rates table effective July 1, 2026",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Quebec row, abatement column, prints 0.165. The other edition prints the same factor."
+      }
+    },
+    {
+      "id": "02df94bd989c",
+      "value": "3%",
+      "context": "Income Tax Act section 120(2) prints 3% instead, and the line 44000 page prints no percentage.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-120.html",
+      "sourceName": "Income Tax Act section 120",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Section 120(2) deems a payment equal to 3% of tax otherwise payable, prorated by the income ratio."
+      }
+    },
+    {
+      "id": "9d071aa39047",
+      "value": "December 31, 2025",
+      "context": "Line 44000, as the page reads today, is for someone who was a resident of Quebec on December 31, 2025, with no business that has a permanent establishment outside Quebec.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-44000-refundable-quebec-abatement.html",
+      "sourceName": "CRA line 44000",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Line 44000 page uses a resident-of-Quebec-on-December-31-2025 test."
+      }
+    },
+    {
+      "id": "9b3bca2ff26b",
+      "value": "16.5%",
+      "context": "T2203 Part 2 multiplies the greater of basic federal tax and the split-income amount by the percentage of income allocated to Quebec, then by 16.5%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t2203/pdf-2025/t2203-e2-fill-25e.pdf",
+      "sourceName": "CRA T2203 Part 2 (2025)",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "T2203 Part 2 (2025) prints Refundable Quebec abatement rate 16.5%."
+      }
+    },
+    {
+      "id": "acea2b1f7e19",
+      "value": "3%",
+      "context": "It deems a payment equal to 3% of tax otherwise payable, prorated by income earned in a province that on January 1, 1973 provided schooling allowances under the Youth Allowances Act.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-120.html",
+      "sourceName": "Income Tax Act section 120",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Section 120(2) deems a payment equal to 3% of tax otherwise payable, prorated by the income ratio."
+      }
+    },
+    {
+      "id": "0bdc9a62277a",
+      "value": "January 1, 1973",
+      "context": "It deems a payment equal to 3% of tax otherwise payable, prorated by income earned in a province that on January 1, 1973 provided schooling allowances under the Youth Allowances Act.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-120.html",
+      "sourceName": "Income Tax Act section 120",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Section 120(2) names a province that on January 1, 1973 provided schooling allowances."
+      }
+    },
+    {
+      "id": "f6b495b2942b",
+      "value": "8.2",
+      "context": "Payroll Table 8.2 leaves Quebec's basic personal amount as a dash and puts 0.165 in the abatement column, for both the July 1, 2026 edition and the January 1, 2027 edition.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/other-rates-amounts-26e.csv",
+      "sourceName": "CRA T4127 other-rates table effective July 1, 2026",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "CSV title is Table 8.2."
+      }
+    },
+    {
+      "id": "46e755e2741e",
+      "value": "0.165",
+      "context": "Payroll Table 8.2 leaves Quebec's basic personal amount as a dash and puts 0.165 in the abatement column, for both the July 1, 2026 edition and the January 1, 2027 edition.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/other-rates-amounts-26e.csv",
+      "sourceName": "CRA T4127 other-rates table effective July 1, 2026",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Quebec row, abatement column, prints 0.165. The other edition prints the same factor."
+      }
+    },
+    {
+      "id": "81e47b31bd75",
+      "value": "July 1, 2026",
+      "context": "Payroll Table 8.2 leaves Quebec's basic personal amount as a dash and puts 0.165 in the abatement column, for both the July 1, 2026 edition and the January 1, 2027 edition.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/payroll-deductions-t4127-payroll-deductions-formulas/t4127-jul-123rd-edition-effective-july-1-2026.html",
+      "sourceName": "CRA T4127 123rd edition effective July 1, 2026",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Edition effective July 1, 2026."
+      }
+    },
+    {
+      "id": "68760de57f1d",
+      "value": "January 1, 2027",
+      "context": "Payroll Table 8.2 leaves Quebec's basic personal amount as a dash and puts 0.165 in the abatement column, for both the July 1, 2026 edition and the January 1, 2027 edition.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4127-payroll-deductions-formulas/t4127-jan.html",
+      "sourceName": "CRA T4127 124th edition effective January 1, 2027",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Edition effective January 1, 2027."
+      }
+    },
+    {
+      "id": "bbda4dc380ac",
+      "value": "December 31",
+      "context": "Buying a home in Montreal does not create line 44000, and living in Quebec on December 31 does not, by itself, create a transfer duty.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-44000-refundable-quebec-abatement.html",
+      "sourceName": "CRA line 44000",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Line 44000 page uses a resident-of-Quebec-on-December-31-2025 test."
+      }
+    },
+    {
+      "id": "560be9c53de9",
+      "value": "16.5%",
+      "context": "The next line is labelled \"Refundable Quebec abatement rate\" and the form prints 16.5%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t2203/pdf-2025/t2203-e2-fill-25e.pdf",
+      "sourceName": "CRA T2203 Part 2 (2025)",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "T2203 Part 2 (2025) prints Refundable Quebec abatement rate 16.5%."
+      }
+    },
+    {
+      "id": "1a1b9d30bb30",
+      "value": "8.2",
+      "context": "Table 8.2 effective July 1, 2026 has a row for QC.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/other-rates-amounts-26e.csv",
+      "sourceName": "CRA T4127 other-rates table effective July 1, 2026",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "CSV title is Table 8.2."
+      }
+    },
+    {
+      "id": "bcc2ed4fb9b3",
+      "value": "July 1, 2026",
+      "context": "Table 8.2 effective July 1, 2026 has a row for QC.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/payroll-deductions-t4127-payroll-deductions-formulas/t4127-jul-123rd-edition-effective-july-1-2026.html",
+      "sourceName": "CRA T4127 123rd edition effective July 1, 2026",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Edition effective July 1, 2026."
+      }
+    },
+    {
+      "id": "63dbde7b896e",
+      "value": "0.165",
+      "context": "The abatement cell is 0.165.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/other-rates-amounts-26e.csv",
+      "sourceName": "CRA T4127 other-rates table effective July 1, 2026",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Quebec row, abatement column, prints 0.165. The other edition prints the same factor."
+      }
+    },
+    {
+      "id": "2599685e7fe3",
+      "value": "8.2",
+      "context": "Table 8.2 for 2027 repeats that pattern: a dash for the Quebec basic amount, and 0.165 in the abatement column. 0.165 is 16.5% written as a decimal.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/thrrtsmnts-01-27e.csv",
+      "sourceName": "CRA T4127 other-rates table for 2027",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "CSV title is Table 8.2."
+      }
+    },
+    {
+      "id": "71ebe52e662b",
+      "value": "0.165",
+      "context": "Table 8.2 for 2027 repeats that pattern: a dash for the Quebec basic amount, and 0.165 in the abatement column. 0.165 is 16.5% written as a decimal.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/thrrtsmnts-01-27e.csv",
+      "sourceName": "CRA T4127 other-rates table for 2027",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Quebec row, abatement column, prints 0.165. The other edition prints the same factor."
+      }
+    },
+    {
+      "id": "0a606def04df",
+      "value": "16.5%",
+      "context": "Table 8.2 for 2027 repeats that pattern: a dash for the Quebec basic amount, and 0.165 in the abatement column. 0.165 is 16.5% written as a decimal.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t2203/pdf-2025/t2203-e2-fill-25e.pdf",
+      "sourceName": "CRA T2203 Part 2 (2025)",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "T2203 Part 2 (2025) prints Refundable Quebec abatement rate 16.5%."
+      }
+    },
+    {
+      "id": "d04ad1456ba1",
+      "value": "January 1, 2027",
+      "context": "The 2027 table is the 124th edition effective January 1, 2027, and that edition page says the guide reflects changes to use if enacted as proposed.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4127-payroll-deductions-formulas/t4127-jan.html",
+      "sourceName": "CRA T4127 124th edition effective January 1, 2027",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Edition effective January 1, 2027."
+      }
+    },
+    {
+      "id": "33ba4556c024",
+      "value": "3%",
+      "context": "Each individual is deemed to have paid, on account of tax under the part of the Act that contains section 120, an amount that bears the same relation to 3% of the tax otherwise payable under that part as the individual's income earned in a described province bears to the individual's income for the year.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-120.html",
+      "sourceName": "Income Tax Act section 120",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Section 120(2) deems a payment equal to 3% of tax otherwise payable, prorated by the income ratio."
+      }
+    },
+    {
+      "id": "02716a1c7017",
+      "value": "January 1, 1973",
+      "context": "The described province is one that, on January 1, 1973, was a province providing schooling allowances within the meaning of the Youth Allowances Act.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-120.html",
+      "sourceName": "Income Tax Act section 120",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Section 120(2) names a province that on January 1, 1973 provided schooling allowances."
+      }
+    },
+    {
+      "id": "15e16a30e08b",
+      "value": "3%",
+      "context": "The French consolidation of the same subsection also prints 3%.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-120.html",
+      "sourceName": "Income Tax Act section 120",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Section 120(2) deems a payment equal to 3% of tax otherwise payable, prorated by the income ratio."
+      }
+    },
+    {
+      "id": "4a7ecf31e629",
+      "value": "3%",
+      "context": "This page does not have a CRA note that rewrites that 3% into 16.5%, and it does not have a note that rewrites the form's 16.5% into 3%.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-120.html",
+      "sourceName": "Income Tax Act section 120",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Section 120(2) deems a payment equal to 3% of tax otherwise payable, prorated by the income ratio."
+      }
+    },
+    {
+      "id": "67d176fdd573",
+      "value": "16.5%",
+      "context": "This page does not have a CRA note that rewrites that 3% into 16.5%, and it does not have a note that rewrites the form's 16.5% into 3%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t2203/pdf-2025/t2203-e2-fill-25e.pdf",
+      "sourceName": "CRA T2203 Part 2 (2025)",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "T2203 Part 2 (2025) prints Refundable Quebec abatement rate 16.5%."
+      }
+    },
+    {
+      "id": "3db35cfd5ba4",
+      "value": "3%",
+      "context": "Applying 3% to the same illustration as 16.5%, as if the two bases were identical, would invent a reconciliation the statute and the form do not print.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-120.html",
+      "sourceName": "Income Tax Act section 120",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Section 120(2) deems a payment equal to 3% of tax otherwise payable, prorated by the income ratio."
+      }
+    },
+    {
+      "id": "80866982fe5c",
+      "value": "16.5%",
+      "context": "Applying 3% to the same illustration as 16.5%, as if the two bases were identical, would invent a reconciliation the statute and the form do not print.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t2203/pdf-2025/t2203-e2-fill-25e.pdf",
+      "sourceName": "CRA T2203 Part 2 (2025)",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "T2203 Part 2 (2025) prints Refundable Quebec abatement rate 16.5%."
+      }
+    },
+    {
+      "id": "c4d0260eefae",
+      "value": "16.5%",
+      "context": "The illustration further down uses only the 16.5% the form prints, and it says so.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t2203/pdf-2025/t2203-e2-fill-25e.pdf",
+      "sourceName": "CRA T2203 Part 2 (2025)",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "T2203 Part 2 (2025) prints Refundable Quebec abatement rate 16.5%."
+      }
+    },
+    {
+      "id": "c0a4d60a1044",
+      "value": "48%",
+      "context": "It adds an amount related to 48% of tax otherwise payable, for income that is not earned in a province.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-120.html",
+      "sourceName": "Income Tax Act section 120",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "48% is the subsection 120(1) addition and the outside-Canada surtax rate printed on T2203 Part 2. It is not the abatement."
+      }
+    },
+    {
+      "id": "caf3d57ecbbc",
+      "value": "48%",
+      "context": "That 48% addition is also the surtax rate in the \"Outside Canada\" row of the same payroll tables.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t2203/pdf-2025/t2203-e2-fill-25e.pdf",
+      "sourceName": "CRA T2203 Part 2 (2025)",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "48% is the subsection 120(1) addition and the outside-Canada surtax rate printed on T2203 Part 2. It is not the abatement."
+      }
+    },
+    {
+      "id": "fef7ae1a65ce",
+      "value": "December 31, 2025",
+      "context": "On the page the CRA has posted, you calculate it yourself when you were a resident of Quebec on December 31, 2025 and you did not have a business with a permanent establishment outside Quebec.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-44000-refundable-quebec-abatement.html",
+      "sourceName": "CRA line 44000",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Line 44000 page uses a resident-of-Quebec-on-December-31-2025 test."
+      }
+    },
+    {
+      "id": "1cf0727b52bf",
+      "value": "December 31, 2025",
+      "context": "That page is written with a December 31, 2025 date.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-44000-refundable-quebec-abatement.html",
+      "sourceName": "CRA line 44000",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Line 44000 page uses a resident-of-Quebec-on-December-31-2025 test."
+      }
+    },
+    {
+      "id": "a9852581d69d",
+      "value": "December 31, 2025",
+      "context": "Resident of Quebec on December 31, 2025, and you did not have a business with a permanent establishment outside Quebec Calculate your abatement.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-44000-refundable-quebec-abatement.html",
+      "sourceName": "CRA line 44000",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Line 44000 page uses a resident-of-Quebec-on-December-31-2025 test."
+      }
+    },
+    {
+      "id": "f5b99d4e1fb5",
+      "value": "December 31, 2025",
+      "context": "You were not a resident of Quebec on December 31, 2025, and the business has a permanent establishment in Quebec Complete Form T2203.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-44000-refundable-quebec-abatement.html",
+      "sourceName": "CRA line 44000",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Line 44000 page uses a resident-of-Quebec-on-December-31-2025 test."
+      }
+    },
+    {
+      "id": "c6b20f2f91fe",
+      "value": "December 31",
+      "context": "The page's switch is the December 31 residency test, plus whether a business has a permanent establishment on the other side of the border.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-44000-refundable-quebec-abatement.html",
+      "sourceName": "CRA line 44000",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Line 44000 page uses a resident-of-Quebec-on-December-31-2025 test."
+      }
+    },
+    {
+      "id": "c08bbe21c71e",
+      "value": "December 31, 2025",
+      "context": "Someone who moved from Ontario to Quebec in June, and who was a Quebec resident on December 31, 2025, with no business permanent establishment outside Quebec, is in the first row.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-44000-refundable-quebec-abatement.html",
+      "sourceName": "CRA line 44000",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Line 44000 page uses a resident-of-Quebec-on-December-31-2025 test."
+      }
+    },
+    {
+      "id": "122d05818324",
+      "value": "December 31",
+      "context": "Someone who left Quebec before December 31, and who had no business permanent establishment in Quebec, is not described by any of the three rows.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-44000-refundable-quebec-abatement.html",
+      "sourceName": "CRA line 44000",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Line 44000 page uses a resident-of-Quebec-on-December-31-2025 test."
+      }
+    },
+    {
+      "id": "b53c069e548b",
+      "value": "December 31",
+      "context": "Business income is the fact that pulls a file onto T2203 even for a December 31 Quebec resident.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-44000-refundable-quebec-abatement.html",
+      "sourceName": "CRA line 44000",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Line 44000 page uses a resident-of-Quebec-on-December-31-2025 test."
+      }
+    },
+    {
+      "id": "0f48f90c9416",
+      "value": "16.5%",
+      "context": "That figure is multiplied by the Quebec income percentage, then by the 16.5% printed on the form.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t2203/pdf-2025/t2203-e2-fill-25e.pdf",
+      "sourceName": "CRA T2203 Part 2 (2025)",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "T2203 Part 2 (2025) prints Refundable Quebec abatement rate 16.5%."
+      }
+    },
+    {
+      "id": "b7a38528acf1",
+      "value": "48%",
+      "context": "Part 2 also contains a federal surtax on income allocated outside Canada, at the 48% rate printed on that form.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t2203/pdf-2025/t2203-e2-fill-25e.pdf",
+      "sourceName": "CRA T2203 Part 2 (2025)",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "48% is the subsection 120(1) addition and the outside-Canada surtax rate printed on T2203 Part 2. It is not the abatement."
+      }
+    },
+    {
+      "id": "921315429d2e",
+      "value": "December 31, 2025",
+      "context": "The residency date on the line 44000 page is still December 31, 2025.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-44000-refundable-quebec-abatement.html",
+      "sourceName": "CRA line 44000",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Line 44000 page uses a resident-of-Quebec-on-December-31-2025 test."
+      }
+    },
+    {
+      "id": "bd059a94bdab",
+      "value": "16.5%",
+      "context": "What does 16.5% do to one illustration of basic federal tax?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t2203/pdf-2025/t2203-e2-fill-25e.pdf",
+      "sourceName": "CRA T2203 Part 2 (2025)",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "T2203 Part 2 (2025) prints Refundable Quebec abatement rate 16.5%."
+      }
+    },
+    {
+      "id": "6dfbeae18f6b",
+      "value": "$971.84",
+      "context": "On this illustration, $971.84 of abatement against $5,889.94 of basic federal tax, leaving $4,918.10, and only because the illustration forces every one of the form's switches to the simple setting.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "971.8401 rounded half-up to the cent. model.py money()."
+      }
+    },
+    {
+      "id": "3033e3fda9b8",
+      "value": "$5,889.94",
+      "context": "On this illustration, $971.84 of abatement against $5,889.94 of basic federal tax, leaving $4,918.10, and only because the illustration forces every one of the form's switches to the simple setting.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "$8,193.22 minus the $2,303.28 claim-code credit. model.py."
+      }
+    },
+    {
+      "id": "3c1f74382070",
+      "value": "$4,918.10",
+      "context": "On this illustration, $971.84 of abatement against $5,889.94 of basic federal tax, leaving $4,918.10, and only because the illustration forces every one of the form's switches to the simple setting.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "$5,889.94 minus $971.84. model.py."
+      }
+    },
+    {
+      "id": "e3b9ef62202d",
+      "value": "16.5%",
+      "context": "It uses the 16.5% the 2025 T2203 prints.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t2203/pdf-2025/t2203-e2-fill-25e.pdf",
+      "sourceName": "CRA T2203 Part 2 (2025)",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "T2203 Part 2 (2025) prints Refundable Quebec abatement rate 16.5%."
+      }
+    },
+    {
+      "id": "def699295954",
+      "value": "3%",
+      "context": "It does not use the 3% in section 120(2).",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-120.html",
+      "sourceName": "Income Tax Act section 120",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Section 120(2) deems a payment equal to 3% of tax otherwise payable, prorated by the income ratio."
+      }
+    },
+    {
+      "id": "625929fd806c",
+      "value": "100%",
+      "context": "Illustration, 2026 rates, 100% of income allocated to Quebec: taxable income of $58,523 produces basic federal tax of $5,889.94 after the $2,303.28 federal basic-personal-amount credit, and 16.5% of that basic federal tax is $971.8401, or $971.84 to the nearest cent.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Illustration assumption that all income is allocated to Quebec. Not a rate the form prints for every filer."
+      }
+    },
+    {
+      "id": "ce3da29a4481",
+      "value": "$58,523",
+      "context": "Illustration, 2026 rates, 100% of income allocated to Quebec: taxable income of $58,523 produces basic federal tax of $5,889.94 after the $2,303.28 federal basic-personal-amount credit, and 16.5% of that basic federal tax is $971.8401, or $971.84 to the nearest cent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA 2026 tax rates page",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 rates page: 14% applies up to $58,523. The illustration uses that published threshold as its income."
+      }
+    },
+    {
+      "id": "ea4b935fcf3d",
+      "value": "$5,889.94",
+      "context": "Illustration, 2026 rates, 100% of income allocated to Quebec: taxable income of $58,523 produces basic federal tax of $5,889.94 after the $2,303.28 federal basic-personal-amount credit, and 16.5% of that basic federal tax is $971.8401, or $971.84 to the nearest cent.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "$8,193.22 minus the $2,303.28 claim-code credit. model.py."
+      }
+    },
+    {
+      "id": "12cd7f270790",
+      "value": "$2,303.28",
+      "context": "Illustration, 2026 rates, 100% of income allocated to Quebec: taxable income of $58,523 produces basic federal tax of $5,889.94 after the $2,303.28 federal basic-personal-amount credit, and 16.5% of that basic federal tax is $971.8401, or $971.84 to the nearest cent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/cc-fd-01-26e.csv",
+      "sourceName": "CRA federal claim codes, maximum BPAF",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Claim code 1 K1 is $2,303.28 on a total claim of $16,452.00."
+      }
+    },
+    {
+      "id": "59dbc2669320",
+      "value": "16.5%",
+      "context": "Illustration, 2026 rates, 100% of income allocated to Quebec: taxable income of $58,523 produces basic federal tax of $5,889.94 after the $2,303.28 federal basic-personal-amount credit, and 16.5% of that basic federal tax is $971.8401, or $971.84 to the nearest cent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t2203/pdf-2025/t2203-e2-fill-25e.pdf",
+      "sourceName": "CRA T2203 Part 2 (2025)",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "T2203 Part 2 (2025) prints Refundable Quebec abatement rate 16.5%."
+      }
+    },
+    {
+      "id": "51b12239abf0",
+      "value": "$971.8401",
+      "context": "Illustration, 2026 rates, 100% of income allocated to Quebec: taxable income of $58,523 produces basic federal tax of $5,889.94 after the $2,303.28 federal basic-personal-amount credit, and 16.5% of that basic federal tax is $971.8401, or $971.84 to the nearest cent.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "16.5% of $5,889.94. model.py Decimal(\"5889.94\")*Decimal(\"0.165\") = 971.8401."
+      }
+    },
+    {
+      "id": "e9241a8c306c",
+      "value": "$971.84",
+      "context": "Illustration, 2026 rates, 100% of income allocated to Quebec: taxable income of $58,523 produces basic federal tax of $5,889.94 after the $2,303.28 federal basic-personal-amount credit, and 16.5% of that basic federal tax is $971.8401, or $971.84 to the nearest cent.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "971.8401 rounded half-up to the cent. model.py money()."
+      }
+    },
+    {
+      "id": "0532894b9675",
+      "value": "$4,918.10",
+      "context": "Federal tax after that abatement is $4,918.10.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "$5,889.94 minus $971.84. model.py."
+      }
+    },
+    {
+      "id": "6229e05495b7",
+      "value": "$58,523,",
+      "context": "The person has taxable income of $58,523, which is the top of the 14% federal band on the 2026 rates page .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA 2026 tax rates page",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 rates page: 14% applies up to $58,523. The illustration uses that published threshold as its income."
+      }
+    },
+    {
+      "id": "0863e8adf951",
+      "value": "14%",
+      "context": "The person has taxable income of $58,523, which is the top of the 14% federal band on the 2026 rates page .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA 2026 tax rates page",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 rates page prints 14% on taxable income up to $58,523."
+      }
+    },
+    {
+      "id": "e6c2d119149a",
+      "value": "16.5%",
+      "context": "The abatement rate is the 16.5% printed on T2203 Part 2, which is the same factor as the 0.165 on the payroll tables.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t2203/pdf-2025/t2203-e2-fill-25e.pdf",
+      "sourceName": "CRA T2203 Part 2 (2025)",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "T2203 Part 2 (2025) prints Refundable Quebec abatement rate 16.5%."
+      }
+    },
+    {
+      "id": "b643386cb407",
+      "value": "0.165",
+      "context": "The abatement rate is the 16.5% printed on T2203 Part 2, which is the same factor as the 0.165 on the payroll tables.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/other-rates-amounts-26e.csv",
+      "sourceName": "CRA T4127 other-rates table effective July 1, 2026",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Quebec row, abatement column, prints 0.165. The other edition prints the same factor."
+      }
+    },
+    {
+      "id": "ca60e05e972a",
+      "value": "14%",
+      "context": "Bracket tax at 14% of $58,523 is $8,193.22.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA 2026 tax rates page",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 rates page prints 14% on taxable income up to $58,523."
+      }
+    },
+    {
+      "id": "e1d5dc489b5b",
+      "value": "$58,523",
+      "context": "Bracket tax at 14% of $58,523 is $8,193.22.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA 2026 tax rates page",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 rates page: 14% applies up to $58,523. The illustration uses that published threshold as its income."
+      }
+    },
+    {
+      "id": "21ace840f105",
+      "value": "$8,193.22",
+      "context": "Bracket tax at 14% of $58,523 is $8,193.22.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "14% of $58,523. model.py Decimal(\"58523\")*Decimal(\"0.14\")."
+      }
+    },
+    {
+      "id": "b6549a259a84",
+      "value": "$2,303.28",
+      "context": "The federal claim-code table that uses the maximum basic personal amount prints a K1 of $2,303.28 for a claim of $16,452.00.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/cc-fd-01-26e.csv",
+      "sourceName": "CRA federal claim codes, maximum BPAF",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Claim code 1 K1 is $2,303.28 on a total claim of $16,452.00."
+      }
+    },
+    {
+      "id": "775ffd769f79",
+      "value": "$16,452.00",
+      "context": "The federal claim-code table that uses the maximum basic personal amount prints a K1 of $2,303.28 for a claim of $16,452.00.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/cc-fd-01-26e.csv",
+      "sourceName": "CRA federal claim codes, maximum BPAF",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Claim code 1 K1 is $2,303.28 on a total claim of $16,452.00."
+      }
+    },
+    {
+      "id": "22fcf5b09178",
+      "value": "$5,889.94",
+      "context": "Subtracting it leaves basic federal tax of $5,889.94.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "$8,193.22 minus the $2,303.28 claim-code credit. model.py."
+      }
+    },
+    {
+      "id": "182dd0161a46",
+      "value": "$5,889.94",
+      "context": "Sixteen and a half percent of $5,889.94 is $971.8401.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "$8,193.22 minus the $2,303.28 claim-code credit. model.py."
+      }
+    },
+    {
+      "id": "4cea7c7501c9",
+      "value": "$971.8401",
+      "context": "Sixteen and a half percent of $5,889.94 is $971.8401.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "16.5% of $5,889.94. model.py Decimal(\"5889.94\")*Decimal(\"0.165\") = 971.8401."
+      }
+    },
+    {
+      "id": "f5806b1f665a",
+      "value": "$971.84",
+      "context": "To the nearest cent, that is $971.84.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "971.8401 rounded half-up to the cent. model.py money()."
+      }
+    },
+    {
+      "id": "d54014b01597",
+      "value": "$5,889.94",
+      "context": "$5,889.94 minus $971.84 is $4,918.10.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "$8,193.22 minus the $2,303.28 claim-code credit. model.py."
+      }
+    },
+    {
+      "id": "87087a45c2b1",
+      "value": "$971.84",
+      "context": "$5,889.94 minus $971.84 is $4,918.10.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "971.8401 rounded half-up to the cent. model.py money()."
+      }
+    },
+    {
+      "id": "4f78acd034c9",
+      "value": "$4,918.10",
+      "context": "$5,889.94 minus $971.84 is $4,918.10.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "$5,889.94 minus $971.84. model.py."
+      }
+    },
+    {
+      "id": "b1cdf28a11b2",
+      "value": "$58,523",
+      "context": "The $58,523 was chosen because it sits on a published threshold, so the bracket step is a single multiplication.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA 2026 tax rates page",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 rates page: 14% applies up to $58,523. The illustration uses that published threshold as its income."
+      }
+    },
+    {
+      "id": "f5bb2f637129",
+      "value": "20.5%",
+      "context": "A higher income would pull in the 20.5% band that starts at $58,523.01 on the same rates page, and this illustration does not do that.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA 2026 tax rates page",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 rates page: 20.5% begins at $58,523.01."
+      }
+    },
+    {
+      "id": "0e7154061754",
+      "value": "$58,523.01",
+      "context": "A higher income would pull in the 20.5% band that starts at $58,523.01 on the same rates page, and this illustration does not do that.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA 2026 tax rates page",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 rates page prints $58,523.01 as the start of the 20.5% band."
+      }
+    },
+    {
+      "id": "19804ce0dc50",
+      "value": "$16,452",
+      "context": "The indexation chart is where the $16,452 and the income test are printed.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA indexation chart",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Indexation chart prints the 2026 maximum basic personal amount of $16,452."
+      }
+    },
+    {
+      "id": "1c9cb3233858",
+      "value": "$2,303.28",
+      "context": "The claim-code file is where the $2,303.28 is printed.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/cc-fd-01-26e.csv",
+      "sourceName": "CRA federal claim codes, maximum BPAF",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Claim code 1 K1 is $2,303.28 on a total claim of $16,452.00."
+      }
+    },
+    {
+      "id": "710940235c0c",
+      "value": "3%",
+      "context": "This page does not compute 3% of $5,889.94 as \"the abatement,\" because section 120(2) applies 3% to tax otherwise payable as that section defines it, and T2203 applies 16.5% to the lines it names.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-120.html",
+      "sourceName": "Income Tax Act section 120",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Section 120(2) deems a payment equal to 3% of tax otherwise payable, prorated by the income ratio."
+      }
+    },
+    {
+      "id": "f138d55b056e",
+      "value": "$5,889.94",
+      "context": "This page does not compute 3% of $5,889.94 as \"the abatement,\" because section 120(2) applies 3% to tax otherwise payable as that section defines it, and T2203 applies 16.5% to the lines it names.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "$8,193.22 minus the $2,303.28 claim-code credit. model.py."
+      }
+    },
+    {
+      "id": "7a53714abb0b",
+      "value": "16.5%",
+      "context": "This page does not compute 3% of $5,889.94 as \"the abatement,\" because section 120(2) applies 3% to tax otherwise payable as that section defines it, and T2203 applies 16.5% to the lines it names.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t2203/pdf-2025/t2203-e2-fill-25e.pdf",
+      "sourceName": "CRA T2203 Part 2 (2025)",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "T2203 Part 2 (2025) prints Refundable Quebec abatement rate 16.5%."
+      }
+    },
+    {
+      "id": "03396b24ade3",
+      "value": "16.5",
+      "context": "A filer who needs a number for line 44000 uses the form or the software that implements the line, not an average of 3 and 16.5.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t2203/pdf-2025/t2203-e2-fill-25e.pdf",
+      "sourceName": "CRA T2203 Part 2 (2025)",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "T2203 Part 2 (2025) prints Refundable Quebec abatement rate 16.5%."
+      }
+    },
+    {
+      "id": "23793e572d48",
+      "value": "8.2",
+      "context": "Table 8.2 needs an abatement factor for federal withholding on Quebec employment, and it does not need a provincial basic amount it does not administer.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/other-rates-amounts-26e.csv",
+      "sourceName": "CRA T4127 other-rates table effective July 1, 2026",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "CSV title is Table 8.2."
+      }
+    },
+    {
+      "id": "7ff6a9c031f3",
+      "value": "14%",
+      "context": "The 14% band, the 20.5% band and the bands above them still apply.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA 2026 tax rates page",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 rates page prints 14% on taxable income up to $58,523."
+      }
+    },
+    {
+      "id": "29fa02700d02",
+      "value": "20.5%",
+      "context": "The 14% band, the 20.5% band and the bands above them still apply.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA 2026 tax rates page",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2026 rates page: 20.5% begins at $58,523.01."
+      }
+    },
+    {
+      "id": "bff94928822b",
+      "value": "December 31",
+      "context": "A person who moves out of Quebec and keeps a business with a permanent establishment in Quebec is the third row of the table: not a December 31 resident, business still in Quebec, Form T2203.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-44000-refundable-quebec-abatement.html",
+      "sourceName": "CRA line 44000",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Line 44000 page uses a resident-of-Quebec-on-December-31-2025 test."
+      }
+    },
+    {
+      "id": "76f74c73effa",
+      "value": "December 31",
+      "context": "A person who moves in and is resident on December 31, with no outside permanent establishment, is the first row.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-44000-refundable-quebec-abatement.html",
+      "sourceName": "CRA line 44000",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Line 44000 page uses a resident-of-Quebec-on-December-31-2025 test."
+      }
+    },
+    {
+      "id": "06fc3a569188",
+      "value": "July 1, 2026",
+      "context": "T4127 effective July 1, 2026 prints 0.165 in the Quebec abatement cell of Table 8.2.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/payroll-deductions-t4127-payroll-deductions-formulas/t4127-jul-123rd-edition-effective-july-1-2026.html",
+      "sourceName": "CRA T4127 123rd edition effective July 1, 2026",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Edition effective July 1, 2026."
+      }
+    },
+    {
+      "id": "f0782a1d5ee2",
+      "value": "0.165",
+      "context": "T4127 effective July 1, 2026 prints 0.165 in the Quebec abatement cell of Table 8.2.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/other-rates-amounts-26e.csv",
+      "sourceName": "CRA T4127 other-rates table effective July 1, 2026",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Quebec row, abatement column, prints 0.165. The other edition prints the same factor."
+      }
+    },
+    {
+      "id": "fc79b7600cd4",
+      "value": "8.2",
+      "context": "T4127 effective July 1, 2026 prints 0.165 in the Quebec abatement cell of Table 8.2.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/other-rates-amounts-26e.csv",
+      "sourceName": "CRA T4127 other-rates table effective July 1, 2026",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "CSV title is Table 8.2."
+      }
+    },
+    {
+      "id": "b07941de4b0c",
+      "value": "January 1, 2027",
+      "context": "The January 1, 2027 edition prints 0.165 again.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4127-payroll-deductions-formulas/t4127-jan.html",
+      "sourceName": "CRA T4127 124th edition effective January 1, 2027",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Edition effective January 1, 2027."
+      }
+    },
+    {
+      "id": "dedb05482a7e",
+      "value": "0.165",
+      "context": "The January 1, 2027 edition prints 0.165 again.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/thrrtsmnts-01-27e.csv",
+      "sourceName": "CRA T4127 other-rates table for 2027",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Quebec row, abatement column, prints 0.165. The other edition prints the same factor."
+      }
+    },
+    {
+      "id": "c22d8e601f04",
+      "value": "8.2",
+      "context": "Their Table 8.2 rows have basic amounts, or codes for those amounts, and an empty abatement cell.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/other-rates-amounts-26e.csv",
+      "sourceName": "CRA T4127 other-rates table effective July 1, 2026",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "CSV title is Table 8.2."
+      }
+    },
+    {
+      "id": "fca158fb92dd",
+      "value": "0.165",
+      "context": "Only the federal line is the one the 0.165 factor is attached to in Table 8.2.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/other-rates-amounts-26e.csv",
+      "sourceName": "CRA T4127 other-rates table effective July 1, 2026",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Quebec row, abatement column, prints 0.165. The other edition prints the same factor."
+      }
+    },
+    {
+      "id": "959afe56464d",
+      "value": "8.2",
+      "context": "Only the federal line is the one the 0.165 factor is attached to in Table 8.2.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/other-rates-amounts-26e.csv",
+      "sourceName": "CRA T4127 other-rates table effective July 1, 2026",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "CSV title is Table 8.2."
+      }
+    },
+    {
+      "id": "5656c314dad7",
+      "value": "16.5%",
+      "context": "Is the Quebec abatement 16.5% or 3%?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t2203/pdf-2025/t2203-e2-fill-25e.pdf",
+      "sourceName": "CRA T2203 Part 2 (2025)",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "T2203 Part 2 (2025) prints Refundable Quebec abatement rate 16.5%."
+      }
+    },
+    {
+      "id": "d9773cd33ae5",
+      "value": "3%",
+      "context": "Is the Quebec abatement 16.5% or 3%?",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-120.html",
+      "sourceName": "Income Tax Act section 120",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Section 120(2) deems a payment equal to 3% of tax otherwise payable, prorated by the income ratio."
+      }
+    },
+    {
+      "id": "465e295ac121",
+      "value": "16.5%",
+      "context": "The 2025 T2203 Part 2 prints 16.5%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t2203/pdf-2025/t2203-e2-fill-25e.pdf",
+      "sourceName": "CRA T2203 Part 2 (2025)",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "T2203 Part 2 (2025) prints Refundable Quebec abatement rate 16.5%."
+      }
+    },
+    {
+      "id": "6f5f5093bdd9",
+      "value": "July 1, 2026",
+      "context": "The July 1, 2026 and January 1, 2027 payroll tables print 0.165.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/payroll-deductions-t4127-payroll-deductions-formulas/t4127-jul-123rd-edition-effective-july-1-2026.html",
+      "sourceName": "CRA T4127 123rd edition effective July 1, 2026",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Edition effective July 1, 2026."
+      }
+    },
+    {
+      "id": "657099aef22f",
+      "value": "January 1, 2027",
+      "context": "The July 1, 2026 and January 1, 2027 payroll tables print 0.165.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4127-payroll-deductions-formulas/t4127-jan.html",
+      "sourceName": "CRA T4127 124th edition effective January 1, 2027",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Edition effective January 1, 2027."
+      }
+    },
+    {
+      "id": "3a4da5053186",
+      "value": "0.165",
+      "context": "The July 1, 2026 and January 1, 2027 payroll tables print 0.165.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/other-rates-amounts-26e.csv",
+      "sourceName": "CRA T4127 other-rates table effective July 1, 2026",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Quebec row, abatement column, prints 0.165. The other edition prints the same factor."
+      }
+    },
+    {
+      "id": "1cfbba9c49eb",
+      "value": "3%",
+      "context": "Section 120(2) of the consolidated Income Tax Act prints 3% of tax otherwise payable.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-120.html",
+      "sourceName": "Income Tax Act section 120",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Section 120(2) deems a payment equal to 3% of tax otherwise payable, prorated by the income ratio."
+      }
+    },
+    {
+      "id": "1475ba3cf1dd",
+      "value": "December 31",
+      "context": "Do you have to live in Quebec on December 31?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-44000-refundable-quebec-abatement.html",
+      "sourceName": "CRA line 44000",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Line 44000 page uses a resident-of-Quebec-on-December-31-2025 test."
+      }
+    },
+    {
+      "id": "132f6e6a0e0e",
+      "value": "December 31, 2025",
+      "context": "That is the test on the line 44000 page for calculating the abatement without Form T2203, and the page states it as December 31, 2025.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-44000-refundable-quebec-abatement.html",
+      "sourceName": "CRA line 44000",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Line 44000 page uses a resident-of-Quebec-on-December-31-2025 test."
+      }
+    },
+    {
+      "id": "09097b6198ec",
+      "value": "16.5%",
+      "context": "The 16.5% is applied after the Quebec income percentage, not before it.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t2203/pdf-2025/t2203-e2-fill-25e.pdf",
+      "sourceName": "CRA T2203 Part 2 (2025)",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "T2203 Part 2 (2025) prints Refundable Quebec abatement rate 16.5%."
+      }
+    },
+    {
+      "id": "796a42acf5f3",
+      "value": "December 31, 2025",
+      "context": "That page's current PDF set is the 2025 set, and the line 44000 page still uses December 31, 2025.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-44000-refundable-quebec-abatement.html",
+      "sourceName": "CRA line 44000",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Line 44000 page uses a resident-of-Quebec-on-December-31-2025 test."
+      }
+    },
+    {
+      "id": "f65e9284f334",
+      "value": "0.165",
+      "context": "The payroll factor of 0.165 is printed for withholding in the July 1, 2026 edition and again for 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/other-rates-amounts-26e.csv",
+      "sourceName": "CRA T4127 other-rates table effective July 1, 2026",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Quebec row, abatement column, prints 0.165. The other edition prints the same factor."
+      }
+    },
+    {
+      "id": "45271a72d23f",
+      "value": "July 1, 2026",
+      "context": "The payroll factor of 0.165 is printed for withholding in the July 1, 2026 edition and again for 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/payroll-deductions-t4127-payroll-deductions-formulas/t4127-jul-123rd-edition-effective-july-1-2026.html",
+      "sourceName": "CRA T4127 123rd edition effective July 1, 2026",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Edition effective July 1, 2026."
+      }
+    }
+  ]
+}

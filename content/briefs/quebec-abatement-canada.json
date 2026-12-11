@@ -1,0 +1,23 @@
+{
+  "slug": "quebec-abatement-canada",
+  "title": "Quebec Abatement: Why Quebec Residents Pay Less Federal Tax",
+  "family": "core",
+  "category": "taxes",
+  "subcategory": "brackets-basics",
+  "targetQuery": "quebec abatement",
+  "secondaryQueries": [
+    "refundable quebec abatement",
+    "line 44000",
+    "quebec abatement 16.5"
+  ],
+  "infoGain": "A labelled illustration of basic federal tax, the 16.5% abatement printed on T2203 Part 2, and federal tax after that abatement for one Quebec filer at the top of the 2026 14% bracket, plus a who-qualifies table taken from the line 44000 residency and permanent-establishment tests, set beside the 3% rate section 120(2) actually prints.",
+  "money": false,
+  "offers": [],
+  "ebook": "tax-guide",
+  "publishDate": "2026-12-11",
+  "agentChecks": {
+    "2a": { "pass": true, "by": "drafter a", "on": "2026-12-11", "note": "the opening paragraph and each question heading lead with the answer" },
+    "4a": { "pass": true, "by": "drafter a", "on": "2026-12-11", "note": "no invented quotes, experience, tests or review claims; the 3% versus 16.5% conflict is quoted from the statute and the form" },
+    "6a": { "pass": null, "by": "", "on": "", "note": "not a money page" }
+  }
+}
