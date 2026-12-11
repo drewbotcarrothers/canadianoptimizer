@@ -202,7 +202,7 @@ const content = `<div class="container">
         <a href="/ebooks/tax-guide/" class="cta-button">See the Tax Guide</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/tax-deductions-employees/">Every tax deduction Canadian employees should claim</a> &middot; <a href="/blog/tax-deduction-checklist/">Canadian tax deduction and credit checklist</a> &middot; <a href="/blog/missed-tax-credits/">Canadian tax credits people often miss</a> &middot; <a href="/blog/home-office-expenses-employees-canada/">Home office expenses for employees: Form T777</a></p>
+    <p><strong>Related:</strong> <a href="/blog/tax-deductions-employees/">Every tax deduction Canadian employees should claim</a> &middot; <a href="/blog/tax-deduction-checklist/">Canadian tax deduction and credit checklist</a> &middot; <a href="/blog/missed-tax-credits/">Canadian tax credits people often miss</a> &middot; <a href="/blog/home-office-expenses-employees-canada/">Home office expenses for employees: Form T777</a> &middot; <a href="/blog/cost-of-selling-a-house-canada/">Selling costs when the move is not a work relocation</a> &middot; <a href="/blog/downsizing-home-retirement-canada/">Downsizing in retirement, when the 40 kilometre test is not met</a></p>
 
     ${batchFooter(D, 'Taxes', disclaimer)}
 

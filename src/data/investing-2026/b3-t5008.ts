@@ -244,6 +244,8 @@ export const t5008SlipCostBaseCanada = invPost(
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/t4-slip-explained-canada/">T4 slip: what every box means</a> &middot; <a href="/blog/t4a-slip-explained-canada/">T4A slip: box 020, 048 and other codes</a> &middot; <a href="/blog/return-of-capital-t3-t5-slips-canada/">Return of capital on T3 and T5 slips</a></p>
+
     ${invFooter("General tax information as of October 23, 2026, summarized from CRA publications. Examples are illustrative. It is not tax advice; for complex situations such as reorganizations, options or emigration, consult a qualified tax professional.")}
 
 </div>`

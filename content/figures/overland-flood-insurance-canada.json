@@ -1,0 +1,822 @@
+{
+  "slug": "overland-flood-insurance-canada",
+  "publishDate": "2026-12-09",
+  "figures": [
+    {
+      "id": "bf145a7b2207",
+      "value": "April 1, 2025",
+      "context": "For disasters on or after April 1, 2025, Public Safety Canada's DFAA baseline calls sewer backup insurable, and overland flood variable: generally insurable in low and medium risk, and generally not available or not adequate in high-risk areas.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.publicsafety.gc.ca/cnt/mrgnc-mngmnt/rcvr-dsstrs/dsstr-fnncl-ssstnc-rrngmnts/2025/schdls/schdl-2-en.aspx",
+      "sourceName": "Public Safety Canada: DFAA Schedule 2, Insurability",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 d (fresh, not the drafter)",
+        "note": "Read on 2026-12-09. The cited page states this value for the same entity, meaning, and period as the sentence."
+      }
+    },
+    {
+      "id": "c20b8f4af49b",
+      "value": "April 14, 2026",
+      "context": "British Columbia's disaster financial assistance page , last updated April 14, 2026, listed no authorized events.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/safety/emergency-management/preparedbc/evacuation-recovery/disaster-financial-assistance",
+      "sourceName": "British Columbia: Financial assistance in a disaster",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 d (fresh, not the drafter)",
+        "note": "Read on 2026-12-09. The cited page states this value for the same entity, meaning, and period as the sentence."
+      }
+    },
+    {
+      "id": "7070c27fc68c",
+      "value": "$40,000",
+      "context": "Get Prepared also says floods are the most common and costly natural hazard in Canada, about half of home insurance claims, and that the average cost to repair a flooded basement is over $40,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/policing/emergencies/preparedness/get-prepared/hazards-emergencies/floods/flood-risk/overland-flood-insurance.html",
+      "sourceName": "Get Prepared: Overland flood insurance",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 d (fresh, not the drafter)",
+        "note": "Read on 2026-12-09. The cited page states this value for the same entity, meaning, and period as the sentence."
+      }
+    },
+    {
+      "id": "6cfbbc096729",
+      "value": "April 1, 2025",
+      "context": "DFAA Schedule 2 , date of application April 1, 2025, and date modified July 28, 2026, lists \"Flooding \u2013 sewer backup\" as insurable and \"Flooding \u2013 overland\" as variable.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.publicsafety.gc.ca/cnt/mrgnc-mngmnt/rcvr-dsstrs/dsstr-fnncl-ssstnc-rrngmnts/2025/schdls/schdl-2-en.aspx",
+      "sourceName": "Public Safety Canada: DFAA Schedule 2, Insurability",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 d (fresh, not the drafter)",
+        "note": "Read on 2026-12-09. The cited page states this value for the same entity, meaning, and period as the sentence."
+      }
+    },
+    {
+      "id": "23b2d8d6d039",
+      "value": "July 28, 2026",
+      "context": "DFAA Schedule 2 , date of application April 1, 2025, and date modified July 28, 2026, lists \"Flooding \u2013 sewer backup\" as insurable and \"Flooding \u2013 overland\" as variable.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.publicsafety.gc.ca/cnt/mrgnc-mngmnt/rcvr-dsstrs/dsstr-fnncl-ssstnc-rrngmnts/2025/schdls/schdl-2-en.aspx",
+      "sourceName": "Public Safety Canada: DFAA Schedule 2, Insurability",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 d (fresh, not the drafter)",
+        "note": "Read on 2026-12-09. The cited page states this value for the same entity, meaning, and period as the sentence."
+      }
+    },
+    {
+      "id": "5d9db946d052",
+      "value": "November 23, 2026",
+      "context": "The DRAO apply page , updated November 23, 2026, says a sewer backup is water or sewage entering through floor drains, toilets, sinks, septic systems, sump drainage systems, or other connections to the sewer system, and that clean, odourless water can still be a backup.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/apply-disaster-recovery-assistance",
+      "sourceName": "Ontario: Apply for disaster recovery assistance",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 d (fresh, not the drafter)",
+        "note": "Read on 2026-12-09. The cited page states this value for the same entity, meaning, and period as the sentence."
+      }
+    },
+    {
+      "id": "68db88cac775",
+      "value": "0.5%",
+      "context": "Schedule 1 sets high risk, at a minimum, at the 1-in-200 year flood, which it also calls a 0.5% annual exceedance probability.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.publicsafety.gc.ca/cnt/mrgnc-mngmnt/rcvr-dsstrs/dsstr-fnncl-ssstnc-rrngmnts/2025/schdls/schdl-1-en.aspx",
+      "sourceName": "Public Safety Canada: DFAA Schedule 1, High-risk areas",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 d (fresh, not the drafter)",
+        "note": "Read on 2026-12-09. The cited page states this value for the same entity, meaning, and period as the sentence."
+      }
+    },
+    {
+      "id": "1b50c51c94a0",
+      "value": "$250,000",
+      "context": "Help is limited to $250,000 per application, subject to a $500 deductible that may be waived for low-income households, and it reimburses up to 90% of eligible costs.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/apply-disaster-recovery-assistance",
+      "sourceName": "Ontario: Apply for disaster recovery assistance",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 d (fresh, not the drafter)",
+        "note": "Read on 2026-12-09. The cited page states this value for the same entity, meaning, and period as the sentence."
+      }
+    },
+    {
+      "id": "67e2b18b5a98",
+      "value": "$500",
+      "context": "Help is limited to $250,000 per application, subject to a $500 deductible that may be waived for low-income households, and it reimburses up to 90% of eligible costs.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/apply-disaster-recovery-assistance",
+      "sourceName": "Ontario: Apply for disaster recovery assistance",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 d (fresh, not the drafter)",
+        "note": "Read on 2026-12-09. The cited page states this value for the same entity, meaning, and period as the sentence."
+      }
+    },
+    {
+      "id": "6bd98d78c912",
+      "value": "90%",
+      "context": "Help is limited to $250,000 per application, subject to a $500 deductible that may be waived for low-income households, and it reimburses up to 90% of eligible costs.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/apply-disaster-recovery-assistance",
+      "sourceName": "Ontario: Apply for disaster recovery assistance",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 d (fresh, not the drafter)",
+        "note": "Read on 2026-12-09. The cited page states this value for the same entity, meaning, and period as the sentence."
+      }
+    },
+    {
+      "id": "6118821795cb",
+      "value": "$275,000",
+      "context": "Homeowners with more than $275,000 in insurance coverage are not likely to be eligible.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/apply-disaster-recovery-assistance",
+      "sourceName": "Ontario: Apply for disaster recovery assistance",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 d (fresh, not the drafter)",
+        "note": "Read on 2026-12-09. The cited page states this value for the same entity, meaning, and period as the sentence."
+      }
+    },
+    {
+      "id": "ab44afd36ad9",
+      "value": "90%",
+      "context": "The guidelines say the application is paid at 90% of the eligible amount after the deductible, and the maximum payment per application is $250,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/guidelines-apply-disaster-recovery-assistance-ontarians-drao/2-general-applicant-information",
+      "sourceName": "Ontario: DRAO guidelines, section 2",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 d (fresh, not the drafter)",
+        "note": "Read on 2026-12-09. The cited page states this value for the same entity, meaning, and period as the sentence."
+      }
+    },
+    {
+      "id": "20880908f797",
+      "value": "$250,000",
+      "context": "The guidelines say the application is paid at 90% of the eligible amount after the deductible, and the maximum payment per application is $250,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/guidelines-apply-disaster-recovery-assistance-ontarians-drao/2-general-applicant-information",
+      "sourceName": "Ontario: DRAO guidelines, section 2",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 d (fresh, not the drafter)",
+        "note": "Read on 2026-12-09. The cited page states this value for the same entity, meaning, and period as the sentence."
+      }
+    },
+    {
+      "id": "5b40132f599a",
+      "value": "$10,000,",
+      "context": "In the guidelines' own insured example, costs of $10,000, an insurer payment of $8,000, and an insurance deductible of $600 leave an eligible amount of $1,400.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/guidelines-apply-disaster-recovery-assistance-ontarians-drao/2-general-applicant-information",
+      "sourceName": "Ontario: DRAO guidelines, section 2",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 d (fresh, not the drafter)",
+        "note": "Read on 2026-12-09. The cited page states this value for the same entity, meaning, and period as the sentence."
+      }
+    },
+    {
+      "id": "4562b87c37a8",
+      "value": "$8,000,",
+      "context": "In the guidelines' own insured example, costs of $10,000, an insurer payment of $8,000, and an insurance deductible of $600 leave an eligible amount of $1,400.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/guidelines-apply-disaster-recovery-assistance-ontarians-drao/2-general-applicant-information",
+      "sourceName": "Ontario: DRAO guidelines, section 2",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 d (fresh, not the drafter)",
+        "note": "Read on 2026-12-09. The cited page states this value for the same entity, meaning, and period as the sentence."
+      }
+    },
+    {
+      "id": "6dcc12e59550",
+      "value": "$600",
+      "context": "In the guidelines' own insured example, costs of $10,000, an insurer payment of $8,000, and an insurance deductible of $600 leave an eligible amount of $1,400.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/guidelines-apply-disaster-recovery-assistance-ontarians-drao/2-general-applicant-information",
+      "sourceName": "Ontario: DRAO guidelines, section 2",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 d (fresh, not the drafter)",
+        "note": "Read on 2026-12-09. The cited page states this value for the same entity, meaning, and period as the sentence."
+      }
+    },
+    {
+      "id": "dcbad5195236",
+      "value": "$1,400",
+      "context": "In the guidelines' own insured example, costs of $10,000, an insurer payment of $8,000, and an insurance deductible of $600 leave an eligible amount of $1,400.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/guidelines-apply-disaster-recovery-assistance-ontarians-drao/2-general-applicant-information",
+      "sourceName": "Ontario: DRAO guidelines, section 2",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 d (fresh, not the drafter)",
+        "note": "Read on 2026-12-09. The cited page states this value for the same entity, meaning, and period as the sentence."
+      }
+    },
+    {
+      "id": "6c7f911cf4d8",
+      "value": "$500",
+      "context": "After the $500 program deductible, 90% is $810.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/guidelines-apply-disaster-recovery-assistance-ontarians-drao/2-general-applicant-information",
+      "sourceName": "Ontario: DRAO guidelines, section 2",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 d (fresh, not the drafter)",
+        "note": "Read on 2026-12-09. The cited page states this value for the same entity, meaning, and period as the sentence."
+      }
+    },
+    {
+      "id": "77e8737be4c0",
+      "value": "90%",
+      "context": "After the $500 program deductible, 90% is $810.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/guidelines-apply-disaster-recovery-assistance-ontarians-drao/2-general-applicant-information",
+      "sourceName": "Ontario: DRAO guidelines, section 2",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 d (fresh, not the drafter)",
+        "note": "Read on 2026-12-09. The cited page states this value for the same entity, meaning, and period as the sentence."
+      }
+    },
+    {
+      "id": "517ac8f6a72e",
+      "value": "$810",
+      "context": "After the $500 program deductible, 90% is $810.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/guidelines-apply-disaster-recovery-assistance-ontarians-drao/2-general-applicant-information",
+      "sourceName": "Ontario: DRAO guidelines, section 2",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 d (fresh, not the drafter)",
+        "note": "Read on 2026-12-09. The cited page states this value for the same entity, meaning, and period as the sentence."
+      }
+    },
+    {
+      "id": "f121ea3ebd2c",
+      "value": "November 23, 2026",
+      "context": "The same apply page , updated November 23, 2026, prints low-income thresholds for the 2024 tax year and tells you to add net income from line 236 of each adult's notice of assessment.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/apply-disaster-recovery-assistance",
+      "sourceName": "Ontario: Apply for disaster recovery assistance",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 d (fresh, not the drafter)",
+        "note": "Read on 2026-12-09. The cited page states this value for the same entity, meaning, and period as the sentence."
+      }
+    },
+    {
+      "id": "ee6e50875482",
+      "value": "$31,317",
+      "context": "One person in the household is $31,317.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/apply-disaster-recovery-assistance",
+      "sourceName": "Ontario: Apply for disaster recovery assistance",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 d (fresh, not the drafter)",
+        "note": "Read on 2026-12-09. The cited page states this value for the same entity, meaning, and period as the sentence."
+      }
+    },
+    {
+      "id": "63450fdb3cd6",
+      "value": "$500",
+      "context": "Sewer-backup help and a waiver of the $500 deductible are on that page.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/apply-disaster-recovery-assistance",
+      "sourceName": "Ontario: Apply for disaster recovery assistance",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 d (fresh, not the drafter)",
+        "note": "Read on 2026-12-09. The cited page states this value for the same entity, meaning, and period as the sentence."
+      }
+    },
+    {
+      "id": "4c7693c5120b",
+      "value": "50%",
+      "context": "The guidelines say those thresholds are 50% of median after-tax household income, adjusted for household size, from Statistics Canada.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/guidelines-apply-disaster-recovery-assistance-ontarians-drao/2-general-applicant-information",
+      "sourceName": "Ontario: DRAO guidelines, section 2",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 d (fresh, not the drafter)",
+        "note": "Read on 2026-12-09. The cited page states this value for the same entity, meaning, and period as the sentence."
+      }
+    },
+    {
+      "id": "032a0eac6099",
+      "value": "January 18, 2027",
+      "context": "The application deadline printed for those areas is January 18, 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/apply-disaster-recovery-assistance",
+      "sourceName": "Ontario: Apply for disaster recovery assistance",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 d (fresh, not the drafter)",
+        "note": "Read on 2026-12-09. The cited page states this value for the same entity, meaning, and period as the sentence."
+      }
+    },
+    {
+      "id": "f7d39a24d7c2",
+      "value": "$810",
+      "context": "Labelled illustration, not a DRAO decision and not the guidelines' $810 example.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 d (fresh, not the drafter)",
+        "note": "Inside a passage the post labels as an illustration. Not a premium, a deductible quote, or a claim payment. Checked 2026-12-09."
+      }
+    },
+    {
+      "id": "f3459cdfd8a3",
+      "value": "$20,000",
+      "context": "Eligible costs are $20,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 d (fresh, not the drafter)",
+        "note": "Inside a passage the post labels as an illustration. Not a premium, a deductible quote, or a claim payment. Checked 2026-12-09."
+      }
+    },
+    {
+      "id": "c301a9c1918d",
+      "value": "$14,000",
+      "context": "The insurer pays $14,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 d (fresh, not the drafter)",
+        "note": "Inside a passage the post labels as an illustration. Not a premium, a deductible quote, or a claim payment. Checked 2026-12-09."
+      }
+    },
+    {
+      "id": "e8c0ee606646",
+      "value": "$2,000,",
+      "context": "The home-policy deductible is $2,000, which the guidelines treat as not eligible, so it is subtracted with the insurance payment.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 d (fresh, not the drafter)",
+        "note": "Inside a passage the post labels as an illustration. Not a premium, a deductible quote, or a claim payment. Checked 2026-12-09."
+      }
+    },
+    {
+      "id": "a4b237723833",
+      "value": "$4,000",
+      "context": "The eligible amount is $4,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 d (fresh, not the drafter)",
+        "note": "Inside a passage the post labels as an illustration. Not a premium, a deductible quote, or a claim payment. Checked 2026-12-09."
+      }
+    },
+    {
+      "id": "6e86f5391d42",
+      "value": "$500",
+      "context": "After the program's $500 deductible the base is $3,500.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 d (fresh, not the drafter)",
+        "note": "Inside a passage the post labels as an illustration. Not a premium, a deductible quote, or a claim payment. Checked 2026-12-09."
+      }
+    },
+    {
+      "id": "3919703bb258",
+      "value": "$3,500",
+      "context": "After the program's $500 deductible the base is $3,500.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 d (fresh, not the drafter)",
+        "note": "Inside a passage the post labels as an illustration. Not a premium, a deductible quote, or a claim payment. Checked 2026-12-09."
+      }
+    },
+    {
+      "id": "7b1953f2f961",
+      "value": "90%",
+      "context": "At the published 90%, the illustration payment is $3,150.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 d (fresh, not the drafter)",
+        "note": "Inside a passage the post labels as an illustration. Not a premium, a deductible quote, or a claim payment. Checked 2026-12-09."
+      }
+    },
+    {
+      "id": "0ed13324b183",
+      "value": "$3,150",
+      "context": "At the published 90%, the illustration payment is $3,150.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 d (fresh, not the drafter)",
+        "note": "Inside a passage the post labels as an illustration. Not a premium, a deductible quote, or a claim payment. Checked 2026-12-09."
+      }
+    },
+    {
+      "id": "1d784fed01e5",
+      "value": "$250,000",
+      "context": "If that result were over the $250,000 maximum, the guidelines' cap would cut it.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 d (fresh, not the drafter)",
+        "note": "Inside a passage the post labels as an illustration. Not a premium, a deductible quote, or a claim payment. Checked 2026-12-09."
+      }
+    },
+    {
+      "id": "6c86f580dcde",
+      "value": "April 14, 2026",
+      "context": "The disaster financial assistance page , last updated April 14, 2026, says DFA is for uninsurable essential losses from a disaster such as a flood, and that there are no authorized events.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/safety/emergency-management/preparedbc/evacuation-recovery/disaster-financial-assistance",
+      "sourceName": "British Columbia: Financial assistance in a disaster",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 d (fresh, not the drafter)",
+        "note": "Read on 2026-12-09. The cited page states this value for the same entity, meaning, and period as the sentence."
+      }
+    },
+    {
+      "id": "3b2c855b7340",
+      "value": "80",
+      "context": "Compensation for an accepted claim is 80 per cent of total eligible damage less $1,000, to a maximum of $400,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/safety/emergency-management/preparedbc/evacuation-recovery/disaster-financial-assistance",
+      "sourceName": "British Columbia: Financial assistance in a disaster",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 d (fresh, not the drafter)",
+        "note": "Read on 2026-12-09. The cited page states this value for the same entity, meaning, and period as the sentence."
+      }
+    },
+    {
+      "id": "64f60c8c12be",
+      "value": "$1,000,",
+      "context": "Compensation for an accepted claim is 80 per cent of total eligible damage less $1,000, to a maximum of $400,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/safety/emergency-management/preparedbc/evacuation-recovery/disaster-financial-assistance",
+      "sourceName": "British Columbia: Financial assistance in a disaster",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 d (fresh, not the drafter)",
+        "note": "Read on 2026-12-09. The cited page states this value for the same entity, meaning, and period as the sentence."
+      }
+    },
+    {
+      "id": "373103e67eac",
+      "value": "$400,000",
+      "context": "Compensation for an accepted claim is 80 per cent of total eligible damage less $1,000, to a maximum of $400,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/safety/emergency-management/preparedbc/evacuation-recovery/disaster-financial-assistance",
+      "sourceName": "British Columbia: Financial assistance in a disaster",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 d (fresh, not the drafter)",
+        "note": "Read on 2026-12-09. The cited page states this value for the same entity, meaning, and period as the sentence."
+      }
+    },
+    {
+      "id": "019cdf032e7b",
+      "value": "90",
+      "context": "Applications are due within 90 days of the disaster being declared eligible.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/safety/emergency-management/preparedbc/evacuation-recovery/disaster-financial-assistance",
+      "sourceName": "British Columbia: Financial assistance in a disaster",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 d (fresh, not the drafter)",
+        "note": "Read on 2026-12-09. The cited page states this value for the same entity, meaning, and period as the sentence."
+      }
+    },
+    {
+      "id": "896df879b9dc",
+      "value": "60",
+      "context": "An appeal of the amount or of eligibility is due within 60 days of the decision.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/safety/emergency-management/preparedbc/evacuation-recovery/disaster-financial-assistance",
+      "sourceName": "British Columbia: Financial assistance in a disaster",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 d (fresh, not the drafter)",
+        "note": "Read on 2026-12-09. The cited page states this value for the same entity, meaning, and period as the sentence."
+      }
+    },
+    {
+      "id": "5d53394f1570",
+      "value": "72",
+      "context": "The preparedness page adds that DFA is not available if insurance could have been bought, that proof from the broker is required, and that Emergency Support Services, a different program, is short-term help for up to 72 hours for people who have to leave and have no other support such as insurance.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/safety/emergency-management/preparedbc/make-your-plan/insurance",
+      "sourceName": "British Columbia: Insurance and emergency preparedness",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 d (fresh, not the drafter)",
+        "note": "Read on 2026-12-09. The cited page states this value for the same entity, meaning, and period as the sentence."
+      }
+    },
+    {
+      "id": "85a24f21f689",
+      "value": "14",
+      "context": "Question Period note PS-2026-QP-003 , date received Jan 14, 2026, says work to develop a national flood insurance program is ongoing, that Public Safety Canada has been working with the Canada Mortgage and Housing Corporation on a low-cost program for high-risk households without adequate insurance, and that more information on the timeline will be shared as it becomes available.",
+      "kind": "sourced",
+      "sourceUrl": "https://search.open.canada.ca/qpnotes/record/ps-sp,PS-2026-QP-003",
+      "sourceName": "Open Government: Question Period note PS-2026-QP-003, date received Jan 14, 2026",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 d (fresh, not the drafter)",
+        "note": "Re-pointed off the 2026-27 departmental plan, which is the first link in the paragraph and does not print this date. The QP note prints Date received: Jan 14, 2026."
+      }
+    },
+    {
+      "id": "ec1bf8331f1b",
+      "value": "1.5",
+      "context": "The progress report says over 1.5 million Canadian households at high risk lack access to adequate and affordable flood insurance, and that work with CMHC on the design is ongoing.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/environment/weather/climatechange/climate-plan/national-adaptation-strategy/2026-nas-report.html",
+      "sourceName": "Canada.ca: 2026 National Adaptation Strategy progress report",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 d (fresh, not the drafter)",
+        "note": "Read on 2026-12-09. The cited page states this value for the same entity, meaning, and period as the sentence."
+      }
+    },
+    {
+      "id": "e3621d63a6a4",
+      "value": "1.5",
+      "context": "Treat 1.5 million as the progress report's sentence, not as a figure this page recomputed.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/environment/weather/climatechange/climate-plan/national-adaptation-strategy/2026-nas-report.html",
+      "sourceName": "Canada.ca: 2026 National Adaptation Strategy progress report",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 d (fresh, not the drafter)",
+        "note": "Read on 2026-12-09. The cited page states this value for the same entity, meaning, and period as the sentence."
+      }
+    },
+    {
+      "id": "d6b8afc36653",
+      "value": "December 6, 2024",
+      "context": "An older Public Safety floods backgrounder , date modified December 6, 2024, still says Budget 2023 proposes $31.7 million to stand up a low-cost flood insurance program, including reinsurance through a federal Crown corporation and a separate subsidy program.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.publicsafety.gc.ca/cnt/mrgnc-mngmnt/ntnl-rsk-prfl/bckgrndr-flds-en.aspx",
+      "sourceName": "Public Safety Canada: Backgrounder, Floods",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 d (fresh, not the drafter)",
+        "note": "Read on 2026-12-09. The cited page states this value for the same entity, meaning, and period as the sentence."
+      }
+    },
+    {
+      "id": "4a7b4ac249ee",
+      "value": "$31.7 million",
+      "context": "An older Public Safety floods backgrounder , date modified December 6, 2024, still says Budget 2023 proposes $31.7 million to stand up a low-cost flood insurance program, including reinsurance through a federal Crown corporation and a separate subsidy program.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.publicsafety.gc.ca/cnt/mrgnc-mngmnt/ntnl-rsk-prfl/bckgrndr-flds-en.aspx",
+      "sourceName": "Public Safety Canada: Backgrounder, Floods",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 d (fresh, not the drafter)",
+        "note": "Read on 2026-12-09. The cited page states this value for the same entity, meaning, and period as the sentence."
+      }
+    },
+    {
+      "id": "9b0762654332",
+      "value": "January 18, 2027",
+      "context": "Ontario's April 2026 list has a deadline of January 18, 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/apply-disaster-recovery-assistance",
+      "sourceName": "Ontario: Apply for disaster recovery assistance",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 d (fresh, not the drafter)",
+        "note": "Read on 2026-12-09. The cited page states this value for the same entity, meaning, and period as the sentence."
+      }
+    },
+    {
+      "id": "3bab3f89b97d",
+      "value": "April 14, 2026",
+      "context": "B.C.'s page , last updated April 14, 2026, listed no authorized events.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/safety/emergency-management/preparedbc/evacuation-recovery/disaster-financial-assistance",
+      "sourceName": "British Columbia: Financial assistance in a disaster",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 d (fresh, not the drafter)",
+        "note": "Re-pointed off the Ontario apply page, the first link in the list item. B.C. prints Last updated on April 14, 2026. Ontario's update line is November 23, 2026."
+      }
+    },
+    {
+      "id": "8c8f5d64efba",
+      "value": "April 1, 2025",
+      "context": "For disasters on or after April 1, 2025, Schedule 2 puts sewer backup on the insurable baseline, and overland flood is variable by risk area.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.publicsafety.gc.ca/cnt/mrgnc-mngmnt/rcvr-dsstrs/dsstr-fnncl-ssstnc-rrngmnts/2025/schdls/schdl-2-en.aspx",
+      "sourceName": "Public Safety Canada: DFAA Schedule 2, Insurability",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 d (fresh, not the drafter)",
+        "note": "Read on 2026-12-09. The cited page states this value for the same entity, meaning, and period as the sentence."
+      }
+    },
+    {
+      "id": "e5957552898c",
+      "value": "14",
+      "context": "The 2026 to 2027 departmental plan and the Question Period note received Jan 14, 2026 both say development is ongoing.",
+      "kind": "sourced",
+      "sourceUrl": "https://search.open.canada.ca/qpnotes/record/ps-sp,PS-2026-QP-003",
+      "sourceName": "Open Government: Question Period note PS-2026-QP-003, date received Jan 14, 2026",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 d (fresh, not the drafter)",
+        "note": "Re-pointed off the 2026-27 departmental plan. The digit is the day in \"Jan 14, 2026\" on the QP note (Date received), which the plan page does not state."
+      }
+    }
+  ]
+}

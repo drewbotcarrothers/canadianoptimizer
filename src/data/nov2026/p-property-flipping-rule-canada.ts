@@ -150,7 +150,7 @@ const content = `<div class="container">
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/principal-residence-exemption-canada/">Principal residence exemption: how it works and how to report a sale</a> &middot; <a href="/blog/primary-residence-vs-rental-property-canada/">Principal residence versus a rental</a> &middot; <a href="/blog/capital-gains-tax-canada/">Capital gains tax in Canada</a> &middot; <a href="/blog/rental-property-tax-deductions-canada/">Rental property tax deductions</a> &middot; <a href="/blog/selling-rental-property-tax-canada/">Selling a rental property: gain, recapture, and terminal loss</a></p>
+    <p><strong>Related:</strong> <a href="/blog/principal-residence-exemption-canada/">Principal residence exemption: how it works and how to report a sale</a> &middot; <a href="/blog/primary-residence-vs-rental-property-canada/">Principal residence versus a rental</a> &middot; <a href="/blog/capital-gains-tax-canada/">Capital gains tax in Canada</a> &middot; <a href="/blog/rental-property-tax-deductions-canada/">Rental property tax deductions</a> &middot; <a href="/blog/selling-rental-property-tax-canada/">Selling a rental property: gain, recapture, and terminal loss</a> &middot; <a href="/blog/cost-of-selling-a-house-canada/">The cost of selling a house, when the sale is not a flip</a></p>
 
     ${batchFooter(D, 'Taxes', disclaimer)}
 

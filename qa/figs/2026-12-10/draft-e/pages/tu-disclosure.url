@@ -1,0 +1,19 @@
+url: https://www.transunion.ca/product/consumer-disclosure
+http_status: 403
+fetched_at: 2026-12-10T12:15:50Z
+bytes: 778
+method: google-chrome --headless=new --dump-dom; status via curl -sI -L
+--- curl headers ---
+HTTP/1.1 403 Forbidden
+Date: Thu, 10 Dec 2026 12:15:50 GMT
+Content-Type: text/html; charset=UTF-8
+Connection: keep-alive
+Cache-Control: private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0
+Expires: Thu, 01 Jan 1970 00:00:01 GMT
+Referrer-Policy: same-origin
+X-Frame-Options: SAMEORIGIN
+set-cookie: __cf_bm=yfrsuRP1i8ScRwRORs.MGr99kHUOfpJ2F94Wa0F2fgg-1796904950.0665085-1.0.1.1-DwS0nN4gQH91EmTfT3cyTFF37m6cbENR2KSb8nx0QvSotSwL2k3UTahwE7EklUufvY1S5Gle4lT2eoHjedSVpRYJ.hAQcd7TllTK.zPenD5N11iS4pNJAO52u8u9KopU; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=transunion.ca; Expires=Thu, 10 Dec 2026 12:45:50 GMT
+Server: cloudflare
+CF-RAY: a67c2d61ea840626-IAD
+
+

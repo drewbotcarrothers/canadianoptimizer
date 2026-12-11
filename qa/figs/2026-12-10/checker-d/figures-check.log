@@ -1,0 +1,4 @@
+cost-of-selling-a-house-canada: PASS {"numbers":77,"rows":76,"missing":0,"sourced":34,"example":31,"derived":11,"unclassified":0,"sources":16}
+downsizing-home-retirement-canada: PASS {"numbers":155,"rows":153,"missing":0,"sourced":80,"example":39,"derived":34,"unclassified":0,"sources":13}
+identities {'hst': '5,200', 'charges': '57,350', 'after charges': '742,650', 'cash': '502,650', 'ltt sum': '4,675', 'ltt closed form': '4,675', 'sale cash': '672,000', 'before tfsa': '255,525', 'outside tfsa': '241,525', 'tfsa two': '14,000', 'income': '97,000', 'excess': '3,546', 'recovery': '531.90', 'gap under threshold': '454', 'rest of interest': '3,546'}
+PASS independent recompute and sourced-page needles

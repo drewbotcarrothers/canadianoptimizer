@@ -32,6 +32,9 @@ import { batch20261201Posts } from './nov2026/batch-2026-12-01';
 import { batch20261202Posts } from './nov2026/batch-2026-12-02';
 import { batch20261203Posts } from './nov2026/batch-2026-12-03';
 import { batch20261204Posts } from './nov2026/batch-2026-12-04';
+import { batch20261209Posts } from './nov2026/batch-2026-12-09';
+import { batch20261210Posts } from './nov2026/batch-2026-12-10';
+import { batch20261211Posts } from './nov2026/batch-2026-12-11';
 import { batch20261205Posts } from './nov2026/batch-2026-12-05';
 import { batch20261206Posts } from './nov2026/batch-2026-12-06';
 
@@ -3211,7 +3214,9 @@ const allPosts: BlogPostRecord[] = [
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/balance-transfer-vs-consolidation-loan-canada/">Balance transfer vs consolidation loan: which costs less?</a></p>
+    <p><strong>Related:</strong> <a href="/blog/balance-transfer-vs-consolidation-loan-canada/">Balance transfer vs consolidation loan: which costs less?</a> &middot; <a href="/blog/free-credit-report-canada/">How to get your free credit report in Canada</a> &middot; <a href="/blog/credit-report-error-dispute-canada/">How to fix an error on your credit report in Canada</a></p>
+
+    <p><strong>Related:</strong> <a href="/blog/credit-card-grace-period-canada/">Credit card grace period: how the 21-day rule works</a> &middot; <a href="/blog/credit-card-minimum-payment-canada/">Credit card minimum payments: rules and real payoff time</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about Canadian credit reports and card-application behaviour. It is not credit advice, not a guarantee of approval or score outcomes, and not a recommendation of any card. Scoring models, bureau contents, and issuer underwriting change. Confirm details with Equifax, TransUnion, the issuer, and the Financial Consumer Agency of Canada as appropriate.</p>
@@ -4643,6 +4648,8 @@ const allPosts: BlogPostRecord[] = [
 <a href="/ebooks/tax-guide/" class="cta-button">See the Tax Guide</a>
 </div>
 
+<p><strong>Related:</strong> <a href="/blog/basic-personal-amount-canada/">Basic personal amount: 2026 federal and provincial amounts</a> &middot; <a href="/blog/quebec-abatement-canada/">Quebec abatement: why Quebec residents pay less federal tax</a> &middot; <a href="/blog/provincial-tax-rates/">Provincial tax rates</a> &middot; <a href="/blog/canada-income-tax-calculator/">Income tax calculator</a></p>
+
 <div class="article-footer">
 <p><strong>Disclaimer:</strong> This guide is for general education and is not financial, legal or tax advice. The examples are illustrations that use federal tax and the basic personal amount only, not a forecast for your situation. The 2027 figures come from the CRA's payroll formulas, which reflect proposed changes as if enacted. Check your own numbers with the CRA or a qualified professional before you act.</p>
 <p><em>Last updated: November 21, 2026. Based on CRA T4127 (January 2027) figures.</em></p>
@@ -6033,6 +6040,8 @@ const allPosts: BlogPostRecord[] = [
             <a href="https://canadianoptimizer.com/ebooks/" class="cta-button">Download the Ebook</a>
         </div>
 
+    <p><strong>Related:</strong> <a href="/blog/basic-personal-amount-canada/">Basic personal amount: 2026 federal and provincial amounts</a> &middot; <a href="/blog/quebec-abatement-canada/">Quebec abatement: why Quebec residents pay less federal tax</a> &middot; <a href="/blog/federal-tax-brackets/">Federal tax brackets</a> &middot; <a href="/blog/salary-after-tax-by-province-canada/">Salary after tax by province</a></p>
+
     <div class="article-footer">
         <div class="author-info">
 <strong>About Andrew:</strong> Andrew is the founder of Canadian Optimizer and a personal finance strategist specializing in Canadian tax optimization, investment planning, and wealth building for high-income professionals.
@@ -6404,6 +6413,8 @@ const allPosts: BlogPostRecord[] = [
             <p>Understanding how taxes work is the first step. The next step is finding the deductions and credits that actually apply to your situation. Download our free ebook on Canadian tax strategies for business owners and high-income earners.</p>
             <a href="https://canadianoptimizer.com/ebooks/" class="cta-button">Get the Free Ebook</a>
         </div>
+
+    <p><strong>Related:</strong> <a href="/blog/basic-personal-amount-canada/">Basic personal amount: 2026 federal and provincial amounts</a> &middot; <a href="/blog/quebec-abatement-canada/">Quebec abatement: why Quebec residents pay less federal tax</a> &middot; <a href="/blog/federal-tax-brackets/">Federal tax brackets</a> &middot; <a href="/blog/provincial-tax-rates/">Provincial tax rates</a></p>
 
     <div class="article-footer">
         <div class="footer-content">
@@ -17313,7 +17324,7 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
 <a class="cta-button" href="/ebooks/retirement-guide/">See the Retirement Guide</a>
 </div>
 
-    <p><strong>Related:</strong> <a href="/blog/working-while-collecting-cpp/">Working while collecting CPP: the post-retirement benefit</a> &middot; <a href="/blog/oas-living-outside-canada/">OAS and CPP if you live outside Canada</a> &middot; <a href="/blog/oas-increase-age-75-canada/">OAS increase at 75: the 10% and current amounts</a></p>
+    <p><strong>Related:</strong> <a href="/blog/working-while-collecting-cpp/">Working while collecting CPP: the post-retirement benefit</a> &middot; <a href="/blog/oas-living-outside-canada/">OAS and CPP if you live outside Canada</a> &middot; <a href="/blog/oas-increase-age-75-canada/">OAS increase at 75: the 10% and current amounts</a> &middot; <a href="/blog/downsizing-home-retirement-canada/">Downsizing a home: exempt proceeds versus the income they later earn</a></p>
 
 <div class="article-footer">
 <p><strong>Disclaimer:</strong> This guide is for informational purposes only and does not constitute financial, legal, or tax advice. Canadian retirement rules are complex and subject to change. Always consult with a qualified financial planner or tax professional before making major retirement decisions.</p>
@@ -19094,6 +19105,8 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
 <a class="cta-button" href="https://canadianoptimizer.com/ebooks/">Get the Free Ebook →</a>
 </div>
 
+<p><strong>Related:</strong> <a href="/blog/provincial-drug-plans-canada/">Provincial drug plans: who's covered and what you pay</a> &middot; <a href="/blog/national-pharmacare-canada/">National pharmacare: what the Pharmacare Act covers so far</a></p>
+
 <div class="article-footer">
 <p><strong>Disclaimer:</strong> This guide is for informational purposes only and does not constitute financial, legal, or tax advice. Canadian retirement rules are complex and subject to change. Always consult with a qualified financial planner or tax professional before making major retirement decisions.</p>
 <p><em>Last updated: March 2026. Based on 2026 CRA and Service Canada thresholds.</em></p>
@@ -19670,7 +19683,7 @@ But Helen's mother is 89 and declining. Helen feels obligated to be nearby. They
 <p>Downsizing makes sense if: (1) you'll stay 7+ years, (2) you're eliminating high maintenance costs, (3) you're freeing up capital you'll actually invest, or (4) you're relocating to a dramatically cheaper region.</p>
 <p>Staying in your paid-off home is often the smartest move if it's in reasonable condition and you plan to age in place. Renting makes sense if you want flexibility and have strong investment discipline. Reverse mortgages are a last resort, not a first choice.</p>
 <p>Don't let real estate agents and financial advisors push you toward a "move" you haven't fully analyzed. Your home is your largest asset — treat the decision with the seriousness it deserves.</p>
-<p><strong>Related:</strong> <a href="/blog/reverse-mortgage-canada/">Reverse mortgages in Canada: how they work, what they cost, and the alternatives</a></p>
+<p><strong>Related:</strong> <a href="/blog/reverse-mortgage-canada/">Reverse mortgages in Canada: how they work, what they cost, and the alternatives</a> &middot; <a href="/blog/downsizing-home-retirement-canada/">Downsizing in retirement: tax, OAS, and cash left after the next home</a> &middot; <a href="/blog/cost-of-selling-a-house-canada/">Seller fees line by line, from pages that print the rules</a></p>
 <div class="cta-box">
 Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retirement Guide</em> — our free 71-page ebook covering everything from CPP optimization to estate planning. <strong><a href="#">[Get the Free Ebook]</a></strong>
 </div>
@@ -22125,7 +22138,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/land-transfer-tax-ontario/">Ontario land transfer tax: rates, Toronto tax and refunds</a> &middot; <a href="/blog/property-transfer-tax-bc/">BC property transfer tax: rates, exemptions and price cliffs</a> &middot; <a href="/blog/welcome-tax-quebec/">Quebec welcome tax: how the transfer duty is calculated</a></p>
+    <p><strong>Related:</strong> <a href="/blog/land-transfer-tax-ontario/">Ontario land transfer tax: rates, Toronto tax and refunds</a> &middot; <a href="/blog/property-transfer-tax-bc/">BC property transfer tax: rates, exemptions and price cliffs</a> &middot; <a href="/blog/welcome-tax-quebec/">Quebec welcome tax: how the transfer duty is calculated</a> &middot; <a href="/blog/cost-of-selling-a-house-canada/">What the seller pays, which is not this purchase tax</a> &middot; <a href="/blog/downsizing-home-retirement-canada/">Land transfer tax on the smaller home after a downsize</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about Canadian land transfer taxes and closing costs as of November 29, 2026. It is not legal, tax, or lending advice. Brackets, municipal rates, rebates, and foreign-buyer surtaxes change. The $700,000 and $800,000 figures are labelled examples using the rates linked above, with price equal to value. They are not an assessment of your home. Have the closing lawyer confirm cash to close for your property and your buyers.</p>
@@ -23281,7 +23294,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/ei-sickness-benefits-canada/">EI sickness benefits: eligibility, weeks and how to apply</a> &middot; <a href="/blog/cpp-disability-benefit-canada/">CPP disability benefit: who qualifies, how much and how to apply</a> &middot; <a href="/blog/critical-illness-vs-disability-insurance-canada/">Critical illness vs disability insurance: which gap is bigger?</a></p>
+    <p><strong>Related:</strong> <a href="/blog/ei-sickness-benefits-canada/">EI sickness benefits: eligibility, weeks and how to apply</a> &middot; <a href="/blog/cpp-disability-benefit-canada/">CPP disability benefit: who qualifies, how much and how to apply</a> &middot; <a href="/blog/critical-illness-vs-disability-insurance-canada/">Critical illness vs disability insurance: which gap is bigger?</a> &middot; <a href="/blog/ontario-auto-insurance-accident-benefits-changes/">Ontario auto insurance changes: which accident benefits became optional</a> &middot; <a href="/blog/long-term-disability-benefits-taxable-canada/">Are long-term disability benefits taxable in Canada?</a> &middot; <a href="/blog/short-term-disability-vs-ei-sickness-canada/">Short-term disability vs EI sickness: which pays and when</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about disability insurance in Canada. It is not insurance, tax, medical, or employment advice, and it is not a recommendation to buy a policy or to change who pays a group premium. Definitions, tax treatment, EI and CPP rules, and issue limits change and depend on the contract and your facts. Dollar examples are illustrative. They are not your spending, not a benefit quote, and not a premium. Read the specimen contract and have a licensed advisor and a tax professional confirm the taxable-benefit treatment before you rely on it.</p>
@@ -23538,6 +23551,8 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <p>Change of use, a suite, and a principal residence claim are tax. The 2026 tax guide is that side of the house.</p>
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
+
+    <p><strong>Related:</strong> <a href="/blog/overland-flood-insurance-canada/">Overland flood insurance in Canada: what's covered and what isn't</a> &middot; <a href="/blog/condo-insurance-canada/">Condo insurance in Canada: corporation policy versus yours</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about common gaps in Canadian home, tenant, condo, and landlord policies. It is not insurance, legal, or tax advice, and it is not a quote or a recommendation of any insurer. Wordings, deductibles, flood eligibility, and condo declarations differ. Dollar examples are illustrative patterns, not rebuild costs, deductibles, or premiums. Read your policy and the declarations page, and have a licensed broker confirm endorsements before you rely on them.</p>
@@ -23856,6 +23871,8 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/provincial-health-coverage-waiting-period-canada/">Provincial health coverage waiting periods for newcomers and movers</a> &middot; <a href="/blog/snowbird-health-coverage-absence-rules-canada/">How long you can leave Canada and keep provincial health coverage</a></p>
+
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about travel medical, cancellation and interruption coverage for Canadians. It is not insurance, medical or tax advice, and it is not a quote. Provincial out-of-country rates and presence rules were checked on the ministry pages listed above on November 2, 2026 and can change. Confirm this year's page and read your certificate before you travel. The three-day ICU table is our arithmetic on Quebec's published example and is illustrative.</p>
         <div class="footer-note">Published: September 21, 2026 | Updated: November 2, 2026 | Category: Insurance | Author: Andrew</div>
@@ -24116,7 +24133,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/critical-illness-vs-disability-insurance-canada/">Critical illness vs disability insurance: which gap is bigger?</a></p>
+    <p><strong>Related:</strong> <a href="/blog/critical-illness-vs-disability-insurance-canada/">Critical illness vs disability insurance: which gap is bigger?</a> &middot; <a href="/blog/ontario-auto-insurance-accident-benefits-changes/">Ontario auto insurance changes: which accident benefits became optional</a> &middot; <a href="/blog/direct-compensation-property-damage-ontario/">Direct compensation (DCPD) in Ontario: how your insurer pays</a> &middot; <a href="/blog/overland-flood-insurance-canada/">Overland flood insurance in Canada: what's covered and what isn't</a> &middot; <a href="/blog/condo-insurance-canada/">Condo insurance in Canada: corporation policy versus yours</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about how to sequence Canadian insurance and avoid duplicate coverage. It is not insurance, tax, or legal advice, and it is not a recommendation to buy, cancel, or replace a policy. Public benefits, group booklets, and contracts change. Carrier names are examples, not endorsements, and this page has no affiliate links. Dollar references elsewhere in this series are illustrative. Have a licensed advisor review your booklet and your policies before you drop coverage you might not be able to replace.</p>
@@ -24745,7 +24762,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <li><a href="/blog/government-benefits-stacking-map-canada/">Benefits stacking map</a> — where EI sits among the other tests.</li>
     </ul>
 
-        <p><strong>Related:</strong> <a href="/blog/emergency-fund-calculator-canada/">Emergency fund calculator for Canadians, with EI built in</a> &middot; <a href="/blog/maternity-parental-benefits-standard-vs-extended/">EI maternity and parental benefits: standard vs extended</a> &middot; <a href="/blog/ei-sickness-benefits-canada/">EI sickness benefits: eligibility, weeks and how to apply</a> &middot; <a href="/blog/ei-caregiving-benefits-canada/">EI caregiving benefits: compassionate care vs family caregiver</a> &middot; <a href="/blog/cpp-disability-benefit-canada/">CPP disability benefit: who qualifies, how much and how to apply</a></p>
+        <p><strong>Related:</strong> <a href="/blog/emergency-fund-calculator-canada/">Emergency fund calculator for Canadians, with EI built in</a> &middot; <a href="/blog/maternity-parental-benefits-standard-vs-extended/">EI maternity and parental benefits: standard vs extended</a> &middot; <a href="/blog/ei-sickness-benefits-canada/">EI sickness benefits: eligibility, weeks and how to apply</a> &middot; <a href="/blog/ei-caregiving-benefits-canada/">EI caregiving benefits: compassionate care vs family caregiver</a> &middot; <a href="/blog/cpp-disability-benefit-canada/">CPP disability benefit: who qualifies, how much and how to apply</a> &middot; <a href="/blog/short-term-disability-vs-ei-sickness-canada/">Short-term disability vs EI sickness: which pays and when</a></p>
 
     <div class="cta-section">
         <p><strong>EI lands on a T4E, and then on your return.</strong></p>
@@ -25050,7 +25067,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/ontario-trillium-benefit-guide/">Ontario Trillium Benefit: OEPTC, NOEC and the sales tax credit explained</a> &middot; <a href="/blog/first-home-buyer-grants-beyond-fhsa-canada/">First-home buyer programs beyond the FHSA</a></p>
+    <p><strong>Related:</strong> <a href="/blog/ontario-trillium-benefit-guide/">Ontario Trillium Benefit: OEPTC, NOEC and the sales tax credit explained</a> &middot; <a href="/blog/bc-family-benefit-guide/">B.C. family benefit: 2026–27 amounts, thresholds and payments</a> &middot; <a href="/blog/alberta-child-and-family-benefit-guide/">Alberta child and family benefit: amounts and how it is paid</a> &middot; <a href="/blog/first-home-buyer-grants-beyond-fhsa-canada/">First-home buyer programs beyond the FHSA</a> &middot; <a href="/blog/provincial-drug-plans-canada/">Provincial drug plans: who's covered and what you pay</a> &middot; <a href="/blog/national-pharmacare-canada/">National pharmacare: what the Pharmacare Act covers so far</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about how to sort provincial and territorial benefit programs. It is not a complete directory, and it is not legal, tax, or benefits advice. Program names used here are examples of categories. Rules, exemptions, and dollar amounts change and are not stated as current rates. Confirm eligibility with the ministry that administers the program, and get advice before you transfer assets to qualify or to avoid a clawback.</p>
@@ -25367,7 +25384,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/ontario-trillium-benefit-guide/">Ontario Trillium Benefit: OEPTC, NOEC and the sales tax credit explained</a> &middot; <a href="/blog/canada-workers-benefit-guide/">Canada Workers Benefit: who qualifies and how much you can get</a> &middot; <a href="/blog/why-did-my-ccb-change/">Why did my CCB change? The July reset and other causes</a> &middot; <a href="/blog/rdsp-grants-bonds-canada/">RDSP grants and bonds: how to get the most government money</a> &middot; <a href="/blog/maternity-parental-benefits-standard-vs-extended/">EI maternity and parental benefits: standard vs extended</a></p>
+    <p><strong>Related:</strong> <a href="/blog/ontario-trillium-benefit-guide/">Ontario Trillium Benefit: OEPTC, NOEC and the sales tax credit explained</a> &middot; <a href="/blog/bc-family-benefit-guide/">B.C. family benefit: 2026–27 amounts, thresholds and payments</a> &middot; <a href="/blog/alberta-child-and-family-benefit-guide/">Alberta child and family benefit: amounts and how it is paid</a> &middot; <a href="/blog/canada-workers-benefit-guide/">Canada Workers Benefit: who qualifies and how much you can get</a> &middot; <a href="/blog/why-did-my-ccb-change/">Why did my CCB change? The July reset and other causes</a> &middot; <a href="/blog/rdsp-grants-bonds-canada/">RDSP grants and bonds: how to get the most government money</a> &middot; <a href="/blog/maternity-parental-benefits-standard-vs-extended/">EI maternity and parental benefits: standard vs extended</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about the order in which Canadian household benefits interact. It is not tax, legal, or financial advice, and it is not a complete list of programs or rates. Thresholds, exemptions, and eligibility rules change and are deliberately not quoted as current figures. Confirm amounts with CRA, Service Canada, and your provincial ministry, and get advice before you move income or assets to affect a benefit.</p>
@@ -25909,7 +25926,9 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/balance-transfer-vs-consolidation-loan-canada/">Balance transfer vs consolidation loan: which costs less?</a> &middot; <a href="/blog/canada-student-loan-repayment/">Canada Student Loan repayment: interest, RAP and payoff</a></p>
+    <p><strong>Related:</strong> <a href="/blog/balance-transfer-vs-consolidation-loan-canada/">Balance transfer vs consolidation loan: which costs less?</a> &middot; <a href="/blog/canada-student-loan-repayment/">Canada Student Loan repayment: interest, RAP and payoff</a> &middot; <a href="/blog/debt-management-plan-canada/">Debt management plans: how credit counselling works</a> &middot; <a href="/blog/debt-collection-rules-canada/">Debt collection rules: what collectors can and cannot do</a></p>
+
+    <p><strong>Related:</strong> <a href="/blog/credit-card-grace-period-canada/">Credit card grace period: how the 21-day rule works</a> &middot; <a href="/blog/credit-card-minimum-payment-canada/">Credit card minimum payments: rules and real payoff time</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about comparing debt repayment with investing for Canadian residents. It is not tax, credit, or investment advice, and it is not a recommendation to borrow or to invest. Interest rates, deductibility, and brackets are specific to your contracts and your return. Every rate and percentage in the examples is illustrative. Confirm the APR on your statement, the coupon on your mortgage, and the use of any borrowed money with a CPA before you rely on a deduction.</p>
@@ -27332,6 +27351,8 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/provincial-health-coverage-waiting-period-canada/">Provincial health coverage waiting periods for newcomers and movers</a></p>
+
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about earning and living in different Canadian places. It is not tax, employment, or health-coverage advice. Residency tests, payroll rules, waiting periods, and brackets change. The tax and rent figures in the example are an illustration of a method, not the rates or rents of any province. Confirm tax with the current official tables, coverage with the provincial plan, and your employer's ability to pay you before you move.</p>
         <div class="footer-note">Published: September 23, 2026 | Updated: October 15, 2026 | Category: Earning More | Author: Andrew</div>
@@ -27492,6 +27513,9 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
   ...batch20261202Posts,
   ...batch20261203Posts,
   ...batch20261204Posts,
+  ...batch20261209Posts,
+  ...batch20261210Posts,
+  ...batch20261211Posts,
   ...batch20261205Posts,
   ...batch20261206Posts,
 

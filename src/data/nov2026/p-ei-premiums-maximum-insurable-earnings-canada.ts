@@ -177,6 +177,8 @@ const content = `<div class="container">
         <a href="/ebooks/government-benefits-guide/" class="cta-button">See the Government Benefits Guide</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/t4-slip-explained-canada/">T4 slip explained: box 18, box 24 and line 45000</a> &middot; <a href="/blog/cpp-contributions-employees-self-employed-canada/">CPP contributions for employees and self-employed people</a> &middot; <a href="/blog/employment-insurance-benefits-canada/">Employment insurance benefits</a> &middot; <a href="/blog/ei-self-employed-canada/">EI for the self-employed</a></p>
+
     ${batchFooter(D, 'Government Benefits', disclaimer)}
 
 </div>`;

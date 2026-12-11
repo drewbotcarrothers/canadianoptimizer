@@ -165,7 +165,7 @@ const content = `<div class="container">
         <a href="/ebooks/government-benefits-guide/" class="cta-button">See the Government Benefits Guide</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/resp-grants-cesg-clb-canada/">RESP grants explained: CESG, the Canada Learning Bond and provincial grants</a> &middot; <a href="/blog/separation-divorce-taxes-canada/">Separation and divorce taxes: what changes, and when</a> &middot; <a href="/blog/child-disability-benefit-canada/">Child disability benefit: who gets it and how much it pays</a></p>
+    <p><strong>Related:</strong> <a href="/blog/resp-grants-cesg-clb-canada/">RESP grants explained: CESG, the Canada Learning Bond and provincial grants</a> &middot; <a href="/blog/separation-divorce-taxes-canada/">Separation and divorce taxes: what changes, and when</a> &middot; <a href="/blog/child-disability-benefit-canada/">Child disability benefit: who gets it and how much it pays</a> &middot; <a href="/blog/bc-family-benefit-guide/">B.C. family benefit: 2026–27 amounts, thresholds and payments</a> &middot; <a href="/blog/alberta-child-and-family-benefit-guide/">Alberta child and family benefit: amounts and how it is paid</a></p>
 
     ${batchFooter(D, 'Government Benefits', disclaimer)}
 

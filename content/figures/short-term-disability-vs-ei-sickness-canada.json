@@ -1,0 +1,2118 @@
+{
+  "slug": "short-term-disability-vs-ei-sickness-canada",
+  "publishDate": "2026-12-09",
+  "figures": [
+    {
+      "id": "00d76f94a397",
+      "value": "55%",
+      "context": "EI sickness pays 55% of insurable earnings, up to $729 a week in 2026, for at most 26 weeks, after 600 insured hours and a drop of more than 40% in weekly earnings.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada: EI sickness benefit amount",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 55% for this sentence."
+      }
+    },
+    {
+      "id": "c2c72b1c2750",
+      "value": "$729",
+      "context": "EI sickness pays 55% of insurable earnings, up to $729 a week in 2026, for at most 26 weeks, after 600 insured hours and a drop of more than 40% in weekly earnings.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada: EI sickness benefit amount",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states $729 for this sentence."
+      }
+    },
+    {
+      "id": "182bdee6588e",
+      "value": "26",
+      "context": "EI sickness pays 55% of insurable earnings, up to $729 a week in 2026, for at most 26 weeks, after 600 insured hours and a drop of more than 40% in weekly earnings.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada: EI sickness benefit amount",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 26 for this sentence."
+      }
+    },
+    {
+      "id": "5594cc7c7e87",
+      "value": "600",
+      "context": "EI sickness pays 55% of insurable earnings, up to $729 a week in 2026, for at most 26 weeks, after 600 insured hours and a drop of more than 40% in weekly earnings.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/qualify.html",
+      "sourceName": "Service Canada: EI sickness qualify",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 600 for this sentence."
+      }
+    },
+    {
+      "id": "80734652ca37",
+      "value": "40%",
+      "context": "EI sickness pays 55% of insurable earnings, up to $729 a week in 2026, for at most 26 weeks, after 600 insured hours and a drop of more than 40% in weekly earnings.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/qualify.html",
+      "sourceName": "Service Canada: EI sickness qualify",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 40% for this sentence."
+      }
+    },
+    {
+      "id": "ad75b77c7376",
+      "value": "$729",
+      "context": "The EI amount page caps 2026 sickness benefits at $729 a week.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada: EI sickness benefit amount",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states $729 for this sentence."
+      }
+    },
+    {
+      "id": "3bdef50692df",
+      "value": "55%",
+      "context": "The rate is 55% of average insurable weekly earnings.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada: EI sickness benefit amount",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 55% for this sentence."
+      }
+    },
+    {
+      "id": "77975341ba06",
+      "value": "26",
+      "context": "Subsection 12(3) of the Employment Insurance Act sets 26 weeks for a prescribed illness, injury or quarantine.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/e-5.6/section-12.html",
+      "sourceName": "Justice Laws: Employment Insurance Act section 12",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 26 for this sentence."
+      }
+    },
+    {
+      "id": "da7e5c7a39e3",
+      "value": "40%",
+      "context": "The qualify page asks for a drop of more than 40% in regular weekly earnings for at least one week, and for 600 insured hours.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/qualify.html",
+      "sourceName": "Service Canada: EI sickness qualify",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 40% for this sentence."
+      }
+    },
+    {
+      "id": "614d4f32a4b0",
+      "value": "600",
+      "context": "The qualify page asks for a drop of more than 40% in regular weekly earnings for at least one week, and for 600 insured hours.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/qualify.html",
+      "sourceName": "Service Canada: EI sickness qualify",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 600 for this sentence."
+      }
+    },
+    {
+      "id": "9f44667a9ee5",
+      "value": "50",
+      "context": "Same-week payments are deducted in full if the employer is in the program, and at 50 cents per dollar of those earnings if it is not.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/working-while-claim-exception.html",
+      "sourceName": "ESDC: Premium Reduction Program exception",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 50 for this sentence."
+      }
+    },
+    {
+      "id": "c400c2c351d2",
+      "value": "15",
+      "context": "A plan that qualifies the employer for a premium reduction must, on the program page , provide at least 15 weeks of short-term disability benefits.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/ei-employers/premium-reduction-program.html",
+      "sourceName": "ESDC: EI Premium Reduction Program",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 15 for this sentence."
+      }
+    },
+    {
+      "id": "917a5e0546d5",
+      "value": "15",
+      "context": "That floor did not rise when EI sickness moved from 15 weeks to 26.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/ei-employers/premium-reduction-program.html",
+      "sourceName": "ESDC: EI Premium Reduction Program",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 15 for this sentence."
+      }
+    },
+    {
+      "id": "8d166bb3be0e",
+      "value": "26",
+      "context": "That floor did not rise when EI sickness moved from 15 weeks to 26.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada: EI sickness benefit amount",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 26 for this sentence."
+      }
+    },
+    {
+      "id": "1926d5ad02f2",
+      "value": "$729",
+      "context": "For 2026 the amount page caps one week at $729.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada: EI sickness benefit amount",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states $729 for this sentence."
+      }
+    },
+    {
+      "id": "26702daf5f8f",
+      "value": "55%",
+      "context": "The fraction under that cap is 55%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada: EI sickness benefit amount",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 55% for this sentence."
+      }
+    },
+    {
+      "id": "e9b740639fc6",
+      "value": "26",
+      "context": "The same page also says as many as 26 weeks can be paid.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada: EI sickness benefit amount",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 26 for this sentence."
+      }
+    },
+    {
+      "id": "550f49599375",
+      "value": "55%",
+      "context": "The overview states the week limit, then the 55% fraction and the $729 cap in the following sentence.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness.html",
+      "sourceName": "Service Canada: EI sickness benefits",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The overview states 55% of earnings up to $729 a week in the sentence after the 26-week limit."
+      }
+    },
+    {
+      "id": "95ec2049208a",
+      "value": "$729",
+      "context": "The overview states the week limit, then the 55% fraction and the $729 cap in the following sentence.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness.html",
+      "sourceName": "Service Canada: EI sickness benefits",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The overview states 55% of earnings up to $729 a week in the sentence after the 26-week limit."
+      }
+    },
+    {
+      "id": "d3f671bae7e2",
+      "value": "55%",
+      "context": "That amount page adds up insurable pay in the highest weeks, splits the sum by how many of those weeks are used, and then applies 55%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada: EI sickness benefit amount",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 55% for this sentence."
+      }
+    },
+    {
+      "id": "0eeee3eebb2e",
+      "value": "14",
+      "context": "The page's range is 14 at the low end and 22 at the high end.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada: EI sickness benefit amount",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 14 for this sentence."
+      }
+    },
+    {
+      "id": "0f956055f0e5",
+      "value": "22",
+      "context": "The page's range is 14 at the low end and 22 at the high end.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada: EI sickness benefit amount",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 22 for this sentence."
+      }
+    },
+    {
+      "id": "4e01be76f4f1",
+      "value": "November 12, 2026",
+      "context": "Subsection 12(3) of the Employment Insurance Act , in the consolidation current to November 12, 2026, writes the week limit into the statute: where the reason is a prescribed illness, injury or quarantine, the maximum is 26 weeks.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/e-5.6/section-12.html",
+      "sourceName": "Justice Laws: Employment Insurance Act section 12",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states November 12, 2026 for this sentence. Justice Laws prints the consolidation date as 2026-11-12."
+      }
+    },
+    {
+      "id": "d706c9e3e705",
+      "value": "26",
+      "context": "Subsection 12(3) of the Employment Insurance Act , in the consolidation current to November 12, 2026, writes the week limit into the statute: where the reason is a prescribed illness, injury or quarantine, the maximum is 26 weeks.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/e-5.6/section-12.html",
+      "sourceName": "Justice Laws: Employment Insurance Act section 12",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 26 for this sentence."
+      }
+    },
+    {
+      "id": "91d2eb23658c",
+      "value": "40%",
+      "context": "Regular weekly pay from the job has fallen by more than 40% for a minimum of one week.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/qualify.html",
+      "sourceName": "Service Canada: EI sickness qualify",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 40% for this sentence."
+      }
+    },
+    {
+      "id": "df0e7aa8b5b9",
+      "value": "600",
+      "context": "Insured hours reach 600 across the 52 weeks that lead up to the claim, or across the shorter period since an earlier claim.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/qualify.html",
+      "sourceName": "Service Canada: EI sickness qualify",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 600 for this sentence."
+      }
+    },
+    {
+      "id": "3bcefcbb89bf",
+      "value": "52",
+      "context": "Insured hours reach 600 across the 52 weeks that lead up to the claim, or across the shorter period since an earlier claim.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/qualify.html",
+      "sourceName": "Service Canada: EI sickness qualify",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 52 for this sentence."
+      }
+    },
+    {
+      "id": "f08167198dc5",
+      "value": "26",
+      "context": "An earlier claim inside the lookback can leave fewer than the full 26 weeks.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada: EI sickness benefit amount",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 26 for this sentence."
+      }
+    },
+    {
+      "id": "47cfcfd9c112",
+      "value": "March 30, 2025",
+      "context": "Claims opening from March 30, 2025 through October 9, 2027 skip the ordinary unpaid week, unless a Supplemental Unemployment Benefit top-up makes it useful to serve that week.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/temporary-measures-for-major-economic-conditions.html",
+      "sourceName": "Service Canada: temporary EI measures",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states March 30, 2025 for this sentence."
+      }
+    },
+    {
+      "id": "d000c7e188d7",
+      "value": "October 9, 2027",
+      "context": "Claims opening from March 30, 2025 through October 9, 2027 skip the ordinary unpaid week, unless a Supplemental Unemployment Benefit top-up makes it useful to serve that week.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/temporary-measures-for-major-economic-conditions.html",
+      "sourceName": "Service Canada: temporary EI measures",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states October 9, 2027 for this sentence."
+      }
+    },
+    {
+      "id": "79cd357b2b56",
+      "value": "October 9, 2027",
+      "context": "The closing date printed there is October 9, 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/temporary-measures-for-major-economic-conditions.html",
+      "sourceName": "Service Canada: temporary EI measures",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states October 9, 2027 for this sentence."
+      }
+    },
+    {
+      "id": "34d9ba497c76",
+      "value": "50",
+      "context": "Employers that are not registered stay on the page's ordinary rule, which it states as 50 cents of EI for each dollar of those earnings.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/working-while-claim-exception.html",
+      "sourceName": "ESDC: Premium Reduction Program exception",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 50 for this sentence."
+      }
+    },
+    {
+      "id": "8f4a3dd4c0df",
+      "value": "January 22, 2019",
+      "context": "The page's modified date is still January 22, 2019.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/working-while-claim-exception.html",
+      "sourceName": "ESDC: Premium Reduction Program exception",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states January 22, 2019 for this sentence. The exception page prints the modified date as 2019-01-22 and the page still loads."
+      }
+    },
+    {
+      "id": "e55fe43e4ca2",
+      "value": "50",
+      "context": "That 50-cent sentence is a reduction of the EI week by half the sick pay, which is how the page's arithmetic works.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/working-while-claim-exception.html",
+      "sourceName": "ESDC: Premium Reduction Program exception",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 50 for this sentence."
+      }
+    },
+    {
+      "id": "b2c8ffa18603",
+      "value": "55%",
+      "context": "The amount page : 55% of average insurable weekly earnings, 2026 maximum $729 a week.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada: EI sickness benefit amount",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 55% for this sentence."
+      }
+    },
+    {
+      "id": "95e58586b1f0",
+      "value": "$729",
+      "context": "The amount page : 55% of average insurable weekly earnings, 2026 maximum $729 a week.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada: EI sickness benefit amount",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states $729 for this sentence."
+      }
+    },
+    {
+      "id": "3193aab15018",
+      "value": "15",
+      "context": "A plan in the premium-reduction program must provide at least 15 weeks .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/ei-employers/premium-reduction-program.html",
+      "sourceName": "ESDC: EI Premium Reduction Program",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 15 for this sentence."
+      }
+    },
+    {
+      "id": "293667de0cdd",
+      "value": "26",
+      "context": "Up to 26 weeks on the overview and in subsection 12(3) for a prescribed illness, injury or quarantine.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/e-5.6/section-12.html",
+      "sourceName": "Justice Laws: Employment Insurance Act section 12",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 26 for this sentence."
+      }
+    },
+    {
+      "id": "7396634ecc9a",
+      "value": "40%",
+      "context": "The qualify page : a medical reason, a drop of more than 40% in regular weekly earnings for at least one week, and 600 insured hours.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/qualify.html",
+      "sourceName": "Service Canada: EI sickness qualify",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 40% for this sentence."
+      }
+    },
+    {
+      "id": "ee1862cd7c79",
+      "value": "600",
+      "context": "The qualify page : a medical reason, a drop of more than 40% in regular weekly earnings for at least one week, and 600 insured hours.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/qualify.html",
+      "sourceName": "Service Canada: EI sickness qualify",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 600 for this sentence."
+      }
+    },
+    {
+      "id": "204518b8be2f",
+      "value": "50",
+      "context": "Otherwise deduct at 50 cents per dollar of those earnings.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/working-while-claim-exception.html",
+      "sourceName": "ESDC: Premium Reduction Program exception",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 50 for this sentence."
+      }
+    },
+    {
+      "id": "5d84c99b715d",
+      "value": "15",
+      "context": "What this page adds: the table above is the official side-by-side for a claim dated against the pages read for this article, including the 15-week premium-reduction floor that did not move when EI sickness became 26 weeks on December 18, 2022.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/ei-employers/premium-reduction-program.html",
+      "sourceName": "ESDC: EI Premium Reduction Program",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 15 for this sentence."
+      }
+    },
+    {
+      "id": "0bffbd9c60e1",
+      "value": "26",
+      "context": "What this page adds: the table above is the official side-by-side for a claim dated against the pages read for this article, including the 15-week premium-reduction floor that did not move when EI sickness became 26 weeks on December 18, 2022.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/ei-employers/premium-reduction-program.html",
+      "sourceName": "ESDC: EI Premium Reduction Program",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 26 for this sentence."
+      }
+    },
+    {
+      "id": "ecf6766b2372",
+      "value": "December 18, 2022",
+      "context": "What this page adds: the table above is the official side-by-side for a claim dated against the pages read for this article, including the 15-week premium-reduction floor that did not move when EI sickness became 26 weeks on December 18, 2022.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/ei-employers/premium-reduction-program.html",
+      "sourceName": "ESDC: EI Premium Reduction Program",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states December 18, 2022 for this sentence."
+      }
+    },
+    {
+      "id": "f20091faa14e",
+      "value": "20",
+      "context": "The timeline further down follows an illustration worker off for 20 weeks at $1,040 of average insurable weekly earnings.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Labelled illustration or assumption in the post. Not a published average or a statutory amount."
+      }
+    },
+    {
+      "id": "8105adbab928",
+      "value": "$1,040",
+      "context": "The timeline further down follows an illustration worker off for 20 weeks at $1,040 of average insurable weekly earnings.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Labelled illustration or assumption in the post. Not a published average or a statutory amount."
+      }
+    },
+    {
+      "id": "d83192dcdbd2",
+      "value": "55%",
+      "context": "Applying 55% gives $572.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada: EI sickness benefit amount",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 55% for this sentence."
+      }
+    },
+    {
+      "id": "7c8e49af0346",
+      "value": "$572",
+      "context": "Applying 55% gives $572.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Recomputed in checker-e/recheck.py on 2026-12-09. 55% \u00d7 illustration $1,040 = $572, under the 2026 $729 ceiling."
+      }
+    },
+    {
+      "id": "e2fb185b22c7",
+      "value": "$11,440",
+      "context": "Twenty such weeks are $11,440 with no employer plan.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Recomputed in checker-e/recheck.py on 2026-12-09. 20 \u00d7 $572 = $11,440."
+      }
+    },
+    {
+      "id": "23cef717025c",
+      "value": "$700",
+      "context": "A labelled booklet that pays $700 for eight weeks and then stops leaves twelve EI weeks at $572.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Labelled illustration or assumption in the post. Not a published average or a statutory amount."
+      }
+    },
+    {
+      "id": "4429dbf36bc6",
+      "value": "$572",
+      "context": "A labelled booklet that pays $700 for eight weeks and then stops leaves twelve EI weeks at $572.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Recomputed in checker-e/recheck.py on 2026-12-09. 55% \u00d7 illustration $1,040 = $572, under the 2026 $729 ceiling."
+      }
+    },
+    {
+      "id": "60cbd9932661",
+      "value": "$6,864",
+      "context": "Those weeks are $6,864 after $5,600 from the plan.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Recomputed in checker-e/recheck.py on 2026-12-09. 12 \u00d7 $572 = $6,864."
+      }
+    },
+    {
+      "id": "10d0cfbaa5c5",
+      "value": "$5,600",
+      "context": "Those weeks are $6,864 after $5,600 from the plan.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Recomputed in checker-e/recheck.py on 2026-12-09. 8 \u00d7 illustration $700 = $5,600."
+      }
+    },
+    {
+      "id": "d5c8357acc2f",
+      "value": "1.4",
+      "context": "The program page says an employer that provides a short-term disability plan meeting stated requirements may pay EI premiums at a rate lower than the standard employer rate of 1.4 times the employees' premiums.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/ei-employers/premium-reduction-program.html",
+      "sourceName": "ESDC: EI Premium Reduction Program",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 1.4 for this sentence."
+      }
+    },
+    {
+      "id": "113ab60687bd",
+      "value": "15",
+      "context": "The qualifying plan, on that page, must provide at least 15 weeks of short-term disability benefits, match or exceed the level of benefits provided under EI, pay benefits within 8 days of illness or injury so the elimination period cannot exceed 7 consecutive days, be accessible within 3 months of hiring, and cover employees on a 24-hour-a-day basis.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/ei-employers/premium-reduction-program.html",
+      "sourceName": "ESDC: EI Premium Reduction Program",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 15 for this sentence."
+      }
+    },
+    {
+      "id": "3d1413decdbc",
+      "value": "24",
+      "context": "The qualifying plan, on that page, must provide at least 15 weeks of short-term disability benefits, match or exceed the level of benefits provided under EI, pay benefits within 8 days of illness or injury so the elimination period cannot exceed 7 consecutive days, be accessible within 3 months of hiring, and cover employees on a 24-hour-a-day basis.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/ei-employers/premium-reduction-program.html",
+      "sourceName": "ESDC: EI Premium Reduction Program",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 24 for this sentence."
+      }
+    },
+    {
+      "id": "e98746e818d0",
+      "value": "December 18, 2022",
+      "context": "An alert on the page says that since December 18, 2022, the maximum number of weeks of EI sickness benefits has increased from 15 to 26, and that the basic requirements for a premium reduction remain unchanged for the time being.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/ei-employers/premium-reduction-program.html",
+      "sourceName": "ESDC: EI Premium Reduction Program",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states December 18, 2022 for this sentence."
+      }
+    },
+    {
+      "id": "ae3dfa05db3d",
+      "value": "15",
+      "context": "An alert on the page says that since December 18, 2022, the maximum number of weeks of EI sickness benefits has increased from 15 to 26, and that the basic requirements for a premium reduction remain unchanged for the time being.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/ei-employers/premium-reduction-program.html",
+      "sourceName": "ESDC: EI Premium Reduction Program",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 15 for this sentence."
+      }
+    },
+    {
+      "id": "518f603a22b7",
+      "value": "26",
+      "context": "An alert on the page says that since December 18, 2022, the maximum number of weeks of EI sickness benefits has increased from 15 to 26, and that the basic requirements for a premium reduction remain unchanged for the time being.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/ei-employers/premium-reduction-program.html",
+      "sourceName": "ESDC: EI Premium Reduction Program",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 26 for this sentence."
+      }
+    },
+    {
+      "id": "f3900a5594df",
+      "value": "15",
+      "context": "A plan can therefore satisfy the premium-reduction floor at 15 weeks while EI sickness itself runs to 26.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/ei-employers/premium-reduction-program.html",
+      "sourceName": "ESDC: EI Premium Reduction Program",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 15 for this sentence."
+      }
+    },
+    {
+      "id": "5d1b891c27c5",
+      "value": "26",
+      "context": "A plan can therefore satisfy the premium-reduction floor at 15 weeks while EI sickness itself runs to 26.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada: EI sickness benefit amount",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 26 for this sentence."
+      }
+    },
+    {
+      "id": "cbbdce119a55",
+      "value": "15",
+      "context": "The employee's own booklet can be longer than 15 weeks.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/ei-employers/premium-reduction-program.html",
+      "sourceName": "ESDC: EI Premium Reduction Program",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 15 for this sentence."
+      }
+    },
+    {
+      "id": "35b1749fd3e3",
+      "value": "75",
+      "context": "Category 1 is a cumulative paid sick leave plan with a minimum monthly accumulation of 1 day and a total accumulation of at least 75 days.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/ei-employers/premium-reduction-program.html",
+      "sourceName": "ESDC: EI Premium Reduction Program",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 75 for this sentence."
+      }
+    },
+    {
+      "id": "f37ef635408c",
+      "value": "125",
+      "context": "Category 2 is an enhanced cumulative plan with a minimum monthly accumulation of one and two-third days and a total of at least 125 days.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/ei-employers/premium-reduction-program.html",
+      "sourceName": "ESDC: EI Premium Reduction Program",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 125 for this sentence."
+      }
+    },
+    {
+      "id": "53a52645e0ff",
+      "value": "15",
+      "context": "Category 3 is a weekly indemnity plan with a benefit period of at least 15 weeks.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/ei-employers/premium-reduction-program.html",
+      "sourceName": "ESDC: EI Premium Reduction Program",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 15 for this sentence."
+      }
+    },
+    {
+      "id": "ff6470edd20a",
+      "value": "52",
+      "context": "Category 4 is a weekly indemnity plan with a benefit period of at least 52 weeks, and the page limits that reduction to public and para-public employers of a province.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/ei-employers/premium-reduction-program.html",
+      "sourceName": "ESDC: EI Premium Reduction Program",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 52 for this sentence."
+      }
+    },
+    {
+      "id": "12e1b3fab394",
+      "value": "1.63%",
+      "context": "The 2026 rates and multiples page states an employee premium rate of 1.63% and these full-year figures, which are the rows marked 12 months: category 1, a rate of 0.2056% and a multiple of 1.274; category 2, 0.3804% and 1.167; category 3, 0.3798% and 1.167; category 4, 0.4182% and 1.143.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/ei-employers/premium-reduction-program/2026-rates-multiples.html",
+      "sourceName": "ESDC: 2026 premium-reduction rates and multiples",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 1.63% for this sentence."
+      }
+    },
+    {
+      "id": "5c87188da038",
+      "value": "12",
+      "context": "The 2026 rates and multiples page states an employee premium rate of 1.63% and these full-year figures, which are the rows marked 12 months: category 1, a rate of 0.2056% and a multiple of 1.274; category 2, 0.3804% and 1.167; category 3, 0.3798% and 1.167; category 4, 0.4182% and 1.143.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/ei-employers/premium-reduction-program/2026-rates-multiples.html",
+      "sourceName": "ESDC: 2026 premium-reduction rates and multiples",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 12 for this sentence."
+      }
+    },
+    {
+      "id": "1a009fb165c4",
+      "value": "0.2056%",
+      "context": "The 2026 rates and multiples page states an employee premium rate of 1.63% and these full-year figures, which are the rows marked 12 months: category 1, a rate of 0.2056% and a multiple of 1.274; category 2, 0.3804% and 1.167; category 3, 0.3798% and 1.167; category 4, 0.4182% and 1.143.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/ei-employers/premium-reduction-program/2026-rates-multiples.html",
+      "sourceName": "ESDC: 2026 premium-reduction rates and multiples",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 0.2056% for this sentence. The 2026 full-year row prints the figure in the Rate (percentage) column."
+      }
+    },
+    {
+      "id": "f953d8895517",
+      "value": "1.274",
+      "context": "The 2026 rates and multiples page states an employee premium rate of 1.63% and these full-year figures, which are the rows marked 12 months: category 1, a rate of 0.2056% and a multiple of 1.274; category 2, 0.3804% and 1.167; category 3, 0.3798% and 1.167; category 4, 0.4182% and 1.143.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/ei-employers/premium-reduction-program/2026-rates-multiples.html",
+      "sourceName": "ESDC: 2026 premium-reduction rates and multiples",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 1.274 for this sentence."
+      }
+    },
+    {
+      "id": "8c69e816dd0f",
+      "value": "0.3804%",
+      "context": "The 2026 rates and multiples page states an employee premium rate of 1.63% and these full-year figures, which are the rows marked 12 months: category 1, a rate of 0.2056% and a multiple of 1.274; category 2, 0.3804% and 1.167; category 3, 0.3798% and 1.167; category 4, 0.4182% and 1.143.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/ei-employers/premium-reduction-program/2026-rates-multiples.html",
+      "sourceName": "ESDC: 2026 premium-reduction rates and multiples",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 0.3804% for this sentence. The 2026 full-year row prints the figure in the Rate (percentage) column."
+      }
+    },
+    {
+      "id": "a4f253741877",
+      "value": "1.167",
+      "context": "The 2026 rates and multiples page states an employee premium rate of 1.63% and these full-year figures, which are the rows marked 12 months: category 1, a rate of 0.2056% and a multiple of 1.274; category 2, 0.3804% and 1.167; category 3, 0.3798% and 1.167; category 4, 0.4182% and 1.143.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/ei-employers/premium-reduction-program/2026-rates-multiples.html",
+      "sourceName": "ESDC: 2026 premium-reduction rates and multiples",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 1.167 for this sentence."
+      }
+    },
+    {
+      "id": "8e6df6683f22",
+      "value": "0.3798%",
+      "context": "The 2026 rates and multiples page states an employee premium rate of 1.63% and these full-year figures, which are the rows marked 12 months: category 1, a rate of 0.2056% and a multiple of 1.274; category 2, 0.3804% and 1.167; category 3, 0.3798% and 1.167; category 4, 0.4182% and 1.143.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/ei-employers/premium-reduction-program/2026-rates-multiples.html",
+      "sourceName": "ESDC: 2026 premium-reduction rates and multiples",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 0.3798% for this sentence. The 2026 full-year row prints the figure in the Rate (percentage) column."
+      }
+    },
+    {
+      "id": "87081589424e",
+      "value": "0.4182%",
+      "context": "The 2026 rates and multiples page states an employee premium rate of 1.63% and these full-year figures, which are the rows marked 12 months: category 1, a rate of 0.2056% and a multiple of 1.274; category 2, 0.3804% and 1.167; category 3, 0.3798% and 1.167; category 4, 0.4182% and 1.143.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/ei-employers/premium-reduction-program/2026-rates-multiples.html",
+      "sourceName": "ESDC: 2026 premium-reduction rates and multiples",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 0.4182% for this sentence. The 2026 full-year row prints the figure in the Rate (percentage) column."
+      }
+    },
+    {
+      "id": "a7c38c92e1e4",
+      "value": "1.143",
+      "context": "The 2026 rates and multiples page states an employee premium rate of 1.63% and these full-year figures, which are the rows marked 12 months: category 1, a rate of 0.2056% and a multiple of 1.274; category 2, 0.3804% and 1.167; category 3, 0.3798% and 1.167; category 4, 0.4182% and 1.143.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/ei-employers/premium-reduction-program/2026-rates-multiples.html",
+      "sourceName": "ESDC: 2026 premium-reduction rates and multiples",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 1.143 for this sentence."
+      }
+    },
+    {
+      "id": "3f8eab1c683a",
+      "value": "1.4",
+      "context": "The multiple replaces 1.4 when the employer calculates its own premium from the employee premium.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/ei-employers/premium-reduction-program.html",
+      "sourceName": "ESDC: EI Premium Reduction Program",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 1.4 for this sentence."
+      }
+    },
+    {
+      "id": "9747473b3389",
+      "value": "20",
+      "context": "What does 20 weeks off work look like with and without an employer plan?",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Labelled illustration or assumption in the post. Not a published average or a statutory amount."
+      }
+    },
+    {
+      "id": "d9a9928ea401",
+      "value": "14",
+      "context": "Best weeks can be 14 to 22 of them, so a real average will differ.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada: EI sickness benefit amount",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 14 for this sentence."
+      }
+    },
+    {
+      "id": "aa1a5299a674",
+      "value": "22",
+      "context": "Best weeks can be 14 to 22 of them, so a real average will differ.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada: EI sickness benefit amount",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 22 for this sentence."
+      }
+    },
+    {
+      "id": "3591d25fa9c3",
+      "value": "$1,040",
+      "context": "The $1,040 figure was chosen because 55% of it is a round number under the published ceiling.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Labelled illustration or assumption in the post. Not a published average or a statutory amount."
+      }
+    },
+    {
+      "id": "6a2a8d7d764f",
+      "value": "55%",
+      "context": "The $1,040 figure was chosen because 55% of it is a round number under the published ceiling.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada: EI sickness benefit amount",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 55% for this sentence."
+      }
+    },
+    {
+      "id": "56cd2ab645d0",
+      "value": "$1,040",
+      "context": "Average insurable weekly earnings of $1,040.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Labelled illustration or assumption in the post. Not a published average or a statutory amount."
+      }
+    },
+    {
+      "id": "b7ec5731273e",
+      "value": "55%",
+      "context": "The 55% rate and the $729 ceiling are the 2026 figures on the amount page.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada: EI sickness benefit amount",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 55% for this sentence."
+      }
+    },
+    {
+      "id": "a7edda5ae9ab",
+      "value": "$729",
+      "context": "The 55% rate and the $729 ceiling are the 2026 figures on the amount page.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada: EI sickness benefit amount",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states $729 for this sentence."
+      }
+    },
+    {
+      "id": "990795cd7f45",
+      "value": "$1,040",
+      "context": "Fifty-five percent of $1,040 is $572.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Labelled illustration or assumption in the post. Not a published average or a statutory amount."
+      }
+    },
+    {
+      "id": "96a6f31ce91b",
+      "value": "$572",
+      "context": "Fifty-five percent of $1,040 is $572.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Recomputed in checker-e/recheck.py on 2026-12-09. 55% \u00d7 illustration $1,040 = $572, under the 2026 $729 ceiling."
+      }
+    },
+    {
+      "id": "6a3cd0cab0d2",
+      "value": "$729",
+      "context": "That week is under the $729 ceiling.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada: EI sickness benefit amount",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states $729 for this sentence."
+      }
+    },
+    {
+      "id": "b9bdd6de1dd2",
+      "value": "$572",
+      "context": "Twenty weeks at $572 total $11,440 when the waiting week is waived because the claim sits inside March 30, 2025 to October 9, 2027.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Recomputed in checker-e/recheck.py on 2026-12-09. 55% \u00d7 illustration $1,040 = $572, under the 2026 $729 ceiling."
+      }
+    },
+    {
+      "id": "1404b1926a58",
+      "value": "$11,440",
+      "context": "Twenty weeks at $572 total $11,440 when the waiting week is waived because the claim sits inside March 30, 2025 to October 9, 2027.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Recomputed in checker-e/recheck.py on 2026-12-09. 20 \u00d7 $572 = $11,440."
+      }
+    },
+    {
+      "id": "9d98c89b60df",
+      "value": "March 30, 2025",
+      "context": "Twenty weeks at $572 total $11,440 when the waiting week is waived because the claim sits inside March 30, 2025 to October 9, 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/temporary-measures-for-major-economic-conditions.html",
+      "sourceName": "Service Canada: temporary EI measures",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states March 30, 2025 for this sentence."
+      }
+    },
+    {
+      "id": "5a7d2f80a64b",
+      "value": "October 9, 2027",
+      "context": "Twenty weeks at $572 total $11,440 when the waiting week is waived because the claim sits inside March 30, 2025 to October 9, 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/temporary-measures-for-major-economic-conditions.html",
+      "sourceName": "Service Canada: temporary EI measures",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states October 9, 2027 for this sentence."
+      }
+    },
+    {
+      "id": "11d3ccfa5031",
+      "value": "$700",
+      "context": "The assumed plan pays $700 a week for eight weeks and then stops.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Labelled illustration or assumption in the post. Not a published average or a statutory amount."
+      }
+    },
+    {
+      "id": "68731cd8eaee",
+      "value": "$700",
+      "context": "Eight times $700 is $5,600 from the plan.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Labelled illustration or assumption in the post. Not a published average or a statutory amount."
+      }
+    },
+    {
+      "id": "f23715aa913a",
+      "value": "$5,600",
+      "context": "Eight times $700 is $5,600 from the plan.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Recomputed in checker-e/recheck.py on 2026-12-09. 8 \u00d7 illustration $700 = $5,600."
+      }
+    },
+    {
+      "id": "ed79a370daf0",
+      "value": "$572",
+      "context": "EI, if the worker qualifies, can cover the later twelve weeks at $572.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Recomputed in checker-e/recheck.py on 2026-12-09. 55% \u00d7 illustration $1,040 = $572, under the 2026 $729 ceiling."
+      }
+    },
+    {
+      "id": "ed427029a995",
+      "value": "$6,864",
+      "context": "That stretch is $6,864.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Recomputed in checker-e/recheck.py on 2026-12-09. 12 \u00d7 $572 = $6,864."
+      }
+    },
+    {
+      "id": "a431f1c6aea7",
+      "value": "$12,464",
+      "context": "The two stretches together are $12,464.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Recomputed in checker-e/recheck.py on 2026-12-09. $5,600 + $6,864 = $12,464."
+      }
+    },
+    {
+      "id": "6c827c54c094",
+      "value": "$700",
+      "context": "Because the assumed $700 is larger than the $572 EI week, that deduction uses up the EI payment for the week.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Labelled illustration or assumption in the post. Not a published average or a statutory amount."
+      }
+    },
+    {
+      "id": "67cbc16b1949",
+      "value": "$572",
+      "context": "Because the assumed $700 is larger than the $572 EI week, that deduction uses up the EI payment for the week.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Recomputed in checker-e/recheck.py on 2026-12-09. 55% \u00d7 illustration $1,040 = $572, under the 2026 $729 ceiling."
+      }
+    },
+    {
+      "id": "32560e0bc6eb",
+      "value": "50",
+      "context": "The exception page's 50-cent rule takes half of the $700 off the EI week.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/working-while-claim-exception.html",
+      "sourceName": "ESDC: Premium Reduction Program exception",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 50 for this sentence."
+      }
+    },
+    {
+      "id": "a65382767869",
+      "value": "$700",
+      "context": "The exception page's 50-cent rule takes half of the $700 off the EI week.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Labelled illustration or assumption in the post. Not a published average or a statutory amount."
+      }
+    },
+    {
+      "id": "e724bffc60a6",
+      "value": "$350",
+      "context": "That half is $350. $572 minus $350 leaves $222 of EI.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Recomputed in checker-e/recheck.py on 2026-12-09. 50% of illustration $700 = $350, the exception page's 50-cent rule."
+      }
+    },
+    {
+      "id": "33ee5131c0ea",
+      "value": "$572",
+      "context": "That half is $350. $572 minus $350 leaves $222 of EI.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Recomputed in checker-e/recheck.py on 2026-12-09. 55% \u00d7 illustration $1,040 = $572, under the 2026 $729 ceiling."
+      }
+    },
+    {
+      "id": "52ec654b64da",
+      "value": "$222",
+      "context": "That half is $350. $572 minus $350 leaves $222 of EI.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Recomputed in checker-e/recheck.py on 2026-12-09. $572 \u2212 $350 = $222."
+      }
+    },
+    {
+      "id": "a330914a21a5",
+      "value": "$700",
+      "context": "The week then holds the $700 of plan pay plus $222 of EI, which is $922.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Labelled illustration or assumption in the post. Not a published average or a statutory amount."
+      }
+    },
+    {
+      "id": "943519648fb5",
+      "value": "$222",
+      "context": "The week then holds the $700 of plan pay plus $222 of EI, which is $922.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Recomputed in checker-e/recheck.py on 2026-12-09. $572 \u2212 $350 = $222."
+      }
+    },
+    {
+      "id": "a2fa5c6c8ca6",
+      "value": "$922",
+      "context": "The week then holds the $700 of plan pay plus $222 of EI, which is $922.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Recomputed in checker-e/recheck.py on 2026-12-09. illustration $700 + $222 = $922."
+      }
+    },
+    {
+      "id": "624c925404d9",
+      "value": "26",
+      "context": "Twenty weeks is inside the 26-week EI cap, so the no-plan picture does not run out of EI weeks.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada: EI sickness benefit amount",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 26 for this sentence."
+      }
+    },
+    {
+      "id": "38e96fb8ddde",
+      "value": "20",
+      "context": "FCAC's \"up to 6 months\" is longer than 20 weeks, and a booklet could be shorter than eight.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Labelled illustration or assumption in the post. Not a published average or a statutory amount."
+      }
+    },
+    {
+      "id": "229f827efe5b",
+      "value": "$700",
+      "context": "Replace the assumed $700 and the assumed eight weeks with the certificate before you budget.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Labelled illustration or assumption in the post. Not a published average or a statutory amount."
+      }
+    },
+    {
+      "id": "f4a5fd87e066",
+      "value": "$700",
+      "context": "If the plan is taxable because the employer paid the premiums, the $700 is not the spending money.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Labelled illustration or assumption in the post. Not a published average or a statutory amount."
+      }
+    },
+    {
+      "id": "5ebabca9b7bf",
+      "value": "26",
+      "context": "EI can continue until the 26-week sickness maximum, the medical condition ends, or a combined-week rule on another benefit stops the claim.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada: EI sickness benefit amount",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 26 for this sentence."
+      }
+    },
+    {
+      "id": "11f07391dc34",
+      "value": "26",
+      "context": "A condition that outlasts both the booklet and the 26 weeks is no longer a short-term question.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada: EI sickness benefit amount",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 26 for this sentence."
+      }
+    },
+    {
+      "id": "fc905d5f1815",
+      "value": "20",
+      "context": "It is not a substitute for reading the short-term booklet before the illustration's 20-week absence.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Labelled illustration or assumption in the post. Not a published average or a statutory amount."
+      }
+    },
+    {
+      "id": "01e75ba4767c",
+      "value": "26",
+      "context": "Without a plan, EI sickness is the federal payment, subject to the 26-week cap and the 2026 ceiling of $729 a week.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada: EI sickness benefit amount",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 26 for this sentence."
+      }
+    },
+    {
+      "id": "78ff021873df",
+      "value": "$729",
+      "context": "Without a plan, EI sickness is the federal payment, subject to the 26-week cap and the 2026 ceiling of $729 a week.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada: EI sickness benefit amount",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states $729 for this sentence."
+      }
+    },
+    {
+      "id": "8982c01da380",
+      "value": "$729",
+      "context": "The 2026 cap on the amount page is $729 for one week.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada: EI sickness benefit amount",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states $729 for this sentence."
+      }
+    },
+    {
+      "id": "f00e12eba227",
+      "value": "55%",
+      "context": "Under that cap the fraction is 55% of average insurable weekly earnings.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada: EI sickness benefit amount",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 55% for this sentence."
+      }
+    },
+    {
+      "id": "294da6b831de",
+      "value": "$1,040",
+      "context": "At the illustration average of $1,040 the week is $572 rather than $729.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Labelled illustration or assumption in the post. Not a published average or a statutory amount."
+      }
+    },
+    {
+      "id": "1cfc59a10b90",
+      "value": "$572",
+      "context": "At the illustration average of $1,040 the week is $572 rather than $729.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Recomputed in checker-e/recheck.py on 2026-12-09. 55% \u00d7 illustration $1,040 = $572, under the 2026 $729 ceiling."
+      }
+    },
+    {
+      "id": "cf688e339e10",
+      "value": "$729",
+      "context": "At the illustration average of $1,040 the week is $572 rather than $729.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html",
+      "sourceName": "Service Canada: EI sickness benefit amount",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states $729 for this sentence."
+      }
+    },
+    {
+      "id": "8ced00cddfdc",
+      "value": "600",
+      "context": "The qualify page asks for 600 insured hours in the 52 weeks leading up to the claim, or since the previous claim when that gap is shorter.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/qualify.html",
+      "sourceName": "Service Canada: EI sickness qualify",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 600 for this sentence."
+      }
+    },
+    {
+      "id": "851df96d7e29",
+      "value": "52",
+      "context": "The qualify page asks for 600 insured hours in the 52 weeks leading up to the claim, or since the previous claim when that gap is shorter.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/qualify.html",
+      "sourceName": "Service Canada: EI sickness qualify",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 52 for this sentence."
+      }
+    },
+    {
+      "id": "1dcd58120a2c",
+      "value": "40%",
+      "context": "Regular weekly pay must also have dropped by more than 40% for at least one week, and a medical reason has to be why you cannot work.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-sickness/qualify.html",
+      "sourceName": "Service Canada: EI sickness qualify",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 40% for this sentence."
+      }
+    },
+    {
+      "id": "8ebf22652805",
+      "value": "50",
+      "context": "If the employer is not in the program, the exception page deducts 50 cents per dollar of those earnings.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/working-while-claim-exception.html",
+      "sourceName": "ESDC: Premium Reduction Program exception",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 50 for this sentence."
+      }
+    },
+    {
+      "id": "5ceb26ac54e8",
+      "value": "15",
+      "context": "It lowers the employer's EI premium rate when the plan meets the program tests, including at least 15 weeks of short-term benefits.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/ei-employers/premium-reduction-program.html",
+      "sourceName": "ESDC: EI Premium Reduction Program",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 15 for this sentence."
+      }
+    },
+    {
+      "id": "c9ada7133e8d",
+      "value": "1.167",
+      "context": "For 2026, a full-year category 3 weekly indemnity plan uses a multiple of 1.167 instead of 1.4, at a reduction rate of 0.3798% of insurable earnings.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/ei-employers/premium-reduction-program/2026-rates-multiples.html",
+      "sourceName": "ESDC: 2026 premium-reduction rates and multiples",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 1.167 for this sentence."
+      }
+    },
+    {
+      "id": "ed3789ef8f33",
+      "value": "1.4",
+      "context": "For 2026, a full-year category 3 weekly indemnity plan uses a multiple of 1.167 instead of 1.4, at a reduction rate of 0.3798% of insurable earnings.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/ei-employers/premium-reduction-program.html",
+      "sourceName": "ESDC: EI Premium Reduction Program",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 1.4 for this sentence."
+      }
+    },
+    {
+      "id": "fa215f63d6aa",
+      "value": "0.3798%",
+      "context": "For 2026, a full-year category 3 weekly indemnity plan uses a multiple of 1.167 instead of 1.4, at a reduction rate of 0.3798% of insurable earnings.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/ei-employers/premium-reduction-program/2026-rates-multiples.html",
+      "sourceName": "ESDC: 2026 premium-reduction rates and multiples",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states 0.3798% for this sentence. The 2026 full-year row prints the figure in the Rate (percentage) column."
+      }
+    },
+    {
+      "id": "8e90f5ca75d5",
+      "value": "March 30, 2025",
+      "context": "A claim that opens inside the window from March 30, 2025 to October 9, 2027 skips that unpaid week, unless a Supplemental Unemployment Benefit top-up makes it useful to serve the week.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/temporary-measures-for-major-economic-conditions.html",
+      "sourceName": "Service Canada: temporary EI measures",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states March 30, 2025 for this sentence."
+      }
+    },
+    {
+      "id": "003c29ba1f77",
+      "value": "October 9, 2027",
+      "context": "A claim that opens inside the window from March 30, 2025 to October 9, 2027 skips that unpaid week, unless a Supplemental Unemployment Benefit top-up makes it useful to serve the week.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/temporary-measures-for-major-economic-conditions.html",
+      "sourceName": "Service Canada: temporary EI measures",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states October 9, 2027 for this sentence."
+      }
+    },
+    {
+      "id": "0fad7c2e0b5f",
+      "value": "October 9, 2027",
+      "context": "The closing date it prints is October 9, 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/temporary-measures-for-major-economic-conditions.html",
+      "sourceName": "Service Canada: temporary EI measures",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 e (fresh, not the drafter)",
+        "note": "Fetched 2026-12-09. The cited page states October 9, 2027 for this sentence."
+      }
+    }
+  ]
+}

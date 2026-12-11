@@ -1,0 +1,422 @@
+{
+  "slug": "debt-collection-rules-canada",
+  "publishDate": "2026-12-10",
+  "figures": [
+    {
+      "id": "d9508487b60e",
+      "value": "13",
+      "context": "The split, and a 13-jurisdiction table limited to pages read today, is in our debt payoff and credit repair hub .",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "count of rows in this page's table"
+      }
+    },
+    {
+      "id": "63f796df6a14",
+      "value": "December 10, 2026",
+      "context": "The table uses only pages read on December 10, 2026.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "review date written by this page"
+      }
+    },
+    {
+      "id": "7311e0ecb060",
+      "value": "15",
+      "context": "Ontario's basic period is 2 years from discovery, with a 15-year ultimate period.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/laws/statute/02l24",
+      "sourceName": "Ontario Limitations Act, 2002",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "15-year ultimate period in section 15"
+      }
+    },
+    {
+      "id": "e667177a327b",
+      "value": "15",
+      "context": "British Columbia's basic period is also 2 years from discovery, with its own 15-year ultimate period.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/00_12013_01",
+      "sourceName": "British Columbia Limitation Act",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "15-year ultimate period in section 15"
+      }
+    },
+    {
+      "id": "d5dcf0876e4d",
+      "value": "December 10, 2026",
+      "context": "The table is limited to statutes and consumer-protection pages read on December 10, 2026.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "review date written by this page"
+      }
+    },
+    {
+      "id": "ff476f913905",
+      "value": "December 10, 2026",
+      "context": "Collection contact rules read on December 10, 2026.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "review date written by this page"
+      }
+    },
+    {
+      "id": "7cfc9e4d3001",
+      "value": "15",
+      "context": "A lawsuit: basic period is 2 years from discovery under the Limitations Act, 2002 , section 4, and a 15-year ultimate period under section 15.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/laws/statute/02l24",
+      "sourceName": "Ontario Limitations Act, 2002",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "15-year ultimate period in section 15"
+      }
+    },
+    {
+      "id": "1509e026e2e1",
+      "value": "15",
+      "context": "A 15-year ultimate period is in section 21.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/00_12013_01",
+      "sourceName": "British Columbia Limitation Act",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "15-year ultimate period in section 21"
+      }
+    },
+    {
+      "id": "6696772ee4a1",
+      "value": "10",
+      "context": "Alberta At home between 7 a.m. and 10 p.m.",
+      "kind": "sourced",
+      "sourceUrl": "https://open.alberta.ca/dataset/6ae58d1b-6d85-40f7-91e7-886b60329bb8/resource/ecc5bdb2-dcf3-41bb-8d31-52b35ca33af0/download/sa-bill-collection-and-debt-repayment-2022-10.pdf",
+      "sourceName": "Service Alberta",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "7 a.m. to 10 p.m."
+      }
+    },
+    {
+      "id": "f3a0247cc02a",
+      "value": "2925",
+      "context": "An action to enforce a personal right or movable real right is prescribed by three years if the period is not otherwise determined, under article 2925 of the Civil Code of Qu\u00e9bec.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:2925",
+      "sourceName": "L\u00e9gis Qu\u00e9bec",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Article 2925 on the consolidated English Civil Code: an action to enforce a personal right or movable real right is prescribed by three years, if the prescriptive period is not otherwise determined. The version-viewer URL showed an integrity warning and did not display the article."
+      }
+    },
+    {
+      "id": "55cdbd467dbf",
+      "value": "July 21, 2017",
+      "context": "The page was published July 21, 2017, and it does not add a holiday line.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.princeedwardisland.ca/en/information/justice-and-public-safety/collection-agencies-prohibited-activities",
+      "sourceName": "Government of Prince Edward Island",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "published date on the page"
+      }
+    },
+    {
+      "id": "ac6c4e844b28",
+      "value": "10",
+      "context": "Newfoundland and Labrador The code of practice quoted by Government Services says a collector shall not contact the debtor between 10 p.m. and 8 a.m.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.nl.ca/gs/consumer/collection/",
+      "sourceName": "Government of Newfoundland and Labrador",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "no contact between 10 p.m. and 8 a.m."
+      }
+    },
+    {
+      "id": "fdd66f88e8b1",
+      "value": "December 10, 2026",
+      "context": "Northwest Territories Not found on a territorial consumer page read on December 10, 2026.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "review date written by this page"
+      }
+    },
+    {
+      "id": "d583c4827c98",
+      "value": "December 10, 2026",
+      "context": "Nunavut Not found on a territorial consumer page read on December 10, 2026.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "review date written by this page"
+      }
+    },
+    {
+      "id": "e36821bb2403",
+      "value": "December 10, 2026",
+      "context": "Dated December 10, 2026, this 13-row table is built only from the statute and consumer pages linked in it.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "review date written by this page"
+      }
+    },
+    {
+      "id": "dc375f78c30a",
+      "value": "13",
+      "context": "Dated December 10, 2026, this 13-row table is built only from the statute and consumer pages linked in it.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "count of rows in this page's table"
+      }
+    },
+    {
+      "id": "659fa3f8eaff",
+      "value": "15",
+      "context": "Ontario and British Columbia both allow Sunday contact only from 1 p.m. to 5 p.m., and both set a 15-year ultimate limitation period beside a 2-year basic period that runs from discovery.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/laws/statute/02l24",
+      "sourceName": "Ontario Limitations Act, 2002",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Ontario Limitations Act s.15(2) is the 15th anniversary. British Columbia Limitation Act s.21 is also 15 years. This sentence states both. sourceUrl is the Ontario Act; the BC Act was read the same day."
+      }
+    },
+    {
+      "id": "d0fc13c27827",
+      "value": "10",
+      "context": "Alberta's consumer tips allow calls until 10 p.m. and do not print a Sunday ban, and they bar a collector from pursuing a non-judgment debt more than 6 years after the last payment or written acknowledgement.",
+      "kind": "sourced",
+      "sourceUrl": "https://open.alberta.ca/dataset/6ae58d1b-6d85-40f7-91e7-886b60329bb8/resource/ecc5bdb2-dcf3-41bb-8d31-52b35ca33af0/download/sa-bill-collection-and-debt-repayment-2022-10.pdf",
+      "sourceName": "Service Alberta",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Alberta tips: contact at home between 7 a.m. and 10 p.m. Alberta time. Re-pointed off the Quebec OPC page, which does not state 10 p.m."
+      }
+    },
+    {
+      "id": "96a71a2504cd",
+      "value": "2925",
+      "context": "Monday to Saturday, and Civil Code article 2925 prescribes an action on a personal right in three years if no other period is set.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:2925",
+      "sourceName": "L\u00e9gis Qu\u00e9bec",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Article 2925 on the consolidated English Civil Code: an action to enforce a personal right or movable real right is prescribed by three years, if the prescriptive period is not otherwise determined. The version-viewer URL showed an integrity warning and did not display the article."
+      }
+    },
+    {
+      "id": "1288815abd28",
+      "value": "10",
+      "context": "If you ask in writing, the agent must reply within 10 days with the creditor, the total owing, instalments, the balance, the agency's name and the date of the reply, at no charge.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.opc.gouv.qc.ca/en/consumer/good-service/credit-collection-of-debts-and-personal-finances/collection-agency/communication",
+      "sourceName": "Office de la protection du consommateur",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "10-day and 30-day document deadlines"
+      }
+    },
+    {
+      "id": "d1169d4df296",
+      "value": "30",
+      "context": "Supporting documents, such as invoices, must be provided within 30 days, also at no charge.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.opc.gouv.qc.ca/en/consumer/good-service/credit-collection-of-debts-and-personal-finances/collection-agency/communication",
+      "sourceName": "Office de la protection du consommateur",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "10-day and 30-day document deadlines"
+      }
+    },
+    {
+      "id": "0fe892dc3b07",
+      "value": "10",
+      "context": "Those 10-day and 30-day periods are on the OPC communication page .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.opc.gouv.qc.ca/en/consumer/good-service/credit-collection-of-debts-and-personal-finances/collection-agency/communication",
+      "sourceName": "Office de la protection du consommateur",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "10-day and 30-day document deadlines"
+      }
+    },
+    {
+      "id": "f2db16008173",
+      "value": "30",
+      "context": "Those 10-day and 30-day periods are on the OPC communication page .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.opc.gouv.qc.ca/en/consumer/good-service/credit-collection-of-debts-and-personal-finances/collection-agency/communication",
+      "sourceName": "Office de la protection du consommateur",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "10-day and 30-day document deadlines"
+      }
+    },
+    {
+      "id": "5ec34210fddc",
+      "value": "15",
+      "context": "Section 21 says that even if another period has not expired, a proceeding must not be commenced more than 15 years after the day the act or omission took place, subject to the parts that section names.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/00_12013_01",
+      "sourceName": "British Columbia Limitation Act",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "section 21"
+      }
+    },
+    {
+      "id": "d0db56b5a0c4",
+      "value": "2925",
+      "context": "Quebec's Civil Code , article 2925, says an action to enforce a personal right or movable real right is prescribed by three years, if the prescriptive period is not otherwise determined.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:2925",
+      "sourceName": "L\u00e9gis Qu\u00e9bec",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Article 2925 on the consolidated English Civil Code: an action to enforce a personal right or movable real right is prescribed by three years, if the prescriptive period is not otherwise determined. The version-viewer URL showed an integrity warning and did not display the article."
+      }
+    },
+    {
+      "id": "37ab0b34c647",
+      "value": "10",
+      "context": "Alberta's consumer tips do not print a Sunday ban and do allow calls from 7 a.m. to 10 p.m.",
+      "kind": "sourced",
+      "sourceUrl": "https://open.alberta.ca/dataset/6ae58d1b-6d85-40f7-91e7-886b60329bb8/resource/ecc5bdb2-dcf3-41bb-8d31-52b35ca33af0/download/sa-bill-collection-and-debt-repayment-2022-10.pdf",
+      "sourceName": "Service Alberta",
+      "asOf": "2026-12-10",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-10",
+        "verifier": "cloud checker 2026-12-10 b (fresh, not the drafter)",
+        "note": "Alberta tips: contact at home between 7 a.m. and 10 p.m. Alberta time. Re-pointed off the Quebec OPC page, which does not state 10 p.m."
+      }
+    }
+  ]
+}

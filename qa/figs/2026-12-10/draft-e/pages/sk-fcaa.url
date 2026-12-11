@@ -1,0 +1,23 @@
+url: https://fcaa.gov.sk.ca/regulated-businesses-persons/businesses/credit-reporting-agencies/general-information
+http_status: 200
+fetched_at: 2026-12-10T12:26:35Z
+bytes: 13741
+method: google-chrome --headless=new --dump-dom; status via curl -sI -L
+--- curl headers ---
+HTTP/1.1 200 OK
+Date: Thu, 10 Dec 2026 12:26:35 GMT
+Server: Apache
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+X-Content-Type-Options: nosniff
+X-Frame-Options: SAMEORIGIN
+Referrer-Policy: strict-origin-when-cross-origin
+Permissions-Policy: geolocation=(), microphone=(), camera=()
+Set-Cookie: PHPSESSID=hvbe0oh1v6po0gs8b3da326vcl; path=/; secure; HttpOnly
+Expires: Thu, 19 Nov 1981 08:52:00 GMT
+Cache-Control: no-store, no-cache, must-revalidate
+Pragma: no-cache
+Set-Cookie: PHPSESSID=v64ppvmd3omhl1c0vv65f79olm; path=/; secure; HttpOnly
+Set-Cookie: DTView=MBView; expires=Fri, 11 Dec 2026 12:26:35 GMT; Max-Age=86400; path=/
+Content-Type: text/html; charset=UTF-8
+
+

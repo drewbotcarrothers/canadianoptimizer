@@ -1,0 +1,1798 @@
+{
+  "slug": "snowbird-health-coverage-absence-rules-canada",
+  "publishDate": "2026-12-09",
+  "figures": [
+    {
+      "id": "bde80996617e",
+      "value": "212",
+      "context": "Ontario says you may have to reapply after more than 212 days outside the province in any 12-month period.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
+      "sourceName": "Government of Ontario: Apply for OHIP and get a health card",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "e7118e1890e0",
+      "value": "12",
+      "context": "Ontario says you may have to reapply after more than 212 days outside the province in any 12-month period.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
+      "sourceName": "Government of Ontario: Apply for OHIP and get a health card",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "98c8c7c898f7",
+      "value": "183",
+      "context": "Quebec says you must not be absent 183 days or more in a calendar year, and it leaves short trips out of that count.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ramq.gouv.qc.ca/en/citizens/health-insurance/know-eligibility-conditions",
+      "sourceName": "RAMQ: Eligibility conditions",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "2eba447e29d2",
+      "value": "12",
+      "context": "Ontario and Alberta use a 12-month window and a 212-day line.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/ahcip-absence-from-alberta",
+      "sourceName": "Government of Alberta: Leaving Alberta, AHCIP absence",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "93c00b1069a4",
+      "value": "212",
+      "context": "Ontario and Alberta use a 12-month window and a 212-day line.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/ahcip-absence-from-alberta",
+      "sourceName": "Government of Alberta: Leaving Alberta, AHCIP absence",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "3d8b86045405",
+      "value": "183",
+      "context": "Quebec uses a calendar year and a 183-day absence test.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ramq.gouv.qc.ca/en/citizens/health-insurance/know-eligibility-conditions",
+      "sourceName": "RAMQ: Eligibility conditions",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "da74f82f2cca",
+      "value": "$400",
+      "context": "Ontario prints $400 and $200 a day.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/ohip-coverage-while-outside-canada",
+      "sourceName": "Government of Ontario: OHIP coverage while outside Canada",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "db0acd4c17d0",
+      "value": "$200",
+      "context": "Ontario prints $400 and $200 a day.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/ohip-coverage-while-outside-canada",
+      "sourceName": "Government of Ontario: OHIP coverage while outside Canada",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "6cfd43bef63a",
+      "value": "$75.00",
+      "context": "British Columbia prints $75.00 a day.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/health/health-drug-coverage/msp/bc-residents/benefits/services-covered-by-msp/medical-benefits/medical-benefits-outside-of-british-columbia",
+      "sourceName": "Government of British Columbia: Medical benefits outside B.C.",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "f9a30712e97f",
+      "value": "$525",
+      "context": "Nova Scotia prints up to $525 a day.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.novascotia.ca/healthcare-coverage-outside-canada-health-card",
+      "sourceName": "Government of Nova Scotia: Healthcare coverage outside Canada",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "e77b45f054dc",
+      "value": "153",
+      "context": "Ontario Be physically present 153 days in any 12-month period.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
+      "sourceName": "Government of Ontario: Apply for OHIP and get a health card",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "fe20fc2eb6f3",
+      "value": "12",
+      "context": "Ontario Be physically present 153 days in any 12-month period.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
+      "sourceName": "Government of Ontario: Apply for OHIP and get a health card",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "15b96ddabeb7",
+      "value": "212",
+      "context": "More than 212 days outside Ontario in any 12-month period may mean reapplying.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
+      "sourceName": "Government of Ontario: Apply for OHIP and get a health card",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "6495edbbc92e",
+      "value": "12",
+      "context": "More than 212 days outside Ontario in any 12-month period may mean reapplying.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
+      "sourceName": "Government of Ontario: Apply for OHIP and get a health card",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "c3cadec07246",
+      "value": "12",
+      "context": "Outside Canada for more than 7 months in any 12-month period, you can keep OHIP for up to 2 years if Ontario stays your primary home and you were in Ontario at least 153 days in each of the two 12-month periods before you leave.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/ohip-coverage-while-outside-canada",
+      "sourceName": "Government of Ontario: OHIP coverage while outside Canada",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Outside-Canada page, not the apply page: more than 7 months in any 12-month period, keep OHIP up to 2 years if Ontario is the primary home and the person was in Ontario 153 days in each of the two 12-month periods before leaving."
+      }
+    },
+    {
+      "id": "d6507dc4c99e",
+      "value": "153",
+      "context": "Outside Canada for more than 7 months in any 12-month period, you can keep OHIP for up to 2 years if Ontario stays your primary home and you were in Ontario at least 153 days in each of the two 12-month periods before you leave.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/ohip-coverage-while-outside-canada",
+      "sourceName": "Government of Ontario: OHIP coverage while outside Canada",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Outside-Canada page, not the apply page: more than 7 months in any 12-month period, keep OHIP up to 2 years if Ontario is the primary home and the person was in Ontario 153 days in each of the two 12-month periods before leaving."
+      }
+    },
+    {
+      "id": "527f6eeb8582",
+      "value": "$50",
+      "context": "Outpatient: the lesser of $50 (Canadian) a day or the hospital's bill.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/ohip-coverage-while-outside-canada",
+      "sourceName": "Government of Ontario: OHIP coverage while outside Canada",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "a3ea7a8fc4bb",
+      "value": "$400",
+      "context": "Inpatient: up to $400 (Canadian) a day in an operating room, coronary care, intensive care, or a neonatal or pediatric special-care unit, and $200 (Canadian) a day for lower levels of care.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/ohip-coverage-while-outside-canada",
+      "sourceName": "Government of Ontario: OHIP coverage while outside Canada",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "afb3dc1b790f",
+      "value": "$200",
+      "context": "Inpatient: up to $400 (Canadian) a day in an operating room, coronary care, intensive care, or a neonatal or pediatric special-care unit, and $200 (Canadian) a day for lower levels of care.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/ohip-coverage-while-outside-canada",
+      "sourceName": "Government of Ontario: OHIP coverage while outside Canada",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "cc7cad616a09",
+      "value": "$75.00",
+      "context": "MSP limits emergency hospital care outside Canada to a maximum of $75.00 (Canadian) a day.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/health/health-drug-coverage/msp/bc-residents/benefits/services-covered-by-msp/medical-benefits/medical-benefits-outside-of-british-columbia",
+      "sourceName": "Government of British Columbia: Medical benefits outside B.C.",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "fe1b70d3f248",
+      "value": "90",
+      "context": "Physician claims within 90 days of service.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/health/health-drug-coverage/msp/bc-residents/benefits/services-covered-by-msp/medical-benefits/medical-benefits-outside-of-british-columbia",
+      "sourceName": "Government of British Columbia: Medical benefits outside B.C.",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "d587943be1a2",
+      "value": "183",
+      "context": "Alberta Tell AHCIP if you are not, or will not be, physically present for at least 183 days in a 12-month period.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/ahcip-absence-from-alberta",
+      "sourceName": "Government of Alberta: Leaving Alberta, AHCIP absence",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "69d662ca9d31",
+      "value": "12",
+      "context": "Alberta Tell AHCIP if you are not, or will not be, physically present for at least 183 days in a 12-month period.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/ahcip-absence-from-alberta",
+      "sourceName": "Government of Alberta: Leaving Alberta, AHCIP absence",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Alberta absence page: vacation up to 212 days in a 12-month period, contact AHCIP before leaving and on return. The 12-month window is on that page."
+      }
+    },
+    {
+      "id": "90872cb993cf",
+      "value": "212",
+      "context": "A recurring vacation of up to 212 days in a 12-month period might keep coverage if you contact AHCIP before you leave and when you return.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/ahcip-absence-from-alberta",
+      "sourceName": "Government of Alberta: Leaving Alberta, AHCIP absence",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "2a2f39a3b596",
+      "value": "12",
+      "context": "A recurring vacation of up to 212 days in a 12-month period might keep coverage if you contact AHCIP before you leave and when you return.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/ahcip-absence-from-alberta",
+      "sourceName": "Government of Alberta: Leaving Alberta, AHCIP absence",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Alberta absence page: vacation up to 212 days in a 12-month period, contact AHCIP before leaving and on return. The 12-month window is on that page."
+      }
+    },
+    {
+      "id": "580198015355",
+      "value": "$100",
+      "context": "Inpatient hospital services are reimbursed at $100 (Canadian) a day, not including the day of discharge.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/ahcip-coverage-outside-canada",
+      "sourceName": "Government of Alberta: Health care coverage outside Canada",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "0514c89a6ff0",
+      "value": "$50",
+      "context": "Outpatient services are $50 (Canadian) a day, one visit a day.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/ahcip-coverage-outside-canada",
+      "sourceName": "Government of Alberta: Health care coverage outside Canada",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "5b39331709ac",
+      "value": "$100",
+      "context": "Emergency inpatient hospital care is reimbursed up to $100 CAD a day.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.saskatchewan.ca/residents/health/prescription-drug-plans-and-health-coverage/health-benefits-coverage/health-coverage-outside-of-saskatchewan-and-canada",
+      "sourceName": "Government of Saskatchewan: Health coverage outside Saskatchewan and Canada",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "4c6ba8eed5ff",
+      "value": "$50",
+      "context": "Outpatient hospital care is up to $50 CAD a visit, to a maximum of two visits a day.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.saskatchewan.ca/residents/health/prescription-drug-plans-and-health-coverage/health-benefits-coverage/health-coverage-outside-of-saskatchewan-and-canada",
+      "sourceName": "Government of Saskatchewan: Health coverage outside Saskatchewan and Canada",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "b0403d92b0df",
+      "value": "90",
+      "context": "Manitoba Report a temporary absence of 90 days or more in a 12-month period.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/health/mhsip/leavingtemporarily.html",
+      "sourceName": "Government of Manitoba: Leaving Manitoba temporarily",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "0e3fac0b9fc2",
+      "value": "12",
+      "context": "Manitoba Report a temporary absence of 90 days or more in a 12-month period.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/health/mhsip/leavingtemporarily.html",
+      "sourceName": "Government of Manitoba: Leaving Manitoba temporarily",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "75122460c07c",
+      "value": "90",
+      "context": "Vacation outside Canada, for 90 days or more in a 12-month period, may continue coverage for up to seven months if you report it before departure.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/health/mhsip/leavingtemporarily.html",
+      "sourceName": "Government of Manitoba: Leaving Manitoba temporarily",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "9ab86bb71b68",
+      "value": "12",
+      "context": "Vacation outside Canada, for 90 days or more in a 12-month period, may continue coverage for up to seven months if you report it before departure.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/health/mhsip/leavingtemporarily.html",
+      "sourceName": "Government of Manitoba: Leaving Manitoba temporarily",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "13cbf0688617",
+      "value": "183",
+      "context": "Quebec A person settled in Quebec must not be absent 183 days or more, consecutive or not, in a calendar year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ramq.gouv.qc.ca/en/citizens/health-insurance/know-eligibility-conditions",
+      "sourceName": "RAMQ: Eligibility conditions",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "7371e3b76e0b",
+      "value": "21",
+      "context": "The departure day, the return day, and absences of 21 consecutive days or less are not counted.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ramq.gouv.qc.ca/en/citizens/health-insurance/know-eligibility-conditions",
+      "sourceName": "RAMQ: Eligibility conditions",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "7dc15d920b39",
+      "value": "100",
+      "context": "Sudden illness or accident : hospital services up to 100 Canadian dollars a day of hospitalization, and up to 50 Canadian dollars a day for care at a hospital outpatient clinic.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ramq.gouv.qc.ca/en/citizens/absence-quebec/know-which-services-are-covered-outside-quebec",
+      "sourceName": "RAMQ: Services covered outside Quebec",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "57f2f02d397e",
+      "value": "50",
+      "context": "Sudden illness or accident : hospital services up to 100 Canadian dollars a day of hospitalization, and up to 50 Canadian dollars a day for care at a hospital outpatient clinic.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ramq.gouv.qc.ca/en/citizens/absence-quebec/know-which-services-are-covered-outside-quebec",
+      "sourceName": "RAMQ: Services covered outside Quebec",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "6d8078c8c785",
+      "value": "220",
+      "context": "Hemodialysis, with the required medication, is up to 220 Canadian dollars a treatment.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ramq.gouv.qc.ca/en/citizens/absence-quebec/know-which-services-are-covered-outside-quebec",
+      "sourceName": "RAMQ: Services covered outside Quebec",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "c5c6be2f0705",
+      "value": "90",
+      "context": "Contact MSI if you will be away more than 90 days.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.novascotia.ca/temporary-absence-nova-scotia-health-card",
+      "sourceName": "Government of Nova Scotia: Temporary absence",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "05463ff3ae58",
+      "value": "90",
+      "context": "The same page also says someone who moved from outside Canada must live in Nova Scotia at least 90 days before an absence of up to 6 months, and at least 183 days before an absence of up to 12 months.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.novascotia.ca/temporary-absence-nova-scotia-health-card",
+      "sourceName": "Government of Nova Scotia: Temporary absence",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "d2437ff7d33f",
+      "value": "183",
+      "context": "The same page also says someone who moved from outside Canada must live in Nova Scotia at least 90 days before an absence of up to 6 months, and at least 183 days before an absence of up to 12 months.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.novascotia.ca/temporary-absence-nova-scotia-health-card",
+      "sourceName": "Government of Nova Scotia: Temporary absence",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "0602571a2d78",
+      "value": "12",
+      "context": "The same page also says someone who moved from outside Canada must live in Nova Scotia at least 90 days before an absence of up to 6 months, and at least 183 days before an absence of up to 12 months.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.novascotia.ca/temporary-absence-nova-scotia-health-card",
+      "sourceName": "Government of Nova Scotia: Temporary absence",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "aad81ef04cd7",
+      "value": "$525",
+      "context": "Emergency inpatient services for an accident or sudden illness are reimbursed up to $525 (Canadian) a day, plus 50% of ancillary inpatient fees.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.novascotia.ca/healthcare-coverage-outside-canada-health-card",
+      "sourceName": "Government of Nova Scotia: Healthcare coverage outside Canada",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "c8c8db83cbae",
+      "value": "50%",
+      "context": "Emergency inpatient services for an accident or sudden illness are reimbursed up to $525 (Canadian) a day, plus 50% of ancillary inpatient fees.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.novascotia.ca/healthcare-coverage-outside-canada-health-card",
+      "sourceName": "Government of Nova Scotia: Healthcare coverage outside Canada",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "ab7274aafea7",
+      "value": "84",
+      "context": "New Brunswick Regulation 84-20 treats a vacation or visit as a temporary absence only when it does not exceed 212 days in a 12-month period.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws.gnb.ca/en/document/cr/84-20",
+      "sourceName": "New Brunswick Regulation 84-20",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "0314c368a3ad",
+      "value": "212",
+      "context": "New Brunswick Regulation 84-20 treats a vacation or visit as a temporary absence only when it does not exceed 212 days in a 12-month period.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws.gnb.ca/en/document/cr/84-20",
+      "sourceName": "New Brunswick Regulation 84-20",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "42100d9d6dd4",
+      "value": "12",
+      "context": "New Brunswick Regulation 84-20 treats a vacation or visit as a temporary absence only when it does not exceed 212 days in a 12-month period.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws.gnb.ca/en/document/cr/84-20",
+      "sourceName": "New Brunswick Regulation 84-20",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "d930468410b7",
+      "value": "182",
+      "context": "A business engagement uses 182 days in a 12-month period.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws.gnb.ca/en/document/cr/84-20",
+      "sourceName": "New Brunswick Regulation 84-20",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "37dffcbb8096",
+      "value": "12",
+      "context": "A business engagement uses 182 days in a 12-month period.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws.gnb.ca/en/document/cr/84-20",
+      "sourceName": "New Brunswick Regulation 84-20",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "de955ed96c5e",
+      "value": "84",
+      "context": "Hospital regulation 84-167 uses the same 212-day vacation line and the same 182-day business line.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws.gnb.ca/en/document/cr/84-167",
+      "sourceName": "New Brunswick Regulation 84-167",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "a75caa8ac312",
+      "value": "212",
+      "context": "Hospital regulation 84-167 uses the same 212-day vacation line and the same 182-day business line.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws.gnb.ca/en/document/cr/84-167",
+      "sourceName": "New Brunswick Regulation 84-167",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "ebc8549a87d3",
+      "value": "182",
+      "context": "Hospital regulation 84-167 uses the same 212-day vacation line and the same 182-day business line.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws.gnb.ca/en/document/cr/84-167",
+      "sourceName": "New Brunswick Regulation 84-167",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "74404bc2a5e4",
+      "value": "84",
+      "context": "Regulation 84-167 pays $100 a day for inpatient services rendered outside Canada, and $50 a day for outpatient services rendered outside Canada, at an approved acute general hospital.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws.gnb.ca/en/document/cr/84-167",
+      "sourceName": "New Brunswick Regulation 84-167",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "4649902e32a4",
+      "value": "$100",
+      "context": "Regulation 84-167 pays $100 a day for inpatient services rendered outside Canada, and $50 a day for outpatient services rendered outside Canada, at an approved acute general hospital.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws.gnb.ca/en/document/cr/84-167",
+      "sourceName": "New Brunswick Regulation 84-167",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Regulation 84-167 says one hundred dollars per day inpatient and fifty dollars per day outpatient for services rendered outside Canada. The post writes those amounts with a dollar sign."
+      }
+    },
+    {
+      "id": "0a201a1c4318",
+      "value": "$50",
+      "context": "Regulation 84-167 pays $100 a day for inpatient services rendered outside Canada, and $50 a day for outpatient services rendered outside Canada, at an approved acute general hospital.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws.gnb.ca/en/document/cr/84-167",
+      "sourceName": "New Brunswick Regulation 84-167",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Regulation 84-167 says one hundred dollars per day inpatient and fifty dollars per day outpatient for services rendered outside Canada. The post writes those amounts with a dollar sign."
+      }
+    },
+    {
+      "id": "d6ac47457e1d",
+      "value": "153",
+      "context": "Northwest Territories \"Ordinarily present\" means physically present at least 153 days in each calendar year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.hss.gov.nt.ca/en/services/nwt-health-care-plan/general-information-residents",
+      "sourceName": "Northwest Territories: General information for residents",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "27fdc1131d5d",
+      "value": "90",
+      "context": "Tell the administration office if you will be out more than 90 days at a time, using the temporary-absence form.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.hss.gov.nt.ca/en/services/nwt-health-care-plan/general-information-residents",
+      "sourceName": "Northwest Territories: General information for residents",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "4343cc871f30",
+      "value": "153",
+      "context": "The snowbird line on that form asks for a tax-return copy and a statutory declaration that you are physically present at least 153 days a year and have not established residency elsewhere.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.hss.gov.nt.ca/en/services/applying-temporary-absence-nwt",
+      "sourceName": "Northwest Territories: Temporary absence",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "99437d03f4e8",
+      "value": "$1700.00",
+      "context": "The page's own example, which it says can change, is a US emergency outpatient bill of $1700.00 reimbursed at $287.00, and a US physician bill of $300.00 reimbursed at the fee-schedule amount of $90.60.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.nu.ca/en/health/travelling-outside-canada",
+      "sourceName": "Government of Nunavut: Travelling outside of Canada",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Nunavut travelling page's own worked example, which the page says can change. Not a standing daily cap."
+      }
+    },
+    {
+      "id": "c5ceb0356182",
+      "value": "$287.00",
+      "context": "The page's own example, which it says can change, is a US emergency outpatient bill of $1700.00 reimbursed at $287.00, and a US physician bill of $300.00 reimbursed at the fee-schedule amount of $90.60.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.nu.ca/en/health/travelling-outside-canada",
+      "sourceName": "Government of Nunavut: Travelling outside of Canada",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Nunavut travelling page's own worked example, which the page says can change. Not a standing daily cap."
+      }
+    },
+    {
+      "id": "4ccd0845f07b",
+      "value": "$300.00",
+      "context": "The page's own example, which it says can change, is a US emergency outpatient bill of $1700.00 reimbursed at $287.00, and a US physician bill of $300.00 reimbursed at the fee-schedule amount of $90.60.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.nu.ca/en/health/travelling-outside-canada",
+      "sourceName": "Government of Nunavut: Travelling outside of Canada",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Nunavut travelling page's own worked example, which the page says can change. Not a standing daily cap."
+      }
+    },
+    {
+      "id": "9fbd6b1f16cb",
+      "value": "$90.60",
+      "context": "The page's own example, which it says can change, is a US emergency outpatient bill of $1700.00 reimbursed at $287.00, and a US physician bill of $300.00 reimbursed at the fee-schedule amount of $90.60.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.nu.ca/en/health/travelling-outside-canada",
+      "sourceName": "Government of Nunavut: Travelling outside of Canada",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Nunavut travelling page's own worked example, which the page says can change. Not a standing daily cap."
+      }
+    },
+    {
+      "id": "d28b2126f739",
+      "value": "212",
+      "context": "Ontario's 212-day reapplication line and Quebec's 183-day calendar-year test are not the same count.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
+      "sourceName": "Government of Ontario: Apply for OHIP and get a health card",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "af70ee7ebb23",
+      "value": "183",
+      "context": "Ontario's 212-day reapplication line and Quebec's 183-day calendar-year test are not the same count.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ramq.gouv.qc.ca/en/citizens/health-insurance/know-eligibility-conditions",
+      "sourceName": "RAMQ: Eligibility conditions",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "07db8162680b",
+      "value": "$525",
+      "context": "Nova Scotia prints up to $525 a day for emergency inpatient care.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.novascotia.ca/healthcare-coverage-outside-canada-health-card",
+      "sourceName": "Government of Nova Scotia: Healthcare coverage outside Canada",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "59675a6ba010",
+      "value": "$200",
+      "context": "The winter illustration below is labelled arithmetic on Ontario's $200 lower-level inpatient rate, not a second province's bill.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/ohip-coverage-while-outside-canada",
+      "sourceName": "Government of Ontario: OHIP coverage while outside Canada",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "04f311b9878c",
+      "value": "$200",
+      "context": "OHIP's own amounts are the $200 rate, the $400 rate and the $50 rate and the 212-day line .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/ohip-coverage-while-outside-canada",
+      "sourceName": "Government of Ontario: OHIP coverage while outside Canada",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "d11eee8b864b",
+      "value": "$400",
+      "context": "OHIP's own amounts are the $200 rate, the $400 rate and the $50 rate and the 212-day line .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/ohip-coverage-while-outside-canada",
+      "sourceName": "Government of Ontario: OHIP coverage while outside Canada",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "e8397eb2b867",
+      "value": "$50",
+      "context": "OHIP's own amounts are the $200 rate, the $400 rate and the $50 rate and the 212-day line .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/ohip-coverage-while-outside-canada",
+      "sourceName": "Government of Ontario: OHIP coverage while outside Canada",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "ae6d1a831b24",
+      "value": "212",
+      "context": "OHIP's own amounts are the $200 rate, the $400 rate and the $50 rate and the 212-day line .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
+      "sourceName": "Government of Ontario: Apply for OHIP and get a health card",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "fe1a5c85c1e2",
+      "value": "December 1, 2026",
+      "context": "Illustration only: an Ontario couple away from December 1, 2026 through May 31, 2027",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Labelled illustration dates, extra days, or hospital bill. Not an OHIP figure."
+      }
+    },
+    {
+      "id": "23aa437c903f",
+      "value": "May 31, 2027",
+      "context": "Illustration only: an Ontario couple away from December 1, 2026 through May 31, 2027",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Labelled illustration dates, extra days, or hospital bill. Not an OHIP figure."
+      }
+    },
+    {
+      "id": "0e17dc29e100",
+      "value": "December 1, 2026",
+      "context": "They leave on December 1, 2026 and return on May 31, 2027.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Labelled illustration dates, extra days, or hospital bill. Not an OHIP figure."
+      }
+    },
+    {
+      "id": "cd9c2e8b6f03",
+      "value": "May 31, 2027",
+      "context": "They leave on December 1, 2026 and return on May 31, 2027.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Labelled illustration dates, extra days, or hospital bill. Not an OHIP figure."
+      }
+    },
+    {
+      "id": "10920a578059",
+      "value": "182",
+      "context": "Counting both of those dates, that is 182 days outside Ontario.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Inclusive calendar days from 2026-12-01 through 2027-05-31. recheck.py: (date(2027,5,31)-date(2026,12,1)).days+1 = 182. 2027 is not a leap year."
+      }
+    },
+    {
+      "id": "1f3d853298e3",
+      "value": "212",
+      "context": "Ontario says that more than 212 days outside Ontario in any 12-month period may mean reapplying. 182 is not more than 212.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
+      "sourceName": "Government of Ontario: Apply for OHIP and get a health card",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "6c0bfa34c25f",
+      "value": "12",
+      "context": "Ontario says that more than 212 days outside Ontario in any 12-month period may mean reapplying. 182 is not more than 212.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
+      "sourceName": "Government of Ontario: Apply for OHIP and get a health card",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "38d009e95680",
+      "value": "182",
+      "context": "Ontario says that more than 212 days outside Ontario in any 12-month period may mean reapplying. 182 is not more than 212.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Inclusive calendar days from 2026-12-01 through 2027-05-31. recheck.py: (date(2027,5,31)-date(2026,12,1)).days+1 = 182. 2027 is not a leap year."
+      }
+    },
+    {
+      "id": "4a2b06a003de",
+      "value": "30",
+      "context": "The difference, 30 days, is our subtraction.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "212 minus 182 = 30, room under the OHIP reapplication line if no other day outside Ontario falls in the same 12 months. recheck.py."
+      }
+    },
+    {
+      "id": "4f3668814b6c",
+      "value": "12",
+      "context": "It is the room left in that window if no other day outside Ontario falls inside the same 12 months.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
+      "sourceName": "Government of Ontario: Apply for OHIP and get a health card",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "e64a2b850901",
+      "value": "31",
+      "context": "A further 31 days outside Ontario in that window would total 213 days, which is past the line the apply page prints.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Labelled illustration dates, extra days, or hospital bill. Not an OHIP figure."
+      }
+    },
+    {
+      "id": "d0fbd02fea93",
+      "value": "213",
+      "context": "A further 31 days outside Ontario in that window would total 213 days, which is past the line the apply page prints.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "182 + 31 = 213, which is past the 212-day line the apply page prints. recheck.py."
+      }
+    },
+    {
+      "id": "fe680a671334",
+      "value": "12",
+      "context": "This box does not decide which 12 months OHIP will use.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
+      "sourceName": "Government of Ontario: Apply for OHIP and get a health card",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "68e1b6b975ed",
+      "value": "$200",
+      "context": "OHIP pays up to $200 (Canadian) a day for that lower level.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/ohip-coverage-while-outside-canada",
+      "sourceName": "Government of Ontario: OHIP coverage while outside Canada",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "76b66fa99fbf",
+      "value": "$800",
+      "context": "Four days at that cap is $800.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "4 days times the $200 lower-level inpatient cap = 800. recheck.py."
+      }
+    },
+    {
+      "id": "950315e22966",
+      "value": "$36,000",
+      "context": "The illustration hospital bill is $36,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Labelled illustration dates, extra days, or hospital bill. Not an OHIP figure."
+      }
+    },
+    {
+      "id": "62fe4fe56bc1",
+      "value": "$35,200",
+      "context": "OHIP does not pay the other $35,200 of that illustration bill.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Illustration bill 36000 minus 800 = 35200. recheck.py. The bill is an example, the subtraction is ours."
+      }
+    },
+    {
+      "id": "626cd53d5d37",
+      "value": "$50",
+      "context": "If the same episode had been an outpatient day, the page's outpatient cap is $50 (Canadian) a day, or the hospital's bill if that bill is smaller.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/ohip-coverage-while-outside-canada",
+      "sourceName": "Government of Ontario: OHIP coverage while outside Canada",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "ccaf780ffb7c",
+      "value": "$50",
+      "context": "That $50 is not added on top of the $800.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/ohip-coverage-while-outside-canada",
+      "sourceName": "Government of Ontario: OHIP coverage while outside Canada",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "4b785c3e5434",
+      "value": "$800",
+      "context": "That $50 is not added on top of the $800.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "4 days times the $200 lower-level inpatient cap = 800. recheck.py."
+      }
+    },
+    {
+      "id": "b137bac43439",
+      "value": "153",
+      "context": "It requires the 153-day history in each of the two 12-month periods before departure, Ontario as the primary home, and paperwork before you leave.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/ohip-coverage-while-outside-canada",
+      "sourceName": "Government of Ontario: OHIP coverage while outside Canada",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Outside-Canada page, not the apply page: more than 7 months in any 12-month period, keep OHIP up to 2 years if Ontario is the primary home and the person was in Ontario 153 days in each of the two 12-month periods before leaving."
+      }
+    },
+    {
+      "id": "ec0a22cf71b9",
+      "value": "12",
+      "context": "It requires the 153-day history in each of the two 12-month periods before departure, Ontario as the primary home, and paperwork before you leave.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/ohip-coverage-while-outside-canada",
+      "sourceName": "Government of Ontario: OHIP coverage while outside Canada",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Outside-Canada page, not the apply page: more than 7 months in any 12-month period, keep OHIP up to 2 years if Ontario is the primary home and the person was in Ontario 153 days in each of the two 12-month periods before leaving."
+      }
+    },
+    {
+      "id": "c2a3ec57e24c",
+      "value": "212",
+      "context": "A couple who simply stays past 212 days has not used that permission.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
+      "sourceName": "Government of Ontario: Apply for OHIP and get a health card",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "7fa11962f6c6",
+      "value": "21",
+      "context": "RAMQ does not count the departure day, the return day, or a trip of 21 consecutive days or less.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ramq.gouv.qc.ca/en/citizens/health-insurance/know-eligibility-conditions",
+      "sourceName": "RAMQ: Eligibility conditions",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "5b0f0b0a3d3b",
+      "value": "21",
+      "context": "A single stay from December through May is not a 21-day trip, so those days are in the calendar-year tally.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ramq.gouv.qc.ca/en/citizens/health-insurance/know-eligibility-conditions",
+      "sourceName": "RAMQ: Eligibility conditions",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "54cc72957121",
+      "value": "212",
+      "context": "A Quebec card is not saved by an Ontario 212-day sentence.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
+      "sourceName": "Government of Ontario: Apply for OHIP and get a health card",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "60701ecba524",
+      "value": "$75",
+      "context": "Do not read a $75 or $400 out-of-country line as the amount another Canadian hospital will be paid.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/health/health-drug-coverage/msp/bc-residents/benefits/services-covered-by-msp/medical-benefits/medical-benefits-outside-of-british-columbia",
+      "sourceName": "Government of British Columbia: Medical benefits outside B.C.",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "bce2bdf18334",
+      "value": "$400",
+      "context": "Do not read a $75 or $400 out-of-country line as the amount another Canadian hospital will be paid.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/ohip-coverage-while-outside-canada",
+      "sourceName": "Government of Ontario: OHIP coverage while outside Canada",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "185aec1c1701",
+      "value": "212",
+      "context": "A six-month winter can sit under Ontario's 212-day line, and it is not automatic.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
+      "sourceName": "Government of Ontario: Apply for OHIP and get a health card",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "f9fcb8f084ed",
+      "value": "212",
+      "context": "The apply page says more than 212 days outside Ontario in any 12-month period may mean reapplying, and you must still be physically present 153 days in any 12-month period.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
+      "sourceName": "Government of Ontario: Apply for OHIP and get a health card",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "268ee18b05cf",
+      "value": "12",
+      "context": "The apply page says more than 212 days outside Ontario in any 12-month period may mean reapplying, and you must still be physically present 153 days in any 12-month period.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
+      "sourceName": "Government of Ontario: Apply for OHIP and get a health card",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "38d487366e0d",
+      "value": "153",
+      "context": "The apply page says more than 212 days outside Ontario in any 12-month period may mean reapplying, and you must still be physically present 153 days in any 12-month period.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
+      "sourceName": "Government of Ontario: Apply for OHIP and get a health card",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "a3bc0ef51316",
+      "value": "182",
+      "context": "The labelled couple above uses 182 days and has 30 days of room only if they have no other absence.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Inclusive calendar days from 2026-12-01 through 2027-05-31. recheck.py: (date(2027,5,31)-date(2026,12,1)).days+1 = 182. 2027 is not a leap year."
+      }
+    },
+    {
+      "id": "6478e0cd2178",
+      "value": "30",
+      "context": "The labelled couple above uses 182 days and has 30 days of room only if they have no other absence.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "212 minus 182 = 30, room under the OHIP reapplication line if no other day outside Ontario falls in the same 12 months. recheck.py."
+      }
+    },
+    {
+      "id": "9419c56a8401",
+      "value": "$200",
+      "context": "Lower-level inpatient care is up to $200 (Canadian) a day.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/ohip-coverage-while-outside-canada",
+      "sourceName": "Government of Ontario: OHIP coverage while outside Canada",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "091e98cd1790",
+      "value": "$400",
+      "context": "Operating-room, coronary, intensive, neonatal and pediatric special care are up to $400 (Canadian) a day.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/ohip-coverage-while-outside-canada",
+      "sourceName": "Government of Ontario: OHIP coverage while outside Canada",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "e03acba166c0",
+      "value": "$50",
+      "context": "Outpatient hospital care is up to $50 (Canadian) a day.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/ohip-coverage-while-outside-canada",
+      "sourceName": "Government of Ontario: OHIP coverage while outside Canada",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "00af8596c976",
+      "value": "183",
+      "context": "Why do Quebec's 183 days feel shorter than a calendar half-year?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ramq.gouv.qc.ca/en/citizens/health-insurance/know-eligibility-conditions",
+      "sourceName": "RAMQ: Eligibility conditions",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "ac8a2ec29249",
+      "value": "21",
+      "context": "RAMQ does not count trips of 21 consecutive days or less, or the departure and return days.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ramq.gouv.qc.ca/en/citizens/health-insurance/know-eligibility-conditions",
+      "sourceName": "RAMQ: Eligibility conditions",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "42b439ee52d8",
+      "value": "183",
+      "context": "Crossing 183 days of counted absence can cost eligibility for the entire calendar year, with services from that year to repay.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ramq.gouv.qc.ca/en/citizens/health-insurance/know-eligibility-conditions",
+      "sourceName": "RAMQ: Eligibility conditions",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "a2cf223f03f3",
+      "value": "$525",
+      "context": "Do not borrow Nova Scotia's $525 or British Columbia's $75.00 .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.novascotia.ca/healthcare-coverage-outside-canada-health-card",
+      "sourceName": "Government of Nova Scotia: Healthcare coverage outside Canada",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    },
+    {
+      "id": "bec481c7210d",
+      "value": "$75.00",
+      "context": "Do not borrow Nova Scotia's $525 or British Columbia's $75.00 .",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/health/health-drug-coverage/msp/bc-residents/benefits/services-covered-by-msp/medical-benefits/medical-benefits-outside-of-british-columbia",
+      "sourceName": "Government of British Columbia: Medical benefits outside B.C.",
+      "asOf": "2026-12-09",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-09",
+        "verifier": "cloud checker 2026-12-09 b (fresh, not the drafter)",
+        "note": "Cited page states this value for the same program and period, read 2026-12-09."
+      }
+    }
+  ]
+}

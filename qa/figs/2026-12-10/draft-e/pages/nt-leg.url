@@ -1,0 +1,23 @@
+url: https://www.maca.gov.nt.ca/en/services/consumer-affairs/consumer-affairs-legislation
+http_status: 200
+fetched_at: 2026-12-10T12:28:52Z
+bytes: 2969
+method: google-chrome --headless=new --dump-dom; status via curl -sI -L
+--- curl headers ---
+HTTP/1.1 200 OK
+Strict-Transport-Security: max-age=15768000
+Server: nginx/1.20.1
+Date: Thu, 10 Dec 2026 12:28:53 GMT
+Content-Type: text/html; charset=utf-8
+Expires: Sun, 19 Nov 1978 05:00:00 GMT
+Cache-Control: no-cache, must-revalidate
+Content-Language: en
+X-Frame-Options: SAMEORIGIN, SAMEORIGIN
+X-Content-Type-Options: nosniff
+X-UA-Compatible: IE=edge
+Strict-Transport-Security: max-age=31536000
+X-Content-Type-Options: nosniff
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Connection: keep-alive
+
+

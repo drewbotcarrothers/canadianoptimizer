@@ -1,0 +1,24 @@
+{
+  "slug": "provincial-drug-plans-canada",
+  "title": "Provincial Drug Plans in Canada: Who's Covered and What You Pay",
+  "family": "core",
+  "category": "insurance",
+  "subcategory": "health-dental",
+  "targetQuery": "provincial drug plan canada",
+  "secondaryQueries": [
+    "OHIP+ vs Trillium Drug Program",
+    "Fair PharmaCare deductible",
+    "RAMQ public prescription drug insurance",
+    "do I have to use private drug insurance first"
+  ],
+  "infoGain": "A December 9, 2026 table with one row per province and territory, using only deductibles, co-payments and private-plan rules printed on that government's page, plus a labelled Ontario Trillium illustration at about 4 percent of a $40,000 line 23600 income.",
+  "money": false,
+  "offers": [],
+  "ebook": "insurance-guide",
+  "publishDate": "2026-12-09",
+  "agentChecks": {
+    "2a": { "pass": true, "by": "cloud checker 2026-12-09 a (fresh)", "on": "2026-12-09", "note": "The opening and every question heading start with the direct answer." },
+    "4a": { "pass": true, "by": "cloud checker 2026-12-09 a (fresh)", "on": "2026-12-09", "note": "No invented quotes, experience, tests or statistics. Trillium, Garcia and RAMQ amounts are labelled as the page's illustration or this article's illustration." },
+    "6a": { "pass": null, "by": "cloud checker 2026-12-09 a (fresh)", "on": "2026-12-09", "note": "Not a money page. No offer markers. Ebook CTA is the Insurance Guide." }
+  }
+}

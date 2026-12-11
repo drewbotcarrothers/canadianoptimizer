@@ -183,6 +183,8 @@ export const insuranceClusterPosts: InsurancePost[] = [
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/overland-flood-insurance-canada/">Overland flood insurance in Canada: what's covered and what isn't</a> &middot; <a href="/blog/condo-insurance-canada/">Condo insurance in Canada: corporation policy versus yours</a></p>
+
     ${footer(published)}
 
 </div>`
@@ -767,7 +769,7 @@ export const insuranceClusterPosts: InsurancePost[] = [
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/ei-sickness-benefits-canada/">EI sickness benefits: eligibility, weeks and how to apply</a></p>
+    <p><strong>Related:</strong> <a href="/blog/ei-sickness-benefits-canada/">EI sickness benefits: eligibility, weeks and how to apply</a> &middot; <a href="/blog/ontario-auto-insurance-accident-benefits-changes/">Ontario auto insurance changes: which accident benefits became optional</a> &middot; <a href="/blog/long-term-disability-benefits-taxable-canada/">Are long-term disability benefits taxable in Canada?</a> &middot; <a href="/blog/short-term-disability-vs-ei-sickness-canada/">Short-term disability vs EI sickness: which pays and when</a></p>
 
     ${footer(published)}
 
@@ -1019,6 +1021,8 @@ export const insuranceClusterPosts: InsurancePost[] = [
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/provincial-drug-plans-canada/">Provincial drug plans: who's covered and what you pay</a> &middot; <a href="/blog/national-pharmacare-canada/">National pharmacare: what the Pharmacare Act covers so far</a> &middot; <a href="/blog/provincial-health-coverage-waiting-period-canada/">Provincial health coverage waiting periods for newcomers and movers</a> &middot; <a href="/blog/snowbird-health-coverage-absence-rules-canada/">How long you can leave Canada and keep provincial health coverage</a></p>
+
     ${footer(published)}
 
 </div>`
@@ -1186,6 +1190,8 @@ export const insuranceClusterPosts: InsurancePost[] = [
         <p>Accident benefits and a personal disability policy can overlap, and the tax treatment does not. The 2026 tax guide is the income side.</p>
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
+
+    <p><strong>Related:</strong> <a href="/blog/ontario-auto-insurance-accident-benefits-changes/">Ontario auto insurance changes: which accident benefits became optional</a> &middot; <a href="/blog/direct-compensation-property-damage-ontario/">Direct compensation (DCPD) in Ontario: how your insurer pays</a></p>
 
     ${footer(published)}
 
@@ -1544,6 +1550,8 @@ export const insuranceClusterPosts: InsurancePost[] = [
         <p>Accident benefits and a disability policy can overlap, and the tax treatment does not. The 2026 tax guide is the income side.</p>
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
+
+    <p><strong>Related:</strong> <a href="/blog/ontario-auto-insurance-accident-benefits-changes/">Ontario auto insurance changes: which accident benefits became optional</a> &middot; <a href="/blog/direct-compensation-property-damage-ontario/">Direct compensation (DCPD) in Ontario: how your insurer pays</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about comparing Canadian auto insurance as of November 11, 2026. It is not a quote, a broker recommendation, or insurance or legal advice. Premiums, discounts, and mandatory coverages differ by province and insurer. Discount ranges quoted are Ontario regulator ranges, not promised savings. Read the declaration and the FSRA or public-insurer page for your province before you decline a benefit.</p>

@@ -854,6 +854,8 @@ export const budgetingClusterPosts: BudgetPost[] = [
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/low-cost-bank-account-canada/">Low-cost and no-cost bank accounts: who qualifies</a> &middot; <a href="/blog/cheque-hold-periods-canada/">How long a bank can hold a cheque</a></p>
+
     ${footer}
 
 </div>`
@@ -1010,6 +1012,8 @@ export const budgetingClusterPosts: BudgetPost[] = [
         <p>What you do with the fee you stopped paying is a tax and savings question. The 2026 tax guide is the return side, not a bank offer.</p>
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
+
+    <p><strong>Related:</strong> <a href="/blog/low-cost-bank-account-canada/">Low-cost and no-cost bank accounts: who qualifies</a> &middot; <a href="/blog/cheque-hold-periods-canada/">How long a bank can hold a cheque</a></p>
 
     ${footer}
 
@@ -1409,7 +1413,7 @@ export const budgetingClusterPosts: BudgetPost[] = [
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/balance-transfer-vs-consolidation-loan-canada/">Balance transfer vs consolidation loan: which costs less?</a></p>
+    <p><strong>Related:</strong> <a href="/blog/balance-transfer-vs-consolidation-loan-canada/">Balance transfer vs consolidation loan: which costs less?</a> &middot; <a href="/blog/debt-management-plan-canada/">Debt management plans: how credit counselling works</a> &middot; <a href="/blog/debt-collection-rules-canada/">Debt collection rules: what collectors can and cannot do</a></p>
 
     ${footer}
 

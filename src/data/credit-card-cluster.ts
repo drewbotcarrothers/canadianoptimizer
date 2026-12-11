@@ -1227,7 +1227,7 @@ export const creditCardClusterPosts: CardPost[] = [
         <li><a href="/blog/travel-medical-insurance-canada/">Travel medical insurance</a></li>
     </ul>
 
-        <p><strong>Related:</strong> <a href="/blog/amex-simplycash-preferred-review/">Amex SimplyCash Preferred review: when the $119.88 fee pays for itself</a> &middot; <a href="/blog/scotiabank-gold-american-express-review/">Scotiabank Gold American Express review</a></p>
+        <p><strong>Related:</strong> <a href="/blog/amex-simplycash-preferred-review/">Amex SimplyCash Preferred review: when the $119.88 fee pays for itself</a> &middot; <a href="/blog/scotiabank-gold-american-express-review/">Scotiabank Gold American Express review</a> &middot; <a href="/blog/snowbird-health-coverage-absence-rules-canada/">How long you can leave Canada and keep provincial health coverage</a></p>
 
     <div class="cta-section">
         <p><strong>The certificate is the product. The metal card is the packaging.</strong></p>
@@ -1596,6 +1596,8 @@ export const creditCardClusterPosts: CardPost[] = [
     </div>
 
     <p><strong>Related:</strong> <a href="/blog/balance-transfer-vs-consolidation-loan-canada/">Balance transfer vs consolidation loan: which costs less?</a></p>
+
+    <p><strong>Related:</strong> <a href="/blog/credit-card-grace-period-canada/">Credit card grace period: how the 21-day rule works</a> &middot; <a href="/blog/credit-card-minimum-payment-canada/">Credit card minimum payments: rules and real payoff time</a></p>
 
     ${footer('September 27, 2026', 'October 30, 2026')}
 

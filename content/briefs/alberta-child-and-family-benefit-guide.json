@@ -1,0 +1,24 @@
+{
+  "slug": "alberta-child-and-family-benefit-guide",
+  "title": "Alberta Child and Family Benefit: 2026–27 Amounts and How It's Paid",
+  "family": "core",
+  "category": "government-benefits",
+  "subcategory": "provincial-programs",
+  "targetQuery": "alberta child and family benefit",
+  "secondaryQueries": [
+    "alberta child and family benefit amount",
+    "alberta child and family benefit payment dates",
+    "ACFB working component",
+    "alberta child and family benefit income threshold"
+  ],
+  "infoGain": "A labelled worked example for one illustration Alberta family with two children, family employment income of $6,760 and adjusted family net income of $20,000, computing the base component plus the 15 percent working-component phase-in from the printed rules, plus a dated parameters table. The phase-out percentage above $28,116 and $47,115 is stated as not published.",
+  "money": false,
+  "offers": [],
+  "ebook": "government-benefits-guide",
+  "publishDate": "2026-12-11",
+  "agentChecks": {
+    "2a": { "pass": true, "by": "cloud checker 2026-12-11 b (fresh)", "on": "2026-12-11", "note": "The opening paragraph states the two-child July 2026 to June 2027 maximums and that the benefit is paid in four instalments. Each question H2 and each FAQ answer opens with the direct answer, including that the phase-out percentage is not published." },
+    "4a": { "pass": true, "by": "cloud checker 2026-12-11 b (fresh)", "on": "2026-12-11", "note": "No invented quotes, experience, tests or statistics, and no first-person experience. The $6,760 and $20,000 incomes are labelled as an illustration. Shared-custody 40%, 50% and 60% are sourced to guide T4114, not treated as example amounts. No phase-out rate was estimated." },
+    "6a": { "pass": true, "by": "cloud checker 2026-12-11 b (fresh)", "on": "2026-12-11", "note": "Not a money page. No offers, no comparison picks, no affiliate markers. Ebook CTA is the live Government Benefits Guide." }
+  }
+}

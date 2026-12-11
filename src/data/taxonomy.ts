@@ -583,8 +583,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "The guides in this hub explain how the layers stack, how to read take-home pay by province, why a bonus or severance cheque looks over-taxed at source and then settles on the return, and when the alternative minimum tax applies. Every rate is tied to the CRA or the province's own page for the tax year named, and the income tax calculator lets you run your own numbers.",
       "Read this hub before the account and credit hubs: once you know your marginal rate, the RRSP-versus-TFSA question and the value of each credit become arithmetic instead of opinion.",
     ],
-    decisions: ["What is my marginal tax rate in my province?", "How much of a raise or bonus do I actually keep?", "Why was so much withheld from my bonus or severance?", "Could the alternative minimum tax apply to me?"],
-    startHere: ["federal-tax-brackets", "provincial-tax-rates", "canada-income-tax-calculator", "salary-after-tax-by-province-canada"],
+    decisions: ["What is my marginal tax rate in my province?", "How much of a raise or bonus do I actually keep?", "Why was so much withheld from my bonus or severance?", "Could the alternative minimum tax apply to me?", "What is the basic personal amount worth on my return?", "Does the Quebec abatement reduce my federal tax?"],
+    startHere: ["basic-personal-amount-canada", "quebec-abatement-canada", "federal-tax-brackets", "provincial-tax-rates", "canada-income-tax-calculator", "salary-after-tax-by-province-canada"],
   },
   "taxes/credits-deductions": {
     intro: [
@@ -646,8 +646,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "These pages are reference material for filing season. If you need the strategy behind a form — whether to claim, when to file, what it costs you — follow the link at the top of each guide to the hub where that decision lives.",
       "New form guides are added a few at a time, so check back during filing season.",
     ],
-    decisions: ["Which line or form does this amount go on?", "What does each box on this slip mean?", "Which mistakes on this form trigger a CRA letter?", "Where is the official form on Canada.ca?"],
-    startHere: [],
+    decisions: ["Which line or form does this amount go on?", "What does each box on this slip mean?", "Which T4 box is income, and which box is already inside it?", "Which T4A code is a pension, a fee for services, or a scholarship?", "Where is the official form on Canada.ca?"],
+    startHere: ["t4-slip-explained-canada", "t4a-slip-explained-canada"],
   },
   "real-estate/first-time-buyers": {
     intro: [
@@ -655,8 +655,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the first-time buyer guide, then the FHSA sequencing and HBP guides. The rent versus buy calculator and decision guide help you test whether buying makes sense at all at today's prices. Each program is linked to the CRA, CMHC or provincial page that sets it, with the year named.",
       "Closing costs and land transfer tax have their own hub, and mortgages have theirs.",
     ],
-    decisions: ["Should I use the FHSA, the HBP or both?", "What order do I save, qualify and buy in?", "Which first-time buyer rebates apply to me?", "Does buying beat renting for me?", "How much house can I afford on my income?", "Can a relative gift the down payment, and what letter does the lender need?"],
-    startHere: ["gifted-down-payment-canada", "first-time-home-buyer-guide-canada", "how-much-house-can-i-afford-canada", "fhsa-home-purchase-sequencing-canada", "home-buyers-plan-hbp-guide", "rent-vs-buy-decision-canada", "first-time-home-buyers-gst-rebate"],
+    decisions: ["Should I use the FHSA, the HBP or both?", "What order do I save, qualify and buy in?", "Which first-time buyer rebates apply to me?", "Does buying beat renting for me?", "How much house can I afford on my income?", "Can a relative gift the down payment, and what letter does the lender need?", "What is the minimum down payment at this price, and what does a pre-approval actually lock?"],
+    startHere: ["minimum-down-payment-canada", "mortgage-pre-approval-canada", "gifted-down-payment-canada", "first-time-home-buyer-guide-canada", "how-much-house-can-i-afford-canada", "fhsa-home-purchase-sequencing-canada", "home-buyers-plan-hbp-guide", "rent-vs-buy-decision-canada", "first-time-home-buyers-gst-rebate"],
   },
   "real-estate/mortgages-renewal": {
     intro: [
@@ -697,11 +697,11 @@ export const HUB_CONTENT: Record<string, HubContent> = {
   "real-estate/selling-downsizing": {
     intro: [
       "Selling a home raises its own questions: what the principal residence exemption covers, what selling costs to expect, and how to time a move or a downsize. This hub is for Canadians on the selling side of a transaction.",
-      "Guides in this hub will cover each step with the CRA and provincial rules linked. Until they're published, the Retirement hub's housing guide covers downsizing decisions and the landlords hub covers selling a property that isn't your principal residence.",
+      "Start with the seller's bill, line by line, then the downsizing page if the next question is tax, Old Age Security, and the cash left after buying a smaller home. The principal residence formula, a rental sale, and buyer land transfer tax live in their own guides and are linked rather than repeated.",
       "New guides are being added to this hub.",
     ],
-    decisions: ["Does the principal residence exemption cover my sale?", "What does selling cost?", "When should I downsize?", "What happens when I sell a former rental?"],
-    startHere: [],
+    decisions: ["What does selling a house cost, line by line?", "Does the principal residence exemption cover my sale?", "What happens to OAS and the next home's land transfer tax if I downsize?", "What happens when I sell a former rental?"],
+    startHere: ["cost-of-selling-a-house-canada", "downsizing-home-retirement-canada"],
   },
   "credit-cards/cash-back": {
     intro: [
@@ -736,8 +736,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "The guides explain what moves a score — utilization, payment history, new applications — and what doesn't. Rules come from the bureaus' own pages and the Financial Consumer Agency of Canada, and worked examples use labelled illustration balances.",
       "If you're choosing a first card, the no-fee, student and newcomer hub shows what you can qualify for.",
     ],
-    decisions: ["What actually moves my credit score?", "How much of my limit should I use?", "How do new applications affect my score?", "How do I rebuild after missed payments?"],
-    startHere: ["credit-score-canada-guide", "credit-card-utilization-applications-credit-score-canada", "best-secured-credit-cards-canada"],
+    decisions: ["What actually moves my credit score?", "How do I get my free credit report from both bureaus?", "How do I dispute an error on my credit report?", "How much of my limit should I use?", "How do I rebuild after missed payments?"],
+    startHere: ["free-credit-report-canada", "credit-report-error-dispute-canada", "credit-score-canada-guide", "credit-card-utilization-applications-credit-score-canada", "best-secured-credit-cards-canada"],
   },
   "credit-cards/premium-travel-perks": {
     intro: [
@@ -754,8 +754,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "The guides show the total cost of a transfer, including the fee, the promotional rate, the rate after the promotion ends, and what happens to new purchases. Terms come from the issuer's own page with the date checked, and examples use labelled balances.",
       "For a full payoff plan, including consolidation loans and consumer proposals, see the debt payoff hub in Budgeting & Saving.",
     ],
-    decisions: ["Will a balance transfer actually save me money?", "What does the transfer fee cost?", "What happens when the promotional rate ends?", "Is a low-interest card or a loan cheaper?"],
-    startHere: ["best-balance-transfer-credit-cards-canada", "balance-transfer-vs-consolidation-loan-canada"],
+    decisions: ["Will a balance transfer actually save me money?", "What does the transfer fee cost?", "What happens when the promotional rate ends?", "Is a low-interest card or a loan cheaper?", "How does the 21-day grace period work if I do not pay in full?", "How long does paying only the minimum actually take?"],
+    startHere: ["credit-card-grace-period-canada", "credit-card-minimum-payment-canada", "best-balance-transfer-credit-cards-canada", "balance-transfer-vs-consolidation-loan-canada"],
   },
   "credit-cards/card-strategy": {
     intro: [
@@ -835,8 +835,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the no-fee chequing guide, then the CDIC coverage guide, which explains how deposit insurance works and how to protect more than the per-category limit. Fees and features come from the bank's own pages with the date checked, and CDIC rules link to CDIC.",
       "For savings rather than spending money, see the savings accounts and GICs hub.",
     ],
-    decisions: ["Which chequing account has no fees for me?", "Is my money covered by CDIC?", "Online bank or big bank?", "How do I protect more than the coverage limit?", "Where do I look for a forgotten bank balance?", "How do I complain about my bank?"],
-    startHere: ["best-no-fee-chequing-account-canada", "cdic-coverage-explained-canada", "unclaimed-bank-balances-canada", "bank-complaint-process-canada", "koho-review"],
+    decisions: ["Which chequing account has no fees for me?", "Who qualifies for a no-cost bank account?", "How long can a bank hold a cheque?", "Is my money covered by CDIC?", "Online bank or big bank?", "How do I protect more than the coverage limit?", "Where do I look for a forgotten bank balance?", "How do I complain about my bank?"],
+    startHere: ["low-cost-bank-account-canada", "cheque-hold-periods-canada", "best-no-fee-chequing-account-canada", "cdic-coverage-explained-canada", "koho-review", "unclaimed-bank-balances-canada", "bank-complaint-process-canada"],
   },
   "budgeting-saving/debt-payoff": {
     intro: [
@@ -844,8 +844,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with debt payoff versus investing, which makes the comparison fair, then the consumer proposal versus bankruptcy guide if you need formal relief. Rules for insolvency link to the Office of the Superintendent of Bankruptcy, and examples use labelled illustration balances.",
       "Balance transfer cards are compared in the Credit Cards hub; credit scores are covered there too.",
     ],
-    decisions: ["Should I pay off debt or invest?", "Which debt should I pay first?", "Does my Canada Student Loan still charge interest?", "Would consolidation help?", "Consumer proposal or bankruptcy?"],
-    startHere: ["debt-payoff-vs-investing-canada", "canada-student-loan-repayment", "consumer-proposal-vs-bankruptcy-canada"],
+    decisions: ["Should I pay off debt or invest?", "Which debt should I pay first?", "Does my Canada Student Loan still charge interest?", "Would consolidation help?", "Is a debt management plan a consumer proposal?", "What can a collection agency do?", "Consumer proposal or bankruptcy?"],
+    startHere: ["debt-management-plan-canada", "debt-collection-rules-canada", "debt-payoff-vs-investing-canada", "canada-student-loan-repayment", "consumer-proposal-vs-bankruptcy-canada"],
   },
   "budgeting-saving/budgeting-systems": {
     intro: [
@@ -904,11 +904,11 @@ export const HUB_CONTENT: Record<string, HubContent> = {
   "earning-more/creator-online-income": {
     intro: [
       "Creator and online income — ad revenue, sponsorships, digital products, memberships — is real income with its own costs and rules. This hub is for Canadians earning, or planning to earn, online.",
-      "Guides in this hub will cover how each income stream works and what it takes to earn from it, with platform terms linked to the platform's own pages. Until they're published, the Side Hustles hub covers creator income alongside other extra income.",
+      "Start with the W-8BEN page if a US platform is asking for a tax certificate, and with the free-products page if a brand sent goods or a trip instead of a cheque. Platform terms are linked to the platform's own pages. The Side Hustles hub still covers creator income alongside other extra income.",
       "New guides are being added to this hub.",
     ],
-    decisions: ["How do creators actually earn?", "Which platform terms affect my income?", "Should I sell digital products?", "What does the CRA expect from online income?"],
-    startHere: [],
+    decisions: ["How do creators actually earn?", "Which treaty line goes on a W-8BEN?", "When is a free product income?", "Which platform terms affect my income?", "What does the CRA expect from online income?"],
+    startHere: ["w-8ben-form-canadians", "influencer-gifts-free-products-tax-canada"],
   },
   "insurance/life-insurance": {
     intro: [
@@ -922,20 +922,20 @@ export const HUB_CONTENT: Record<string, HubContent> = {
   "insurance/income-protection": {
     intro: [
       "For most working Canadians, the ability to earn is the biggest asset they own. This hub is for anyone who wants to know what happens to their income if illness or injury stops them working.",
-      "Start with the disability insurance guide, which explains own-occupation definitions, waiting periods and group plan traps, then critical illness insurance and the self-employed guide. Policy terms come from insurers' own documents with the date checked.",
+      "Start with the disability insurance guide, which explains own-occupation definitions, waiting periods and group plan traps, then whether a long-term disability payment is taxable and how employer short-term disability lines up with EI sickness. Policy terms come from insurers' own documents with the date checked.",
       "Government disability programs are covered in the Government Benefits disability hub.",
     ],
-    decisions: ["How would I pay the bills if I couldn't work?", "Is my group disability plan enough?", "Do I need critical illness insurance?", "Which is the bigger gap, lost income or a lump-sum need?", "What can I get if I'm self-employed?"],
-    startHere: ["disability-insurance-canada-guide", "critical-illness-insurance-canada", "critical-illness-vs-disability-insurance-canada", "disability-insurance-self-employed-canada"],
+    decisions: ["How would I pay the bills if I couldn't work?", "Are long-term disability benefits taxable?", "Does short-term disability or EI sickness pay first?", "Is my group disability plan enough?", "Do I need critical illness insurance?", "Which is the bigger gap, lost income or a lump-sum need?", "What can I get if I'm self-employed?"],
+    startHere: ["long-term-disability-benefits-taxable-canada", "short-term-disability-vs-ei-sickness-canada", "disability-insurance-canada-guide", "critical-illness-insurance-canada", "critical-illness-vs-disability-insurance-canada", "disability-insurance-self-employed-canada"],
   },
   "insurance/health-dental": {
     intro: [
       "Provincial health plans cover doctors and hospitals, but not most prescriptions, dental care, vision or paramedical services for adults. This hub is for Canadians who don't have a workplace plan, or are losing one, and want to fill the gap.",
-      "Start with the private health and dental guide for the self-employed and early retirees. Plan details come from insurers' own pages with the date checked, and provincial coverage links to the province's own site.",
+      "Start with the provincial drug-plan comparison and the pharmacare page, then the private health and dental guide for the self-employed and early retirees. Plan details come from governments' and insurers' own pages with the date checked.",
       "The Canadian Dental Care Plan is covered in the Government Benefits hub for credits and low-income benefits.",
     ],
-    decisions: ["What doesn't my provincial plan cover?", "Do I need private health and dental insurance?", "What happens when I leave my workplace plan?", "How do I compare plans?"],
-    startHere: ["private-health-dental-insurance-canada"],
+    decisions: ["Which public drug plan applies in my province?", "Does national pharmacare cover my prescription?", "What doesn't my provincial plan cover?", "How long is the health-card wait if I move?", "Do I need private health and dental insurance?", "What happens when I leave my workplace plan?", "How do I compare plans?"],
+    startHere: ["provincial-drug-plans-canada", "national-pharmacare-canada", "provincial-health-coverage-waiting-period-canada", "private-health-dental-insurance-canada"],
   },
   "insurance/travel-insurance": {
     intro: [
@@ -943,8 +943,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the travel medical guide, which explains provincial gaps, pre-existing condition stability clauses and long-stay coverage. Credit card travel insurance is compared in the premium cards hub. Policy terms come from insurers' own wording with the date checked.",
       "Read the stability clause before you buy; it is the most common reason claims are denied.",
     ],
-    decisions: ["What does my provincial plan cover outside Canada?", "What is a stability clause?", "Is my credit card coverage enough?", "What do snowbirds need?"],
-    startHere: ["travel-medical-insurance-canada"],
+    decisions: ["What does my provincial plan cover outside Canada?", "How long can I be away and keep my health card?", "What is a stability clause?", "Is my credit card coverage enough?", "What do snowbirds need?"],
+    startHere: ["snowbird-health-coverage-absence-rules-canada", "travel-medical-insurance-canada"],
   },
   "insurance/auto-insurance": {
     intro: [
@@ -952,17 +952,17 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the province-by-province guide, then how to lower your premium. Rules link to each province's insurer or regulator, and discount ranges come from the regulator's or insurer's own pages with the date checked.",
       "Province pages are added where each province's own rules and numbers justify a separate page.",
     ],
-    decisions: ["Is my province's system public or private?", "How can I lower my premium?", "Which discounts apply to me?", "Which deductible makes sense?"],
-    startHere: ["car-insurance-by-province-canada", "lower-car-insurance-canada"],
+    decisions: ["Is my province's system public or private?", "How can I lower my premium?", "Which Ontario accident benefits are still mandatory?", "How does direct compensation pay for car damage?", "Which discounts apply to me?", "Which deductible makes sense?"],
+    startHere: ["car-insurance-by-province-canada", "lower-car-insurance-canada", "ontario-auto-insurance-accident-benefits-changes", "direct-compensation-property-damage-ontario"],
   },
   "insurance/home-tenant": {
     intro: [
       "Home and tenant insurance protect your belongings, your building and your liability, but the gaps — especially around water damage and rentals — are where claims get denied. This hub is for homeowners, condo owners and renters.",
-      "Start with the coverage gaps guide, which walks through dwelling, contents, liability, water and rental exclusions. Policy terms come from insurers' own wording with the date checked.",
+      "Start with overland flood if the question is which water event a policy or a disaster program pays, then condo insurance if the question is the corporation's policy versus yours. The coverage gaps guide is the wider map of dwelling, contents, liability, and rental exclusions. Rules below are from statutes and government pages with the date checked.",
       "Landlords should also read the landlords hub in Real Estate for the tax side of a rental.",
     ],
-    decisions: ["What does my home or tenant policy not cover?", "Am I covered for water damage?", "How much liability coverage do I need?", "What changes if I rent out my place?"],
-    startHere: ["home-tenant-insurance-coverage-gaps-canada"],
+    decisions: ["What does my home or tenant policy not cover?", "Does my policy cover overland flood, or only a burst pipe?", "Who pays the condo corporation's deductible?", "What changes if I rent out my place?"],
+    startHere: ["overland-flood-insurance-canada", "condo-insurance-canada", "home-tenant-insurance-coverage-gaps-canada"],
   },
   "government-benefits/family-child": {
     intro: [
@@ -1015,8 +1015,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the provincial benefits map, which explains how the tests work rather than listing every program. Province pages are added where each province's own programs and amounts justify a separate page, each linked to the province's own site.",
       "First-home programs beyond the FHSA are covered here because most of them are provincial.",
     ],
-    decisions: ["Which provincial programs apply to me?", "How much is the Ontario Trillium Benefit?", "How do provincial income tests work?", "Are there first-home programs in my province?", "How do provincial and federal benefits stack?"],
-    startHere: ["provincial-benefits-programs-canada", "ontario-trillium-benefit-guide", "first-home-buyer-grants-beyond-fhsa-canada"],
+    decisions: ["Which provincial programs apply to me?", "How much is the Ontario Trillium Benefit?", "How much is the B.C. family benefit for July 2026 to June 2027?", "How much is the Alberta child and family benefit, and when is it paid?", "How do provincial income tests work?", "Are there first-home programs in my province?", "How do provincial and federal benefits stack?"],
+    startHere: ["provincial-benefits-programs-canada", "ontario-trillium-benefit-guide", "bc-family-benefit-guide", "alberta-child-and-family-benefit-guide", "first-home-buyer-grants-beyond-fhsa-canada"],
   },
 };
 
@@ -1190,7 +1190,11 @@ export const SUBCATEGORY_ASSIGNMENTS: Record<string, string> = {
   // insurance
   "car-insurance-by-province-canada": "auto-insurance",
   "lower-car-insurance-canada": "auto-insurance",
+  "ontario-auto-insurance-accident-benefits-changes": "auto-insurance",
+  "direct-compensation-property-damage-ontario": "auto-insurance",
   "private-health-dental-insurance-canada": "health-dental",
+  "provincial-drug-plans-canada": "health-dental",
+  "national-pharmacare-canada": "health-dental",
   "home-tenant-insurance-coverage-gaps-canada": "home-tenant",
   "critical-illness-insurance-canada": "income-protection",
   "disability-insurance-canada-guide": "income-protection",

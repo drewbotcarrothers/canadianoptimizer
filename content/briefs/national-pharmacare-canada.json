@@ -1,0 +1,24 @@
+{
+  "slug": "national-pharmacare-canada",
+  "title": "National Pharmacare in Canada: What the Pharmacare Act Covers So Far",
+  "family": "core",
+  "category": "insurance",
+  "subcategory": "health-dental",
+  "targetQuery": "pharmacare canada",
+  "secondaryQueries": [
+    "Pharmacare Act what is covered",
+    "which provinces signed pharmacare",
+    "does pharmacare replace private insurance",
+    "national pharmacare diabetes contraception"
+  ],
+  "infoGain": "A December 9, 2026 status table of the four signed pharmacare agreements with the signature dates and coverage start dates printed on the agreements and on Yukon's launch notice, plus a decision list for someone who already has group benefits.",
+  "money": false,
+  "offers": [],
+  "ebook": "insurance-guide",
+  "publishDate": "2026-12-09",
+  "agentChecks": {
+    "2a": { "pass": true, "by": "cloud checker 2026-12-09 a (fresh)", "on": "2026-12-09", "note": "The opening and every question heading start with the direct answer." },
+    "4a": { "pass": true, "by": "cloud checker 2026-12-09 a (fresh)", "on": "2026-12-09", "note": "No invented quotes, experience, tests or statistics. Health Canada cost ranges are quoted as that page's estimates." },
+    "6a": { "pass": null, "by": "cloud checker 2026-12-09 a (fresh)", "on": "2026-12-09", "note": "Not a money page. No offer markers. Ebook CTA is the Insurance Guide." }
+  }
+}

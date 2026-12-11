@@ -1,0 +1,11 @@
+CARD_A {'months': 265, 'first_interest': Decimal('99.95'), 'first_minimum': Decimal('180.00'), 'first_end': Decimal('5919.95'), 'bal_12': Decimal('5106.85'), 'interest_12': Decimal('1115.19'), 'interest_all': Decimal('7232.34'), 'cleared': True}
+CARD_B {'months': 282, 'first_interest': Decimal('76.63'), 'first_minimum': Decimal('120.00'), 'first_end': Decimal('3956.63'), 'bal_12': Decimal('3509.52'), 'interest_12': Decimal('866.68'), 'interest_all': Decimal('6682.09'), 'cleared': True}
+FIRST_MINS 300.00
+BAL_12 8616.37
+INT_12 1981.87
+INT_ALL 13914.43
+LONGER_MONTH 282
+PLAN_MONTHS 40 exact True
+PAID_12 3000.00
+LEFT_12 7000.00
+FEE_15 1500.00 PER_PAYMENT 37.50 ADMIN_CAP 250.00 CEILING 1750.00
