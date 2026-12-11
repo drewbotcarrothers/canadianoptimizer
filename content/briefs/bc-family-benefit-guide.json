@@ -1,0 +1,24 @@
+{
+  "slug": "bc-family-benefit-guide",
+  "title": "BC Family Benefit: 2026–27 Amounts, Income Thresholds and Payments",
+  "family": "core",
+  "category": "government-benefits",
+  "subcategory": "provincial-programs",
+  "targetQuery": "bc family benefit",
+  "secondaryQueries": [
+    "bc family benefit amount",
+    "bc family benefit income threshold",
+    "bc family benefit single parent",
+    "bc family benefit payment dates"
+  ],
+  "infoGain": "A labelled worked example for one illustration B.C. family with two children and 2025 adjusted family net income of $40,076, computing the July 2026 to June 2027 annual and monthly benefit from the printed 4 percent formula, plus a dated amounts table and the derived income where the two-child floor starts to bind.",
+  "money": false,
+  "offers": [],
+  "ebook": "government-benefits-guide",
+  "publishDate": "2026-12-11",
+  "agentChecks": {
+    "2a": { "pass": true, "by": "drafter c", "on": "2026-12-11", "note": "Direct answer names the July 2026 to June 2027 maximums and the $30,176 threshold. Each question H2 and each FAQ answer opens with the answer, including that the July 2027 disability supplement amount is not published." },
+    "4a": { "pass": true, "by": "drafter c", "on": "2026-12-11", "note": "No invented quotes, experience, tests or statistics. The $40,076 household is labelled as an example. Derived incomes such as $63,301 are labelled as this page's arithmetic, not printed cut-offs." },
+    "6a": { "pass": true, "by": "drafter c", "on": "2026-12-11", "note": "Not a money page. No offers." }
+  }
+}
