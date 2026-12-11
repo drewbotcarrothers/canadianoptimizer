@@ -1,0 +1,2918 @@
+{
+  "slug": "credit-card-minimum-payment-canada",
+  "publishDate": "2026-12-11",
+  "figures": [
+    {
+      "id": "c8ec956bfbec",
+      "value": "5%",
+      "context": "Quebec's Consumer Protection Act says that minimum may not be less than 5% of the outstanding balance at the end of the period.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.legisquebec.gouv.qc.ca/en/document/cs/P-40.1",
+      "sourceName": "Quebec Consumer Protection Act, s. 126.1",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
+      }
+    },
+    {
+      "id": "bbf492b2f2c2",
+      "value": "$5,000",
+      "context": "On a labelled $5,000 balance at an example 20% rate, a shrinking 3% payment takes 251 months.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration input, not a card's posted rate."
+      }
+    },
+    {
+      "id": "ed19498ffcc9",
+      "value": "20%",
+      "context": "On a labelled $5,000 balance at an example 20% rate, a shrinking 3% payment takes 251 months.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration input, not a card's posted rate."
+      }
+    },
+    {
+      "id": "da0025c820da",
+      "value": "3%",
+      "context": "On a labelled $5,000 balance at an example 20% rate, a shrinking 3% payment takes 251 months.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Illustration uses 3% because FCAC calls that percentage typical. Not a named card's formula."
+      }
+    },
+    {
+      "id": "9efbb442f718",
+      "value": "251",
+      "context": "On a labelled $5,000 balance at an example 20% rate, a shrinking 3% payment takes 251 months.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "7af9a0c278b0",
+      "value": "$10",
+      "context": "The Financial Consumer Agency of Canada describes two common formulas: a flat amount, usually $10 plus interest and fees, or the higher of a dollar amount, typically $10 or a percentage of the balance, typically 3%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/pay-off-credit-card.html",
+      "sourceName": "FCAC: Paying off your credit card",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "FCAC: usually $10 plus interest and fees, or typically $10 versus a percentage."
+      }
+    },
+    {
+      "id": "de1e8c0856e1",
+      "value": "3%",
+      "context": "The Financial Consumer Agency of Canada describes two common formulas: a flat amount, usually $10, plus interest and fees, or the higher of a dollar amount, typically $10, or a percentage of the balance, typically 3%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/pay-off-credit-card.html",
+      "sourceName": "FCAC: Paying off your credit card",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "FCAC: higher of a dollar amount, typically $10, or a percentage, typically 3%."
+      }
+    },
+    {
+      "id": "e01b2f0f6e48",
+      "value": "5%",
+      "context": "Quebec's consolidated Act sets a floor of 5% of the outstanding balance, excluding instalment debts that have their own terms.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.legisquebec.gouv.qc.ca/en/document/cs/P-40.1",
+      "sourceName": "Quebec Consumer Protection Act, s. 126.1",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
+      }
+    },
+    {
+      "id": "4e88c2b4b48a",
+      "value": "3%",
+      "context": "In the labelled illustration, the shrinking 3% path costs $5,990.56 of interest over 251 months.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Illustration uses 3% because FCAC calls that percentage typical. Not a named card's formula."
+      }
+    },
+    {
+      "id": "a20819cc0fbf",
+      "value": "$5,990.56",
+      "context": "In the labelled illustration, the shrinking 3% path costs $5,990.56 of interest over 251 months.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "4c4f8a346438",
+      "value": "251",
+      "context": "In the labelled illustration, the shrinking 3% path costs $5,990.56 of interest over 251 months.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "0aad638c2a0d",
+      "value": "$150",
+      "context": "Keeping the first payment fixed at $150 finishes in 50 months and costs $2,359.09.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration input, not a card's posted rate."
+      }
+    },
+    {
+      "id": "22ee06165655",
+      "value": "50",
+      "context": "Keeping the first payment fixed at $150 finishes in 50 months and costs $2,359.09.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "2301669da397",
+      "value": "$2,359.09",
+      "context": "Keeping the first payment fixed at $150 finishes in 50 months and costs $2,359.09.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "fcbaebc1b08a",
+      "value": "5%",
+      "context": "Quebec's 5% floor",
+      "kind": "sourced",
+      "sourceUrl": "https://www.legisquebec.gouv.qc.ca/en/document/cs/P-40.1",
+      "sourceName": "Quebec Consumer Protection Act, s. 126.1",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
+      }
+    },
+    {
+      "id": "caeb381d857f",
+      "value": "$5,000",
+      "context": "A labelled $5,000 payoff",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration input, not a card's posted rate."
+      }
+    },
+    {
+      "id": "8f57312fad01",
+      "value": "360",
+      "context": "A year is treated as not less than 360 days and not more than 366 days.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2021-181/page-4.html",
+      "sourceName": "Financial Consumer Protection Framework Regulations, s. 66(1)(e)",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "The estimate treats a year as not less than 360 days and not more than 366."
+      }
+    },
+    {
+      "id": "d736e7b689e9",
+      "value": "366",
+      "context": "A year is treated as not less than 360 days and not more than 366 days.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2021-181/page-4.html",
+      "sourceName": "Financial Consumer Protection Framework Regulations, s. 66(1)(e)",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "The estimate treats a year as not less than 360 days and not more than 366."
+      }
+    },
+    {
+      "id": "304d297bf1d1",
+      "value": "$10",
+      "context": "The statement is due at least once a month, with the same quiet-account exceptions the FCAC rights page describes: no monthly statement if there were no advances or payments and either nothing is owing or the account was suspended or cancelled for default and the balance was demanded, and a statement as little as once in three months if nothing moved, the unpaid balance is less than $10 and no int\u2026",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/pay-off-credit-card.html",
+      "sourceName": "FCAC: Paying off your credit card",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "FCAC: usually $10 plus interest and fees, or typically $10 versus a percentage."
+      }
+    },
+    {
+      "id": "931c58cf9f5f",
+      "value": "$5,000",
+      "context": "What this page adds: a labelled amortization of a $5,000 balance at an example 20% annual rate.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration input, not a card's posted rate."
+      }
+    },
+    {
+      "id": "cd0b72e34cc4",
+      "value": "20%",
+      "context": "What this page adds: a labelled amortization of a $5,000 balance at an example 20% annual rate.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration input, not a card's posted rate."
+      }
+    },
+    {
+      "id": "010a454d68e9",
+      "value": "3%",
+      "context": "A minimum of the greater of 3% or $10 takes 251 months and $5,990.56 of interest.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Illustration uses 3% because FCAC calls that percentage typical. Not a named card's formula."
+      }
+    },
+    {
+      "id": "a31cc45a92ea",
+      "value": "$10",
+      "context": "A minimum of the greater of 3% or $10 takes 251 months and $5,990.56 of interest.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Illustration floor of $10, the dollar amount FCAC calls typical, on the labelled balance."
+      }
+    },
+    {
+      "id": "2ce724e17dfa",
+      "value": "251",
+      "context": "A minimum of the greater of 3% or $10 takes 251 months and $5,990.56 of interest.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "df6b557da4b9",
+      "value": "$5,990.56",
+      "context": "A minimum of the greater of 3% or $10 takes 251 months and $5,990.56 of interest.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "4305f21b1c27",
+      "value": "$150",
+      "context": "The same opening $150 held fixed, takes 50 months and $2,359.09.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration input, not a card's posted rate."
+      }
+    },
+    {
+      "id": "e6826abe5079",
+      "value": "50",
+      "context": "The same opening $150, held fixed, takes 50 months and $2,359.09.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "d4156f64ebbb",
+      "value": "$2,359.09",
+      "context": "The same opening $150, held fixed, takes 50 months and $2,359.09.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "2178b3387eb8",
+      "value": "5%",
+      "context": "Quebec's 5% floor, applied the same way, takes 120 months and $2,445.36.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.legisquebec.gouv.qc.ca/en/document/cs/P-40.1",
+      "sourceName": "Quebec Consumer Protection Act, s. 126.1",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
+      }
+    },
+    {
+      "id": "12f72c9c1ac2",
+      "value": "120",
+      "context": "Quebec's 5% floor, applied the same way, takes 120 months and $2,445.36.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "ed501e785458",
+      "value": "$2,445.36",
+      "context": "Quebec's 5% floor, applied the same way, takes 120 months and $2,445.36.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "c8a24ba4bbf7",
+      "value": "$250",
+      "context": "A fixed $250 takes 25 months and $1,133.05.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration input, not a card's posted rate."
+      }
+    },
+    {
+      "id": "d7edbf2aba73",
+      "value": "25",
+      "context": "A fixed $250 takes 25 months and $1,133.05.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "63811827f8f4",
+      "value": "$1,133.05",
+      "context": "A fixed $250 takes 25 months and $1,133.05.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "60aceeba28e3",
+      "value": "$10",
+      "context": "FCAC's payoff page says your minimum payment will be either a flat dollar amount, usually $10 plus any interest and fees, or the higher of a dollar amount, typically $10 or a percentage of your outstanding balance, typically 3%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/pay-off-credit-card.html",
+      "sourceName": "FCAC: Paying off your credit card",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "FCAC: usually $10 plus interest and fees, or typically $10 versus a percentage."
+      }
+    },
+    {
+      "id": "144121393625",
+      "value": "3%",
+      "context": "FCAC's payoff page says your minimum payment will be either a flat dollar amount, usually $10, plus any interest and fees, or the higher of a dollar amount, typically $10, or a percentage of your outstanding balance, typically 3%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/pay-off-credit-card.html",
+      "sourceName": "FCAC: Paying off your credit card",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "FCAC: higher of a dollar amount, typically $10, or a percentage, typically 3%."
+      }
+    },
+    {
+      "id": "17f4d17ea49e",
+      "value": "3%",
+      "context": "The illustration further down uses 3% or $10 only because that is the percentage pattern FCAC calls typical, applied to a labelled balance.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Illustration uses 3% because FCAC calls that percentage typical. Not a named card's formula."
+      }
+    },
+    {
+      "id": "0e2503ea1b53",
+      "value": "$10",
+      "context": "The illustration further down uses 3% or $10 only because that is the percentage pattern FCAC calls typical, applied to a labelled balance.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/pay-off-credit-card.html",
+      "sourceName": "FCAC: Paying off your credit card",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "FCAC: usually $10 plus interest and fees, or typically $10 versus a percentage."
+      }
+    },
+    {
+      "id": "f1c448355a05",
+      "value": "$2,000",
+      "context": "On a $2,000 balance at 18%, paying $60 a month, its table shows 3 years and 11 months and $793 of interest.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/pay-off-credit-card.html",
+      "sourceName": "FCAC: Paying off your credit card",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "FCAC table: $2,000 at 18% paying $60 takes 3 years and 11 months and $793 interest; paying $160 takes 1 year and 2 months and $231."
+      }
+    },
+    {
+      "id": "7a7b41bd431b",
+      "value": "18%",
+      "context": "On a $2,000 balance at 18%, paying $60 a month, its table shows 3 years and 11 months and $793 of interest.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/pay-off-credit-card.html",
+      "sourceName": "FCAC: Paying off your credit card",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "FCAC table: $2,000 at 18% paying $60 takes 3 years and 11 months and $793 interest; paying $160 takes 1 year and 2 months and $231."
+      }
+    },
+    {
+      "id": "c25a9da82bb2",
+      "value": "$60",
+      "context": "On a $2,000 balance at 18%, paying $60 a month, its table shows 3 years and 11 months and $793 of interest.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/pay-off-credit-card.html",
+      "sourceName": "FCAC: Paying off your credit card",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "FCAC table: $2,000 at 18% paying $60 takes 3 years and 11 months and $793 interest; paying $160 takes 1 year and 2 months and $231."
+      }
+    },
+    {
+      "id": "12c89d4772fb",
+      "value": "11",
+      "context": "On a $2,000 balance at 18%, paying $60 a month, its table shows 3 years and 11 months and $793 of interest.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/pay-off-credit-card.html",
+      "sourceName": "FCAC: Paying off your credit card",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "FCAC table: $2,000 at 18% paying $60 takes 3 years and 11 months and $793 interest; paying $160 takes 1 year and 2 months and $231."
+      }
+    },
+    {
+      "id": "4e9e6345238c",
+      "value": "$793",
+      "context": "On a $2,000 balance at 18%, paying $60 a month, its table shows 3 years and 11 months and $793 of interest.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/pay-off-credit-card.html",
+      "sourceName": "FCAC: Paying off your credit card",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "FCAC table: $2,000 at 18% paying $60 takes 3 years and 11 months and $793 interest; paying $160 takes 1 year and 2 months and $231."
+      }
+    },
+    {
+      "id": "e87d10c5d878",
+      "value": "$160",
+      "context": "Paying $160 a month, which the table describes as the minimum plus $100, shows 1 year and 2 months and $231 of interest.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/pay-off-credit-card.html",
+      "sourceName": "FCAC: Paying off your credit card",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "FCAC table: $2,000 at 18% paying $60 takes 3 years and 11 months and $793 interest; paying $160 takes 1 year and 2 months and $231."
+      }
+    },
+    {
+      "id": "db2aaa0915b8",
+      "value": "$100",
+      "context": "Paying $160 a month, which the table describes as the minimum plus $100 shows 1 year and 2 months and $231 of interest.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/pay-off-credit-card.html",
+      "sourceName": "FCAC: Paying off your credit card",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "FCAC table: $2,000 at 18% paying $60 takes 3 years and 11 months and $793 interest; paying $160 takes 1 year and 2 months and $231."
+      }
+    },
+    {
+      "id": "4bd0260e0ed7",
+      "value": "$231",
+      "context": "Paying $160 a month, which the table describes as the minimum plus $100, shows 1 year and 2 months and $231 of interest.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/pay-off-credit-card.html",
+      "sourceName": "FCAC: Paying off your credit card",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "FCAC table: $2,000 at 18% paying $60 takes 3 years and 11 months and $793 interest; paying $160 takes 1 year and 2 months and $231."
+      }
+    },
+    {
+      "id": "8e1f5c4925f3",
+      "value": "$5,000",
+      "context": "They are not recomputed here, and they are not the $5,000 case below.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration input, not a card's posted rate."
+      }
+    },
+    {
+      "id": "4879cdab328f",
+      "value": "5%",
+      "context": "The consolidated Consumer Protection Act says a credit-card minimum for a period may not be less than 5% of the outstanding balance at the end of the period.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.legisquebec.gouv.qc.ca/en/document/cs/P-40.1",
+      "sourceName": "Quebec Consumer Protection Act, s. 126.1",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
+      }
+    },
+    {
+      "id": "19cf723e54f2",
+      "value": "5%",
+      "context": "The phase-in that led to 5% is not printed on the consolidation read today.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.legisquebec.gouv.qc.ca/en/document/cs/P-40.1",
+      "sourceName": "Quebec Consumer Protection Act, s. 126.1",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
+      }
+    },
+    {
+      "id": "137290ee258f",
+      "value": "5%",
+      "context": "What the consolidated section states is the 5% floor and the instalment exclusion.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.legisquebec.gouv.qc.ca/en/document/cs/P-40.1",
+      "sourceName": "Quebec Consumer Protection Act, s. 126.1",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
+      }
+    },
+    {
+      "id": "0a47c2375b77",
+      "value": "August 1, 2025",
+      "context": "FCAC's payoff page states a date the Act page does not: since August 1, 2025, the credit card minimum payment for Quebec residents is 5%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/pay-off-credit-card.html",
+      "sourceName": "FCAC: Paying off your credit card",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Since August 1, 2025 the Quebec resident minimum is 5%."
+      }
+    },
+    {
+      "id": "a934ebd45e30",
+      "value": "5%",
+      "context": "FCAC's payoff page states a date the Act page does not: since August 1, 2025, the credit card minimum payment for Quebec residents is 5%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/pay-off-credit-card.html",
+      "sourceName": "FCAC: Paying off your credit card",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "FCAC states the Quebec resident minimum is 5% since August 1, 2025."
+      }
+    },
+    {
+      "id": "eb18793bbe4a",
+      "value": "5%",
+      "context": "It matches the 5% now printed in section 126.1.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.legisquebec.gouv.qc.ca/en/document/cs/P-40.1",
+      "sourceName": "Quebec Consumer Protection Act, s. 126.1",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
+      }
+    },
+    {
+      "id": "cee89532c120",
+      "value": "5%",
+      "context": "Section 126.1 says that debt is not included in the balance for the 5% test.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.legisquebec.gouv.qc.ca/en/document/cs/P-40.1",
+      "sourceName": "Quebec Consumer Protection Act, s. 126.1",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
+      }
+    },
+    {
+      "id": "95a5049318ef",
+      "value": "$5,000",
+      "context": "The $5,000 illustration below has no instalment plan, so the 5% is applied to the whole example balance.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration input, not a card's posted rate."
+      }
+    },
+    {
+      "id": "f76681968b1f",
+      "value": "5%",
+      "context": "The $5,000 illustration below has no instalment plan, so the 5% is applied to the whole example balance.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.legisquebec.gouv.qc.ca/en/document/cs/P-40.1",
+      "sourceName": "Quebec Consumer Protection Act, s. 126.1",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
+      }
+    },
+    {
+      "id": "54021e57bce0",
+      "value": "$5,000",
+      "context": "How long does a $5,000 balance last on the minimum?",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration input, not a card's posted rate."
+      }
+    },
+    {
+      "id": "a933f1fc14ea",
+      "value": "20%",
+      "context": "At a labelled example rate of 20%, with no new purchases, a minimum of the greater of 3% of the balance or $10 takes 251 months and $5,990.56 of interest.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration input, not a card's posted rate."
+      }
+    },
+    {
+      "id": "ec6bedcf43bd",
+      "value": "3%",
+      "context": "At a labelled example rate of 20%, with no new purchases, a minimum of the greater of 3% of the balance or $10 takes 251 months and $5,990.56 of interest.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Illustration uses 3% because FCAC calls that percentage typical. Not a named card's formula."
+      }
+    },
+    {
+      "id": "b4d9d857f705",
+      "value": "$10",
+      "context": "At a labelled example rate of 20%, with no new purchases, a minimum of the greater of 3% of the balance or $10 takes 251 months and $5,990.56 of interest.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Illustration floor of $10, the dollar amount FCAC calls typical, on the labelled balance."
+      }
+    },
+    {
+      "id": "9ae87ba5cb09",
+      "value": "251",
+      "context": "At a labelled example rate of 20%, with no new purchases, a minimum of the greater of 3% of the balance or $10 takes 251 months and $5,990.56 of interest.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "1afa74195bb0",
+      "value": "$5,990.56",
+      "context": "At a labelled example rate of 20%, with no new purchases, a minimum of the greater of 3% of the balance or $10 takes 251 months and $5,990.56 of interest.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "e4471364a563",
+      "value": "$150",
+      "context": "Holding the opening payment of $150 fixed instead takes 50 months and $2,359.09.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration input, not a card's posted rate."
+      }
+    },
+    {
+      "id": "7e45bb666a05",
+      "value": "50",
+      "context": "Holding the opening payment of $150 fixed instead takes 50 months and $2,359.09.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "20f563d88a07",
+      "value": "$2,359.09",
+      "context": "Holding the opening payment of $150 fixed instead takes 50 months and $2,359.09.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "0ebf7fdb55b3",
+      "value": "$5,000",
+      "context": "Illustration: $5,000 starting balance, example annual rate of 20%, monthly interest, no new purchases",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration input, not a card's posted rate."
+      }
+    },
+    {
+      "id": "dcfd548b6334",
+      "value": "20%",
+      "context": "Illustration: $5,000 starting balance, example annual rate of 20%, monthly interest, no new purchases",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration input, not a card's posted rate."
+      }
+    },
+    {
+      "id": "73e412406084",
+      "value": "3%",
+      "context": "Greater of 3% of the balance or $10 $150.00 251 $5,990.56 $10,990.56",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Illustration uses 3% because FCAC calls that percentage typical. Not a named card's formula."
+      }
+    },
+    {
+      "id": "0f26c4a001f1",
+      "value": "$10",
+      "context": "Greater of 3% of the balance or $10 $150.00 251 $5,990.56 $10,990.56",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Illustration floor of $10, the dollar amount FCAC calls typical, on the labelled balance."
+      }
+    },
+    {
+      "id": "9440d7ffb828",
+      "value": "$150.00",
+      "context": "Greater of 3% of the balance or $10 $150.00 251 $5,990.56 $10,990.56",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration input, not a card's posted rate."
+      }
+    },
+    {
+      "id": "8ecc1fbe3f40",
+      "value": "251",
+      "context": "Greater of 3% of the balance or $10 $150.00 251 $5,990.56 $10,990.56",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "b684bf337de9",
+      "value": "$5,990.56",
+      "context": "Greater of 3% of the balance or $10 $150.00 251 $5,990.56 $10,990.56",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "3e75c74e014a",
+      "value": "$10,990.56",
+      "context": "Greater of 3% of the balance or $10 $150.00 251 $5,990.56 $10,990.56",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "58847350b603",
+      "value": "$150",
+      "context": "Fixed $150 every month $150.00 50 $2,359.09 $7,359.09",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration input, not a card's posted rate."
+      }
+    },
+    {
+      "id": "b52d20fb5d77",
+      "value": "$150.00",
+      "context": "Fixed $150 every month $150.00 50 $2,359.09 $7,359.09",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration input, not a card's posted rate."
+      }
+    },
+    {
+      "id": "ab4d9ca9532a",
+      "value": "50",
+      "context": "Fixed $150 every month $150.00 50 $2,359.09 $7,359.09",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "5ad02908dd2c",
+      "value": "$2,359.09",
+      "context": "Fixed $150 every month $150.00 50 $2,359.09 $7,359.09",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "2e30fa72db5a",
+      "value": "$7,359.09",
+      "context": "Fixed $150 every month $150.00 50 $2,359.09 $7,359.09",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "894f106e6a34",
+      "value": "5%",
+      "context": "5% of the balance, or $10 if that is more $250.00 120 $2,445.36 $7,445.36",
+      "kind": "sourced",
+      "sourceUrl": "https://www.legisquebec.gouv.qc.ca/en/document/cs/P-40.1",
+      "sourceName": "Quebec Consumer Protection Act, s. 126.1",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
+      }
+    },
+    {
+      "id": "de84246cb554",
+      "value": "$10",
+      "context": "5% of the balance, or $10 if that is more $250.00 120 $2,445.36 $7,445.36",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Illustration floor of $10, the dollar amount FCAC calls typical, on the labelled balance."
+      }
+    },
+    {
+      "id": "365a5230ecb8",
+      "value": "$250.00",
+      "context": "5% of the balance, or $10 if that is more $250.00 120 $2,445.36 $7,445.36",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration input, not a card's posted rate."
+      }
+    },
+    {
+      "id": "d1c1f2d68198",
+      "value": "120",
+      "context": "5% of the balance, or $10 if that is more $250.00 120 $2,445.36 $7,445.36",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "33e74177320a",
+      "value": "$2,445.36",
+      "context": "5% of the balance, or $10 if that is more $250.00 120 $2,445.36 $7,445.36",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "1f82e5af9af7",
+      "value": "$7,445.36",
+      "context": "5% of the balance, or $10 if that is more $250.00 120 $2,445.36 $7,445.36",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "3abf06c0efef",
+      "value": "$250",
+      "context": "Fixed $250 every month $250.00 25 $1,133.05 $6,133.05",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration input, not a card's posted rate."
+      }
+    },
+    {
+      "id": "adfb86c94f82",
+      "value": "$250.00",
+      "context": "Fixed $250 every month $250.00 25 $1,133.05 $6,133.05",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration input, not a card's posted rate."
+      }
+    },
+    {
+      "id": "dd350682a747",
+      "value": "25",
+      "context": "Fixed $250 every month $250.00 25 $1,133.05 $6,133.05",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "873844efaf50",
+      "value": "$1,133.05",
+      "context": "Fixed $250 every month $250.00 25 $1,133.05 $6,133.05",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "e8b8962b47a7",
+      "value": "$6,133.05",
+      "context": "Fixed $250 every month $250.00 25 $1,133.05 $6,133.05",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "3f7e0b0b97e8",
+      "value": "20%",
+      "context": "Interest for the month is the balance at the start of the month times 20% divided by 12.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration input, not a card's posted rate."
+      }
+    },
+    {
+      "id": "817493966267",
+      "value": "12",
+      "context": "Interest for the month is the balance at the start of the month times 20% divided by 12.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Illustration monthly divisor. Not the regulation's 360-to-366-day year."
+      }
+    },
+    {
+      "id": "f9f179fa148a",
+      "value": "3%",
+      "context": "The percentage payment is that same starting balance times 3% or 5%, compared with $10, and the larger of those two is the payment, unless the balance plus the new interest is smaller.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Illustration uses 3% because FCAC calls that percentage typical. Not a named card's formula."
+      }
+    },
+    {
+      "id": "f3ca38567ac4",
+      "value": "5%",
+      "context": "The percentage payment is that same starting balance times 3% or 5%, compared with $10, and the larger of those two is the payment, unless the balance plus the new interest is smaller.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.legisquebec.gouv.qc.ca/en/document/cs/P-40.1",
+      "sourceName": "Quebec Consumer Protection Act, s. 126.1",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
+      }
+    },
+    {
+      "id": "3813f71fd345",
+      "value": "$10",
+      "context": "The percentage payment is that same starting balance times 3% or 5%, compared with $10 and the larger of those two is the payment, unless the balance plus the new interest is smaller.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Illustration floor of $10, the dollar amount FCAC calls typical, on the labelled balance."
+      }
+    },
+    {
+      "id": "5eb43d7fc8e5",
+      "value": "$150",
+      "context": "The fixed paths pay $150 or $250, again capped at the balance plus interest.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration input, not a card's posted rate."
+      }
+    },
+    {
+      "id": "b4ff0b70c445",
+      "value": "$250",
+      "context": "The fixed paths pay $150 or $250 again, capped at the balance plus interest.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration input, not a card's posted rate."
+      }
+    },
+    {
+      "id": "c46ef8ae45f9",
+      "value": "360",
+      "context": "Real cards often charge interest daily, and section 66's estimate rounds the balance up to the next hundred dollars and uses a year of 360 to 366 days.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2021-181/page-4.html",
+      "sourceName": "Financial Consumer Protection Framework Regulations, s. 66(1)(e)",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "The estimate treats a year as not less than 360 days and not more than 366."
+      }
+    },
+    {
+      "id": "af4424badae9",
+      "value": "366",
+      "context": "Real cards often charge interest daily, and section 66's estimate rounds the balance up to the next hundred dollars and uses a year of 360 to 366 days.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2021-181/page-4.html",
+      "sourceName": "Financial Consumer Protection Framework Regulations, s. 66(1)(e)",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "The estimate treats a year as not less than 360 days and not more than 366."
+      }
+    },
+    {
+      "id": "c930e0618edd",
+      "value": "$5,990.56",
+      "context": "Do not expect the box on a statement to print $5,990.56.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "465795025910",
+      "value": "$83.33",
+      "context": "Interest is $83.33.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "df96cf774ba7",
+      "value": "$5,000",
+      "context": "Three percent of $5,000 is $150, which is above $10, so the 3% path pays $150 and the balance falls to $4,933.33.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration input, not a card's posted rate."
+      }
+    },
+    {
+      "id": "315f7f731f6c",
+      "value": "$150",
+      "context": "Three percent of $5,000 is $150, which is above $10, so the 3% path pays $150 and the balance falls to $4,933.33.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration input, not a card's posted rate."
+      }
+    },
+    {
+      "id": "b7831780275c",
+      "value": "$10",
+      "context": "Three percent of $5,000 is $150, which is above $10 so the 3% path pays $150 and the balance falls to $4,933.33.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Illustration floor of $10, the dollar amount FCAC calls typical, on the labelled balance."
+      }
+    },
+    {
+      "id": "f1c1aea8f490",
+      "value": "3%",
+      "context": "Three percent of $5,000 is $150, which is above $10, so the 3% path pays $150 and the balance falls to $4,933.33.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Illustration uses 3% because FCAC calls that percentage typical. Not a named card's formula."
+      }
+    },
+    {
+      "id": "cde68206be21",
+      "value": "$4,933.33",
+      "context": "Three percent of $5,000 is $150, which is above $10, so the 3% path pays $150 and the balance falls to $4,933.33.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "1c8faf7fb6b2",
+      "value": "$5,000",
+      "context": "Five percent of $5,000 is $250, so that path pays $250 and falls to $4,833.33.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration input, not a card's posted rate."
+      }
+    },
+    {
+      "id": "62f746aba840",
+      "value": "$250",
+      "context": "Five percent of $5,000 is $250, so that path pays $250 and falls to $4,833.33.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration input, not a card's posted rate."
+      }
+    },
+    {
+      "id": "543c03212c2e",
+      "value": "$4,833.33",
+      "context": "Five percent of $5,000 is $250, so that path pays $250 and falls to $4,833.33.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "4ea4e75b1a7a",
+      "value": "3%",
+      "context": "Illustration checkpoints: greater of 3% or $10 on the same $5,000 and same example 20%",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Illustration uses 3% because FCAC calls that percentage typical. Not a named card's formula."
+      }
+    },
+    {
+      "id": "8e0af51c099c",
+      "value": "$10",
+      "context": "Illustration checkpoints: greater of 3% or $10 on the same $5,000 and same example 20%",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Illustration floor of $10, the dollar amount FCAC calls typical, on the labelled balance."
+      }
+    },
+    {
+      "id": "05e6058d2ba9",
+      "value": "$5,000",
+      "context": "Illustration checkpoints: greater of 3% or $10 on the same $5,000 and same example 20%",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration input, not a card's posted rate."
+      }
+    },
+    {
+      "id": "11277da50cf8",
+      "value": "20%",
+      "context": "Illustration checkpoints: greater of 3% or $10 on the same $5,000 and same example 20%",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration input, not a card's posted rate."
+      }
+    },
+    {
+      "id": "6f17e2ae1408",
+      "value": "$150.00",
+      "context": "1 $150.00 $83.33 $4,933.33 $83.33",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration input, not a card's posted rate."
+      }
+    },
+    {
+      "id": "0f088af0a762",
+      "value": "$83.33",
+      "context": "1 $150.00 $83.33 $4,933.33 $83.33",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "acf92107dad6",
+      "value": "$4,933.33",
+      "context": "1 $150.00 $83.33 $4,933.33 $83.33",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "d91021feb515",
+      "value": "12",
+      "context": "12 $129.41 $71.89 $4,256.12 $929.82",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Checkpoint month chosen for the table."
+      }
+    },
+    {
+      "id": "a35c4c774f7f",
+      "value": "$129.41",
+      "context": "12 $129.41 $71.89 $4,256.12 $929.82",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "9ad5ea1b5ad0",
+      "value": "$71.89",
+      "context": "12 $129.41 $71.89 $4,256.12 $929.82",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "7a3372601278",
+      "value": "$4,256.12",
+      "context": "12 $129.41 $71.89 $4,256.12 $929.82",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "e2d625a94c1b",
+      "value": "$929.82",
+      "context": "12 $129.41 $71.89 $4,256.12 $929.82",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "2529d2c91ab1",
+      "value": "60",
+      "context": "60 $67.94 $37.75 $2,234.59 $3,456.76",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "7b521c016ee0",
+      "value": "$67.94",
+      "context": "60 $67.94 $37.75 $2,234.59 $3,456.76",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "7ae7bbfb220c",
+      "value": "$37.75",
+      "context": "60 $67.94 $37.75 $2,234.59 $3,456.76",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "8c6f17472fbf",
+      "value": "$2,234.59",
+      "context": "60 $67.94 $37.75 $2,234.59 $3,456.76",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "8aa087a6bf86",
+      "value": "$3,456.76",
+      "context": "60 $67.94 $37.75 $2,234.59 $3,456.76",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "45d57f92baaf",
+      "value": "251",
+      "context": "251 $7.99 $0.13 $0.00 $5,990.56",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "4688687578d0",
+      "value": "$7.99",
+      "context": "251 $7.99 $0.13 $0.00 $5,990.56",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "63677a988028",
+      "value": "$0.13",
+      "context": "251 $7.99 $0.13 $0.00 $5,990.56",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "e10f45ed0aaf",
+      "value": "$0.00",
+      "context": "251 $7.99 $0.13 $0.00 $5,990.56",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "97f9e489d23b",
+      "value": "$5,990.56",
+      "context": "251 $7.99 $0.13 $0.00 $5,990.56",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "f82f4acd1808",
+      "value": "3%",
+      "context": "After five years the 3% path still owes $2,234.59.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Illustration uses 3% because FCAC calls that percentage typical. Not a named card's formula."
+      }
+    },
+    {
+      "id": "dcd808c75bd0",
+      "value": "$2,234.59",
+      "context": "After five years the 3% path still owes $2,234.59.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "a05c64081bdd",
+      "value": "$150",
+      "context": "The payment has fallen from $150 to $67.94 because the percentage rides the balance down.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration input, not a card's posted rate."
+      }
+    },
+    {
+      "id": "8051ddc1c82c",
+      "value": "$67.94",
+      "context": "The payment has fallen from $150 to $67.94 because the percentage rides the balance down.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "b0797cf506c5",
+      "value": "$10",
+      "context": "The $10 floor in this illustration does not bind until month 203, when the balance is $332.17 and 3% of it is $9.97, so the payment becomes $10.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Illustration floor of $10, the dollar amount FCAC calls typical, on the labelled balance."
+      }
+    },
+    {
+      "id": "e3953ef71fb1",
+      "value": "203",
+      "context": "The $10 floor in this illustration does not bind until month 203, when the balance is $332.17 and 3% of it is $9.97, so the payment becomes $10.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "1a60223c59aa",
+      "value": "$332.17",
+      "context": "The $10 floor in this illustration does not bind until month 203, when the balance is $332.17 and 3% of it is $9.97, so the payment becomes $10.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "736e1b084938",
+      "value": "3%",
+      "context": "The $10 floor in this illustration does not bind until month 203, when the balance is $332.17 and 3% of it is $9.97, so the payment becomes $10.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Illustration uses 3% because FCAC calls that percentage typical. Not a named card's formula."
+      }
+    },
+    {
+      "id": "b06d60c58ee0",
+      "value": "$9.97",
+      "context": "The $10 floor in this illustration does not bind until month 203, when the balance is $332.17 and 3% of it is $9.97, so the payment becomes $10.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "0164544b2480",
+      "value": "251",
+      "context": "The last payment, in month 251, is $7.99, because that is all that is left including that month's $0.13 of interest.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "8488bdd84ff8",
+      "value": "$7.99",
+      "context": "The last payment, in month 251, is $7.99, because that is all that is left including that month's $0.13 of interest.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "abe31016a1de",
+      "value": "$0.13",
+      "context": "The last payment, in month 251, is $7.99, because that is all that is left including that month's $0.13 of interest.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "fd84c8aea849",
+      "value": "$10",
+      "context": "FCAC's \"typically $10\" is why the illustration has a floor at all.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/pay-off-credit-card.html",
+      "sourceName": "FCAC: Paying off your credit card",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "FCAC: usually $10 plus interest and fees, or typically $10 versus a percentage."
+      }
+    },
+    {
+      "id": "c1eaafa76060",
+      "value": "$150",
+      "context": "The fixed $150 path uses the same first payment and then refuses to let it shrink.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration input, not a card's posted rate."
+      }
+    },
+    {
+      "id": "78e824ccd37d",
+      "value": "$3,631.47",
+      "context": "That single difference is worth $3,631.47 of interest in this illustration: $5,990.56 minus $2,359.09.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "2ca9fc5e7bd8",
+      "value": "$5,990.56",
+      "context": "That single difference is worth $3,631.47 of interest in this illustration: $5,990.56 minus $2,359.09.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "d38abc04d8ee",
+      "value": "$2,359.09",
+      "context": "That single difference is worth $3,631.47 of interest in this illustration: $5,990.56 minus $2,359.09.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "45e3c99991a9",
+      "value": "251",
+      "context": "The time falls from 251 months to 50 months.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "d2f4ef975249",
+      "value": "50",
+      "context": "The time falls from 251 months to 50 months.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "c70ec076fe47",
+      "value": "5%",
+      "context": "The 5% path, which is the Quebec floor applied to the example with no instalment plan, still takes 120 months because the payment shrinks from $250.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.legisquebec.gouv.qc.ca/en/document/cs/P-40.1",
+      "sourceName": "Quebec Consumer Protection Act, s. 126.1",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
+      }
+    },
+    {
+      "id": "fd04acd8198f",
+      "value": "120",
+      "context": "The 5% path, which is the Quebec floor applied to the example with no instalment plan, still takes 120 months because the payment shrinks from $250.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "58ae33af0ad3",
+      "value": "$250",
+      "context": "The 5% path, which is the Quebec floor applied to the example with no instalment plan, still takes 120 months because the payment shrinks from $250.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration input, not a card's posted rate."
+      }
+    },
+    {
+      "id": "992b3faeb70d",
+      "value": "$250",
+      "context": "Locking $250 in place finishes in 25 months.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration input, not a card's posted rate."
+      }
+    },
+    {
+      "id": "451865aa4dd5",
+      "value": "25",
+      "context": "Locking $250 in place finishes in 25 months.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "dc4ef22fd7dd",
+      "value": "$1,312.31",
+      "context": "The interest gap there is $1,312.31: $2,445.36 minus $1,133.05.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "f02ba8639812",
+      "value": "$2,445.36",
+      "context": "The interest gap there is $1,312.31: $2,445.36 minus $1,133.05.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "08f000bebe09",
+      "value": "$1,133.05",
+      "context": "The interest gap there is $1,312.31: $2,445.36 minus $1,133.05.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "8abefc88aeb9",
+      "value": "3%",
+      "context": "The 3% line is the FCAC \"typically 3%\" pattern drawn on an example, with an example rate of 20% that is not a card's posted rate.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/pay-off-credit-card.html",
+      "sourceName": "FCAC: Paying off your credit card",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "FCAC: higher of a dollar amount, typically $10, or a percentage, typically 3%."
+      }
+    },
+    {
+      "id": "8ecc587b39aa",
+      "value": "20%",
+      "context": "The 3% line is the FCAC \"typically 3%\" pattern drawn on an example, with an example rate of 20% that is not a card's posted rate.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration input, not a card's posted rate."
+      }
+    },
+    {
+      "id": "e95858d1ccb9",
+      "value": "5%",
+      "context": "The 5% line is the statutory floor from section 126.1 used as a payment rule on the same example, not a prediction of a particular Quebec statement.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.legisquebec.gouv.qc.ca/en/document/cs/P-40.1",
+      "sourceName": "Quebec Consumer Protection Act, s. 126.1",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
+      }
+    },
+    {
+      "id": "683e4cfdaed3",
+      "value": "5%",
+      "context": "A card outside Quebec is not required by the federal regulation to use 5%, and a card inside Quebec cannot use less than 5% on the balance section 126.1 describes.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.legisquebec.gouv.qc.ca/en/document/cs/P-40.1",
+      "sourceName": "Quebec Consumer Protection Act, s. 126.1",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
+      }
+    },
+    {
+      "id": "c541b420c4cf",
+      "value": "50",
+      "context": "If the proportional method produces a fraction of a dollar, the bank may round that piece up to the next dollar when the fraction is 50 cents or more, and down when it is less, and adjust the other pieces.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/B-1.01/section-627.35.html",
+      "sourceName": "Bank Act, s. 627.35(2)",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Proportional allocation may round up at 50 cents."
+      }
+    },
+    {
+      "id": "9f246e13037a",
+      "value": "5%",
+      "context": "When a special-term instalment is also on the account, the order becomes the period's minimum (itself allocated high-rate first, and subject to the 5% floor), then the instalment the plan requires, then the remainder high-rate first.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.legisquebec.gouv.qc.ca/en/document/cs/P-40.1",
+      "sourceName": "Quebec Consumer Protection Act, s. 126.1",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
+      }
+    },
+    {
+      "id": "74c426b02d30",
+      "value": "$150",
+      "context": "The illustration's fixed $150 is the same cheque as the first 3% payment, repeated.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration input, not a card's posted rate."
+      }
+    },
+    {
+      "id": "cabe6f0182dc",
+      "value": "3%",
+      "context": "The illustration's fixed $150 is the same cheque as the first 3% payment, repeated.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Illustration uses 3% because FCAC calls that percentage typical. Not a named card's formula."
+      }
+    },
+    {
+      "id": "d7838ddbb0e2",
+      "value": "$150",
+      "context": "As the required minimum falls, a constant $150 stays above it, which is why the balance actually moves.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration input, not a card's posted rate."
+      }
+    },
+    {
+      "id": "8e13b8cb8852",
+      "value": "$150",
+      "context": "If the agreement's minimum is \"interest plus fees plus a slice of principal,\" a flat $150 might or might not clear that minimum in month one.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration input, not a card's posted rate."
+      }
+    },
+    {
+      "id": "6c609988a40b",
+      "value": "$10",
+      "context": "FCAC's other pattern, a flat amount usually $10 plus interest and fees, would on this example demand more than $10 in any month where interest is $83.33.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/pay-off-credit-card.html",
+      "sourceName": "FCAC: Paying off your credit card",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "FCAC: usually $10 plus interest and fees, or typically $10 versus a percentage."
+      }
+    },
+    {
+      "id": "0a32b47d395b",
+      "value": "$83.33",
+      "context": "FCAC's other pattern, a flat amount usually $10 plus interest and fees, would on this example demand more than $10 in any month where interest is $83.33.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    },
+    {
+      "id": "392224be8218",
+      "value": "21",
+      "context": "That rule, the 21 days, and the cash-advance exception are the grace-period guide .",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/B-1.01/section-627.34.html",
+      "sourceName": "Bank Act, s. 627.34(2)",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "The 21-day minimum, cross-referenced to the grace-period page."
+      }
+    },
+    {
+      "id": "8ea5aae9e603",
+      "value": "$10",
+      "context": "FCAC says the patterns it sees are a flat amount, usually $10 plus interest and fees, or the higher of a dollar amount, typically $10 and a percentage of the balance, typically 3%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/pay-off-credit-card.html",
+      "sourceName": "FCAC: Paying off your credit card",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "FCAC: usually $10 plus interest and fees, or typically $10 versus a percentage."
+      }
+    },
+    {
+      "id": "cd13d743e9cd",
+      "value": "3%",
+      "context": "FCAC says the patterns it sees are a flat amount, usually $10, plus interest and fees, or the higher of a dollar amount, typically $10, and a percentage of the balance, typically 3%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/pay-off-credit-card.html",
+      "sourceName": "FCAC: Paying off your credit card",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "FCAC: higher of a dollar amount, typically $10, or a percentage, typically 3%."
+      }
+    },
+    {
+      "id": "b5dfc73f985a",
+      "value": "5%",
+      "context": "Quebec's Act is the statute that sets a floor, and the floor printed today is 5%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.legisquebec.gouv.qc.ca/en/document/cs/P-40.1",
+      "sourceName": "Quebec Consumer Protection Act, s. 126.1",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
+      }
+    },
+    {
+      "id": "3744e8be9adf",
+      "value": "360",
+      "context": "Because section 66 tells the issuer to round the balance up to the nearest hundred dollars, to use the purchase rate that will apply after any promotion, and to treat a year as somewhere from 360 to 366 days.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2021-181/page-4.html",
+      "sourceName": "Financial Consumer Protection Framework Regulations, s. 66(1)(e)",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "The estimate treats a year as not less than 360 days and not more than 366."
+      }
+    },
+    {
+      "id": "f7b9e9cd3a66",
+      "value": "366",
+      "context": "Because section 66 tells the issuer to round the balance up to the nearest hundred dollars, to use the purchase rate that will apply after any promotion, and to treat a year as somewhere from 360 to 366 days.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2021-181/page-4.html",
+      "sourceName": "Financial Consumer Protection Framework Regulations, s. 66(1)(e)",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "The estimate treats a year as not less than 360 days and not more than 366."
+      }
+    },
+    {
+      "id": "7da06d636c6f",
+      "value": "20%",
+      "context": "This table uses the exact example balance, monthly interest at 20% divided by 12, and no promotion.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration input, not a card's posted rate."
+      }
+    },
+    {
+      "id": "c56bbd0b8182",
+      "value": "12",
+      "context": "This table uses the exact example balance, monthly interest at 20% divided by 12, and no promotion.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Illustration monthly divisor. Not the regulation's 360-to-366-day year."
+      }
+    },
+    {
+      "id": "4a6341f55d34",
+      "value": "5%",
+      "context": "Does Quebec's 5% include instalment plans on the card?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.legisquebec.gouv.qc.ca/en/document/cs/P-40.1",
+      "sourceName": "Quebec Consumer Protection Act, s. 126.1",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
+      }
+    },
+    {
+      "id": "0df5ca9655c4",
+      "value": "5%",
+      "context": "Section 126.1 leaves that debt out of the balance on which the 5% is calculated.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.legisquebec.gouv.qc.ca/en/document/cs/P-40.1",
+      "sourceName": "Quebec Consumer Protection Act, s. 126.1",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
+      }
+    },
+    {
+      "id": "2d2ff6309e83",
+      "value": "5%",
+      "context": "A revolving balance with no such plan is entirely inside the 5% test.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.legisquebec.gouv.qc.ca/en/document/cs/P-40.1",
+      "sourceName": "Quebec Consumer Protection Act, s. 126.1",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
+      }
+    },
+    {
+      "id": "95fabd171284",
+      "value": "$250",
+      "context": "In this illustration, the fastest of the four labelled paths is the fixed $250 which clears the example balance in 25 months.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration input, not a card's posted rate."
+      }
+    },
+    {
+      "id": "ef27112e4177",
+      "value": "25",
+      "context": "In this illustration, the fastest of the four labelled paths is the fixed $250, which clears the example balance in 25 months.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+      }
+    }
+  ]
+}
