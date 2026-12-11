@@ -135,6 +135,8 @@ const content = `<div class="container">
         <a href="/ebooks/government-benefits-guide/" class="cta-button">See the Government Benefits Guide</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/bc-family-benefit-guide/">B.C. family benefit: 2026–27 amounts, thresholds and payments</a> &middot; <a href="/blog/alberta-child-and-family-benefit-guide/">Alberta child and family benefit: amounts and how it is paid</a> &middot; <a href="/blog/why-did-my-ccb-change/">Why a Canada child benefit payment changes</a> &middot; <a href="/blog/provincial-benefits-programs-canada/">Provincial benefits: a map of tests, not a directory</a></p>
+
     ${batchFooter(D, 'Government Benefits', disclaimer)}
 
 </div>`;

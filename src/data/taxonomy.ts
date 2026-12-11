@@ -1015,8 +1015,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the provincial benefits map, which explains how the tests work rather than listing every program. Province pages are added where each province's own programs and amounts justify a separate page, each linked to the province's own site.",
       "First-home programs beyond the FHSA are covered here because most of them are provincial.",
     ],
-    decisions: ["Which provincial programs apply to me?", "How much is the Ontario Trillium Benefit?", "How do provincial income tests work?", "Are there first-home programs in my province?", "How do provincial and federal benefits stack?"],
-    startHere: ["provincial-benefits-programs-canada", "ontario-trillium-benefit-guide", "first-home-buyer-grants-beyond-fhsa-canada"],
+    decisions: ["Which provincial programs apply to me?", "How much is the Ontario Trillium Benefit?", "How much is the B.C. family benefit for July 2026 to June 2027?", "How much is the Alberta child and family benefit, and when is it paid?", "How do provincial income tests work?", "Are there first-home programs in my province?", "How do provincial and federal benefits stack?"],
+    startHere: ["provincial-benefits-programs-canada", "ontario-trillium-benefit-guide", "bc-family-benefit-guide", "alberta-child-and-family-benefit-guide", "first-home-buyer-grants-beyond-fhsa-canada"],
   },
 };
 
