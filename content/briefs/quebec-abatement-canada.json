@@ -16,8 +16,8 @@
   "ebook": "tax-guide",
   "publishDate": "2026-12-11",
   "agentChecks": {
-    "2a": { "pass": true, "by": "drafter a", "on": "2026-12-11", "note": "the opening paragraph and each question heading lead with the answer" },
-    "4a": { "pass": true, "by": "drafter a", "on": "2026-12-11", "note": "no invented quotes, experience, tests or review claims; the 3% versus 16.5% conflict is quoted from the statute and the form" },
-    "6a": { "pass": null, "by": "", "on": "", "note": "not a money page" }
+    "2a": { "pass": true, "by": "cloud checker 2026-12-11 b (fresh)", "on": "2026-12-11", "note": "The opening paragraph and each question heading, including the FAQ, open with a direct answer." },
+    "4a": { "pass": true, "by": "cloud checker 2026-12-11 b (fresh)", "on": "2026-12-11", "note": "No invented quotes, experience, tests or statistics. The 3% and 16.5% figures are kept as separate texts." },
+    "6a": { "pass": null, "by": "cloud checker 2026-12-11 b (fresh)", "on": "2026-12-11", "note": "not a money page" }
   }
 }

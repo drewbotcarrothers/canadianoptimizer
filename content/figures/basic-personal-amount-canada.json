@@ -12,10 +12,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $16,452 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -28,10 +28,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $181,440 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -44,10 +44,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $14,829 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -60,10 +60,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $258,482 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -76,10 +76,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Lowest federal rate is 14% on the 2026 rates page and in subsection 117(2) for taxation years after 2024."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states 14% for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -92,10 +92,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Lowest federal rate is 14% on the 2026 rates page and in subsection 117(2) for taxation years after 2024."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states 14% for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -108,10 +108,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $16,452 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -124,42 +124,42 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 8.9 claim code 1, using maximum BPAF: total claim $16,452.00 and K1 $2,303.28."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $2,303.28 for this sentence. Read 2026-12-11."
       }
     },
     {
-      "id": "22cbcbb93146",
+      "id": "9b93863470ff",
       "value": "$181,440",
-      "context": "Between $181,440 and $258,482 of net income the amount shrinks.",
+      "context": "Above $181,440 and below $258,482 of net income the amount shrinks.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
       "sourceName": "CRA indexation chart",
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $181,440 for this sentence. Read 2026-12-11."
       }
     },
     {
-      "id": "2bf0c49442f2",
+      "id": "937dcfed568e",
       "value": "$258,482",
-      "context": "Between $181,440 and $258,482 of net income the amount shrinks.",
+      "context": "Above $181,440 and below $258,482 of net income the amount shrinks.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
       "sourceName": "CRA indexation chart",
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $258,482 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -172,10 +172,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $1,623 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -188,10 +188,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $16,452 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -204,58 +204,58 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $14,829 for this sentence. Read 2026-12-11."
       }
     },
     {
-      "id": "da1f2c86d428",
+      "id": "f53e42e2700c",
       "value": "July 1, 2026",
-      "context": "The July 1, 2026 payroll table and the 2026 TD1 forms agree, except Newfoundland and Labrador, which prints $13,094 on the TD1 and $15,000 on that payroll table.",
-      "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/payroll-deductions-t4127-payroll-deductions-formulas/t4127-jul-123rd-edition-effective-july-1-2026.html",
-      "sourceName": "CRA T4127 123rd edition effective July 1, 2026",
-      "asOf": "2026-12-11",
-      "derivedFrom": [],
-      "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Edition title: effective July 1, 2026. The CSV title repeats the same date."
-      }
-    },
-    {
-      "id": "26bfe34743b7",
-      "value": "$13,094",
-      "context": "The July 1, 2026 payroll table and the 2026 TD1 forms agree, except Newfoundland and Labrador, which prints $13,094 on the TD1 and $15,000 on that payroll table.",
-      "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/td1nl/td1nl-26e.pdf",
-      "sourceName": "CRA 2026 provincial TD1",
-      "asOf": "2026-12-11",
-      "derivedFrom": [],
-      "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "TD1NL 2026 prints $13,094 in the basic personal amount box. The July 2026 payroll table prints a different dollar."
-      }
-    },
-    {
-      "id": "28f4f912754f",
-      "value": "$15,000",
-      "context": "The July 1, 2026 payroll table and the 2026 TD1 forms agree, except Newfoundland and Labrador, which prints $13,094 on the TD1 and $15,000 on that payroll table.",
+      "context": "The July 1, 2026 payroll table and the 2026 TD1 forms print the same dollar, except Newfoundland and Labrador.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/other-rates-amounts-26e.csv",
-      "sourceName": "CRA T4127 other-rates table effective July 1, 2026",
+      "sourceName": "CRA T4127 Table 8.2 effective July 1, 2026",
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "July 1, 2026 table prints $15,000 for Newfoundland and Labrador and for Prince Edward Island."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states July 1, 2026 for this sentence. Read 2026-12-11."
+      }
+    },
+    {
+      "id": "bf631051f31e",
+      "value": "$13,094",
+      "context": "The TD1NL prints $13,094.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/payroll-deductions-t4127-payroll-deductions-formulas/t4127-jul-123rd-edition-effective-july-1-2026/t4127-jul-payroll-deductions-formulas.html",
+      "sourceName": "CRA T4127 123rd edition HTML guide",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $13,094 for this sentence. Read 2026-12-11."
+      }
+    },
+    {
+      "id": "fefee0db7465",
+      "value": "$15,000,",
+      "context": "The July table prints $15,000, which the T4127 guide calls a prorated amount for the last six months of 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/payroll-deductions-t4127-payroll-deductions-formulas/t4127-jul-123rd-edition-effective-july-1-2026/t4127-jul-payroll-deductions-formulas.html",
+      "sourceName": "CRA T4127 123rd edition HTML guide",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $15,000 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -268,10 +268,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Lowest federal rate is 14% on the 2026 rates page and in subsection 117(2) for taxation years after 2024."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states 14% for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -284,10 +284,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Line 30000 page, labelled tax year 2025, prints these federal amounts."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $16,129 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -300,26 +300,26 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Line 30000 page, labelled tax year 2025, prints these federal amounts."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $14,538 for this sentence. Read 2026-12-11."
       }
     },
     {
-      "id": "8d1fac8cfc27",
+      "id": "f7d68972554e",
       "value": "14%",
-      "context": "If 14% of your basic personal amount is larger than your federal tax before that credit, the unused slice is not paid out.",
+      "context": "If 14% of your basic personal amount is larger than your federal tax before that credit, the unused slice is not paid out as a refund of this credit.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
-      "sourceName": "CRA 2026 tax rates page",
+      "sourceName": "CRA 2026 tax rates and brackets",
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Lowest federal rate is 14% on the 2026 rates page and in subsection 117(2) for taxation years after 2024."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states 14% for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -332,10 +332,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $16,452 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -348,10 +348,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "The 29% and 33% brackets are named on the indexation chart and on the 2026 rates page."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states 29% for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -364,10 +364,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $14,829 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -380,10 +380,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "The 29% and 33% brackets are named on the indexation chart and on the 2026 rates page."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states 33% for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -396,10 +396,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "The 29% and 33% brackets are named on the indexation chart and on the 2026 rates page."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states 29% for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -412,10 +412,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "The 29% and 33% brackets are named on the indexation chart and on the 2026 rates page."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states 33% for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -428,10 +428,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "The 29% and 33% brackets are named on the indexation chart and on the 2026 rates page."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states 29% for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -444,10 +444,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $181,440 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -460,10 +460,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "The 29% and 33% brackets are named on the indexation chart and on the 2026 rates page."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states 33% for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -476,10 +476,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $258,482 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -492,10 +492,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $1,623 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -508,10 +508,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "The 29% and 33% brackets are named on the indexation chart and on the 2026 rates page."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states 33% for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -524,10 +524,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $16,452 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -540,42 +540,42 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $14,829 for this sentence. Read 2026-12-11."
       }
     },
     {
-      "id": "b70cb5d0cfe3",
-      "value": "$181,440",
-      "context": "Income up to $181,440 is still in the 26% band.",
-      "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
-      "sourceName": "CRA indexation chart",
-      "asOf": "2026-12-11",
-      "derivedFrom": [],
-      "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
-      }
-    },
-    {
-      "id": "5bc667adf006",
+      "id": "3f8fbe3c8cc4",
       "value": "26%",
-      "context": "Income up to $181,440 is still in the 26% band.",
+      "context": "The 26% band ends at $181,440.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
-      "sourceName": "CRA 2026 tax rates page",
+      "sourceName": "CRA 2026 tax rates and brackets",
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 federal or Ontario bracket on the CRA current-year rates page."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states 26% for this sentence. Read 2026-12-11."
+      }
+    },
+    {
+      "id": "a9828b792849",
+      "value": "$181,440",
+      "context": "The 26% band ends at $181,440.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA 2026 tax rates and brackets",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $181,440 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -588,10 +588,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "The 29% and 33% brackets are named on the indexation chart and on the 2026 rates page."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states 29% for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -604,10 +604,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 federal or Ontario bracket on the CRA current-year rates page."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $181,440.01 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -620,10 +620,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $258,482 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -636,10 +636,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "The 29% and 33% brackets are named on the indexation chart and on the 2026 rates page."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states 33% for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -652,10 +652,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 federal or Ontario bracket on the CRA current-year rates page."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $258,482.01 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -668,10 +668,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "The 29% and 33% brackets are named on the indexation chart and on the 2026 rates page."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states 29% for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -684,10 +684,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $181,440 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -700,10 +700,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 federal TD1 prints $16,452 and the greater-than $181,440 partial-claim sentence."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $16,452 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -716,10 +716,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $181,440 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -732,10 +732,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $16,452 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -748,10 +748,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $14,829 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -764,10 +764,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $258,482 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -780,74 +780,74 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Subsection 118(1.1), the definition of basic personal amount, is on this section of the Act."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states 1.1 for this sentence. Read 2026-12-11."
       }
     },
     {
-      "id": "8163cbe40f78",
+      "id": "4883f9cb836c",
       "value": "117",
-      "context": "The enhancement is nil when income is at or below the first dollar amount in paragraph 117(2)(d), which is the 29% threshold.",
+      "context": "The factor that grinds the enhancement down is nil when income is less than or equal to the first dollar amount in paragraph 117(2)(d), the 29% threshold, so the enhancement is not reduced in that range.",
       "kind": "sourced",
       "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.html",
       "sourceName": "Income Tax Act section 118",
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Section 117 is named in the Act text (the rate section, and the BPA definition refers to paragraph 117(2))."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states 117 for this sentence. Read 2026-12-11."
       }
     },
     {
-      "id": "8e5fa3a0835c",
+      "id": "c537de266f73",
       "value": "29%",
-      "context": "The enhancement is nil when income is at or below the first dollar amount in paragraph 117(2)(d), which is the 29% threshold.",
+      "context": "The factor that grinds the enhancement down is nil when income is less than or equal to the first dollar amount in paragraph 117(2)(d), the 29% threshold, so the enhancement is not reduced in that range.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
-      "sourceName": "CRA 2026 tax rates page",
+      "sourceName": "CRA 2026 tax rates and brackets",
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "The 29% and 33% brackets are named on the indexation chart and on the 2026 rates page."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states 29% for this sentence. Read 2026-12-11."
       }
     },
     {
-      "id": "bb8fac6d2fe9",
+      "id": "4346a5d8c7e9",
       "value": "117",
-      "context": "It is fully ground down, the fraction capped at 1, once income reaches the first dollar amount in paragraph 117(2)(e), which is the 33% threshold.",
+      "context": "The factor is capped at 1, and the enhancement is fully ground down, once income reaches the first dollar amount in paragraph 117(2)(e), the 33% threshold.",
       "kind": "sourced",
       "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.html",
       "sourceName": "Income Tax Act section 118",
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Section 117 is named in the Act text (the rate section, and the BPA definition refers to paragraph 117(2))."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states 117 for this sentence. Read 2026-12-11."
       }
     },
     {
-      "id": "1cbc5e48bbcd",
+      "id": "78605b828879",
       "value": "33%",
-      "context": "It is fully ground down, the fraction capped at 1, once income reaches the first dollar amount in paragraph 117(2)(e), which is the 33% threshold.",
+      "context": "The factor is capped at 1, and the enhancement is fully ground down, once income reaches the first dollar amount in paragraph 117(2)(e), the 33% threshold.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
-      "sourceName": "CRA 2026 tax rates page",
+      "sourceName": "CRA 2026 tax rates and brackets",
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "The 29% and 33% brackets are named on the indexation chart and on the 2026 rates page."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states 33% for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -860,10 +860,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $16,452 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -876,10 +876,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $14,829 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -892,10 +892,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $1,623 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -908,10 +908,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 or 2027 figure in the named row."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $16,879 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -924,10 +924,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "The 29% and 33% brackets are named on the indexation chart and on the 2026 rates page."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states 29% for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -940,10 +940,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 or 2027 figure in the named row."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $186,157 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -956,10 +956,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "The 2027 chart names the 33% bracket. The 2026 rates page does not print 2027 rates."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states 33% for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -972,10 +972,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 or 2027 figure in the named row."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $265,203 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -988,10 +988,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 or 2027 figure in the named row."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $15,214 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -1004,10 +1004,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 or 2027 figure in the named row."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $1,665 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -1020,10 +1020,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 or 2027 figure in the named row."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states 2.0% for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -1036,10 +1036,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 or 2027 figure in the named row."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states 2.6% for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -1052,10 +1052,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Lowest federal rate is 14% on the 2026 rates page and in subsection 117(2) for taxation years after 2024."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states 14% for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -1068,10 +1068,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $16,452 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -1084,10 +1084,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 8.9 claim code 1, using maximum BPAF: total claim $16,452.00 and K1 $2,303.28."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $2,303.28 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -1100,10 +1100,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $14,829 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -1116,10 +1116,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Lowest federal rate is 14% on the 2026 rates page and in subsection 117(2) for taxation years after 2024."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states 14% for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -1132,10 +1132,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "14% of $14,829. model.py: Decimal(\"14829\")*Decimal(\"0.14\"). Inputs are the indexation-chart reduced BPA and the 14% lowest rate."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "14% of the indexation chart's reduced basic personal amount, $14,829. Recomputed independently on 2026-12-11."
       }
     },
     {
@@ -1148,10 +1148,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 8.9 claim code 1, using maximum BPAF: total claim $16,452.00 and K1 $2,303.28."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $2,303.28 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -1164,10 +1164,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Illustration income, labelled in the example box. Not a published threshold."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Inside a labelled illustration box. Not a published assessment."
       }
     },
     {
@@ -1180,10 +1180,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "14% of $14,829. model.py: Decimal(\"14829\")*Decimal(\"0.14\"). Inputs are the indexation-chart reduced BPA and the 14% lowest rate."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "14% of the indexation chart's reduced basic personal amount, $14,829. Recomputed independently on 2026-12-11."
       }
     },
     {
@@ -1196,10 +1196,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Illustration income, labelled in the example box. Not a published threshold."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Inside a labelled illustration box. Not a published assessment."
       }
     },
     {
@@ -1212,10 +1212,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Lowest federal rate is 14% on the 2026 rates page and in subsection 117(2) for taxation years after 2024."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states 14% for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -1228,10 +1228,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $14,829 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -1244,10 +1244,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "The 29% and 33% brackets are named on the indexation chart and on the 2026 rates page."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states 33% for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -1260,10 +1260,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Illustration income, labelled in the example box. Not a published threshold."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Inside a labelled illustration box. Not a published assessment."
       }
     },
     {
@@ -1276,10 +1276,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $181,440 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -1292,10 +1292,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $16,452 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -1308,10 +1308,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table number printed in the CSV title Table 8.9."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states 8.9 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -1324,10 +1324,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Edition title: effective July 1, 2026. The CSV title repeats the same date."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states July 1, 2026 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -1340,10 +1340,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 8.9 claim code 1, using maximum BPAF: total claim $16,452.00 and K1 $2,303.28."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $16,452.00 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -1356,10 +1356,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 8.9 claim code 1, using maximum BPAF: total claim $16,452.00 and K1 $2,303.28."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $2,303.28 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -1372,10 +1372,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $16,452 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -1388,10 +1388,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 8.9 claim code 1, using maximum BPAF: total claim $16,452.00 and K1 $2,303.28."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $2,303.28 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -1404,10 +1404,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Illustration income, labelled in the example box. Not a published threshold."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Inside a labelled illustration box. Not a published assessment."
       }
     },
     {
@@ -1420,10 +1420,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $258,482 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -1436,10 +1436,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $14,829 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -1452,10 +1452,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $14,829 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -1468,10 +1468,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "14% of $14,829. model.py: Decimal(\"14829\")*Decimal(\"0.14\"). Inputs are the indexation-chart reduced BPA and the 14% lowest rate."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "14% of the indexation chart's reduced basic personal amount, $14,829. Recomputed independently on 2026-12-11."
       }
     },
     {
@@ -1484,10 +1484,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 federal or Ontario bracket on the CRA current-year rates page."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states 20.5% for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -1500,10 +1500,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 federal or Ontario bracket on the CRA current-year rates page."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states 26% for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -1516,10 +1516,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "The 29% and 33% brackets are named on the indexation chart and on the 2026 rates page."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states 29% for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -1532,10 +1532,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "The 29% and 33% brackets are named on the indexation chart and on the 2026 rates page."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states 33% for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -1548,10 +1548,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Lowest federal rate is 14% on the 2026 rates page and in subsection 117(2) for taxation years after 2024."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states 14% for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -1564,10 +1564,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 federal or Ontario bracket on the CRA current-year rates page."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states 5.05% for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -1580,10 +1580,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 federal or Ontario bracket on the CRA current-year rates page."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $53,891 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -1596,10 +1596,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 TD1 prints this basic amount in the line 1 box, matching the July 1, 2026 payroll table."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $12,989 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -1612,10 +1612,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 TD1 prints this basic amount in the line 1 box, matching the July 1, 2026 payroll table."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $12,989 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -1628,10 +1628,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "5.05% of $12,989. model.py: Decimal(\"12989\")*Decimal(\"0.0505\") = 655.9445, which rounds half-up to 655.94. Inputs are Ontario lowest 2026 rate and the Ontario basic amount."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "5.05% of the Ontario basic amount $12,989, unrounded. Recomputed independently on 2026-12-11."
       }
     },
     {
@@ -1644,10 +1644,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "5.05% of $12,989. model.py: Decimal(\"12989\")*Decimal(\"0.0505\") = 655.9445, which rounds half-up to 655.94. Inputs are Ontario lowest 2026 rate and the Ontario basic amount."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "5.05% of $12,989, rounded half-up to the cent. Recomputed independently on 2026-12-11."
       }
     },
     {
@@ -1660,10 +1660,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table number printed in the CSV title Table 8.2."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states 8.2 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -1676,10 +1676,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Edition title: effective July 1, 2026. The CSV title repeats the same date."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states July 1, 2026 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -1692,10 +1692,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "TD1 index heading: forms for pay received on January 1, 2026 or later."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states January 1, 2026 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -1708,10 +1708,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table number printed in the CSV title Table 8.2."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states 8.2 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -1724,10 +1724,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Edition title: effective July 1, 2026. The CSV title repeats the same date."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states July 1, 2026 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -1740,10 +1740,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Edition title: effective July 1, 2026. The CSV title repeats the same date."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states July 1, 2026 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -1756,10 +1756,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $16,452 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -1772,10 +1772,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $181,440 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -1788,10 +1788,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 TD1 prints this basic amount in the line 1 box, matching the July 1, 2026 payroll table."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $22,769 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -1804,10 +1804,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "British Columbia basic amount. July 2026 table, 2027 table, and TD1BC all print $13,216."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $13,216 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -1820,10 +1820,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "TD1MB 2026 prints $15,780, the $200,000 warning, and enter 0 at $400,000 or more."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $15,780 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -1836,10 +1836,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "TD1MB 2026 prints $15,780, the $200,000 warning, and enter 0 at $400,000 or more."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $200,000 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -1852,10 +1852,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "TD1MB 2026 prints $15,780, the $200,000 warning, and enter 0 at $400,000 or more."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $400,000 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -1868,10 +1868,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 TD1 prints this basic amount in the line 1 box, matching the July 1, 2026 payroll table."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $13,664 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -1884,10 +1884,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "July 1, 2026 table prints $15,000 for Newfoundland and Labrador and for Prince Edward Island."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $15,000 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -1900,10 +1900,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "TD1NL 2026 prints $13,094 in the basic personal amount box. The July 2026 payroll table prints a different dollar."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $13,094 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -1916,10 +1916,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 TD1 prints this basic amount in the line 1 box, matching the July 1, 2026 payroll table."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $18,198 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -1932,10 +1932,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 TD1 prints this basic amount in the line 1 box, matching the July 1, 2026 payroll table."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $11,932 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -1948,10 +1948,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 TD1 prints this basic amount in the line 1 box, matching the July 1, 2026 payroll table."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $19,659 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -1964,10 +1964,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 TD1 prints this basic amount in the line 1 box, matching the July 1, 2026 payroll table."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $12,989 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -1980,10 +1980,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "July 1, 2026 table prints Prince Edward Island basic amount $15,000. The 2026 TD1PE box matches."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $15,000 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -1996,10 +1996,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 TD1 prints this basic amount in the line 1 box, matching the July 1, 2026 payroll table."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $20,381 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -2012,10 +2012,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "TD1YT 2026 prints $16,452 and the greater-than $181,440 partial claim."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $16,452 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -2028,10 +2028,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $181,440 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -2044,10 +2044,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "TD1NL 2026 prints $13,094 in the basic personal amount box. The July 2026 payroll table prints a different dollar."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $13,094 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -2060,10 +2060,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table number printed in the CSV title Table 8.2."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states 8.2 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -2076,10 +2076,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Edition title: effective July 1, 2026. The CSV title repeats the same date."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states July 1, 2026 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -2092,42 +2092,138 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "July 1, 2026 table prints $15,000 for Newfoundland and Labrador and for Prince Edward Island."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $15,000 for this sentence. Read 2026-12-11."
       }
     },
     {
-      "id": "32554dfd6b96",
-      "value": "$15,000",
-      "context": "A payer using the July formulas is on $15,000.",
+      "id": "ae026d925092",
+      "value": "April 29, 2026",
+      "context": "The HTML guide for that edition says that on April 29, 2026 the province announced an increase in the basic personal amount from $11,188 to $13,094, effective January 1, 2026.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/other-rates-amounts-26e.csv",
-      "sourceName": "CRA T4127 other-rates table effective July 1, 2026",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/payroll-deductions-t4127-payroll-deductions-formulas/t4127-jul-123rd-edition-effective-july-1-2026/t4127-jul-payroll-deductions-formulas.html",
+      "sourceName": "CRA T4127 123rd edition HTML guide",
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "July 1, 2026 table prints $15,000 for Newfoundland and Labrador and for Prince Edward Island."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states April 29, 2026 for this sentence. Read 2026-12-11."
       }
     },
     {
-      "id": "12c139ae2a1e",
+      "id": "faa3e88af353",
+      "value": "$11,188",
+      "context": "The HTML guide for that edition says that on April 29, 2026 the province announced an increase in the basic personal amount from $11,188 to $13,094, effective January 1, 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/payroll-deductions-t4127-payroll-deductions-formulas/t4127-jul-123rd-edition-effective-july-1-2026/t4127-jul-payroll-deductions-formulas.html",
+      "sourceName": "CRA T4127 123rd edition HTML guide",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $11,188 for this sentence. Read 2026-12-11."
+      }
+    },
+    {
+      "id": "e5abb5636660",
+      "value": "$13,094,",
+      "context": "The HTML guide for that edition says that on April 29, 2026 the province announced an increase in the basic personal amount from $11,188 to $13,094, effective January 1, 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/payroll-deductions-t4127-payroll-deductions-formulas/t4127-jul-123rd-edition-effective-july-1-2026/t4127-jul-payroll-deductions-formulas.html",
+      "sourceName": "CRA T4127 123rd edition HTML guide",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $13,094 for this sentence. Read 2026-12-11."
+      }
+    },
+    {
+      "id": "4d825fba7935",
+      "value": "January 1, 2026",
+      "context": "The HTML guide for that edition says that on April 29, 2026 the province announced an increase in the basic personal amount from $11,188 to $13,094, effective January 1, 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/payroll-deductions-t4127-payroll-deductions-formulas/t4127-jul-123rd-edition-effective-july-1-2026/t4127-jul-payroll-deductions-formulas.html",
+      "sourceName": "CRA T4127 123rd edition HTML guide",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states January 1, 2026 for this sentence. Read 2026-12-11."
+      }
+    },
+    {
+      "id": "2b8ac3a75c64",
+      "value": "$15,000",
+      "context": "Because employees had received a lower basic personal amount for the first six months, the guide says a prorated basic personal amount of $15,000 applies for the remaining six months, starting with the first payroll in July.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/payroll-deductions-t4127-payroll-deductions-formulas/t4127-jul-123rd-edition-effective-july-1-2026/t4127-jul-payroll-deductions-formulas.html",
+      "sourceName": "CRA T4127 123rd edition HTML guide",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $15,000 for this sentence. Read 2026-12-11."
+      }
+    },
+    {
+      "id": "bf7a3f899923",
+      "value": "July 1, 2026",
+      "context": "It also says that if an employee submitted a TD1NL before July 1, 2026 with the lower amount, the employer does not need a new TD1NL to switch withholding to the prorated amount.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/payroll-deductions-t4127-payroll-deductions-formulas/t4127-jul-123rd-edition-effective-july-1-2026/t4127-jul-payroll-deductions-formulas.html",
+      "sourceName": "CRA T4127 123rd edition HTML guide",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states July 1, 2026 for this sentence. Read 2026-12-11."
+      }
+    },
+    {
+      "id": "d3aa0a031e5d",
+      "value": "$15,000",
+      "context": "The $15,000 is that prorated payroll figure.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/payroll-deductions-t4127-payroll-deductions-formulas/t4127-jul-123rd-edition-effective-july-1-2026/t4127-jul-payroll-deductions-formulas.html",
+      "sourceName": "CRA T4127 123rd edition HTML guide",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $15,000 for this sentence. Read 2026-12-11."
+      }
+    },
+    {
+      "id": "daa4ae7fe4c4",
       "value": "$13,094",
-      "context": "A form that still shows $13,094 is the 2026 TD1NL in that series.",
+      "context": "It is not a second annual amount to average with the $13,094 on the form.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/td1nl/td1nl-26e.pdf",
-      "sourceName": "CRA 2026 provincial TD1",
+      "sourceName": "CRA 2026 Newfoundland and Labrador TD1",
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "TD1NL 2026 prints $13,094 in the basic personal amount box. The July 2026 payroll table prints a different dollar."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $13,094 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -2140,10 +2236,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "TD1MB 2026 prints $15,780, the $200,000 warning, and enter 0 at $400,000 or more."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $15,780 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -2156,10 +2252,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "TD1MB 2026 prints $15,780, the $200,000 warning, and enter 0 at $400,000 or more."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $200,000 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -2172,10 +2268,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "TD1MB 2026 prints $15,780, the $200,000 warning, and enter 0 at $400,000 or more."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $15,780 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -2188,10 +2284,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "TD1MB 2026 prints $15,780, the $200,000 warning, and enter 0 at $400,000 or more."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $200,000 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -2204,10 +2300,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "TD1MB 2026 prints $15,780, the $200,000 warning, and enter 0 at $400,000 or more."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $400,000 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -2220,10 +2316,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "TD1YT 2026 prints $16,452 and the greater-than $181,440 partial claim."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $16,452 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -2236,10 +2332,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "TD1YT 2026 prints $16,452 and the greater-than $181,440 partial claim."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $181,440 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -2252,10 +2348,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $14,829 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -2268,10 +2364,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $14,829 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -2284,10 +2380,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table number printed in the CSV title Table 8.2."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states 8.2 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -2300,10 +2396,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Edition title: effective January 1, 2027."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states January 1, 2027 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -2316,10 +2412,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 8.2 for 2027 prints this basic amount."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $23,225 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -2332,10 +2428,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "British Columbia basic amount. July 2026 table, 2027 table, and TD1BC all print $13,216."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $13,216 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -2348,10 +2444,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 8.2 for 2027 prints this basic amount."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $14,019 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -2364,10 +2460,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 8.2 for 2027 prints this basic amount."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $15,495 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -2380,10 +2476,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 8.2 for 2027 prints this basic amount."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $12,350 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -2396,10 +2492,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 8.2 for 2027 prints this basic amount."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $18,672 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -2412,10 +2508,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 8.2 for 2027 prints this basic amount."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $20,170 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -2428,10 +2524,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 8.2 for 2027 prints this basic amount."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $13,261 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -2444,10 +2540,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2027 table prints Prince Edward Island $15,000, same dollar as the July 2026 table."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $15,000 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -2460,26 +2556,26 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 8.2 for 2027 prints this basic amount."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $21,411 for this sentence. Read 2026-12-11."
       }
     },
     {
-      "id": "b1c3c3a56655",
+      "id": "8198c3cefac7",
       "value": "$13,216",
-      "context": "British Columbia's $13,216 matches its July 2026 cell, and the 2027 index-rate cell on that row is a dash, so the table is not showing an indexed increase for that basic amount.",
+      "context": "British Columbia's $13,216 matches its July 2026 cell, and the 2027 index-rate cell on that row is a dash.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/thrrtsmnts-01-27e.csv",
-      "sourceName": "CRA T4127 other-rates table for 2027",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-27e.pdf",
+      "sourceName": "CRA T4127 124th edition PDF guide",
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "British Columbia basic amount. July 2026 table, 2027 table, and TD1BC all print $13,216."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $13,216 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -2492,90 +2588,218 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2027 table prints Prince Edward Island $15,000, same dollar as the July 2026 table."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $15,000 for this sentence. Read 2026-12-11."
       }
     },
     {
-      "id": "b31d8dee8528",
+      "id": "82f47ee64906",
       "value": "$15,000",
-      "context": "Newfoundland and Labrador moves from the July 2026 payroll figure of $15,000 to $15,495.",
+      "context": "Newfoundland and Labrador's July 2026 payroll cell is $15,000 and the 2027 cell is $15,495.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/other-rates-amounts-26e.csv",
-      "sourceName": "CRA T4127 other-rates table effective July 1, 2026",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-27e.pdf",
+      "sourceName": "CRA T4127 124th edition PDF guide",
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "July 1, 2026 table prints $15,000 for Newfoundland and Labrador and for Prince Edward Island."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $15,000 for this sentence. Read 2026-12-11."
       }
     },
     {
-      "id": "72f38fcd736e",
+      "id": "061c6f3e1533",
       "value": "$15,495",
-      "context": "Newfoundland and Labrador moves from the July 2026 payroll figure of $15,000 to $15,495.",
+      "context": "Newfoundland and Labrador's July 2026 payroll cell is $15,000 and the 2027 cell is $15,495.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-27e.pdf",
+      "sourceName": "CRA T4127 124th edition PDF guide",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $15,495 for this sentence. Read 2026-12-11."
+      }
+    },
+    {
+      "id": "0f4457809334",
+      "value": "$15,000",
+      "context": "That same guide says the 2027 basic personal amount is $15,000 plus indexation, resulting in $15,495, after the 2026 increase from $11,188 to $13,094.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-27e.pdf",
+      "sourceName": "CRA T4127 124th edition PDF guide",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $15,000 for this sentence. Read 2026-12-11."
+      }
+    },
+    {
+      "id": "cef159a60c93",
+      "value": "$15,495,",
+      "context": "That same guide says the 2027 basic personal amount is $15,000 plus indexation, resulting in $15,495, after the 2026 increase from $11,188 to $13,094.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-27e.pdf",
+      "sourceName": "CRA T4127 124th edition PDF guide",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $15,495 for this sentence. Read 2026-12-11."
+      }
+    },
+    {
+      "id": "fc3d87fca6c0",
+      "value": "$11,188",
+      "context": "That same guide says the 2027 basic personal amount is $15,000 plus indexation, resulting in $15,495, after the 2026 increase from $11,188 to $13,094.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-27e.pdf",
+      "sourceName": "CRA T4127 124th edition PDF guide",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $11,188 for this sentence. Read 2026-12-11."
+      }
+    },
+    {
+      "id": "777b8a6bfc71",
+      "value": "$13,094",
+      "context": "That same guide says the 2027 basic personal amount is $15,000 plus indexation, resulting in $15,495, after the 2026 increase from $11,188 to $13,094.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-27e.pdf",
+      "sourceName": "CRA T4127 124th edition PDF guide",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $13,094 for this sentence. Read 2026-12-11."
+      }
+    },
+    {
+      "id": "ee5592da51d4",
+      "value": "$15,495",
+      "context": "The $15,495 is the figure in the 2027 payroll guide.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-27e.pdf",
+      "sourceName": "CRA T4127 124th edition PDF guide",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $15,495 for this sentence. Read 2026-12-11."
+      }
+    },
+    {
+      "id": "81aeefdf35ae",
+      "value": "$13,094",
+      "context": "It is not the $13,094 on the 2026 TD1NL.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-27e.pdf",
+      "sourceName": "CRA T4127 124th edition PDF guide",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $13,094 for this sentence. Read 2026-12-11."
+      }
+    },
+    {
+      "id": "a46c5027e9b2",
+      "value": "$21,411,",
+      "context": "Saskatchewan's cell on the 2027 table is $21,411, and the table's footnote says that basic amount is increased by $500 in addition to annual indexing.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/thrrtsmnts-01-27e.csv",
-      "sourceName": "CRA T4127 other-rates table for 2027",
+      "sourceName": "CRA T4127 Table 8.2 for 2027",
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 8.2 for 2027 prints this basic amount."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $21,411 for this sentence. Read 2026-12-11."
       }
     },
     {
-      "id": "468cda23c135",
-      "value": "$13,094",
-      "context": "That 2027 figure is not the $13,094 on the TD1NL form.",
+      "id": "2b0e99375b7f",
+      "value": "$500",
+      "context": "Saskatchewan's cell on the 2027 table is $21,411, and the table's footnote says that basic amount is increased by $500 in addition to annual indexing.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/td1nl/td1nl-26e.pdf",
-      "sourceName": "CRA 2026 provincial TD1",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/thrrtsmnts-01-27e.csv",
+      "sourceName": "CRA T4127 Table 8.2 for 2027",
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "TD1NL 2026 prints $13,094 in the basic personal amount box. The July 2026 payroll table prints a different dollar."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $500 for this sentence. Read 2026-12-11."
       }
     },
     {
-      "id": "9b1c34374acc",
+      "id": "922e7dd10be2",
       "value": "$16,879",
-      "context": "The 2027 federal personal amounts to use on a return are the indexation chart's $16,879 and $15,214, not the code BPAF.",
+      "context": "The 2027 federal personal amounts on the indexation chart are $16,879 and $15,214.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
-      "sourceName": "CRA indexation chart",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-27e.pdf",
+      "sourceName": "CRA T4127 124th edition PDF guide",
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 or 2027 figure in the named row."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $16,879 for this sentence. Read 2026-12-11."
       }
     },
     {
-      "id": "e894d6657409",
-      "value": "$15,214,",
-      "context": "The 2027 federal personal amounts to use on a return are the indexation chart's $16,879 and $15,214, not the code BPAF.",
+      "id": "82176c099b22",
+      "value": "$15,214",
+      "context": "The 2027 federal personal amounts on the indexation chart are $16,879 and $15,214.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
-      "sourceName": "CRA indexation chart",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-27e.pdf",
+      "sourceName": "CRA T4127 124th edition PDF guide",
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 or 2027 figure in the named row."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $15,214 for this sentence. Read 2026-12-11."
+      }
+    },
+    {
+      "id": "f9013528f2df",
+      "value": "January 1, 2027",
+      "context": "The 2027 guide says it reflects income tax changes recently announced which, if enacted as proposed, would be effective January 1, 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-27e.pdf",
+      "sourceName": "CRA T4127 124th edition PDF guide",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states January 1, 2027 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -2588,10 +2812,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $16,452 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -2604,10 +2828,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 federal TD1 non-resident question: whether 90% or more of world income will be included."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states 90% for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -2620,10 +2844,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $16,452 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -2636,10 +2860,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 TD1 prints this basic amount in the line 1 box, matching the July 1, 2026 payroll table."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $12,989 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -2652,10 +2876,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "The 29% and 33% brackets are named on the indexation chart and on the 2026 rates page."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states 29% for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -2668,10 +2892,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "The 29% and 33% brackets are named on the indexation chart and on the 2026 rates page."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states 33% for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -2684,10 +2908,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "The sentence cites the 2026 rates page, which prints 14% on the first band."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states 14% for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -2700,10 +2924,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 federal or Ontario bracket on the CRA current-year rates page."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $58,523 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -2716,10 +2940,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 federal or Ontario bracket on the CRA current-year rates page."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states 20.5% for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -2732,10 +2956,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 federal or Ontario bracket on the CRA current-year rates page."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $58,523.01 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -2748,10 +2972,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 federal or Ontario bracket on the CRA current-year rates page."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $117,045 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -2764,10 +2988,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 federal or Ontario bracket on the CRA current-year rates page."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states 26% for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -2780,10 +3004,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 federal or Ontario bracket on the CRA current-year rates page."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $117,045.01 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -2796,10 +3020,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $181,440 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -2812,10 +3036,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "The 29% and 33% brackets are named on the indexation chart and on the 2026 rates page."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states 29% for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -2828,10 +3052,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 federal or Ontario bracket on the CRA current-year rates page."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $181,440.01 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -2844,10 +3068,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $258,482 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -2860,10 +3084,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "The 29% and 33% brackets are named on the indexation chart and on the 2026 rates page."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states 33% for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -2876,10 +3100,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 federal or Ontario bracket on the CRA current-year rates page."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $258,482.01 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -2892,10 +3116,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Illustration income, labelled in the example box. Not a published threshold."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Inside a labelled illustration box. Not a published assessment."
       }
     },
     {
@@ -2908,10 +3132,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 federal or Ontario bracket on the CRA current-year rates page."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states 20.5% for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -2924,10 +3148,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Lowest federal rate is 14% on the 2026 rates page and in subsection 117(2) for taxation years after 2024."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states 14% for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -2940,10 +3164,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Illustration income, labelled in the example box. Not a published threshold."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Inside a labelled illustration box. Not a published assessment."
       }
     },
     {
@@ -2956,10 +3180,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "The 29% and 33% brackets are named on the indexation chart and on the 2026 rates page."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states 33% for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -2972,10 +3196,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Lowest federal rate is 14% on the 2026 rates page and in subsection 117(2) for taxation years after 2024."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states 14% for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -2988,10 +3212,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "TD1YT 2026 prints $16,452 and the greater-than $181,440 partial claim."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $16,452 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -3004,10 +3228,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $16,452 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -3020,10 +3244,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $181,440 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -3036,10 +3260,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $258,482 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -3052,10 +3276,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $14,829 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -3068,10 +3292,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 federal TD1 prints $16,452 and the greater-than $181,440 partial-claim sentence."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $16,452 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -3084,10 +3308,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "2026 federal TD1 prints $16,452 and the greater-than $181,440 partial-claim sentence."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $181,440 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -3100,10 +3324,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 8.9 claim code 1, using maximum BPAF: total claim $16,452.00 and K1 $2,303.28."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $2,303.28 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -3116,10 +3340,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Lowest federal rate is 14% on the 2026 rates page and in subsection 117(2) for taxation years after 2024."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states 14% for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -3132,10 +3356,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Indexation chart prints this 2026 federal basic-personal-amount figure or the bracket threshold it uses."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $16,452 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -3148,10 +3372,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Lowest federal rate is 14% on the 2026 rates page and in subsection 117(2) for taxation years after 2024."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states 14% for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -3164,26 +3388,106 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "TD1NL 2026 prints $13,094 in the basic personal amount box. The July 2026 payroll table prints a different dollar."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $13,094 for this sentence. Read 2026-12-11."
       }
     },
     {
-      "id": "e80ab7c9c67d",
-      "value": "$15,495",
-      "context": "The January 2027 payroll table then prints $15,495.",
+      "id": "d20701714234",
+      "value": "July 1, 2026",
+      "context": "The July 1, 2026 payroll guide calls $15,000 a prorated amount for the last six months, after an announced increase from $11,188.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/thrrtsmnts-01-27e.csv",
-      "sourceName": "CRA T4127 other-rates table for 2027",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/payroll-deductions-t4127-payroll-deductions-formulas/t4127-jul-123rd-edition-effective-july-1-2026/t4127-jul-payroll-deductions-formulas.html",
+      "sourceName": "CRA T4127 123rd edition HTML guide",
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 8.2 for 2027 prints this basic amount."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states July 1, 2026 for this sentence. Read 2026-12-11."
+      }
+    },
+    {
+      "id": "608969d4521c",
+      "value": "$15,000",
+      "context": "The July 1, 2026 payroll guide calls $15,000 a prorated amount for the last six months, after an announced increase from $11,188.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/payroll-deductions-t4127-payroll-deductions-formulas/t4127-jul-123rd-edition-effective-july-1-2026/t4127-jul-payroll-deductions-formulas.html",
+      "sourceName": "CRA T4127 123rd edition HTML guide",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $15,000 for this sentence. Read 2026-12-11."
+      }
+    },
+    {
+      "id": "b8568813e802",
+      "value": "$11,188",
+      "context": "The July 1, 2026 payroll guide calls $15,000 a prorated amount for the last six months, after an announced increase from $11,188.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/payroll-deductions-t4127-payroll-deductions-formulas/t4127-jul-123rd-edition-effective-july-1-2026/t4127-jul-payroll-deductions-formulas.html",
+      "sourceName": "CRA T4127 123rd edition HTML guide",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $11,188 for this sentence. Read 2026-12-11."
+      }
+    },
+    {
+      "id": "31a8af10cbcf",
+      "value": "$15,495",
+      "context": "The January 2027 payroll guide then prints a basic personal amount of $15,495.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-27e.pdf",
+      "sourceName": "CRA T4127 124th edition PDF guide",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $15,495 for this sentence. Read 2026-12-11."
+      }
+    },
+    {
+      "id": "03cd653c3e79",
+      "value": "$13,094",
+      "context": "Do not average the $13,094 on the form with the $15,000 prorated payroll figure.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/td1nl/td1nl-26e.pdf",
+      "sourceName": "CRA 2026 Newfoundland and Labrador TD1",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $13,094 for this sentence. Read 2026-12-11."
+      }
+    },
+    {
+      "id": "07642398af55",
+      "value": "$15,000",
+      "context": "Do not average the $13,094 on the form with the $15,000 prorated payroll figure.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/payroll-deductions-t4127-payroll-deductions-formulas/t4127-jul-123rd-edition-effective-july-1-2026/t4127-jul-payroll-deductions-formulas.html",
+      "sourceName": "CRA T4127 123rd edition HTML guide",
+      "asOf": "2026-12-11",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $15,000 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -3196,10 +3500,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Line 30000 page, labelled tax year 2025, prints these federal amounts."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $16,129 for this sentence. Read 2026-12-11."
       }
     },
     {
@@ -3212,10 +3516,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Line 30000 page, labelled tax year 2025, prints these federal amounts."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "The fetched page states $14,538 for this sentence. Read 2026-12-11."
       }
     }
   ]
