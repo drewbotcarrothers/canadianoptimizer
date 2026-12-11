@@ -6,7 +6,8 @@ const FCAC = 'https://www.canada.ca/en/financial-consumer-agency/services/bankin
 const ACT21 = 'https://laws-lois.justice.gc.ca/eng/acts/B-1.01/section-627.21.html';
 const ACT22 = 'https://laws-lois.justice.gc.ca/eng/acts/B-1.01/section-627.22.html';
 const ATF = 'https://laws-lois.justice.gc.ca/eng/regulations/SOR-2012-24/FullText.html';
-const FCPF = 'https://laws-lois.justice.gc.ca/eng/regulations/SOR-2021-181/FullText.html';
+const FCPF = 'https://laws-lois.justice.gc.ca/eng/regulations/SOR-2021-181/section-9.html';
+const FCPF10 = 'https://laws-lois.justice.gc.ca/eng/XML/SOR-2021-181.xml';
 const OPEN = 'https://www.canada.ca/en/financial-consumer-agency/services/banking/opening-bank-account.html';
 const ABBS = 'https://laws-lois.justice.gc.ca/eng/regulations/SOR-2003-184/FullText.html';
 const S62718 = 'https://laws-lois.justice.gc.ca/eng/acts/B-1.01/section-627.18.html';
@@ -119,7 +120,7 @@ const content = `<div class="container">
     <p>Yes, if the account has been open for less than 90 days. Both FCAC and Access to Funds Regulations section 6 say the maximum hold and the first $100 do not have to be given in that case. The institution that uses section 6 has to give a written notice, immediately for an in-person deposit and on request for any other method, including how to contact FCAC.</p>
 
     <h3>What is the $1,750 figure in the same regulations?</h3>
-    <p>It is not a hold period. Section 10 of the Financial Consumer Protection Framework Regulations sets $1,750 as the prescribed amount for paragraph 627.25(1)(c) of the Bank Act, under the heading "Cashing." FCAC's cheque page says different rules may apply to a Government of Canada cheque. This page does not walk through paragraph 627.25(1)(c). Do not use $1,750 as the hold threshold. The hold threshold is $1,500.</p>
+    <p>It is not a hold period. <a href="${FCPF10}">Section 10 of the Financial Consumer Protection Framework Regulations</a> sets $1,750 as the prescribed amount for paragraph 627.25(1)(c) of the Bank Act, under the heading "Cashing." FCAC's cheque page says different rules may apply to a Government of Canada cheque. This page does not walk through paragraph 627.25(1)(c). Do not use $1,750 as the hold threshold. The hold threshold is $1,500.</p>
 
     <h3>Does EQ Bank's lack of cheque deposit change the federal hold?</h3>
     <p>No. The hold rules apply when a covered institution takes the cheque. An account that does not accept cheque deposits never starts the clock. Whether a given online account takes cheques is that institution's product term, not a shorter federal maximum. The <a href="/blog/eq-bank-review/">EQ Bank review</a> is where that product limit is discussed. The <a href="/blog/best-no-fee-chequing-account-canada/">no-fee chequing comparison</a> is the everyday-account choice beside it.</p>
@@ -130,7 +131,8 @@ const content = `<div class="container">
         <li><a href="${ACT21}">Justice Laws: Bank Act, section 627.21</a>, reviewed December 11, 2026</li>
         <li><a href="${ACT22}">Justice Laws: Bank Act, section 627.22</a>, reviewed December 11, 2026</li>
         <li><a href="${ATF}">Justice Laws: Access to Funds Regulations, SOR/2012-24</a>, current to 2026-11-29, reviewed December 11, 2026</li>
-        <li><a href="${FCPF}">Justice Laws: Financial Consumer Protection Framework Regulations, SOR/2021-181</a>, current to 2026-11-29, reviewed December 11, 2026</li>
+        <li><a href="${FCPF}">Justice Laws: Financial Consumer Protection Framework Regulations, SOR/2021-181, section 9</a>, current to 2026-11-29, reviewed December 11, 2026</li>
+        <li><a href="${FCPF10}">Justice Laws XML: Financial Consumer Protection Framework Regulations, SOR/2021-181, section 10</a>, reviewed December 11, 2026</li>
         <li><a href="${OPEN}">FCAC: Opening a bank account</a>, reviewed December 11, 2026</li>
         <li><a href="${ABBS}">Justice Laws: Access to Basic Banking Services Regulations, SOR/2003-184</a>, repealed, consolidation current to 2026-11-29, reviewed December 11, 2026</li>
         <li><a href="${S62718}">Justice Laws: Bank Act, section 627.18</a>, reviewed December 11, 2026</li>
