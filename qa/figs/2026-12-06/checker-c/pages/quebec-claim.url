@@ -1,0 +1,7 @@
+https://www.revenuquebec.ca/en/unclaimed-property/claiming-financial-assets-succession-property-and-other-property/claiming-a-financial-asset/
+https://www.revenuquebec.ca/en/unclaimed-property/claiming-financial-assets-succession-property-and-other-property/claiming-a-financial-asset/
+403
+started 2026-12-06T07:32:10-05:00
+fetched 2026-12-06T07:37:34-05:00
+playwright HTTP 403, 269 chars, error code a65b4f8ded20241e (saved as quebec-claim-playwright-403.txt)
+A second retrieval of the same official URL on 2026-12-06 returned the full claiming page, including the $500 / 10-year rule, the form numbers, and the heir document table. That text is quebec-claim.txt. The tool did not return a numeric status for the successful retrieval.

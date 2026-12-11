@@ -565,8 +565,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Guides in this hub compare the options by what they do in a portfolio, not by headline yield. Rates and fund facts come from the issuer's own page with the date checked, because they change often. For cash you will spend soon, the Budgeting & Saving hub for savings accounts and GICs is the better starting point.",
       "New guides are being added to this hub.",
     ],
-    decisions: ["How much of my portfolio should be bonds or cash?", "Bond ETF or GIC ladder?", "How is interest taxed in each account?", "Where does a high-interest savings ETF fit?"],
-    startHere: [],
+    decisions: ["How much of my portfolio should be bonds or cash?", "Bond ETF or GIC ladder?", "How is interest taxed in each account?", "Where does a high-interest savings ETF fit?", "How does a treasury bill differ from a GIC or a savings account?", "What happened when Canada stopped issuing real return bonds?"],
+    startHere: ["treasury-bills-canada", "real-return-bonds-canada"],
   },
   "investing/us-global": {
     intro: [
@@ -574,8 +574,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the withholding tax guide, which shows what is lost in each account type, then the Norbert's Gambit walkthrough for converting currency cheaply. Tax rules link to the CRA and treaty sources, and conversion costs come from the brokerages' own pages.",
       "Account choice and brokerage choice are covered in their own hubs; this hub assumes you've made those decisions.",
     ],
-    decisions: ["How much foreign withholding tax do I lose in each account?", "US-listed or Canadian-listed ETF?", "How do I convert currency cheaply?", "Do US holdings create estate issues?"],
-    startHere: ["us-withholding-tax-by-account-canada", "norberts-gambit-canada-guide"],
+    decisions: ["How much foreign withholding tax do I lose in each account?", "US-listed or Canadian-listed ETF?", "How do I convert currency cheaply?", "Do US holdings create estate issues?", "Who files a US estate tax return on US stocks or US real estate?"],
+    startHere: ["us-estate-tax-canadians", "us-withholding-tax-by-account-canada", "norberts-gambit-canada-guide"],
   },
   "taxes/brackets-basics": {
     intro: [
@@ -601,8 +601,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Use the comparison guide first if you are deciding where the next dollar goes. Then read the account you picked: the RRSP playbook, TFSA strategies, the FHSA guide, spousal RRSPs and the withdrawal-tax guide each explain one account in depth, with the limits for the year named and linked to the CRA.",
       "Over-contributions are the most expensive mistake in this hub, so the penalty guide shows how the monthly tax is calculated and how to fix it before it compounds.",
     ],
-    decisions: ["Should my next dollar go to an RRSP, TFSA or FHSA?", "How much contribution room do I have, and where do I find it?", "Can a January or February contribution count for last year?", "What tax do I pay when I withdraw?", "How do I fix an over-contribution before the penalty grows?", "Can I withdraw RRSP money for school under the Lifelong Learning Plan, and when do repayments start?", "What happens to an FHSA if I never buy a home?", "What tax applies if I contribute shares or ETFs in kind to a TFSA or RRSP?"],
-    startHere: ["fhsa-transfer-to-rrsp-canada", "in-kind-contributions-tfsa-rrsp-canada", "rrsp-overcontribution-penalty-canada", "lifelong-learning-plan-llp-canada", "rrsp-vs-tfsa-vs-fhsa", "contribution-limits", "rrsp-deduction-limit-explained", "rrsp-deadline-first-60-days", "rrsp-playbook", "tfsa-strategies", "fhsa-guide"],
+    decisions: ["Should my next dollar go to an RRSP, TFSA or FHSA?", "How much contribution room do I have, and where do I find it?", "How does a pension adjustment change RRSP room?", "Can a January or February contribution count for last year?", "What tax do I pay when I withdraw?", "How do I fix an over-contribution before the penalty grows?", "Can I withdraw RRSP money for school under the Lifelong Learning Plan, and when do repayments start?", "What happens to an FHSA if I never buy a home?", "What tax applies if I contribute shares or ETFs in kind to a TFSA or RRSP?"],
+    startHere: ["pension-adjustment-canada", "fhsa-transfer-to-rrsp-canada", "in-kind-contributions-tfsa-rrsp-canada", "rrsp-overcontribution-penalty-canada", "lifelong-learning-plan-llp-canada", "rrsp-vs-tfsa-vs-fhsa", "contribution-limits", "rrsp-deduction-limit-explained", "rrsp-deadline-first-60-days", "rrsp-playbook", "tfsa-strategies", "fhsa-guide"],
   },
   "taxes/investment-tax": {
     intro: [
@@ -610,8 +610,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "The guides in this hub walk through capital gains and how to calculate them, tax-efficient investing in taxable accounts, crypto (capital versus business income), and RSUs and stock options from an employer. Each rule is tied to the CRA page for the tax year named, with worked numbers so you can check your own situation.",
       "Reporting a sale on the return is covered in the CRA forms hub; account choice and asset location are covered in the Investing hub.",
     ],
-    decisions: ["How is a capital gain calculated and reported?", "How do I carry a net capital loss back or forward?", "Do I have to file Form T1135 for foreign property?", "How is interest on a GIC or savings account taxed, and when is a compound GIC reported?", "Does giving listed shares or fund units to charity zero the capital gain?", "Does selling a home within 365 days make the profit business income?", "How does the principal residence exemption work when I sell a home or a cottage?", "Does the lifetime capital gains exemption apply to this sale of shares or farm property?", "Which investments belong in a taxable account?", "How are my RSUs or stock options taxed?", "Is my crypto activity capital or business income?"],
-    startHere: ["lifetime-capital-gains-exemption-canada", "foreign-property-t1135-canada", "interest-income-tax-canada", "donating-securities-capital-gains-canada", "property-flipping-rule-canada", "capital-loss-carryforward-canada", "principal-residence-exemption-canada", "capital-gains-tax-canada", "tax-efficient-investing", "rsu-stock-options-tax-canada", "crypto-tax-canada"],
+    decisions: ["How is a capital gain calculated and reported?", "How do I claim a foreign tax credit for tax paid abroad?", "How do I carry a net capital loss back or forward?", "Do I have to file Form T1135 for foreign property?", "How is interest on a GIC or savings account taxed, and when is a compound GIC reported?", "Does giving listed shares or fund units to charity zero the capital gain?", "Does selling a home within 365 days make the profit business income?", "How does the principal residence exemption work when I sell a home or a cottage?", "Does the lifetime capital gains exemption apply to this sale of shares or farm property?", "Which investments belong in a taxable account?", "How are my RSUs or stock options taxed?", "Is my crypto activity capital or business income?"],
+    startHere: ["foreign-tax-credit-canada", "lifetime-capital-gains-exemption-canada", "foreign-property-t1135-canada", "interest-income-tax-canada", "donating-securities-capital-gains-canada", "property-flipping-rule-canada", "capital-loss-carryforward-canada", "principal-residence-exemption-canada", "capital-gains-tax-canada", "tax-efficient-investing", "rsu-stock-options-tax-canada", "crypto-tax-canada"],
   },
   "taxes/self-employed-business-tax": {
     intro: [
@@ -790,8 +790,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the defined benefit versus defined contribution guide, then the commuted value decision if you're leaving an employer. The LIRA unlocking guide explains the rules by province, linked to each pension regulator, because unlocking is set provincially or federally depending on the plan.",
       "Ask the plan administrator for your own figures before acting; these guides explain how to read them.",
     ],
-    decisions: ["What kind of pension do I have?", "Should I take the commuted value?", "Can I unlock my LIRA?", "How does my pension fit with CPP and OAS?"],
-    startHere: ["db-vs-dc-pensions-canada", "commuted-value-pension-canada", "lira-unlocking-by-province"],
+    decisions: ["What kind of pension do I have?", "Should I take the commuted value?", "Can I unlock my LIRA?", "How much can a LIF pay this year?", "How does my pension fit with CPP and OAS?"],
+    startHere: ["lif-withdrawal-limits-canada", "db-vs-dc-pensions-canada", "commuted-value-pension-canada", "lira-unlocking-by-province"],
   },
   "retirement/cpp-oas-timing": {
     intro: [
@@ -835,8 +835,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the no-fee chequing guide, then the CDIC coverage guide, which explains how deposit insurance works and how to protect more than the per-category limit. Fees and features come from the bank's own pages with the date checked, and CDIC rules link to CDIC.",
       "For savings rather than spending money, see the savings accounts and GICs hub.",
     ],
-    decisions: ["Which chequing account has no fees for me?", "Who qualifies for a no-cost bank account?", "How long can a bank hold a cheque?", "Is my money covered by CDIC?", "Online bank or big bank?", "How do I protect more than the coverage limit?"],
-    startHere: ["low-cost-bank-account-canada", "cheque-hold-periods-canada", "best-no-fee-chequing-account-canada", "cdic-coverage-explained-canada", "koho-review"],
+    decisions: ["Which chequing account has no fees for me?", "Who qualifies for a no-cost bank account?", "How long can a bank hold a cheque?", "Is my money covered by CDIC?", "Online bank or big bank?", "How do I protect more than the coverage limit?", "Where do I look for a forgotten bank balance?", "How do I complain about my bank?"],
+    startHere: ["low-cost-bank-account-canada", "cheque-hold-periods-canada", "best-no-fee-chequing-account-canada", "cdic-coverage-explained-canada", "koho-review", "unclaimed-bank-balances-canada", "bank-complaint-process-canada"],
   },
   "budgeting-saving/debt-payoff": {
     intro: [
@@ -894,12 +894,12 @@ export const HUB_CONTENT: Record<string, HubContent> = {
   },
   "earning-more/career-employment-rights": {
     intro: [
-      "Employment standards set the minimums every employer must meet: overtime, statutory holiday pay, vacation, notice of termination and more. They are set by each province, or federally for federally regulated workplaces, so the rules depend on where and for whom you work.",
-      "Guides in this hub will explain those minimums with each province's own rules linked, starting with the largest provinces. Until they're published, the Employee hub covers severance negotiation and overtime pay.",
-      "New guides are being added to this hub.",
+      "Employment standards set the minimums every employer must meet: vacation pay, overtime, statutory holiday pay, notice of termination and, where the statute has one, a separate severance amount. They are set by each province, or federally for federally regulated workplaces, so the rules depend on where and for whom you work.",
+      "Start with vacation pay, which is a percentage of wages with different steps federally and in the provinces whose pages are cited, then termination notice and pay, which compares the federal, Ontario, British Columbia and Alberta week counts. Overtime, stat holiday pay and how to negotiate above the statutory floor stay in the Employee hub.",
+      "A contract or collective agreement can require more than the statute. The guides do not fill a province whose own page was not read.",
     ],
-    decisions: ["Am I owed overtime?", "What is statutory holiday pay?", "How much notice or severance am I owed?", "What must a job posting disclose?"],
-    startHere: [],
+    decisions: ["How much vacation pay am I owed?", "Am I owed overtime?", "What is statutory holiday pay?", "How much notice or termination pay am I owed?", "What must a job posting disclose?"],
+    startHere: ["vacation-pay-canada", "termination-pay-notice-canada"],
   },
   "earning-more/creator-online-income": {
     intro: [

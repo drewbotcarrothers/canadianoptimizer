@@ -1,0 +1,2934 @@
+{
+  "slug": "lif-withdrawal-limits-canada",
+  "publishDate": "2026-12-06",
+  "figures": [
+    {
+      "id": "4aa10bbf3391",
+      "value": "3.49%",
+      "context": "For 2026, the federal table uses a 3.49% November bond yield for the first 15 years and 6.00% after that.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI LIF table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "OSFI heads the 2026 table with November 2025 series V122487 rate 3.49%."
+      }
+    },
+    {
+      "id": "c2603f6d0cbc",
+      "value": "15",
+      "context": "For 2026, the federal table uses a 3.49% November bond yield for the first 15 years and 6.00% after that.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI LIF FAQ",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "OSFI uses the November yield for the first 15 years."
+      }
+    },
+    {
+      "id": "bf99186698e2",
+      "value": "6.00%",
+      "context": "For 2026, the federal table uses a 3.49% November bond yield for the first 15 years and 6.00% after that.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI LIF table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "OSFI uses 6.00% for the years after the first 15."
+      }
+    },
+    {
+      "id": "3116777a3a0c",
+      "value": "6.00%",
+      "context": "Ontario uses 6.00% for those first 15 years.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.fsrao.ca/industry/pensions/regulatory-framework/guidance-pensions/life-income-fund-lif-and-locked-retirement-income-fund-lrif-maximum-annual-income-payment-amount-table",
+      "sourceName": "FSRA PE0196INF",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "FSRA uses 6.00% for the first 15 years when the November yield is not above 6.00%."
+      }
+    },
+    {
+      "id": "f2c8c96eafc3",
+      "value": "15",
+      "context": "Ontario uses 6.00% for those first 15 years.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.fsrao.ca/industry/pensions/regulatory-framework/guidance-pensions/life-income-fund-lif-and-locked-retirement-income-fund-lrif-maximum-annual-income-payment-amount-table",
+      "sourceName": "FSRA PE0196INF",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "FSRA: 6.00% for the first 15 years, then 6.00% from the sixteenth year."
+      }
+    },
+    {
+      "id": "e0c1ef235226",
+      "value": "71",
+      "context": "Under age 71 at the start of the year, section 7308 sets that factor at 1 divided by (90 minus the age) for a fund that is not a qualifying RRIF.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-7308.html",
+      "sourceName": "Income Tax Regulations section 7308",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Prescribed factor table: under 71 the factor is 1/(90-Y); age 71 is 0.0528; qualifying funds use the fraction under 72."
+      }
+    },
+    {
+      "id": "8a4aa6f8e060",
+      "value": "90",
+      "context": "Under age 71 at the start of the year, section 7308 sets that factor at 1 divided by (90 minus the age) for a fund that is not a qualifying RRIF.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-7308.html",
+      "sourceName": "Income Tax Regulations section 7308",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "The under-71 factor is 1 divided by (90 minus the age)."
+      }
+    },
+    {
+      "id": "eff99d31d5f1",
+      "value": "3.49%",
+      "context": "OSFI's 2026 table is built with the November 2025 series V122487 rate of 3.49% for the first 15 years and 6.00% after that.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI LIF table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "OSFI heads the 2026 table with November 2025 series V122487 rate 3.49%."
+      }
+    },
+    {
+      "id": "5965c6b3e27a",
+      "value": "15",
+      "context": "OSFI's 2026 table is built with the November 2025 series V122487 rate of 3.49% for the first 15 years and 6.00% after that.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI LIF FAQ",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "OSFI uses the November yield for the first 15 years."
+      }
+    },
+    {
+      "id": "6ea293830396",
+      "value": "6.00%",
+      "context": "OSFI's 2026 table is built with the November 2025 series V122487 rate of 3.49% for the first 15 years and 6.00% after that.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI LIF table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "OSFI uses 6.00% for the years after the first 15."
+      }
+    },
+    {
+      "id": "f51b3a4c2a57",
+      "value": "6.00%",
+      "context": "Ontario's active FSRA table uses 6.00% for the first 15 years as well, because that November yield is below 6.00%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.fsrao.ca/industry/pensions/regulatory-framework/guidance-pensions/life-income-fund-lif-and-locked-retirement-income-fund-lrif-maximum-annual-income-payment-amount-table",
+      "sourceName": "FSRA PE0196INF",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "FSRA uses 6.00% for the first 15 years when the November yield is not above 6.00%."
+      }
+    },
+    {
+      "id": "a4da055cee8d",
+      "value": "15",
+      "context": "Ontario's active FSRA table uses 6.00% for the first 15 years as well, because that November yield is below 6.00%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.fsrao.ca/industry/pensions/regulatory-framework/guidance-pensions/life-income-fund-lif-and-locked-retirement-income-fund-lrif-maximum-annual-income-payment-amount-table",
+      "sourceName": "FSRA PE0196INF",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "FSRA applies 6.00% for the first 15 years when the bond yield is not higher."
+      }
+    },
+    {
+      "id": "2d12368af5d6",
+      "value": "6.00%",
+      "context": "The printed percentages do not move until a future November yield is above 6.00%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI LIF table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "OSFI uses 6.00% for the years after the first 15."
+      }
+    },
+    {
+      "id": "b402e73524bd",
+      "value": "December 31, 2025",
+      "context": "Federal 2026 percentages use age on December 31, 2025.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI 2026 LIF table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "The 2026 table is age on December 31, 2025 and the balance as at January 1, 2026."
+      }
+    },
+    {
+      "id": "6c066f9c69d5",
+      "value": "10",
+      "context": "Paragraph 10 of IC78-18R7 says that minimum is zero for the year the annuitant enters into the fund.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/ic78-18/registered-retirement-income-funds.html",
+      "sourceName": "CRA IC78-18R7",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Paragraph 10 states the minimum is zero in the year the annuitant enters the fund."
+      }
+    },
+    {
+      "id": "505886d406a4",
+      "value": "71",
+      "context": "If that age is under 71, the factor is 1 divided by (90 minus the age).",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-7308.html",
+      "sourceName": "Income Tax Regulations section 7308",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Prescribed factor table: under 71 the factor is 1/(90-Y); age 71 is 0.0528; qualifying funds use the fraction under 72."
+      }
+    },
+    {
+      "id": "824081e50122",
+      "value": "90",
+      "context": "If that age is under 71, the factor is 1 divided by (90 minus the age).",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-7308.html",
+      "sourceName": "Income Tax Regulations section 7308",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "The under-71 factor is 1 divided by (90 minus the age)."
+      }
+    },
+    {
+      "id": "692f73a2367f",
+      "value": "71",
+      "context": "At 71 the factor in that table is 0.0528, and it rises with each later age.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-7308.html",
+      "sourceName": "Income Tax Regulations section 7308",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Prescribed factor table: under 71 the factor is 1/(90-Y); age 71 is 0.0528; qualifying funds use the fraction under 72."
+      }
+    },
+    {
+      "id": "75dc2fd6f5c1",
+      "value": "0.0528",
+      "context": "At 71 the factor in that table is 0.0528, and it rises with each later age.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-7308.html",
+      "sourceName": "Income Tax Regulations section 7308",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Prescribed factor table: under 71 the factor is 1/(90-Y); age 71 is 0.0528; qualifying funds use the fraction under 72."
+      }
+    },
+    {
+      "id": "55915a7fd711",
+      "value": "90",
+      "context": "A qualifying fund, defined in subsection 7308(2) as a fund entered into before 1993 that has not taken property after 1992 except from another qualifying fund, uses 1 divided by (90 minus the age) while the age is under 72.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-7308.html",
+      "sourceName": "Income Tax Regulations section 7308",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "The under-71 factor is 1 divided by (90 minus the age)."
+      }
+    },
+    {
+      "id": "5fa640abbac5",
+      "value": "72",
+      "context": "A qualifying fund, defined in subsection 7308(2) as a fund entered into before 1993 that has not taken property after 1992 except from another qualifying fund, uses 1 divided by (90 minus the age) while the age is under 72.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-7308.html",
+      "sourceName": "Income Tax Regulations section 7308",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Prescribed factor table: under 71 the factor is 1/(90-Y); age 71 is 0.0528; qualifying funds use the fraction under 72."
+      }
+    },
+    {
+      "id": "cb25e8b15ec4",
+      "value": "71",
+      "context": "At an age under 71 the two columns use the same fraction anyway.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-7308.html",
+      "sourceName": "Income Tax Regulations section 7308",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Prescribed factor table: under 71 the factor is 1/(90-Y); age 71 is 0.0528; qualifying funds use the fraction under 72."
+      }
+    },
+    {
+      "id": "ce60f5012d5f",
+      "value": "11",
+      "context": "Paragraph 11 of the circular says the election, once made, cannot be changed, even if that person dies.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/ic78-18/registered-retirement-income-funds.html",
+      "sourceName": "CRA IC78-18R7",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Paragraph 11 is the spouse-age election for the prescribed factor."
+      }
+    },
+    {
+      "id": "a996628e0903",
+      "value": "12",
+      "context": "Paragraph 12 adds a tax point that is easy to miss.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/ic78-18/registered-retirement-income-funds.html",
+      "sourceName": "CRA IC78-18R7",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Paragraph 12 of IC78-18R7: a payment in the year the fund is entered exceeds the minimum and is subject to withholding."
+      }
+    },
+    {
+      "id": "02ec939c2913",
+      "value": "90",
+      "context": "For a calendar year before the year the holder reaches 90, the maximum is the fund balance divided by an annuity factor, and OSFI prints the resulting percentage.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-7308.html",
+      "sourceName": "Income Tax Regulations section 7308",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "The under-71 factor is 1 divided by (90 minus the age)."
+      }
+    },
+    {
+      "id": "8b0d5eec5cb7",
+      "value": "20.1",
+      "context": "Paragraph 20.1(1)(d) says the income paid shall not exceed C divided by F.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-87-19/section-20.1.html",
+      "sourceName": "PBSR section 20.1",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Section or schedule number printed on the cited page."
+      }
+    },
+    {
+      "id": "ce85d312c00c",
+      "value": "$1",
+      "context": "F is the value, at the beginning of the year, of a pension of $1 payable on January 1 of each year from then through December 31 of the year the holder reaches 90.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-87-19/section-20.1.html",
+      "sourceName": "PBSR section 20.1",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "F is the present value of a pension benefit of which the annual payment is $1."
+      }
+    },
+    {
+      "id": "f70128463ec9",
+      "value": "January 1",
+      "context": "F is the value, at the beginning of the year, of a pension of $1 payable on January 1 of each year from then through December 31 of the year the holder reaches 90.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-87-19/section-20.1.html",
+      "sourceName": "PBSR section 20.1",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "F is a pension of $1 payable each January 1 through December 31 of the year the holder reaches 90."
+      }
+    },
+    {
+      "id": "dc91fef793f2",
+      "value": "December 31",
+      "context": "F is the value, at the beginning of the year, of a pension of $1 payable on January 1 of each year from then through December 31 of the year the holder reaches 90.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-87-19/section-20.1.html",
+      "sourceName": "PBSR section 20.1",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "F is a pension of $1 payable each January 1 through December 31 of the year the holder reaches 90."
+      }
+    },
+    {
+      "id": "1a176adfbfbe",
+      "value": "90",
+      "context": "F is the value, at the beginning of the year, of a pension of $1 payable on January 1 of each year from then through December 31 of the year the holder reaches 90.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-87-19/section-20.1.html",
+      "sourceName": "PBSR section 20.1",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "The annuity in F runs through the year the holder reaches 90."
+      }
+    },
+    {
+      "id": "58e72b5a45bd",
+      "value": "90",
+      "context": "In the year the holder reaches 90, and in later years, paragraph 20.1(1)(d.1) caps each payment at the value of the fund immediately before that payment.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-87-19/section-20.1.html",
+      "sourceName": "PBSR section 20.1",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "The annuity in F runs through the year the holder reaches 90."
+      }
+    },
+    {
+      "id": "5e75abdfc5ae",
+      "value": "20.1",
+      "context": "In the year the holder reaches 90, and in later years, paragraph 20.1(1)(d.1) caps each payment at the value of the fund immediately before that payment.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-87-19/section-20.1.html",
+      "sourceName": "PBSR section 20.1",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Section or schedule number printed on the cited page."
+      }
+    },
+    {
+      "id": "7442d7972b06",
+      "value": "15",
+      "context": "Section 20.1 says the rate for the first 15 years after January 1 of the valuation year is less than or equal to the monthly average yield on Government of Canada marketable bonds of maturity over 10 years, as published by the Bank of Canada, for the November before the calendar year.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-87-19/section-20.1.html",
+      "sourceName": "PBSR section 20.1",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "The interest ceiling for the first 15 years is the November bond yield."
+      }
+    },
+    {
+      "id": "38947d12be81",
+      "value": "January 1",
+      "context": "Section 20.1 says the rate for the first 15 years after January 1 of the valuation year is less than or equal to the monthly average yield on Government of Canada marketable bonds of maturity over 10 years, as published by the Bank of Canada, for the November before the calendar year.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-87-19/section-20.1.html",
+      "sourceName": "PBSR section 20.1",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "F is a pension of $1 payable each January 1 through December 31 of the year the holder reaches 90."
+      }
+    },
+    {
+      "id": "fa00e8e8b322",
+      "value": "10",
+      "context": "Section 20.1 says the rate for the first 15 years after January 1 of the valuation year is less than or equal to the monthly average yield on Government of Canada marketable bonds of maturity over 10 years, as published by the Bank of Canada, for the November before the calendar year.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-87-19/section-20.1.html",
+      "sourceName": "PBSR section 20.1",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "The regulation describes bonds of maturity over 10 years. The word monthly in the same sentence is the yield, not a month count."
+      }
+    },
+    {
+      "id": "683bab31fd19",
+      "value": "6%",
+      "context": "For any later year the rate is not more than 6%.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-87-19/section-20.1.html",
+      "sourceName": "Pension Benefits Standards Regulations, 1985, section 20.1",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "The regulation caps the later-year interest rate at not more than 6%."
+      }
+    },
+    {
+      "id": "20766309f68d",
+      "value": "20.1",
+      "context": "OSFI's FAQ says sections 20.1, 20.3 and 21.1 require the November yield for those first 15 years and 6.00% for the years remaining until the end of the year the holder, or the survivor, attains 90.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-87-19/section-20.1.html",
+      "sourceName": "PBSR section 20.1",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Section or schedule number printed on the cited page."
+      }
+    },
+    {
+      "id": "f01df5952c69",
+      "value": "20.3",
+      "context": "OSFI's FAQ says sections 20.1, 20.3 and 21.1 require the November yield for those first 15 years and 6.00% for the years remaining until the end of the year the holder, or the survivor, attains 90.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI LIF FAQ",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Section or schedule number printed on the cited page."
+      }
+    },
+    {
+      "id": "a998dbeb9fc8",
+      "value": "21.1",
+      "context": "OSFI's FAQ says sections 20.1, 20.3 and 21.1 require the November yield for those first 15 years and 6.00% for the years remaining until the end of the year the holder, or the survivor, attains 90.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI LIF FAQ",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Section or schedule number printed on the cited page."
+      }
+    },
+    {
+      "id": "b7e1c9b7cc53",
+      "value": "15",
+      "context": "OSFI's FAQ says sections 20.1, 20.3 and 21.1 require the November yield for those first 15 years and 6.00% for the years remaining until the end of the year the holder, or the survivor, attains 90.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI LIF FAQ",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "OSFI uses the November yield for the first 15 years."
+      }
+    },
+    {
+      "id": "b832dcf88647",
+      "value": "6.00%",
+      "context": "OSFI's FAQ says sections 20.1, 20.3 and 21.1 require the November yield for those first 15 years and 6.00% for the years remaining until the end of the year the holder, or the survivor, attains 90.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI LIF table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "OSFI uses 6.00% for the years after the first 15."
+      }
+    },
+    {
+      "id": "fcac5f70bab5",
+      "value": "90",
+      "context": "OSFI's FAQ says sections 20.1, 20.3 and 21.1 require the November yield for those first 15 years and 6.00% for the years remaining until the end of the year the holder, or the survivor, attains 90.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI LIF FAQ",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "That 90 is OSFI's holder-or-survivor sentence, not only the holder's age in section 20.1."
+      }
+    },
+    {
+      "id": "4c7eb5f6a3c2",
+      "value": "December 31, 2025",
+      "context": "The 2026 table is \"age on December 31, 2025\" times \"the percentage of the balance as at January 1, 2026\".",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI 2026 LIF table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "The 2026 table is age on December 31, 2025 and the balance as at January 1, 2026."
+      }
+    },
+    {
+      "id": "8c8b793bbe62",
+      "value": "January 1, 2026",
+      "context": "The 2026 table is \"age on December 31, 2025\" times \"the percentage of the balance as at January 1, 2026\".",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI 2026 LIF table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "The 2026 table is age on December 31, 2025 and the balance as at January 1, 2026."
+      }
+    },
+    {
+      "id": "a7580da48fb5",
+      "value": "3.49%",
+      "context": "OSFI heads it with the November 2025 series V122487 rate of 3.49%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI LIF table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "OSFI heads the 2026 table with November 2025 series V122487 rate 3.49%."
+      }
+    },
+    {
+      "id": "61a22176e6b2",
+      "value": "December 6, 2026",
+      "context": "Selected 2026 federal maximums from OSFI, and the Ontario percentage at the same printed age from FSRA, reviewed December 6, 2026.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Review date printed on the table caption. Not a program amount. Sources and the disclaimer use the same date."
+      }
+    },
+    {
+      "id": "84f3f15880a9",
+      "value": "55",
+      "context": "55 5.2096% 6.45234% 1.24274 points",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI 2026 LIF table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Age on December 31, 2025, as OSFI labels the 2026 rows. The illustration uses those published rows."
+      }
+    },
+    {
+      "id": "3eb427c7358f",
+      "value": "5.2096%",
+      "context": "55 5.2096% 6.45234% 1.24274 points",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI LIF, RLIF and variable benefit maximums for 2026",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Printed on OSFI's 2026 table or the 2025 comparison table on the same page."
+      }
+    },
+    {
+      "id": "6bac1cb2e2d5",
+      "value": "6.45234%",
+      "context": "55 5.2096% 6.45234% 1.24274 points",
+      "kind": "sourced",
+      "sourceUrl": "https://www.fsrao.ca/industry/pensions/regulatory-framework/guidance-pensions/life-income-fund-lif-and-locked-retirement-income-fund-lrif-maximum-annual-income-payment-amount-table",
+      "sourceName": "FSRA PE0196INF",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Printed in the Ontario maximum percentage table."
+      }
+    },
+    {
+      "id": "1170718371b6",
+      "value": "1.24274",
+      "context": "55 5.2096% 6.45234% 1.24274 points",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: Ontario percent minus federal percent at printed age 55."
+      }
+    },
+    {
+      "id": "5cab744f81ee",
+      "value": "65",
+      "context": "65 6.0272% 7.25513% 1.22793 points",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI 2026 LIF table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Age on December 31, 2025, as OSFI labels the 2026 rows. The illustration uses those published rows."
+      }
+    },
+    {
+      "id": "24854242f253",
+      "value": "6.0272%",
+      "context": "65 6.0272% 7.25513% 1.22793 points",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI LIF, RLIF and variable benefit maximums for 2026",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Printed on OSFI's 2026 table or the 2025 comparison table on the same page."
+      }
+    },
+    {
+      "id": "b00e7b75d8c5",
+      "value": "7.25513%",
+      "context": "65 6.0272% 7.25513% 1.22793 points",
+      "kind": "sourced",
+      "sourceUrl": "https://www.fsrao.ca/industry/pensions/regulatory-framework/guidance-pensions/life-income-fund-lif-and-locked-retirement-income-fund-lrif-maximum-annual-income-payment-amount-table",
+      "sourceName": "FSRA PE0196INF",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Printed in the Ontario maximum percentage table."
+      }
+    },
+    {
+      "id": "667fb2296f15",
+      "value": "1.22793",
+      "context": "65 6.0272% 7.25513% 1.22793 points",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: Ontario percent minus federal percent at printed age 65."
+      }
+    },
+    {
+      "id": "c4ec040e4f52",
+      "value": "71",
+      "context": "71 7.0804% 8.22496% 1.14456 points",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI 2026 LIF table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Age on December 31, 2025, as OSFI labels the 2026 rows. The illustration uses those published rows."
+      }
+    },
+    {
+      "id": "b875373132f0",
+      "value": "7.0804%",
+      "context": "71 7.0804% 8.22496% 1.14456 points",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI LIF, RLIF and variable benefit maximums for 2026",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Printed on OSFI's 2026 table or the 2025 comparison table on the same page."
+      }
+    },
+    {
+      "id": "e8212984cc59",
+      "value": "8.22496%",
+      "context": "71 7.0804% 8.22496% 1.14456 points",
+      "kind": "sourced",
+      "sourceUrl": "https://www.fsrao.ca/industry/pensions/regulatory-framework/guidance-pensions/life-income-fund-lif-and-locked-retirement-income-fund-lrif-maximum-annual-income-payment-amount-table",
+      "sourceName": "FSRA PE0196INF",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Printed in the Ontario maximum percentage table."
+      }
+    },
+    {
+      "id": "4d05a893d4bb",
+      "value": "1.14456",
+      "context": "71 7.0804% 8.22496% 1.14456 points",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: Ontario percent minus federal percent at printed age 71."
+      }
+    },
+    {
+      "id": "27db81ec4200",
+      "value": "80",
+      "context": "80 11.6128% 11.96160% 0.34880 points",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI 2026 LIF table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Age on December 31, 2025, as OSFI labels the 2026 rows. The illustration uses those published rows."
+      }
+    },
+    {
+      "id": "e362496d6cf4",
+      "value": "11.6128%",
+      "context": "80 11.6128% 11.96160% 0.34880 points",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI LIF, RLIF and variable benefit maximums for 2026",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Printed on OSFI's 2026 table or the 2025 comparison table on the same page."
+      }
+    },
+    {
+      "id": "d8fd175c758c",
+      "value": "11.96160%",
+      "context": "80 11.6128% 11.96160% 0.34880 points",
+      "kind": "sourced",
+      "sourceUrl": "https://www.fsrao.ca/industry/pensions/regulatory-framework/guidance-pensions/life-income-fund-lif-and-locked-retirement-income-fund-lrif-maximum-annual-income-payment-amount-table",
+      "sourceName": "FSRA PE0196INF",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Printed in the Ontario maximum percentage table."
+      }
+    },
+    {
+      "id": "0d73a9d9c557",
+      "value": "0.34880",
+      "context": "80 11.6128% 11.96160% 0.34880 points",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: Ontario percent minus federal percent at printed age 80."
+      }
+    },
+    {
+      "id": "3f455cb2c787",
+      "value": "20",
+      "context": "OSFI's table runs from age 20 to age 89, where the percentage becomes 100.0000%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI LIF, RLIF and variable benefit maximums for 2026",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Printed on OSFI's 2026 table or the 2025 comparison table on the same page."
+      }
+    },
+    {
+      "id": "f60c28e53130",
+      "value": "89",
+      "context": "OSFI's table runs from age 20 to age 89, where the percentage becomes 100.0000%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI LIF, RLIF and variable benefit maximums for 2026",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Printed on OSFI's 2026 table or the 2025 comparison table on the same page."
+      }
+    },
+    {
+      "id": "3825207b4d2b",
+      "value": "100.0000%",
+      "context": "OSFI's table runs from age 20 to age 89, where the percentage becomes 100.0000%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI LIF, RLIF and variable benefit maximums for 2026",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Printed on OSFI's 2026 table or the 2025 comparison table on the same page."
+      }
+    },
+    {
+      "id": "5d4c7a979ebf",
+      "value": "80",
+      "context": "Within those four rows the gap shrinks toward age 80, because more of F sits in the years that both regimes price at 6.00% or at the 6% ceiling.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI 2026 LIF table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Printed age 80 is a row on OSFI's 2026 table (11.6128%) and on the FSRA table (11.96160%). The sentence is about that comparison row."
+      }
+    },
+    {
+      "id": "4e4d9fae0507",
+      "value": "6.00%",
+      "context": "Within those four rows the gap shrinks toward age 80, because more of F sits in the years that both regimes price at 6.00% or at the 6% ceiling.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI LIF table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "OSFI uses 6.00% after the first 15 years."
+      }
+    },
+    {
+      "id": "45d10b905230",
+      "value": "6%",
+      "context": "Within those four rows the gap shrinks toward age 80, because more of F sits in the years that both regimes price at 6.00% or at the 6% ceiling.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-87-19/section-20.1.html",
+      "sourceName": "PBSR section 20.1",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Section 20.1 caps the later-year interest rate at not more than 6%."
+      }
+    },
+    {
+      "id": "ad0c423ce765",
+      "value": "80",
+      "context": "It is not a second annuity calculation, and it does not describe printed ages past 80, where the federal percentage is not always the smaller one.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI 2026 LIF table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Same printed age 80 as the comparison row. The sentence says the four-row pattern does not run past that row."
+      }
+    },
+    {
+      "id": "2b017b34252e",
+      "value": "3.49%",
+      "context": "For the 2026 table, OSFI states the November 2025 series V122487 rate as 3.49%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI LIF table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "OSFI heads the 2026 table with November 2025 series V122487 rate 3.49%."
+      }
+    },
+    {
+      "id": "4226b8e648c8",
+      "value": "3.49",
+      "context": "The Bank of Canada Valet observation for series V122487, dated the first of November 2025, is 3.49.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.bankofcanada.ca/valet/observations/V122487/json?start_date=2025-11-01&end_date=2025-11-30",
+      "sourceName": "Bank of Canada series V122487",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "November 2025 monthly observation is 3.49."
+      }
+    },
+    {
+      "id": "a7cc0b8466c8",
+      "value": "10",
+      "context": "The series description on that feed is \"Government of Canada marketable bonds, average yield, over 10 years.\" The same OSFI page shows 3.26% as the November 2024 rate used for the 2025 table.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.bankofcanada.ca/valet/observations/V122487/json?start_date=2025-11-01&end_date=2025-11-30",
+      "sourceName": "Bank of Canada series V122487",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Series description: marketable bonds, average yield, over 10 years. The regulation uses the same maturity."
+      }
+    },
+    {
+      "id": "50b4b5a24cfa",
+      "value": "3.26%",
+      "context": "The series description on that feed is \"Government of Canada marketable bonds, average yield, over 10 years.\" The same OSFI page shows 3.26% as the November 2024 rate used for the 2025 table.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI LIF, RLIF and variable benefit maximums for 2026",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Printed on OSFI's 2026 table or the 2025 comparison table on the same page."
+      }
+    },
+    {
+      "id": "686fda272c24",
+      "value": "December 31, 2025",
+      "context": "A reader who is offered a percentage should be able to find it in the OSFI row for the age on December 31, 2025, applied to the January 1, 2026 balance, with the first-year fraction below if the contract is new.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI 2026 LIF table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "The 2026 table is age on December 31, 2025 and the balance as at January 1, 2026."
+      }
+    },
+    {
+      "id": "1c2b40c97206",
+      "value": "January 1, 2026",
+      "context": "A reader who is offered a percentage should be able to find it in the OSFI row for the age on December 31, 2025, applied to the January 1, 2026 balance, with the first-year fraction below if the contract is new.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI 2026 LIF table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "The 2026 table is age on December 31, 2025 and the balance as at January 1, 2026."
+      }
+    },
+    {
+      "id": "65ab18471531",
+      "value": "15",
+      "context": "Ontario still uses C divided by F, but it prices the first 15 years at 6.00% whenever the November yield is lower, and it also lets the year's investment earnings set the maximum when those earnings are larger.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.fsrao.ca/industry/pensions/regulatory-framework/guidance-pensions/life-income-fund-lif-and-locked-retirement-income-fund-lrif-maximum-annual-income-payment-amount-table",
+      "sourceName": "FSRA PE0196INF",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "FSRA applies 6.00% for the first 15 years when the bond yield is not higher."
+      }
+    },
+    {
+      "id": "f3782a619e86",
+      "value": "6.00%",
+      "context": "Ontario still uses C divided by F, but it prices the first 15 years at 6.00% whenever the November yield is lower, and it also lets the year's investment earnings set the maximum when those earnings are larger.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.fsrao.ca/industry/pensions/regulatory-framework/guidance-pensions/life-income-fund-lif-and-locked-retirement-income-fund-lrif-maximum-annual-income-payment-amount-table",
+      "sourceName": "FSRA PE0196INF",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "FSRA uses 6.00% for the first 15 years when the November yield is not above 6.00%."
+      }
+    },
+    {
+      "id": "e9cb0f22566a",
+      "value": "January 1, 2021",
+      "context": "It is effective January 1, 2021.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.fsrao.ca/industry/pensions/regulatory-framework/guidance-pensions/life-income-fund-lif-and-locked-retirement-income-fund-lrif-maximum-annual-income-payment-amount-table",
+      "sourceName": "FSRA PE0196INF",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Guidance effective January 1, 2021."
+      }
+    },
+    {
+      "id": "b3bcd11ed7a4",
+      "value": "January 1, 2011",
+      "context": "It says the maximum rules for a pre-2009 LIF, a post-2008 LIF and an LRIF were harmonized on January 1, 2011.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.fsrao.ca/industry/pensions/regulatory-framework/guidance-pensions/life-income-fund-lif-and-locked-retirement-income-fund-lrif-maximum-annual-income-payment-amount-table",
+      "sourceName": "FSRA PE0196INF",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "FSRA says the maximum rules were harmonized on January 1, 2011."
+      }
+    },
+    {
+      "id": "5e6520162c29",
+      "value": "December 31, 2008",
+      "context": "New purchases of a pre-2009 LIF or an LRIF stopped after December 31, 2008, and FSRA says money could not be transferred into an existing pre-2009 LIF or LRIF after that date.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.fsrao.ca/industry/pensions/regulatory-framework/guidance-pensions/life-income-fund-lif-and-locked-retirement-income-fund-lrif-maximum-annual-income-payment-amount-table",
+      "sourceName": "FSRA PE0196INF",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "FSRA: after December 31, 2008, no new pre-2009 LIF or LRIF, and no transfers into existing ones."
+      }
+    },
+    {
+      "id": "cba6c938dc0f",
+      "value": "December 31",
+      "context": "F runs to December 31 of the year the owner reaches 90.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.fsrao.ca/industry/pensions/regulatory-framework/guidance-pensions/life-income-fund-lif-and-locked-retirement-income-fund-lrif-maximum-annual-income-payment-amount-table",
+      "sourceName": "FSRA PE0196INF",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Ontario measures a fiscal year to December 31 and F through the year the owner reaches 90."
+      }
+    },
+    {
+      "id": "38dd1751ddfd",
+      "value": "90",
+      "context": "F runs to December 31 of the year the owner reaches 90.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.fsrao.ca/industry/pensions/regulatory-framework/guidance-pensions/life-income-fund-lif-and-locked-retirement-income-fund-lrif-maximum-annual-income-payment-amount-table",
+      "sourceName": "FSRA PE0196INF",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "F runs to December 31 of the year the owner reaches 90."
+      }
+    },
+    {
+      "id": "eadebb17e47e",
+      "value": "6.00%",
+      "context": "FSRA says F uses CANSIM series V122487, and the percentages change from year to year only if the applicable rate for the year is greater than 6.00%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.fsrao.ca/industry/pensions/regulatory-framework/guidance-pensions/life-income-fund-lif-and-locked-retirement-income-fund-lrif-maximum-annual-income-payment-amount-table",
+      "sourceName": "FSRA PE0196INF",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "FSRA uses 6.00% for the first 15 years when the November yield is not above 6.00%."
+      }
+    },
+    {
+      "id": "baa42e886bed",
+      "value": "6.00%",
+      "context": "It says that in recent decades the rate has been below 6.00% every year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI LIF table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "OSFI uses 6.00% for the years after the first 15."
+      }
+    },
+    {
+      "id": "c24a559044c1",
+      "value": "6.00%",
+      "context": "Until a later guidance replaces this one because a November rate exceeds 6.00%, the table at the end of PE0196INF is the percentage for any year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI LIF table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "OSFI uses 6.00% for the years after the first 15."
+      }
+    },
+    {
+      "id": "595435f0296f",
+      "value": "6.00%",
+      "context": "The rate FSRA says it used is 6.00%, described as the greater of the November V122487 rate and 6.00%, for the first 15 years, and 6.00% for the sixteenth year and each year after that.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.fsrao.ca/industry/pensions/regulatory-framework/guidance-pensions/life-income-fund-lif-and-locked-retirement-income-fund-lrif-maximum-annual-income-payment-amount-table",
+      "sourceName": "FSRA PE0196INF",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "FSRA uses 6.00% for the first 15 years when the November yield is not above 6.00%."
+      }
+    },
+    {
+      "id": "835bac61cfac",
+      "value": "15",
+      "context": "The rate FSRA says it used is 6.00%, described as the greater of the November V122487 rate and 6.00%, for the first 15 years, and 6.00% for the sixteenth year and each year after that.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.fsrao.ca/industry/pensions/regulatory-framework/guidance-pensions/life-income-fund-lif-and-locked-retirement-income-fund-lrif-maximum-annual-income-payment-amount-table",
+      "sourceName": "FSRA PE0196INF",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "FSRA applies 6.00% for the first 15 years when the bond yield is not higher."
+      }
+    },
+    {
+      "id": "97ec619ce666",
+      "value": "3.49",
+      "context": "The November 2025 yield on the Bank of Canada feed is 3.49, which is below 6.00%, so the Ontario table on the site today is still that 6.00% table.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.bankofcanada.ca/valet/observations/V122487/json?start_date=2025-11-01&end_date=2025-11-30",
+      "sourceName": "Bank of Canada series V122487",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "November 2025 monthly observation is 3.49."
+      }
+    },
+    {
+      "id": "b9b951fa5e81",
+      "value": "6.00%",
+      "context": "The November 2025 yield on the Bank of Canada feed is 3.49, which is below 6.00%, so the Ontario table on the site today is still that 6.00% table.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.fsrao.ca/industry/pensions/regulatory-framework/guidance-pensions/life-income-fund-lif-and-locked-retirement-income-fund-lrif-maximum-annual-income-payment-amount-table",
+      "sourceName": "FSRA PE0196INF",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "FSRA uses 6.00% for the first 15 years when the November yield is not above 6.00%."
+      }
+    },
+    {
+      "id": "51111a85db45",
+      "value": "December 31",
+      "context": "Ontario's age column is \"age attained during the year,\" not \"age on the previous December 31.\" The percentage applies to the balance at the start of the fiscal year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.fsrao.ca/industry/pensions/regulatory-framework/guidance-pensions/life-income-fund-lif-and-locked-retirement-income-fund-lrif-maximum-annual-income-payment-amount-table",
+      "sourceName": "FSRA PE0196INF",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Ontario measures a fiscal year to December 31 and F through the year the owner reaches 90."
+      }
+    },
+    {
+      "id": "107312e655e8",
+      "value": "December 31",
+      "context": "The footnote says the percentage is calculated on a twelve-month fiscal year to December 31.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.fsrao.ca/industry/pensions/regulatory-framework/guidance-pensions/life-income-fund-lif-and-locked-retirement-income-fund-lrif-maximum-annual-income-payment-amount-table",
+      "sourceName": "FSRA PE0196INF",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Ontario measures a fiscal year to December 31 and F through the year the owner reaches 90."
+      }
+    },
+    {
+      "id": "617dd6fcd4b2",
+      "value": "65",
+      "context": "Someone who is 65 on December 31, 2025 attains 66 during 2026 if the birthday falls in 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI 2026 LIF table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Age on December 31, 2025, as OSFI labels the 2026 rows. The illustration uses those published rows."
+      }
+    },
+    {
+      "id": "c4b93a922614",
+      "value": "December 31, 2025",
+      "context": "Someone who is 65 on December 31, 2025 attains 66 during 2026 if the birthday falls in 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI 2026 LIF table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "The 2026 table is age on December 31, 2025 and the balance as at January 1, 2026."
+      }
+    },
+    {
+      "id": "1a0a4a749a18",
+      "value": "66",
+      "context": "Someone who is 65 on December 31, 2025 attains 66 during 2026 if the birthday falls in 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.fsrao.ca/industry/pensions/regulatory-framework/guidance-pensions/life-income-fund-lif-and-locked-retirement-income-fund-lrif-maximum-annual-income-payment-amount-table",
+      "sourceName": "FSRA PE0196INF",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Age 66 is a row on the Ontario table (age attained during the year). The illustration attains 66 in 2026 and uses that row, 7.37988%."
+      }
+    },
+    {
+      "id": "eb8c433bfc2f",
+      "value": "6.0272%",
+      "context": "The federal row for that person is the age-65 row, 6.0272% .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI LIF, RLIF and variable benefit maximums for 2026",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Printed on OSFI's 2026 table or the 2025 comparison table on the same page."
+      }
+    },
+    {
+      "id": "dc3ee1b4b1fa",
+      "value": "7.37988%",
+      "context": "The Ontario row is the age-66 row, 7.37988% , not the age-65 row of 7.25513%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.fsrao.ca/industry/pensions/regulatory-framework/guidance-pensions/life-income-fund-lif-and-locked-retirement-income-fund-lrif-maximum-annual-income-payment-amount-table",
+      "sourceName": "FSRA PE0196INF",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Printed in the Ontario maximum percentage table."
+      }
+    },
+    {
+      "id": "80ba7374b1c3",
+      "value": "7.25513%",
+      "context": "The Ontario row is the age-66 row, 7.37988% , not the age-65 row of 7.25513%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.fsrao.ca/industry/pensions/regulatory-framework/guidance-pensions/life-income-fund-lif-and-locked-retirement-income-fund-lrif-maximum-annual-income-payment-amount-table",
+      "sourceName": "FSRA PE0196INF",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Printed in the Ontario maximum percentage table."
+      }
+    },
+    {
+      "id": "c16fc8ce2a8c",
+      "value": "$200,000",
+      "context": "On a labelled $200,000 balance, the 2026 minimum is $8,000, the federal maximum is $12,054.40, and the Ontario maximum at the age attained during the year is $14,759.76.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Labelled illustration balance for Riley, not a published account."
+      }
+    },
+    {
+      "id": "3e528a6cb1e4",
+      "value": "$8,000,",
+      "context": "On a labelled $200,000 balance, the 2026 minimum is $8,000, the federal maximum is $12,054.40, and the Ontario maximum at the age attained during the year is $14,759.76.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 1/(90-65)=1/25=0.04; 0.04*200000=8000. Illustration balance."
+      }
+    },
+    {
+      "id": "820d292aca0a",
+      "value": "$12,054.40",
+      "context": "On a labelled $200,000 balance, the 2026 minimum is $8,000, the federal maximum is $12,054.40, and the Ontario maximum at the age attained during the year is $14,759.76.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 200000*0.060272=12054.40. OSFI age-65 percentage on the illustration balance."
+      }
+    },
+    {
+      "id": "5332721af3fb",
+      "value": "$14,759.76",
+      "context": "On a labelled $200,000 balance, the 2026 minimum is $8,000, the federal maximum is $12,054.40, and the Ontario maximum at the age attained during the year is $14,759.76.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 200000*0.0737988=14759.76. FSRA age-66 percentage on the illustration balance."
+      }
+    },
+    {
+      "id": "52c6eb4be800",
+      "value": "65",
+      "context": "Riley was born on a date that makes Riley 65 on December 31, 2025, and makes Riley attain 66 during 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI 2026 LIF table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Age on December 31, 2025, as OSFI labels the 2026 rows. The illustration uses those published rows."
+      }
+    },
+    {
+      "id": "4b7584d3ab37",
+      "value": "December 31, 2025",
+      "context": "Riley was born on a date that makes Riley 65 on December 31, 2025, and makes Riley attain 66 during 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI 2026 LIF table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "The 2026 table is age on December 31, 2025 and the balance as at January 1, 2026."
+      }
+    },
+    {
+      "id": "d3ae32cf394b",
+      "value": "66",
+      "context": "Riley was born on a date that makes Riley 65 on December 31, 2025, and makes Riley attain 66 during 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.fsrao.ca/industry/pensions/regulatory-framework/guidance-pensions/life-income-fund-lif-and-locked-retirement-income-fund-lrif-maximum-annual-income-payment-amount-table",
+      "sourceName": "FSRA PE0196INF",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Age 66 is a row on the Ontario table (age attained during the year). The illustration attains 66 in 2026 and uses that row, 7.37988%."
+      }
+    },
+    {
+      "id": "d9f3c2f35764",
+      "value": "January 1, 2026",
+      "context": "The balance on January 1, 2026 is $200,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI 2026 LIF table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "The 2026 table is age on December 31, 2025 and the balance as at January 1, 2026."
+      }
+    },
+    {
+      "id": "b439d88f27db",
+      "value": "$200,000",
+      "context": "The balance on January 1, 2026 is $200,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Labelled illustration balance for Riley, not a published account."
+      }
+    },
+    {
+      "id": "2a693648cb42",
+      "value": "January 1, 2026",
+      "context": "Balance on January 1, 2026 (illustration) $200,000",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI 2026 LIF table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "The 2026 table is age on December 31, 2025 and the balance as at January 1, 2026."
+      }
+    },
+    {
+      "id": "a5e8834e761c",
+      "value": "$200,000",
+      "context": "Balance on January 1, 2026 (illustration) $200,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Labelled illustration balance for Riley, not a published account."
+      }
+    },
+    {
+      "id": "f2bf7936c439",
+      "value": "71",
+      "context": "Age at the start of 2026, under 71 65",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-7308.html",
+      "sourceName": "Income Tax Regulations section 7308",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Prescribed factor table: under 71 the factor is 1/(90-Y); age 71 is 0.0528; qualifying funds use the fraction under 72."
+      }
+    },
+    {
+      "id": "f66441b1e99a",
+      "value": "65",
+      "context": "Age at the start of 2026, under 71 65",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI 2026 LIF table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Age on December 31, 2025, as OSFI labels the 2026 rows. The illustration uses those published rows."
+      }
+    },
+    {
+      "id": "705755288993",
+      "value": "90",
+      "context": "Factor, 1 divided by (90 minus 65) 4%",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-7308.html",
+      "sourceName": "Income Tax Regulations section 7308",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "The under-71 factor is 1 divided by (90 minus the age)."
+      }
+    },
+    {
+      "id": "25e1a95f3a68",
+      "value": "65",
+      "context": "Factor, 1 divided by (90 minus 65) 4%",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI 2026 LIF table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Age on December 31, 2025, as OSFI labels the 2026 rows. The illustration uses those published rows."
+      }
+    },
+    {
+      "id": "292d9a6b9031",
+      "value": "4%",
+      "context": "Factor, 1 divided by (90 minus 65) 4%",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 1/25=0.04, written as 4%."
+      }
+    },
+    {
+      "id": "95a38a282006",
+      "value": "4%",
+      "context": "Minimum, 4% of $200,000 $8,000",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 1/25=0.04, written as 4%."
+      }
+    },
+    {
+      "id": "e8531945b768",
+      "value": "$200,000",
+      "context": "Minimum, 4% of $200,000 $8,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Labelled illustration balance for Riley, not a published account."
+      }
+    },
+    {
+      "id": "3cd777d6b8fe",
+      "value": "$8,000",
+      "context": "Minimum, 4% of $200,000 $8,000",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 1/(90-65)=1/25=0.04; 0.04*200000=8000. Illustration balance."
+      }
+    },
+    {
+      "id": "370ad99e01ff",
+      "value": "65",
+      "context": "Federal percentage, age 65 on December 31, 2025 6.0272%",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI 2026 LIF table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Age on December 31, 2025, as OSFI labels the 2026 rows. The illustration uses those published rows."
+      }
+    },
+    {
+      "id": "d990b19ac483",
+      "value": "December 31, 2025",
+      "context": "Federal percentage, age 65 on December 31, 2025 6.0272%",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI 2026 LIF table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "The 2026 table is age on December 31, 2025 and the balance as at January 1, 2026."
+      }
+    },
+    {
+      "id": "667c16c33979",
+      "value": "6.0272%",
+      "context": "Federal percentage, age 65 on December 31, 2025 6.0272%",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI LIF, RLIF and variable benefit maximums for 2026",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Printed on OSFI's 2026 table or the 2025 comparison table on the same page."
+      }
+    },
+    {
+      "id": "b4bb8da2a6c7",
+      "value": "$12,054.40",
+      "context": "Federal maximum $12,054.40",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 200000*0.060272=12054.40. OSFI age-65 percentage on the illustration balance."
+      }
+    },
+    {
+      "id": "535e25816dcc",
+      "value": "66",
+      "context": "Ontario percentage, age 66 attained in 2026 7.37988%",
+      "kind": "sourced",
+      "sourceUrl": "https://www.fsrao.ca/industry/pensions/regulatory-framework/guidance-pensions/life-income-fund-lif-and-locked-retirement-income-fund-lrif-maximum-annual-income-payment-amount-table",
+      "sourceName": "FSRA PE0196INF",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Age attained during the year, as the Ontario table labels its rows."
+      }
+    },
+    {
+      "id": "eb1de9d9c2ba",
+      "value": "7.37988%",
+      "context": "Ontario percentage, age 66 attained in 2026 7.37988%",
+      "kind": "sourced",
+      "sourceUrl": "https://www.fsrao.ca/industry/pensions/regulatory-framework/guidance-pensions/life-income-fund-lif-and-locked-retirement-income-fund-lrif-maximum-annual-income-payment-amount-table",
+      "sourceName": "FSRA PE0196INF",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Printed in the Ontario maximum percentage table."
+      }
+    },
+    {
+      "id": "2cff9b328f4c",
+      "value": "$14,759.76",
+      "context": "Ontario C/F maximum $14,759.76",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 200000*0.0737988=14759.76. FSRA age-66 percentage on the illustration balance."
+      }
+    },
+    {
+      "id": "055f7c6bb507",
+      "value": "65",
+      "context": "Worked 2026 payment, labelled illustration: Riley is 65 on December 31, 2025, attains 66 in 2026, and has $200,000 on January 1, 2026 in a fund opened in a prior year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI 2026 LIF table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Age on December 31, 2025, as OSFI labels the 2026 rows. The illustration uses those published rows."
+      }
+    },
+    {
+      "id": "ab0babe4ba8a",
+      "value": "December 31, 2025",
+      "context": "Worked 2026 payment, labelled illustration: Riley is 65 on December 31, 2025, attains 66 in 2026, and has $200,000 on January 1, 2026 in a fund opened in a prior year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI 2026 LIF table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "The 2026 table is age on December 31, 2025 and the balance as at January 1, 2026."
+      }
+    },
+    {
+      "id": "5e7e268ace7a",
+      "value": "66",
+      "context": "Worked 2026 payment, labelled illustration: Riley is 65 on December 31, 2025, attains 66 in 2026, and has $200,000 on January 1, 2026 in a fund opened in a prior year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.fsrao.ca/industry/pensions/regulatory-framework/guidance-pensions/life-income-fund-lif-and-locked-retirement-income-fund-lrif-maximum-annual-income-payment-amount-table",
+      "sourceName": "FSRA PE0196INF",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Age 66 is a row on the Ontario table (age attained during the year). The illustration attains 66 in 2026 and uses that row, 7.37988%."
+      }
+    },
+    {
+      "id": "0c28955301dd",
+      "value": "$200,000",
+      "context": "Worked 2026 payment, labelled illustration: Riley is 65 on December 31, 2025, attains 66 in 2026, and has $200,000 on January 1, 2026 in a fund opened in a prior year.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Labelled illustration balance for Riley, not a published account."
+      }
+    },
+    {
+      "id": "da4ecef60344",
+      "value": "January 1, 2026",
+      "context": "Worked 2026 payment, labelled illustration: Riley is 65 on December 31, 2025, attains 66 in 2026, and has $200,000 on January 1, 2026 in a fund opened in a prior year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI 2026 LIF table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "The 2026 table is age on December 31, 2025 and the balance as at January 1, 2026."
+      }
+    },
+    {
+      "id": "6da7968623cc",
+      "value": "$8,000",
+      "context": "The minimum is $8,000.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 1/(90-65)=1/25=0.04; 0.04*200000=8000. Illustration balance."
+      }
+    },
+    {
+      "id": "55cb7cf202ae",
+      "value": "$12,054.40",
+      "context": "The federal maximum is $12,054.40.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 200000*0.060272=12054.40. OSFI age-65 percentage on the illustration balance."
+      }
+    },
+    {
+      "id": "72aaf5b9596b",
+      "value": "$14,759.76",
+      "context": "The Ontario maximum, using the age attained during 2026, is $14,759.76.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 200000*0.0737988=14759.76. FSRA age-66 percentage on the illustration balance."
+      }
+    },
+    {
+      "id": "0d084c53619f",
+      "value": "$14,759.76",
+      "context": "Ontario can also pay the prior fiscal year's investment earnings if that amount is greater than $14,759.76.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 200000*0.0737988=14759.76. FSRA age-66 percentage on the illustration balance."
+      }
+    },
+    {
+      "id": "b892a2ffb667",
+      "value": "25",
+      "context": "The factor is 1 divided by 25, because 90 minus 65 is 25, which is 4% on the section 7308 rule for an age under 71.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 90-65=25, the denominator of the under-71 factor."
+      }
+    },
+    {
+      "id": "3082c3788c6e",
+      "value": "90",
+      "context": "The factor is 1 divided by 25, because 90 minus 65 is 25, which is 4% on the section 7308 rule for an age under 71.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-7308.html",
+      "sourceName": "Income Tax Regulations section 7308",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "The under-71 factor is 1 divided by (90 minus the age)."
+      }
+    },
+    {
+      "id": "9305da3a0784",
+      "value": "65",
+      "context": "The factor is 1 divided by 25, because 90 minus 65 is 25, which is 4% on the section 7308 rule for an age under 71.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI 2026 LIF table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Age on December 31, 2025, as OSFI labels the 2026 rows. The illustration uses those published rows."
+      }
+    },
+    {
+      "id": "45f1bee2442e",
+      "value": "4%",
+      "context": "The factor is 1 divided by 25, because 90 minus 65 is 25, which is 4% on the section 7308 rule for an age under 71.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 1/25=0.04, written as 4%."
+      }
+    },
+    {
+      "id": "ee062a6945a1",
+      "value": "71",
+      "context": "The factor is 1 divided by 25, because 90 minus 65 is 25, which is 4% on the section 7308 rule for an age under 71.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-7308.html",
+      "sourceName": "Income Tax Regulations section 7308",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Prescribed factor table: under 71 the factor is 1/(90-Y); age 71 is 0.0528; qualifying funds use the fraction under 72."
+      }
+    },
+    {
+      "id": "cc8ed325d5e0",
+      "value": "$200,000",
+      "context": "Four percent of the illustration balance of $200,000 is $8,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Labelled illustration balance for Riley, not a published account."
+      }
+    },
+    {
+      "id": "bf89bfbeda0e",
+      "value": "$8,000",
+      "context": "Four percent of the illustration balance of $200,000 is $8,000.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 1/(90-65)=1/25=0.04; 0.04*200000=8000. Illustration balance."
+      }
+    },
+    {
+      "id": "cae9f37a622b",
+      "value": "6.0272%",
+      "context": "The federal percentage 6.0272% is the OSFI cell for age 65 on December 31, 2025.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI LIF, RLIF and variable benefit maximums for 2026",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Printed on OSFI's 2026 table or the 2025 comparison table on the same page."
+      }
+    },
+    {
+      "id": "ebfdd204a00b",
+      "value": "65",
+      "context": "The federal percentage 6.0272% is the OSFI cell for age 65 on December 31, 2025.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI 2026 LIF table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Age on December 31, 2025, as OSFI labels the 2026 rows. The illustration uses those published rows."
+      }
+    },
+    {
+      "id": "a33c22de5a03",
+      "value": "December 31, 2025",
+      "context": "The federal percentage 6.0272% is the OSFI cell for age 65 on December 31, 2025.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI 2026 LIF table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "The 2026 table is age on December 31, 2025 and the balance as at January 1, 2026."
+      }
+    },
+    {
+      "id": "ad6f3f5277cb",
+      "value": "$200,000",
+      "context": "Applied to $200,000 it is $12,054.40.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Labelled illustration balance for Riley, not a published account."
+      }
+    },
+    {
+      "id": "9bffa0a94e23",
+      "value": "$12,054.40",
+      "context": "Applied to $200,000 it is $12,054.40.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 200000*0.060272=12054.40. OSFI age-65 percentage on the illustration balance."
+      }
+    },
+    {
+      "id": "7dbc3833faa9",
+      "value": "7.37988%",
+      "context": "The Ontario percentage 7.37988% is the FSRA cell for age 66 attained during the year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.fsrao.ca/industry/pensions/regulatory-framework/guidance-pensions/life-income-fund-lif-and-locked-retirement-income-fund-lrif-maximum-annual-income-payment-amount-table",
+      "sourceName": "FSRA PE0196INF",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Printed in the Ontario maximum percentage table."
+      }
+    },
+    {
+      "id": "c8562b38c27e",
+      "value": "66",
+      "context": "The Ontario percentage 7.37988% is the FSRA cell for age 66 attained during the year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.fsrao.ca/industry/pensions/regulatory-framework/guidance-pensions/life-income-fund-lif-and-locked-retirement-income-fund-lrif-maximum-annual-income-payment-amount-table",
+      "sourceName": "FSRA PE0196INF",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Age attained during the year, as the Ontario table labels its rows."
+      }
+    },
+    {
+      "id": "5493de777088",
+      "value": "$200,000",
+      "context": "Applied to $200,000 it is $14,759.76.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Labelled illustration balance for Riley, not a published account."
+      }
+    },
+    {
+      "id": "afe83a762e25",
+      "value": "$14,759.76",
+      "context": "Applied to $200,000 it is $14,759.76.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 200000*0.0737988=14759.76. FSRA age-66 percentage on the illustration balance."
+      }
+    },
+    {
+      "id": "9c3d40052c45",
+      "value": "$4,054.40",
+      "context": "The federal cap in this illustration is $4,054.40 above the minimum.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 12054.40-8000=4054.40."
+      }
+    },
+    {
+      "id": "f120bb702f74",
+      "value": "$6,759.76",
+      "context": "The Ontario C/F cap is $6,759.76 above the minimum.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 14759.76-8000=6759.76."
+      }
+    },
+    {
+      "id": "b3e2bfe15932",
+      "value": "$14,759.76",
+      "context": "If Riley's Ontario fund earned more than $14,759.76 in the previous fiscal year, including unrealized gains and losses, FSRA's \"greater of\" rule could set a higher maximum.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 200000*0.0737988=14759.76. FSRA age-66 percentage on the illustration balance."
+      }
+    },
+    {
+      "id": "58ea7a6b06f1",
+      "value": "12",
+      "context": "The maximum is multiplied by the number of months left in the year, counting a partial month as a full month, and divided by 12.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-87-19/section-20.1.html",
+      "sourceName": "Pension Benefits Standards Regulations, 1985, section 20.1",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Paragraph 20.1(1)(e) divides by 12. FSRA prorates a short first fiscal year the same way."
+      }
+    },
+    {
+      "id": "9d8fe9c1af37",
+      "value": "20.1",
+      "context": "Paragraph 20.1(1)(e) says that in the calendar year the contract was entered into, the amount from the maximum formula is multiplied by the number of months remaining in that year and then divided by 12, with any part of an incomplete month counting as one month.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-87-19/section-20.1.html",
+      "sourceName": "PBSR section 20.1",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Section or schedule number printed on the cited page."
+      }
+    },
+    {
+      "id": "8d47658e4fee",
+      "value": "12",
+      "context": "Paragraph 20.1(1)(e) says that in the calendar year the contract was entered into, the amount from the maximum formula is multiplied by the number of months remaining in that year and then divided by 12, with any part of an incomplete month counting as one month.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-87-19/section-20.1.html",
+      "sourceName": "Pension Benefits Standards Regulations, 1985, section 20.1",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Paragraph 20.1(1)(e) divides by 12. FSRA prorates a short first fiscal year the same way."
+      }
+    },
+    {
+      "id": "f1f20d8fca5c",
+      "value": "20.1",
+      "context": "Paragraph 20.1(1)(f) says that if, when the fund was established, part of it was money held in another life income fund of the same holder earlier in that same calendar year, the maximum on that part is deemed to be zero for that year.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-87-19/section-20.1.html",
+      "sourceName": "PBSR section 20.1",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Section or schedule number printed on the cited page."
+      }
+    },
+    {
+      "id": "ef3e78ed9a13",
+      "value": "January 1",
+      "context": "If the LIF's balance at January 1 was zero, section 20.1 measures C on the date the initial amount was transferred in, and the month-count fraction still applies.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-87-19/section-20.1.html",
+      "sourceName": "PBSR section 20.1",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "F is a pension of $1 payable each January 1 through December 31 of the year the holder reaches 90."
+      }
+    },
+    {
+      "id": "e2f73a9fea67",
+      "value": "January 1",
+      "context": "Suppose Riley's federal life income fund is entered on a day in March 2026, the January 1 balance was zero, and the initial transfer equals the same illustration balance of $200,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-87-19/section-20.1.html",
+      "sourceName": "PBSR section 20.1",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "F is a pension of $1 payable each January 1 through December 31 of the year the holder reaches 90."
+      }
+    },
+    {
+      "id": "b249105debec",
+      "value": "$200,000",
+      "context": "Suppose Riley's federal life income fund is entered on a day in March 2026, the January 1 balance was zero, and the initial transfer equals the same illustration balance of $200,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Labelled illustration balance for Riley, not a published account."
+      }
+    },
+    {
+      "id": "00e2f2f6e8d2",
+      "value": "10",
+      "context": "March through December is 10 months.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: March through December is 10 months. Paragraph 20.1(1)(e) counts a partial month, and the first-year amount is the full-year maximum times 10/12."
+      }
+    },
+    {
+      "id": "32ad81bf7a10",
+      "value": "$12,054.40",
+      "context": "The full-year federal maximum in the earlier illustration is $12,054.40.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 200000*0.060272=12054.40. OSFI age-65 percentage on the illustration balance."
+      }
+    },
+    {
+      "id": "e86fa31537d1",
+      "value": "10",
+      "context": "The first-year amount is that maximum multiplied by 10 and divided by 12.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: March through December is 10 months. Paragraph 20.1(1)(e) counts a partial month, and the first-year amount is the full-year maximum times 10/12."
+      }
+    },
+    {
+      "id": "6072f8d6f061",
+      "value": "12",
+      "context": "The first-year amount is that maximum multiplied by 10 and divided by 12.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-87-19/section-20.1.html",
+      "sourceName": "Pension Benefits Standards Regulations, 1985, section 20.1",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Paragraph 20.1(1)(e) divides by 12. FSRA prorates a short first fiscal year the same way."
+      }
+    },
+    {
+      "id": "4354f529392c",
+      "value": "$12,054.40",
+      "context": "Full-year federal maximum, from above $12,054.40",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 200000*0.060272=12054.40. OSFI age-65 percentage on the illustration balance."
+      }
+    },
+    {
+      "id": "1b578b1ff53f",
+      "value": "10",
+      "context": "Months remaining, partial March counted 10",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: March through December is 10 months. Paragraph 20.1(1)(e) counts a partial month, and the first-year amount is the full-year maximum times 10/12."
+      }
+    },
+    {
+      "id": "18dc6ea83c1a",
+      "value": "$12,054.40",
+      "context": "$12,054.40 times 10, divided by 12 $10,045.33",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 200000*0.060272=12054.40. OSFI age-65 percentage on the illustration balance."
+      }
+    },
+    {
+      "id": "e5abfd25c4f0",
+      "value": "10",
+      "context": "$12,054.40 times 10, divided by 12 $10,045.33",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: March through December is 10 months. Paragraph 20.1(1)(e) counts a partial month, and the first-year amount is the full-year maximum times 10/12."
+      }
+    },
+    {
+      "id": "7af38fd7cc5d",
+      "value": "12",
+      "context": "$12,054.40 times 10, divided by 12 $10,045.33",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-87-19/section-20.1.html",
+      "sourceName": "Pension Benefits Standards Regulations, 1985, section 20.1",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Paragraph 20.1(1)(e) divides by 12. FSRA prorates a short first fiscal year the same way."
+      }
+    },
+    {
+      "id": "5b79f737b872",
+      "value": "$10,045.33",
+      "context": "$12,054.40 times 10, divided by 12 $10,045.33",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 12054.40*10/12=10045.333..., rounded half up to the cent."
+      }
+    },
+    {
+      "id": "089f9d3b395e",
+      "value": "$10,045.33",
+      "context": "$10,045.33 is $12,054.40 multiplied by 10 and divided by 12, rounded to the cent in this illustration.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 12054.40*10/12=10045.333..., rounded half up to the cent."
+      }
+    },
+    {
+      "id": "fda8603d943d",
+      "value": "$12,054.40",
+      "context": "$10,045.33 is $12,054.40 multiplied by 10 and divided by 12, rounded to the cent in this illustration.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 200000*0.060272=12054.40. OSFI age-65 percentage on the illustration balance."
+      }
+    },
+    {
+      "id": "4c6d21166d7f",
+      "value": "10",
+      "context": "$10,045.33 is $12,054.40 multiplied by 10 and divided by 12, rounded to the cent in this illustration.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: March through December is 10 months. Paragraph 20.1(1)(e) counts a partial month, and the first-year amount is the full-year maximum times 10/12."
+      }
+    },
+    {
+      "id": "649e9d5090f7",
+      "value": "12",
+      "context": "$10,045.33 is $12,054.40 multiplied by 10 and divided by 12, rounded to the cent in this illustration.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-87-19/section-20.1.html",
+      "sourceName": "Pension Benefits Standards Regulations, 1985, section 20.1",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Paragraph 20.1(1)(e) divides by 12. FSRA prorates a short first fiscal year the same way."
+      }
+    },
+    {
+      "id": "bdc285bd7ad2",
+      "value": "$10,045.33",
+      "context": "The minimum for that opening year is zero under IC78-18R7 , so a payment of $10,045.33, or of any smaller amount Riley chooses, is above the minimum.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 12054.40*10/12=10045.333..., rounded half up to the cent."
+      }
+    },
+    {
+      "id": "0cf8a11ee24d",
+      "value": "55",
+      "context": "Section 20.1 allows a lump sum in the year the holder reaches 55, or in a later year, if the holder certifies that the total value of the locked-in RRSPs, life income funds, restricted locked-in savings plans and restricted life income funds the paragraph lists, created by the transfers it names, is less than or equal to 50% of the year's maximum pensionable earnings, and if the holder gives the f\u2026",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-87-19/section-20.1.html",
+      "sourceName": "PBSR section 20.1",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Paragraph 20.1(1)(l): lump sum in the year the holder reaches 55, or later. Not the OSFI age-55 percentage row."
+      }
+    },
+    {
+      "id": "e48c61cf61ff",
+      "value": "50%",
+      "context": "Section 20.1 allows a lump sum in the year the holder reaches 55, or in a later year, if the holder certifies that the total value of the locked-in RRSPs, life income funds, restricted locked-in savings plans and restricted life income funds the paragraph lists, created by the transfers it names, is less than or equal to 50% of the year's maximum pensionable earnings, and if the holder gives the f\u2026",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-87-19/section-20.1.html",
+      "sourceName": "PBSR section 20.1",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Paragraph 20.1(1)(l): total value at or under 50% of the YMPE, for the accounts the paragraph lists."
+      }
+    },
+    {
+      "id": "f6887e530d48",
+      "value": "20.1",
+      "context": "Paragraph 20.1(1)(m) also allows a withdrawal capped by the formula in subsection 20(1.1), and it requires a physician's certificate in the case that paragraph describes.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-87-19/section-20.1.html",
+      "sourceName": "PBSR section 20.1",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Paragraph 20.1(1)(m) is the withdrawal that uses the formula in subsection 20(1.1)."
+      }
+    },
+    {
+      "id": "df04a51ace0d",
+      "value": "1.1",
+      "context": "Paragraph 20.1(1)(m) also allows a withdrawal capped by the formula in subsection 20(1.1), and it requires a physician's certificate in the case that paragraph describes.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-87-19/section-20.1.html",
+      "sourceName": "PBSR section 20.1",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "The page names subsection 20(1.1). Not FSRA Schedule 1.1."
+      }
+    },
+    {
+      "id": "3b31f421d132",
+      "value": "December 31, 2025",
+      "context": "The federal maximum table is headed \"Age on December 31, 2025.\" OSFI's interest-rate sentence also names the survivor when the survivor is the person whose age 90 ends the annuity.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI 2026 LIF table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "OSFI heads the 2026 table 'Age on December 31, 2025'."
+      }
+    },
+    {
+      "id": "ef64454dc3a2",
+      "value": "90",
+      "context": "The federal maximum table is headed \"Age on December 31, 2025.\" OSFI's interest-rate sentence also names the survivor when the survivor is the person whose age 90 ends the annuity.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI LIF FAQ",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "OSFI's interest-rate sentence runs to the year the holder or the survivor attains 90."
+      }
+    },
+    {
+      "id": "f716dfa3c28c",
+      "value": "65",
+      "context": "The illustration at age 65 does not hit that note: $8,000 is below $12,054.40 and below $14,759.76.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "sourceName": "OSFI 2026 LIF table",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Age on December 31, 2025, as OSFI labels the 2026 rows. The illustration uses those published rows."
+      }
+    },
+    {
+      "id": "5e9b9f4defff",
+      "value": "$8,000",
+      "context": "The illustration at age 65 does not hit that note: $8,000 is below $12,054.40 and below $14,759.76.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 1/(90-65)=1/25=0.04; 0.04*200000=8000. Illustration balance."
+      }
+    },
+    {
+      "id": "e31c13b21a4b",
+      "value": "$12,054.40",
+      "context": "The illustration at age 65 does not hit that note: $8,000 is below $12,054.40 and below $14,759.76.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 200000*0.060272=12054.40. OSFI age-65 percentage on the illustration balance."
+      }
+    },
+    {
+      "id": "3dd3c4b4bae0",
+      "value": "$14,759.76",
+      "context": "The illustration at age 65 does not hit that note: $8,000 is below $12,054.40 and below $14,759.76.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 e (fresh, not the drafter)",
+        "note": "Independent recompute: 200000*0.0737988=14759.76. FSRA age-66 percentage on the illustration balance."
+      }
+    }
+  ]
+}

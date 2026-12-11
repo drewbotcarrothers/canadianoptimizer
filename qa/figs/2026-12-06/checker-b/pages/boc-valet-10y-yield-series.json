@@ -1,0 +1,16 @@
+{
+  "terms": {
+    "url": "https://www.bankofcanada.ca/terms/"
+  },
+  "seriesDetails": {
+    "name": "BD.CDN.10YR.DQ.YLD",
+    "label": "Benchmark bond yield, 10-year",
+    "description": "The yield on the Government of Canada 10-year benchmark bond. This series represents the prevailing market interest rate for the 10-year Government of Canada bond and is used as a reference for financial market analysis and reporting.",
+    "dateFormat": "daily",
+    "metadata": {
+      "frequency": "Business daily",
+      "unit": "Percent",
+      "unit_symbol": "%"
+    }
+  }
+}

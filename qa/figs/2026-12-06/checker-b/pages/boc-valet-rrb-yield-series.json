@@ -1,0 +1,16 @@
+{
+  "terms": {
+    "url": "https://www.bankofcanada.ca/terms/"
+  },
+  "seriesDetails": {
+    "name": "BD.CDN.RRB.DQ.YLD",
+    "label": "Real Return Bonds yield, long-term",
+    "description": "The yield on Government of Canada Real Return Bonds. These bonds are part of the government securities held by the Bank of Canada and are reported in millions of Canadian dollars.",
+    "dateFormat": "daily",
+    "metadata": {
+      "frequency": "Business daily",
+      "unit": "Percent",
+      "unit_symbol": "%"
+    }
+  }
+}

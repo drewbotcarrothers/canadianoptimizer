@@ -1,0 +1,1286 @@
+{
+  "slug": "us-estate-tax-canadians",
+  "publishDate": "2026-12-06",
+  "figures": [
+    {
+      "id": "eda46f319545",
+      "value": "$15,000,000",
+      "context": "For a death in 2026 the IRS prints a $15,000,000 basic exclusion and a $5,945,800 basic credit for a citizen's estate, but the nonresident credit is $13,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/instructions/i706",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Confirmed on the cited page read 2026-12-06. Instructions for Form 706, 2026 basic exclusion, basic credit, 2025 row, or Table A."
+      }
+    },
+    {
+      "id": "2d14fd862e70",
+      "value": "$5,945,800",
+      "context": "For a death in 2026 the IRS prints a $15,000,000 basic exclusion and a $5,945,800 basic credit for a citizen's estate, but the nonresident credit is $13,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/instructions/i706",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Confirmed on the cited page read 2026-12-06. Instructions for Form 706, 2026 basic exclusion, basic credit, 2025 row, or Table A."
+      }
+    },
+    {
+      "id": "96cdf70fc8e0",
+      "value": "$13,000",
+      "context": "For a death in 2026 the IRS prints a $15,000,000 basic exclusion and a $5,945,800 basic credit for a citizen's estate, but the nonresident credit is $13,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/instructions/i706na",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Confirmed on the cited page read 2026-12-06. Instructions for Form 706-NA: maximum unified credit is generally $13,000."
+      }
+    },
+    {
+      "id": "86af01547956",
+      "value": "$13,000",
+      "context": "The Canada-US treaty can replace that $13,000 with a fraction of the citizen credit.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/instructions/i706na",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Confirmed on the cited page read 2026-12-06. Instructions for Form 706-NA: maximum unified credit is generally $13,000."
+      }
+    },
+    {
+      "id": "f307dff67cfc",
+      "value": "$60,000",
+      "context": "Form 706-NA is required when US-situated assets, together with certain gifts, exceed $60,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/businesses/small-businesses-self-employed/estate-tax-for-nonresidents-not-citizens-of-the-united-states",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Confirmed on the cited page read 2026-12-06. IRS nonresident estate-tax page: filing threshold of $60,000, not indexed. Also stated in the Form 706-NA instructions."
+      }
+    },
+    {
+      "id": "70354e3e6fd2",
+      "value": "$15,000,000",
+      "context": "For a death in 2026, the Instructions for Form 706 print a basic exclusion of $15,000,000 and a basic credit of $5,945,800.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/instructions/i706",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Confirmed on the cited page read 2026-12-06. Instructions for Form 706, 2026 basic exclusion, basic credit, 2025 row, or Table A."
+      }
+    },
+    {
+      "id": "f6f48769eeb3",
+      "value": "$5,945,800",
+      "context": "For a death in 2026, the Instructions for Form 706 print a basic exclusion of $15,000,000 and a basic credit of $5,945,800.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/instructions/i706",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Confirmed on the cited page read 2026-12-06. Instructions for Form 706, 2026 basic exclusion, basic credit, 2025 row, or Table A."
+      }
+    },
+    {
+      "id": "de082a2d740f",
+      "value": "$13,990,000",
+      "context": "The same table prints $13,990,000 and $5,541,800 for a death in 2025.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/instructions/i706",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Confirmed on the cited page read 2026-12-06. Instructions for Form 706, 2026 basic exclusion, basic credit, 2025 row, or Table A."
+      }
+    },
+    {
+      "id": "7a158e4d05b7",
+      "value": "$5,541,800",
+      "context": "The same table prints $13,990,000 and $5,541,800 for a death in 2025.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/instructions/i706",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Confirmed on the cited page read 2026-12-06. Instructions for Form 706, 2026 basic exclusion, basic credit, 2025 row, or Table A."
+      }
+    },
+    {
+      "id": "285acdb2406f",
+      "value": "$13,000",
+      "context": "The Instructions for Form 706-NA say the maximum unified credit is generally $13,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/instructions/i706na",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Instructions for Form 706-NA, unified-credit line: in general the maximum unified credit is $13,000."
+      }
+    },
+    {
+      "id": "331518b46f5d",
+      "value": "$60,000",
+      "context": "The nonresident page says the filing threshold of $60,000 is not indexed for inflation.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/businesses/small-businesses-self-employed/estate-tax-for-nonresidents-not-citizens-of-the-united-states",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "IRS nonresident estate-tax page: filing threshold of $60,000 is not indexed for inflation."
+      }
+    },
+    {
+      "id": "8721983ad751",
+      "value": "$13,000",
+      "context": "Article XXIX B gives the estate of a Canadian resident who was not a US citizen the greater of a pro-rata share of the citizen credit and that $13,000 credit, if the information the treaty requires is provided.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/instructions/i706na",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Confirmed on the cited page read 2026-12-06. Instructions for Form 706-NA: maximum unified credit is generally $13,000."
+      }
+    },
+    {
+      "id": "eb615aeb8341",
+      "value": "$1.2 million",
+      "context": "If the worldwide gross estate is not more than $1.2 million, the treaty and the instructions describe relief from US estate tax on US securities and on certain other US-situs property.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/department-finance/programs/tax-policy/tax-treaties/country/united-states-america-convention-consolidated-1980-1983-1984-1995-1997-2007.html",
+      "sourceName": "Department of Finance Canada",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Article XXIX B paragraph 8: entire gross estate not more than 1.2 million U.S. dollars. Form 706-NA states the same $1.2 million small-estate figure."
+      }
+    },
+    {
+      "id": "3f34281ea337",
+      "value": "$1.2 million",
+      "context": "The $1.2 million rule",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/department-finance/programs/tax-policy/tax-treaties/country/united-states-america-convention-consolidated-1980-1983-1984-1995-1997-2007.html",
+      "sourceName": "Department of Finance Canada",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Confirmed on the cited page read 2026-12-06. Article XXIX B paragraph 8: 1.2 million U.S. dollars. Also stated in the Form 706-NA Canadian small-estate instructions."
+      }
+    },
+    {
+      "id": "188930c05239",
+      "value": "$15,000,000",
+      "context": "For a death in 2026, the Instructions for Form 706 say the basic exclusion amount is $15,000,000 and the basic credit amount is $5,945,800.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/instructions/i706",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Confirmed on the cited page read 2026-12-06. Instructions for Form 706, 2026 basic exclusion, basic credit, 2025 row, or Table A."
+      }
+    },
+    {
+      "id": "5979d4dd4973",
+      "value": "$5,945,800",
+      "context": "For a death in 2026, the Instructions for Form 706 say the basic exclusion amount is $15,000,000 and the basic credit amount is $5,945,800.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/instructions/i706",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Confirmed on the cited page read 2026-12-06. Instructions for Form 706, 2026 basic exclusion, basic credit, 2025 row, or Table A."
+      }
+    },
+    {
+      "id": "0df85b467b4b",
+      "value": "$13,990,000",
+      "context": "The same instructions say the basic exclusion for a death in 2025 was $13,990,000 and the basic credit was $5,541,800.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/instructions/i706",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Confirmed on the cited page read 2026-12-06. Instructions for Form 706, 2026 basic exclusion, basic credit, 2025 row, or Table A."
+      }
+    },
+    {
+      "id": "85a700113845",
+      "value": "$5,541,800",
+      "context": "The same instructions say the basic exclusion for a death in 2025 was $13,990,000 and the basic credit was $5,541,800.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/instructions/i706",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Confirmed on the cited page read 2026-12-06. Instructions for Form 706, 2026 basic exclusion, basic credit, 2025 row, or Table A."
+      }
+    },
+    {
+      "id": "255820e062b3",
+      "value": "$15,000,000",
+      "context": "The What's new estate and gift tax page ties the 2026 basic exclusion of $15,000,000 to the Working Families Tax Cuts Bill, signed into law on July 4, 2025, which amended section 2010(c)(3).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/businesses/small-businesses-self-employed/whats-new-estate-and-gift-tax",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Confirmed on the cited page read 2026-12-06. What's new page: bill signed July 4, 2025; 2026 basic exclusion $15,000,000."
+      }
+    },
+    {
+      "id": "ba242cc4986a",
+      "value": "July 4, 2025",
+      "context": "The What's new estate and gift tax page ties the 2026 basic exclusion of $15,000,000 to the Working Families Tax Cuts Bill, signed into law on July 4, 2025, which amended section 2010(c)(3).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/businesses/small-businesses-self-employed/whats-new-estate-and-gift-tax",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Confirmed on the cited page read 2026-12-06. What's new page: bill signed July 4, 2025; 2026 basic exclusion $15,000,000."
+      }
+    },
+    {
+      "id": "c5248b4b0e73",
+      "value": "$60,000",
+      "context": "When is Form 706-NA required, and what is the $60,000 figure?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/businesses/small-businesses-self-employed/estate-tax-for-nonresidents-not-citizens-of-the-united-states",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Confirmed on the cited page read 2026-12-06. IRS nonresident estate-tax page: filing threshold of $60,000, not indexed. Also stated in the Form 706-NA instructions."
+      }
+    },
+    {
+      "id": "ff038386691b",
+      "value": "$60,000",
+      "context": "The executor files Form 706-NA when the date-of-death value of the decedent's US-situated assets, together with the gift tax specific exemption and the amount of adjusted taxable gifts, exceeds $60,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/businesses/small-businesses-self-employed/estate-tax-for-nonresidents-not-citizens-of-the-united-states",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Confirmed on the cited page read 2026-12-06. IRS nonresident estate-tax page: filing threshold of $60,000, not indexed. Also stated in the Form 706-NA instructions."
+      }
+    },
+    {
+      "id": "c7789c6e61fe",
+      "value": "September 9, 1976",
+      "context": "The gift tax specific exemption, on the instructions, is the amount allowed for gifts made from September 9, 1976, through December 31, 1976.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/instructions/i706na",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Confirmed on the cited page read 2026-12-06. Instructions for Form 706-NA define the gift tax specific exemption and adjusted taxable gifts with these dates."
+      }
+    },
+    {
+      "id": "6a01a35b5c6e",
+      "value": "December 31, 1976",
+      "context": "The gift tax specific exemption, on the instructions, is the amount allowed for gifts made from September 9, 1976, through December 31, 1976.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/instructions/i706na",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Confirmed on the cited page read 2026-12-06. Instructions for Form 706-NA define the gift tax specific exemption and adjusted taxable gifts with these dates."
+      }
+    },
+    {
+      "id": "cabe5b24e018",
+      "value": "December 31, 1976",
+      "context": "Adjusted taxable gifts are gifts made after December 31, 1976.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/instructions/i706na",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Confirmed on the cited page read 2026-12-06. Instructions for Form 706-NA define the gift tax specific exemption and adjusted taxable gifts with these dates."
+      }
+    },
+    {
+      "id": "7b8fff55c83e",
+      "value": "$60,000",
+      "context": "An estate with no such gifts still measures the US-situated assets against $60,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/businesses/small-businesses-self-employed/estate-tax-for-nonresidents-not-citizens-of-the-united-states",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Confirmed on the cited page read 2026-12-06. IRS nonresident estate-tax page: filing threshold of $60,000, not indexed. Also stated in the Form 706-NA instructions."
+      }
+    },
+    {
+      "id": "8bd949242b98",
+      "value": "$13,000",
+      "context": "Table A in the Instructions for Form 706 prints a tax of $13,000 on a taxable amount of $60,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/instructions/i706",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Instructions for Form 706, Table A: tax on a taxable amount of $60,000 is $13,000 (column C of the $60,000 row)."
+      }
+    },
+    {
+      "id": "c4f6e29db97d",
+      "value": "$60,000",
+      "context": "Table A in the Instructions for Form 706 prints a tax of $13,000 on a taxable amount of $60,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/instructions/i706",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Instructions for Form 706, Table A: column A taxable amount of $60,000, with tax of $13,000 on that amount."
+      }
+    },
+    {
+      "id": "9d27621189aa",
+      "value": "$13,000",
+      "context": "On the unified-credit line, the Instructions for Form 706-NA say the credit allowed is the smaller of the line 6 amount or the maximum unified credit, and that the maximum unified credit is generally $13,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/instructions/i706na",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Instructions for Form 706-NA, unified-credit line: maximum unified credit is generally $13,000, allowed for the smaller of the line 6 amount or that maximum."
+      }
+    },
+    {
+      "id": "3594cebddf03",
+      "value": "$13,000",
+      "context": "The $13,000 credit is the floor in the treaty formula below.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/instructions/i706na",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Confirmed on the cited page read 2026-12-06. Instructions for Form 706-NA: maximum unified credit is generally $13,000."
+      }
+    },
+    {
+      "id": "7124d953747c",
+      "value": "$5,945,800",
+      "context": "It is not the citizen basic credit of $5,945,800.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/instructions/i706",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Confirmed on the cited page read 2026-12-06. Instructions for Form 706, 2026 basic exclusion, basic credit, 2025 row, or Table A."
+      }
+    },
+    {
+      "id": "c029979bbd8c",
+      "value": "$13,000",
+      "context": "The second is the unified credit allowed to the estate of a nonresident not a citizen under US law, which the Form 706-NA instructions print as generally $13,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/instructions/i706na",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Confirmed on the cited page read 2026-12-06. Instructions for Form 706-NA: maximum unified credit is generally $13,000."
+      }
+    },
+    {
+      "id": "fcca40d0c819",
+      "value": "$5,945,800",
+      "context": "For a death in 2026, the citizen credit in that ratio is the $5,945,800 basic credit in the Instructions for Form 706, before any adjustment for a deceased spousal unused exclusion or for gifts.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/instructions/i706",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Confirmed on the cited page read 2026-12-06. Instructions for Form 706, 2026 basic exclusion, basic credit, 2025 row, or Table A."
+      }
+    },
+    {
+      "id": "63fef17b9bea",
+      "value": "$13,000",
+      "context": "Without it, the treaty's own sentence withholds the pro-rata credit, and the credit left is the $13,000 nonresident credit.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/instructions/i706na",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Confirmed on the cited page read 2026-12-06. Instructions for Form 706-NA: maximum unified credit is generally $13,000."
+      }
+    },
+    {
+      "id": "ff5364141a9c",
+      "value": "$13,000",
+      "context": "On the illustration below, one quarter of the 2026 citizen credit, which is larger than $13,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/instructions/i706na",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Confirmed on the cited page read 2026-12-06. Instructions for Form 706-NA: maximum unified credit is generally $13,000."
+      }
+    },
+    {
+      "id": "cc25371d1dfd",
+      "value": "$459,350",
+      "context": "The US tax after that credit is $459,350.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Independent recompute in recheck.py: Table A tax $1,945,800 minus treaty credit $1,486,450."
+      }
+    },
+    {
+      "id": "bf420358179e",
+      "value": "$5,000,000",
+      "context": "Illustration, not a real estate: a 2026 death, no adjusted taxable gifts, no spouse, and no deductions, with $5,000,000 of stock in corporations organized under US law inside a $20,000,000 worldwide gross estate.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Labelled illustration in the post. Not a published rate or a filed return. Inputs only."
+      }
+    },
+    {
+      "id": "e1e648657ca5",
+      "value": "$20,000,000",
+      "context": "Illustration, not a real estate: a 2026 death, no adjusted taxable gifts, no spouse, and no deductions, with $5,000,000 of stock in corporations organized under US law inside a $20,000,000 worldwide gross estate.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Labelled illustration in the post. Not a published rate or a filed return. Inputs only."
+      }
+    },
+    {
+      "id": "e4dd922ff5f4",
+      "value": "$5,945,800",
+      "context": "One quarter of the $5,945,800 citizen credit is $1,486,450.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/instructions/i706",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Confirmed on the cited page read 2026-12-06. Instructions for Form 706, 2026 basic exclusion, basic credit, 2025 row, or Table A."
+      }
+    },
+    {
+      "id": "2fa263dd1ea0",
+      "value": "$1,486,450",
+      "context": "One quarter of the $5,945,800 citizen credit is $1,486,450.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Independent recompute in recheck.py: illustration $5,000,000 / $20,000,000 times the 2026 basic credit $5,945,800."
+      }
+    },
+    {
+      "id": "a9e15a050705",
+      "value": "$5,000,000",
+      "context": "Table A tax on $5,000,000 is $1,945,800.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Labelled illustration in the post. Not a published rate or a filed return. Inputs only."
+      }
+    },
+    {
+      "id": "084d03c1d807",
+      "value": "$1,945,800",
+      "context": "Table A tax on $5,000,000 is $1,945,800.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Independent recompute in recheck.py: Table A $345,800 plus 40% of the $4,000,000 excess. The 2011 basic-credit row on the same instructions also prints $1,945,800 because that year's exclusion was $5,000,000. This row is the Table A tax on the illustration."
+      }
+    },
+    {
+      "id": "c0f308120251",
+      "value": "$459,350",
+      "context": "The treaty credit cuts the US estate tax to $459,350 rather than the $1,932,800 left by the $13,000 nonresident credit alone.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Independent recompute in recheck.py: Table A tax $1,945,800 minus treaty credit $1,486,450."
+      }
+    },
+    {
+      "id": "85ae6ff8c37f",
+      "value": "$1,932,800",
+      "context": "The treaty credit cuts the US estate tax to $459,350 rather than the $1,932,800 left by the $13,000 nonresident credit alone.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Independent recompute in recheck.py: Table A tax $1,945,800 minus the $13,000 nonresident credit."
+      }
+    },
+    {
+      "id": "3c1b474f64db",
+      "value": "$13,000",
+      "context": "The treaty credit cuts the US estate tax to $459,350 rather than the $1,932,800 left by the $13,000 nonresident credit alone.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/instructions/i706na",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Confirmed on the cited page read 2026-12-06. Instructions for Form 706-NA: maximum unified credit is generally $13,000."
+      }
+    },
+    {
+      "id": "7d78b73a952e",
+      "value": "$1.2 million",
+      "context": "The worldwide estate is above $1.2 million, so the small-estate exemption discussed below does not remove the US securities.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/department-finance/programs/tax-policy/tax-treaties/country/united-states-america-convention-consolidated-1980-1983-1984-1995-1997-2007.html",
+      "sourceName": "Department of Finance Canada",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Confirmed on the cited page read 2026-12-06. Article XXIX B paragraph 8: 1.2 million U.S. dollars. Also stated in the Form 706-NA Canadian small-estate instructions."
+      }
+    },
+    {
+      "id": "bc098a6f7981",
+      "value": "$5,000,000",
+      "context": "Article XXIX B, paragraph 2(a), is $5,000,000 divided by $20,000,000 times $5,945,800.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Labelled illustration in the post. Not a published rate or a filed return. Inputs only."
+      }
+    },
+    {
+      "id": "b730da0cdf68",
+      "value": "$20,000,000",
+      "context": "Article XXIX B, paragraph 2(a), is $5,000,000 divided by $20,000,000 times $5,945,800.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Labelled illustration in the post. Not a published rate or a filed return. Inputs only."
+      }
+    },
+    {
+      "id": "79ee29451d05",
+      "value": "$5,945,800",
+      "context": "Article XXIX B, paragraph 2(a), is $5,000,000 divided by $20,000,000 times $5,945,800.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/instructions/i706",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Confirmed on the cited page read 2026-12-06. Instructions for Form 706, 2026 basic exclusion, basic credit, 2025 row, or Table A."
+      }
+    },
+    {
+      "id": "d01a1486d087",
+      "value": "$1,486,450",
+      "context": "That product is $1,486,450.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Independent recompute in recheck.py: illustration $5,000,000 / $20,000,000 times the 2026 basic credit $5,945,800."
+      }
+    },
+    {
+      "id": "b07bd4587a53",
+      "value": "$13,000",
+      "context": "Paragraph 2(b) is $13,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/instructions/i706na",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Confirmed on the cited page read 2026-12-06. Instructions for Form 706-NA: maximum unified credit is generally $13,000."
+      }
+    },
+    {
+      "id": "2f42d213d1fb",
+      "value": "$1,486,450",
+      "context": "The greater is $1,486,450.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Independent recompute in recheck.py: illustration $5,000,000 / $20,000,000 times the 2026 basic credit $5,945,800."
+      }
+    },
+    {
+      "id": "b804db581e7c",
+      "value": "$1,000,000",
+      "context": "Table A in the Instructions for Form 706, on the row for a taxable amount over $1,000,000 prints tax of $345,800 and a rate of 40% on the excess.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/instructions/i706",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Confirmed on the cited page read 2026-12-06. Instructions for Form 706, 2026 basic exclusion, basic credit, 2025 row, or Table A."
+      }
+    },
+    {
+      "id": "e9eea628ee32",
+      "value": "$345,800",
+      "context": "Table A in the Instructions for Form 706, on the row for a taxable amount over $1,000,000, prints tax of $345,800 and a rate of 40% on the excess.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/instructions/i706",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Confirmed on the cited page read 2026-12-06. Instructions for Form 706, 2026 basic exclusion, basic credit, 2025 row, or Table A."
+      }
+    },
+    {
+      "id": "ffceee98240b",
+      "value": "40%",
+      "context": "Table A in the Instructions for Form 706, on the row for a taxable amount over $1,000,000, prints tax of $345,800 and a rate of 40% on the excess.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/instructions/i706",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Confirmed on the cited page read 2026-12-06. Instructions for Form 706, 2026 basic exclusion, basic credit, 2025 row, or Table A."
+      }
+    },
+    {
+      "id": "1c45a95c5f2a",
+      "value": "$1,000,000",
+      "context": "The excess over $1,000,000 is $4,000,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/instructions/i706",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Confirmed on the cited page read 2026-12-06. Instructions for Form 706, 2026 basic exclusion, basic credit, 2025 row, or Table A."
+      }
+    },
+    {
+      "id": "4e913425cb5d",
+      "value": "$4,000,000",
+      "context": "The excess over $1,000,000 is $4,000,000.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Independent recompute in recheck.py: illustration US-situs $5,000,000 minus Table A column A $1,000,000."
+      }
+    },
+    {
+      "id": "fa7a7c4bae1a",
+      "value": "$4,000,000",
+      "context": "Forty percent of $4,000,000 is $1,600,000.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Independent recompute in recheck.py: illustration US-situs $5,000,000 minus Table A column A $1,000,000."
+      }
+    },
+    {
+      "id": "ece6324fda9e",
+      "value": "$1,600,000",
+      "context": "Forty percent of $4,000,000 is $1,600,000.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Independent recompute in recheck.py: 40% of the $4,000,000 excess over Table A column A."
+      }
+    },
+    {
+      "id": "7000691f2aba",
+      "value": "$345,800",
+      "context": "The tentative tax is $345,800 plus $1,600,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/instructions/i706",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Confirmed on the cited page read 2026-12-06. Instructions for Form 706, 2026 basic exclusion, basic credit, 2025 row, or Table A."
+      }
+    },
+    {
+      "id": "f40e400f9747",
+      "value": "$1,600,000",
+      "context": "The tentative tax is $345,800 plus $1,600,000.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Independent recompute in recheck.py: 40% of the $4,000,000 excess over Table A column A."
+      }
+    },
+    {
+      "id": "ad0ec7b7beaa",
+      "value": "$1,945,800",
+      "context": "That sum is $1,945,800.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Independent recompute in recheck.py: Table A $345,800 plus 40% of the $4,000,000 excess. The 2011 basic-credit row on the same instructions also prints $1,945,800 because that year's exclusion was $5,000,000. This row is the Table A tax on the illustration."
+      }
+    },
+    {
+      "id": "8776916fc00e",
+      "value": "$1,486,450",
+      "context": "The instructions allow a unified credit only up to that tax, so the credit used is $1,486,450.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Independent recompute in recheck.py: illustration $5,000,000 / $20,000,000 times the 2026 basic credit $5,945,800."
+      }
+    },
+    {
+      "id": "30a92ad449af",
+      "value": "$459,350",
+      "context": "The tax after the credit is $459,350.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Independent recompute in recheck.py: Table A tax $1,945,800 minus treaty credit $1,486,450."
+      }
+    },
+    {
+      "id": "dc6d3f0b6f6a",
+      "value": "$13,000",
+      "context": "Using only the $13,000 nonresident credit, the tax would be $1,932,800.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/instructions/i706na",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Confirmed on the cited page read 2026-12-06. Instructions for Form 706-NA: maximum unified credit is generally $13,000."
+      }
+    },
+    {
+      "id": "df9b45bccb64",
+      "value": "$1,932,800",
+      "context": "Using only the $13,000 nonresident credit, the tax would be $1,932,800.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Independent recompute in recheck.py: Table A tax $1,945,800 minus the $13,000 nonresident credit."
+      }
+    },
+    {
+      "id": "16ea5b350588",
+      "value": "$1.2 million",
+      "context": "When does the $1.2 million rule remove US securities from the tax?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/department-finance/programs/tax-policy/tax-treaties/country/united-states-america-convention-consolidated-1980-1983-1984-1995-1997-2007.html",
+      "sourceName": "Department of Finance Canada",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Confirmed on the cited page read 2026-12-06. Article XXIX B paragraph 8: 1.2 million U.S. dollars. Also stated in the Form 706-NA Canadian small-estate instructions."
+      }
+    },
+    {
+      "id": "9541db8e8d44",
+      "value": "$1.2 million",
+      "context": "When the entire gross estate, wherever situated, of a Canadian resident who was not a US citizen is not more than $1.2 million at death.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/department-finance/programs/tax-policy/tax-treaties/country/united-states-america-convention-consolidated-1980-1983-1984-1995-1997-2007.html",
+      "sourceName": "Department of Finance Canada",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Confirmed on the cited page read 2026-12-06. Article XXIX B paragraph 8: 1.2 million U.S. dollars. Also stated in the Form 706-NA Canadian small-estate instructions."
+      }
+    },
+    {
+      "id": "d4a4418fa056",
+      "value": "$1.2 million",
+      "context": "The Instructions for Form 706-NA describe the same relief as a small-estate exemption, for a worldwide estate of a Canadian resident decedent of not more than $1.2 million, from tax on US securities or certain other US-situs property under the 1995 protocol.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/department-finance/programs/tax-policy/tax-treaties/country/united-states-america-convention-consolidated-1980-1983-1984-1995-1997-2007.html",
+      "sourceName": "Department of Finance Canada",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Confirmed on the cited page read 2026-12-06. Article XXIX B paragraph 8: 1.2 million U.S. dollars. Also stated in the Form 706-NA Canadian small-estate instructions."
+      }
+    },
+    {
+      "id": "a11cdea8673c",
+      "value": "$1.2 million",
+      "context": "A portfolio share of a US corporation that is not a US real property interest is in that residual category: the gain is taxable only in Canada, so paragraph 8 does not let the United States impose estate tax on it when the estate is at or under $1.2 million.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/department-finance/programs/tax-policy/tax-treaties/country/united-states-america-convention-consolidated-1980-1983-1984-1995-1997-2007.html",
+      "sourceName": "Department of Finance Canada",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Confirmed on the cited page read 2026-12-06. Article XXIX B paragraph 8: 1.2 million U.S. dollars. Also stated in the Form 706-NA Canadian small-estate instructions."
+      }
+    },
+    {
+      "id": "1a72490e9d21",
+      "value": "$1.2 million",
+      "context": "The $1.2 million test is worldwide gross estate, not the US slice, and it is not indexed on the pages read for this article.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/department-finance/programs/tax-policy/tax-treaties/country/united-states-america-convention-consolidated-1980-1983-1984-1995-1997-2007.html",
+      "sourceName": "Department of Finance Canada",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Confirmed on the cited page read 2026-12-06. Article XXIX B paragraph 8: 1.2 million U.S. dollars. Also stated in the Form 706-NA Canadian small-estate instructions."
+      }
+    },
+    {
+      "id": "be866179b846",
+      "value": "November 12, 2026",
+      "context": "That is subsection 70(5) of the Income Tax Act , in the consolidation current to November 12, 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-70.html",
+      "sourceName": "Justice Laws",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Confirmed on the cited page read 2026-12-06. Justice Laws section 70 header: Act current to 2026-11-12."
+      }
+    },
+    {
+      "id": "bc375e86c6e6",
+      "value": "$1.2 million",
+      "context": "The Canadian tax it can offset is the tax on income arising in the United States and, where the worldwide gross estate exceeded $1.2 million, income from property situated in the United States.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/department-finance/programs/tax-policy/tax-treaties/country/united-states-america-convention-consolidated-1980-1983-1984-1995-1997-2007.html",
+      "sourceName": "Department of Finance Canada",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Article XXIX B paragraph 6(a)(ii): the Canadian deduction also covers income from property situated in the United States where the entire gross estate exceeded 1.2 million U.S. dollars. Paragraph 8 is the separate small-estate rule."
+      }
+    },
+    {
+      "id": "19ac560e3180",
+      "value": "March 17, 1995",
+      "context": "Property is situated in the United States for this paragraph if US estate-tax law treated it that way on March 17, 1995, subject to later changes the competent authorities have agreed to apply.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/department-finance/programs/tax-policy/tax-treaties/country/united-states-america-convention-consolidated-1980-1983-1984-1995-1997-2007.html",
+      "sourceName": "Department of Finance Canada",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Confirmed on the cited page read 2026-12-06. Article XXIX B paragraph 6: US estate-tax situs law as in effect on March 17, 1995."
+      }
+    },
+    {
+      "id": "f4f0d36b812a",
+      "value": "$1.2 million",
+      "context": "The worldwide assets have to be valued, because the fraction and the $1.2 million test both use them.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/department-finance/programs/tax-policy/tax-treaties/country/united-states-america-convention-consolidated-1980-1983-1984-1995-1997-2007.html",
+      "sourceName": "Department of Finance Canada",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Confirmed on the cited page read 2026-12-06. Article XXIX B paragraph 8: 1.2 million U.S. dollars. Also stated in the Form 706-NA Canadian small-estate instructions."
+      }
+    },
+    {
+      "id": "e0be4b607469",
+      "value": "$15,000,000",
+      "context": "Does the $15,000,000 exclusion apply to a Canadian who is not a US citizen?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/instructions/i706",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Confirmed on the cited page read 2026-12-06. Instructions for Form 706, 2026 basic exclusion, basic credit, 2025 row, or Table A."
+      }
+    },
+    {
+      "id": "c35d673c9845",
+      "value": "$5,945,800",
+      "context": "For a death in 2026 it is the citizen basic exclusion that produces the $5,945,800 credit.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/instructions/i706",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Confirmed on the cited page read 2026-12-06. Instructions for Form 706, 2026 basic exclusion, basic credit, 2025 row, or Table A."
+      }
+    },
+    {
+      "id": "e60682e9565a",
+      "value": "$13,000",
+      "context": "Article XXIX B multiplies that credit by the US share of the worldwide gross estate, and the estate also keeps the $13,000 credit if that is larger.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/instructions/i706na",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Confirmed on the cited page read 2026-12-06. Instructions for Form 706-NA: maximum unified credit is generally $13,000."
+      }
+    },
+    {
+      "id": "b77edfb0a365",
+      "value": "$1.2 million",
+      "context": "Is a return still required if US securities are under the $1.2 million exemption?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/department-finance/programs/tax-policy/tax-treaties/country/united-states-america-convention-consolidated-1980-1983-1984-1995-1997-2007.html",
+      "sourceName": "Department of Finance Canada",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Confirmed on the cited page read 2026-12-06. Article XXIX B paragraph 8: 1.2 million U.S. dollars. Also stated in the Form 706-NA Canadian small-estate instructions."
+      }
+    },
+    {
+      "id": "6d0fbe610f60",
+      "value": "$60,000",
+      "context": "The nonresident page still states a filing threshold of $60,000 of US-situated assets plus the gift items.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/businesses/small-businesses-self-employed/estate-tax-for-nonresidents-not-citizens-of-the-united-states",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 d (fresh, not the drafter)",
+        "note": "Confirmed on the cited page read 2026-12-06. IRS nonresident estate-tax page: filing threshold of $60,000, not indexed. Also stated in the Form 706-NA instructions."
+      }
+    }
+  ]
+}

@@ -36,6 +36,7 @@ import { batch20261209Posts } from './nov2026/batch-2026-12-09';
 import { batch20261210Posts } from './nov2026/batch-2026-12-10';
 import { batch20261211Posts } from './nov2026/batch-2026-12-11';
 import { batch20261205Posts } from './nov2026/batch-2026-12-05';
+import { batch20261206Posts } from './nov2026/batch-2026-12-06';
 
 const allPosts: BlogPostRecord[] = [
   {
@@ -17623,6 +17624,8 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
 <a class="cta-button" href="https://canadianoptimizer.com/ebooks/">Get the Free Ebook →</a>
 </div>
 
+<p><strong>Related:</strong> <a href="/blog/pension-adjustment-canada/">Pension adjustment: how a workplace pension cuts RRSP room</a> &middot; <a href="/blog/lif-withdrawal-limits-canada/">LIF withdrawal limits once locked-in money is paying out</a></p>
+
 <div class="article-footer">
 <p><strong>Disclaimer:</strong> This guide is for informational purposes only and does not constitute financial, legal, or tax advice. Canadian retirement rules are complex and subject to change. Always consult with a qualified financial planner or tax professional before making major retirement decisions.</p>
 <p><em>Last updated: March 2026. Based on 2026 CRA and Service Canada thresholds.</em></p>
@@ -27514,6 +27517,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
   ...batch20261210Posts,
   ...batch20261211Posts,
   ...batch20261205Posts,
+  ...batch20261206Posts,
 
 ];
 

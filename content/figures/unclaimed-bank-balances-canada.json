@@ -1,0 +1,1884 @@
+{
+  "slug": "unclaimed-bank-balances-canada",
+  "publishDate": "2026-12-06",
+  "figures": [
+    {
+      "id": "a98266a26681",
+      "value": "December 31",
+      "context": "A bank pays an inactive Canadian deposit, or an unpaid cheque, to the Bank of Canada by December 31 once 10 years have passed, under section 438 of the Bank Act .",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/B-1.01/section-438.html",
+      "sourceName": "Bank Act, section 438",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank Act s.438: 10 years, payment not later than December 31, bank discharged. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "10cc8dce5397",
+      "value": "10",
+      "context": "A bank pays an inactive Canadian deposit, or an unpaid cheque, to the Bank of Canada by December 31 once 10 years have passed, under section 438 of the Bank Act .",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/B-1.01/section-438.html",
+      "sourceName": "Bank Act, section 438",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank Act s.438: 10 years, payment not later than December 31, bank discharged. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "89af89272a37",
+      "value": "$1,000,",
+      "context": "If the amount paid was under $1,000, section 22 of the Bank of Canada Act ends the Bank's liability after 40 years.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/b-2/section-22.html",
+      "sourceName": "Bank of Canada Act, section 22",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Section 22: amount paid less than $1,000, Bank not liable after at least 40 years. Confirmed on the consolidation current to 2026-11-12."
+      }
+    },
+    {
+      "id": "05bb89b65d0a",
+      "value": "40",
+      "context": "If the amount paid was under $1,000, section 22 of the Bank of Canada Act ends the Bank's liability after 40 years.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/b-2/section-22.html",
+      "sourceName": "Bank of Canada Act, section 22",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Section 22: at least 40 years for an amount under $1,000. Confirmed on the consolidation current to 2026-11-12."
+      }
+    },
+    {
+      "id": "ebe7f73cc321",
+      "value": "$1,000",
+      "context": "If it was $1,000 or more, liability ends 100 years after the Bank was paid.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/b-2/section-22.html",
+      "sourceName": "Bank of Canada Act, section 22",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Section 22(1.3): $1,000 or more, not liable once at least 100 years have gone by since payment to the Bank."
+      }
+    },
+    {
+      "id": "ad513a243230",
+      "value": "100",
+      "context": "If it was $1,000 or more, liability ends 100 years after the Bank was paid.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/b-2/section-22.html",
+      "sourceName": "Bank of Canada Act, section 22",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Section 22(1.3): 100 years from payment to the Bank for an amount of $1,000 or more."
+      }
+    },
+    {
+      "id": "823bea76b7af",
+      "value": "$1,000,",
+      "context": "Under $1,000, section 22 of the Bank of Canada Act ends the Bank's liability 40 years after the later of the last transaction and the last statement request, then requires payment to the Receiver General.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/b-2/section-22.html",
+      "sourceName": "Bank of Canada Act, section 22",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "f7c21e87d89f",
+      "value": "40",
+      "context": "Under $1,000, section 22 of the Bank of Canada Act ends the Bank's liability 40 years after the later of the last transaction and the last statement request, then requires payment to the Receiver General.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/b-2/section-22.html",
+      "sourceName": "Bank of Canada Act, section 22",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "d426a30f0514",
+      "value": "$1,000",
+      "context": "At $1,000 or more, liability ends 100 years after the Bank was paid.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/b-2/section-22.html",
+      "sourceName": "Bank of Canada Act, section 22",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "5060b7a6c7b5",
+      "value": "100",
+      "context": "At $1,000 or more, liability ends 100 years after the Bank was paid.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/b-2/section-22.html",
+      "sourceName": "Bank of Canada Act, section 22",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "c2abf5ab9348",
+      "value": "10",
+      "context": "When 10 years have passed with none of the activity section 438 lists.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/B-1.01/section-438.html",
+      "sourceName": "Bank Act, section 438",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank Act s.438: 10 years, payment not later than December 31, bank discharged. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "4a1083e12bc0",
+      "value": "10",
+      "context": "On a fixed-term deposit the 10 years run from the day the term ended.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/B-1.01/section-438.html",
+      "sourceName": "Bank Act, section 438",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank Act s.438: 10 years, payment not later than December 31, bank discharged. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "04d0a8ae31ff",
+      "value": "10",
+      "context": "A cheque, draft or bill of exchange payable in Canada that the bank issued, certified or accepted transfers if no payment has been made for 10 years after the date of issue, certification, acceptance or maturity, whichever is later.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/B-1.01/section-438.html",
+      "sourceName": "Bank Act, section 438",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank Act s.438: 10 years, payment not later than December 31, bank discharged. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "720f7cc04b45",
+      "value": "December 31",
+      "context": "The payment is due not later than December 31 in each year.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/B-1.01/section-438.html",
+      "sourceName": "Bank Act, section 438",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank Act s.438: 10 years, payment not later than December 31, bank discharged. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "a46a2b0c7801",
+      "value": "10",
+      "context": "The Bank of Canada's page for financial institutions describes the same transfer in operational language: federally regulated banks and trust companies must transfer accounts, deposits and negotiable instruments that have been inactive for 10 years to the Unclaimed Properties Office at the end of each year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.unclaimedproperties.bankofcanada.ca/app/fi-bank-balances",
+      "sourceName": "Bank of Canada Unclaimed Properties Office, institutions page",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Institutions page: inactive 10 years, transferred at year-end. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "6ae7860086fb",
+      "value": "10",
+      "context": "The Bank's Info Source , last modified October 2026, says the same custody starts once accounts have had no activity for 10 years or more, and it names the Trust and Loan Companies Act and the Cooperative Credit Associations Act alongside section 438.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.bankofcanada.ca/about/contact-information/atip/info-source/",
+      "sourceName": "Bank of Canada Info Source",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Info Source: custody after no activity for 10 years or more. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "25ded2c6b267",
+      "value": "$1,000",
+      "context": "The two-year, five-year and nine-year letters are not limited to balances of $1,000 or more.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/b-2/section-22.html",
+      "sourceName": "Bank of Canada Act, section 22",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "7675e863447d",
+      "value": "$1,000",
+      "context": "The $1,000 line, which is printed in the Bank of Canada Act rather than in the notice section, is about how long the Bank remains liable after it has the money.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/b-2/section-22.html",
+      "sourceName": "Bank of Canada Act, section 22",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "f1e08d85b58b",
+      "value": "December 31",
+      "context": "Ignoring it is how December 31 arrives.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/B-1.01/section-438.html",
+      "sourceName": "Bank Act, section 438",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank Act s.438: 10 years, payment not later than December 31, bank discharged. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "5beb1b9fb382",
+      "value": "November 12, 2026",
+      "context": "Section 22 of the Bank of Canada Act , in the consolidation current to November 12, 2026, is the liability rule.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/b-2/section-22.html",
+      "sourceName": "Bank of Canada Act, section 22",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act consolidation header: current to 2026-11-12. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "cdd2d04e0307",
+      "value": "$1,000,",
+      "context": "If the amount paid was less than $1,000, the Bank is not liable once 40 years have gone by since the later of the last transaction on the institution's books and the last time the former creditor requested or acknowledged a statement.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/b-2/section-22.html",
+      "sourceName": "Bank of Canada Act, section 22",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "5609a0b4e263",
+      "value": "40",
+      "context": "If the amount paid was less than $1,000, the Bank is not liable once 40 years have gone by since the later of the last transaction on the institution's books and the last time the former creditor requested or acknowledged a statement.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/b-2/section-22.html",
+      "sourceName": "Bank of Canada Act, section 22",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "0c56e9bc4021",
+      "value": "$1,000,",
+      "context": "For an instrument under $1,000, the Bank is not liable once no payment has been made for 40 years after the day the instrument was issued or accepted.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/b-2/section-22.html",
+      "sourceName": "Bank of Canada Act, section 22",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "6e7ceaf7e529",
+      "value": "40",
+      "context": "For an instrument under $1,000, the Bank is not liable once no payment has been made for 40 years after the day the instrument was issued or accepted.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/b-2/section-22.html",
+      "sourceName": "Bank of Canada Act, section 22",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "8c230a589fcd",
+      "value": "40",
+      "context": "Within two months after the end of the calendar year in which that 40-year period expired, an equal amount is paid to the Receiver General without interest, and it forms part of the Consolidated Revenue Fund.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/b-2/section-22.html",
+      "sourceName": "Bank of Canada Act, section 22",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "8c352bdeec8a",
+      "value": "$1,000",
+      "context": "If the amount paid was $1,000 or more, the Bank is not liable once 100 years have gone by since the payment was made to the Bank.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/b-2/section-22.html",
+      "sourceName": "Bank of Canada Act, section 22",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "16d8409a75d7",
+      "value": "100",
+      "context": "If the amount paid was $1,000 or more, the Bank is not liable once 100 years have gone by since the payment was made to the Bank.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/b-2/section-22.html",
+      "sourceName": "Bank of Canada Act, section 22",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "afb043cc9dd1",
+      "value": "100",
+      "context": "That 100-year count starts at the payment, not at the last transaction.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/b-2/section-22.html",
+      "sourceName": "Bank of Canada Act, section 22",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "77db60aecd94",
+      "value": "40",
+      "context": "The Receiver General sentence in section 22 names the 40-year period.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/b-2/section-22.html",
+      "sourceName": "Bank of Canada Act, section 22",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "c3c6a71e43bb",
+      "value": "100",
+      "context": "It does not, in that sentence, set a matching payment date for the 100-year balances.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/b-2/section-22.html",
+      "sourceName": "Bank of Canada Act, section 22",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "377d187cd18e",
+      "value": "$1,000",
+      "context": "It says the Bank will transfer to the Receiver General balances of less than $1,000 after they have remained unclaimed for 30 years, and balances of more than $1,000 after they have remained unclaimed for 100 years.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.bankofcanada.ca/about/contact-information/atip/info-source/",
+      "sourceName": "Bank of Canada Info Source",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Info Source sentence: less than $1,000 after 30 years unclaimed; more than $1,000 after 100 years. Not the test in s.22. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "b9af3e1aedc2",
+      "value": "30",
+      "context": "It says the Bank will transfer to the Receiver General balances of less than $1,000 after they have remained unclaimed for 30 years, and balances of more than $1,000 after they have remained unclaimed for 100 years.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.bankofcanada.ca/about/contact-information/atip/info-source/",
+      "sourceName": "Bank of Canada Info Source",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Info Source sentence: less than $1,000 after 30 years unclaimed; more than $1,000 after 100 years. Not the test in s.22. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "7e9c4f7bfd8f",
+      "value": "100",
+      "context": "It says the Bank will transfer to the Receiver General balances of less than $1,000 after they have remained unclaimed for 30 years, and balances of more than $1,000 after they have remained unclaimed for 100 years.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.bankofcanada.ca/about/contact-information/atip/info-source/",
+      "sourceName": "Bank of Canada Info Source",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Info Source sentence: less than $1,000 after 30 years unclaimed; more than $1,000 after 100 years. Not the test in s.22. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "c1940c9367e7",
+      "value": "30",
+      "context": "Read today, that page still says 30 years, and it says \"more than $1,000\", which leaves a balance of exactly $1,000 unnamed.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.bankofcanada.ca/about/contact-information/atip/info-source/",
+      "sourceName": "Bank of Canada Info Source",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Info Source: less than $1,000 after 30 years unclaimed; more than $1,000 after 100 years. Differs from s.22. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "c86911757838",
+      "value": "$1,000",
+      "context": "Read today, that page still says 30 years, and it says \"more than $1,000\", which leaves a balance of exactly $1,000 unnamed.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.bankofcanada.ca/about/contact-information/atip/info-source/",
+      "sourceName": "Bank of Canada Info Source",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Info Source: less than $1,000 after 30 years unclaimed; more than $1,000 after 100 years. Differs from s.22. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "93966f93fa53",
+      "value": "$1,000",
+      "context": "Section 22 says less than $1,000 at 40 years from the later of the last transaction and the last statement, and $1,000 or more at 100 years from payment to the Bank.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/b-2/section-22.html",
+      "sourceName": "Bank of Canada Act, section 22",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "aa3c6c8279c6",
+      "value": "40",
+      "context": "Section 22 says less than $1,000 at 40 years from the later of the last transaction and the last statement, and $1,000 or more at 100 years from payment to the Bank.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/b-2/section-22.html",
+      "sourceName": "Bank of Canada Act, section 22",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "cd55170b94f5",
+      "value": "100",
+      "context": "Section 22 says less than $1,000 at 40 years from the later of the last transaction and the last statement, and $1,000 or more at 100 years from payment to the Bank.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/b-2/section-22.html",
+      "sourceName": "Bank of Canada Act, section 22",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "48a96ef2785e",
+      "value": "30",
+      "context": "The 30-year sentence is what Info Source still prints, and it is not the same test.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.bankofcanada.ca/about/contact-information/atip/info-source/",
+      "sourceName": "Bank of Canada Info Source",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Info Source: less than $1,000 after 30 years unclaimed; more than $1,000 after 100 years. Differs from s.22. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "9144a4c8e81b",
+      "value": "December 31",
+      "context": "What this page adds: a timeline that keeps the Bank Act's January notices and December 31 transfer beside the Bank of Canada Act's 40-year and 100-year clocks, plus an illustration that starts from a made-up last activity of June 1, 2016 so the notice months and the holding dates are arithmetic rather than a slogan.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/B-1.01/section-438.html",
+      "sourceName": "Bank Act, section 438",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank Act s.438: 10 years, payment not later than December 31, bank discharged. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "1817390a74f2",
+      "value": "40",
+      "context": "What this page adds: a timeline that keeps the Bank Act's January notices and December 31 transfer beside the Bank of Canada Act's 40-year and 100-year clocks, plus an illustration that starts from a made-up last activity of June 1, 2016 so the notice months and the holding dates are arithmetic rather than a slogan.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/b-2/section-22.html",
+      "sourceName": "Bank of Canada Act, section 22",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "3807dc403c8e",
+      "value": "100",
+      "context": "What this page adds: a timeline that keeps the Bank Act's January notices and December 31 transfer beside the Bank of Canada Act's 40-year and 100-year clocks, plus an illustration that starts from a made-up last activity of June 1, 2016 so the notice months and the holding dates are arithmetic rather than a slogan.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/b-2/section-22.html",
+      "sourceName": "Bank of Canada Act, section 22",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "57e6940b5233",
+      "value": "June 1, 2016",
+      "context": "What this page adds: a timeline that keeps the Bank Act's January notices and December 31 transfer beside the Bank of Canada Act's 40-year and 100-year clocks, plus an illustration that starts from a made-up last activity of June 1, 2016 so the notice months and the holding dates are arithmetic rather than a slogan.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Made-up last-activity date for the illustration. Not a real account. The post labels this date as a made-up illustration, not a published account or file."
+      }
+    },
+    {
+      "id": "601127db7fef",
+      "value": "30",
+      "context": "Info Source's 30-year line is shown next to the Act because the two pages do not match.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.bankofcanada.ca/about/contact-information/atip/info-source/",
+      "sourceName": "Bank of Canada Info Source",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Info Source: less than $1,000 after 30 years unclaimed; more than $1,000 after 100 years. Differs from s.22. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "8c4e61f6a41e",
+      "value": "10",
+      "context": "10 years Bank pays the Bank of Canada not later than December 31 that year.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/B-1.01/section-438.html",
+      "sourceName": "Bank Act, section 438",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank Act s.438: 10 years, payment not later than December 31, bank discharged. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "30da8b7a694b",
+      "value": "December 31",
+      "context": "10 years Bank pays the Bank of Canada not later than December 31 that year.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/B-1.01/section-438.html",
+      "sourceName": "Bank Act, section 438",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank Act s.438: 10 years, payment not later than December 31, bank discharged. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "9e03e31ac63b",
+      "value": "$1,000",
+      "context": "Under $1,000 Bank of Canada not liable after 40 years from the later of the last transaction and the last statement request.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/b-2/section-22.html",
+      "sourceName": "Bank of Canada Act, section 22",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "d523760d1552",
+      "value": "40",
+      "context": "Under $1,000 Bank of Canada not liable after 40 years from the later of the last transaction and the last statement request.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/b-2/section-22.html",
+      "sourceName": "Bank of Canada Act, section 22",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "429758a57c75",
+      "value": "$1,000",
+      "context": "$1,000 or more Bank of Canada not liable after 100 years from the day it was paid.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/b-2/section-22.html",
+      "sourceName": "Bank of Canada Act, section 22",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "966d79083695",
+      "value": "100",
+      "context": "$1,000 or more Bank of Canada not liable after 100 years from the day it was paid.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/b-2/section-22.html",
+      "sourceName": "Bank of Canada Act, section 22",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "0ebce2808c1e",
+      "value": "40",
+      "context": "The Receiver General sentence names the 40-year period, not this one.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/b-2/section-22.html",
+      "sourceName": "Bank of Canada Act, section 22",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "6e7377209433",
+      "value": "30",
+      "context": "Info Source, still on the site Transfer to the Receiver General after 30 years if less than $1,000, and after 100 years if more than $1,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.bankofcanada.ca/about/contact-information/atip/info-source/",
+      "sourceName": "Bank of Canada Info Source",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Info Source: less than $1,000 after 30 years unclaimed; more than $1,000 after 100 years. Differs from s.22. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "4bf9f98a3930",
+      "value": "$1,000,",
+      "context": "Info Source, still on the site Transfer to the Receiver General after 30 years if less than $1,000, and after 100 years if more than $1,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.bankofcanada.ca/about/contact-information/atip/info-source/",
+      "sourceName": "Bank of Canada Info Source",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Info Source: less than $1,000 after 30 years unclaimed; more than $1,000 after 100 years. Differs from s.22. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "8e667182f129",
+      "value": "100",
+      "context": "Info Source, still on the site Transfer to the Receiver General after 30 years if less than $1,000, and after 100 years if more than $1,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.bankofcanada.ca/about/contact-information/atip/info-source/",
+      "sourceName": "Bank of Canada Info Source",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Info Source: less than $1,000 after 30 years unclaimed; more than $1,000 after 100 years. Differs from s.22. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "68b353f2d65e",
+      "value": "$1,000",
+      "context": "Info Source, still on the site Transfer to the Receiver General after 30 years if less than $1,000, and after 100 years if more than $1,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.bankofcanada.ca/about/contact-information/atip/info-source/",
+      "sourceName": "Bank of Canada Info Source",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Info Source: less than $1,000 after 30 years unclaimed; more than $1,000 after 100 years. Differs from s.22. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "d67fa6fe05b0",
+      "value": "June 1, 2016",
+      "context": "Illustration: one deposit, last activity June 1, 2016",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Made-up last-activity date for the illustration. Not a real account. The post labels this date as a made-up illustration, not a published account or file."
+      }
+    },
+    {
+      "id": "5f4cbb88bd65",
+      "value": "June 1, 2016",
+      "context": "The anniversary dates below are calendar arithmetic from June 1, 2016.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Made-up last-activity date for the illustration. Not a real account. The post labels this date as a made-up illustration, not a published account or file."
+      }
+    },
+    {
+      "id": "7ef591d0b98d",
+      "value": "June 1, 2016",
+      "context": "Dates are counted from June 1, 2016.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Made-up last-activity date for the illustration. Not a real account. The post labels this date as a made-up illustration, not a published account or file."
+      }
+    },
+    {
+      "id": "19c6528d26c0",
+      "value": "June 1, 2016",
+      "context": "Last transaction or statement request (made up) June 1, 2016",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Made-up last-activity date for the illustration. Not a real account. The post labels this date as a made-up illustration, not a published account or file."
+      }
+    },
+    {
+      "id": "70f7abfc74e9",
+      "value": "June 1, 2018",
+      "context": "Two-year period ends, then the January notice June 1, 2018, notice in January 2019",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [
+        "57e6940b5233"
+      ],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "date(2016,6,1) plus 2 years; Bank Act s.439 two-year period. model.py Recomputed in qa/figs/2026-12-06/checker-c/recheck.py (not the drafter model). Match."
+      }
+    },
+    {
+      "id": "58408b8ad7be",
+      "value": "June 1, 2021",
+      "context": "Five-year period ends, then the January notice June 1, 2021, notice in January 2022",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [
+        "57e6940b5233"
+      ],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "date(2016,6,1) plus 5 years; Bank Act s.439 five-year period. model.py Recomputed in qa/figs/2026-12-06/checker-c/recheck.py (not the drafter model). Match."
+      }
+    },
+    {
+      "id": "4674b84d04d1",
+      "value": "June 1, 2025",
+      "context": "That January notice includes where to claim June 1, 2025, notice in January 2026",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [
+        "57e6940b5233"
+      ],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "date(2016,6,1) plus 9 years; Bank Act s.439 nine-year period. model.py Recomputed in qa/figs/2026-12-06/checker-c/recheck.py (not the drafter model). Match."
+      }
+    },
+    {
+      "id": "a9adbae73fe5",
+      "value": "10",
+      "context": "10-year period ends.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/B-1.01/section-438.html",
+      "sourceName": "Bank Act, section 438",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank Act s.438: 10 years, payment not later than December 31, bank discharged. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "dcb736e6dab2",
+      "value": "June 1, 2026",
+      "context": "Bank pays the Bank of Canada no later than year-end June 1, 2026, payment by December 31, 2026",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [
+        "57e6940b5233"
+      ],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "date(2016,6,1) plus 10 years; Bank Act s.438. model.py Recomputed in qa/figs/2026-12-06/checker-c/recheck.py (not the drafter model). Match."
+      }
+    },
+    {
+      "id": "1228356e8f2a",
+      "value": "December 31, 2026",
+      "context": "Bank pays the Bank of Canada no later than year-end June 1, 2026, payment by December 31, 2026",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [
+        "57e6940b5233"
+      ],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "December 31 of the year the 10-year mark falls (2026), the 'not later than December 31' payment day in s.438. model.py Recomputed in qa/figs/2026-12-06/checker-c/recheck.py (not the drafter model). Match."
+      }
+    },
+    {
+      "id": "39d976d54c55",
+      "value": "$1,000",
+      "context": "Under $1,000: 40 years from the last activity June 1, 2056",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/b-2/section-22.html",
+      "sourceName": "Bank of Canada Act, section 22",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "a12362d96bb7",
+      "value": "40",
+      "context": "Under $1,000: 40 years from the last activity June 1, 2056",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/b-2/section-22.html",
+      "sourceName": "Bank of Canada Act, section 22",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "6e1a6c9de5dc",
+      "value": "June 1, 2056",
+      "context": "Under $1,000: 40 years from the last activity June 1, 2056",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [
+        "57e6940b5233"
+      ],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "date(2016,6,1) plus 40 years; Bank of Canada Act s.22 under-$1,000 clock from last activity. model.py Recomputed in qa/figs/2026-12-06/checker-c/recheck.py (not the drafter model). Match."
+      }
+    },
+    {
+      "id": "94c17d8c8724",
+      "value": "$1,000",
+      "context": "$1,000 or more, if the Bank was paid on December 31, 2026: 100 years from that payment December 31, 2126",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/b-2/section-22.html",
+      "sourceName": "Bank of Canada Act, section 22",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "f0777aee525c",
+      "value": "December 31, 2026",
+      "context": "$1,000 or more, if the Bank was paid on December 31, 2026: 100 years from that payment December 31, 2126",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [
+        "57e6940b5233"
+      ],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "December 31 of the year the 10-year mark falls (2026), the 'not later than December 31' payment day in s.438. model.py Recomputed in qa/figs/2026-12-06/checker-c/recheck.py (not the drafter model). Match."
+      }
+    },
+    {
+      "id": "46e6f891c4fe",
+      "value": "100",
+      "context": "$1,000 or more, if the Bank was paid on December 31, 2026: 100 years from that payment December 31, 2126",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/b-2/section-22.html",
+      "sourceName": "Bank of Canada Act, section 22",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "1082928c95ea",
+      "value": "December 31, 2126",
+      "context": "$1,000 or more, if the Bank was paid on December 31, 2026: 100 years from that payment December 31, 2126",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [
+        "57e6940b5233"
+      ],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "December 31, 2026 plus 100 years; s.22 $1,000-or-more clock from the day paid to the Bank. model.py Recomputed in qa/figs/2026-12-06/checker-c/recheck.py (not the drafter model). Match."
+      }
+    },
+    {
+      "id": "de28bd64ecb7",
+      "value": "$1,000",
+      "context": "On this illustration, a balance under $1,000 reaches the Act's 40-year mark on June 1, 2056.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/b-2/section-22.html",
+      "sourceName": "Bank of Canada Act, section 22",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "1253325ffc76",
+      "value": "40",
+      "context": "On this illustration, a balance under $1,000 reaches the Act's 40-year mark on June 1, 2056.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/b-2/section-22.html",
+      "sourceName": "Bank of Canada Act, section 22",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "36dbeddb745e",
+      "value": "June 1, 2056",
+      "context": "On this illustration, a balance under $1,000 reaches the Act's 40-year mark on June 1, 2056.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [
+        "57e6940b5233"
+      ],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "date(2016,6,1) plus 40 years; Bank of Canada Act s.22 under-$1,000 clock from last activity. model.py Recomputed in qa/figs/2026-12-06/checker-c/recheck.py (not the drafter model). Match."
+      }
+    },
+    {
+      "id": "4103382fe800",
+      "value": "December 31, 2056",
+      "context": "The payment to the Receiver General is then due within two months after December 31, 2056, the end of that calendar year.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [
+        "57e6940b5233"
+      ],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "December 31 of the calendar year in which the 40-year period expires (2056). s.22 pays the Receiver General within two months after that year-end. model.py Recomputed in qa/figs/2026-12-06/checker-c/recheck.py (not the drafter model). Match."
+      }
+    },
+    {
+      "id": "c438a8446b23",
+      "value": "$1,000",
+      "context": "A balance of $1,000 or more, paid to the Bank on the illustration's latest transfer day, is a 100-year count from December 31, 2026, not from June 1, 2016.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/b-2/section-22.html",
+      "sourceName": "Bank of Canada Act, section 22",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "57387fe1daa0",
+      "value": "100",
+      "context": "A balance of $1,000 or more, paid to the Bank on the illustration's latest transfer day, is a 100-year count from December 31, 2026, not from June 1, 2016.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/b-2/section-22.html",
+      "sourceName": "Bank of Canada Act, section 22",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "be3668ebb58a",
+      "value": "December 31, 2026",
+      "context": "A balance of $1,000 or more, paid to the Bank on the illustration's latest transfer day, is a 100-year count from December 31, 2026, not from June 1, 2016.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [
+        "57e6940b5233"
+      ],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "December 31 of the year the 10-year mark falls (2026), the 'not later than December 31' payment day in s.438. model.py Recomputed in qa/figs/2026-12-06/checker-c/recheck.py (not the drafter model). Match."
+      }
+    },
+    {
+      "id": "f5474120fdc7",
+      "value": "June 1, 2016",
+      "context": "A balance of $1,000 or more, paid to the Bank on the illustration's latest transfer day, is a 100-year count from December 31, 2026, not from June 1, 2016.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Made-up last-activity date for the illustration. Not a real account. The post labels this date as a made-up illustration, not a published account or file."
+      }
+    },
+    {
+      "id": "044e22f4d63b",
+      "value": "$2.00",
+      "context": "Properties with a balance less than $2.00 are not searchable on that page.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.unclaimedproperties.bankofcanada.ca/app/claim-search",
+      "sourceName": "Bank of Canada, unclaimed-balance search",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Search page: balances less than $2.00 are not searchable. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "2938ef611c9f",
+      "value": "$5,000",
+      "context": "The page says to submit online, or by mail if the value of the claim is over $5,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.unclaimedproperties.bankofcanada.ca/app/resources-for-claimants",
+      "sourceName": "Bank of Canada, resources for claimants",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Resources page: mail if over $5,000; documents within 12 months or the request is closed. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "ec2e3ba3058e",
+      "value": "12",
+      "context": "If the office does not receive the requested documentation within 12 months from the date of that email, the claim request is closed.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.unclaimedproperties.bankofcanada.ca/app/resources-for-claimants",
+      "sourceName": "Bank of Canada, resources for claimants",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Resources page: mail if over $5,000; documents within 12 months or the request is closed. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "94178e26bf31",
+      "value": "120",
+      "context": "The same page says the average processing time for an unclaimed bank balance is 120 days, depending on the time of year, the complexity of the claim and how complete the package is.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.unclaimedproperties.bankofcanada.ca/app/resources-for-claimants",
+      "sourceName": "Bank of Canada, resources for claimants",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Resources page: average processing time 120 days. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "35a825c846c6",
+      "value": "20",
+      "context": "A general question, with no personal information in the message, goes through the online inquiry form , which says the office will respond within 20 business days.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.unclaimedproperties.bankofcanada.ca/app/online-inquiry/email",
+      "sourceName": "Bank of Canada, online inquiry form",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Inquiry form: response within 20 business days. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "e5eb261dfb3a",
+      "value": "12",
+      "context": "Closing a request at 12 months is about documents not arriving.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.unclaimedproperties.bankofcanada.ca/app/resources-for-claimants",
+      "sourceName": "Bank of Canada, resources for claimants",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Resources page: mail if over $5,000; documents within 12 months or the request is closed. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "a3b1f584a615",
+      "value": "40",
+      "context": "It is not the 40-year or 100-year end of the Bank's liability.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/b-2/section-22.html",
+      "sourceName": "Bank of Canada Act, section 22",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "69492dcee7a0",
+      "value": "100",
+      "context": "It is not the 40-year or 100-year end of the Bank's liability.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/b-2/section-22.html",
+      "sourceName": "Bank of Canada Act, section 22",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "1c04d73c303e",
+      "value": "March 31, 2026",
+      "context": "As of March 31, 2026, the page says there were approximately 325,631 unclaimed items, with an estimated value of $178 million.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/unclaimed-property",
+      "sourceName": "Alberta.ca, unclaimed property",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Alberta unclaimed-property page. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "4cdce94029f5",
+      "value": "325,631",
+      "context": "As of March 31, 2026, the page says there were approximately 325,631 unclaimed items, with an estimated value of $178 million.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/unclaimed-property",
+      "sourceName": "Alberta.ca, unclaimed property",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Alberta unclaimed-property page. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "105c0738b53a",
+      "value": "$178 million",
+      "context": "As of March 31, 2026, the page says there were approximately 325,631 unclaimed items, with an estimated value of $178 million.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/unclaimed-property",
+      "sourceName": "Alberta.ca, unclaimed property",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Alberta unclaimed-property page. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "011b1f934be2",
+      "value": "$250",
+      "context": "Intangible property must have an aggregate net value of $250 or more before the program applies.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/unclaimed-property",
+      "sourceName": "Alberta.ca, unclaimed property",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Alberta unclaimed-property page. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "aca1195acb7c",
+      "value": "$1,000",
+      "context": "Tangible property must have an aggregate net value of $1,000 or more.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/unclaimed-property",
+      "sourceName": "Alberta.ca, unclaimed property",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Alberta page: tangible property aggregate net value of $1,000 or more. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "7cbc2dae144c",
+      "value": "15",
+      "context": "The page's abandonment table runs from 1 to 15 years depending on the property.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/unclaimed-property",
+      "sourceName": "Alberta.ca, unclaimed property",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Alberta unclaimed-property page. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "9d8c6ac3a7ec",
+      "value": "15",
+      "context": "A traveller's cheque is 15 years.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/unclaimed-property",
+      "sourceName": "Alberta.ca, unclaimed property",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Alberta unclaimed-property page. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "458671fc3988",
+      "value": "10",
+      "context": "A claim has to be submitted within 10 years from the date TRA received the property.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/unclaimed-property",
+      "sourceName": "Alberta.ca, unclaimed property",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Alberta unclaimed-property page. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "6e9112876100",
+      "value": "120",
+      "context": "The steps on the page say all claims are reviewed within 120 days of receipt, and that additional time may be needed if more documentation is required.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/unclaimed-property",
+      "sourceName": "Alberta.ca, unclaimed property",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Alberta unclaimed-property page. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "3a6c2940c0c0",
+      "value": "120",
+      "context": "A separate notice on the same page says a claim may take up to 120 days and may take longer if more documentation is needed.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/unclaimed-property",
+      "sourceName": "Alberta.ca, unclaimed property",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Alberta unclaimed-property page. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "1cacbc670f11",
+      "value": "30",
+      "context": "Approved property is returned within 30 days if nothing is owing.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/unclaimed-property",
+      "sourceName": "Alberta.ca, unclaimed property",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Alberta unclaimed-property page. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "324c760fe8ba",
+      "value": "10%",
+      "context": "A locator's fee cannot be greater than 10% of the value.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/unclaimed-property",
+      "sourceName": "Alberta.ca, unclaimed property",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Alberta unclaimed-property page. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "ae5652668666",
+      "value": "August 28, 2025",
+      "context": "British Columbia's Office of the Comptroller General page , updated August 28, 2025, says the office is responsible for the Unclaimed Property Act and points the search to the BC Unclaimed Property Society.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/organizational-structure/ministries-organizations/central-government-agencies/office-of-the-comptroller-general/unclaimed-property-program",
+      "sourceName": "British Columbia, Unclaimed Property Program",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "B.C. page last updated August 28, 2025. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "d789c9984439",
+      "value": "81.1",
+      "context": "The claiming page says an owner uses My Account for individuals only when the register has already identified the asset as theirs, or files form BD-81.1-V.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.revenuquebec.ca/en/unclaimed-property/claiming-financial-assets-succession-property-and-other-property/claiming-a-financial-asset/",
+      "sourceName": "Revenu Qu\u00e9bec, claiming a financial asset",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Revenu Qu\u00e9bec claiming page prints form BD-81.1-V. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "24a7a75169e2",
+      "value": "81.2",
+      "context": "A business uses form BD-81.2-V.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.revenuquebec.ca/en/unclaimed-property/claiming-financial-assets-succession-property-and-other-property/claiming-a-financial-asset/",
+      "sourceName": "Revenu Qu\u00e9bec, claiming a financial asset",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Revenu Qu\u00e9bec claiming page prints form BD-81.2-V. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "39fec72127d9",
+      "value": "81.3",
+      "context": "An heir or a liquidator uses form BD-81.3-V, and form BD-81.7-V when several heirs must designate a liquidator.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.revenuquebec.ca/en/unclaimed-property/claiming-financial-assets-succession-property-and-other-property/claiming-a-financial-asset/",
+      "sourceName": "Revenu Qu\u00e9bec, claiming a financial asset",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Revenu Qu\u00e9bec claiming page prints form BD-81.3-V. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "b1accd238248",
+      "value": "81.7",
+      "context": "An heir or a liquidator uses form BD-81.3-V, and form BD-81.7-V when several heirs must designate a liquidator.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.revenuquebec.ca/en/unclaimed-property/claiming-financial-assets-succession-property-and-other-property/claiming-a-financial-asset/",
+      "sourceName": "Revenu Qu\u00e9bec, claiming a financial asset",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Revenu Qu\u00e9bec claiming page prints form BD-81.7-V. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "399a79427a30",
+      "value": "$500,",
+      "context": "If the asset is worth less than $500, the same page says you must claim it within 10 years of the date it was remitted to the Minister of Finance.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.revenuquebec.ca/en/unclaimed-property/claiming-financial-assets-succession-property-and-other-property/claiming-a-financial-asset/",
+      "sourceName": "Revenu Qu\u00e9bec, claiming a financial asset",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Claiming page: less than $500 within 10 years of remittance to the Minister; $500 or more has no time limit. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "01bd4a083e30",
+      "value": "10",
+      "context": "If the asset is worth less than $500, the same page says you must claim it within 10 years of the date it was remitted to the Minister of Finance.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.revenuquebec.ca/en/unclaimed-property/claiming-financial-assets-succession-property-and-other-property/claiming-a-financial-asset/",
+      "sourceName": "Revenu Qu\u00e9bec, claiming a financial asset",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Claiming page: less than $500 within 10 years of remittance to the Minister; $500 or more has no time limit. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "dc78f28dcca0",
+      "value": "$500",
+      "context": "If it is worth $500 or more, the page says there is no time limit.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.revenuquebec.ca/en/unclaimed-property/claiming-financial-assets-succession-property-and-other-property/claiming-a-financial-asset/",
+      "sourceName": "Revenu Qu\u00e9bec, claiming a financial asset",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Claiming page: less than $500 within 10 years of remittance to the Minister; $500 or more has no time limit. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "651a3216a7a9",
+      "value": "10",
+      "context": "Section 438 uses 10 years for the deposit or the instrument, with no dollar cutoff for the transfer itself.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/B-1.01/section-438.html",
+      "sourceName": "Bank Act, section 438",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank Act s.438: 10 years, payment not later than December 31, bank discharged. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "dab8d83169dd",
+      "value": "$1,000",
+      "context": "The $1,000 line is about how long the Bank of Canada remains liable afterwards.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/b-2/section-22.html",
+      "sourceName": "Bank of Canada Act, section 22",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "8b92cad1b9cb",
+      "value": "40",
+      "context": "Section 22 says 40 years from the last activity if the amount paid was under $1,000, and 100 years from payment to the Bank if it was $1,000 or more.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/b-2/section-22.html",
+      "sourceName": "Bank of Canada Act, section 22",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "e6b8ee16a0a7",
+      "value": "$1,000,",
+      "context": "Section 22 says 40 years from the last activity if the amount paid was under $1,000, and 100 years from payment to the Bank if it was $1,000 or more.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/b-2/section-22.html",
+      "sourceName": "Bank of Canada Act, section 22",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "9b74eafc6204",
+      "value": "100",
+      "context": "Section 22 says 40 years from the last activity if the amount paid was under $1,000, and 100 years from payment to the Bank if it was $1,000 or more.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/b-2/section-22.html",
+      "sourceName": "Bank of Canada Act, section 22",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "1e5c0e990e10",
+      "value": "$1,000",
+      "context": "Section 22 says 40 years from the last activity if the amount paid was under $1,000, and 100 years from payment to the Bank if it was $1,000 or more.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/b-2/section-22.html",
+      "sourceName": "Bank of Canada Act, section 22",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "2e986c5a8095",
+      "value": "$1,000",
+      "context": "Section 22 says the later payment to the Receiver General, for the under-$1,000 case, is without interest.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/b-2/section-22.html",
+      "sourceName": "Bank of Canada Act, section 22",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank of Canada Act s.22: under $1,000 after 40 years from last activity; $1,000 or more after 100 years from payment to the Bank. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    },
+    {
+      "id": "28e7b3c0b75c",
+      "value": "10",
+      "context": "Complaining to the bank can still be right if you think the transfer ignored a transaction or a statement request you made inside the 10 years in section 438 , and that route is the complaint guide .",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/B-1.01/section-438.html",
+      "sourceName": "Bank Act, section 438",
+      "asOf": "2026-12-06",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-06",
+        "verifier": "cloud checker 2026-12-06 c (fresh, not the drafter)",
+        "note": "Bank Act s.438: 10 years, payment not later than December 31, bank discharged. Match: the cited page, read 2026-12-06, states this value for this entity and period."
+      }
+    }
+  ]
+}

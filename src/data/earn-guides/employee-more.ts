@@ -309,7 +309,7 @@ export const severanceContent = `<div class="container">
 
     ${cta('Next step: before you agree to a lump sum, estimate the tax with the income tax calculator and read the severance tax article. The 2026 tax guide is the longer treatment of a one-time amount landing in a single year.')}
 
-    <p><strong>Related:</strong> <a href="/blog/record-of-employment-roe-canada/">Record of employment: what it is and what to do if it is wrong</a> &middot; <a href="/blog/ei-working-while-on-claim-canada/">Working while on EI: how earnings reduce your benefits</a> &middot; <a href="/blog/ei-quit-job-just-cause-canada/">Quitting your job and EI: what counts as just cause</a></p>
+    <p><strong>Related:</strong> <a href="/blog/record-of-employment-roe-canada/">Record of employment: what it is and what to do if it is wrong</a> &middot; <a href="/blog/ei-working-while-on-claim-canada/">Working while on EI: how earnings reduce your benefits</a> &middot; <a href="/blog/ei-quit-job-just-cause-canada/">Quitting your job and EI: what counts as just cause</a> &middot; <a href="/blog/termination-pay-notice-canada/">Termination notice and pay: the statutory weeks</a> &middot; <a href="/blog/vacation-pay-canada/">Vacation pay: the percentage still owed when the job ends</a></p>
 
     ${footer}
 </div>`;
@@ -466,6 +466,8 @@ export const overtimeContent = `<div class="container">
     ])}
 
     ${cta('Next step: if the corrected gross changes your annual pay, run that salary through the income tax calculator. The 2026 tax guide is the place for how a T4 full of overtime is taxed at year end.')}
+
+    <p><strong>Related:</strong> <a href="/blog/vacation-pay-canada/">Vacation pay in Canada: federal and provincial percentages</a> &middot; <a href="/blog/termination-pay-notice-canada/">Termination notice and pay in Canada</a> &middot; <a href="/blog/how-to-negotiate-severance-canada/">How to negotiate severance in Canada</a></p>
 
     ${footer}
 </div>`;
