@@ -166,6 +166,8 @@ const content = `<div class="container">
         <li><a href="/blog/rent-vs-buy-decision-canada/">Rent versus buy decision guide</a></li>
     </ul>
 
+    <p><strong>Related:</strong> <a href="/blog/quebec-abatement-canada/">Quebec abatement: why Quebec residents pay less federal tax</a> &middot; <a href="/blog/land-transfer-tax-ontario/">Ontario land transfer tax</a> &middot; <a href="/blog/property-transfer-tax-bc/">BC property transfer tax</a> &middot; <a href="/blog/basic-personal-amount-canada/">Basic personal amount, which is not this transfer duty</a></p>
+
     ${batchFooter(D, 'Real Estate', disclaimer)}
 
 </div>`;

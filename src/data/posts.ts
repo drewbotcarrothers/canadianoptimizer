@@ -4647,6 +4647,8 @@ const allPosts: BlogPostRecord[] = [
 <a href="/ebooks/tax-guide/" class="cta-button">See the Tax Guide</a>
 </div>
 
+<p><strong>Related:</strong> <a href="/blog/basic-personal-amount-canada/">Basic personal amount: 2026 federal and provincial amounts</a> &middot; <a href="/blog/quebec-abatement-canada/">Quebec abatement: why Quebec residents pay less federal tax</a> &middot; <a href="/blog/provincial-tax-rates/">Provincial tax rates</a> &middot; <a href="/blog/canada-income-tax-calculator/">Income tax calculator</a></p>
+
 <div class="article-footer">
 <p><strong>Disclaimer:</strong> This guide is for general education and is not financial, legal or tax advice. The examples are illustrations that use federal tax and the basic personal amount only, not a forecast for your situation. The 2027 figures come from the CRA's payroll formulas, which reflect proposed changes as if enacted. Check your own numbers with the CRA or a qualified professional before you act.</p>
 <p><em>Last updated: November 21, 2026. Based on CRA T4127 (January 2027) figures.</em></p>
@@ -6037,6 +6039,8 @@ const allPosts: BlogPostRecord[] = [
             <a href="https://canadianoptimizer.com/ebooks/" class="cta-button">Download the Ebook</a>
         </div>
 
+    <p><strong>Related:</strong> <a href="/blog/basic-personal-amount-canada/">Basic personal amount: 2026 federal and provincial amounts</a> &middot; <a href="/blog/quebec-abatement-canada/">Quebec abatement: why Quebec residents pay less federal tax</a> &middot; <a href="/blog/federal-tax-brackets/">Federal tax brackets</a> &middot; <a href="/blog/salary-after-tax-by-province-canada/">Salary after tax by province</a></p>
+
     <div class="article-footer">
         <div class="author-info">
 <strong>About Andrew:</strong> Andrew is the founder of Canadian Optimizer and a personal finance strategist specializing in Canadian tax optimization, investment planning, and wealth building for high-income professionals.
@@ -6408,6 +6412,8 @@ const allPosts: BlogPostRecord[] = [
             <p>Understanding how taxes work is the first step. The next step is finding the deductions and credits that actually apply to your situation. Download our free ebook on Canadian tax strategies for business owners and high-income earners.</p>
             <a href="https://canadianoptimizer.com/ebooks/" class="cta-button">Get the Free Ebook</a>
         </div>
+
+    <p><strong>Related:</strong> <a href="/blog/basic-personal-amount-canada/">Basic personal amount: 2026 federal and provincial amounts</a> &middot; <a href="/blog/quebec-abatement-canada/">Quebec abatement: why Quebec residents pay less federal tax</a> &middot; <a href="/blog/federal-tax-brackets/">Federal tax brackets</a> &middot; <a href="/blog/provincial-tax-rates/">Provincial tax rates</a></p>
 
     <div class="article-footer">
         <div class="footer-content">
