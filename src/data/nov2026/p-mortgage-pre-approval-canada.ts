@@ -48,7 +48,7 @@ const content = `<div class="container">
     <p>You can get that letter from a lender or from a mortgage broker. Lenders, in FCAC's list, include banks, caisses populaires, credit unions, mortgage companies, insurance companies, trust companies and loan companies. They lend to you directly. A broker does not lend. The broker arranges a lender, is generally paid a commission by that lender rather than a fee by you, and does not see every lender's products. Provinces and territories regulate brokers. FCAC tells you to ask which lenders the broker works with, and to confirm the licence with the provincial or territorial regulator. Switching lenders after you have signed a mortgage contract can mean a prepayment penalty. The pre-approval is the moment to compare, because the penalty has not started. The cost of leaving later is the <a href="/blog/mortgage-prepayment-penalty-ird-canada/">prepayment penalty guide</a>. The contract you will eventually sign is the <a href="/blog/canadian-mortgage-guide/">Canadian mortgage guide</a>.</p>
 
     <h2 id="hold">How long does a pre-approval hold the rate?</h2>
-    <p>For 60 to 130 days, depending on the lender. That range is the only length the <a href="${PRE}">Financial Consumer Agency of Canada</a> prints. It is not a promise that your lender uses 90 days, or 120 days, or any other single figure. A lender's own page may print its own hold. This guide does not promote one lender's hold to a national typical. FCAC's question list is the practical version: ask how long they guarantee the preapproved rate, whether you will automatically get the lowest rate if interest rates go down while you are preapproved, and whether the pre-approval can be extended.</p>
+    <p>For 60 to 130 days, depending on the lender. That range is the only length the <a href="${PRE}">Financial Consumer Agency of Canada</a> prints. It is not a promise that your lender uses any single length inside the range. A lender's own page may print its own hold. This guide does not promote one lender's hold to a national typical. FCAC's question list is the practical version: ask how long they guarantee the preapproved rate, whether you will automatically get the lowest rate if interest rates go down while you are preapproved, and whether the pre-approval can be extended.</p>
     <p>The hold is on a rate, not on a house. FCAC says the preapproval amount is the maximum you may get, and that it does not guarantee you will get a mortgage for that amount. The approved amount will depend on the value of the property and the amount of your down payment. You also need money, beyond the mortgage, for closing costs, moving costs and ongoing maintenance. A hold that expires the week of closing is a new application at whatever rate is then on offer. Ask for the expiry date in writing before you book a moving truck.</p>
 
     <h2 id="documents">What documents does a lender ask for?</h2>
@@ -110,19 +110,19 @@ const content = `<div class="container">
     <h3>Is a pre-approval the same as a prequalification?</h3>
     <p>Not necessarily. FCAC says the process may be called a mortgage prequalification or a mortgage preauthorization, and that lenders use different definitions for each step. Read the letter for the amount, the rate and the expiry. The heading is not the hold.</p>
 
-    <h3>Does the rate hold last 120 days?</h3>
+    <h3>Does the rate hold last one fixed length?</h3>
     <p>Not as a national rule. FCAC prints a range of 60 to 130 days, depending on the lender. A particular lender may print its own length. Ask that lender. This page does not treat any one lender's hold as the typical Canadian figure.</p>
 
-    <h3>Do I pay the qualifying rate?</h3>
+    <h3>Does the borrower pay the qualifying rate?</h3>
     <p>No. You pay the contract rate. The qualifying rate, the greater of that contract plus 2 percentage points or 5.25%, is the rate in the affordability test. In the illustration, the contract is 4% and the test is 6%. The payment you would make is the 4% payment.</p>
 
-    <h3>Will a pre-approval tell me the purchase price I can afford?</h3>
+    <h3>Does a pre-approval name a purchase price?</h3>
     <p>It tells you a maximum mortgage the lender may offer, and FCAC says even that amount is not guaranteed. The purchase price is the mortgage plus your down payment, minus any insurance premium rolled into the loan, and it still has to survive an appraisal. The illustration on this page stops at the mortgage. The price tables are the affordability guide.</p>
 
-    <h3>What if I am self-employed?</h3>
+    <h3>What if the applicant is self-employed?</h3>
     <p>FCAC says proof of employment for a self-employed applicant may include notices of assessment from the Canada Revenue Agency for the past 2 years, rather than a pay stub alone. The same agency's down-payment page says a lender may want a larger down payment if you are self-employed. The pre-approval is where you find out which of those the lender actually wants.</p>
 
-    <h3>Can I get a pre-approval from a broker and a bank at the same time?</h3>
+    <h3>Can a buyer get a pre-approval from a broker and a bank at the same time?</h3>
     <p>FCAC says you can go to lenders and to brokers, and that talking to several lenders is how you compare products. Each one may check your credit. The pages read for this article do not print a limit on how many checks you may have. Keep the letters, the expiry dates and the rates side by side, and do not sign a mortgage contract until you have chosen, because breaking it later can cost a penalty.</p>
 
     <h2>Sources</h2>
@@ -136,7 +136,7 @@ const content = `<div class="container">
 
     <h2>Related reading</h2>
     <ul>
-        <li><a href="/blog/minimum-down-payment-canada/">Minimum down payment: the 5/10/20 tiers and the premium</a></li>
+        <li><a href="/blog/minimum-down-payment-canada/">Minimum down payment: the tiers and the premium</a></li>
         <li><a href="/blog/mortgage-stress-test-canada/">The mortgage stress test: the qualifying rate, and who skips it at renewal</a></li>
         <li><a href="/blog/how-much-house-can-i-afford-canada/">How much house you can afford</a></li>
         <li><a href="/blog/canadian-mortgage-guide/">The Canadian mortgage guide</a></li>
