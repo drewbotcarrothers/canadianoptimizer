@@ -12,10 +12,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the page fetched 2026-12-11. Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
       }
     },
     {
@@ -28,9 +28,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Labelled illustration input, not a card's posted rate."
       }
     },
@@ -44,9 +44,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Labelled illustration input, not a card's posted rate."
       }
     },
@@ -60,9 +60,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Illustration uses 3% because FCAC calls that percentage typical. Not a named card's formula."
       }
     },
@@ -76,10 +76,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -92,10 +92,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "FCAC: usually $10 plus interest and fees, or typically $10 versus a percentage."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the page fetched 2026-12-11. FCAC: usually $10 plus interest and fees, or typically $10 versus a percentage."
       }
     },
     {
@@ -108,10 +108,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "FCAC: higher of a dollar amount, typically $10, or a percentage, typically 3%."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the page fetched 2026-12-11. FCAC: higher of a dollar amount, typically $10, or a percentage, typically 3%."
       }
     },
     {
@@ -124,10 +124,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the page fetched 2026-12-11. Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
       }
     },
     {
@@ -140,9 +140,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Illustration uses 3% because FCAC calls that percentage typical. Not a named card's formula."
       }
     },
@@ -156,10 +156,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -172,10 +172,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -188,9 +188,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Labelled illustration input, not a card's posted rate."
       }
     },
@@ -204,10 +204,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -220,10 +220,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -236,10 +236,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the page fetched 2026-12-11. Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
       }
     },
     {
@@ -252,9 +252,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Labelled illustration input, not a card's posted rate."
       }
     },
@@ -268,10 +268,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "The estimate treats a year as not less than 360 days and not more than 366."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the page fetched 2026-12-11. The estimate treats a year as not less than 360 days and not more than 366."
       }
     },
     {
@@ -284,26 +284,26 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "The estimate treats a year as not less than 360 days and not more than 366."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the page fetched 2026-12-11. The estimate treats a year as not less than 360 days and not more than 366."
       }
     },
     {
       "id": "304d297bf1d1",
       "value": "$10",
-      "context": "The statement is due at least once a month, with the same quiet-account exceptions the FCAC rights page describes: no monthly statement if there were no advances or payments and either nothing is owing or the account was suspended or cancelled for default and the balance was demanded, and a statement as little as once in three months if nothing moved, the unpaid balance is less than $10 and no int\u2026",
+      "context": "The statement is due at least once a month, with the same quiet-account exceptions the FCAC rights page describes: no monthly statement if there were no advances or payments and either nothing is owing or the account was suspended or cancelled for default and the balance was demanded, and a statement as little as once in three months if nothing moved, the unpaid balance is less than $10 and no int…",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/pay-off-credit-card.html",
-      "sourceName": "FCAC: Paying off your credit card",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/rights-responsibilities/rights-credit-cards/right-to-information.html",
+      "sourceName": "FCAC: Getting a credit card, know your rights",
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "FCAC: usually $10 plus interest and fees, or typically $10 versus a percentage."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the page fetched 2026-12-11. FCAC rights page: a statement as little as every 3 months if there have been no advances or payments, the unpaid balance is less than $10, and no fee or interest is being charged or accumulated. Same threshold in SOR/2021-181 s. 66(5). Not the payoff page's 'usually $10' minimum."
       }
     },
     {
@@ -316,9 +316,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Labelled illustration input, not a card's posted rate."
       }
     },
@@ -332,9 +332,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Labelled illustration input, not a card's posted rate."
       }
     },
@@ -348,9 +348,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Illustration uses 3% because FCAC calls that percentage typical. Not a named card's formula."
       }
     },
@@ -364,9 +364,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Illustration floor of $10, the dollar amount FCAC calls typical, on the labelled balance."
       }
     },
@@ -380,10 +380,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -396,10 +396,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -412,9 +412,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Labelled illustration input, not a card's posted rate."
       }
     },
@@ -428,10 +428,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -444,10 +444,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -460,10 +460,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the page fetched 2026-12-11. Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
       }
     },
     {
@@ -476,10 +476,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -492,10 +492,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -508,9 +508,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Labelled illustration input, not a card's posted rate."
       }
     },
@@ -524,10 +524,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -540,10 +540,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -556,10 +556,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "FCAC: usually $10 plus interest and fees, or typically $10 versus a percentage."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the page fetched 2026-12-11. FCAC: usually $10 plus interest and fees, or typically $10 versus a percentage."
       }
     },
     {
@@ -572,10 +572,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "FCAC: higher of a dollar amount, typically $10, or a percentage, typically 3%."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the page fetched 2026-12-11. FCAC: higher of a dollar amount, typically $10, or a percentage, typically 3%."
       }
     },
     {
@@ -588,9 +588,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Illustration uses 3% because FCAC calls that percentage typical. Not a named card's formula."
       }
     },
@@ -604,10 +604,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "FCAC: usually $10 plus interest and fees, or typically $10 versus a percentage."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the page fetched 2026-12-11. FCAC: usually $10 plus interest and fees, or typically $10 versus a percentage."
       }
     },
     {
@@ -620,10 +620,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "FCAC table: $2,000 at 18% paying $60 takes 3 years and 11 months and $793 interest; paying $160 takes 1 year and 2 months and $231."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the page fetched 2026-12-11. FCAC table: $2,000 at 18% paying $60 takes 3 years and 11 months and $793 interest; paying $160 takes 1 year and 2 months and $231."
       }
     },
     {
@@ -636,10 +636,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "FCAC table: $2,000 at 18% paying $60 takes 3 years and 11 months and $793 interest; paying $160 takes 1 year and 2 months and $231."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the page fetched 2026-12-11. FCAC table: $2,000 at 18% paying $60 takes 3 years and 11 months and $793 interest; paying $160 takes 1 year and 2 months and $231."
       }
     },
     {
@@ -652,10 +652,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "FCAC table: $2,000 at 18% paying $60 takes 3 years and 11 months and $793 interest; paying $160 takes 1 year and 2 months and $231."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the page fetched 2026-12-11. FCAC table: $2,000 at 18% paying $60 takes 3 years and 11 months and $793 interest; paying $160 takes 1 year and 2 months and $231."
       }
     },
     {
@@ -668,10 +668,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "FCAC table: $2,000 at 18% paying $60 takes 3 years and 11 months and $793 interest; paying $160 takes 1 year and 2 months and $231."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the page fetched 2026-12-11. FCAC table: $2,000 at 18% paying $60 takes 3 years and 11 months and $793 interest; paying $160 takes 1 year and 2 months and $231."
       }
     },
     {
@@ -684,58 +684,58 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "FCAC table: $2,000 at 18% paying $60 takes 3 years and 11 months and $793 interest; paying $160 takes 1 year and 2 months and $231."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the page fetched 2026-12-11. FCAC table: $2,000 at 18% paying $60 takes 3 years and 11 months and $793 interest; paying $160 takes 1 year and 2 months and $231."
       }
     },
     {
-      "id": "e87d10c5d878",
+      "id": "40246c6b3bc9",
       "value": "$160",
-      "context": "Paying $160 a month, which the table describes as the minimum plus $100, shows 1 year and 2 months and $231 of interest.",
+      "context": "Paying $160 a month, which the table describes as the minimum plus $100.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/pay-off-credit-card.html",
       "sourceName": "FCAC: Paying off your credit card",
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "FCAC table: $2,000 at 18% paying $60 takes 3 years and 11 months and $793 interest; paying $160 takes 1 year and 2 months and $231."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC table scenario 2: payment amount $160 on a $2,000 balance at 18%."
       }
     },
     {
-      "id": "db2aaa0915b8",
+      "id": "284e65442fa6",
       "value": "$100",
-      "context": "Paying $160 a month, which the table describes as the minimum plus $100 shows 1 year and 2 months and $231 of interest.",
+      "context": "Paying $160 a month, which the table describes as the minimum plus $100.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/pay-off-credit-card.html",
       "sourceName": "FCAC: Paying off your credit card",
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "FCAC table: $2,000 at 18% paying $60 takes 3 years and 11 months and $793 interest; paying $160 takes 1 year and 2 months and $231."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC table scenario 2 is labelled 'the minimum plus $100'."
       }
     },
     {
-      "id": "4bd0260e0ed7",
+      "id": "ef81cfd90946",
       "value": "$231",
-      "context": "Paying $160 a month, which the table describes as the minimum plus $100, shows 1 year and 2 months and $231 of interest.",
+      "context": "That scenario shows 1 year and 2 months and $231 of interest.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/pay-off-credit-card.html",
       "sourceName": "FCAC: Paying off your credit card",
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "FCAC table: $2,000 at 18% paying $60 takes 3 years and 11 months and $793 interest; paying $160 takes 1 year and 2 months and $231."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "FCAC table scenario 2: interest paid $231, time 1 year and 2 months."
       }
     },
     {
@@ -748,9 +748,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Labelled illustration input, not a card's posted rate."
       }
     },
@@ -764,10 +764,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the page fetched 2026-12-11. Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
       }
     },
     {
@@ -780,10 +780,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the page fetched 2026-12-11. Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
       }
     },
     {
@@ -796,10 +796,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the page fetched 2026-12-11. Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
       }
     },
     {
@@ -812,10 +812,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Since August 1, 2025 the Quebec resident minimum is 5%."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the page fetched 2026-12-11. Since August 1, 2025 the Quebec resident minimum is 5%."
       }
     },
     {
@@ -828,10 +828,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "FCAC states the Quebec resident minimum is 5% since August 1, 2025."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the page fetched 2026-12-11. FCAC states the Quebec resident minimum is 5% since August 1, 2025."
       }
     },
     {
@@ -844,10 +844,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the page fetched 2026-12-11. Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
       }
     },
     {
@@ -860,10 +860,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the page fetched 2026-12-11. Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
       }
     },
     {
@@ -876,9 +876,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Labelled illustration input, not a card's posted rate."
       }
     },
@@ -892,10 +892,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the page fetched 2026-12-11. Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
       }
     },
     {
@@ -908,9 +908,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Labelled illustration input, not a card's posted rate."
       }
     },
@@ -924,9 +924,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Labelled illustration input, not a card's posted rate."
       }
     },
@@ -940,9 +940,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Illustration uses 3% because FCAC calls that percentage typical. Not a named card's formula."
       }
     },
@@ -956,9 +956,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Illustration floor of $10, the dollar amount FCAC calls typical, on the labelled balance."
       }
     },
@@ -972,10 +972,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -988,10 +988,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -1004,9 +1004,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Labelled illustration input, not a card's posted rate."
       }
     },
@@ -1020,10 +1020,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -1036,10 +1036,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -1052,9 +1052,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Labelled illustration input, not a card's posted rate."
       }
     },
@@ -1068,9 +1068,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Labelled illustration input, not a card's posted rate."
       }
     },
@@ -1084,9 +1084,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Illustration uses 3% because FCAC calls that percentage typical. Not a named card's formula."
       }
     },
@@ -1100,9 +1100,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Illustration floor of $10, the dollar amount FCAC calls typical, on the labelled balance."
       }
     },
@@ -1116,9 +1116,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Labelled illustration input, not a card's posted rate."
       }
     },
@@ -1132,10 +1132,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -1148,10 +1148,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -1164,10 +1164,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -1180,9 +1180,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Labelled illustration input, not a card's posted rate."
       }
     },
@@ -1196,9 +1196,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Labelled illustration input, not a card's posted rate."
       }
     },
@@ -1212,10 +1212,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -1228,10 +1228,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -1244,10 +1244,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -1260,10 +1260,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the page fetched 2026-12-11. Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
       }
     },
     {
@@ -1276,9 +1276,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Illustration floor of $10, the dollar amount FCAC calls typical, on the labelled balance."
       }
     },
@@ -1292,9 +1292,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Labelled illustration input, not a card's posted rate."
       }
     },
@@ -1308,10 +1308,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -1324,10 +1324,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -1340,10 +1340,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -1356,9 +1356,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Labelled illustration input, not a card's posted rate."
       }
     },
@@ -1372,9 +1372,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Labelled illustration input, not a card's posted rate."
       }
     },
@@ -1388,10 +1388,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -1404,10 +1404,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -1420,10 +1420,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -1436,9 +1436,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Labelled illustration input, not a card's posted rate."
       }
     },
@@ -1452,57 +1452,57 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Illustration monthly divisor. Not the regulation's 360-to-366-day year."
       }
     },
     {
-      "id": "f9f179fa148a",
+      "id": "5cbfef131f7d",
       "value": "3%",
-      "context": "The percentage payment is that same starting balance times 3% or 5%, compared with $10, and the larger of those two is the payment, unless the balance plus the new interest is smaller.",
+      "context": "The percentage payment is that same starting balance times 3% or 5%, compared with $10.",
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Illustration uses 3% because FCAC calls that percentage typical. Not a named card's formula."
       }
     },
     {
-      "id": "f3ca38567ac4",
+      "id": "599da804e270",
       "value": "5%",
-      "context": "The percentage payment is that same starting balance times 3% or 5%, compared with $10, and the larger of those two is the payment, unless the balance plus the new interest is smaller.",
+      "context": "The percentage payment is that same starting balance times 3% or 5%, compared with $10.",
       "kind": "sourced",
       "sourceUrl": "https://www.legisquebec.gouv.qc.ca/en/document/cs/P-40.1",
       "sourceName": "Quebec Consumer Protection Act, s. 126.1",
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Section 126.1: the minimum may not be less than 5% of the outstanding balance. Confirmed on the consolidation fetched 2026-12-11."
       }
     },
     {
-      "id": "3813f71fd345",
+      "id": "e5e3b2e5b5fb",
       "value": "$10",
-      "context": "The percentage payment is that same starting balance times 3% or 5%, compared with $10 and the larger of those two is the payment, unless the balance plus the new interest is smaller.",
+      "context": "The percentage payment is that same starting balance times 3% or 5%, compared with $10.",
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Illustration floor of $10, the dollar amount FCAC calls typical, on the labelled balance."
       }
     },
@@ -1516,9 +1516,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Labelled illustration input, not a card's posted rate."
       }
     },
@@ -1532,9 +1532,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Labelled illustration input, not a card's posted rate."
       }
     },
@@ -1548,10 +1548,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "The estimate treats a year as not less than 360 days and not more than 366."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the page fetched 2026-12-11. The estimate treats a year as not less than 360 days and not more than 366."
       }
     },
     {
@@ -1564,10 +1564,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "The estimate treats a year as not less than 360 days and not more than 366."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the page fetched 2026-12-11. The estimate treats a year as not less than 360 days and not more than 366."
       }
     },
     {
@@ -1580,10 +1580,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -1596,10 +1596,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -1612,9 +1612,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Labelled illustration input, not a card's posted rate."
       }
     },
@@ -1628,9 +1628,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Labelled illustration input, not a card's posted rate."
       }
     },
@@ -1644,9 +1644,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Illustration floor of $10, the dollar amount FCAC calls typical, on the labelled balance."
       }
     },
@@ -1660,9 +1660,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Illustration uses 3% because FCAC calls that percentage typical. Not a named card's formula."
       }
     },
@@ -1676,10 +1676,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -1692,9 +1692,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Labelled illustration input, not a card's posted rate."
       }
     },
@@ -1708,9 +1708,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Labelled illustration input, not a card's posted rate."
       }
     },
@@ -1724,10 +1724,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -1740,9 +1740,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Illustration uses 3% because FCAC calls that percentage typical. Not a named card's formula."
       }
     },
@@ -1756,9 +1756,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Illustration floor of $10, the dollar amount FCAC calls typical, on the labelled balance."
       }
     },
@@ -1772,9 +1772,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Labelled illustration input, not a card's posted rate."
       }
     },
@@ -1788,9 +1788,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Labelled illustration input, not a card's posted rate."
       }
     },
@@ -1804,9 +1804,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Labelled illustration input, not a card's posted rate."
       }
     },
@@ -1820,10 +1820,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -1836,10 +1836,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -1852,9 +1852,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Checkpoint month chosen for the table."
       }
     },
@@ -1868,10 +1868,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -1884,10 +1884,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -1900,10 +1900,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -1916,10 +1916,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -1932,10 +1932,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -1948,10 +1948,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -1964,10 +1964,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -1980,10 +1980,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -1996,10 +1996,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -2012,10 +2012,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -2028,10 +2028,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -2044,10 +2044,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -2060,10 +2060,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -2076,10 +2076,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -2092,9 +2092,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Illustration uses 3% because FCAC calls that percentage typical. Not a named card's formula."
       }
     },
@@ -2108,10 +2108,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -2124,9 +2124,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Labelled illustration input, not a card's posted rate."
       }
     },
@@ -2140,10 +2140,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -2156,9 +2156,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Illustration floor of $10, the dollar amount FCAC calls typical, on the labelled balance."
       }
     },
@@ -2172,10 +2172,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -2188,10 +2188,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -2204,9 +2204,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Illustration uses 3% because FCAC calls that percentage typical. Not a named card's formula."
       }
     },
@@ -2220,10 +2220,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -2236,10 +2236,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -2252,10 +2252,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -2268,10 +2268,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -2284,10 +2284,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "FCAC: usually $10 plus interest and fees, or typically $10 versus a percentage."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the page fetched 2026-12-11. FCAC: usually $10 plus interest and fees, or typically $10 versus a percentage."
       }
     },
     {
@@ -2300,9 +2300,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Labelled illustration input, not a card's posted rate."
       }
     },
@@ -2316,10 +2316,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -2332,10 +2332,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -2348,10 +2348,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -2364,10 +2364,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -2380,10 +2380,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -2396,10 +2396,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the page fetched 2026-12-11. Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
       }
     },
     {
@@ -2412,10 +2412,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -2428,9 +2428,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Labelled illustration input, not a card's posted rate."
       }
     },
@@ -2444,9 +2444,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Labelled illustration input, not a card's posted rate."
       }
     },
@@ -2460,10 +2460,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -2476,10 +2476,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -2492,10 +2492,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -2508,10 +2508,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -2524,10 +2524,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "FCAC: higher of a dollar amount, typically $10, or a percentage, typically 3%."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the page fetched 2026-12-11. FCAC: higher of a dollar amount, typically $10, or a percentage, typically 3%."
       }
     },
     {
@@ -2540,9 +2540,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Labelled illustration input, not a card's posted rate."
       }
     },
@@ -2556,10 +2556,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the page fetched 2026-12-11. Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
       }
     },
     {
@@ -2572,10 +2572,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the page fetched 2026-12-11. Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
       }
     },
     {
@@ -2588,10 +2588,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Proportional allocation may round up at 50 cents."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the page fetched 2026-12-11. Proportional allocation may round up at 50 cents."
       }
     },
     {
@@ -2604,10 +2604,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the page fetched 2026-12-11. Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
       }
     },
     {
@@ -2620,9 +2620,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Labelled illustration input, not a card's posted rate."
       }
     },
@@ -2636,9 +2636,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Illustration uses 3% because FCAC calls that percentage typical. Not a named card's formula."
       }
     },
@@ -2652,9 +2652,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Labelled illustration input, not a card's posted rate."
       }
     },
@@ -2668,9 +2668,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Labelled illustration input, not a card's posted rate."
       }
     },
@@ -2684,10 +2684,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "FCAC: usually $10 plus interest and fees, or typically $10 versus a percentage."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the page fetched 2026-12-11. FCAC: usually $10 plus interest and fees, or typically $10 versus a percentage."
       }
     },
     {
@@ -2700,10 +2700,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     },
     {
@@ -2716,10 +2716,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "The 21-day minimum, cross-referenced to the grace-period page."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the page fetched 2026-12-11. The 21-day minimum, cross-referenced to the grace-period page."
       }
     },
     {
@@ -2732,10 +2732,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "FCAC: usually $10 plus interest and fees, or typically $10 versus a percentage."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the page fetched 2026-12-11. FCAC: usually $10 plus interest and fees, or typically $10 versus a percentage."
       }
     },
     {
@@ -2748,10 +2748,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "FCAC: higher of a dollar amount, typically $10, or a percentage, typically 3%."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the page fetched 2026-12-11. FCAC: higher of a dollar amount, typically $10, or a percentage, typically 3%."
       }
     },
     {
@@ -2764,10 +2764,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the page fetched 2026-12-11. Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
       }
     },
     {
@@ -2780,10 +2780,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "The estimate treats a year as not less than 360 days and not more than 366."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the page fetched 2026-12-11. The estimate treats a year as not less than 360 days and not more than 366."
       }
     },
     {
@@ -2796,10 +2796,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "The estimate treats a year as not less than 360 days and not more than 366."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the page fetched 2026-12-11. The estimate treats a year as not less than 360 days and not more than 366."
       }
     },
     {
@@ -2812,9 +2812,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Labelled illustration input, not a card's posted rate."
       }
     },
@@ -2828,9 +2828,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Illustration monthly divisor. Not the regulation's 360-to-366-day year."
       }
     },
@@ -2844,10 +2844,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the page fetched 2026-12-11. Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
       }
     },
     {
@@ -2860,10 +2860,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the page fetched 2026-12-11. Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
       }
     },
     {
@@ -2876,10 +2876,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Confirmed on the page fetched 2026-12-11. Minimum may not be less than 5% of the outstanding balance. Special-term instalments are excluded."
       }
     },
     {
@@ -2892,9 +2892,9 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
         "note": "Labelled illustration input, not a card's posted rate."
       }
     },
@@ -2908,10 +2908,10 @@
       "asOf": "2026-12-11",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly half-up loop in qa/figs/2026-12-11/draft-b/model.py: interest = round(balance * 0.20 / 12, 2); pay = max(round(balance * percent, 2), 10) or a fixed dollar, capped at balance+interest. 3% path 251 months, interest 5990.56, paid 10990.56. Fixed 150: 50 months, interest 2359.09, paid 7359.09. 5% path 120 months, interest 2445.36, paid 7445.36. Fixed 250: 25 months, interest 1133.05, paid 6133.05. Month 1 interest 83.33; 3% end balance 4933.33; 5% end balance 4833.33. Months 12, 60, 203 and 251 are the same loop. 5990.56-2359.09=3631.47. 2445.36-1133.05=1312.31."
+        "status": "match",
+        "checkedOn": "2026-12-11",
+        "verifier": "cloud checker 2026-12-11 b (fresh, not the drafter)",
+        "note": "Independent recompute on 2026-12-11 in checker-b/recheck.py, not the drafter's model. Grace: (2026-03-20 minus 2026-02-10) = 38 days; round(800 * 0.20 / 365 * 38, 2) = 16.66; 800 + 16.66 - 300 = 516.66. Minimum paths: monthly half-up interest = round(balance * 0.20 / 12, 2); percentage payment = max(round(balance * rate, 2), 10) or a fixed dollar, capped at balance plus interest. 3% or $10: 251 months, interest 5990.56, paid 10990.56, floor binds in month 203 at balance 332.17 (3% = 9.97). Fixed 150: 50 months, interest 2359.09. 5%: 120 months, interest 2445.36. Fixed 250: 25 months, interest 1133.05. Gaps: 5990.56 - 2359.09 = 3631.47 and 2445.36 - 1133.05 = 1312.31. Checkpoints at months 1, 12, 60 and 251 match."
       }
     }
   ]
