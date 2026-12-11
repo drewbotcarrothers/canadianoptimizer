@@ -1,0 +1,24 @@
+{
+  "slug": "cheque-hold-periods-canada",
+  "title": "Cheque Holds in Canada: How Long Your Bank Can Hold Your Money",
+  "family": "core",
+  "category": "budgeting-saving",
+  "subcategory": "banking",
+  "targetQuery": "cheque hold canada",
+  "secondaryQueries": [
+    "how long can a bank hold a cheque canada",
+    "access to funds regulations cheque hold",
+    "first 100 dollars cheque deposit canada",
+    "open a bank account identification canada"
+  ],
+  "infoGain": "A labelled timeline for three example deposits on Monday, December 14, 2026, showing when the first $100 and the rest must be available under the printed 4, 5 and 7 business-day rules, with Saturday and Sunday skipped and no holiday assumed in the window.",
+  "money": false,
+  "offers": [],
+  "ebook": "tax-guide",
+  "publishDate": "2026-12-11",
+  "agentChecks": {
+    "2a": { "pass": true, "by": "cloud checker 2026-12-11 b (fresh)", "on": "2026-12-11", "note": "The opening paragraph states the 4, 5, 7 and 8 business-day grid and the first $100. Each question H2 and each FAQ answer opens with the direct answer." },
+    "4a": { "pass": true, "by": "cloud checker 2026-12-11 b (fresh)", "on": "2026-12-11", "note": "No invented quotes, experience, tests or statistics. The three deposits are labelled as an example. The per-cheque and per-day readings of the first $100 are left as a conflict the sources actually print." },
+    "6a": { "pass": null, "by": "cloud checker 2026-12-11 b (fresh)", "on": "2026-12-11", "note": "Not a money page. No offer markers and no product picks." }
+  }
+}

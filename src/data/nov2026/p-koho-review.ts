@@ -207,6 +207,8 @@ const content = `<div class="container">
         <li><a href="/blog/credit-card-utilization-applications-credit-score-canada/">Credit card utilization, applications and your score</a></li>
     </ul>
 
+    <p><strong>Related:</strong> <a href="/blog/low-cost-bank-account-canada/">Low-cost and no-cost bank accounts: who qualifies</a> · <a href="/blog/cheque-hold-periods-canada/">How long a bank can hold a cheque</a></p>
+
     ${batchFooter(D, 'Budgeting & Saving', disclaimer)}
 
 </div>`;
