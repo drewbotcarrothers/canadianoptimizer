@@ -183,7 +183,7 @@ const content = `<div class="container">
         <a href="/ebooks/tax-guide/" class="cta-button">See the Tax Guide</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/rrsp-at-death-canada/">What happens to your RRSP or RRIF when you die</a> &middot; <a href="/blog/us-estate-tax-canadians/">US estate tax for Canadians</a></p>
+    <p><strong>Related:</strong> <a href="/blog/rrsp-at-death-canada/">What happens to your RRSP or RRIF when you die</a> &middot; <a href="/blog/us-estate-tax-canadians/">US estate tax for Canadians</a> &middot; <a href="/blog/cpp-death-benefit-canada/">CPP death benefit: who gets it and how to apply</a> &middot; <a href="/blog/cpp-childrens-benefit-canada/">CPP children's benefit: amounts, age limits and student rules</a></p>
 
     ${batchFooter(D, 'Taxes', disclaimer)}
 
