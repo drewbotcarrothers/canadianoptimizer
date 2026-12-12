@@ -1,0 +1,24 @@
+{
+  "slug": "cpp-death-benefit-canada",
+  "title": "CPP Death Benefit: Who Gets It and How to Apply",
+  "family": "core",
+  "category": "government-benefits",
+  "subcategory": "seniors-cpp-oas",
+  "targetQuery": "cpp death benefit",
+  "secondaryQueries": [
+    "cpp death benefit amount",
+    "who can apply for cpp death benefit",
+    "cpp death benefit taxable",
+    "cpp death benefit quebec"
+  ],
+  "infoGain": "A who-applies-first table in the order Service Canada prints (estate, then funeral payer, then spouse or common-law partner, then next of kin), plus a checklist of the identifiers and the form that page names, noting that it does not print a required death-certificate or funeral-invoice list.",
+  "money": false,
+  "offers": [],
+  "ebook": "government-benefits-guide",
+  "publishDate": "2026-12-12",
+  "agentChecks": {
+    "2a": { "pass": true, "by": "drafter a", "on": "2026-12-12", "note": "Direct answer and each question H2 and FAQ open with the answer." },
+    "4a": { "pass": true, "by": "drafter a", "on": "2026-12-12", "note": "No invented quotes, experience, tests, or review claims. Script is labelled as a template." },
+    "6a": { "pass": null, "by": "", "on": "", "note": "Not a money page." }
+  }
+}
