@@ -6490,7 +6490,7 @@ const allPosts: BlogPostRecord[] = [
     <p>First-time home buyers can claim up to <strong>$10,000 of the purchase price as a credit, worth $1,500.</strong> This is a one-time claim, and many first-time buyers either forget about it or don't know it exists. If you bought your first home in the last few years, check your past returns. <span class="stat-highlight">$1,500 Credit</span></p>
 
     <h3>7. Home Accessibility Tax Credit</h3>
-    <p>If you or a family member is eligible for the Disability <a href="/blog/missed-tax-credits/">Tax Credit</a>, you can claim eligible home renovation expenses to improve accessibility. This covers wheelchair ramps, grab bars, modified bathrooms, and more. With expenses capped at <strong>$20,000, you get a $2,900 credit.</strong> Many homeowners miss this because it requires the T2201 (DTC) first. <span class="stat-highlight">$2,900 Credit</span></p>
+    <p>For the 2025 tax year, line 31285 caps eligible home accessibility expenses at <strong>$20,000</strong>. A qualifying individual is someone eligible for the disability tax credit at any time in the year, or someone who is 65 or older at the end of the year. Age alone does not require Form T2201. The line page does not print a rate. At the 2025 lowest federal rate of 14.5 percent, a full $20,000 is $2,900 of federal tax reduced, and only if the return has federal tax left to reduce. The qualifying rules are the <a href="/blog/home-accessibility-tax-credit-canada/">home accessibility tax credit guide</a>. <span class="stat-highlight">$20,000 expense cap</span></p>
 
     <h3>8. Carrying Charges</h3>
     <p>Interest on loans used to buy income-producing investments is deductible. This includes investment advisor fees, margin loan interest, and similar costs. Many self-directed investors forget to claim these because they're not obvious like RRSP contributions. Keep receipts and claim them annually. <span class="stat-highlight">Full Deduction Eligible</span></p>
@@ -6499,7 +6499,7 @@ const allPosts: BlogPostRecord[] = [
     <p>Union dues, professional association fees, and licensing fees are fully deductible. Many employees are shocked to learn they can claim these — they're reported on a T2029, and most people just ignore it or forget it's a <a href="/blog/tax-deductions-employees/">deduction</a>. <span class="stat-highlight">Full Deduction Eligible</span></p>
 
     <h3>10. Northern Residents Deduction</h3>
-    <p>If you live in a prescribed northern area, you can claim this deduction. It's worth <strong>$2,187 per year</strong> if you qualify. It's specific to certain communities, but if you live in one and haven't claimed it, you're leaving money on the table. <span class="stat-highlight">Up to $2,187</span></p>
+    <p>For the 2025 tax year this is a daily residency deduction on line 25500, not a flat annual amount. A prescribed northern zone is $11.00 a day for the basic amount and another $11.00 a day for the additional amount when you maintained a dwelling and you are the only person claiming the basic amount. A prescribed intermediate zone is half: $5.50 and $5.50. You have to have lived in a prescribed zone for at least six consecutive months. The 2026 daily amounts are not published. The place list and Form T2222 are the <a href="/blog/northern-residents-deductions-canada/">northern residents deductions guide</a>. <span class="stat-highlight">$11.00 or $5.50 a day</span></p>
 
     <h2>The Quick Self-Audit: Are You Making These Mistakes?</h2>
 
@@ -9049,20 +9049,11 @@ const allPosts: BlogPostRecord[] = [
 
         <h2>Northern Residents Deduction</h2>
 
-        <p>If you live in a prescribed northern zone in Canada, you can claim an annual deduction of <strong>$11 per day</strong> (or $16.50 per day if you're in a designated remote area). To qualify, you must have been a resident for at least 2 consecutive months in the tax year.</p>
+        <p>For the 2025 tax year, line 25500 is a daily residency deduction plus a separate travel claim. A prescribed northern zone is $11.00 a day for the basic amount, and another $11.00 a day for the additional amount if you maintained a dwelling and you are the only person claiming the basic amount for that dwelling. A prescribed intermediate zone is half of each figure: $5.50 and $5.50. There is no separate remote daily rate on top of those amounts. You qualify only after a continuous period of at least six consecutive months in a prescribed zone. That period can begin or end in the tax year. The 2026 daily amounts are not published. The zones, the $1,200 standard travel amount, and Form T2222 are the <a href="/blog/northern-residents-deductions-canada/">northern residents deductions guide</a>.</p>
 
-        <h3>Prescribed Zones</h3>
+        <h3>Prescribed zones</h3>
 
-        <p>Eligible areas include parts of Yukon, Northwest Territories, Nunavut, northern British Columbia, northern Alberta, northern Ontario, and northern Quebec. Check the CRA's list of prescribed zones to see if your municipality qualifies.</p>
-
-        <p>If you live in a prescribed remote area, the daily amount is $16.50 instead of $11. Remote areas are even further north and have significantly higher costs of living.</p>
-
-        <div class="example">
-<span class="example-label">Northern Deduction</span>
-<h4>Calculation</h4>
-<p><strong>You live in Whitehorse (prescribed zone):</strong> 365 days × $11 = $4,015 deduction if you lived there the entire year.</p>
-<p><strong>You moved mid-year (July 1):</strong> 184 days × $11 = $2,024 deduction</p>
-</div>
+        <p>Every community in Yukon, Nunavut, and the Northwest Territories is in a prescribed northern zone on the Canada Revenue Agency's line 25500 list for the 2025 tax year. Other provinces are named places on that list, not a single "further north" rate. A municipality that is not on the list is not added here.</p>
 
         <h2>Disability Tax Credit</h2>
 
@@ -9187,9 +9178,9 @@ const allPosts: BlogPostRecord[] = [
 </tr>
 <tr>
 <td><strong>Northern Residents Deduction</strong></td>
-<td>Residents of prescribed northern zones (2+ consecutive months)</td>
-<td>Proof of residence; CRA prescribed zone confirmation</td>
-<td>$1,540–$6,022 (per year)</td>
+<td>Lived in a prescribed zone for at least six consecutive months (2025)</td>
+<td>Form T2222; the CRA place list on line 25500</td>
+<td>2025: $11.00 or $5.50 a day, not a flat annual amount</td>
 </tr>
 <tr>
 <td><strong>Disability Tax Credit (DTC)</strong></td>
