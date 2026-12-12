@@ -1,0 +1,23 @@
+{
+  "slug": "home-accessibility-tax-credit-canada",
+  "title": "Home Accessibility Tax Credit (HATC): What Qualifies in Canada",
+  "family": "core",
+  "category": "taxes",
+  "subcategory": "credits-deductions",
+  "targetQuery": "home accessibility tax credit",
+  "secondaryQueries": [
+    "line 31285 home accessibility expenses",
+    "what qualifies for the home accessibility tax credit",
+    "home accessibility tax credit and medical expenses"
+  ],
+  "infoGain": "A table that places the Canada Revenue Agency's own renovation examples and its refusal list side by side, plus a labelled illustration in which $8,600 of eligible 2025 expenses is $1,247 of federal tax at 14.5 percent.",
+  "money": false,
+  "offers": [],
+  "ebook": "tax-guide",
+  "publishDate": "2026-12-12",
+  "agentChecks": {
+    "2a": { "pass": true, "by": "cloud checker 2026-12-12 a (fresh)", "on": "2026-12-12", "note": "The opening states the $20,000 cap and that the line page prints no rate. Each question heading (qualifying individual, who else can claim, dwelling, what qualifies, the cap and the rate, the labelled claim, medical expenses, how to claim, what this credit is not) and each FAQ answer opens with the answer." },
+    "4a": { "pass": true, "by": "cloud checker 2026-12-12 a (fresh)", "on": "2026-12-12", "note": "No invented quotes, tests, or first-person experience. The $8,600 invoice and the $1,247 and $1,204 results are labelled as an illustration and do not compute the Finance top-up. Byline is Andrew." },
+    "6a": { "pass": true, "by": "cloud checker 2026-12-12 a (fresh)", "on": "2026-12-12", "note": "Not a money page. No offer markers, no picks, no affiliate disclosure needed. Ebook CTA is the live Tax Guide." }
+  }
+}

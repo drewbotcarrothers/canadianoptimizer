@@ -183,7 +183,7 @@ const content = `<div class="container">
         <a href="/ebooks/tax-guide/" class="cta-button">See the Tax Guide</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/canada-caregiver-credit-canada/">Canada caregiver credit: who qualifies and how much you can claim</a> &middot; <a href="/blog/child-care-expense-deduction-canada/">Child care expense deduction: limits, who claims and what counts</a> &middot; <a href="/blog/downsizing-home-retirement-canada/">Downsizing in retirement: the sale, OAS, and a renovation credit</a></p>
+    <p><strong>Related:</strong> <a href="/blog/home-accessibility-tax-credit-canada/">Home accessibility tax credit: what qualifies and what the cap is worth</a> &middot; <a href="/blog/canada-caregiver-credit-canada/">Canada caregiver credit: who qualifies and how much you can claim</a> &middot; <a href="/blog/child-care-expense-deduction-canada/">Child care expense deduction: limits, who claims and what counts</a> &middot; <a href="/blog/downsizing-home-retirement-canada/">Downsizing in retirement: the sale, OAS, and a renovation credit</a></p>
 
     ${batchFooter(D, 'Taxes', disclaimer)}
 
