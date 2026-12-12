@@ -1,0 +1,23 @@
+{
+  "slug": "northern-residents-deductions-canada",
+  "title": "Northern Residents Deductions: Residency and Travel Amounts Explained",
+  "family": "core",
+  "category": "taxes",
+  "subcategory": "credits-deductions",
+  "targetQuery": "northern residents deduction",
+  "secondaryQueries": [
+    "northern residents deduction zone A zone B",
+    "form T2222 residency amount",
+    "northern residents standard travel amount"
+  ],
+  "infoGain": "A labelled full-year illustration. A zone A resident of Yellowknife who alone claims the basic amount has a 2025 residency deduction of $8,030. A zone B resident of Vanrena, on the same facts, has $4,015.",
+  "money": false,
+  "offers": [],
+  "ebook": "tax-guide",
+  "publishDate": "2026-12-12",
+  "agentChecks": {
+    "2a": { "pass": true, "by": "drafter a", "on": "2026-12-12", "note": "direct answer and each question heading open with the answer" },
+    "4a": { "pass": true, "by": "drafter a", "on": "2026-12-12", "note": "no invented quotes, experience, tests, or review claims; the full-year residents are labelled illustrations" },
+    "6a": { "pass": null, "by": "", "on": "", "note": "not a money page" }
+  }
+}
