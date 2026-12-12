@@ -183,6 +183,8 @@ const content = `<div class="container">
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/personal-line-of-credit-canada/">Personal line of credit: interest, minimums and prime</a> &middot; <a href="/blog/car-loan-vs-lease-canada/">Car loan versus lease: the total, not the payment</a> &middot; <a href="/blog/balance-transfer-vs-consolidation-loan-canada/">Balance transfer versus a consolidation loan</a></p>
+
     ${batchFooter(D, 'Real Estate', disclaimer)}
 
 </div>`;

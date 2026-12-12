@@ -148,6 +148,8 @@ const content = `<div class="container">
         <li><a href="/blog/cash-flow-system-canada/">A cash-flow system</a> — parking the fixed payment before the due date.</li>
     </ul>
 
+    <p><strong>Related:</strong> <a href="/blog/personal-line-of-credit-canada/">Personal line of credit: interest, minimums and prime</a> &middot; <a href="/blog/credit-card-grace-period-canada/">Credit card grace period: how the 21-day rule works</a> &middot; <a href="/blog/balance-transfer-vs-consolidation-loan-canada/">Balance transfer versus a consolidation loan</a></p>
+
     ${batchFooter(D, 'Credit Cards', disclaimer)}
 
 </div>`;
