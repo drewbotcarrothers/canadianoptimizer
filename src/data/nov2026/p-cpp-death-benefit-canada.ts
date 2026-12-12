@@ -15,7 +15,7 @@ const content = `<div class="container">
         The Canada Pension Plan death benefit is applied for. It is not inherited with the furniture. <span class="highlight">If an estate exists, the executor or the court-named administrator files. Everyone else waits behind that application.</span> This page, in our <a href="${HUB}">CPP, OAS and GIS</a> hub, stays on that one-time payment: the amount rules on the <a href="${DEATH}">Canada.ca death-benefit page</a> for deaths on or after January 1, 2025, the order of who may apply, and which return reports the money. A spouse's monthly survivor pension is a different benefit.
     </div>
 
-    <p>It is a one-time lump sum, not a monthly pension. For a death on or after January 1, 2025, the <a href="${DEATH}">Canada.ca death-benefit page</a> states a basic $2,500, a possible top-up of $2,500, and a maximum of $5,000. Where an estate exists, the executor named in the will, or the administrator a court has named, applies, and should do that within 60 days of the death.</p>
+    <p>It is a one-time lump sum, not a monthly pension. For a death on or after January 1, 2025, the <a href="${DEATH}">Canada.ca death-benefit page</a> states a basic amount of $2,500 and a possible top-up of $2,500. The maximum is $5,000. Where an estate exists, the executor named in the will, or the administrator a court has named, applies, and should do that within 60 days of the death.</p>
 
     <div class="callout">
         <strong>Key takeaways:</strong>
@@ -33,7 +33,7 @@ const content = `<div class="container">
             <li><a href="#amount">How much is paid</a></li>
             <li><a href="#record">What the contributor's record must show</a></li>
             <li><a href="#topup">When the top-up is added</a></li>
-            <li><a href="#table">The payment table beside the $5,000 cap</a></li>
+            <li><a href="#table">The payment table and the cap</a></li>
             <li><a href="#who">Who applies first</a></li>
             <li><a href="#papers">What to gather</a></li>
             <li><a href="#quebec">Quebec and the QPP</a></li>
@@ -44,7 +44,7 @@ const content = `<div class="container">
     </nav>
 
     <h2 id="amount">How much is the CPP death benefit?</h2>
-    <p>A single payment, with a ceiling the <a href="${DEATH}">death-benefit page</a> sets at $5,000 for deaths on or after January 1, 2025. The same section splits that ceiling into a basic amount of $2,500 and a possible top-up of $2,500. Adding those two printed pieces produces $5,000, which is the maximum the page already states. The addition is ours. It is not a third official rate.</p>
+    <p>A single payment, with a ceiling the <a href="${DEATH}">death-benefit page</a> sets at $5,000 for deaths on or after January 1, 2025. The same section splits that ceiling into a basic amount of $2,500 and a possible top-up of $2,500. Adding those two printed pieces produces $5,000. That is the maximum the page already states. The addition is ours. It is not a third official rate.</p>
     <p>The page is explicit that either piece can be smaller when a social-security agreement with another country is needed to meet the contributory test. It does not print a reduced schedule. If an agreement is the only way the record qualifies, wait for the decision letter rather than budgeting the full $5,000.</p>
     <div class="summary-grid">
         <div class="summary-item">
@@ -60,7 +60,7 @@ const content = `<div class="container">
             <span class="summary-value">$5,000</span>
         </div>
     </div>
-    <p>Those three figures are the death-benefit page, read December 12, 2026. They are not a monthly pension, and they do not rise with the contributor's earnings once the tests are met. A long contribution record does not push the payment past $5,000 on that page. A short record that still meets the year-count can still be the basic $2,500, and the top-up is a yes-or-no test, not a percentage of earnings.</p>
+    <p>Those three figures are the death-benefit page. They are not a monthly pension, and they do not rise with the contributor's earnings once the tests are met. A long contribution record does not push the payment past $5,000 on that page. A short record that still meets the year-count can still be the basic $2,500. The top-up is a yes-or-no test, not a percentage of earnings.</p>
 
     <h2 id="record">What contributions does the person who died have to have made?</h2>
     <p>Enough years in the base Canada Pension Plan, counted the way the <a href="${DEATH}">death-benefit page</a> prints it. The person must have contributed for at least one-third of the calendar years in the contributory period for the base plan, but no less than 3 calendar years, or for at least 10 calendar years. Either path is enough. The page does not ask you to meet both.</p>
@@ -69,23 +69,23 @@ const content = `<div class="container">
 
     <h2 id="topup">When is the extra $2,500 added?</h2>
     <p>Only for a death on or after January 1, 2025, and only when three things are true together on the <a href="${DEATH}">death-benefit page</a>. The person who died already qualifies for the death benefit. That person never received a disability benefit, a post-retirement disability benefit, or a retirement pension under the CPP or the Quebec Pension Plan. And there is no surviving spouse or common-law partner who is eligible for a survivor's pension.</p>
-    <p>Miss any one of those and the page describes the basic $2,500, not the $5,000 maximum. A retirement pension that was in pay, even a small one, is enough to fail the "never received" test. So is a disability benefit, and so is a post-retirement disability benefit. The page names the QPP as well as the CPP. A pension paid from Quebec counts as a pension received.</p>
+    <p>Miss any one of those and the page describes the basic $2,500 rather than the $5,000 maximum. A retirement pension that was in pay, even a small one, is enough to fail the "never received" test. So is a disability benefit, and so is a post-retirement disability benefit. The page names the QPP as well as the CPP. A pension paid from Quebec counts as a pension received.</p>
     <p>A spouse who is eligible for a survivor's pension blocks the top-up even if that spouse has not been paid yet. Eligibility is the word the page uses, not "already receiving." The monthly rules for that pension, including combined benefits, are <a href="/blog/cpp-survivor-benefit-canada/">the CPP survivor's pension</a>. This page does not rebuild them. A child's flat monthly amount is <a href="/blog/cpp-childrens-benefit-canada/">the CPP children's benefit</a>, and it is not part of this lump sum.</p>
     <div class="warning-box">
-        <p><strong>The usual mix-up:</strong> treating $2,500 as the only possible payment, or treating $5,000 as automatic. The top-up is a second $2,500 that the death-benefit page pays only when the person never took a CPP or QPP retirement, disability, or post-retirement disability benefit and no spouse or common-law partner is eligible for a survivor's pension.</p>
+        <p><strong>The usual mix-up:</strong> treating $2,500 as the only possible payment, or treating $5,000 as automatic. The top-up is a second $2,500 that the <a href="${DEATH}">death-benefit page</a> pays only when the person never took a CPP or QPP retirement, disability, or post-retirement disability benefit and no spouse or common-law partner is eligible for a survivor's pension.</p>
     </div>
 
-    <h2 id="table">Why does the payment table show $2,500.00 when the cap is $5,000?</h2>
+    <h2 id="table">Why does the payment table's maximum column differ from the cap?</h2>
     <p>Because the <a href="${PAY}">payment-amounts page</a> lists the death benefit as a one-time payment, not a monthly pension, and its maximum column is $2,500.00. The average for new beneficiaries in July 2026 on that row is $2,620.72. A footnote on the same table says the estate of a contributor who dies before collecting a retirement or disability pension, and who does not leave behind a survivor, is entitled to an additional $2,500.</p>
     <p>Read the footnote beside the death-benefit page, not instead of it. The death-benefit page's top-up test also names a post-retirement disability benefit, and it says "eligible to receive a survivor's pension," not only "does not leave behind a survivor." The payment table's note is shorter. Where the two sentences are not the same words, use the death-benefit page for the yes-or-no test and use the table for the published average. Do not treat $2,620.72 as a ceiling. It is an average of new benefits, and an average can sit above the $2,500.00 column once some files include the extra $2,500 the footnote describes.</p>
     <p>The payment-amounts note says maximums in that table are for benefits beginning in January 2026 and that maximum CPP benefit amounts increase every month because of the enhancement. The death-benefit page does not print a monthly increase for this lump sum. It states the $2,500 base, the $2,500 top-up, and the $5,000 maximum for deaths on or after January 1, 2025. This article does not invent a 2026 monthly schedule the death-benefit page does not print.</p>
 
     <h2 id="who">Who applies first for the CPP death benefit?</h2>
-    <p>The estate, when one exists. The <a href="${DEATH}">death-benefit page</a> says the executor named in the will, or the administrator named by the court to administer the estate, applies. That person should apply within 60 days of the date of death. The page says "should," and it also says to apply as soon as possible after the death. It does not print a rule that a day-61 application is refused. It does not print a 12-month back-pay rule for this lump sum. Do not borrow the retirement-pension retroactive rule for this form.</p>
+    <p>The estate, when one exists. The <a href="${DEATH}">death-benefit page</a> says the executor named in the will, or the administrator named by the court to administer the estate, applies. That person should apply within 60 days of the date of death. The page says "should," and it also says to apply as soon as possible after the death. It does not print a refusal for an application after that window, and it does not print a retroactive-payment rule for this lump sum. Do not borrow the retirement-pension retroactive rule for this form.</p>
     <p class="did-you-know" data-info-gain><strong>What this page adds:</strong> the applicant order in one table, in the sequence the death-benefit page prints, and a checklist of the identifiers and the form that page actually names. The page does not print a required death-certificate or funeral-invoice list, so the checklist does not invent one.</p>
     <div class="table-wrapper">
         <table>
-            <caption>Who applies for the CPP death benefit, in the order on the Canada.ca death-benefit page, reviewed December 12, 2026</caption>
+            <caption>Who applies for the CPP death benefit, in the order on the Canada.ca death-benefit page</caption>
             <thead>
                 <tr><th>Order</th><th>Who sends the form</th><th>When this person is the applicant</th></tr>
             </thead>
@@ -109,7 +109,7 @@ const content = `<div class="container">
     <p>Wills, probate, and who is actually the executor are estate-law questions, not a figure on this page. The practical companion is <a href="/blog/estate-planning-wills-poa/">wills and powers of attorney</a>. What happens to an RRSP or a RRIF at death is <a href="/blog/rrsp-at-death-canada/">the RRSP at death</a>, and that rollover is not this lump sum. The final T1 is <a href="/blog/final-tax-return-deceased-canada/">the final tax return</a>. None of those filings replaces ISP1200.</p>
 
     <h2 id="papers">Which papers does Service Canada name?</h2>
-    <p>Fewer than most families expect. The <a href="${DEATH}">death-benefit page</a> says the program may request supporting documents, that copies are acceptable, and that Service Canada may ask for an original or a certified copy at any time. It tells you to put the deceased contributor's social insurance number on all documents. It does not, on the page read December 12, 2026, name a death certificate, a will, or a funeral invoice as a mandatory upload. Bring those if they prove the role you are claiming. Do not treat this checklist as a list the page printed and then we shortened.</p>
+    <p>Fewer than most families expect. The <a href="${DEATH}">death-benefit page</a> says the program may request supporting documents, that copies are acceptable, and that Service Canada may ask for an original or a certified copy at any time. It tells you to put the deceased contributor's social insurance number on all documents. It does not name a death certificate, a will, or a funeral invoice as a mandatory upload. Bring those if they prove the role you are claiming. Do not treat this checklist as a list the page printed and then we shortened.</p>
     <ul class="checklist">
         <li>Decide the row in the table above before you open the form. The wrong person can delay a file the page expected the executor to send.</li>
         <li>Online, sign in to My Service Canada Account, open the Canada Pension Plan section, and select "Apply for Canada Pension Plan pension death benefit." That is the on-screen label the page prints.</li>
@@ -131,10 +131,10 @@ const content = `<div class="container">
 
     <h2 id="tax">How is the CPP death benefit taxed?</h2>
     <p>Not on the final return of the person who died, and not with the employer exemption. The <a href="${DTAX}">CRA page on death benefits</a> says the CPP or QPP death benefit is a one-time lump sum generally made to the estate. Do not report it on the final return. It is generally reported by the estate on a T3 Trust Income Tax and Information Return, or by a beneficiary on a T1, depending on who ultimately receives it. Unlike a death benefit an employer may pay, the CPP or QPP death benefit is not eligible for the $10,000 death benefit exemption.</p>
-    <p>For CPP or QPP benefits received in the 2025 tax year, the <a href="${L114}">CRA line 11400 page</a> says you get a T4A(P) slip. Box 18 is the death benefit. That amount is already included in box 20. The page says not to report box 18 if you are filing a return for a deceased person. If you received the amount as a beneficiary, report it on line 13000 unless a T3 is filed for the estate. The line 11400 page, as read December 12, 2026, is written for the 2025 tax year. It does not print a separate box list for the 2026 tax year. Use the slip for the year you are filing.</p>
+    <p>For CPP or QPP benefits received in the 2025 tax year, the <a href="${L114}">CRA line 11400 page</a> says you get a T4A(P) slip. Box 18 is the death benefit. That amount is already included in box 20. The page says not to report box 18 if you are filing a return for a deceased person. If you received the amount as a beneficiary, report it on line 13000 unless a T3 is filed for the estate. That page is written for the 2025 tax year. It does not print a separate box list for the 2026 tax year. Use the slip for the year you are filing.</p>
     <div class="table-wrapper">
         <table>
-            <caption>Who reports a CPP or QPP death benefit, from the CRA death-benefits page, reviewed December 12, 2026</caption>
+            <caption>Who reports a CPP or QPP death benefit, from the CRA death-benefits page</caption>
             <thead>
                 <tr><th>Who received it</th><th>Where it is reported</th></tr>
             </thead>
@@ -181,7 +181,7 @@ const content = `<div class="container">
     <h3>Does the surviving spouse apply before the estate?</h3>
     <p>No, not when an estate exists. The executor named in the will, or the administrator named by the court, applies, and should do so within 60 days of the death. The spouse or common-law partner is third in the list the page uses when there is no estate or the executor has not applied, after the person who paid or must pay the funeral.</p>
     <h3>What if the executor waits past 60 days?</h3>
-    <p>The death-benefit page says the executor should apply within 60 days and that you should apply as soon as possible. It does not print a refusal at day 61, and it does not print a 12-month back-pay rule for this one-time payment. Send the form. Do not assume the retirement-pension retroactive rule applies to it.</p>
+    <p>The death-benefit page says the executor should apply within 60 days and that you should apply as soon as possible. It does not print a refusal for a later application, and it does not print a retroactive-payment rule for this one-time payment. Send the form. Do not assume the retirement-pension retroactive rule applies to it.</p>
     <h3>Is the CPP death benefit covered by the $10,000 exemption?</h3>
     <p>No. The CRA death-benefits page says that, unlike an employer death benefit, the CPP or QPP death benefit is not eligible for the $10,000 exemption. The exemption belongs to employer death benefits. Box 18 on the 2025 T4A(P) is a different amount.</p>
     <h3>Do you report the death benefit on the final return?</h3>

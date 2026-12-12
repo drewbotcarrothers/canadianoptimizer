@@ -1,0 +1,24 @@
+{
+  "slug": "cpp-childrens-benefit-canada",
+  "title": "CPP Children's Benefit: Amounts, Age Limits and Student Rules",
+  "family": "core",
+  "category": "government-benefits",
+  "subcategory": "seniors-cpp-oas",
+  "targetQuery": "cpp children's benefit",
+  "secondaryQueries": [
+    "cpp children's benefit amount 2026",
+    "cpp orphan benefit",
+    "cpp disabled contributor child benefit",
+    "cpp children's benefit student"
+  ],
+  "infoGain": "A labelled example of one child under 18 who can qualify for both a surviving child's benefit (one parent has died) and a disabled contributor's child's benefit (the other parent receives CPP disability), using the 2026 flat rate for each and our addition of the two rates.",
+  "money": false,
+  "offers": [],
+  "ebook": "government-benefits-guide",
+  "publishDate": "2026-12-12",
+  "agentChecks": {
+    "2a": { "pass": true, "by": "drafter a", "on": "2026-12-12", "note": "Direct answer and each question H2 and FAQ open with the answer." },
+    "4a": { "pass": true, "by": "drafter a", "on": "2026-12-12", "note": "No invented quotes, experience, tests, or review claims. The two-parent household is labelled as an example." },
+    "6a": { "pass": null, "by": "", "on": "", "note": "Not a money page." }
+  }
+}
