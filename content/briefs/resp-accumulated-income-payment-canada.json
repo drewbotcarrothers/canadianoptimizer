@@ -1,0 +1,24 @@
+{
+  "slug": "resp-accumulated-income-payment-canada",
+  "title": "RESP Accumulated Income Payments (AIP): Tax, Rules and RRSP Rollover",
+  "family": "core",
+  "category": "taxes",
+  "subcategory": "registered-accounts-tax",
+  "targetQuery": "accumulated income payment resp",
+  "secondaryQueries": [
+    "resp aip tax",
+    "resp aip rrsp rollover",
+    "form t1172 resp",
+    "form t1171 resp"
+  ],
+  "infoGain": "Labelled 2026 example comparing federal tax on a $10,000 AIP taken in cash, partly rolled to an RRSP, and fully rolled, using the 20.5% bracket and the 20% additional tax.",
+  "money": false,
+  "offers": [],
+  "ebook": "tax-guide",
+  "publishDate": "2026-12-12",
+  "agentChecks": {
+    "2a": { "pass": true, "by": "cloud checker 2026-12-12 b (fresh)", "on": "2026-12-12", "note": "The paragraph under the hook states the additional-tax and $50,000 answer. Each question H2 and each FAQ heading is followed by a direct answer." },
+    "4a": { "pass": true, "by": "cloud checker 2026-12-12 b (fresh)", "on": "2026-12-12", "note": "No invented quotes, tests, or first-person experience. The $10,000 comparison is labelled as an example. Mary’s figures are the CRA’s own illustration, attributed to that page." },
+    "6a": { "pass": true, "by": "cloud checker 2026-12-12 b (fresh)", "on": "2026-12-12", "note": "Not a money page. No offers, no product picks, no affiliate markers. The ebook CTA is the Tax Guide." }
+  }
+}
