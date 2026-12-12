@@ -844,8 +844,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with debt payoff versus investing, which makes the comparison fair, then the consumer proposal versus bankruptcy guide if you need formal relief. Rules for insolvency link to the Office of the Superintendent of Bankruptcy, and examples use labelled illustration balances.",
       "Balance transfer cards are compared in the Credit Cards hub; credit scores are covered there too.",
     ],
-    decisions: ["Should I pay off debt or invest?", "Which debt should I pay first?", "Does my Canada Student Loan still charge interest?", "Would consolidation help?", "Is a debt management plan a consumer proposal?", "What can a collection agency do?", "Consumer proposal or bankruptcy?"],
-    startHere: ["debt-management-plan-canada", "debt-collection-rules-canada", "debt-payoff-vs-investing-canada", "canada-student-loan-repayment", "consumer-proposal-vs-bankruptcy-canada"],
+    decisions: ["Should I pay off debt or invest?", "Which debt should I pay first?", "How does a personal line of credit charge interest?", "Loan or lease: which car total is lower once tax and the buyout are in?", "Does my Canada Student Loan still charge interest?", "Would consolidation help?", "Is a debt management plan a consumer proposal?", "What can a collection agency do?", "Consumer proposal or bankruptcy?"],
+    startHere: ["personal-line-of-credit-canada", "car-loan-vs-lease-canada", "debt-management-plan-canada", "debt-collection-rules-canada", "debt-payoff-vs-investing-canada", "canada-student-loan-repayment", "consumer-proposal-vs-bankruptcy-canada"],
   },
   "budgeting-saving/budgeting-systems": {
     intro: [

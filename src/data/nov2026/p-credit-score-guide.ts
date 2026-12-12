@@ -205,7 +205,7 @@ const content = `<div class="container">
         <li><a href="/blog/best-no-annual-fee-credit-cards-canada/">Best no-annual-fee credit cards in Canada</a></li>
     </ul>
 
-    <p><strong>Related:</strong> <a href="/blog/debt-management-plan-canada/">Debt management plans: how credit counselling works</a> &middot; <a href="/blog/debt-collection-rules-canada/">Debt collection rules: what collectors can and cannot do</a> &middot; <a href="/blog/free-credit-report-canada/">How to get your free credit report in Canada</a> &middot; <a href="/blog/credit-report-error-dispute-canada/">How to fix an error on your credit report in Canada</a></p>
+    <p><strong>Related:</strong> <a href="/blog/debt-management-plan-canada/">Debt management plans: how credit counselling works</a> &middot; <a href="/blog/debt-collection-rules-canada/">Debt collection rules: what collectors can and cannot do</a> &middot; <a href="/blog/free-credit-report-canada/">How to get your free credit report in Canada</a> &middot; <a href="/blog/credit-report-error-dispute-canada/">How to fix an error on your credit report in Canada</a> &middot; <a href="/blog/car-loan-vs-lease-canada/">Car loan versus lease: the total, not the payment</a></p>
 
     ${batchFooter(D, 'Credit Cards', disclaimer)}
 

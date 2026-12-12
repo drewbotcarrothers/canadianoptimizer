@@ -165,7 +165,7 @@ const content = `<div class="container">
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/credit-card-grace-period-canada/">Credit card grace period: how the 21-day rule works</a> &middot; <a href="/blog/credit-card-minimum-payment-canada/">Credit card minimum payments: rules and real payoff time</a></p>
+    <p><strong>Related:</strong> <a href="/blog/credit-card-grace-period-canada/">Credit card grace period: how the 21-day rule works</a> &middot; <a href="/blog/credit-card-minimum-payment-canada/">Credit card minimum payments: rules and real payoff time</a> &middot; <a href="/blog/personal-line-of-credit-canada/">Personal line of credit: interest, minimums and prime</a> &middot; <a href="/blog/car-loan-vs-lease-canada/">Car loan versus lease: the total, not the payment</a></p>
 
     ${batchFooter(D, 'Budgeting & Saving', disclaimer)}
 
