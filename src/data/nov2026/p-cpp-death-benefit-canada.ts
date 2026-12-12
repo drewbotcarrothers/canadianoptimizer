@@ -6,8 +6,10 @@ const DEATH = 'https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp
 const PAY = 'https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html';
 const L114 = 'https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-11400-cpp-qpp-benefits.html';
 const DTAX = 'https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/report-income/death-benefits.html';
+const RQFIG = 'https://www.retraitequebec.gouv.qc.ca/en/programs/quebec-pension-plan/quebec-pension-plan-figures';
+const RQDEATH = 'https://www.retraitequebec.gouv.qc.ca/en/citizens/retirement-planning/retirement/retiring-couple/death-benefit';
 
-const disclaimer = `General education, not tax, legal or benefits advice, and not a decision about who will be paid. The lump-sum amounts, the top-up tests, the applicant order, the 60-day line and the form name were read on December 12, 2026 from the Canada.ca death-benefit page (page date 2026-12-01) and the Canada Pension Plan payment-amounts page (page date 2026-09-29). Tax reporting was read the same day from the CRA death-benefits page and the line 11400 page, both showing a page date of 2026-01-20. The line 11400 instructions are written for CPP or QPP benefits received in the 2025 tax year. The $5,000 figure is the maximum the death-benefit page prints. Any addition of the two $2,500 pieces is our arithmetic and matches that printed maximum. A Quebec-only dollar is not printed on the federal page read today. Confirm My Service Canada Account, the CRA slip for the year you are filing, or Retraite Québec before you rely on a payment.`;
+const disclaimer = `General education, not tax, legal or benefits advice, and not a decision about who will be paid. The lump-sum amounts, the top-up tests, the applicant order, the 60-day line and the form name were read on December 12, 2026 from the Canada.ca death-benefit page (page date 2026-12-01) and the Canada Pension Plan payment-amounts page (page date 2026-09-29). Tax reporting was read the same day from the CRA death-benefits page and the line 11400 page, both showing a page date of 2026-01-20. The line 11400 instructions are written for CPP or QPP benefits received in the 2025 tax year. The $5,000 figure is the maximum the federal death-benefit page prints. Any addition of the two $2,500 pieces is our arithmetic and matches that printed maximum. The federal page does not print a QPP dollar. Retraite Québec's 2026 figures page and its death-benefit page, both read December 12, 2026, print a maximum QPP death benefit of $2,500. Confirm My Service Canada Account, the CRA slip for the year you are filing, or Retraite Québec before you rely on a payment.`;
 
 const content = `<div class="container">
 
@@ -69,7 +71,7 @@ const content = `<div class="container">
 
     <h2 id="topup">When is the extra $2,500 added?</h2>
     <p>Only for a death on or after January 1, 2025, and only when three things are true together on the <a href="${DEATH}">death-benefit page</a>. The person who died already qualifies for the death benefit. That person never received a disability benefit, a post-retirement disability benefit, or a retirement pension under the CPP or the Quebec Pension Plan. And there is no surviving spouse or common-law partner who is eligible for a survivor's pension.</p>
-    <p>Miss any one of those and the page describes the basic $2,500 rather than the $5,000 maximum. A retirement pension that was in pay, even a small one, is enough to fail the "never received" test. So is a disability benefit, and so is a post-retirement disability benefit. The page names the QPP as well as the CPP. A pension paid from Quebec counts as a pension received.</p>
+    <p>Miss any one of those and the page describes the basic $2,500 rather than the $5,000 maximum. A retirement pension that was in pay, even a small one, is enough to fail the "never received" test. So is a disability benefit, and so is a post-retirement disability benefit. The page names the QPP as well as the CPP. A retirement pension, a disability benefit, or a post-retirement disability benefit paid under the QPP counts as a benefit received.</p>
     <p>A spouse who is eligible for a survivor's pension blocks the top-up even if that spouse has not been paid yet. Eligibility is the word the page uses, not "already receiving." The monthly rules for that pension, including combined benefits, are <a href="/blog/cpp-survivor-benefit-canada/">the CPP survivor's pension</a>. This page does not rebuild them. A child's flat monthly amount is <a href="/blog/cpp-childrens-benefit-canada/">the CPP children's benefit</a>, and it is not part of this lump sum.</p>
     <div class="warning-box">
         <p><strong>The usual mix-up:</strong> treating $2,500 as the only possible payment, or treating $5,000 as automatic. The top-up is a second $2,500 that the <a href="${DEATH}">death-benefit page</a> pays only when the person never took a CPP or QPP retirement, disability, or post-retirement disability benefit and no spouse or common-law partner is eligible for a survivor's pension.</p>
@@ -97,7 +99,7 @@ const content = `<div class="container">
             </tbody>
         </table>
     </div>
-    <p>The page says payment may be made to those later people. "May" is the verb it uses. A funeral home that paid the invoice is in the second row, ahead of a spouse, only in the no-estate case or when the executor has not applied. A spouse does not jump the queue while an executor is able to file. A registered trustee, guardian, or other legal representative may act for a client in person, by mail, or by phone, and may not act online.</p>
+    <p>The page says payment may be made to those later people. "May" is the verb it uses. A funeral home that paid the invoice is in the second row, ahead of a spouse, only when no estate exists or the executor has not applied. A spouse does not replace an executor who is filing. If the executor has not applied, the page moves to the later rows. A registered trustee, guardian, or other legal representative may act for a client in person, by mail, or by phone, and may not act online.</p>
     <div class="flowchart">
         <div class="flow-node decision">Does an estate exist, with an executor named in the will or an administrator a court has named?</div>
         <div class="flow-arrow"></div>
@@ -127,7 +129,9 @@ const content = `<div class="container">
 
     <h2 id="quebec">What is different if the contributor paid into the QPP or lived in Quebec?</h2>
     <p>The federal page does not hand you a Quebec dollar. The <a href="${DEATH}">death-benefit page</a> says a person may contribute to both the Canada Pension Plan and the Quebec Pension Plan, and that contributions under both plans are combined when a death benefit is calculated. It then tells you to contact Retraite Québec if, at the death, any one of these is also true: the person contributed only to the Quebec Pension Plan, the person lived outside Canada and the last province of residence was Quebec, or the person lived in Quebec at the time of death.</p>
-    <p>Those three contacts are the Quebec difference the page prints. A QPP-only lump sum, in a dollar Retraite Québec sets, is not on this federal page. This article does not fill that blank. Combined CPP and QPP contributions still use the federal amount rules above when the federal benefit is the one being calculated. Do not paste the $5,000 maximum onto a file the page has just told you to take to Retraite Québec.</p>
+    <p>Those three contacts are the Quebec difference the federal page prints. When the federal benefit is the one being calculated, that page applies the amount rules above to eligible CPP, or CPP and QPP, contributors. Do not paste the federal maximum onto a file that page has told you to take to Retraite Québec.</p>
+    <p><a href="${RQFIG}">Retraite Québec's 2026 Québec Pension Plan figures</a> list a maximum death benefit of $2,500. The amount is in the 2026 block, under the single-payment heading, with the monthly maximums updated on 1 January 2026.</p>
+    <p>The <a href="${RQDEATH}">Retraite Québec death-benefit page</a> states a lump-sum payment of a maximal amount of $2,500. That printed QPP maximum is not the federal maximum in the sections above. This article does not copy the federal top-up test onto the QPP.</p>
 
     <h2 id="tax">How is the CPP death benefit taxed?</h2>
     <p>Not on the final return of the person who died, and not with the employer exemption. The <a href="${DTAX}">CRA page on death benefits</a> says the CPP or QPP death benefit is a one-time lump sum generally made to the estate. Do not report it on the final return. It is generally reported by the estate on a T3 Trust Income Tax and Information Return, or by a beneficiary on a T1, depending on who ultimately receives it. Unlike a death benefit an employer may pay, the CPP or QPP death benefit is not eligible for the $10,000 death benefit exemption.</p>
@@ -187,7 +191,7 @@ const content = `<div class="container">
     <h3>Do you report the death benefit on the final return?</h3>
     <p>No. Both the CRA death-benefits page and the line 11400 page say not to report this payment on the return of the person who died. The estate reports it on a T3, or a beneficiary or other recipient reports it on line 13000 of a T1, in the situations the death-benefits page sets out.</p>
     <h3>What if the person lived in Quebec?</h3>
-    <p>Contact Retraite Québec if contributions were only to the QPP, if the person lived outside Canada and the last province of residence was Quebec, or if the person lived in Quebec at death. Contributions to both plans are combined when a death benefit is calculated. The federal page does not print a separate QPP lump-sum dollar.</p>
+    <p>Contact Retraite Québec if contributions were only to the QPP, if the person lived outside Canada and the last province of residence was Quebec, or if the person lived in Quebec at death. Contributions to both plans are combined when a death benefit is calculated. The federal page does not print a QPP dollar. <a href="${RQFIG}">Retraite Québec's 2026 figures</a> print a maximum QPP death benefit of $2,500.</p>
     <h3>Can a funeral home apply?</h3>
     <p>It can be the applicant when no estate exists or the executor has not applied, if that institution paid the funeral expenses or is responsible for them. That is the second row, not the first. A representative of the institution cannot use the online application. The page limits representatives to in person, mail, or phone.</p>
     <h3>How long does Service Canada take to pay?</h3>
@@ -199,6 +203,8 @@ const content = `<div class="container">
         <li><a href="${PAY}">Government of Canada: Canada Pension Plan payment amounts</a>, reviewed December 12, 2026</li>
         <li><a href="${DTAX}">Canada Revenue Agency: Death benefits, prepare tax returns for someone who died</a>, reviewed December 12, 2026</li>
         <li><a href="${L114}">Canada Revenue Agency: Line 11400, CPP or QPP benefits (2025 tax year)</a>, reviewed December 12, 2026</li>
+        <li><a href="${RQFIG}">Retraite Québec: Québec Pension Plan figures (2026)</a>, reviewed December 12, 2026</li>
+        <li><a href="${RQDEATH}">Retraite Québec: The death benefit</a>, reviewed December 12, 2026</li>
     </ul>
 
     <h2>Related reading</h2>

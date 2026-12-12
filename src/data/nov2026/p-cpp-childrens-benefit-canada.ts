@@ -5,8 +5,10 @@ const HUB = '/category/government-benefits/seniors-cpp-oas/';
 const CHILD = 'https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-childrens-benefit.html';
 const PAY = 'https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html';
 const L114 = 'https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-11400-cpp-qpp-benefits.html';
+const RQFIG = 'https://www.retraitequebec.gouv.qc.ca/en/programs/quebec-pension-plan/quebec-pension-plan-figures';
+const RQCHILD = 'https://www.retraitequebec.gouv.qc.ca/en/citizens/disability/disability-benefits-quebec-pension-plan/pension-disabled-contributor-child';
 
-const disclaimer = `General education, not tax, legal or benefits advice, and not a calculation of a child's file. The 2026 flat rates, the age and school rules, the two-benefit cap, who is paid, and the form names were read on December 12, 2026 from the Canada.ca children's-benefit page (page date 2026-11-23) and the Canada Pension Plan payment-amounts page (page date 2026-09-29). Tax reporting was read the same day from the CRA line 11400 page (page date 2026-01-20), which is written for CPP or QPP benefits received in the 2025 tax year. Yearly totals and the half-rate check are our arithmetic on the printed monthly amounts. The two-parent household is a labelled example, not a Service Canada decision. The adult disability pension and the spouse's survivor pension are different benefits. Confirm My Service Canada Account and the T4A(P) for the year you are filing.`;
+const disclaimer = `General education, not tax, legal or benefits advice, and not a calculation of a child's file. The 2026 flat rates, the age and school rules, the two-benefit cap, who is paid, and the form names were read on December 12, 2026 from the Canada.ca children's-benefit page (page date 2026-11-23) and the Canada Pension Plan payment-amounts page (page date 2026-09-29). Tax reporting was read the same day from the CRA line 11400 page (page date 2026-01-20), which is written for CPP or QPP benefits received in the 2025 tax year. Yearly totals and the half-rate check are our arithmetic on the printed monthly amounts. The two-parent household is a labelled example, not a Service Canada decision. Retraite Québec's 2026 figures page and its disabled-contributor's-child page, read the same day, print QPP amounts of $307.81 and $97.74 a month. Those are not CPP rates. The adult disability pension and the spouse's survivor pension are different benefits. Confirm My Service Canada Account and the T4A(P) for the year you are filing.`;
 
 const content = `<div class="container">
 
@@ -59,7 +61,9 @@ const content = `<div class="container">
     </div>
     <p>The <a href="${PAY}">payment-amounts page</a> prints the same three dollars as both the average for new beneficiaries in July 2026 and the maximum: $307.81 under 18, $307.81 for a full-time student, and $153.91 for a part-time student. An average that matches the maximum is what a flat rate looks like. It is not a hint that some children are assessed at a percentage of a parent's pension.</p>
     <p>A full year at the 2026 full flat rate is $3,693.72. A full year at the part-time rate is $1,846.92. Those products are our multiplication of the monthly figures on the children's page. The page does not print a yearly amount. Half of $307.81 is $153.905. The page prints the part-time maximum as $153.91. The one-cent gap is our division, rounded to the cent already on the page. It is not a second official rate.</p>
-    <p>The children's page describes an annual adjustment and prints one 2026 column. The payment-amounts note says maximums in that table are for benefits beginning in January 2026 and that maximum CPP amounts increase every month because of the enhancement. The children's page does not print a different dollar for a later month of 2026. This article does not invent one. Use the decision letter if a later start month shows a different figure.</p>
+    <p>The children's page describes an annual adjustment and prints one 2026 column. The payment-amounts note says maximums in that table are for benefits beginning in January 2026 and that maximum CPP amounts increase every month because of the enhancement. The children's page does not print a different dollar for a later month of 2026, and the payment-amounts table shows the same July 2026 average and maximum for each children's row. This article does not invent a later-month children's dollar. Use the decision letter if a later start month shows a different figure.</p>
+    <p>These flat rates are the Canada Pension Plan. <a href="${RQFIG}">Retraite Québec's 2026 Québec Pension Plan figures</a> list a maximum monthly orphan's pension of $307.81 and a maximum monthly pension for a disabled contributor's child of $97.74. The monthly maximums on that page were updated on 1 January 2026. Those are QPP amounts, not the CPP flat rates above.</p>
+    <p>The <a href="${RQCHILD}">Retraite Québec page on the pension for a disabled contributor's child</a> states that 2026 amount as $97.74 a month, per child under 18. It also says a child who is already receiving an orphan's pension, or a pension for a disabled contributor's child, cannot receive a second one. That sentence is the QPP page's rule. It is not the CPP cap described above.</p>
     <p>The adult disability pension has its own maximum, explained in <a href="/blog/cpp-disability-benefit-canada/">the CPP disability benefit</a>. The spouse's monthly pension is <a href="/blog/cpp-survivor-benefit-canada/">the CPP survivor's pension</a>. The one-time payment to an estate is <a href="/blog/cpp-death-benefit-canada/">the CPP death benefit</a>. None of those dollars is this flat rate.</p>
 
     <h2 id="two">Can one child receive both a survivor benefit and a disabled-contributor benefit?</h2>
@@ -78,7 +82,7 @@ const content = `<div class="container">
     <p>Two benefits are not two copies of the same parent's payment. The cap is 2, and each benefit still needs its own contributor status. A child with one disabled parent and no death in the family has one benefit, not two. After a disabled contributor dies, the disabled contributor's child's benefit ends in the month of the death. The child may then qualify for a surviving child's benefit. That sequence is a conversion, which the page describes later, not a third benefit stacked on the cap.</p>
 
     <h2 id="child">Who counts as the contributor's child?</h2>
-    <p>Three relationships, and the child also has to meet the age rule. The <a href="${CHILD}">children's-benefit page</a> says the child must be the contributor's natural child, a child the contributor adopted legally or in fact before age 21, or a child who lived with the contributor and was under the contributor's decision-making responsibility before age 21. A child who arrives in the household only after 21 does not meet that sentence.</p>
+    <p>Three relationships, and the child also has to meet the age rule. The <a href="${CHILD}">children's-benefit page</a> says the child must be the contributor's natural child, a child the contributor adopted legally or in fact before age 21, or a child who lived with the contributor and was under the contributor's decision-making responsibility before age 21. The before-21 limit is on the adoption test and the decision-making test. The page does not put that age on the natural-child test.</p>
     <p>Age is the other half of the test. The child must be under 18, or a student from 18 to 25 attending a recognized school, college, or university full time or part time. All three of the page's criteria have to be met: age and school, relationship, and the contributor's CPP status. Meeting two of them is not enough.</p>
 
     <h2 id="parent">What does the contributor's record have to show?</h2>
@@ -109,7 +113,7 @@ const content = `<div class="container">
         </table>
     </div>
     <p>The person with decision-making responsibility and care of a child under 18 applies on the child's behalf. A child under 18 may apply alone if the child lives independently and can make decisions about the benefits and handle the file without a parent, guardian, or other representative. From 18 to 25 the student applies, if the student is a dependent child of a disabled or deceased contributor and is in recognized studies full time or part time.</p>
-    <p>Direct deposit is the method the page prefers. Cheques are mailed in the last 3 business days of the month. The page points readers to a payment-dates list. This article does not copy that calendar. The dates we publish separately are <a href="/blog/canada-benefit-payment-dates/">Canada benefit payment dates</a>. Tell Service Canada if the address or the bank account changes.</p>
+    <p>The page calls direct deposit the fastest, easiest, and most secure way to receive the payment. Cheques are mailed in the last 3 business days of the month. The page points readers to a payment-dates list. This article does not copy that calendar. The dates we publish separately are <a href="/blog/canada-benefit-payment-dates/">Canada benefit payment dates</a>. Tell Service Canada if the address or the bank account changes.</p>
 
     <h2 id="tax">Is the children's benefit the child's income?</h2>
     <p>Yes, even when a parent received the deposit. For CPP or QPP benefits received in the 2025 tax year, the <a href="${L114}">CRA line 11400 page</a> says box 17 of the T4A(P) is the child benefit, and that the amount is already included in box 20. Report box 17 only if you received it because you were the child of a deceased or disabled contributor. Benefits paid for your children are their income, even if you received the payment. Do not add box 17 on top of box 20.</p>
@@ -127,7 +131,7 @@ const content = `<div class="container">
             </thead>
             <tbody>
                 <tr><td>Child under 18 of a disabled contributor</td><td>Apply for Canada Pension Plan disability benefits</td><td>ISP-1152, or section F of the disability application ISP-1151</td></tr>
-                <tr><td>Child under 18 of a deceased contributor</td><td>Apply for Canada Pension Plan survivor's pension and children's benefits</td><td>ISP1300</td></tr>
+                <tr><td>Child under 18 of a deceased contributor</td><td>Apply for Canada Pension Plan survivor's pension and children's benefits</td><td>ISP-1300</td></tr>
                 <tr class="highlight-row"><td>Student aged 18 to 25, first application or a renewal</td><td>Apply for CPP child(ren)'s benefit aged 18 to 25, or submit a declaration of attendance</td><td>ISP-1402, with proof of attendance or section E completed by the school</td></tr>
             </tbody>
         </table>
@@ -172,6 +176,8 @@ const content = `<div class="container">
         <li><a href="${CHILD}">Government of Canada: CPP benefits for children under 25</a>, reviewed December 12, 2026</li>
         <li><a href="${PAY}">Government of Canada: Canada Pension Plan payment amounts</a>, reviewed December 12, 2026</li>
         <li><a href="${L114}">Canada Revenue Agency: Line 11400, CPP or QPP benefits (2025 tax year)</a>, reviewed December 12, 2026</li>
+        <li><a href="${RQFIG}">Retraite Québec: Québec Pension Plan figures (2026)</a>, reviewed December 12, 2026</li>
+        <li><a href="${RQCHILD}">Retraite Québec: Pension for a disabled contributor's child</a>, reviewed December 12, 2026</li>
     </ul>
 
     <h2>Related reading</h2>
