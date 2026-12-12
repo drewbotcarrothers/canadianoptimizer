@@ -94,9 +94,9 @@ const content = `<div class="container">
             <div class="line"><span>Illustration balance, unchanged for 30 days</span><span>$8,000</span></div>
             <div class="line"><span>Illustration annual rate on the line</span><span>8%</span></div>
             <div class="line"><span>Day count assumed in this illustration</span><span>365</span></div>
-            <div class="line"><span>Interest = $8,000 × 8% ÷ 365 × 30 days, rounded to the cent</span><span>$52.60</span></div>
-            <div class="line"><span>Same balance at an illustration 20%</span><span>$131.51</span></div>
-            <div class="line total"><span>Extra interest at 20% versus 8% over those 30 days</span><span>$78.91</span></div>
+            <div class="line"><span>Illustration interest = $8,000 × 8% ÷ 365 × 30 days, rounded to the cent</span><span>$52.60</span></div>
+            <div class="line"><span>Illustration same balance at 20%</span><span>$131.51</span></div>
+            <div class="line total"><span>Illustration extra interest at 20% versus 8% over those 30 days</span><span>$78.91</span></div>
         </div>
         <p>If the minimum equals the interest, as the FCAC says is usual, the $8,000 is still there on day 31. Another 30 days at the same illustration 8% is another $52.60. A year of that pattern, 12 times $52.60, is $631.20 of interest and an unchanged principal. Twelve flat 30-day blocks are 360 days, not 365, so this year-count is also an illustration, not a statement cycle.</p>
     </div>
@@ -195,7 +195,7 @@ const content = `<div class="container">
 
     <h2 id="faq">Frequently asked questions</h2>
 
-    <h3>Does a personal line of credit charge interest if I do not use it?</h3>
+    <h3>Does a personal line of credit charge interest if you do not use it?</h3>
     <p>No. The FCAC says you pay interest only on the money you borrow, from the day you withdraw until you repay it. A fee can still exist. The consumer page names registration and administration fees as things to ask about, and it does not print a national amount. An unused line with no fee, on that description, has no interest charge.</p>
 
     <h3>Is the interest tax-deductible?</h3>
