@@ -155,7 +155,7 @@ const content = `<div class="container">
         <a href="/ebooks/government-benefits-guide/" class="cta-button">See the Government Benefits Guide</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/cpp-credit-splitting-canada/">CPP credit splitting after divorce or separation</a> &middot; <a href="/blog/cpp-enhancement-explained-canada/">The CPP enhancement: how the bigger pension is phasing in</a> &middot; <a href="/blog/oas-allowance-60-64-canada/">The Allowance and the Allowance for the Survivor at 60 to 64</a> &middot; <a href="/blog/cpp-disability-benefit-canada/">CPP disability benefit: who qualifies, how much and how to apply</a> &middot; <a href="/blog/cpp-child-rearing-provision-canada/">CPP child-rearing provision: years at home</a></p>
+    <p><strong>Related:</strong> <a href="/blog/cpp-credit-splitting-canada/">CPP credit splitting after divorce or separation</a> &middot; <a href="/blog/cpp-enhancement-explained-canada/">The CPP enhancement: how the bigger pension is phasing in</a> &middot; <a href="/blog/oas-allowance-60-64-canada/">The Allowance and the Allowance for the Survivor at 60 to 64</a> &middot; <a href="/blog/cpp-disability-benefit-canada/">CPP disability benefit: who qualifies, how much and how to apply</a> &middot; <a href="/blog/cpp-child-rearing-provision-canada/">CPP child-rearing provision: years at home</a> &middot; <a href="/blog/cpp-death-benefit-canada/">CPP death benefit: who gets it and how to apply</a> &middot; <a href="/blog/cpp-childrens-benefit-canada/">CPP children's benefit: amounts, age limits and student rules</a></p>
 
     ${batchFooter(D, 'Government Benefits', disclaimer)}
 

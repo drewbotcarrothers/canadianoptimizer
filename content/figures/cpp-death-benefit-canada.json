@@ -1,0 +1,1142 @@
+{
+  "slug": "cpp-death-benefit-canada",
+  "publishDate": "2026-12-12",
+  "figures": [
+    {
+      "id": "5c6e08bdc9dc",
+      "value": "January 1, 2025",
+      "context": "This page, in our CPP, OAS and GIS hub, stays on that one-time payment: the amount rules on the Canada.ca death-benefit page for deaths on or after January 1, 2025, the order of who may apply, and which return reports the money.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Death-benefit page: deaths on or after January 1, 2025. Page date 2026-12-01. Read 2026-12-12."
+      }
+    },
+    {
+      "id": "87de38cd50e7",
+      "value": "January 1, 2025",
+      "context": "For a death on or after January 1, 2025, the Canada.ca death-benefit page states a basic amount of $2,500 and a possible top-up of $2,500.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Death-benefit page: deaths on or after January 1, 2025. Page date 2026-12-01. Read 2026-12-12."
+      }
+    },
+    {
+      "id": "9ab407f70436",
+      "value": "$2,500",
+      "context": "For a death on or after January 1, 2025, the Canada.ca death-benefit page states a basic amount of $2,500 and a possible top-up of $2,500.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Death-benefit page: basic amount of $2,500 and a possible top-up of $2,500 for deaths on or after January 1, 2025."
+      }
+    },
+    {
+      "id": "94c297cca953",
+      "value": "$5,000",
+      "context": "The maximum is $5,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Death-benefit page prints the maximum benefit as $5,000. Where the sentence says the two pieces add to $5,000, that addition matches this printed maximum."
+      }
+    },
+    {
+      "id": "5607c0da6854",
+      "value": "60",
+      "context": "Where an estate exists, the executor named in the will, or the administrator a court has named, applies, and should do that within 60 days of the death.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Death-benefit page: the executor should apply within 60 days of the date of death."
+      }
+    },
+    {
+      "id": "b421f1a1e31f",
+      "value": "January 1, 2025",
+      "context": "Deaths on or after January 1, 2025 can be a $2,500 base plus a $2,500 top-up.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Death-benefit page: deaths on or after January 1, 2025. Page date 2026-12-01. Read 2026-12-12."
+      }
+    },
+    {
+      "id": "a1979339bf5a",
+      "value": "$2,500",
+      "context": "Deaths on or after January 1, 2025 can be a $2,500 base plus a $2,500 top-up.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Death-benefit page: basic amount of $2,500 and a possible top-up of $2,500 for deaths on or after January 1, 2025."
+      }
+    },
+    {
+      "id": "25d757f0e955",
+      "value": "$5,000",
+      "context": "The page caps the benefit at $5,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Death-benefit page prints the maximum benefit as $5,000. Where the sentence says the two pieces add to $5,000, that addition matches this printed maximum."
+      }
+    },
+    {
+      "id": "b433073ce05e",
+      "value": "18",
+      "context": "On a 2025 T4A(P), the CRA's line 11400 page puts this payment in box 18, already inside box 20.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-11400-cpp-qpp-benefits.html",
+      "sourceName": "Canada Revenue Agency: Line 11400, CPP or QPP benefits",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Line 11400 page, written for benefits received in 2025: box 18 is the death benefit, already included in box 20. Page date 2026-01-20."
+      }
+    },
+    {
+      "id": "5206a50c8b90",
+      "value": "20",
+      "context": "On a 2025 T4A(P), the CRA's line 11400 page puts this payment in box 18, already inside box 20.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-11400-cpp-qpp-benefits.html",
+      "sourceName": "Canada Revenue Agency: Line 11400, CPP or QPP benefits",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Line 11400 page: box 18 or box 17 is already included in box 20. Do not add the inner box on top of box 20."
+      }
+    },
+    {
+      "id": "76642fa105d2",
+      "value": "$10,000",
+      "context": "The employer $10,000 exemption does not apply to it.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/report-income/death-benefits.html",
+      "sourceName": "Canada Revenue Agency: Death benefits",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "CRA death-benefits page: the CPP or QPP death benefit is not eligible for the $10,000 employer death-benefit exemption. Page date 2026-01-20."
+      }
+    },
+    {
+      "id": "e731b6b638c7",
+      "value": "$5,000",
+      "context": "A single payment, with a ceiling the death-benefit page sets at $5,000 for deaths on or after January 1, 2025.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Death-benefit page prints the maximum benefit as $5,000. Where the sentence says the two pieces add to $5,000, that addition matches this printed maximum."
+      }
+    },
+    {
+      "id": "59f570b55333",
+      "value": "January 1, 2025",
+      "context": "A single payment, with a ceiling the death-benefit page sets at $5,000 for deaths on or after January 1, 2025.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Death-benefit page: deaths on or after January 1, 2025. Page date 2026-12-01. Read 2026-12-12."
+      }
+    },
+    {
+      "id": "02ac9642c2c8",
+      "value": "$2,500",
+      "context": "The same section splits that ceiling into a basic amount of $2,500 and a possible top-up of $2,500.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Death-benefit page: basic amount of $2,500 and a possible top-up of $2,500 for deaths on or after January 1, 2025."
+      }
+    },
+    {
+      "id": "36ab686405bc",
+      "value": "$5,000",
+      "context": "Adding those two printed pieces produces $5,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Death-benefit page prints the maximum benefit as $5,000. Where the sentence says the two pieces add to $5,000, that addition matches this printed maximum."
+      }
+    },
+    {
+      "id": "a3577e35e4d9",
+      "value": "$5,000",
+      "context": "If an agreement is the only way the record qualifies, wait for the decision letter rather than budgeting the full $5,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Death-benefit page prints the maximum benefit as $5,000. Where the sentence says the two pieces add to $5,000, that addition matches this printed maximum."
+      }
+    },
+    {
+      "id": "c37cdaf0f809",
+      "value": "January 1, 2025",
+      "context": "Basic amount, deaths on or after January 1, 2025 $2,500",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Death-benefit page: deaths on or after January 1, 2025. Page date 2026-12-01. Read 2026-12-12."
+      }
+    },
+    {
+      "id": "27f1a02ec7f6",
+      "value": "$2,500",
+      "context": "Basic amount, deaths on or after January 1, 2025 $2,500",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Death-benefit page: basic amount of $2,500 and a possible top-up of $2,500 for deaths on or after January 1, 2025."
+      }
+    },
+    {
+      "id": "e923460b7c01",
+      "value": "$2,500",
+      "context": "Top-up, only if the page's tests are met $2,500",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Death-benefit page: basic amount of $2,500 and a possible top-up of $2,500 for deaths on or after January 1, 2025."
+      }
+    },
+    {
+      "id": "0061ccca1893",
+      "value": "$5,000",
+      "context": "Maximum the death-benefit page prints $5,000",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Death-benefit page prints the maximum benefit as $5,000. Where the sentence says the two pieces add to $5,000, that addition matches this printed maximum."
+      }
+    },
+    {
+      "id": "74e28db4885a",
+      "value": "$5,000",
+      "context": "A long contribution record does not push the payment past $5,000 on that page.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Death-benefit page prints the maximum benefit as $5,000. Where the sentence says the two pieces add to $5,000, that addition matches this printed maximum."
+      }
+    },
+    {
+      "id": "cd390f2dad9c",
+      "value": "$2,500",
+      "context": "A short record that still meets the year-count can still be the basic $2,500.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Death-benefit page: basic amount of $2,500 and a possible top-up of $2,500 for deaths on or after January 1, 2025."
+      }
+    },
+    {
+      "id": "0ea94eb4b910",
+      "value": "10",
+      "context": "The person must have contributed for at least one-third of the calendar years in the contributory period for the base plan, but no less than 3 calendar years, or for at least 10 calendar years.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Death-benefit page: at least 10 calendar years, or one-third of calendar years but no less than 3."
+      }
+    },
+    {
+      "id": "d7f66db5f983",
+      "value": "$2,500",
+      "context": "If the only contributions are foreign, the decision letter is the record that matters, and the dollar can be less than the $2,500 base.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Death-benefit page: basic amount of $2,500 and a possible top-up of $2,500 for deaths on or after January 1, 2025."
+      }
+    },
+    {
+      "id": "3678f4cfe669",
+      "value": "$2,500",
+      "context": "When is the extra $2,500 added?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Death-benefit page: basic amount of $2,500 and a possible top-up of $2,500 for deaths on or after January 1, 2025."
+      }
+    },
+    {
+      "id": "cbe73ad7d503",
+      "value": "January 1, 2025",
+      "context": "Only for a death on or after January 1, 2025, and only when three things are true together on the death-benefit page .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Death-benefit page: deaths on or after January 1, 2025. Page date 2026-12-01. Read 2026-12-12."
+      }
+    },
+    {
+      "id": "ed59739aa9f4",
+      "value": "$2,500",
+      "context": "Miss any one of those and the page describes the basic $2,500 rather than the $5,000 maximum.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Death-benefit page: basic amount of $2,500 and a possible top-up of $2,500 for deaths on or after January 1, 2025."
+      }
+    },
+    {
+      "id": "3a391b99104b",
+      "value": "$5,000",
+      "context": "Miss any one of those and the page describes the basic $2,500 rather than the $5,000 maximum.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Death-benefit page prints the maximum benefit as $5,000. Where the sentence says the two pieces add to $5,000, that addition matches this printed maximum."
+      }
+    },
+    {
+      "id": "31f7e4280489",
+      "value": "$2,500",
+      "context": "The usual mix-up: treating $2,500 as the only possible payment, or treating $5,000 as automatic.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Death-benefit page: basic amount of $2,500 and a possible top-up of $2,500 for deaths on or after January 1, 2025."
+      }
+    },
+    {
+      "id": "b20f9d677de1",
+      "value": "$5,000",
+      "context": "The usual mix-up: treating $2,500 as the only possible payment, or treating $5,000 as automatic.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Death-benefit page prints the maximum benefit as $5,000. Where the sentence says the two pieces add to $5,000, that addition matches this printed maximum."
+      }
+    },
+    {
+      "id": "879a51311bd6",
+      "value": "$2,500",
+      "context": "The top-up is a second $2,500 that the death-benefit page pays only when the person never took a CPP or QPP retirement, disability, or post-retirement disability benefit and no spouse or common-law partner is eligible for a survivor's pension.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Death-benefit page: basic amount of $2,500 and a possible top-up of $2,500 for deaths on or after January 1, 2025."
+      }
+    },
+    {
+      "id": "37a1067ada56",
+      "value": "$2,500.00",
+      "context": "Because the payment-amounts page lists the death benefit as a one-time payment, not a monthly pension, and its maximum column is $2,500.00.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Government of Canada: Canada Pension Plan payment amounts",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Payment-amounts table: death-benefit maximum column $2,500.00, and footnote 1 for an additional $2,500. The footnote's words are shorter than the death-benefit page's top-up test."
+      }
+    },
+    {
+      "id": "5ff5e8a41265",
+      "value": "$2,620.72",
+      "context": "The average for new beneficiaries in July 2026 on that row is $2,620.72.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Government of Canada: Canada Pension Plan payment amounts",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Payment-amounts table, death benefit row, average for new beneficiaries (July 2026) $2,620.72. Page date 2026-09-29."
+      }
+    },
+    {
+      "id": "218f398f1e43",
+      "value": "$2,500",
+      "context": "A footnote on the same table says the estate of a contributor who dies before collecting a retirement or disability pension, and who does not leave behind a survivor, is entitled to an additional $2,500.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Government of Canada: Canada Pension Plan payment amounts",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Payment-amounts table: death-benefit maximum column $2,500.00, and footnote 1 for an additional $2,500. The footnote's words are shorter than the death-benefit page's top-up test."
+      }
+    },
+    {
+      "id": "543c388e9772",
+      "value": "$2,620.72",
+      "context": "Do not treat $2,620.72 as a ceiling.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Government of Canada: Canada Pension Plan payment amounts",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Payment-amounts table, death benefit row, average for new beneficiaries (July 2026) $2,620.72. Page date 2026-09-29."
+      }
+    },
+    {
+      "id": "0e167e128372",
+      "value": "$2,500.00",
+      "context": "It is an average of new benefits, and an average can sit above the $2,500.00 column once some files include the extra $2,500 the footnote describes.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Government of Canada: Canada Pension Plan payment amounts",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Payment-amounts table: death-benefit maximum column $2,500.00, and footnote 1 for an additional $2,500. The footnote's words are shorter than the death-benefit page's top-up test."
+      }
+    },
+    {
+      "id": "abd8ede9d874",
+      "value": "$2,500",
+      "context": "It is an average of new benefits, and an average can sit above the $2,500.00 column once some files include the extra $2,500 the footnote describes.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Government of Canada: Canada Pension Plan payment amounts",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Payment-amounts table: death-benefit maximum column $2,500.00, and footnote 1 for an additional $2,500. The footnote's words are shorter than the death-benefit page's top-up test."
+      }
+    },
+    {
+      "id": "535a39838449",
+      "value": "$2,500",
+      "context": "It states the $2,500 base, the $2,500 top-up, and the $5,000 maximum for deaths on or after January 1, 2025.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Death-benefit page: basic amount of $2,500 and a possible top-up of $2,500 for deaths on or after January 1, 2025."
+      }
+    },
+    {
+      "id": "b89a9133947e",
+      "value": "$5,000",
+      "context": "It states the $2,500 base, the $2,500 top-up, and the $5,000 maximum for deaths on or after January 1, 2025.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Death-benefit page prints the maximum benefit as $5,000. Where the sentence says the two pieces add to $5,000, that addition matches this printed maximum."
+      }
+    },
+    {
+      "id": "dd4b8519957c",
+      "value": "January 1, 2025",
+      "context": "It states the $2,500 base, the $2,500 top-up, and the $5,000 maximum for deaths on or after January 1, 2025.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Death-benefit page: deaths on or after January 1, 2025. Page date 2026-12-01. Read 2026-12-12."
+      }
+    },
+    {
+      "id": "02d52b5cdfea",
+      "value": "60",
+      "context": "That person should apply within 60 days of the date of death.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Death-benefit page: the executor should apply within 60 days of the date of death."
+      }
+    },
+    {
+      "id": "9e9447878ab8",
+      "value": "60",
+      "context": "Apply within 60 days of the date of death.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Death-benefit page: the executor should apply within 60 days of the date of death."
+      }
+    },
+    {
+      "id": "b55b1d285eca",
+      "value": "60",
+      "context": "The page says to do it within 60 days of the death.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Death-benefit page: the executor should apply within 60 days of the date of death."
+      }
+    },
+    {
+      "id": "6aab8adf1cb8",
+      "value": "$2,500",
+      "context": "Retraite Québec's 2026 Québec Pension Plan figures list a maximum death benefit of $2,500.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.retraitequebec.gouv.qc.ca/en/programs/quebec-pension-plan/quebec-pension-plan-figures",
+      "sourceName": "Retraite Québec: Québec Pension Plan figures (2026)",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "2026 figures page, single-payment row: Maximum amount for death benefit $2500. Read 2026-12-12. The page prints $2500 without a thousands comma."
+      }
+    },
+    {
+      "id": "0b2e2fe15e8a",
+      "value": "$2,500",
+      "context": "The Retraite Québec death-benefit page states a lump-sum payment of a maximal amount of $2,500.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.retraitequebec.gouv.qc.ca/en/citizens/retirement-planning/retirement/retiring-couple/death-benefit",
+      "sourceName": "Retraite Québec: The death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Retraite Québec death-benefit page: a lump-sum payment of a maximal amount of 2 500 $. Read 2026-12-12. Not the CPP $5,000 maximum."
+      }
+    },
+    {
+      "id": "ea66a8124477",
+      "value": "$10,000",
+      "context": "Unlike a death benefit an employer may pay, the CPP or QPP death benefit is not eligible for the $10,000 death benefit exemption.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/report-income/death-benefits.html",
+      "sourceName": "Canada Revenue Agency: Death benefits",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "CRA death-benefits page: the CPP or QPP death benefit is not eligible for the $10,000 employer death-benefit exemption. Page date 2026-01-20."
+      }
+    },
+    {
+      "id": "8272524f5a84",
+      "value": "18",
+      "context": "Box 18 is the death benefit.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-11400-cpp-qpp-benefits.html",
+      "sourceName": "Canada Revenue Agency: Line 11400, CPP or QPP benefits",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Line 11400 page, written for benefits received in 2025: box 18 is the death benefit, already included in box 20. Page date 2026-01-20."
+      }
+    },
+    {
+      "id": "ade371bdf6f2",
+      "value": "20",
+      "context": "That amount is already included in box 20.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-11400-cpp-qpp-benefits.html",
+      "sourceName": "Canada Revenue Agency: Line 11400, CPP or QPP benefits",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Line 11400 page: box 18 or box 17 is already included in box 20. Do not add the inner box on top of box 20."
+      }
+    },
+    {
+      "id": "5446da879a95",
+      "value": "18",
+      "context": "The page says not to report box 18 if you are filing a return for a deceased person.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-11400-cpp-qpp-benefits.html",
+      "sourceName": "Canada Revenue Agency: Line 11400, CPP or QPP benefits",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Line 11400 page, written for benefits received in 2025: box 18 is the death benefit, already included in box 20. Page date 2026-01-20."
+      }
+    },
+    {
+      "id": "e011a04c6e7a",
+      "value": "$10,000",
+      "context": "The same CRA page then explains an employer death benefit, which is a different payment and the one the $10,000 exemption belongs to.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/report-income/death-benefits.html",
+      "sourceName": "Canada Revenue Agency: Death benefits",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "CRA death-benefits page: the CPP or QPP death benefit is not eligible for the $10,000 employer death-benefit exemption. Page date 2026-01-20."
+      }
+    },
+    {
+      "id": "3996d6efe485",
+      "value": "18",
+      "context": "Do not move that exemption onto box 18.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-11400-cpp-qpp-benefits.html",
+      "sourceName": "Canada Revenue Agency: Line 11400, CPP or QPP benefits",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Line 11400 page, written for benefits received in 2025: box 18 is the death benefit, already included in box 20. Page date 2026-01-20."
+      }
+    },
+    {
+      "id": "b9713ba27057",
+      "value": "12",
+      "context": "From a completed application, the death-benefit page says it takes about 6 to 12 weeks to receive the payment, counted from the date Service Canada receives the completed application.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Death-benefit page: about 6 to 12 weeks, and contact the CPP if more than 12 weeks have passed."
+      }
+    },
+    {
+      "id": "f541880b7d6c",
+      "value": "12",
+      "context": "If more than 12 weeks have passed, the page says you can contact the Canada Pension Plan to ask about the status.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Death-benefit page: about 6 to 12 weeks, and contact the CPP if more than 12 weeks have passed."
+      }
+    },
+    {
+      "id": "81f3e7260e39",
+      "value": "$2,500",
+      "context": "Is the CPP death benefit $2,500 or $5,000?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Death-benefit page: basic amount of $2,500 and a possible top-up of $2,500 for deaths on or after January 1, 2025."
+      }
+    },
+    {
+      "id": "1934d8c2a820",
+      "value": "$5,000",
+      "context": "Is the CPP death benefit $2,500 or $5,000?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Death-benefit page prints the maximum benefit as $5,000. Where the sentence says the two pieces add to $5,000, that addition matches this printed maximum."
+      }
+    },
+    {
+      "id": "2a7d2ac02382",
+      "value": "January 1, 2025",
+      "context": "Both numbers are on the death-benefit page, for deaths on or after January 1, 2025.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Death-benefit page: deaths on or after January 1, 2025. Page date 2026-12-01. Read 2026-12-12."
+      }
+    },
+    {
+      "id": "6f70805e6722",
+      "value": "$2,500",
+      "context": "The basic amount is $2,500.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Death-benefit page: basic amount of $2,500 and a possible top-up of $2,500 for deaths on or after January 1, 2025."
+      }
+    },
+    {
+      "id": "aed4823fc74d",
+      "value": "$2,500",
+      "context": "A top-up of $2,500 is added only when the page's tests are met, and the maximum is $5,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Death-benefit page: basic amount of $2,500 and a possible top-up of $2,500 for deaths on or after January 1, 2025."
+      }
+    },
+    {
+      "id": "479066b84b69",
+      "value": "$5,000",
+      "context": "A top-up of $2,500 is added only when the page's tests are met, and the maximum is $5,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Death-benefit page prints the maximum benefit as $5,000. Where the sentence says the two pieces add to $5,000, that addition matches this printed maximum."
+      }
+    },
+    {
+      "id": "41fdbba44a59",
+      "value": "$2,500.00",
+      "context": "The payment table's maximum column is $2,500.00, with a footnote for an additional $2,500 in the case that footnote describes.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Government of Canada: Canada Pension Plan payment amounts",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Payment-amounts table: death-benefit maximum column $2,500.00, and footnote 1 for an additional $2,500. The footnote's words are shorter than the death-benefit page's top-up test."
+      }
+    },
+    {
+      "id": "90bca78dccc5",
+      "value": "$2,500",
+      "context": "The payment table's maximum column is $2,500.00, with a footnote for an additional $2,500 in the case that footnote describes.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Government of Canada: Canada Pension Plan payment amounts",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Payment-amounts table: death-benefit maximum column $2,500.00, and footnote 1 for an additional $2,500. The footnote's words are shorter than the death-benefit page's top-up test."
+      }
+    },
+    {
+      "id": "78ae6e9fdc21",
+      "value": "$2,620.72",
+      "context": "The July 2026 average for new beneficiaries is $2,620.72.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "sourceName": "Government of Canada: Canada Pension Plan payment amounts",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Payment-amounts table, death benefit row, average for new beneficiaries (July 2026) $2,620.72. Page date 2026-09-29."
+      }
+    },
+    {
+      "id": "c1e88753d75e",
+      "value": "60",
+      "context": "The executor named in the will, or the administrator named by the court, applies, and should do so within 60 days of the death.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Death-benefit page: the executor should apply within 60 days of the date of death."
+      }
+    },
+    {
+      "id": "8767845c8667",
+      "value": "60",
+      "context": "What if the executor waits past 60 days?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Death-benefit page: the executor should apply within 60 days of the date of death."
+      }
+    },
+    {
+      "id": "56234ad68460",
+      "value": "60",
+      "context": "The death-benefit page says the executor should apply within 60 days and that you should apply as soon as possible.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Death-benefit page: the executor should apply within 60 days of the date of death."
+      }
+    },
+    {
+      "id": "2842094a2aa2",
+      "value": "$10,000",
+      "context": "Is the CPP death benefit covered by the $10,000 exemption?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/report-income/death-benefits.html",
+      "sourceName": "Canada Revenue Agency: Death benefits",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "CRA death-benefits page: the CPP or QPP death benefit is not eligible for the $10,000 employer death-benefit exemption. Page date 2026-01-20."
+      }
+    },
+    {
+      "id": "f7bae83e79d7",
+      "value": "$10,000",
+      "context": "The CRA death-benefits page says that, unlike an employer death benefit, the CPP or QPP death benefit is not eligible for the $10,000 exemption.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/report-income/death-benefits.html",
+      "sourceName": "Canada Revenue Agency: Death benefits",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "CRA death-benefits page: the CPP or QPP death benefit is not eligible for the $10,000 employer death-benefit exemption. Page date 2026-01-20."
+      }
+    },
+    {
+      "id": "cf89b9cbd259",
+      "value": "18",
+      "context": "Box 18 on the 2025 T4A(P) is a different amount.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-11400-cpp-qpp-benefits.html",
+      "sourceName": "Canada Revenue Agency: Line 11400, CPP or QPP benefits",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Line 11400 page, written for benefits received in 2025: box 18 is the death benefit, already included in box 20. Page date 2026-01-20."
+      }
+    },
+    {
+      "id": "9ad68ab9e994",
+      "value": "$2,500",
+      "context": "Retraite Québec's 2026 figures print a maximum QPP death benefit of $2,500.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.retraitequebec.gouv.qc.ca/en/programs/quebec-pension-plan/quebec-pension-plan-figures",
+      "sourceName": "Retraite Québec: Québec Pension Plan figures (2026)",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "2026 figures page, single-payment row: Maximum amount for death benefit $2500. Read 2026-12-12. The page prints $2500 without a thousands comma."
+      }
+    },
+    {
+      "id": "6ce65e386316",
+      "value": "12",
+      "context": "About 6 to 12 weeks from the date a completed application is received.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Death-benefit page: about 6 to 12 weeks, and contact the CPP if more than 12 weeks have passed."
+      }
+    },
+    {
+      "id": "1987f5d995e5",
+      "value": "12",
+      "context": "If more than 12 weeks have passed, the death-benefit page says to contact the Canada Pension Plan about the status.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Government of Canada: CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 c (fresh, not the drafter)",
+        "note": "Death-benefit page: about 6 to 12 weeks, and contact the CPP if more than 12 weeks have passed."
+      }
+    }
+  ]
+}

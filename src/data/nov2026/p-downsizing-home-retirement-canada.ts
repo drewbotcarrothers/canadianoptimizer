@@ -164,7 +164,7 @@ const content = `<div class="container">
         <a href="/ebooks/retirement-guide/" class="cta-button">Get the Retirement Guide — $29 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/principal-residence-exemption-canada/">Principal residence exemption: the designation and the formula</a> &middot; <a href="/blog/rrif-minimum-only-mistake/">The RRIF minimum and the OAS math</a> &middot; <a href="/blog/seniors-tax-credits-canada/">Tax credits for seniors</a> &middot; <a href="/blog/reverse-mortgage-canada/">Reverse mortgages, if selling is not the plan</a></p>
+    <p><strong>Related:</strong> <a href="/blog/home-accessibility-tax-credit-canada/">Home accessibility tax credit: what qualifies and what the cap is worth</a> &middot; <a href="/blog/principal-residence-exemption-canada/">Principal residence exemption: the designation and the formula</a> &middot; <a href="/blog/rrif-minimum-only-mistake/">The RRIF minimum and the OAS math</a> &middot; <a href="/blog/seniors-tax-credits-canada/">Tax credits for seniors</a> &middot; <a href="/blog/reverse-mortgage-canada/">Reverse mortgages, if selling is not the plan</a></p>
 
     ${batchFooter(D, 'Real Estate', disclaimer)}
 

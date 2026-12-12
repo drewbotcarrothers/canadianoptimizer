@@ -1,0 +1,23 @@
+{
+  "slug": "northern-residents-deductions-canada",
+  "title": "Northern Residents Deductions: Residency and Travel Amounts Explained",
+  "family": "core",
+  "category": "taxes",
+  "subcategory": "credits-deductions",
+  "targetQuery": "northern residents deduction",
+  "secondaryQueries": [
+    "northern residents deduction zone A zone B",
+    "form T2222 residency amount",
+    "northern residents standard travel amount"
+  ],
+  "infoGain": "A labelled full-year illustration. A zone A resident of Yellowknife who alone claims the basic amount has a 2025 residency deduction of $8,030. A zone B resident of Vanrena, on the same facts, has $4,015.",
+  "money": false,
+  "offers": [],
+  "ebook": "tax-guide",
+  "publishDate": "2026-12-12",
+  "agentChecks": {
+    "2a": { "pass": true, "by": "cloud checker 2026-12-12 a (fresh)", "on": "2026-12-12", "note": "The opening states zone A and zone B daily amounts for the 2025 tax year and the six-month rule. Each question heading (zones, six months, residency, the full-year illustration, travel, the standard amount, Form T2222, receipts) and each FAQ answer opens with the answer, including that 2026 daily amounts are not published." },
+    "4a": { "pass": true, "by": "cloud checker 2026-12-12 a (fresh)", "on": "2026-12-12", "note": "No invented quotes, tests, or first-person experience. The Yellowknife and Vanrena full-year results are labelled illustrations. 365 is the 2025 calendar, not a CRA day count. Byline is Andrew." },
+    "6a": { "pass": true, "by": "cloud checker 2026-12-12 a (fresh)", "on": "2026-12-12", "note": "Not a money page. No offer markers, no picks, no affiliate disclosure needed. Ebook CTA is the live Tax Guide." }
+  }
+}
