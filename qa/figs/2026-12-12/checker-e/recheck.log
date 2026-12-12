@@ -1,0 +1,26 @@
+=== personal line of credit illustration ===
+8% 30-day interest 52.60
+20% 30-day interest 131.51
+gap 78.91
+12 x 8% block 631.20
+2% of balance 160.00
+=== car loan vs lease illustration ===
+financed 33900.00
+loan payment 796.14
+loan total 38214.72
+loan interest 4314.72
+depreciation 250.00
+average-capital finance 120.00
+pre-tax lease 370.00
+lease payment with HST 418.10
+lease payments total 20068.80
+buyout 20340.00
+lease then buy 40408.80
+lease-then-buy minus loan 2194.08
+finance over term 5760.00
+=== Revenu Quebec lease example (page prints these; recompute the rounding) ===
+cost 7000 pre 145.83 gst 7.29 qst 14.55 monthly 167.67
+ALL ILLUSTRATION ASSERTIONS PASSED
+Lease finance line is average capital: (price + residual) / 2 * annual / 12.
+It is not a money factor and not a declining-balance amortization.
+365-day divisor is an illustration assumption. FCAC prints daily balance, not 365.

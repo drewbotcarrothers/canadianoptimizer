@@ -17,8 +17,8 @@
   "ebook": "tax-guide",
   "publishDate": "2026-12-12",
   "agentChecks": {
-    "2a": { "pass": true, "by": "drafter a", "on": "2026-12-12", "note": "Direct answer and each question heading open with the answer." },
-    "4a": { "pass": true, "by": "drafter a", "on": "2026-12-12", "note": "No invented quotes, experience, or dealer rates. FCAC's term table is cited as FCAC's own example." },
-    "6a": { "pass": null, "by": "", "on": "", "note": "Not a money page." }
+    "2a": { "pass": true, "by": "cloud checker 2026-12-12 e (fresh)", "on": "2026-12-12", "note": "Direct answer is the opening paragraph. Each question H2 and FAQ opens with the answer." },
+    "4a": { "pass": true, "by": "cloud checker 2026-12-12 e (fresh)", "on": "2026-12-12", "note": "No invented quotes, experience, or dealer rates. FCAC's $25,000 table and Revenu Québec's lease table are cited as those pages' examples. The $30,000 comparison is a labelled illustration, not a money factor." },
+    "6a": { "pass": null, "by": "cloud checker 2026-12-12 e (fresh)", "on": "2026-12-12", "note": "Not a money page. No offers and no dealer rate." }
   }
 }
