@@ -808,8 +808,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with wills and powers of attorney, then probate fees by province and tax-efficient wealth transfer. The guides explain beneficiary and successor designations, what happens to registered accounts at death, and the digital assets people forget. Probate rules link to each province's own page.",
       "Estate law is provincial and personal, so each guide says when to see a lawyer or notary for your own will.",
     ],
-    decisions: ["Do I have the right will and powers of attorney?", "How much probate will my estate pay?", "What happens to my RRSP or RRIF when I die?", "How do I pass on wealth tax-efficiently?"],
-    startHere: ["estate-planning-wills-poa", "rrsp-at-death-canada", "probate-fees-by-province-canada", "tax-efficient-wealth-transfer", "retirement-legacy-digital-assets"],
+    decisions: ["Do I have the right will and powers of attorney?", "What is a power of attorney called in my province?", "What does an executor have to file, and by when?", "How much probate will my estate pay?", "What happens to my RRSP or RRIF when I die?", "How do I pass on wealth tax-efficiently?"],
+    startHere: ["power-of-attorney-canada-guide", "executor-duties-canada", "estate-planning-wills-poa", "rrsp-at-death-canada", "probate-fees-by-province-canada", "tax-efficient-wealth-transfer", "retirement-legacy-digital-assets"],
   },
   "retirement/early-retirement": {
     intro: [

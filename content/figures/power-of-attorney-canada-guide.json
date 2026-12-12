@@ -1,0 +1,310 @@
+{
+  "slug": "power-of-attorney-canada-guide",
+  "publishDate": "2026-12-12",
+  "figures": [
+    {
+      "id": "802ea2a7c37a",
+      "value": "13",
+      "context": "The 13 government sources do not share one title.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "Count of the province and territory rows in the table: 10 provinces plus 3 territories. Independent count in recheck.py."
+      }
+    },
+    {
+      "id": "0bf6aee4ac40",
+      "value": "18",
+      "context": "You must be at least 18.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/make-power-attorney",
+      "sourceName": "Ontario make a power of attorney",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states 18 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "c2b8fa254a99",
+      "value": "16",
+      "context": "You must be at least 16.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/make-power-attorney",
+      "sourceName": "Ontario make a power of attorney, personal care age",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states 16 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "275084ff5447",
+      "value": "October 14, 2025",
+      "context": "The page's update line is October 14, 2025.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/make-power-attorney",
+      "sourceName": "Ontario page update line",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states October 14, 2025 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "22d970ddbf6d",
+      "value": "June 19, 2026",
+      "context": "The page says it was last updated on June 19, 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/health/managing-your-health/incapacity-planning",
+      "sourceName": "BC incapacity planning last updated",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states June 19, 2026 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "6c6d902dfeb8",
+      "value": "18",
+      "context": "Both say age 18.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/enduring-power-of-attorney",
+      "sourceName": "Alberta enduring power of attorney and personal directive pages",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states 18 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "377f89d1fb5e",
+      "value": "18",
+      "context": "The grantor must be at least 18 and mentally competent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.saskatchewan.ca/residents/justice-crime-and-the-law/power-of-attorney-guardianship-and-trusts/powers-of-attorney-for-adults",
+      "sourceName": "Saskatchewan powers of attorney for adults",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states 18 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "bf8b759cb0e7",
+      "value": "23",
+      "context": "The page's update line is 23 f\u00e9vrier 2023.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.quebec.ca/justice-et-etat-civil/protection-legale/mandat-de-protection",
+      "sourceName": "Quebec mandat de protection update line, 23 f\u00e9vrier 2023",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states 23 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "88005c1ef86a",
+      "value": "18",
+      "context": "An adult is a person 18 or older.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.princeedwardisland.ca/sites/default/files/6665/P-16-1-Powers%20of%20Attorney%20and%20Personal%20Directives%20Act.pdf",
+      "sourceName": "PEI Powers of Attorney and Personal Directives Act",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states 18 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "6c4b9e6b98ce",
+      "value": "March 30, 2026",
+      "context": "The consolidation says it is current to March 30, 2026 and is not the official print.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.princeedwardisland.ca/sites/default/files/6665/P-16-1-Powers%20of%20Attorney%20and%20Personal%20Directives%20Act.pdf",
+      "sourceName": "PEI consolidation current-to line",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states March 30, 2026 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "195614def745",
+      "value": "19",
+      "context": "The attorney must be 19 or older.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.assembly.nl.ca/legislation/sr/statutes/e11.htm",
+      "sourceName": "Newfoundland and Labrador statute",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states 19 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "b2b5810426aa",
+      "value": "19",
+      "context": "It can give instructions, name a substitute decision-maker who is at least 19, or both.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.assembly.nl.ca/legislation/sr/statutes/a04-1.htm",
+      "sourceName": "Newfoundland and Labrador statute",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states 19 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "a66d4a4ec6b2",
+      "value": "19",
+      "context": "Yukon.ca says you should have one if you are over 19 and mentally capable.",
+      "kind": "sourced",
+      "sourceUrl": "https://yukon.ca/en/enduring-power-of-attorney",
+      "sourceName": "Yukon enduring power of attorney",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states 19 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "73e73952af5f",
+      "value": "March 30, 2026",
+      "context": "Yukon: Enduring power of attorney , updated March 30, 2026, and Yukon: Advance directives , updated April 10, 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://yukon.ca/en/enduring-power-of-attorney",
+      "sourceName": "Yukon enduring power of attorney page update",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states March 30, 2026 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "f144b5ffe3bf",
+      "value": "April 10, 2026",
+      "context": "Yukon: Enduring power of attorney , updated March 30, 2026, and Yukon: Advance directives , updated April 10, 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://yukon.ca/en/advance-directives",
+      "sourceName": "Yukon advance directives updated",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states April 10, 2026 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "8cad5d5dfc2f",
+      "value": "19",
+      "context": "Anyone 19 or older may make one.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.hss.gov.nt.ca/en/services/personal-directives",
+      "sourceName": "Northwest Territories personal directives",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states 19 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "3e8a98e384b9",
+      "value": "19",
+      "context": "The donor must be 19.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.nunavutlegislation.ca/en/file-download/download/public/275",
+      "sourceName": "Nunavut Powers of Attorney Act consolidation",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states 19 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "fa1d2e0be368",
+      "value": "February 17, 2013",
+      "context": "The download says it is current to February 17, 2013.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.nunavutlegislation.ca/en/file-download/download/public/275",
+      "sourceName": "Nunavut Powers of Attorney Act consolidation download",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The download prints Current to: February 17, 2013. Read on 2026-12-12. The HTML consolidation page, separately, says the text is not up to date."
+      }
+    },
+    {
+      "id": "2169ccc4b2bf",
+      "value": "February 17, 2013",
+      "context": "That download says it is current to February 17, 2013.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.nunavutlegislation.ca/en/file-download/download/public/275",
+      "sourceName": "Nunavut Powers of Attorney Act consolidation download",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The download prints Current to: February 17, 2013. Read on 2026-12-12. The HTML consolidation page, separately, says the text is not up to date."
+      }
+    }
+  ]
+}

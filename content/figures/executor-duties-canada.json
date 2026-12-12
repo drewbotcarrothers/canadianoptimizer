@@ -1,0 +1,1622 @@
+{
+  "slug": "executor-duties-canada",
+  "publishDate": "2026-12-12",
+  "figures": [
+    {
+      "id": "0c343e0e76eb",
+      "value": "January 1",
+      "context": "For a 2026 death from January 1 to October 31, the CRA filing page sets the final T1 at April 30, 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/filing-deadlines.html",
+      "sourceName": "CRA filing and payment due dates",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states January 1 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "2b0fdf4b5b4f",
+      "value": "October 31",
+      "context": "For a 2026 death from January 1 to October 31, the CRA filing page sets the final T1 at April 30, 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/filing-deadlines.html",
+      "sourceName": "CRA filing and payment due dates",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states October 31 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "12530eea952e",
+      "value": "April 30, 2027",
+      "context": "For a 2026 death from January 1 to October 31, the CRA filing page sets the final T1 at April 30, 2027.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "April 30 of the year after a 2026 death in the January 1 to October 31 band, which is also the unmoved payment date. Independent arithmetic in recheck.py."
+      }
+    },
+    {
+      "id": "c9280f4d41a1",
+      "value": "April 30, 2027",
+      "context": "For a 2026 death with no business, the final T1 is due April 30, 2027 if the death fell from January 1 to October 31, and six months after the death, on the same calendar day, if it fell from November 1 to December 31.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "April 30 of the year after a 2026 death in the January 1 to October 31 band, which is also the unmoved payment date. Independent arithmetic in recheck.py."
+      }
+    },
+    {
+      "id": "ce26834f000a",
+      "value": "January 1",
+      "context": "For a 2026 death with no business, the final T1 is due April 30, 2027 if the death fell from January 1 to October 31, and six months after the death, on the same calendar day, if it fell from November 1 to December 31.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/filing-deadlines.html",
+      "sourceName": "CRA filing and payment due dates",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states January 1 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "a83638ec192b",
+      "value": "October 31",
+      "context": "For a 2026 death with no business, the final T1 is due April 30, 2027 if the death fell from January 1 to October 31, and six months after the death, on the same calendar day, if it fell from November 1 to December 31.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/filing-deadlines.html",
+      "sourceName": "CRA filing and payment due dates",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states October 31 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "e8670a481fa9",
+      "value": "November 1",
+      "context": "For a 2026 death with no business, the final T1 is due April 30, 2027 if the death fell from January 1 to October 31, and six months after the death, on the same calendar day, if it fell from November 1 to December 31.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/filing-deadlines.html",
+      "sourceName": "CRA filing and payment due dates",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states November 1 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "dff0735a7434",
+      "value": "December 31",
+      "context": "For a 2026 death with no business, the final T1 is due April 30, 2027 if the death fell from January 1 to October 31, and six months after the death, on the same calendar day, if it fell from November 1 to December 31.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/filing-deadlines.html",
+      "sourceName": "CRA filing and payment due dates",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states December 31 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "1f7a0d036f8e",
+      "value": "January 1, 2025",
+      "context": "Service Canada's death benefit page says that for deaths on or after January 1, 2025 the benefit is a basic amount of $2,500 plus a possible top-up of $2,500, and that the maximum is $5,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Service Canada CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states January 1, 2025 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "c9005d0ef185",
+      "value": "$2,500",
+      "context": "Service Canada's death benefit page says that for deaths on or after January 1, 2025 the benefit is a basic amount of $2,500 plus a possible top-up of $2,500, and that the maximum is $5,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Service Canada CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states $2,500 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "50254cac9f5c",
+      "value": "$2,500,",
+      "context": "Service Canada's death benefit page says that for deaths on or after January 1, 2025 the benefit is a basic amount of $2,500 plus a possible top-up of $2,500, and that the maximum is $5,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Service Canada CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states $2,500, for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "3f92e65e1e64",
+      "value": "$5,000",
+      "context": "Service Canada's death benefit page says that for deaths on or after January 1, 2025 the benefit is a basic amount of $2,500 plus a possible top-up of $2,500, and that the maximum is $5,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Service Canada CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states $5,000 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "bf992b712314",
+      "value": "60",
+      "context": "If an estate exists, the executor or the court-named administrator applies, and the page says the executor should apply within 60 days of the death.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Service Canada CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states 60 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "a2fca000a5f3",
+      "value": "12",
+      "context": "A complete application takes approximately 6 to 12 weeks.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Service Canada CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states 12 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "08592cb71539",
+      "value": "10",
+      "context": "The contributor test on that page is at least one-third of the calendar years in the contributory period for the base CPP, and not fewer than 3 calendar years, or 10 calendar years.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Service Canada CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states 10 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "889c3dc4d66e",
+      "value": "28",
+      "context": "Represent someone who died says documents are generally processed 28 business days from the day they are received.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/represent-deceased.html",
+      "sourceName": "CRA represent someone who died, 28 business days",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states 28 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "203a0131a96e",
+      "value": "January 1",
+      "context": "The split the CRA prints is January 1 to October 31, versus November 1 to December 31.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/filing-deadlines.html",
+      "sourceName": "CRA filing and payment due dates",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states January 1 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "9b23a07e1d3a",
+      "value": "October 31",
+      "context": "The split the CRA prints is January 1 to October 31, versus November 1 to December 31.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/filing-deadlines.html",
+      "sourceName": "CRA filing and payment due dates",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states October 31 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "e483ea2e3ed7",
+      "value": "November 1",
+      "context": "The split the CRA prints is January 1 to October 31, versus November 1 to December 31.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/filing-deadlines.html",
+      "sourceName": "CRA filing and payment due dates",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states November 1 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "0eb9645b79aa",
+      "value": "December 31",
+      "context": "The split the CRA prints is January 1 to October 31, versus November 1 to December 31.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/filing-deadlines.html",
+      "sourceName": "CRA filing and payment due dates",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states December 31 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "464e65457401",
+      "value": "April 30",
+      "context": "Filing and payment due dates says the final return, and any balance, is due on April 30 of the year following the death in the first band, and six months after the death, on the same calendar day, in the second band.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/filing-deadlines.html",
+      "sourceName": "CRA filing and payment due dates",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states April 30 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "1b1f6fed4cbb",
+      "value": "June 15",
+      "context": "If the person who died, or a spouse or common-law partner who lived with them, was operating a business, the filing date moves to June 15 of the following year when the death falls from January 1 to December 15, or to six months after the death when it falls from December 16 to December 31.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/filing-deadlines.html",
+      "sourceName": "CRA filing and payment due dates",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states June 15 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "ca069fce3594",
+      "value": "January 1",
+      "context": "If the person who died, or a spouse or common-law partner who lived with them, was operating a business, the filing date moves to June 15 of the following year when the death falls from January 1 to December 15, or to six months after the death when it falls from December 16 to December 31.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/filing-deadlines.html",
+      "sourceName": "CRA filing and payment due dates",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states January 1 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "fef1f836ff72",
+      "value": "December 15",
+      "context": "If the person who died, or a spouse or common-law partner who lived with them, was operating a business, the filing date moves to June 15 of the following year when the death falls from January 1 to December 15, or to six months after the death when it falls from December 16 to December 31.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/filing-deadlines.html",
+      "sourceName": "CRA filing and payment due dates",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states December 15 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "9004a595f08c",
+      "value": "December 16",
+      "context": "If the person who died, or a spouse or common-law partner who lived with them, was operating a business, the filing date moves to June 15 of the following year when the death falls from January 1 to December 15, or to six months after the death when it falls from December 16 to December 31.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/filing-deadlines.html",
+      "sourceName": "CRA filing and payment due dates",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states December 16 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "eb5131ffdbe9",
+      "value": "December 31",
+      "context": "If the person who died, or a spouse or common-law partner who lived with them, was operating a business, the filing date moves to June 15 of the following year when the death falls from January 1 to December 15, or to six months after the death when it falls from December 16 to December 31.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/filing-deadlines.html",
+      "sourceName": "CRA filing and payment due dates",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states December 31 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "0f4291f30ded",
+      "value": "April 8",
+      "context": "Worked dates for two 2026 deaths, using only the CRA rules above: an April 8 death with no business has a final T1 due April 30, 2027, and a December 9 death is due June 9, 2027.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "Labelled example date of death in the example box. The post calls it an example. It is not a CRA statistic."
+      }
+    },
+    {
+      "id": "b54cfa546de7",
+      "value": "April 30, 2027",
+      "context": "Worked dates for two 2026 deaths, using only the CRA rules above: an April 8 death with no business has a final T1 due April 30, 2027, and a December 9 death is due June 9, 2027.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "April 30 of the year after a 2026 death in the January 1 to October 31 band, which is also the unmoved payment date. Independent arithmetic in recheck.py."
+      }
+    },
+    {
+      "id": "0aaef1a50055",
+      "value": "December 9",
+      "context": "Worked dates for two 2026 deaths, using only the CRA rules above: an April 8 death with no business has a final T1 due April 30, 2027, and a December 9 death is due June 9, 2027.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "Labelled example date of death in the example box. The post calls it an example. It is not a CRA statistic."
+      }
+    },
+    {
+      "id": "aa1b988f448d",
+      "value": "June 9, 2027",
+      "context": "Worked dates for two 2026 deaths, using only the CRA rules above: an April 8 death with no business has a final T1 due April 30, 2027, and a December 9 death is due June 9, 2027.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "December 9, 2026 plus six calendar months, same day. CRA November 1 to December 31 rule. Independent arithmetic in recheck.py."
+      }
+    },
+    {
+      "id": "858fde3eafae",
+      "value": "December 9",
+      "context": "If either person, or a spouse who lived with them, was operating a business, the December 9 return can be filed until June 15, 2027, while the balance is still due June 9, 2027.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "Labelled example date of death in the example box. The post calls it an example. It is not a CRA statistic."
+      }
+    },
+    {
+      "id": "f0a84220a328",
+      "value": "June 15, 2027",
+      "context": "If either person, or a spouse who lived with them, was operating a business, the December 9 return can be filed until June 15, 2027, while the balance is still due June 9, 2027.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "June 15 of the year after a 2026 death on or before December 15, when a business was operating. The page prints June 15 of the following year. Independent arithmetic in recheck.py."
+      }
+    },
+    {
+      "id": "a31055aab2c0",
+      "value": "June 9, 2027",
+      "context": "If either person, or a spouse who lived with them, was operating a business, the December 9 return can be filed until June 15, 2027, while the balance is still due June 9, 2027.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "December 9, 2026 plus six calendar months, same day. CRA November 1 to December 31 rule. Independent arithmetic in recheck.py."
+      }
+    },
+    {
+      "id": "71537b4a2835",
+      "value": "April 8, 2026",
+      "context": "April 8, 2026 stands in for a death from January 1 to October 31.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "Labelled example date of death in the example box. The post calls it an example. It is not a CRA statistic."
+      }
+    },
+    {
+      "id": "8d9d5dc5276b",
+      "value": "January 1",
+      "context": "April 8, 2026 stands in for a death from January 1 to October 31.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/filing-deadlines.html",
+      "sourceName": "CRA filing and payment due dates",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states January 1 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "c67ee62daf37",
+      "value": "October 31",
+      "context": "April 8, 2026 stands in for a death from January 1 to October 31.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/filing-deadlines.html",
+      "sourceName": "CRA filing and payment due dates",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states October 31 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "f48cb31a606a",
+      "value": "December 9, 2026",
+      "context": "December 9, 2026 stands in for a death from November 1 to December 31, and it is also on or before December 15, so the business filing rule and the payment rule land on different days.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "Labelled example date of death in the example box. The post calls it an example. It is not a CRA statistic."
+      }
+    },
+    {
+      "id": "332e2548c9a0",
+      "value": "November 1",
+      "context": "December 9, 2026 stands in for a death from November 1 to December 31, and it is also on or before December 15, so the business filing rule and the payment rule land on different days.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/filing-deadlines.html",
+      "sourceName": "CRA filing and payment due dates",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states November 1 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "3e4e3872410f",
+      "value": "December 31",
+      "context": "December 9, 2026 stands in for a death from November 1 to December 31, and it is also on or before December 15, so the business filing rule and the payment rule land on different days.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/filing-deadlines.html",
+      "sourceName": "CRA filing and payment due dates",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states December 31 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "4ceb4f31dc00",
+      "value": "December 15",
+      "context": "December 9, 2026 stands in for a death from November 1 to December 31, and it is also on or before December 15, so the business filing rule and the payment rule land on different days.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/filing-deadlines.html",
+      "sourceName": "CRA filing and payment due dates",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states December 15 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "93fbff9cd03f",
+      "value": "April 8, 2026",
+      "context": "Example deadline table for an April 8, 2026 death and a December 9, 2026 death.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "Labelled example date of death in the example box. The post calls it an example. It is not a CRA statistic."
+      }
+    },
+    {
+      "id": "4673ce311229",
+      "value": "December 9, 2026",
+      "context": "Example deadline table for an April 8, 2026 death and a December 9, 2026 death.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "Labelled example date of death in the example box. The post calls it an example. It is not a CRA statistic."
+      }
+    },
+    {
+      "id": "3ae2d9a58ba7",
+      "value": "December 9, 2026",
+      "context": "Step April 8, 2026 example December 9, 2026 example",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "Labelled example date of death in the example box. The post calls it an example. It is not a CRA statistic."
+      }
+    },
+    {
+      "id": "f6358fe19376",
+      "value": "June 7, 2026",
+      "context": "CPP death benefit, executor applies By June 7, 2026, the end of 60 days.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "April 8, 2026 plus 60 days. Service Canada says the executor should apply within 60 days. Independent arithmetic in recheck.py."
+      }
+    },
+    {
+      "id": "6c1aea7abf9d",
+      "value": "60",
+      "context": "CPP death benefit, executor applies By June 7, 2026, the end of 60 days.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Service Canada CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states 60 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "8af73fa27226",
+      "value": "February 7, 2027",
+      "context": "By February 7, 2027, the end of 60 days.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "December 9, 2026 plus 60 days. Independent arithmetic in recheck.py."
+      }
+    },
+    {
+      "id": "462abfd1b4ce",
+      "value": "60",
+      "context": "By February 7, 2027, the end of 60 days.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Service Canada CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states 60 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "773ebe2d95fa",
+      "value": "April 30, 2027",
+      "context": "Final T1, no business, file and pay April 30, 2027.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "April 30 of the year after a 2026 death in the January 1 to October 31 band, which is also the unmoved payment date. Independent arithmetic in recheck.py."
+      }
+    },
+    {
+      "id": "27282562ab8d",
+      "value": "June 9, 2027",
+      "context": "June 9, 2027.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "December 9, 2026 plus six calendar months, same day. CRA November 1 to December 31 rule. Independent arithmetic in recheck.py."
+      }
+    },
+    {
+      "id": "0934f439ce7a",
+      "value": "June 15, 2027",
+      "context": "Final T1, business operating, file June 15, 2027.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "June 15 of the year after a 2026 death on or before December 15, when a business was operating. The page prints June 15 of the following year. Independent arithmetic in recheck.py."
+      }
+    },
+    {
+      "id": "d78e895af54a",
+      "value": "June 15, 2027",
+      "context": "June 15, 2027.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "June 15 of the year after a 2026 death on or before December 15, when a business was operating. The page prints June 15 of the following year. Independent arithmetic in recheck.py."
+      }
+    },
+    {
+      "id": "b778b55af6d9",
+      "value": "December 9",
+      "context": "December 9 is on or before December 15.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "Labelled example date of death in the example box. The post calls it an example. It is not a CRA statistic."
+      }
+    },
+    {
+      "id": "1a41c771326e",
+      "value": "December 15",
+      "context": "December 9 is on or before December 15.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/filing-deadlines.html",
+      "sourceName": "CRA filing and payment due dates",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states December 15 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "01cacb66006b",
+      "value": "April 30, 2027",
+      "context": "Final T1, business operating, pay April 30, 2027.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "April 30 of the year after a 2026 death in the January 1 to October 31 band, which is also the unmoved payment date. Independent arithmetic in recheck.py."
+      }
+    },
+    {
+      "id": "f0693205504f",
+      "value": "October 8, 2026",
+      "context": "Unfiled 2025 T1, only if the death was on or before that return's filing due date October 8, 2026 to file and pay the deceased's 2025 balance.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "April 8, 2026 plus six calendar months, same day. CRA prior-year rule for a death on or before that return's filing due date. Independent arithmetic in recheck.py."
+      }
+    },
+    {
+      "id": "18c9ec216f77",
+      "value": "April 30, 2026",
+      "context": "The spouse's own balance is still due April 30, 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/filing-deadlines.html",
+      "sourceName": "CRA filing and payment due dates",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The filing-deadlines page prints April 30, 2026 as the date a cohabiting spouse's 2025 balance must still be paid."
+      }
+    },
+    {
+      "id": "d1dbe705f913",
+      "value": "April 30, 2027",
+      "context": "Rights or things, pay April 30, 2027, same as the final return.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "April 30 of the year after a 2026 death in the January 1 to October 31 band, which is also the unmoved payment date. Independent arithmetic in recheck.py."
+      }
+    },
+    {
+      "id": "e0c728a76ab0",
+      "value": "June 9, 2027",
+      "context": "June 9, 2027, same as the final return.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "December 9, 2026 plus six calendar months, same day. CRA November 1 to December 31 rule. Independent arithmetic in recheck.py."
+      }
+    },
+    {
+      "id": "f57d0d11faa7",
+      "value": "April 8, 2027",
+      "context": "Rights or things, file Later of April 8, 2027 and 90 days after the final return's notice of assessment.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "Same calendar day one year after the labelled April 8, 2026 example. Used for the rights-or-things one-year date and the anniversary year-end. Independent arithmetic in recheck.py."
+      }
+    },
+    {
+      "id": "9588cb390fcb",
+      "value": "90",
+      "context": "Rights or things, file Later of April 8, 2027 and 90 days after the final return's notice of assessment.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/filing-deadlines.html",
+      "sourceName": "CRA filing and payment due dates",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states 90 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "73d84c94554a",
+      "value": "December 9, 2027",
+      "context": "Later of December 9, 2027 and 90 days after that notice.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "Same calendar day one year after the labelled December 9, 2026 example. Independent arithmetic in recheck.py."
+      }
+    },
+    {
+      "id": "d582a3d7b3d4",
+      "value": "90",
+      "context": "Later of December 9, 2027 and 90 days after that notice.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/filing-deadlines.html",
+      "sourceName": "CRA filing and payment due dates",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states 90 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "14da6119a446",
+      "value": "April 8, 2027",
+      "context": "T3 if the first graduated-rate year-end is the anniversary Year-end April 8, 2027.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "Same calendar day one year after the labelled April 8, 2026 example. Used for the rights-or-things one-year date and the anniversary year-end. Independent arithmetic in recheck.py."
+      }
+    },
+    {
+      "id": "04119861036a",
+      "value": "July 7, 2027",
+      "context": "Due July 7, 2027, 90 days later.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "April 8, 2027 plus 90 days. CRA T3 rule of 90 days after the year-end. Independent arithmetic in recheck.py."
+      }
+    },
+    {
+      "id": "55f5fbbbb386",
+      "value": "90",
+      "context": "Due July 7, 2027, 90 days later.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/filing-deadlines.html",
+      "sourceName": "CRA filing and payment due dates",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states 90 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "994e1c5efbcb",
+      "value": "December 9, 2027",
+      "context": "Year-end December 9, 2027.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "Same calendar day one year after the labelled December 9, 2026 example. Independent arithmetic in recheck.py."
+      }
+    },
+    {
+      "id": "47327b31df69",
+      "value": "March 8, 2028",
+      "context": "Due March 8, 2028, 90 days later.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "December 9, 2027 plus 90 days. 2028 is a leap year; the 90th day is still March 8. Independent arithmetic in recheck.py."
+      }
+    },
+    {
+      "id": "59c70056709a",
+      "value": "90",
+      "context": "Due March 8, 2028, 90 days later.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/filing-deadlines.html",
+      "sourceName": "CRA filing and payment due dates",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states 90 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "013a8049b9eb",
+      "value": "45",
+      "context": "Acknowledgement within 45 days.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/clearance-certificate.html",
+      "sourceName": "CRA clearance certificate processing",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states 45 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "2f32e125603d",
+      "value": "120",
+      "context": "Assessment can take up to 120 days.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/clearance-certificate.html",
+      "sourceName": "CRA clearance certificate processing",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states 120 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "faeb7d5dbbe7",
+      "value": "45",
+      "context": "Same 45-day and 120-day periods.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/clearance-certificate.html",
+      "sourceName": "CRA clearance certificate processing",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states 45 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "3c989aecaed4",
+      "value": "120",
+      "context": "Same 45-day and 120-day periods.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/clearance-certificate.html",
+      "sourceName": "CRA clearance certificate processing",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states 120 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "71c9819473b1",
+      "value": "5%",
+      "context": "A late return with a balance owing draws a penalty of 5% of the balance plus 1% for each full month, up to 12 months, and more if a late-filing penalty was assessed on a return of the deceased in any of the 3 previous tax years.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/filing-deadlines.html",
+      "sourceName": "CRA filing and payment due dates",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states 5% for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "fcb2c33d6d59",
+      "value": "1%",
+      "context": "A late return with a balance owing draws a penalty of 5% of the balance plus 1% for each full month, up to 12 months, and more if a late-filing penalty was assessed on a return of the deceased in any of the 3 previous tax years.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/filing-deadlines.html",
+      "sourceName": "CRA filing and payment due dates",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states 1% for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "8828d1b739a7",
+      "value": "12",
+      "context": "A late return with a balance owing draws a penalty of 5% of the balance plus 1% for each full month, up to 12 months, and more if a late-filing penalty was assessed on a return of the deceased in any of the 3 previous tax years.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/filing-deadlines.html",
+      "sourceName": "CRA late-filing penalty, up to 12 months",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states 12 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "6bce84dca8f1",
+      "value": "$25",
+      "context": "A late T3 can also draw $25 a day even when nothing is owing, from a minimum of $100 to a maximum of $2,500.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/filing-deadlines.html",
+      "sourceName": "CRA alternative T3 late-filing penalty",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states $25 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "113edff987ce",
+      "value": "$100",
+      "context": "A late T3 can also draw $25 a day even when nothing is owing, from a minimum of $100 to a maximum of $2,500.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/filing-deadlines.html",
+      "sourceName": "CRA alternative T3 late-filing penalty",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states $100 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "316ad524120b",
+      "value": "$2,500",
+      "context": "A late T3 can also draw $25 a day even when nothing is owing, from a minimum of $100 to a maximum of $2,500.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/filing-deadlines.html",
+      "sourceName": "CRA alternative T3 late-filing penalty maximum",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states $2,500 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "01e8bccc9bba",
+      "value": "August 11, 2024",
+      "context": "If the graduated rate estate elects, on the T3 for its first year or for its first three years when the death was after August 11, 2024, to treat certain capital losses and terminal losses as losses of the deceased in the final year, the amended final return is due by the later of the final return's due date and that T3 due date.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/filing-deadlines.html",
+      "sourceName": "CRA filing and payment due dates",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states August 11, 2024 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "3704252bfd82",
+      "value": "90",
+      "context": "Filing and payment due dates says you file by the later of one year after death and 90 days after the notice of assessment or reassessment, and you pay on the final return's payment date, which that page calls generally April 30.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/filing-deadlines.html",
+      "sourceName": "CRA filing and payment due dates",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states 90 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "1c9d934e9be7",
+      "value": "April 30",
+      "context": "Filing and payment due dates says you file by the later of one year after death and 90 days after the notice of assessment or reassessment, and you pay on the final return's payment date, which that page calls generally April 30.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/filing-deadlines.html",
+      "sourceName": "CRA filing and payment due dates",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states April 30 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "316194aad277",
+      "value": "December 31",
+      "context": "The partner or proprietor return is business income after a fiscal year that does not end on December 31, up to the date of death, and only if the person was a sole proprietor or a partner.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/what-to-file.html",
+      "sourceName": "CRA: What returns you need to file, partner or proprietor fiscal year",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "What returns you need to file says the partner or proprietor optional return is for a fiscal year that does not end on December 31. Re-pointed off the deadlines page, which does not print that sentence."
+      }
+    },
+    {
+      "id": "3c2c1060e3dc",
+      "value": "April 8",
+      "context": "They are not the April 8 and December 9 examples above.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "Labelled example date of death in the example box. The post calls it an example. It is not a CRA statistic."
+      }
+    },
+    {
+      "id": "71bb5c479ef3",
+      "value": "December 9",
+      "context": "They are not the April 8 and December 9 examples above.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "Labelled example date of death in the example box. The post calls it an example. It is not a CRA statistic."
+      }
+    },
+    {
+      "id": "a565213916b5",
+      "value": "90",
+      "context": "Ninety days after the estate's year-end, or 90 days after the final distribution if the trust has ended.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/filing-deadlines.html",
+      "sourceName": "CRA filing and payment due dates",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states 90 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "b8c500fd1e8e",
+      "value": "36",
+      "context": "A graduated rate estate, on that page, exists only while all of these are true: no more than 36 months after the death, the estate is a testamentary trust, the social insurance number is on the T3 for that year and for each earlier year of the estate that ended after 2015, the estate designates itself, and no other estate does.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/what-to-file.html",
+      "sourceName": "CRA what returns you need to file, graduated rate estate 36 months",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states 36 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "47b775be2dbc",
+      "value": "36",
+      "context": "The deadlines page says status ends at 36 months, and that any other year-end forces an extra T3 for the stub between the third year-end and that 36-month date.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/filing-deadlines.html",
+      "sourceName": "CRA: Filing and payment due dates, graduated rate estate 36 months",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The filing-deadlines page says GRE status ceases 36 months after the death. Re-pointed to that page, which is the page the sentence names."
+      }
+    },
+    {
+      "id": "999c6cacf8d1",
+      "value": "December 31",
+      "context": "A testamentary trust that is not a graduated rate estate uses December 31, including in the year it ends.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/filing-deadlines.html",
+      "sourceName": "CRA filing and payment due dates",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states December 31 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "f92ed52b380d",
+      "value": "45",
+      "context": "The same clearance page says an acknowledgement goes out within 45 days, and the assessment can take up to 120 days when the file is complete, longer if they audit.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/clearance-certificate.html",
+      "sourceName": "CRA clearance certificate processing",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states 45 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "cf7a055ed571",
+      "value": "120",
+      "context": "The same clearance page says an acknowledgement goes out within 45 days, and the assessment can take up to 120 days when the file is complete, longer if they audit.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/clearance-certificate.html",
+      "sourceName": "CRA clearance certificate processing",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states 120 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "c0ab2bed5be7",
+      "value": "December 9, 2026",
+      "context": "The December 9, 2026 example is June 9, 2027 for both filing and payment.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "Labelled example date of death in the example box. The post calls it an example. It is not a CRA statistic."
+      }
+    },
+    {
+      "id": "f228c02e14dd",
+      "value": "June 9, 2027",
+      "context": "The December 9, 2026 example is June 9, 2027 for both filing and payment.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "December 9, 2026 plus six calendar months, same day. CRA November 1 to December 31 rule. Independent arithmetic in recheck.py."
+      }
+    },
+    {
+      "id": "e2efbdec25df",
+      "value": "December 16",
+      "context": "A death from December 16 to December 31 keeps that six-month filing date even when a business was operating.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/filing-deadlines.html",
+      "sourceName": "CRA filing and payment due dates",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states December 16 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "79b58a5fd243",
+      "value": "December 31",
+      "context": "A death from December 16 to December 31 keeps that six-month filing date even when a business was operating.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/filing-deadlines.html",
+      "sourceName": "CRA filing and payment due dates",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states December 31 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "abdcc4f218a1",
+      "value": "November 1",
+      "context": "A death from November 1 to December 15, with a business, can be filed as late as June 15 of the next year and is still paid on the six-month date.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/filing-deadlines.html",
+      "sourceName": "CRA filing and payment due dates",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states November 1 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "b4efabb21442",
+      "value": "December 15",
+      "context": "A death from November 1 to December 15, with a business, can be filed as late as June 15 of the next year and is still paid on the six-month date.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/filing-deadlines.html",
+      "sourceName": "CRA filing and payment due dates",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states December 15 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "7bba3f880be8",
+      "value": "June 15",
+      "context": "A death from November 1 to December 15, with a business, can be filed as late as June 15 of the next year and is still paid on the six-month date.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/filing-deadlines.html",
+      "sourceName": "CRA filing and payment due dates",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states June 15 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "4447e566678a",
+      "value": "$2,500",
+      "context": "Is the CPP death benefit still capped at $2,500?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Service Canada CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states $2,500 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "50480136e5fc",
+      "value": "January 1, 2025",
+      "context": "For a death on or after January 1, 2025, that page states a basic amount of $2,500, a possible top-up of $2,500, and a maximum of $5,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Service Canada CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states January 1, 2025 for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "ca8e401d996b",
+      "value": "$2,500,",
+      "context": "For a death on or after January 1, 2025, that page states a basic amount of $2,500, a possible top-up of $2,500, and a maximum of $5,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Service Canada CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states $2,500, for this same rule. Read on 2026-12-12."
+      }
+    },
+    {
+      "id": "f50944fdc031",
+      "value": "$5,000",
+      "context": "For a death on or after January 1, 2025, that page states a basic amount of $2,500, a possible top-up of $2,500, and a maximum of $5,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "sourceName": "Service Canada CPP death benefit",
+      "asOf": "2026-12-12",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-12",
+        "verifier": "cloud checker 2026-12-12 d (fresh, not the drafter)",
+        "note": "The cited page states $5,000 for this same rule. Read on 2026-12-12."
+      }
+    }
+  ]
+}

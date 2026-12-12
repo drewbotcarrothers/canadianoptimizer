@@ -196,6 +196,8 @@ const content = `<div class="container">
         <a href="/ebooks/tax-guide/" class="cta-button">See the Tax Guide</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/executor-duties-canada/">Executor duties in Canada</a> &middot; <a href="/blog/final-tax-return-deceased-canada/">Final tax return for a deceased person</a> &middot; <a href="/blog/probate-fees-by-province-canada/">Probate fees by province</a></p>
+
     ${batchFooter(D, 'Taxes', disclaimer)}
 
 </div>`;
