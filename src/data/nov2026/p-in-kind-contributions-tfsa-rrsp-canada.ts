@@ -151,6 +151,8 @@ const content = `<div class="container">
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/transfer-tfsa-rrsp-between-brokerages/">How to transfer a TFSA or RRSP between brokerages without tax trouble</a> &middot; <a href="/blog/crypto-etfs-tfsa-canada/">Crypto ETFs in a TFSA or RRSP: what is allowed</a></p>
+
     ${batchFooter(D, 'Taxes', disclaimer)}
 
 </div>`;

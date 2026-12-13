@@ -240,6 +240,8 @@ export const transferInvestmentAccountLeaveAdvisorCanada = invPost(
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/transfer-tfsa-rrsp-between-brokerages/">How to transfer a TFSA or RRSP between brokerages without tax trouble</a></p>
+
     ${invFooter("General education about account transfers as of October 23, 2026. Transfer timelines and fee ranges are from CIRO; fee coverage is from each provider's page on the review date and can change. Examples are illustrative. It is not investment or tax advice.")}
 
 </div>`

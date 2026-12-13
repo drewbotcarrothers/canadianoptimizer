@@ -233,6 +233,8 @@ const content = `<div class="container">
         <a href="/ebooks/investing-guide/" class="cta-button">See the Canadian Investing Guide</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/transfer-tfsa-rrsp-between-brokerages/">How to transfer a TFSA or RRSP between brokerages without tax trouble</a> &middot; <a href="/blog/crypto-etfs-tfsa-canada/">Crypto ETFs in a TFSA or RRSP: what is allowed</a></p>
+
     ${batchFooter(D, 'Investing', disclaimer, UPDATED)}
 
 </div>`;

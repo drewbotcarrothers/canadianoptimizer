@@ -1,0 +1,24 @@
+{
+  "slug": "transfer-tfsa-rrsp-between-brokerages",
+  "title": "How to Transfer a TFSA or RRSP Between Brokerages Without Tax Trouble",
+  "family": "core",
+  "category": "investing",
+  "subcategory": "accounts-asset-location",
+  "targetQuery": "transfer tfsa to another institution",
+  "secondaryQueries": [
+    "transfer rrsp between brokerages",
+    "tfsa direct transfer contribution room",
+    "form t2033 direct transfer",
+    "rc240 tfsa"
+  ],
+  "infoGain": "Labelled illustration: a direct TFSA transfer of $18,000 creates no excess, while a same-year withdraw-and-recontribute with no unused room is taxed at the CRA's 1% a month, $180 a month and $1,620 if the excess stays from April through December.",
+  "money": false,
+  "offers": [],
+  "ebook": "investing-guide",
+  "publishDate": "2026-12-13",
+  "agentChecks": {
+    "2a": { "pass": true, "by": "cloud checker 2026-12-13 e (fresh)", "on": "2026-12-13", "note": "The opening paragraph and every question H2 and FAQ answer the question in the first sentence. The receiving-institution script is a template, not a quoted conversation." },
+    "4a": { "pass": true, "by": "cloud checker 2026-12-13 e (fresh)", "on": "2026-12-13", "note": "No first-person experience, invented quotes, tests or review claims. Nia and the dollar figures are labelled illustrations. RC240 is the survivor exempt-contribution form, not a transfer form." },
+    "6a": { "pass": null, "by": "cloud checker 2026-12-13 e (fresh)", "on": "2026-12-13", "note": "N/A. Not a money page: no picks, no offer markers." }
+  }
+}
