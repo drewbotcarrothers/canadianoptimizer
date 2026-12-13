@@ -53,4 +53,6 @@ Sources, all reviewed December 13, 2026:
 - Ontario OHIP apply page
 - Alberta AHCIP absence page
 
-Page text saved under `pages/` for the long guides (T4084, T4099, T4104, T4061, regulation 8503). The shorter canada.ca and provincial HTML pages were read through WebFetch on December 13, 2026. Headless Chrome on this machine returned an empty body, and Bright Data rejected the API token, so those HTML bodies were not also written to disk. The limits table, as returned that day, is in `pages/limits.txt`.
+Page text that was actually read is in `pages/t4084.txt`, `pages/t4099.txt`, `pages/t4104.txt`, `pages/t4061.txt`, `pages/reg8503.txt`, and `pages/limits.txt` (the 2026–2028 rows from the WebFetch markdown; older rows were on the page and are not all copied into that local file).
+
+Several other files in `pages/` (`qualify`, `agreements`, `intltax`, `residency`, `nr73`, `leaving`, `s217`, `ohip`, `ababsence`, `ipp`, `designated`, and the Justice Laws section files other than `reg8503`) are failed headless-Chrome captures: HTTP 000 or 403 and an empty body. They are not the text the draft was written from. Those pages were read through WebFetch on December 13, 2026. Chrome on this machine aborted, and Bright Data rejected the API token. A checker should reopen the URLs in the posts, not those empty files.
