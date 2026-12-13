@@ -8,14 +8,14 @@
       "context": "The solidarity tax credit for July 2026 to June 2027 is based on December 31, 2025, and it is claimed on the Quebec return.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/eligibility/",
-      "sourceName": "Revenu Qu\u00e9bec: Eligibility for the solidarity tax credit",
+      "sourceName": "Revenu Québec: Eligibility for the solidarity tax credit",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Eligibility is tested on December 31, 2025."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states December 31, 2025 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -24,30 +24,30 @@
       "context": "The Quebec solidarity tax credit for July 2026 to June 2027 adds a QST component, a housing component and, in 14 northern villages, a third component.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/components-of-the-solidarity-tax-credit/component-for-individuals-living-in-northern-villages/",
-      "sourceName": "Revenu Qu\u00e9bec: Northern villages component",
+      "sourceName": "Revenu Québec: Northern villages component",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Fourteen northern villages."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states 14 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
       "id": "000f3f262f11",
       "value": "December 31, 2025",
-      "context": "Revenu Qu\u00e9bec uses your situation on December 31, 2025.",
+      "context": "Revenu Québec uses your situation on December 31, 2025.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/eligibility/",
-      "sourceName": "Revenu Qu\u00e9bec: Eligibility for the solidarity tax credit",
+      "sourceName": "Revenu Québec: Eligibility for the solidarity tax credit",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Eligibility is tested on December 31, 2025."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states December 31, 2025 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -56,110 +56,110 @@
       "context": "The test date is December 31, 2025.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/eligibility/",
-      "sourceName": "Revenu Qu\u00e9bec: Eligibility for the solidarity tax credit",
+      "sourceName": "Revenu Québec: Eligibility for the solidarity tax credit",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Eligibility is tested on December 31, 2025."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states December 31, 2025 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
       "id": "a9e3d271f837",
       "value": "$363,",
-      "context": "The Minist\u00e8re des Finances parameters table for that period prints a QST basic amount of $363, a spouse amount of $363, an extra $172 for a person living alone, housing of $746 or $906, and northern-village amounts of $2,134 per adult and $461 per child.",
+      "context": "The Ministère des Finances parameters table for that period prints a QST basic amount of $363, a spouse amount of $363, an extra $172 for a person living alone, housing of $746 or $906, and northern-village amounts of $2,134 per adult and $461 per child.",
       "kind": "sourced",
       "sourceUrl": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/parametres/AUTEN_IncomeTax2026.pdf",
-      "sourceName": "Minist\u00e8re des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
+      "sourceName": "Ministère des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 4 of the 2026 parameters. Current column is July 2026 to June 2027 unless the sentence names the previous column."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $363, for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
       "id": "bf300cb8a2b7",
       "value": "$172",
-      "context": "The Minist\u00e8re des Finances parameters table for that period prints a QST basic amount of $363, a spouse amount of $363, an extra $172 for a person living alone, housing of $746 or $906, and northern-village amounts of $2,134 per adult and $461 per child.",
+      "context": "The Ministère des Finances parameters table for that period prints a QST basic amount of $363, a spouse amount of $363, an extra $172 for a person living alone, housing of $746 or $906, and northern-village amounts of $2,134 per adult and $461 per child.",
       "kind": "sourced",
       "sourceUrl": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/parametres/AUTEN_IncomeTax2026.pdf",
-      "sourceName": "Minist\u00e8re des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
+      "sourceName": "Ministère des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 4 of the 2026 parameters. Current column is July 2026 to June 2027 unless the sentence names the previous column."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $172 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
       "id": "126bfdd7c182",
       "value": "$746",
-      "context": "The Minist\u00e8re des Finances parameters table for that period prints a QST basic amount of $363, a spouse amount of $363, an extra $172 for a person living alone, housing of $746 or $906, and northern-village amounts of $2,134 per adult and $461 per child.",
+      "context": "The Ministère des Finances parameters table for that period prints a QST basic amount of $363, a spouse amount of $363, an extra $172 for a person living alone, housing of $746 or $906, and northern-village amounts of $2,134 per adult and $461 per child.",
       "kind": "sourced",
       "sourceUrl": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/parametres/AUTEN_IncomeTax2026.pdf",
-      "sourceName": "Minist\u00e8re des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
+      "sourceName": "Ministère des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 4 of the 2026 parameters. Current column is July 2026 to June 2027 unless the sentence names the previous column."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $746 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
       "id": "74637666d107",
       "value": "$906,",
-      "context": "The Minist\u00e8re des Finances parameters table for that period prints a QST basic amount of $363, a spouse amount of $363, an extra $172 for a person living alone, housing of $746 or $906, and northern-village amounts of $2,134 per adult and $461 per child.",
+      "context": "The Ministère des Finances parameters table for that period prints a QST basic amount of $363, a spouse amount of $363, an extra $172 for a person living alone, housing of $746 or $906, and northern-village amounts of $2,134 per adult and $461 per child.",
       "kind": "sourced",
       "sourceUrl": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/parametres/AUTEN_IncomeTax2026.pdf",
-      "sourceName": "Minist\u00e8re des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
+      "sourceName": "Ministère des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 4 of the 2026 parameters. Current column is July 2026 to June 2027 unless the sentence names the previous column."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $906, for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
       "id": "76f106f2aa38",
       "value": "$2,134",
-      "context": "The Minist\u00e8re des Finances parameters table for that period prints a QST basic amount of $363, a spouse amount of $363, an extra $172 for a person living alone, housing of $746 or $906, and northern-village amounts of $2,134 per adult and $461 per child.",
+      "context": "The Ministère des Finances parameters table for that period prints a QST basic amount of $363, a spouse amount of $363, an extra $172 for a person living alone, housing of $746 or $906, and northern-village amounts of $2,134 per adult and $461 per child.",
       "kind": "sourced",
       "sourceUrl": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/parametres/AUTEN_IncomeTax2026.pdf",
-      "sourceName": "Minist\u00e8re des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
+      "sourceName": "Ministère des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 4 of the 2026 parameters. Current column is July 2026 to June 2027 unless the sentence names the previous column."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $2,134 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
       "id": "8066c262ced6",
       "value": "$461",
-      "context": "The Minist\u00e8re des Finances parameters table for that period prints a QST basic amount of $363, a spouse amount of $363, an extra $172 for a person living alone, housing of $746 or $906, and northern-village amounts of $2,134 per adult and $461 per child.",
+      "context": "The Ministère des Finances parameters table for that period prints a QST basic amount of $363, a spouse amount of $363, an extra $172 for a person living alone, housing of $746 or $906, and northern-village amounts of $2,134 per adult and $461 per child.",
       "kind": "sourced",
       "sourceUrl": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/parametres/AUTEN_IncomeTax2026.pdf",
-      "sourceName": "Minist\u00e8re des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
+      "sourceName": "Ministère des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 4 of the 2026 parameters. Current column is July 2026 to June 2027 unless the sentence names the previous column."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $461 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -168,14 +168,14 @@
       "context": "An individual without a spouse is cut off at family income of $64,545.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/calculation-of-the-credit/",
-      "sourceName": "Revenu Qu\u00e9bec: Calculation of the solidarity tax credit",
+      "sourceName": "Revenu Québec: Calculation of the solidarity tax credit",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Maximum family income on the calculation page for December 31, 2025."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $64,545 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -184,14 +184,14 @@
       "context": "A couple starts from $70,395.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/calculation-of-the-credit/",
-      "sourceName": "Revenu Qu\u00e9bec: Calculation of the solidarity tax credit",
+      "sourceName": "Revenu Québec: Calculation of the solidarity tax credit",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Maximum family income on the calculation page for December 31, 2025."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $70,395 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -200,14 +200,14 @@
       "context": "Each dependent child for whom the Family Allowance was paid adds $2,634 to those caps.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/calculation-of-the-credit/",
-      "sourceName": "Revenu Qu\u00e9bec: Calculation of the solidarity tax credit",
+      "sourceName": "Revenu Québec: Calculation of the solidarity tax credit",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Maximum family income on the calculation page for December 31, 2025."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $2,634 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -216,14 +216,14 @@
       "context": "You may qualify for July 2026 to June 2027 if you met every requirement on December 31, 2025.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/eligibility/",
-      "sourceName": "Revenu Qu\u00e9bec: Eligibility for the solidarity tax credit",
+      "sourceName": "Revenu Québec: Eligibility for the solidarity tax credit",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Eligibility is tested on December 31, 2025."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states December 31, 2025 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -232,14 +232,14 @@
       "context": "You were 18 or older.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/eligibility/",
-      "sourceName": "Revenu Qu\u00e9bec: Eligibility for the solidarity tax credit",
+      "sourceName": "Revenu Québec: Eligibility for the solidarity tax credit",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Age 18, the 18-month temporary-resident test, or living only with people under 18."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states 18 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -248,14 +248,14 @@
       "context": "If you were younger than 18, you had a spouse, you were the father or mother of a child who lived with you, or a court or other competent authority had recognized you as an emancipated minor.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/eligibility/",
-      "sourceName": "Revenu Qu\u00e9bec: Eligibility for the solidarity tax credit",
+      "sourceName": "Revenu Québec: Eligibility for the solidarity tax credit",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Age 18, the 18-month temporary-resident test, or living only with people under 18."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states 18 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -264,14 +264,14 @@
       "context": "And you or your spouse was a Canadian citizen, a permanent resident or a protected person within the meaning of the Immigration and Refugee Protection Act, or a temporary resident or holder of a temporary resident permit who had been living in Canada for the last 18 months.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/eligibility/",
-      "sourceName": "Revenu Qu\u00e9bec: Eligibility for the solidarity tax credit",
+      "sourceName": "Revenu Québec: Eligibility for the solidarity tax credit",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Age 18, the 18-month temporary-resident test, or living only with people under 18."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states 18 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -280,14 +280,14 @@
       "context": "You were confined to a prison or similar institution on December 31, 2025, and in 2025 you were confined for one or more periods totalling more than 183 days.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/eligibility/",
-      "sourceName": "Revenu Qu\u00e9bec: Eligibility for the solidarity tax credit",
+      "sourceName": "Revenu Québec: Eligibility for the solidarity tax credit",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Eligibility is tested on December 31, 2025."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states December 31, 2025 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -296,30 +296,30 @@
       "context": "You were confined to a prison or similar institution on December 31, 2025, and in 2025 you were confined for one or more periods totalling more than 183 days.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/eligibility/",
-      "sourceName": "Revenu Qu\u00e9bec: Eligibility for the solidarity tax credit",
+      "sourceName": "Revenu Québec: Eligibility for the solidarity tax credit",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "More than 183 days confined in 2025, and confined on December 31, 2025."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states 183 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
       "id": "755787e7ef1a",
       "value": "18",
-      "context": "Retraite Qu\u00e9bec paid the Family Allowance for you for December 2025, unless you turned 18 during that month.",
+      "context": "Retraite Québec paid the Family Allowance for you for December 2025, unless you turned 18 during that month.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/eligibility/",
-      "sourceName": "Revenu Qu\u00e9bec: Eligibility for the solidarity tax credit",
+      "sourceName": "Revenu Québec: Eligibility for the solidarity tax credit",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Age 18, the 18-month temporary-resident test, or living only with people under 18."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states 18 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -328,14 +328,14 @@
       "context": "Or you and your spouse, if you had one, were refugee protection claimants on December 31, 2025.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/eligibility/",
-      "sourceName": "Revenu Qu\u00e9bec: Eligibility for the solidarity tax credit",
+      "sourceName": "Revenu Québec: Eligibility for the solidarity tax credit",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Eligibility is tested on December 31, 2025."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states December 31, 2025 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -344,14 +344,14 @@
       "context": "A spouse is someone you have not been living separate and apart from for 90 days or more because the relationship broke down, and to whom you are married, with whom you are in a civil union, or who is your de facto spouse.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/documents/en/formulaires/tp/2025-12/TP-1.D.D-V(2025-12).pdf",
-      "sourceName": "Revenu Qu\u00e9bec: Schedule D, TP-1.D.D-V (2025-12)",
+      "sourceName": "Revenu Québec: Schedule D, TP-1.D.D-V (2025-12)",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Schedule D definition of spouse and de facto spouse."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states 90 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -360,14 +360,14 @@
       "context": "A de facto spouse is living in a conjugal relationship and is the parent of a child of whom you are also the parent, or has been living in a conjugal relationship with you for at least 12 consecutive months.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/documents/en/formulaires/tp/2025-12/TP-1.D.D-V(2025-12).pdf",
-      "sourceName": "Revenu Qu\u00e9bec: Schedule D, TP-1.D.D-V (2025-12)",
+      "sourceName": "Revenu Québec: Schedule D, TP-1.D.D-V (2025-12)",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Schedule D definition of spouse and de facto spouse."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states 12 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -376,14 +376,14 @@
       "context": "A separation of fewer than 90 days does not interrupt that 12-month period.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/documents/en/formulaires/tp/2025-12/TP-1.D.D-V(2025-12).pdf",
-      "sourceName": "Revenu Qu\u00e9bec: Schedule D, TP-1.D.D-V (2025-12)",
+      "sourceName": "Revenu Québec: Schedule D, TP-1.D.D-V (2025-12)",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Schedule D definition of spouse and de facto spouse."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states 90 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -392,14 +392,14 @@
       "context": "A separation of fewer than 90 days does not interrupt that 12-month period.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/documents/en/formulaires/tp/2025-12/TP-1.D.D-V(2025-12).pdf",
-      "sourceName": "Revenu Qu\u00e9bec: Schedule D, TP-1.D.D-V (2025-12)",
+      "sourceName": "Revenu Québec: Schedule D, TP-1.D.D-V (2025-12)",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Schedule D definition of spouse and de facto spouse."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states 12 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -407,15 +407,15 @@
       "value": "December 31, 2025",
       "context": "You can claim the credit even if the dwelling on December 31, 2025 was not eligible, including low-rental housing (HLM).",
       "kind": "sourced",
-      "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/components-of-the-solidarity-tax-credit/housing-component/",
-      "sourceName": "Revenu Qu\u00e9bec: Housing component",
+      "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/components-of-the-solidarity-tax-credit/",
+      "sourceName": "Revenu Québec: Components of the solidarity tax credit",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Eligible dwelling test on December 31, 2025."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states December 31, 2025 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -424,14 +424,14 @@
       "context": "The QST basic amount is $363.",
       "kind": "sourced",
       "sourceUrl": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/parametres/AUTEN_IncomeTax2026.pdf",
-      "sourceName": "Minist\u00e8re des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
+      "sourceName": "Ministère des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 4 of the 2026 parameters. Current column is July 2026 to June 2027 unless the sentence names the previous column."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $363 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -440,14 +440,14 @@
       "context": "The amount for a spouse is $363.",
       "kind": "sourced",
       "sourceUrl": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/parametres/AUTEN_IncomeTax2026.pdf",
-      "sourceName": "Minist\u00e8re des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
+      "sourceName": "Ministère des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 4 of the 2026 parameters. Current column is July 2026 to June 2027 unless the sentence names the previous column."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $363 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -456,14 +456,14 @@
       "context": "The additional amount for a person living alone is $172.",
       "kind": "sourced",
       "sourceUrl": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/parametres/AUTEN_IncomeTax2026.pdf",
-      "sourceName": "Minist\u00e8re des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
+      "sourceName": "Ministère des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 4 of the 2026 parameters. Current column is July 2026 to June 2027 unless the sentence names the previous column."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $172 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -472,14 +472,14 @@
       "context": "Housing is $906 for a couple, $746 for a person living alone or a single-parent family, and $158 for each dependent child.",
       "kind": "sourced",
       "sourceUrl": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/parametres/AUTEN_IncomeTax2026.pdf",
-      "sourceName": "Minist\u00e8re des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
+      "sourceName": "Ministère des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 4 of the 2026 parameters. Current column is July 2026 to June 2027 unless the sentence names the previous column."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $906 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -488,14 +488,14 @@
       "context": "Housing is $906 for a couple, $746 for a person living alone or a single-parent family, and $158 for each dependent child.",
       "kind": "sourced",
       "sourceUrl": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/parametres/AUTEN_IncomeTax2026.pdf",
-      "sourceName": "Minist\u00e8re des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
+      "sourceName": "Ministère des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 4 of the 2026 parameters. Current column is July 2026 to June 2027 unless the sentence names the previous column."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $746 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -504,14 +504,14 @@
       "context": "Housing is $906 for a couple, $746 for a person living alone or a single-parent family, and $158 for each dependent child.",
       "kind": "sourced",
       "sourceUrl": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/parametres/AUTEN_IncomeTax2026.pdf",
-      "sourceName": "Minist\u00e8re des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
+      "sourceName": "Ministère des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 4 of the 2026 parameters. Current column is July 2026 to June 2027 unless the sentence names the previous column."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $158 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -520,14 +520,14 @@
       "context": "The northern-village amount is $2,134 per adult and $461 for each dependent child.",
       "kind": "sourced",
       "sourceUrl": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/parametres/AUTEN_IncomeTax2026.pdf",
-      "sourceName": "Minist\u00e8re des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
+      "sourceName": "Ministère des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 4 of the 2026 parameters. Current column is July 2026 to June 2027 unless the sentence names the previous column."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $2,134 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -536,14 +536,14 @@
       "context": "The northern-village amount is $2,134 per adult and $461 for each dependent child.",
       "kind": "sourced",
       "sourceUrl": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/parametres/AUTEN_IncomeTax2026.pdf",
-      "sourceName": "Minist\u00e8re des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
+      "sourceName": "Ministère des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 4 of the 2026 parameters. Current column is July 2026 to June 2027 unless the sentence names the previous column."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $461 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -552,14 +552,14 @@
       "context": "The same table prints a solidarity tax credit reduction threshold of $43,195 for July 2026 to June 2027.",
       "kind": "sourced",
       "sourceUrl": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/parametres/AUTEN_IncomeTax2026.pdf",
-      "sourceName": "Minist\u00e8re des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
+      "sourceName": "Ministère des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 4 of the 2026 parameters. Current column is July 2026 to June 2027 unless the sentence names the previous column."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $43,195 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -568,14 +568,14 @@
       "context": "The previous column's basic QST amount is $356, and its reduction threshold is $42,325.",
       "kind": "sourced",
       "sourceUrl": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/parametres/AUTEN_IncomeTax2026.pdf",
-      "sourceName": "Minist\u00e8re des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
+      "sourceName": "Ministère des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 4 of the 2026 parameters. Current column is July 2026 to June 2027 unless the sentence names the previous column."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $356, for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -584,14 +584,14 @@
       "context": "The previous column's basic QST amount is $356, and its reduction threshold is $42,325.",
       "kind": "sourced",
       "sourceUrl": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/parametres/AUTEN_IncomeTax2026.pdf",
-      "sourceName": "Minist\u00e8re des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
+      "sourceName": "Ministère des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 4 of the 2026 parameters. Current column is July 2026 to June 2027 unless the sentence names the previous column."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $42,325 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -600,14 +600,14 @@
       "context": "For July 2026 to June 2027, that means from January 1 through December 31, 2025.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/components-of-the-solidarity-tax-credit/qst-component/",
-      "sourceName": "Revenu Qu\u00e9bec: QST component",
+      "sourceName": "Revenu Québec: QST component",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Living-alone period is January 1 through December 31, 2025."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states January 1 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -616,14 +616,14 @@
       "context": "For July 2026 to June 2027, that means from January 1 through December 31, 2025.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/components-of-the-solidarity-tax-credit/qst-component/",
-      "sourceName": "Revenu Qu\u00e9bec: QST component",
+      "sourceName": "Revenu Québec: QST component",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Lived alone through December 31, 2025."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states December 31, 2025 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -631,15 +631,15 @@
       "value": "18",
       "context": "You are considered to have lived alone if you lived with only one or more people under 18.",
       "kind": "sourced",
-      "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/eligibility/",
-      "sourceName": "Revenu Qu\u00e9bec: Eligibility for the solidarity tax credit",
+      "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/components-of-the-solidarity-tax-credit/qst-component/",
+      "sourceName": "Revenu Québec: QST component of the solidarity tax credit",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Age 18, the 18-month temporary-resident test, or living only with people under 18."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states 18 for the same item named in the sentence. Read 2026-12-13. Re-pointed from the eligibility page. The QST component page is the one that says you are considered to have lived alone if you lived with only people under 18."
       }
     },
     {
@@ -647,15 +647,15 @@
       "value": "18",
       "context": "A single parent who lived only with children under 18 can meet that test.",
       "kind": "sourced",
-      "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/eligibility/",
-      "sourceName": "Revenu Qu\u00e9bec: Eligibility for the solidarity tax credit",
+      "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/components-of-the-solidarity-tax-credit/qst-component/",
+      "sourceName": "Revenu Québec: QST component of the solidarity tax credit",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Age 18, the 18-month temporary-resident test, or living only with people under 18."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states 18 for the same item named in the sentence. Read 2026-12-13. Re-pointed from the eligibility page. The QST component page is the one that says you are considered to have lived alone if you lived with only people under 18."
       }
     },
     {
@@ -664,14 +664,14 @@
       "context": "The housing page says you or your spouse had to be the owner, tenant or subtenant of an eligible dwelling on December 31, 2025.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/components-of-the-solidarity-tax-credit/housing-component/",
-      "sourceName": "Revenu Qu\u00e9bec: Housing component",
+      "sourceName": "Revenu Québec: Housing component",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Eligible dwelling test on December 31, 2025."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states December 31, 2025 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -680,30 +680,30 @@
       "context": "A room in a hotel or rooming house leased for fewer than 60 consecutive days is out.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/documents/en/formulaires/tp/2025-12/TP-1.D.D-V(2025-12).pdf",
-      "sourceName": "Revenu Qu\u00e9bec: Schedule D, TP-1.D.D-V (2025-12)",
+      "sourceName": "Revenu Québec: Schedule D, TP-1.D.D-V (2025-12)",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Room in a hotel or rooming house leased for fewer than 60 consecutive days is not an eligible dwelling."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states 60 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
       "id": "86d7a7b78804",
       "value": "14",
-      "context": "Revenu Qu\u00e9bec lists 14 northern villages , territories constituted as a municipality under the Act respecting Northern villages and the Kativik Regional Government: Akulivik, Aupaluk, Inukjuak, Ivujivik, Kangiqsualujjuaq, Kangiqsujuaq, Kangirsuk, Kuujjuaq, Kuujjuarapik, Puvirnituq, Quaqtaq, Salluit, Tasiujaq and Umiujaq.",
+      "context": "Revenu Québec lists 14 northern villages , territories constituted as a municipality under the Act respecting Northern villages and the Kativik Regional Government: Akulivik, Aupaluk, Inukjuak, Ivujivik, Kangiqsualujjuaq, Kangiqsujuaq, Kangirsuk, Kuujjuaq, Kuujjuarapik, Puvirnituq, Quaqtaq, Salluit, Tasiujaq and Umiujaq.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/components-of-the-solidarity-tax-credit/component-for-individuals-living-in-northern-villages/",
-      "sourceName": "Revenu Qu\u00e9bec: Northern villages component",
+      "sourceName": "Revenu Québec: Northern villages component",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Fourteen northern villages."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states 14 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -712,14 +712,14 @@
       "context": "The parameters table's amount per adult for July 2026 to June 2027 is $2,134, and the amount for each dependent child is $461.",
       "kind": "sourced",
       "sourceUrl": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/parametres/AUTEN_IncomeTax2026.pdf",
-      "sourceName": "Minist\u00e8re des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
+      "sourceName": "Ministère des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 4 of the 2026 parameters. Current column is July 2026 to June 2027 unless the sentence names the previous column."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $2,134, for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -728,14 +728,14 @@
       "context": "The parameters table's amount per adult for July 2026 to June 2027 is $2,134, and the amount for each dependent child is $461.",
       "kind": "sourced",
       "sourceUrl": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/parametres/AUTEN_IncomeTax2026.pdf",
-      "sourceName": "Minist\u00e8re des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
+      "sourceName": "Ministère des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 4 of the 2026 parameters. Current column is July 2026 to June 2027 unless the sentence names the previous column."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $461 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -744,14 +744,14 @@
       "context": "The 2025 income tax guide's solidarity page still shows a callout of $356, with a note that the amount may vary.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/documents/en/formulaires/tp/2025-12/TP-1.G-V(2025-12).pdf",
-      "sourceName": "Revenu Qu\u00e9bec: 2025 income tax guide, TP-1.G-V",
+      "sourceName": "Revenu Québec: 2025 income tax guide, TP-1.G-V",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "The 2025 guide callout prints $356 and says the amount may vary."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $356, for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -760,14 +760,14 @@
       "context": "That $356 matches the parameters table's basic QST amount for July 2025 to June 2026, not the $363 in the July 2026 to June 2027 column.",
       "kind": "sourced",
       "sourceUrl": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/parametres/AUTEN_IncomeTax2026.pdf",
-      "sourceName": "Minist\u00e8re des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
+      "sourceName": "Ministère des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 4 of the 2026 parameters. Current column is July 2026 to June 2027 unless the sentence names the previous column."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $356 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -776,14 +776,14 @@
       "context": "That $356 matches the parameters table's basic QST amount for July 2025 to June 2026, not the $363 in the July 2026 to June 2027 column.",
       "kind": "sourced",
       "sourceUrl": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/parametres/AUTEN_IncomeTax2026.pdf",
-      "sourceName": "Minist\u00e8re des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
+      "sourceName": "Ministère des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 4 of the 2026 parameters. Current column is July 2026 to June 2027 unless the sentence names the previous column."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $363 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -792,14 +792,14 @@
       "context": "A notice for July 2026 to June 2027 should be read against the $363 column.",
       "kind": "sourced",
       "sourceUrl": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/parametres/AUTEN_IncomeTax2026.pdf",
-      "sourceName": "Minist\u00e8re des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
+      "sourceName": "Ministère des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 4 of the 2026 parameters. Current column is July 2026 to June 2027 unless the sentence names the previous column."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $363 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -808,14 +808,14 @@
       "context": "The calculation page says family income is the amount on line 275 of your return plus, if you had a spouse on December 31, 2025, line 275 of your spouse's return.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/calculation-of-the-credit/",
-      "sourceName": "Revenu Qu\u00e9bec: Calculation of the solidarity tax credit",
+      "sourceName": "Revenu Québec: Calculation of the solidarity tax credit",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Family income and the maximums use December 31, 2025."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states December 31, 2025 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -824,14 +824,14 @@
       "context": "The maximums on that page, for the situation on December 31, 2025, are these.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/calculation-of-the-credit/",
-      "sourceName": "Revenu Qu\u00e9bec: Calculation of the solidarity tax credit",
+      "sourceName": "Revenu Québec: Calculation of the solidarity tax credit",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Family income and the maximums use December 31, 2025."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states December 31, 2025 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -840,14 +840,14 @@
       "context": "An individual with a spouse has a basic amount of $70,395, plus $2,634 for each dependent child.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/calculation-of-the-credit/",
-      "sourceName": "Revenu Qu\u00e9bec: Calculation of the solidarity tax credit",
+      "sourceName": "Revenu Québec: Calculation of the solidarity tax credit",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Maximum family income on the calculation page for December 31, 2025."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $70,395, for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -856,14 +856,14 @@
       "context": "An individual with a spouse has a basic amount of $70,395, plus $2,634 for each dependent child.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/calculation-of-the-credit/",
-      "sourceName": "Revenu Qu\u00e9bec: Calculation of the solidarity tax credit",
+      "sourceName": "Revenu Québec: Calculation of the solidarity tax credit",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Maximum family income on the calculation page for December 31, 2025."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $2,634 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -872,14 +872,14 @@
       "context": "A single-parent family has a basic amount of $64,545, plus $2,634 for each dependent child.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/calculation-of-the-credit/",
-      "sourceName": "Revenu Qu\u00e9bec: Calculation of the solidarity tax credit",
+      "sourceName": "Revenu Québec: Calculation of the solidarity tax credit",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Maximum family income on the calculation page for December 31, 2025."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $64,545, for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -888,14 +888,14 @@
       "context": "A single-parent family has a basic amount of $64,545, plus $2,634 for each dependent child.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/calculation-of-the-credit/",
-      "sourceName": "Revenu Qu\u00e9bec: Calculation of the solidarity tax credit",
+      "sourceName": "Revenu Québec: Calculation of the solidarity tax credit",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Maximum family income on the calculation page for December 31, 2025."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $2,634 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -904,30 +904,30 @@
       "context": "An individual without a spouse has a maximum family income of $64,545, and the child column is marked not applicable.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/calculation-of-the-credit/",
-      "sourceName": "Revenu Qu\u00e9bec: Calculation of the solidarity tax credit",
+      "sourceName": "Revenu Québec: Calculation of the solidarity tax credit",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Maximum family income on the calculation page for December 31, 2025."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $64,545, for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
       "id": "59561b36e0a9",
       "value": "$2,634",
-      "context": "The $2,634 is entered for each child for whom you or your spouse received the Family Allowance from Retraite Qu\u00e9bec for December 2025, and the same amount for each child born or adopted in December 2025 for whom the Family Allowance was received for January 2026.",
+      "context": "The $2,634 is entered for each child for whom you or your spouse received the Family Allowance from Retraite Québec for December 2025, and the same amount for each child born or adopted in December 2025 for whom the Family Allowance was received for January 2026.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/calculation-of-the-credit/",
-      "sourceName": "Revenu Qu\u00e9bec: Calculation of the solidarity tax credit",
+      "sourceName": "Revenu Québec: Calculation of the solidarity tax credit",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Maximum family income on the calculation page for December 31, 2025."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $2,634 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -936,14 +936,14 @@
       "context": "The parameters table's reduction threshold of $43,195 is a different line from those caps.",
       "kind": "sourced",
       "sourceUrl": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/parametres/AUTEN_IncomeTax2026.pdf",
-      "sourceName": "Minist\u00e8re des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
+      "sourceName": "Ministère des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 4 of the 2026 parameters. Current column is July 2026 to June 2027 unless the sentence names the previous column."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $43,195 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -952,14 +952,14 @@
       "context": "If you or your spouse on December 31, 2025 was not resident in Canada for all or part of 2025, family income includes all income earned in the year, including income earned while not resident in Canada.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/calculation-of-the-credit/",
-      "sourceName": "Revenu Qu\u00e9bec: Calculation of the solidarity tax credit",
+      "sourceName": "Revenu Québec: Calculation of the solidarity tax credit",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Family income and the maximums use December 31, 2025."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states December 31, 2025 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -968,14 +968,14 @@
       "context": "Labelled example, not a notice: a person who lived alone all of 2025 in an eligible dwelling, with no spouse, no children and no northern-village residence, has published July 2026 to June 2027 components of $363, $172 and $746.",
       "kind": "sourced",
       "sourceUrl": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/parametres/AUTEN_IncomeTax2026.pdf",
-      "sourceName": "Minist\u00e8re des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
+      "sourceName": "Ministère des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 4 of the 2026 parameters. Current column is July 2026 to June 2027 unless the sentence names the previous column."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $363, for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -984,14 +984,14 @@
       "context": "Labelled example, not a notice: a person who lived alone all of 2025 in an eligible dwelling, with no spouse, no children and no northern-village residence, has published July 2026 to June 2027 components of $363, $172 and $746.",
       "kind": "sourced",
       "sourceUrl": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/parametres/AUTEN_IncomeTax2026.pdf",
-      "sourceName": "Minist\u00e8re des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
+      "sourceName": "Ministère des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 4 of the 2026 parameters. Current column is July 2026 to June 2027 unless the sentence names the previous column."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $172 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -1000,14 +1000,14 @@
       "context": "Labelled example, not a notice: a person who lived alone all of 2025 in an eligible dwelling, with no spouse, no children and no northern-village residence, has published July 2026 to June 2027 components of $363, $172 and $746.",
       "kind": "sourced",
       "sourceUrl": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/parametres/AUTEN_IncomeTax2026.pdf",
-      "sourceName": "Minist\u00e8re des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
+      "sourceName": "Ministère des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 4 of the 2026 parameters. Current column is July 2026 to June 2027 unless the sentence names the previous column."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $746 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -1020,10 +1020,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "363 + 172 + 746. QST basic, additional amount for a person living alone, and housing for a person living alone, July 2026 to June 2027 column of Table 4. See qa/figs/2026-12-13/draft-c/model.py."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "Independent addition: 363 + 172 + 746 = 1,281. QST basic, additional amount for a person living alone, and housing for a person living alone, July 2026 to June 2027 column of Table 4. No reduction rate is printed on the calculation page or in Table 4, so none is applied."
       }
     },
     {
@@ -1036,10 +1036,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Chosen illustration income, labelled as an example. Not a published statistic."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "Chosen illustration income of $40,000, labelled as an example in the post. It is under the published $43,195 reduction threshold and under the $64,545 cap. It is not a statistic."
       }
     },
     {
@@ -1048,14 +1048,14 @@
       "context": "The example family income is $40,000, which is under the published reduction threshold of $43,195 and under the $64,545 cap for an individual without a spouse.",
       "kind": "sourced",
       "sourceUrl": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/parametres/AUTEN_IncomeTax2026.pdf",
-      "sourceName": "Minist\u00e8re des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
+      "sourceName": "Ministère des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 4 of the 2026 parameters. Current column is July 2026 to June 2027 unless the sentence names the previous column."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $43,195 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -1064,14 +1064,14 @@
       "context": "The example family income is $40,000, which is under the published reduction threshold of $43,195 and under the $64,545 cap for an individual without a spouse.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/calculation-of-the-credit/",
-      "sourceName": "Revenu Qu\u00e9bec: Calculation of the solidarity tax credit",
+      "sourceName": "Revenu Québec: Calculation of the solidarity tax credit",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Maximum family income on the calculation page for December 31, 2025."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $64,545 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -1080,14 +1080,14 @@
       "context": "The person was 18 or older on December 31, 2025, resident in Quebec, and a Canadian citizen.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/eligibility/",
-      "sourceName": "Revenu Qu\u00e9bec: Eligibility for the solidarity tax credit",
+      "sourceName": "Revenu Québec: Eligibility for the solidarity tax credit",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Age 18, the 18-month temporary-resident test, or living only with people under 18."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states 18 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -1096,14 +1096,14 @@
       "context": "The person was 18 or older on December 31, 2025, resident in Quebec, and a Canadian citizen.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/eligibility/",
-      "sourceName": "Revenu Qu\u00e9bec: Eligibility for the solidarity tax credit",
+      "sourceName": "Revenu Québec: Eligibility for the solidarity tax credit",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Eligibility is tested on December 31, 2025."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states December 31, 2025 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -1112,14 +1112,14 @@
       "context": "They lived alone in an eligible dwelling from January 1 through December 31, 2025, so the QST page's additional amount can apply.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/components-of-the-solidarity-tax-credit/qst-component/",
-      "sourceName": "Revenu Qu\u00e9bec: QST component",
+      "sourceName": "Revenu Québec: QST component",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Living-alone period is January 1 through December 31, 2025."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states January 1 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -1128,14 +1128,14 @@
       "context": "They lived alone in an eligible dwelling from January 1 through December 31, 2025, so the QST page's additional amount can apply.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/components-of-the-solidarity-tax-credit/qst-component/",
-      "sourceName": "Revenu Qu\u00e9bec: QST component",
+      "sourceName": "Revenu Québec: QST component",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Lived alone through December 31, 2025."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states December 31, 2025 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -1144,14 +1144,14 @@
       "context": "They were not in any of the 14 northern villages, so the northern amount is not in the sum.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/components-of-the-solidarity-tax-credit/component-for-individuals-living-in-northern-villages/",
-      "sourceName": "Revenu Qu\u00e9bec: Northern villages component",
+      "sourceName": "Revenu Québec: Northern villages component",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Fourteen northern villages."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states 14 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -1164,10 +1164,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Chosen illustration income, labelled as an example. Not a published statistic."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "Chosen illustration income of $40,000, labelled as an example in the post. It is under the published $43,195 reduction threshold and under the $64,545 cap. It is not a statistic."
       }
     },
     {
@@ -1176,14 +1176,14 @@
       "context": "The parameters table's July 2026 to June 2027 column gives a QST basic amount of $363, an additional amount for a person living alone of $172, and a housing amount for a person living alone of $746.",
       "kind": "sourced",
       "sourceUrl": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/parametres/AUTEN_IncomeTax2026.pdf",
-      "sourceName": "Minist\u00e8re des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
+      "sourceName": "Ministère des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 4 of the 2026 parameters. Current column is July 2026 to June 2027 unless the sentence names the previous column."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $363, for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -1192,14 +1192,14 @@
       "context": "The parameters table's July 2026 to June 2027 column gives a QST basic amount of $363, an additional amount for a person living alone of $172, and a housing amount for a person living alone of $746.",
       "kind": "sourced",
       "sourceUrl": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/parametres/AUTEN_IncomeTax2026.pdf",
-      "sourceName": "Minist\u00e8re des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
+      "sourceName": "Ministère des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 4 of the 2026 parameters. Current column is July 2026 to June 2027 unless the sentence names the previous column."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $172, for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -1208,14 +1208,14 @@
       "context": "The parameters table's July 2026 to June 2027 column gives a QST basic amount of $363, an additional amount for a person living alone of $172, and a housing amount for a person living alone of $746.",
       "kind": "sourced",
       "sourceUrl": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/parametres/AUTEN_IncomeTax2026.pdf",
-      "sourceName": "Minist\u00e8re des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
+      "sourceName": "Ministère des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 4 of the 2026 parameters. Current column is July 2026 to June 2027 unless the sentence names the previous column."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $746 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -1228,10 +1228,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "363 + 172 + 746. QST basic, additional amount for a person living alone, and housing for a person living alone, July 2026 to June 2027 column of Table 4. See qa/figs/2026-12-13/draft-c/model.py."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "Independent addition: 363 + 172 + 746 = 1,281. QST basic, additional amount for a person living alone, and housing for a person living alone, July 2026 to June 2027 column of Table 4. No reduction rate is printed on the calculation page or in Table 4, so none is applied."
       }
     },
     {
@@ -1244,10 +1244,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Chosen illustration income, labelled as an example. Not a published statistic."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "Chosen illustration income of $40,000, labelled as an example in the post. It is under the published $43,195 reduction threshold and under the $64,545 cap. It is not a statistic."
       }
     },
     {
@@ -1256,14 +1256,14 @@
       "context": "The example income of $40,000 is below the reduction threshold of $43,195 in the same parameters table, and below the $64,545 maximum family income the calculation page prints for an individual without a spouse.",
       "kind": "sourced",
       "sourceUrl": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/parametres/AUTEN_IncomeTax2026.pdf",
-      "sourceName": "Minist\u00e8re des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
+      "sourceName": "Ministère des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 4 of the 2026 parameters. Current column is July 2026 to June 2027 unless the sentence names the previous column."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $43,195 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -1272,14 +1272,14 @@
       "context": "The example income of $40,000 is below the reduction threshold of $43,195 in the same parameters table, and below the $64,545 maximum family income the calculation page prints for an individual without a spouse.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/calculation-of-the-credit/",
-      "sourceName": "Revenu Qu\u00e9bec: Calculation of the solidarity tax credit",
+      "sourceName": "Revenu Québec: Calculation of the solidarity tax credit",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Maximum family income on the calculation page for December 31, 2025."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $64,545 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -1292,10 +1292,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "363 + 172 + 746. QST basic, additional amount for a person living alone, and housing for a person living alone, July 2026 to June 2027 column of Table 4. See qa/figs/2026-12-13/draft-c/model.py."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "Independent addition: 363 + 172 + 746 = 1,281. QST basic, additional amount for a person living alone, and housing for a person living alone, July 2026 to June 2027 column of Table 4. No reduction rate is printed on the calculation page or in Table 4, so none is applied."
       }
     },
     {
@@ -1304,14 +1304,14 @@
       "context": "If the year's credit is that $1,281 sum, the payment-frequency table places an amount of $800 or more on a monthly schedule, paid within the first five days of the month.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/income-tax-return/completing-your-income-tax-return/line-by-line-help/solidarity-tax-credit/",
-      "sourceName": "Revenu Qu\u00e9bec: Solidarity tax credit, line-by-line help",
+      "sourceName": "Revenu Québec: Solidarity tax credit, line-by-line help",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Payment-frequency table."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $800 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -1324,10 +1324,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "363 + 172 + 746. QST basic, additional amount for a person living alone, and housing for a person living alone, July 2026 to June 2027 column of Table 4. See qa/figs/2026-12-13/draft-c/model.py."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "Independent addition: 363 + 172 + 746 = 1,281. QST basic, additional amount for a person living alone, and housing for a person living alone, July 2026 to June 2027 column of Table 4. No reduction rate is printed on the calculation page or in Table 4, so none is applied."
       }
     },
     {
@@ -1336,14 +1336,14 @@
       "context": "A couple's housing amount in the table is $906, and the QST column includes a spouse amount of $363 as well as the basic amount.",
       "kind": "sourced",
       "sourceUrl": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/parametres/AUTEN_IncomeTax2026.pdf",
-      "sourceName": "Minist\u00e8re des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
+      "sourceName": "Ministère des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 4 of the 2026 parameters. Current column is July 2026 to June 2027 unless the sentence names the previous column."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $906, for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -1352,14 +1352,14 @@
       "context": "A couple's housing amount in the table is $906, and the QST column includes a spouse amount of $363 as well as the basic amount.",
       "kind": "sourced",
       "sourceUrl": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/parametres/AUTEN_IncomeTax2026.pdf",
-      "sourceName": "Minist\u00e8re des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
+      "sourceName": "Ministère des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 4 of the 2026 parameters. Current column is July 2026 to June 2027 unless the sentence names the previous column."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $363 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -1368,14 +1368,14 @@
       "context": "In this example that would leave the $363 basic amount, not the $172 and not the $746.",
       "kind": "sourced",
       "sourceUrl": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/parametres/AUTEN_IncomeTax2026.pdf",
-      "sourceName": "Minist\u00e8re des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
+      "sourceName": "Ministère des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 4 of the 2026 parameters. Current column is July 2026 to June 2027 unless the sentence names the previous column."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $363 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -1384,14 +1384,14 @@
       "context": "In this example that would leave the $363 basic amount, not the $172 and not the $746.",
       "kind": "sourced",
       "sourceUrl": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/parametres/AUTEN_IncomeTax2026.pdf",
-      "sourceName": "Minist\u00e8re des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
+      "sourceName": "Ministère des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 4 of the 2026 parameters. Current column is July 2026 to June 2027 unless the sentence names the previous column."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $172 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -1400,14 +1400,14 @@
       "context": "In this example that would leave the $363 basic amount, not the $172 and not the $746.",
       "kind": "sourced",
       "sourceUrl": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/parametres/AUTEN_IncomeTax2026.pdf",
-      "sourceName": "Minist\u00e8re des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
+      "sourceName": "Ministère des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 4 of the 2026 parameters. Current column is July 2026 to June 2027 unless the sentence names the previous column."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $746 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -1416,14 +1416,14 @@
       "context": "You will lose eligibility for the July 2026 to June 2027 payment period if they are unable to deposit the credit by January 1, 2030.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/eligibility/",
-      "sourceName": "Revenu Qu\u00e9bec: Eligibility for the solidarity tax credit",
+      "sourceName": "Revenu Québec: Eligibility for the solidarity tax credit",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Eligibility for the period is lost if the credit cannot be deposited by January 1, 2030."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states January 1, 2030 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -1432,14 +1432,14 @@
       "context": "If you had a spouse who lived with you on December 31, 2025, only one of you completes Schedule D for both.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/eligibility/",
-      "sourceName": "Revenu Qu\u00e9bec: Eligibility for the solidarity tax credit",
+      "sourceName": "Revenu Québec: Eligibility for the solidarity tax credit",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Eligibility is tested on December 31, 2025."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states December 31, 2025 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -1448,14 +1448,14 @@
       "context": "Because July 2026 to June 2027 is based on the 2025 taxation year, the line-by-line page says you must claim it by December 31, 2029.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/income-tax-return/completing-your-income-tax-return/line-by-line-help/solidarity-tax-credit/",
-      "sourceName": "Revenu Qu\u00e9bec: Solidarity tax credit, line-by-line help",
+      "sourceName": "Revenu Québec: Solidarity tax credit, line-by-line help",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Claim deadline for July 2026 to June 2027, based on the 2025 taxation year."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states December 31, 2029 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -1464,14 +1464,14 @@
       "context": "The 2024 return's claim, for July 1, 2025 to June 30, 2026, runs until December 31, 2028.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/claiming-the-tax-credit/",
-      "sourceName": "Revenu Qu\u00e9bec: Claiming the solidarity tax credit",
+      "sourceName": "Revenu Québec: Claiming the solidarity tax credit",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "The 2024 return's claim covers July 1, 2025 to June 30, 2026, and the deadline is December 31, 2028."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states July 1, 2025 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -1480,14 +1480,14 @@
       "context": "The 2024 return's claim, for July 1, 2025 to June 30, 2026, runs until December 31, 2028.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/claiming-the-tax-credit/",
-      "sourceName": "Revenu Qu\u00e9bec: Claiming the solidarity tax credit",
+      "sourceName": "Revenu Québec: Claiming the solidarity tax credit",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "The 2024 return's claim covers July 1, 2025 to June 30, 2026, and the deadline is December 31, 2028."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states June 30, 2026 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -1496,14 +1496,14 @@
       "context": "The 2024 return's claim, for July 1, 2025 to June 30, 2026, runs until December 31, 2028.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/claiming-the-tax-credit/",
-      "sourceName": "Revenu Qu\u00e9bec: Claiming the solidarity tax credit",
+      "sourceName": "Revenu Québec: Claiming the solidarity tax credit",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Deadline for the July 2025 to June 2026 credit claimed on the 2024 return."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states December 31, 2028 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -1512,14 +1512,14 @@
       "context": "A tax credit of $800 or more is paid once a month.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/income-tax-return/completing-your-income-tax-return/line-by-line-help/solidarity-tax-credit/",
-      "sourceName": "Revenu Qu\u00e9bec: Solidarity tax credit, line-by-line help",
+      "sourceName": "Revenu Québec: Solidarity tax credit, line-by-line help",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Payment-frequency table."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $800 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -1528,14 +1528,14 @@
       "context": "A credit from $241 to $799 is paid four times a year, in July, October, January and April.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/income-tax-return/completing-your-income-tax-return/line-by-line-help/solidarity-tax-credit/",
-      "sourceName": "Revenu Qu\u00e9bec: Solidarity tax credit, line-by-line help",
+      "sourceName": "Revenu Québec: Solidarity tax credit, line-by-line help",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Payment-frequency table."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $241 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -1544,14 +1544,14 @@
       "context": "A credit from $241 to $799 is paid four times a year, in July, October, January and April.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/income-tax-return/completing-your-income-tax-return/line-by-line-help/solidarity-tax-credit/",
-      "sourceName": "Revenu Qu\u00e9bec: Solidarity tax credit, line-by-line help",
+      "sourceName": "Revenu Québec: Solidarity tax credit, line-by-line help",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Payment-frequency table."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $799 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -1560,14 +1560,14 @@
       "context": "A credit of $240 or less is paid once a year, in July.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/income-tax-return/completing-your-income-tax-return/line-by-line-help/solidarity-tax-credit/",
-      "sourceName": "Revenu Qu\u00e9bec: Solidarity tax credit, line-by-line help",
+      "sourceName": "Revenu Québec: Solidarity tax credit, line-by-line help",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Payment-frequency table."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $240 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -1576,14 +1576,14 @@
       "context": "The guide's wording matches that table, including the $800 line, the $241 to $799 band and the $240 line.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/income-tax-return/completing-your-income-tax-return/line-by-line-help/solidarity-tax-credit/",
-      "sourceName": "Revenu Qu\u00e9bec: Solidarity tax credit, line-by-line help",
+      "sourceName": "Revenu Québec: Solidarity tax credit, line-by-line help",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Payment-frequency table."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $800 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -1592,14 +1592,14 @@
       "context": "The guide's wording matches that table, including the $800 line, the $241 to $799 band and the $240 line.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/income-tax-return/completing-your-income-tax-return/line-by-line-help/solidarity-tax-credit/",
-      "sourceName": "Revenu Qu\u00e9bec: Solidarity tax credit, line-by-line help",
+      "sourceName": "Revenu Québec: Solidarity tax credit, line-by-line help",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Payment-frequency table."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $241 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -1608,14 +1608,14 @@
       "context": "The guide's wording matches that table, including the $800 line, the $241 to $799 band and the $240 line.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/income-tax-return/completing-your-income-tax-return/line-by-line-help/solidarity-tax-credit/",
-      "sourceName": "Revenu Qu\u00e9bec: Solidarity tax credit, line-by-line help",
+      "sourceName": "Revenu Québec: Solidarity tax credit, line-by-line help",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Payment-frequency table."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $799 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -1624,14 +1624,14 @@
       "context": "The guide's wording matches that table, including the $800 line, the $241 to $799 band and the $240 line.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/income-tax-return/completing-your-income-tax-return/line-by-line-help/solidarity-tax-credit/",
-      "sourceName": "Revenu Qu\u00e9bec: Solidarity tax credit, line-by-line help",
+      "sourceName": "Revenu Québec: Solidarity tax credit, line-by-line help",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Payment-frequency table."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $240 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -1640,14 +1640,14 @@
       "context": "A credit that lands on $800 is in the monthly row, because that row is \"$800 or more.\" A credit of $240 is in the once-a-year row.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/income-tax-return/completing-your-income-tax-return/line-by-line-help/solidarity-tax-credit/",
-      "sourceName": "Revenu Qu\u00e9bec: Solidarity tax credit, line-by-line help",
+      "sourceName": "Revenu Québec: Solidarity tax credit, line-by-line help",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Payment-frequency table."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $800 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -1656,14 +1656,14 @@
       "context": "A credit that lands on $800 is in the monthly row, because that row is \"$800 or more.\" A credit of $240 is in the once-a-year row.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/income-tax-return/completing-your-income-tax-return/line-by-line-help/solidarity-tax-credit/",
-      "sourceName": "Revenu Qu\u00e9bec: Solidarity tax credit, line-by-line help",
+      "sourceName": "Revenu Québec: Solidarity tax credit, line-by-line help",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Payment-frequency table."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $240 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -1672,14 +1672,14 @@
       "context": "If the family income used for the credit is less than the maximum in that page's table, no more than 50% of each payment is used.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/situations-limiting-the-use-of-solidarity-tax-credit-payments-to-offset-a-debt-to-the-government/",
-      "sourceName": "Revenu Qu\u00e9bec: Solidarity tax credit and government debt",
+      "sourceName": "Revenu Québec: Solidarity tax credit and government debt",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "No more than 50% of each payment when family income is under the published line."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states 50% for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -1688,14 +1688,14 @@
       "context": "For the 2025 taxation year, the July 2026 to June 2027 period, that maximum family income is $26,190.",
       "kind": "sourced",
       "sourceUrl": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/parametres/AUTEN_IncomeTax2026.pdf",
-      "sourceName": "Minist\u00e8re des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
+      "sourceName": "Ministère des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 4 of the 2026 parameters. Current column is July 2026 to June 2027 unless the sentence names the previous column."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $26,190 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -1704,14 +1704,14 @@
       "context": "The previous row, July 2025 to June 2026, is $25,665.",
       "kind": "sourced",
       "sourceUrl": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/parametres/AUTEN_IncomeTax2026.pdf",
-      "sourceName": "Minist\u00e8re des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
+      "sourceName": "Ministère des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 4 of the 2026 parameters. Current column is July 2026 to June 2027 unless the sentence names the previous column."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $25,665 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -1720,14 +1720,14 @@
       "context": "The parameters table prints the same $26,190 as the maximum family income threshold at which only 50% of the credit can be allocated to a debt to the State.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/situations-limiting-the-use-of-solidarity-tax-credit-payments-to-offset-a-debt-to-the-government/",
-      "sourceName": "Revenu Qu\u00e9bec: Solidarity tax credit and government debt",
+      "sourceName": "Revenu Québec: Solidarity tax credit and government debt",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Debt-offset income line for the named period."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $26,190 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -1736,30 +1736,30 @@
       "context": "The parameters table prints the same $26,190 as the maximum family income threshold at which only 50% of the credit can be allocated to a debt to the State.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/situations-limiting-the-use-of-solidarity-tax-credit-payments-to-offset-a-debt-to-the-government/",
-      "sourceName": "Revenu Qu\u00e9bec: Solidarity tax credit and government debt",
+      "sourceName": "Revenu Québec: Solidarity tax credit and government debt",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "No more than 50% of each payment when family income is under the published line."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states 50% for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
       "id": "11b8d8320992",
       "value": "50%",
-      "context": "If you receive social assistance from the Minist\u00e8re de l'Emploi et de la Solidarit\u00e9 sociale, the page says no more than 50% of each payment is used as well.",
+      "context": "If you receive social assistance from the Ministère de l'Emploi et de la Solidarité sociale, the page says no more than 50% of each payment is used as well.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/situations-limiting-the-use-of-solidarity-tax-credit-payments-to-offset-a-debt-to-the-government/",
-      "sourceName": "Revenu Qu\u00e9bec: Solidarity tax credit and government debt",
+      "sourceName": "Revenu Québec: Solidarity tax credit and government debt",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "No more than 50% of each payment when family income is under the published line."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states 50% for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -1768,14 +1768,14 @@
       "context": "The $26,190 line is about how much of a payment can be kept back for a debt.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/situations-limiting-the-use-of-solidarity-tax-credit-payments-to-offset-a-debt-to-the-government/",
-      "sourceName": "Revenu Qu\u00e9bec: Solidarity tax credit and government debt",
+      "sourceName": "Revenu Québec: Solidarity tax credit and government debt",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Debt-offset income line for the named period."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $26,190 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -1784,14 +1784,14 @@
       "context": "It is not the $43,195 reduction threshold and it is not the $64,545 eligibility cap.",
       "kind": "sourced",
       "sourceUrl": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/parametres/AUTEN_IncomeTax2026.pdf",
-      "sourceName": "Minist\u00e8re des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
+      "sourceName": "Ministère des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 4 of the 2026 parameters. Current column is July 2026 to June 2027 unless the sentence names the previous column."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $43,195 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -1800,14 +1800,14 @@
       "context": "It is not the $43,195 reduction threshold and it is not the $64,545 eligibility cap.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/calculation-of-the-credit/",
-      "sourceName": "Revenu Qu\u00e9bec: Calculation of the solidarity tax credit",
+      "sourceName": "Revenu Québec: Calculation of the solidarity tax credit",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Maximum family income on the calculation page for December 31, 2025."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $64,545 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -1816,14 +1816,14 @@
       "context": "July 2026 to June 2027, based on your situation on December 31, 2025, and on the 2025 Quebec return.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/eligibility/",
-      "sourceName": "Revenu Qu\u00e9bec: Eligibility for the solidarity tax credit",
+      "sourceName": "Revenu Québec: Eligibility for the solidarity tax credit",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Eligibility is tested on December 31, 2025."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states December 31, 2025 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -1832,14 +1832,14 @@
       "context": "The guide's $356 callout matches that previous basic amount, not the $363 basic amount in the current column.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/documents/en/formulaires/tp/2025-12/TP-1.G-V(2025-12).pdf",
-      "sourceName": "Revenu Qu\u00e9bec: 2025 income tax guide, TP-1.G-V",
+      "sourceName": "Revenu Québec: 2025 income tax guide, TP-1.G-V",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "The 2025 guide callout prints $356 and says the amount may vary."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $356 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -1848,30 +1848,30 @@
       "context": "The guide's $356 callout matches that previous basic amount, not the $363 basic amount in the current column.",
       "kind": "sourced",
       "sourceUrl": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/parametres/AUTEN_IncomeTax2026.pdf",
-      "sourceName": "Minist\u00e8re des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
+      "sourceName": "Ministère des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 4 of the 2026 parameters. Current column is July 2026 to June 2027 unless the sentence names the previous column."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $363 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
       "id": "cb8cb55f2ca0",
       "value": "December 31, 2025",
-      "context": "Revenu Qu\u00e9bec says you can still be eligible if you lived in an ineligible dwelling, such as an HLM, on December 31, 2025.",
+      "context": "Revenu Québec says you can still be eligible if you lived in an ineligible dwelling, such as an HLM, on December 31, 2025.",
       "kind": "sourced",
-      "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/components-of-the-solidarity-tax-credit/housing-component/",
-      "sourceName": "Revenu Qu\u00e9bec: Housing component",
+      "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/components-of-the-solidarity-tax-credit/",
+      "sourceName": "Revenu Québec: Components of the solidarity tax credit",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Eligible dwelling test on December 31, 2025."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states December 31, 2025 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -1880,14 +1880,14 @@
       "context": "Only when the year's credit is $800 or more.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/income-tax-return/completing-your-income-tax-return/line-by-line-help/solidarity-tax-credit/",
-      "sourceName": "Revenu Qu\u00e9bec: Solidarity tax credit, line-by-line help",
+      "sourceName": "Revenu Québec: Solidarity tax credit, line-by-line help",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Payment-frequency table."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $800 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -1896,14 +1896,14 @@
       "context": "From $241 to $799 it is paid in July, October, January and April.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/income-tax-return/completing-your-income-tax-return/line-by-line-help/solidarity-tax-credit/",
-      "sourceName": "Revenu Qu\u00e9bec: Solidarity tax credit, line-by-line help",
+      "sourceName": "Revenu Québec: Solidarity tax credit, line-by-line help",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Payment-frequency table."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $241 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -1912,14 +1912,14 @@
       "context": "From $241 to $799 it is paid in July, October, January and April.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/income-tax-return/completing-your-income-tax-return/line-by-line-help/solidarity-tax-credit/",
-      "sourceName": "Revenu Qu\u00e9bec: Solidarity tax credit, line-by-line help",
+      "sourceName": "Revenu Québec: Solidarity tax credit, line-by-line help",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Payment-frequency table."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $799 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -1928,14 +1928,14 @@
       "context": "At $240 or less it is one payment in July.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/income-tax-return/completing-your-income-tax-return/line-by-line-help/solidarity-tax-credit/",
-      "sourceName": "Revenu Qu\u00e9bec: Solidarity tax credit, line-by-line help",
+      "sourceName": "Revenu Québec: Solidarity tax credit, line-by-line help",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Payment-frequency table."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $240 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -1944,14 +1944,14 @@
       "context": "Does a northern village use the $64,545 and $70,395 caps?",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/calculation-of-the-credit/",
-      "sourceName": "Revenu Qu\u00e9bec: Calculation of the solidarity tax credit",
+      "sourceName": "Revenu Québec: Calculation of the solidarity tax credit",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Maximum family income on the calculation page for December 31, 2025."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $64,545 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -1960,30 +1960,30 @@
       "context": "Does a northern village use the $64,545 and $70,395 caps?",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/calculation-of-the-credit/",
-      "sourceName": "Revenu Qu\u00e9bec: Calculation of the solidarity tax credit",
+      "sourceName": "Revenu Québec: Calculation of the solidarity tax credit",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Maximum family income on the calculation page for December 31, 2025."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $70,395 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
       "id": "870a1f6f0c16",
       "value": "14",
-      "context": "The 14 villages are listed on Revenu Qu\u00e9bec's northern-village page.",
+      "context": "The 14 villages are listed on Revenu Québec's northern-village page.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/components-of-the-solidarity-tax-credit/component-for-individuals-living-in-northern-villages/",
-      "sourceName": "Revenu Qu\u00e9bec: Northern villages component",
+      "sourceName": "Revenu Québec: Northern villages component",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Fourteen northern villages."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states 14 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -1992,14 +1992,14 @@
       "context": "The parameters table's amount per adult for July 2026 to June 2027 is $2,134.",
       "kind": "sourced",
       "sourceUrl": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/parametres/AUTEN_IncomeTax2026.pdf",
-      "sourceName": "Minist\u00e8re des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
+      "sourceName": "Ministère des Finances: Parameters of the Personal Income Tax System for 2026, Table 4",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Table 4 of the 2026 parameters. Current column is July 2026 to June 2027 unless the sentence names the previous column."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $2,134 for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -2008,14 +2008,14 @@
       "context": "For July 2026 to June 2027, if family income is under $26,190, no more than 50% of each payment is used to pay a debt to the government.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/situations-limiting-the-use-of-solidarity-tax-credit-payments-to-offset-a-debt-to-the-government/",
-      "sourceName": "Revenu Qu\u00e9bec: Solidarity tax credit and government debt",
+      "sourceName": "Revenu Québec: Solidarity tax credit and government debt",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Debt-offset income line for the named period."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states $26,190, for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -2024,14 +2024,14 @@
       "context": "For July 2026 to June 2027, if family income is under $26,190, no more than 50% of each payment is used to pay a debt to the government.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/situations-limiting-the-use-of-solidarity-tax-credit-payments-to-offset-a-debt-to-the-government/",
-      "sourceName": "Revenu Qu\u00e9bec: Solidarity tax credit and government debt",
+      "sourceName": "Revenu Québec: Solidarity tax credit and government debt",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "No more than 50% of each payment when family income is under the published line."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states 50% for the same item named in the sentence. Read 2026-12-13."
       }
     },
     {
@@ -2040,14 +2040,14 @@
       "context": "Social assistance payments from the employment and social solidarity ministry bring the same 50% limit.",
       "kind": "sourced",
       "sourceUrl": "https://www.revenuquebec.ca/en/citizens/tax-credits/solidarity-tax-credit/situations-limiting-the-use-of-solidarity-tax-credit-payments-to-offset-a-debt-to-the-government/",
-      "sourceName": "Revenu Qu\u00e9bec: Solidarity tax credit and government debt",
+      "sourceName": "Revenu Québec: Solidarity tax credit and government debt",
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "No more than 50% of each payment when family income is under the published line."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 c (fresh, not the drafter)",
+        "note": "The saved page for this source states 50% for the same item named in the sentence. Read 2026-12-13."
       }
     }
   ]
