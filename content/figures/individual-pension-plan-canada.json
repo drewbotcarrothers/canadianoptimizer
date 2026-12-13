@@ -3,15 +3,20 @@
   "publishDate": "2026-12-13",
   "figures": [
     {
-      "id": "c1f9c2dc1833",
+      "id": "5da45a487c56",
       "value": "10%",
-      "context": "A connected person, on that same guide, includes someone who owns at least 10% of any class of shares of the employer or of a related corporation.",
+      "context": "A connected person, on that same guide, includes someone who owns at least 10% of the issued shares of any class of the employer or of a related corporation.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4099/registered-pension-plan-guide.html",
       "sourceName": "CRA Guide T4099",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Guide T4099 fetched 2026-12-13 states this figure for the same test."
+      }
     },
     {
       "id": "aa1a5d41fe96",
@@ -22,7 +27,12 @@
       "sourceName": "CRA MP, DB, RRSP, DPSP, ALDA, TFSA, YMPE and YAMPE limits table",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA limits table fetched 2026-12-13 prints this amount on the year named in the sentence. The 2028 defined benefit cell is one-ninth of the money purchase limit, not a dollar."
+      }
     },
     {
       "id": "a4a9ca68d91f",
@@ -33,7 +43,12 @@
       "sourceName": "CRA MP, DB, RRSP, DPSP, ALDA, TFSA, YMPE and YAMPE limits table",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA limits table fetched 2026-12-13 prints this amount on the year named in the sentence. The 2028 defined benefit cell is one-ninth of the money purchase limit, not a dollar."
+      }
     },
     {
       "id": "2d44bfc06449",
@@ -44,7 +59,12 @@
       "sourceName": "CRA MP, DB, RRSP, DPSP, ALDA, TFSA, YMPE and YAMPE limits table",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA limits table fetched 2026-12-13 prints this amount on the year named in the sentence. The 2028 defined benefit cell is one-ninth of the money purchase limit, not a dollar."
+      }
     },
     {
       "id": "c2d1455cd37b",
@@ -55,7 +75,12 @@
       "sourceName": "CRA MP, DB, RRSP, DPSP, ALDA, TFSA, YMPE and YAMPE limits table",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA limits table fetched 2026-12-13 prints this amount on the year named in the sentence. The 2028 defined benefit cell is one-ninth of the money purchase limit, not a dollar."
+      }
     },
     {
       "id": "c15e1bee93fb",
@@ -66,7 +91,12 @@
       "sourceName": "CRA Guide T4084, defined-benefit pension credit",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Guide T4084 fetched 2026-12-13 prints (9 × benefit earned) − $600, and the $600 offset from 1997."
+      }
     },
     {
       "id": "0fe51cebb448",
@@ -77,18 +107,28 @@
       "sourceName": "Income Tax Regulations, section 8503",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Subsection 8503(26) states this. Playwright on 2026-12-13 got a Cloudflare 403, so the text read today is the WebFetch copy saved the same day (regulations current to 2026-11-12, last amended 2026-11-04)."
+      }
     },
     {
-      "id": "922967431433",
+      "id": "12f3d8579295",
       "value": "50%",
-      "context": "Guide T4099 says a defined benefit plan is a designated plan throughout a calendar year when it is not maintained under a collective agreement and the pension credits of specified individuals are more than 50% of all defined-benefit pension credits for the year.",
+      "context": "Guide T4099 says a defined benefit plan is a designated plan throughout a calendar year when it is not maintained under a collective bargaining agreement and the pension credits of specified individuals are more than 50% of all defined-benefit pension credits for the year.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4099/registered-pension-plan-guide.html",
       "sourceName": "CRA Guide T4099",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Guide T4099 fetched 2026-12-13 states this figure for the same test."
+      }
     },
     {
       "id": "c0641abe1c07",
@@ -99,7 +139,12 @@
       "sourceName": "CRA Guide T4099",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Guide T4099 fetched 2026-12-13 states this figure for the same test."
+      }
     },
     {
       "id": "d04392a0f35d",
@@ -110,7 +155,12 @@
       "sourceName": "CRA Guide T4099",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Guide T4099 fetched 2026-12-13 states this figure for the same test."
+      }
     },
     {
       "id": "4722b6050d99",
@@ -121,7 +171,12 @@
       "sourceName": "CRA Guide T4099",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Guide T4099 fetched 2026-12-13 states this figure for the same test."
+      }
     },
     {
       "id": "0e05fb6cb8c5",
@@ -132,7 +187,12 @@
       "sourceName": "CRA Guide T4099",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Guide T4099 fetched 2026-12-13 states this figure for the same test."
+      }
     },
     {
       "id": "a871a3e984e3",
@@ -143,7 +203,12 @@
       "sourceName": "CRA MP, DB, RRSP, DPSP, ALDA, TFSA, YMPE and YAMPE limits table",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA limits table fetched 2026-12-13 prints this amount on the year named in the sentence. The 2028 defined benefit cell is one-ninth of the money purchase limit, not a dollar."
+      }
     },
     {
       "id": "c9891e5f1bfb",
@@ -154,7 +219,12 @@
       "sourceName": "CRA MP, DB, RRSP, DPSP, ALDA, TFSA, YMPE and YAMPE limits table",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA limits table fetched 2026-12-13 prints this amount on the year named in the sentence. The 2028 defined benefit cell is one-ninth of the money purchase limit, not a dollar."
+      }
     },
     {
       "id": "2cf19e92e1de",
@@ -168,7 +238,10 @@
         "a871a3e984e3"
       ],
       "verify": {
-        "note": "2.5 × 74600 = 186500. Two and a half times the printed 2026 YMPE."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "2.5 × 74600 = 186500. Two and a half times the printed 2026 YMPE. Independent recheck.py on 2026-12-13 agrees."
       }
     },
     {
@@ -183,7 +256,10 @@
         "c9891e5f1bfb"
       ],
       "verify": {
-        "note": "2.5 × 76700 = 191750. Two and a half times the printed 2027 YMPE."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "2.5 × 76700 = 191750. Two and a half times the printed 2027 YMPE. Independent recheck.py on 2026-12-13 agrees."
       }
     },
     {
@@ -195,7 +271,12 @@
       "sourceName": "CRA MP, DB, RRSP, DPSP, ALDA, TFSA, YMPE and YAMPE limits table",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA limits table fetched 2026-12-13 prints this amount on the year named in the sentence. The 2028 defined benefit cell is one-ninth of the money purchase limit, not a dollar."
+      }
     },
     {
       "id": "e29dc7363250",
@@ -206,7 +287,12 @@
       "sourceName": "CRA MP, DB, RRSP, DPSP, ALDA, TFSA, YMPE and YAMPE limits table",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA limits table fetched 2026-12-13 prints this amount on the year named in the sentence. The 2028 defined benefit cell is one-ninth of the money purchase limit, not a dollar."
+      }
     },
     {
       "id": "d8728d996681",
@@ -217,7 +303,12 @@
       "sourceName": "CRA MP, DB, RRSP, DPSP, ALDA, TFSA, YMPE and YAMPE limits table",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA limits table fetched 2026-12-13 prints this amount on the year named in the sentence. The 2028 defined benefit cell is one-ninth of the money purchase limit, not a dollar."
+      }
     },
     {
       "id": "feead4a6c6bb",
@@ -228,7 +319,12 @@
       "sourceName": "CRA MP, DB, RRSP, DPSP, ALDA, TFSA, YMPE and YAMPE limits table",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA limits table fetched 2026-12-13 prints this amount on the year named in the sentence. The 2028 defined benefit cell is one-ninth of the money purchase limit, not a dollar."
+      }
     },
     {
       "id": "6b384f994ec9",
@@ -239,7 +335,12 @@
       "sourceName": "CRA MP, DB, RRSP, DPSP, ALDA, TFSA, YMPE and YAMPE limits table",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA limits table fetched 2026-12-13 prints this amount on the year named in the sentence. The 2028 defined benefit cell is one-ninth of the money purchase limit, not a dollar."
+      }
     },
     {
       "id": "7311d50ce09c",
@@ -250,7 +351,12 @@
       "sourceName": "CRA MP, DB, RRSP, DPSP, ALDA, TFSA, YMPE and YAMPE limits table",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA limits table fetched 2026-12-13 prints this amount on the year named in the sentence. The 2028 defined benefit cell is one-ninth of the money purchase limit, not a dollar."
+      }
     },
     {
       "id": "5496dce13f45",
@@ -261,7 +367,12 @@
       "sourceName": "CRA MP, DB, RRSP, DPSP, ALDA, TFSA, YMPE and YAMPE limits table",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA limits table fetched 2026-12-13 prints this amount on the year named in the sentence. The 2028 defined benefit cell is one-ninth of the money purchase limit, not a dollar."
+      }
     },
     {
       "id": "1aef0f9dfb10",
@@ -272,7 +383,12 @@
       "sourceName": "CRA MP, DB, RRSP, DPSP, ALDA, TFSA, YMPE and YAMPE limits table",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA limits table fetched 2026-12-13 prints this amount on the year named in the sentence. The 2028 defined benefit cell is one-ninth of the money purchase limit, not a dollar."
+      }
     },
     {
       "id": "a52cd1ccf5d3",
@@ -283,7 +399,12 @@
       "sourceName": "CRA MP, DB, RRSP, DPSP, ALDA, TFSA, YMPE and YAMPE limits table",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA limits table fetched 2026-12-13 prints this amount on the year named in the sentence. The 2028 defined benefit cell is one-ninth of the money purchase limit, not a dollar."
+      }
     },
     {
       "id": "3d11e6ed9239",
@@ -294,7 +415,12 @@
       "sourceName": "CRA MP, DB, RRSP, DPSP, ALDA, TFSA, YMPE and YAMPE limits table",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA limits table fetched 2026-12-13 prints this amount on the year named in the sentence. The 2028 defined benefit cell is one-ninth of the money purchase limit, not a dollar."
+      }
     },
     {
       "id": "f0e638566516",
@@ -308,7 +434,10 @@
         "aa1a5d41fe96"
       ],
       "verify": {
-        "note": "9 × 3932.22 = 35389.98, using the printed 2026 defined benefit limit."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "9 × 3932.22 = 35389.98, using the printed 2026 defined benefit limit. Independent recheck.py on 2026-12-13 agrees."
       }
     },
     {
@@ -320,7 +449,12 @@
       "sourceName": "CRA MP, DB, RRSP, DPSP, ALDA, TFSA, YMPE and YAMPE limits table",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA limits table fetched 2026-12-13 prints this amount on the year named in the sentence. The 2028 defined benefit cell is one-ninth of the money purchase limit, not a dollar."
+      }
     },
     {
       "id": "2cc1a48245e2",
@@ -331,7 +465,12 @@
       "sourceName": "CRA Guide T4084, defined-benefit pension credit",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Guide T4084 fetched 2026-12-13 prints (9 × benefit earned) − $600, and the $600 offset from 1997."
+      }
     },
     {
       "id": "2882cba8d273",
@@ -342,7 +481,12 @@
       "sourceName": "CRA Guide T4084, defined-benefit pension credit",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Guide T4084 fetched 2026-12-13 prints (9 × benefit earned) − $600, and the $600 offset from 1997."
+      }
     },
     {
       "id": "bf7bba1ed16d",
@@ -353,7 +497,12 @@
       "sourceName": "CRA Guide T4084, defined-benefit pension credit",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Guide T4084 fetched 2026-12-13 prints (9 × benefit earned) − $600, and the $600 offset from 1997."
+      }
     },
     {
       "id": "0af01c1b9db7",
@@ -364,7 +513,12 @@
       "sourceName": "CRA MP, DB, RRSP, DPSP, ALDA, TFSA, YMPE and YAMPE limits table",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA limits table fetched 2026-12-13 prints this amount on the year named in the sentence. The 2028 defined benefit cell is one-ninth of the money purchase limit, not a dollar."
+      }
     },
     {
       "id": "4c4d56f3d79f",
@@ -378,7 +532,10 @@
         "aa1a5d41fe96"
       ],
       "verify": {
-        "note": "9 × 3932.22 = 35389.98, using the printed 2026 defined benefit limit."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "9 × 3932.22 = 35389.98, using the printed 2026 defined benefit limit. Independent recheck.py on 2026-12-13 agrees."
       }
     },
     {
@@ -394,7 +551,10 @@
         "c15e1bee93fb"
       ],
       "verify": {
-        "note": "35389.98 − 600 = 34789.98. Nine times the 2026 defined benefit limit, minus the T4084 $600 offset."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "35389.98 − 600 = 34789.98. Nine times the 2026 defined benefit limit, minus the T4084 $600 offset. Independent recheck.py on 2026-12-13 agrees."
       }
     },
     {
@@ -406,7 +566,12 @@
       "sourceName": "CRA MP, DB, RRSP, DPSP, ALDA, TFSA, YMPE and YAMPE limits table",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA limits table fetched 2026-12-13 prints this amount on the year named in the sentence. The 2028 defined benefit cell is one-ninth of the money purchase limit, not a dollar."
+      }
     },
     {
       "id": "6b4c05ad6665",
@@ -417,7 +582,12 @@
       "sourceName": "CRA MP, DB, RRSP, DPSP, ALDA, TFSA, YMPE and YAMPE limits table",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA limits table fetched 2026-12-13 prints this amount on the year named in the sentence. The 2028 defined benefit cell is one-ninth of the money purchase limit, not a dollar."
+      }
     },
     {
       "id": "fa577a7586a2",
@@ -428,7 +598,12 @@
       "sourceName": "CRA MP, DB, RRSP, DPSP, ALDA, TFSA, YMPE and YAMPE limits table",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA limits table fetched 2026-12-13 prints this amount on the year named in the sentence. The 2028 defined benefit cell is one-ninth of the money purchase limit, not a dollar."
+      }
     },
     {
       "id": "4b9e6f3eef6c",
@@ -439,7 +614,12 @@
       "sourceName": "CRA MP, DB, RRSP, DPSP, ALDA, TFSA, YMPE and YAMPE limits table",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA limits table fetched 2026-12-13 prints this amount on the year named in the sentence. The 2028 defined benefit cell is one-ninth of the money purchase limit, not a dollar."
+      }
     },
     {
       "id": "723040ce7569",
@@ -450,7 +630,12 @@
       "sourceName": "CRA MP, DB, RRSP, DPSP, ALDA, TFSA, YMPE and YAMPE limits table",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA limits table fetched 2026-12-13 prints this amount on the year named in the sentence. The 2028 defined benefit cell is one-ninth of the money purchase limit, not a dollar."
+      }
     },
     {
       "id": "1dec9ff21b8e",
@@ -461,7 +646,12 @@
       "sourceName": "CRA MP, DB, RRSP, DPSP, ALDA, TFSA, YMPE and YAMPE limits table",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA limits table fetched 2026-12-13 prints this amount on the year named in the sentence. The 2028 defined benefit cell is one-ninth of the money purchase limit, not a dollar."
+      }
     },
     {
       "id": "ddcdc6bb90f0",
@@ -472,7 +662,12 @@
       "sourceName": "CRA Guide T4084, defined-benefit pension credit",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Guide T4084 fetched 2026-12-13 prints (9 × benefit earned) − $600, and the $600 offset from 1997."
+      }
     },
     {
       "id": "af441f849980",
@@ -483,7 +678,12 @@
       "sourceName": "Income Tax Regulations, section 8503",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Subsection 8503(26) states this. Playwright on 2026-12-13 got a Cloudflare 403, so the text read today is the WebFetch copy saved the same day (regulations current to 2026-11-12, last amended 2026-11-04)."
+      }
     },
     {
       "id": "fad4cb94a562",
@@ -494,7 +694,12 @@
       "sourceName": "Income Tax Regulations, section 8503 (currency note)",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Subsection 8503(26) states this. Playwright on 2026-12-13 got a Cloudflare 403, so the text read today is the WebFetch copy saved the same day (regulations current to 2026-11-12, last amended 2026-11-04)."
+      }
     },
     {
       "id": "1137efb94c38",
@@ -505,7 +710,12 @@
       "sourceName": "Income Tax Regulations, section 8503 (currency note)",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Subsection 8503(26) states this. Playwright on 2026-12-13 got a Cloudflare 403, so the text read today is the WebFetch copy saved the same day (regulations current to 2026-11-12, last amended 2026-11-04)."
+      }
     },
     {
       "id": "ec6cfdc85556",
@@ -516,7 +726,12 @@
       "sourceName": "CRA Guide T4099",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Guide T4099 fetched 2026-12-13 states this figure for the same test."
+      }
     },
     {
       "id": "87659872d730",
@@ -527,7 +742,12 @@
       "sourceName": "CRA Guide T4099",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Guide T4099 fetched 2026-12-13 states this figure for the same test."
+      }
     },
     {
       "id": "b10f4562854b",
@@ -538,7 +758,12 @@
       "sourceName": "CRA Guide T4099",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Guide T4099 fetched 2026-12-13 states this figure for the same test."
+      }
     },
     {
       "id": "46594be6cf93",
@@ -549,7 +774,12 @@
       "sourceName": "CRA Guide T4099",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Guide T4099 fetched 2026-12-13 states this figure for the same test."
+      }
     },
     {
       "id": "e7b87e7075d2",
@@ -560,7 +790,12 @@
       "sourceName": "CRA Guide T4099",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Guide T4099 fetched 2026-12-13 states this figure for the same test."
+      }
     },
     {
       "id": "7a598e111ce9",
@@ -575,7 +810,10 @@
         "c15e1bee93fb"
       ],
       "verify": {
-        "note": "35389.98 − 600 = 34789.98. Nine times the 2026 defined benefit limit, minus the T4084 $600 offset."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "35389.98 − 600 = 34789.98. Nine times the 2026 defined benefit limit, minus the T4084 $600 offset. Independent recheck.py on 2026-12-13 agrees."
       }
     },
     {
@@ -587,7 +825,12 @@
       "sourceName": "CRA MP, DB, RRSP, DPSP, ALDA, TFSA, YMPE and YAMPE limits table",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA limits table fetched 2026-12-13 prints this amount on the year named in the sentence. The 2028 defined benefit cell is one-ninth of the money purchase limit, not a dollar."
+      }
     },
     {
       "id": "6bf90818b3b7",
@@ -598,7 +841,12 @@
       "sourceName": "CRA Guide T4084, defined-benefit pension credit",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Guide T4084 fetched 2026-12-13 prints (9 × benefit earned) − $600, and the $600 offset from 1997."
+      }
     },
     {
       "id": "e3a3b6533f14",
@@ -609,7 +857,12 @@
       "sourceName": "CRA Guide T4099",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Guide T4099 fetched 2026-12-13 states this figure for the same test."
+      }
     },
     {
       "id": "03cd859e2683",
@@ -620,7 +873,12 @@
       "sourceName": "CRA Guide T4099",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Guide T4099 fetched 2026-12-13 states this figure for the same test."
+      }
     },
     {
       "id": "d3c348c75aa7",
@@ -631,7 +889,12 @@
       "sourceName": "Income Tax Regulations, section 8503",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Subsection 8503(26) states this. Playwright on 2026-12-13 got a Cloudflare 403, so the text read today is the WebFetch copy saved the same day (regulations current to 2026-11-12, last amended 2026-11-04)."
+      }
     }
   ]
 }

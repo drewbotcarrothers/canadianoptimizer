@@ -11,7 +11,12 @@
       "sourceName": "Service Canada: pensions outside Canada, do you qualify",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Service Canada qualify page fetched 2026-12-13 states this eligibility figure."
+      }
     },
     {
       "id": "e103b1c3288b",
@@ -22,7 +27,12 @@
       "sourceName": "Service Canada: pensions outside Canada, do you qualify",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Service Canada qualify page fetched 2026-12-13 states this eligibility figure."
+      }
     },
     {
       "id": "a0003113f278",
@@ -33,7 +43,12 @@
       "sourceName": "Service Canada: pensions outside Canada, do you qualify",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Service Canada qualify page fetched 2026-12-13 states this eligibility figure."
+      }
     },
     {
       "id": "a95d278a4aea",
@@ -44,7 +59,12 @@
       "sourceName": "Service Canada: pensions outside Canada, do you qualify",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Service Canada qualify page fetched 2026-12-13 states this eligibility figure."
+      }
     },
     {
       "id": "77b36ea127f0",
@@ -55,7 +75,12 @@
       "sourceName": "Service Canada: pensions outside Canada, do you qualify",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Service Canada qualify page fetched 2026-12-13 states this eligibility figure."
+      }
     },
     {
       "id": "138f96a1d185",
@@ -66,7 +91,12 @@
       "sourceName": "Service Canada: taxes on pensions paid outside Canada",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Service Canada international taxes page fetched 2026-12-13 states this rate or date for the country or rule named in the sentence."
+      }
     },
     {
       "id": "6dfb2fb86a75",
@@ -77,7 +107,12 @@
       "sourceName": "CRA Guide T4061, Part XIII rate",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Guide T4061 fetched 2026-12-13. 25% is the general Part XIII rate. RRIF payments are NR4 codes, and the guide tells the payer to contact the CRA rather than printing a separate RRIF rate."
+      }
     },
     {
       "id": "a286831baf5e",
@@ -88,7 +123,12 @@
       "sourceName": "CRA: Old Age Security Return of Income",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA OAS Return of Income page fetched 2026-12-13. The dollar example is the page's own 2025 example, not Service Canada's unofficial example."
+      }
     },
     {
       "id": "3d913ee6fb53",
@@ -99,7 +139,12 @@
       "sourceName": "CRA: Old Age Security Return of Income",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA OAS Return of Income page fetched 2026-12-13. The dollar example is the page's own 2025 example, not Service Canada's unofficial example."
+      }
     },
     {
       "id": "17a430b44727",
@@ -110,7 +155,12 @@
       "sourceName": "Ontario: apply for OHIP",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Ontario OHIP apply page fetched 2026-12-13 (page updated November 9, 2026) states this day count."
+      }
     },
     {
       "id": "643bcb4affb6",
@@ -121,7 +171,12 @@
       "sourceName": "Ontario: apply for OHIP",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Ontario OHIP apply page fetched 2026-12-13 (page updated November 9, 2026) states this day count."
+      }
     },
     {
       "id": "f79ce0fe799a",
@@ -132,7 +187,12 @@
       "sourceName": "Alberta: AHCIP absence from Alberta",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Alberta AHCIP absence page fetched 2026-12-13 states this day count. It does not print a calendar day coverage ends for someone who will not return."
+      }
     },
     {
       "id": "d1eb055e2033",
@@ -143,7 +203,12 @@
       "sourceName": "Alberta: AHCIP absence from Alberta",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Alberta AHCIP absence page fetched 2026-12-13 states this day count. It does not print a calendar day coverage ends for someone who will not return."
+      }
     },
     {
       "id": "acdbd2aff1b8",
@@ -154,7 +219,12 @@
       "sourceName": "Service Canada: pensions outside Canada, do you qualify",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Service Canada qualify page fetched 2026-12-13 states this eligibility figure."
+      }
     },
     {
       "id": "404ce23735dd",
@@ -165,7 +235,12 @@
       "sourceName": "Service Canada: pensions outside Canada, do you qualify",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Service Canada qualify page fetched 2026-12-13 states this eligibility figure."
+      }
     },
     {
       "id": "9915733a6717",
@@ -176,7 +251,12 @@
       "sourceName": "Service Canada: pensions outside Canada, do you qualify",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Service Canada qualify page fetched 2026-12-13 states this eligibility figure."
+      }
     },
     {
       "id": "f72e24551e46",
@@ -187,7 +267,12 @@
       "sourceName": "Service Canada: pensions outside Canada, do you qualify",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Service Canada qualify page fetched 2026-12-13 states this eligibility figure."
+      }
     },
     {
       "id": "cd3e68af4500",
@@ -198,7 +283,12 @@
       "sourceName": "Service Canada: pensions outside Canada, do you qualify",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Service Canada qualify page fetched 2026-12-13 states this eligibility figure."
+      }
     },
     {
       "id": "915f9d4ca2a8",
@@ -209,7 +299,12 @@
       "sourceName": "Service Canada: social security agreements (Thomas example)",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Service Canada social security agreements page fetched 2026-12-13. Thomas is the page's own example."
+      }
     },
     {
       "id": "666d1a8f34cb",
@@ -220,7 +315,12 @@
       "sourceName": "Service Canada: social security agreements (Thomas example)",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Service Canada social security agreements page fetched 2026-12-13. Thomas is the page's own example."
+      }
     },
     {
       "id": "5e7f4d26acc7",
@@ -231,7 +331,12 @@
       "sourceName": "Service Canada: social security agreements (Thomas example)",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Service Canada social security agreements page fetched 2026-12-13. Thomas is the page's own example."
+      }
     },
     {
       "id": "e8ee069a1990",
@@ -242,7 +347,12 @@
       "sourceName": "Service Canada: pensions outside Canada, do you qualify",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Service Canada qualify page fetched 2026-12-13 states this eligibility figure."
+      }
     },
     {
       "id": "6150112d4ef9",
@@ -253,7 +363,12 @@
       "sourceName": "Service Canada: social security agreements (Thomas example)",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Service Canada social security agreements page fetched 2026-12-13. Thomas is the page's own example."
+      }
     },
     {
       "id": "5433f7fb25fe",
@@ -264,7 +379,12 @@
       "sourceName": "Service Canada: pensions outside Canada, do you qualify",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Service Canada qualify page fetched 2026-12-13 states this eligibility figure."
+      }
     },
     {
       "id": "7e24abe641a8",
@@ -275,7 +395,12 @@
       "sourceName": "Service Canada: taxes on pensions paid outside Canada",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Service Canada international taxes page fetched 2026-12-13 states this rate or date for the country or rule named in the sentence."
+      }
     },
     {
       "id": "290e299aab82",
@@ -286,7 +411,12 @@
       "sourceName": "Service Canada: taxes on pensions paid outside Canada",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Service Canada international taxes page fetched 2026-12-13 states this rate or date for the country or rule named in the sentence."
+      }
     },
     {
       "id": "63f43af63807",
@@ -297,7 +427,12 @@
       "sourceName": "Service Canada: taxes on pensions paid outside Canada",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Service Canada international taxes page fetched 2026-12-13 states this rate or date for the country or rule named in the sentence."
+      }
     },
     {
       "id": "3ab131f88fc3",
@@ -308,7 +443,12 @@
       "sourceName": "Service Canada: taxes on pensions paid outside Canada",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Service Canada international taxes page fetched 2026-12-13 states this rate or date for the country or rule named in the sentence."
+      }
     },
     {
       "id": "80b170964dae",
@@ -319,7 +459,12 @@
       "sourceName": "Service Canada: taxes on pensions paid outside Canada",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Service Canada international taxes page fetched 2026-12-13 states this rate or date for the country or rule named in the sentence."
+      }
     },
     {
       "id": "ba673e3be7b0",
@@ -330,7 +475,12 @@
       "sourceName": "Service Canada: taxes on pensions paid outside Canada",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Service Canada international taxes page fetched 2026-12-13 states this rate or date for the country or rule named in the sentence."
+      }
     },
     {
       "id": "2ff7d78ce74e",
@@ -341,7 +491,12 @@
       "sourceName": "CRA Guide T4061, Part XIII rate",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Guide T4061 fetched 2026-12-13. 25% is the general Part XIII rate. RRIF payments are NR4 codes, and the guide tells the payer to contact the CRA rather than printing a separate RRIF rate."
+      }
     },
     {
       "id": "9eaa008e2274",
@@ -352,7 +507,12 @@
       "sourceName": "CRA Guide T4061, Part XIII rate",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Guide T4061 fetched 2026-12-13. 25% is the general Part XIII rate. RRIF payments are NR4 codes, and the guide tells the payer to contact the CRA rather than printing a separate RRIF rate."
+      }
     },
     {
       "id": "fc0c7a84931d",
@@ -363,7 +523,12 @@
       "sourceName": "Service Canada: taxes on pensions paid outside Canada",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Service Canada international taxes page fetched 2026-12-13 states this rate or date for the country or rule named in the sentence."
+      }
     },
     {
       "id": "0fa9ed7deb8e",
@@ -374,7 +539,12 @@
       "sourceName": "Service Canada: taxes on pensions paid outside Canada",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Service Canada international taxes page fetched 2026-12-13 states this rate or date for the country or rule named in the sentence."
+      }
     },
     {
       "id": "2901bde62159",
@@ -385,7 +555,12 @@
       "sourceName": "Service Canada: taxes on pensions paid outside Canada",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Service Canada international taxes page fetched 2026-12-13 states this rate or date for the country or rule named in the sentence."
+      }
     },
     {
       "id": "a01b44b3bd81",
@@ -396,7 +571,12 @@
       "sourceName": "Service Canada: taxes on pensions paid outside Canada",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Service Canada international taxes page fetched 2026-12-13 states this rate or date for the country or rule named in the sentence."
+      }
     },
     {
       "id": "40533848fcd8",
@@ -407,7 +587,12 @@
       "sourceName": "Service Canada: taxes on pensions paid outside Canada",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Service Canada international taxes page fetched 2026-12-13 states this rate or date for the country or rule named in the sentence."
+      }
     },
     {
       "id": "3f46540a8bd8",
@@ -418,7 +603,12 @@
       "sourceName": "CRA: Old Age Security Return of Income",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA OAS Return of Income page fetched 2026-12-13. The dollar example is the page's own 2025 example, not Service Canada's unofficial example."
+      }
     },
     {
       "id": "b12a17cba028",
@@ -429,7 +619,12 @@
       "sourceName": "CRA: Old Age Security Return of Income",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA OAS Return of Income page fetched 2026-12-13. The dollar example is the page's own 2025 example, not Service Canada's unofficial example."
+      }
     },
     {
       "id": "1f3f89d7d47c",
@@ -440,7 +635,12 @@
       "sourceName": "CRA: Old Age Security Return of Income",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA OAS Return of Income page fetched 2026-12-13. The dollar example is the page's own 2025 example, not Service Canada's unofficial example."
+      }
     },
     {
       "id": "acd5a8e82b25",
@@ -451,7 +651,12 @@
       "sourceName": "CRA: Old Age Security Return of Income",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA OAS Return of Income page fetched 2026-12-13. The dollar example is the page's own 2025 example, not Service Canada's unofficial example."
+      }
     },
     {
       "id": "c05ecd467a60",
@@ -462,7 +667,12 @@
       "sourceName": "CRA: Old Age Security Return of Income",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA OAS Return of Income page fetched 2026-12-13. The dollar example is the page's own 2025 example, not Service Canada's unofficial example."
+      }
     },
     {
       "id": "1124818dd580",
@@ -473,7 +683,12 @@
       "sourceName": "Service Canada: OAS recovery tax",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Service Canada OAS recovery tax page fetched 2026-12-13 states this threshold or rule. Its separate dollar example is marked not official and is not used."
+      }
     },
     {
       "id": "50e66baf3c5d",
@@ -484,7 +699,12 @@
       "sourceName": "Service Canada: OAS recovery tax",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Service Canada OAS recovery tax page fetched 2026-12-13 states this threshold or rule. Its separate dollar example is marked not official and is not used."
+      }
     },
     {
       "id": "0acc44bc2832",
@@ -495,7 +715,12 @@
       "sourceName": "Service Canada: OAS recovery tax",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Service Canada OAS recovery tax page fetched 2026-12-13 states this threshold or rule. Its separate dollar example is marked not official and is not used."
+      }
     },
     {
       "id": "5236255f775d",
@@ -506,7 +731,12 @@
       "sourceName": "CRA: Old Age Security Return of Income",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA OAS Return of Income page fetched 2026-12-13. The dollar example is the page's own 2025 example, not Service Canada's unofficial example."
+      }
     },
     {
       "id": "e41018fdc144",
@@ -517,7 +747,12 @@
       "sourceName": "CRA: Old Age Security Return of Income",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA OAS Return of Income page fetched 2026-12-13. The dollar example is the page's own 2025 example, not Service Canada's unofficial example."
+      }
     },
     {
       "id": "b2d154a641ad",
@@ -528,7 +763,12 @@
       "sourceName": "CRA: Old Age Security Return of Income",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA OAS Return of Income page fetched 2026-12-13. The dollar example is the page's own 2025 example, not Service Canada's unofficial example."
+      }
     },
     {
       "id": "3fc53cb7e480",
@@ -539,7 +779,12 @@
       "sourceName": "CRA: Old Age Security Return of Income",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA OAS Return of Income page fetched 2026-12-13. The dollar example is the page's own 2025 example, not Service Canada's unofficial example."
+      }
     },
     {
       "id": "3cb10ea6463a",
@@ -550,7 +795,12 @@
       "sourceName": "CRA: Old Age Security Return of Income",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA OAS Return of Income page fetched 2026-12-13. The dollar example is the page's own 2025 example, not Service Canada's unofficial example."
+      }
     },
     {
       "id": "08058d399406",
@@ -561,7 +811,12 @@
       "sourceName": "CRA: Old Age Security Return of Income",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA OAS Return of Income page fetched 2026-12-13. The dollar example is the page's own 2025 example, not Service Canada's unofficial example."
+      }
     },
     {
       "id": "7d726ae5fd20",
@@ -572,7 +827,12 @@
       "sourceName": "CRA: Old Age Security Return of Income",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA OAS Return of Income page fetched 2026-12-13. The dollar example is the page's own 2025 example, not Service Canada's unofficial example."
+      }
     },
     {
       "id": "b43c7a8a7fe9",
@@ -583,7 +843,12 @@
       "sourceName": "CRA: Old Age Security Return of Income",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA OAS Return of Income page fetched 2026-12-13. The dollar example is the page's own 2025 example, not Service Canada's unofficial example."
+      }
     },
     {
       "id": "e109d6df0e8f",
@@ -594,7 +859,12 @@
       "sourceName": "CRA: Old Age Security Return of Income",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA OAS Return of Income page fetched 2026-12-13. The dollar example is the page's own 2025 example, not Service Canada's unofficial example."
+      }
     },
     {
       "id": "3136dd054168",
@@ -605,7 +875,12 @@
       "sourceName": "CRA: Old Age Security Return of Income",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA OAS Return of Income page fetched 2026-12-13. The dollar example is the page's own 2025 example, not Service Canada's unofficial example."
+      }
     },
     {
       "id": "d47a7722abbc",
@@ -616,7 +891,12 @@
       "sourceName": "CRA: Old Age Security Return of Income",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA OAS Return of Income page fetched 2026-12-13. The dollar example is the page's own 2025 example, not Service Canada's unofficial example."
+      }
     },
     {
       "id": "6eba9c1abd33",
@@ -627,7 +907,12 @@
       "sourceName": "CRA: Old Age Security Return of Income",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA OAS Return of Income page fetched 2026-12-13. The dollar example is the page's own 2025 example, not Service Canada's unofficial example."
+      }
     },
     {
       "id": "726759a897f4",
@@ -638,7 +923,12 @@
       "sourceName": "CRA: Old Age Security Return of Income",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA OAS Return of Income page fetched 2026-12-13. The dollar example is the page's own 2025 example, not Service Canada's unofficial example."
+      }
     },
     {
       "id": "d937c0bc36e4",
@@ -649,7 +939,12 @@
       "sourceName": "CRA: Old Age Security Return of Income, late-filing penalty",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA OAS Return of Income page fetched 2026-12-13. The dollar example is the page's own 2025 example, not Service Canada's unofficial example."
+      }
     },
     {
       "id": "0203634b21c3",
@@ -660,7 +955,12 @@
       "sourceName": "Ontario: apply for OHIP",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Ontario OHIP apply page fetched 2026-12-13 (page updated November 9, 2026) states this day count."
+      }
     },
     {
       "id": "143280e73ed5",
@@ -671,7 +971,12 @@
       "sourceName": "Ontario: apply for OHIP",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Ontario OHIP apply page fetched 2026-12-13 (page updated November 9, 2026) states this day count."
+      }
     },
     {
       "id": "557b01c8c39c",
@@ -682,7 +987,12 @@
       "sourceName": "Ontario: apply for OHIP",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Ontario OHIP apply page fetched 2026-12-13 (page updated November 9, 2026) states this day count."
+      }
     },
     {
       "id": "62d5d4926765",
@@ -693,7 +1003,12 @@
       "sourceName": "Ontario: apply for OHIP",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Ontario OHIP apply page fetched 2026-12-13 (page updated November 9, 2026) states this day count."
+      }
     },
     {
       "id": "c681f6087385",
@@ -704,7 +1019,12 @@
       "sourceName": "Ontario: apply for OHIP",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Ontario OHIP apply page fetched 2026-12-13 (page updated November 9, 2026) states this day count."
+      }
     },
     {
       "id": "c6edd6909002",
@@ -715,7 +1035,12 @@
       "sourceName": "Ontario: apply for OHIP",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Ontario OHIP apply page fetched 2026-12-13 (page updated November 9, 2026) states this day count."
+      }
     },
     {
       "id": "a03029be9401",
@@ -726,7 +1051,12 @@
       "sourceName": "Alberta: AHCIP absence from Alberta",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Alberta AHCIP absence page fetched 2026-12-13 states this day count. It does not print a calendar day coverage ends for someone who will not return."
+      }
     },
     {
       "id": "2b8efb7826ef",
@@ -737,7 +1067,12 @@
       "sourceName": "Alberta: AHCIP absence from Alberta",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Alberta AHCIP absence page fetched 2026-12-13 states this day count. It does not print a calendar day coverage ends for someone who will not return."
+      }
     },
     {
       "id": "8c2ee9259444",
@@ -748,7 +1083,12 @@
       "sourceName": "Alberta: AHCIP absence from Alberta",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Alberta AHCIP absence page fetched 2026-12-13 states this day count. It does not print a calendar day coverage ends for someone who will not return."
+      }
     },
     {
       "id": "90872cb993cf",
@@ -759,7 +1099,12 @@
       "sourceName": "Alberta: AHCIP absence from Alberta",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Alberta AHCIP absence page fetched 2026-12-13 states this day count. It does not print a calendar day coverage ends for someone who will not return."
+      }
     },
     {
       "id": "2a2f39a3b596",
@@ -770,7 +1115,12 @@
       "sourceName": "Alberta: AHCIP absence from Alberta",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Alberta AHCIP absence page fetched 2026-12-13 states this day count. It does not print a calendar day coverage ends for someone who will not return."
+      }
     },
     {
       "id": "d76a113a296f",
@@ -781,7 +1131,12 @@
       "sourceName": "CRA: Leaving Canada (emigrants), Form T1161 threshold",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA leaving Canada (emigrants) page fetched 2026-12-13 states this figure."
+      }
     },
     {
       "id": "abc358afa41a",
@@ -792,7 +1147,12 @@
       "sourceName": "CRA: Leaving Canada (emigrants), Form T1161 threshold",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA leaving Canada (emigrants) page fetched 2026-12-13 states this figure."
+      }
     },
     {
       "id": "e353f263a8c2",
@@ -803,7 +1163,12 @@
       "sourceName": "Service Canada: pensions outside Canada, do you qualify",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Service Canada qualify page fetched 2026-12-13 states this eligibility figure."
+      }
     },
     {
       "id": "d0e7c07f67f4",
@@ -814,7 +1179,12 @@
       "sourceName": "Service Canada: pensions outside Canada, do you qualify",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Service Canada qualify page fetched 2026-12-13 states this eligibility figure."
+      }
     },
     {
       "id": "7d7554aa824f",
@@ -825,7 +1195,12 @@
       "sourceName": "Service Canada: pensions outside Canada, do you qualify",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Service Canada qualify page fetched 2026-12-13 states this eligibility figure."
+      }
     },
     {
       "id": "c5cc8c124784",
@@ -836,7 +1211,12 @@
       "sourceName": "Ontario: apply for OHIP",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Ontario OHIP apply page fetched 2026-12-13 (page updated November 9, 2026) states this day count."
+      }
     },
     {
       "id": "1e5aa978340a",
@@ -847,7 +1227,12 @@
       "sourceName": "Ontario: apply for OHIP",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Ontario OHIP apply page fetched 2026-12-13 (page updated November 9, 2026) states this day count."
+      }
     },
     {
       "id": "a5ca0193b081",
@@ -858,7 +1243,12 @@
       "sourceName": "Ontario: apply for OHIP",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Ontario OHIP apply page fetched 2026-12-13 (page updated November 9, 2026) states this day count."
+      }
     },
     {
       "id": "146dd3102292",
@@ -869,7 +1259,12 @@
       "sourceName": "Ontario: apply for OHIP",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Ontario OHIP apply page fetched 2026-12-13 (page updated November 9, 2026) states this day count."
+      }
     },
     {
       "id": "cf27b8e52462",
@@ -880,7 +1275,12 @@
       "sourceName": "Alberta: AHCIP absence from Alberta",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Alberta AHCIP absence page fetched 2026-12-13 states this day count. It does not print a calendar day coverage ends for someone who will not return."
+      }
     },
     {
       "id": "01f7d8ebb895",
@@ -891,7 +1291,12 @@
       "sourceName": "Alberta: AHCIP absence from Alberta",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Alberta AHCIP absence page fetched 2026-12-13 states this day count. It does not print a calendar day coverage ends for someone who will not return."
+      }
     },
     {
       "id": "a5336da59bb3",
@@ -902,7 +1307,12 @@
       "sourceName": "CRA: Old Age Security Return of Income",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA OAS Return of Income page fetched 2026-12-13. The dollar example is the page's own 2025 example, not Service Canada's unofficial example."
+      }
     },
     {
       "id": "f4d44ae3d717",
@@ -913,7 +1323,12 @@
       "sourceName": "Service Canada: taxes on pensions paid outside Canada",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Service Canada international taxes page fetched 2026-12-13 states this rate or date for the country or rule named in the sentence."
+      }
     },
     {
       "id": "c47032958fae",
@@ -924,7 +1339,12 @@
       "sourceName": "CRA: Leaving Canada (emigrants), Form T1161 threshold",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA leaving Canada (emigrants) page fetched 2026-12-13 states this figure."
+      }
     },
     {
       "id": "992ea5f523bf",
@@ -935,7 +1355,12 @@
       "sourceName": "Service Canada: pensions outside Canada, do you qualify",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Service Canada qualify page fetched 2026-12-13 states this eligibility figure."
+      }
     },
     {
       "id": "920334680585",
@@ -946,7 +1371,12 @@
       "sourceName": "Service Canada: pensions outside Canada, do you qualify",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Service Canada qualify page fetched 2026-12-13 states this eligibility figure."
+      }
     },
     {
       "id": "5a40afacfc9b",
@@ -957,7 +1387,12 @@
       "sourceName": "Service Canada: pensions outside Canada, do you qualify",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Service Canada qualify page fetched 2026-12-13 states this eligibility figure."
+      }
     },
     {
       "id": "7aa519112743",
@@ -968,7 +1403,12 @@
       "sourceName": "Service Canada: taxes on pensions paid outside Canada",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Service Canada international taxes page fetched 2026-12-13 states this rate or date for the country or rule named in the sentence."
+      }
     },
     {
       "id": "087ffb77e1d6",
@@ -979,7 +1419,12 @@
       "sourceName": "CRA: Old Age Security Return of Income",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA OAS Return of Income page fetched 2026-12-13. The dollar example is the page's own 2025 example, not Service Canada's unofficial example."
+      }
     },
     {
       "id": "9dd904663736",
@@ -990,7 +1435,12 @@
       "sourceName": "CRA: Old Age Security Return of Income",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA OAS Return of Income page fetched 2026-12-13. The dollar example is the page's own 2025 example, not Service Canada's unofficial example."
+      }
     },
     {
       "id": "5b43a9b7f9e4",
@@ -1001,7 +1451,12 @@
       "sourceName": "Ontario: apply for OHIP",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Ontario OHIP apply page fetched 2026-12-13 (page updated November 9, 2026) states this day count."
+      }
     },
     {
       "id": "a99f812f3a8f",
@@ -1012,7 +1467,12 @@
       "sourceName": "Ontario: apply for OHIP",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Ontario OHIP apply page fetched 2026-12-13 (page updated November 9, 2026) states this day count."
+      }
     },
     {
       "id": "ef9091666a51",
@@ -1023,7 +1483,12 @@
       "sourceName": "Ontario: apply for OHIP",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Ontario OHIP apply page fetched 2026-12-13 (page updated November 9, 2026) states this day count."
+      }
     },
     {
       "id": "cf62a7dc6c5c",
@@ -1034,7 +1499,12 @@
       "sourceName": "Alberta: AHCIP absence from Alberta",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Alberta AHCIP absence page fetched 2026-12-13 states this day count. It does not print a calendar day coverage ends for someone who will not return."
+      }
     },
     {
       "id": "1c68ae4fc67a",
@@ -1045,7 +1515,12 @@
       "sourceName": "Alberta: AHCIP absence from Alberta",
       "asOf": "2026-12-13",
       "derivedFrom": [],
-      "verify": {}
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Alberta AHCIP absence page fetched 2026-12-13 states this day count. It does not print a calendar day coverage ends for someone who will not return."
+      }
     }
   ]
 }
