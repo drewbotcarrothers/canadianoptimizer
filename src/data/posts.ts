@@ -23039,6 +23039,8 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/universal-life-insurance-canada/">Universal life: when the flexible permanent contract fits</a> &middot; <a href="/blog/segregated-funds-canada/">Segregated funds: guarantees versus a mutual fund</a> &middot; <a href="/blog/term-vs-whole-life-insurance-canada/">Term versus whole life</a> &middot; <a href="/blog/corporate-owned-life-insurance-canada/">Corporate-owned life insurance</a></p>
+
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about how to estimate a Canadian life insurance need. It is not insurance, tax, legal, or financial advice, and it is not a recommendation to buy a policy or a face amount. CPP survivor benefits, the death-benefit cap, contract definitions, and provincial family law change. Every dollar figure in the worked example is illustrative. It is not your spending, not a discount rate you are entitled to earn, and not a premium. Have a licensed life insurance advisor and, where the estate is involved, a lawyer review the design before you apply.</p>
         <div class="footer-note">Published: September 16, 2026 | Category: Insurance | Author: Andrew</div>
@@ -23163,6 +23165,8 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <p>Exempt policies, RRSPs, and the tax on a cottage at death live in the same household. The 2026 tax guide is the personal tax side of that choice.</p>
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
+
+    <p><strong>Related:</strong> <a href="/blog/universal-life-insurance-canada/">Universal life: the investment account, the exempt test and Assuris</a> &middot; <a href="/blog/segregated-funds-canada/">Segregated funds: guarantees, fees and creditor protection</a> &middot; <a href="/blog/life-insurance-need-analysis-canada/">How much life insurance you need</a> &middot; <a href="/blog/corporate-owned-life-insurance-canada/">Corporate-owned life insurance</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about term and permanent life insurance in Canada. It is not insurance, tax, or investment advice, and it is not a recommendation to buy, convert, or cancel a policy. Contract features, dividend scales, exempt-test status, and premiums differ by insurer and by your health. Nothing here is a premium, a cash value, or a projected return. Have a licensed advisor walk you through the specimen contract and the guaranteed columns before you apply or convert.</p>
@@ -23993,6 +23997,8 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <p>Integration, the capital dividend election, and the exemption tests are tax. The 2026 tax guide is the personal side of a corporate file.</p>
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
+
+    <p><strong>Related:</strong> <a href="/blog/universal-life-insurance-canada/">Universal life: how the exempt test and a policy loan work</a> &middot; <a href="/blog/segregated-funds-canada/">Segregated funds: the maturity guarantee and Assuris</a> &middot; <a href="/blog/term-vs-whole-life-insurance-canada/">Term versus whole life</a> &middot; <a href="/blog/life-insurance-need-analysis-canada/">How much life insurance you need</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about corporate-owned life insurance and the capital dividend account in Canada. It is not tax, legal, insurance, or estate advice, and it is not a recommendation to buy a policy inside a corporation or to redeem shares. Adjusted cost basis, exempt-test status, stop-loss rules, QSBC tests, and collateral-insurance deductions are fact-specific and change. The dollar example is illustrative subtraction, not your death benefit and not an insurer's ACB report. Have a CPA, a tax lawyer, and a licensed insurance advisor model the structure before you apply or assign a policy.</p>
