@@ -1,0 +1,39 @@
+{
+  "slug": "benefits-for-newcomers-canada",
+  "title": "Government Benefits for Newcomers to Canada: What to Apply For in Year One",
+  "family": "core",
+  "category": "government-benefits",
+  "subcategory": "credits-low-income",
+  "targetQuery": "benefits for newcomers to canada",
+  "secondaryQueries": [
+    "rc66 rc151 newcomer benefits",
+    "canada child benefit newcomer",
+    "gst hst credit newcomer",
+    "provincial health waiting period newcomer"
+  ],
+  "infoGain": "A labelled first-year checklist table (benefit, form or office, who qualifies, where to apply) built only from the CRA newcomers page, T4114, RC4210, the dental qualify page, the OAS and CPP eligibility pages, and the Ontario and British Columbia health enrolment pages.",
+  "money": false,
+  "offers": [],
+  "ebook": "government-benefits-guide",
+  "publishDate": "2026-12-13",
+  "agentChecks": {
+    "2a": {
+      "pass": true,
+      "by": "cloud checker 2026-12-13 c (fresh)",
+      "on": "2026-12-13",
+      "note": "Each question H2 and each FAQ answer opens with the direct answer: tax residency, the SIN, RC66 versus RC151, the July 2026 to June 2027 amounts, the first return, the two provincial health waits, and CPP, OAS and dental care."
+    },
+    "4a": {
+      "pass": true,
+      "by": "cloud checker 2026-12-13 c (fresh)",
+      "on": "2026-12-13",
+      "note": "No invented quotes, experience, tests or statistics. The checklist is labelled as a map of official pages. T4114 and the newcomers overview are each quoted for their own child-benefit maximums. OAS ceilings are not assigned a tax year the eligibility page does not print. A sentence that said a missing return leaves July with nothing to calculate was removed."
+    },
+    "6a": {
+      "pass": true,
+      "by": "cloud checker 2026-12-13 c (fresh)",
+      "on": "2026-12-13",
+      "note": "Not a money page. No offers, no comparison picks, and no affiliate markers. Ebook CTA is the Government Benefits Guide."
+    }
+  }
+}

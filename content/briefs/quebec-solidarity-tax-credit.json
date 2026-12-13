@@ -1,0 +1,39 @@
+{
+  "slug": "quebec-solidarity-tax-credit",
+  "title": "Quebec Solidarity Tax Credit: Who Qualifies and How Much You Get",
+  "family": "core",
+  "category": "government-benefits",
+  "subcategory": "provincial-programs",
+  "targetQuery": "solidarity tax credit quebec",
+  "secondaryQueries": [
+    "quebec solidarity tax credit amounts",
+    "schedule d solidarity tax credit",
+    "solidarity tax credit payment frequency",
+    "qst component housing component northern village"
+  ],
+  "infoGain": "A labelled table of the Ministère des Finances July 2026 to June 2027 component amounts and a labelled worked sum for one adult who lived alone ($363 + $172 + $746 = $1,281) at an example income under the published $43,195 reduction threshold, without applying a reduction percentage the sources do not print.",
+  "money": false,
+  "offers": [],
+  "ebook": "government-benefits-guide",
+  "publishDate": "2026-12-13",
+  "agentChecks": {
+    "2a": {
+      "pass": true,
+      "by": "cloud checker 2026-12-13 c (fresh)",
+      "on": "2026-12-13",
+      "note": "Each question H2 and each FAQ answer opens with the direct answer: who qualifies, the three components and the July 2026 to June 2027 amounts, the income cap, the labelled sum, Schedule D, payment frequency, and the debt limit."
+    },
+    "4a": {
+      "pass": true,
+      "by": "cloud checker 2026-12-13 c (fresh)",
+      "on": "2026-12-13",
+      "note": "No invented quotes, experience, tests or statistics. The $40,000 household is inside an example box and is called an example. The $1,281 figure is identified as our addition of three published component amounts. No reduction percentage is stated. Registration is the three methods on the line-by-line page, not a fourth method the eligibility page does not print."
+    },
+    "6a": {
+      "pass": true,
+      "by": "cloud checker 2026-12-13 c (fresh)",
+      "on": "2026-12-13",
+      "note": "Not a money page. No offers, no comparison picks, and no affiliate markers. Ebook CTA is the Government Benefits Guide."
+    }
+  }
+}

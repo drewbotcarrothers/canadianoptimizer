@@ -556,8 +556,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "The guides cover TFSA contribution timing, corporate versus personal investing, and how to place investments across accounts so tax and foreign withholding land where they cost least. The tax rules for each account live in the Taxes hub for TFSA, RRSP and FHSA rules; these guides focus on opening, funding and investing.",
       "If you haven't chosen a brokerage yet, start with the brokerages hub.",
     ],
-    decisions: ["Which account should I open first?", "RRSP or TFSA at my income?", "When in the year should I contribute to my TFSA?", "Should I invest personally or through my corporation?", "Which investment belongs in which account?"],
-    startHere: ["tfsa-contribution-optimization", "rrsp-or-tfsa-by-income", "how-to-open-tfsa", "tfsa-withdrawal-rules", "investing-when-leaving-canada-tfsa-rrsp", "corporate-vs-personal-investing-canada"],
+    decisions: ["Which account should I open first?", "RRSP or TFSA at my income?", "When in the year should I contribute to my TFSA?", "Should I invest personally or through my corporation?", "Which investment belongs in which account?", "How do I move a TFSA or RRSP to another brokerage without using contribution room?", "Can a crypto ETF go in a TFSA or RRSP?"],
+    startHere: ["transfer-tfsa-rrsp-between-brokerages", "crypto-etfs-tfsa-canada", "tfsa-contribution-optimization", "rrsp-or-tfsa-by-income", "how-to-open-tfsa", "tfsa-withdrawal-rules", "investing-when-leaving-canada-tfsa-rrsp", "corporate-vs-personal-investing-canada"],
   },
   "investing/fixed-income-cash": {
     intro: [
@@ -691,8 +691,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with rental property deductions, then the decision guides: principal residence versus rental, REITs versus owning directly, multi-property math and where it breaks, and when incorporating a rental actually pays. Tax rules link to the CRA, and examples use labelled illustration rents and prices.",
       "Reporting rental income line by line is covered in the CRA forms hub.",
     ],
-    decisions: ["What can I deduct against rental income?", "What tax does selling a rental trigger?", "What changes when I rent a suite in my home?", "Should I claim capital cost allowance?", "Is a rental better than a REIT for me?", "When does incorporating a rental pay?"],
-    startHere: ["rental-property-tax-deductions-canada", "selling-rental-property-tax-canada", "secondary-suite-house-hacking-canada", "primary-residence-vs-rental-property-canada", "reit-vs-direct-rental-ownership-canada", "multi-property-real-estate-math-canada", "landlord-incorporation-when-it-pays-canada"],
+    decisions: ["What can I deduct against rental income?", "How is rent from one room in my home taxed?", "What expenses are denied on a non-compliant short-term rental?", "What tax does selling a rental trigger?", "What changes when I rent a suite in my home?", "Should I claim capital cost allowance?", "Is a rental better than a REIT for me?", "When does incorporating a rental pay?"],
+    startHere: ["rental-property-tax-deductions-canada", "renting-a-room-tax-canada", "short-term-rental-income-tax-canada", "selling-rental-property-tax-canada", "secondary-suite-house-hacking-canada", "primary-residence-vs-rental-property-canada", "reit-vs-direct-rental-ownership-canada", "multi-property-real-estate-math-canada", "landlord-incorporation-when-it-pays-canada"],
   },
   "real-estate/selling-downsizing": {
     intro: [
@@ -772,8 +772,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the seven-step plan and the how-much-do-you-need guide, then planning by age. The guides on healthcare and long-term care costs cover the expenses most plans underestimate, and the retirement calculator lets you test your own numbers. Benefit amounts link to Canada.ca for the year named.",
       "Once you're close to retiring, the withdrawals hub covers turning savings into income.",
     ],
-    decisions: ["How much do I need to retire?", "What should I be doing at my age?", "Should I save in a TFSA or RRSP for retirement?", "What will healthcare and long-term care cost?", "How does a reverse mortgage compare with a HELOC or with selling?"],
-    startHere: ["how-much-money-retire-canada", "reverse-mortgage-canada", "retirement-planning-by-age", "canadian-retirement-calculator", "biggest-retirement-mistakes", "tfsa-retirement-strategy"],
+    decisions: ["How much do I need to retire?", "What should I be doing at my age?", "Should I save in a TFSA or RRSP for retirement?", "What do I file and notify before I retire outside Canada?", "What will healthcare and long-term care cost?", "How does a reverse mortgage compare with a HELOC or with selling?"],
+    startHere: ["retiring-abroad-canadian", "how-much-money-retire-canada", "reverse-mortgage-canada", "retirement-planning-by-age", "canadian-retirement-calculator", "biggest-retirement-mistakes", "tfsa-retirement-strategy"],
   },
   "retirement/decumulation-rrif": {
     intro: [
@@ -790,8 +790,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the defined benefit versus defined contribution guide, then the commuted value decision if you're leaving an employer. The LIRA unlocking guide explains the rules by province, linked to each pension regulator, because unlocking is set provincially or federally depending on the plan.",
       "Ask the plan administrator for your own figures before acting; these guides explain how to read them.",
     ],
-    decisions: ["What kind of pension do I have?", "Should I take the commuted value?", "Can I unlock my LIRA?", "How much can a LIF pay this year?", "How does my pension fit with CPP and OAS?"],
-    startHere: ["lif-withdrawal-limits-canada", "db-vs-dc-pensions-canada", "commuted-value-pension-canada", "lira-unlocking-by-province"],
+    decisions: ["What kind of pension do I have?", "When does an individual pension plan beat an RRSP for an incorporated owner?", "Should I take the commuted value?", "Can I unlock my LIRA?", "How much can a LIF pay this year?", "How does my pension fit with CPP and OAS?"],
+    startHere: ["individual-pension-plan-canada", "lif-withdrawal-limits-canada", "db-vs-dc-pensions-canada", "commuted-value-pension-canada", "lira-unlocking-by-province"],
   },
   "retirement/cpp-oas-timing": {
     intro: [
@@ -916,8 +916,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the needs analysis, then term versus whole life and the cost-by-age guide. The comparison guides cover mortgage insurance versus term, group versus personal coverage, and buying online versus through a broker. Product facts come from insurers' own pages with the date checked.",
       "Insurance needs change with your life; each guide says when to review coverage.",
     ],
-    decisions: ["Do I need life insurance, and how much?", "Term or permanent?", "Group coverage or my own policy?", "Online insurer or broker?"],
-    startHere: ["life-insurance-need-analysis-canada", "term-vs-whole-life-insurance-canada", "term-life-insurance-cost-by-age-canada", "best-term-life-insurance-canada", "insurance-shopping-without-over-insuring-canada"],
+    decisions: ["Do I need life insurance, and how much?", "Term or permanent?", "Does universal life fit, or is term plus investing enough?", "Does a segregated fund belong beside my mutual funds?", "Group coverage or my own policy?", "Online insurer or broker?"],
+    startHere: ["life-insurance-need-analysis-canada", "term-vs-whole-life-insurance-canada", "universal-life-insurance-canada", "segregated-funds-canada", "term-life-insurance-cost-by-age-canada", "best-term-life-insurance-canada", "insurance-shopping-without-over-insuring-canada"],
   },
   "insurance/income-protection": {
     intro: [
@@ -1006,8 +1006,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the benefits stacking map, then the guides to individual programs and the benefit payment dates. Amounts, income thresholds and dates link to the CRA or Canada.ca for the benefit year named, and the stacking map shows the order in which household income affects each program.",
       "Filing on time every year, even with no income, is the step that unlocks most of these benefits.",
     ],
-    decisions: ["Which benefits do I qualify for?", "Do I qualify for the Canada Workers Benefit, and how much is it?", "When are payments made?", "How does my income change each benefit?", "Do I qualify for the dental care plan?"],
-    startHere: ["government-benefits-stacking-map-canada", "canada-workers-benefit-guide", "canada-benefit-payment-dates", "gst-hst-credit-groceries-essentials-benefit", "canadian-dental-care-plan-eligibility"],
+    decisions: ["Which benefits do I qualify for?", "Which benefits can a newcomer apply for in the first year?", "Do I qualify for the Canada Workers Benefit, and how much is it?", "When are payments made?", "How does my income change each benefit?", "Do I qualify for the dental care plan?"],
+    startHere: ["government-benefits-stacking-map-canada", "benefits-for-newcomers-canada", "canada-workers-benefit-guide", "canada-benefit-payment-dates", "gst-hst-credit-groceries-essentials-benefit", "canadian-dental-care-plan-eligibility"],
   },
   "government-benefits/provincial-programs": {
     intro: [
@@ -1015,8 +1015,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the provincial benefits map, which explains how the tests work rather than listing every program. Province pages are added where each province's own programs and amounts justify a separate page, each linked to the province's own site.",
       "First-home programs beyond the FHSA are covered here because most of them are provincial.",
     ],
-    decisions: ["Which provincial programs apply to me?", "How much is the Ontario Trillium Benefit?", "How much is the B.C. family benefit for July 2026 to June 2027?", "How much is the Alberta child and family benefit, and when is it paid?", "How do provincial income tests work?", "Are there first-home programs in my province?", "How do provincial and federal benefits stack?"],
-    startHere: ["provincial-benefits-programs-canada", "ontario-trillium-benefit-guide", "bc-family-benefit-guide", "alberta-child-and-family-benefit-guide", "first-home-buyer-grants-beyond-fhsa-canada"],
+    decisions: ["Which provincial programs apply to me?", "How much is the Quebec solidarity tax credit for July 2026 to June 2027?", "How much is the Ontario Trillium Benefit?", "How much is the B.C. family benefit for July 2026 to June 2027?", "How much is the Alberta child and family benefit, and when is it paid?", "How do provincial income tests work?", "Are there first-home programs in my province?", "How do provincial and federal benefits stack?"],
+    startHere: ["provincial-benefits-programs-canada", "quebec-solidarity-tax-credit", "ontario-trillium-benefit-guide", "bc-family-benefit-guide", "alberta-child-and-family-benefit-guide", "first-home-buyer-grants-beyond-fhsa-canada"],
   },
 };
 

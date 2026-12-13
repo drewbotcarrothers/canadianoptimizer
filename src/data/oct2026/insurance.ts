@@ -136,6 +136,8 @@ export const oct2026InsurancePosts = [
         <li><a href="https://www.fsrao.ca/consumers/life-and-health-insurance">FSRA: life and health insurance for consumers</a></li>
     </ul>
 
+    <p><strong>Related:</strong> <a href="/blog/universal-life-insurance-canada/">Universal life: the exempt test, policy loans and Assuris</a> &middot; <a href="/blog/segregated-funds-canada/">Segregated funds: a different insurance contract from a policy loan</a> &middot; <a href="/blog/term-vs-whole-life-insurance-canada/">Term versus whole life</a> &middot; <a href="/blog/corporate-owned-life-insurance-canada/">Corporate-owned life insurance</a></p>
+
     ${footer}
 
 </div>`

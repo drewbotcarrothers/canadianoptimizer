@@ -36,6 +36,7 @@ import { batch20261209Posts } from './nov2026/batch-2026-12-09';
 import { batch20261210Posts } from './nov2026/batch-2026-12-10';
 import { batch20261211Posts } from './nov2026/batch-2026-12-11';
 import { batch20261212Posts } from './nov2026/batch-2026-12-12';
+import { batch20261213Posts } from './nov2026/batch-2026-12-13';
 import { batch20261205Posts } from './nov2026/batch-2026-12-05';
 import { batch20261206Posts } from './nov2026/batch-2026-12-06';
 
@@ -17618,7 +17619,7 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
 <a class="cta-button" href="https://canadianoptimizer.com/ebooks/">Get the Free Ebook →</a>
 </div>
 
-<p><strong>Related:</strong> <a href="/blog/pension-adjustment-canada/">Pension adjustment: how a workplace pension cuts RRSP room</a> &middot; <a href="/blog/lif-withdrawal-limits-canada/">LIF withdrawal limits once locked-in money is paying out</a></p>
+<p><strong>Related:</strong> <a href="/blog/individual-pension-plan-canada/">Individual pension plans: when an IPP beats an RRSP</a> &middot; <a href="/blog/pension-adjustment-canada/">Pension adjustment: how a workplace pension cuts RRSP room</a> &middot; <a href="/blog/lif-withdrawal-limits-canada/">LIF withdrawal limits once locked-in money is paying out</a></p>
 
 <div class="article-footer">
 <p><strong>Disclaimer:</strong> This guide is for informational purposes only and does not constitute financial, legal, or tax advice. Canadian retirement rules are complex and subject to change. Always consult with a qualified financial planner or tax professional before making major retirement decisions.</p>
@@ -22252,7 +22253,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/principal-residence-exemption-canada/">Principal residence exemption: how it works and how to report a sale</a> &middot; <a href="/blog/property-flipping-rule-canada/">The residential property flipping rule: a sale within 365 days</a> &middot; <a href="/blog/selling-rental-property-tax-canada/">Selling a rental property: gain, recapture, and terminal loss</a> &middot; <a href="/blog/secondary-suite-house-hacking-canada/">Secondary suites: rent, tax, and financing rules</a></p>
+    <p><strong>Related:</strong> <a href="/blog/principal-residence-exemption-canada/">Principal residence exemption: how it works and how to report a sale</a> &middot; <a href="/blog/property-flipping-rule-canada/">The residential property flipping rule: a sale within 365 days</a> &middot; <a href="/blog/selling-rental-property-tax-canada/">Selling a rental property: gain, recapture, and terminal loss</a> &middot; <a href="/blog/secondary-suite-house-hacking-canada/">Secondary suites: rent, tax, and financing rules</a> &middot; <a href="/blog/renting-a-room-tax-canada/">Renting out a room: how the income is taxed</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about the principal residence exemption and rental conversions for Canadian residents. It is not tax or legal advice. Subsection 45(2), subsection 45(3), the ordinarily-inhabited test, and CRA's administrative positions on partial changes in use are fact-specific and can change. The dollar example is an illustration of the inclusion arithmetic, not a prediction of price or of your tax. Have a CPA file the election and the designation for your property.</p>
@@ -23038,6 +23039,8 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/universal-life-insurance-canada/">Universal life: when the flexible permanent contract fits</a> &middot; <a href="/blog/segregated-funds-canada/">Segregated funds: guarantees versus a mutual fund</a> &middot; <a href="/blog/term-vs-whole-life-insurance-canada/">Term versus whole life</a> &middot; <a href="/blog/corporate-owned-life-insurance-canada/">Corporate-owned life insurance</a></p>
+
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about how to estimate a Canadian life insurance need. It is not insurance, tax, legal, or financial advice, and it is not a recommendation to buy a policy or a face amount. CPP survivor benefits, the death-benefit cap, contract definitions, and provincial family law change. Every dollar figure in the worked example is illustrative. It is not your spending, not a discount rate you are entitled to earn, and not a premium. Have a licensed life insurance advisor and, where the estate is involved, a lawyer review the design before you apply.</p>
         <div class="footer-note">Published: September 16, 2026 | Category: Insurance | Author: Andrew</div>
@@ -23162,6 +23165,8 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <p>Exempt policies, RRSPs, and the tax on a cottage at death live in the same household. The 2026 tax guide is the personal tax side of that choice.</p>
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
+
+    <p><strong>Related:</strong> <a href="/blog/universal-life-insurance-canada/">Universal life: the investment account, the exempt test and Assuris</a> &middot; <a href="/blog/segregated-funds-canada/">Segregated funds: guarantees, fees and creditor protection</a> &middot; <a href="/blog/life-insurance-need-analysis-canada/">How much life insurance you need</a> &middot; <a href="/blog/corporate-owned-life-insurance-canada/">Corporate-owned life insurance</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about term and permanent life insurance in Canada. It is not insurance, tax, or investment advice, and it is not a recommendation to buy, convert, or cancel a policy. Contract features, dividend scales, exempt-test status, and premiums differ by insurer and by your health. Nothing here is a premium, a cash value, or a projected return. Have a licensed advisor walk you through the specimen contract and the guaranteed columns before you apply or convert.</p>
@@ -23992,6 +23997,8 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <p>Integration, the capital dividend election, and the exemption tests are tax. The 2026 tax guide is the personal side of a corporate file.</p>
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
+
+    <p><strong>Related:</strong> <a href="/blog/universal-life-insurance-canada/">Universal life: how the exempt test and a policy loan work</a> &middot; <a href="/blog/segregated-funds-canada/">Segregated funds: the maturity guarantee and Assuris</a> &middot; <a href="/blog/term-vs-whole-life-insurance-canada/">Term versus whole life</a> &middot; <a href="/blog/life-insurance-need-analysis-canada/">How much life insurance you need</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about corporate-owned life insurance and the capital dividend account in Canada. It is not tax, legal, insurance, or estate advice, and it is not a recommendation to buy a policy inside a corporation or to redeem shares. Adjusted cost basis, exempt-test status, stop-loss rules, QSBC tests, and collateral-insurance deductions are fact-specific and change. The dollar example is illustrative subtraction, not your death benefit and not an insurer's ACB report. Have a CPA, a tax lawyer, and a licensed insurance advisor model the structure before you apply or assign a policy.</p>
@@ -25063,7 +25070,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/ontario-trillium-benefit-guide/">Ontario Trillium Benefit: OEPTC, NOEC and the sales tax credit explained</a> &middot; <a href="/blog/bc-family-benefit-guide/">B.C. family benefit: 2026–27 amounts, thresholds and payments</a> &middot; <a href="/blog/alberta-child-and-family-benefit-guide/">Alberta child and family benefit: amounts and how it is paid</a> &middot; <a href="/blog/first-home-buyer-grants-beyond-fhsa-canada/">First-home buyer programs beyond the FHSA</a> &middot; <a href="/blog/provincial-drug-plans-canada/">Provincial drug plans: who's covered and what you pay</a> &middot; <a href="/blog/national-pharmacare-canada/">National pharmacare: what the Pharmacare Act covers so far</a></p>
+    <p><strong>Related:</strong> <a href="/blog/ontario-trillium-benefit-guide/">Ontario Trillium Benefit: OEPTC, NOEC and the sales tax credit explained</a> &middot; <a href="/blog/quebec-solidarity-tax-credit/">Quebec solidarity tax credit: who qualifies and how much you get</a> &middot; <a href="/blog/bc-family-benefit-guide/">B.C. family benefit: 2026–27 amounts, thresholds and payments</a> &middot; <a href="/blog/alberta-child-and-family-benefit-guide/">Alberta child and family benefit: amounts and how it is paid</a> &middot; <a href="/blog/first-home-buyer-grants-beyond-fhsa-canada/">First-home buyer programs beyond the FHSA</a> &middot; <a href="/blog/provincial-drug-plans-canada/">Provincial drug plans: who's covered and what you pay</a> &middot; <a href="/blog/national-pharmacare-canada/">National pharmacare: what the Pharmacare Act covers so far</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about how to sort provincial and territorial benefit programs. It is not a complete directory, and it is not legal, tax, or benefits advice. Program names used here are examples of categories. Rules, exemptions, and dollar amounts change and are not stated as current rates. Confirm eligibility with the ministry that administers the program, and get advice before you transfer assets to qualify or to avoid a clawback.</p>
@@ -27513,6 +27520,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
   ...batch20261210Posts,
   ...batch20261211Posts,
   ...batch20261212Posts,
+  ...batch20261213Posts,
   ...batch20261205Posts,
   ...batch20261206Posts,
 
