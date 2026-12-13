@@ -151,7 +151,7 @@ const content = `<div class="container">
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/investing-when-leaving-canada-tfsa-rrsp/">Leaving Canada: what happens to a TFSA, an RRSP, and investments</a> &middot; <a href="/blog/foreign-property-t1135-canada/">Form T1135: reporting foreign property over $100,000</a> &middot; <a href="/blog/capital-gains-tax-canada/">Capital gains tax in Canada: the one-half inclusion</a> &middot; <a href="/blog/lifetime-capital-gains-exemption-canada/">Lifetime capital gains exemption: limits, shares, and farm property</a> &middot; <a href="/blog/principal-residence-exemption-canada/">Principal residence exemption: how it works and how to report a sale</a></p>
+    <p><strong>Related:</strong> <a href="/blog/retiring-abroad-canadian/">Retiring abroad: what to file before you leave</a> &middot; <a href="/blog/investing-when-leaving-canada-tfsa-rrsp/">Leaving Canada: what happens to a TFSA, an RRSP, and investments</a> &middot; <a href="/blog/foreign-property-t1135-canada/">Form T1135: reporting foreign property over $100,000</a> &middot; <a href="/blog/capital-gains-tax-canada/">Capital gains tax in Canada: the one-half inclusion</a> &middot; <a href="/blog/lifetime-capital-gains-exemption-canada/">Lifetime capital gains exemption: limits, shares, and farm property</a> &middot; <a href="/blog/principal-residence-exemption-canada/">Principal residence exemption: how it works and how to report a sale</a></p>
 
     ${batchFooter(D, 'Taxes', disclaimer)}
 

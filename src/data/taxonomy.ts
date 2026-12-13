@@ -772,8 +772,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the seven-step plan and the how-much-do-you-need guide, then planning by age. The guides on healthcare and long-term care costs cover the expenses most plans underestimate, and the retirement calculator lets you test your own numbers. Benefit amounts link to Canada.ca for the year named.",
       "Once you're close to retiring, the withdrawals hub covers turning savings into income.",
     ],
-    decisions: ["How much do I need to retire?", "What should I be doing at my age?", "Should I save in a TFSA or RRSP for retirement?", "What will healthcare and long-term care cost?", "How does a reverse mortgage compare with a HELOC or with selling?"],
-    startHere: ["how-much-money-retire-canada", "reverse-mortgage-canada", "retirement-planning-by-age", "canadian-retirement-calculator", "biggest-retirement-mistakes", "tfsa-retirement-strategy"],
+    decisions: ["How much do I need to retire?", "What should I be doing at my age?", "Should I save in a TFSA or RRSP for retirement?", "What do I file and notify before I retire outside Canada?", "What will healthcare and long-term care cost?", "How does a reverse mortgage compare with a HELOC or with selling?"],
+    startHere: ["retiring-abroad-canadian", "how-much-money-retire-canada", "reverse-mortgage-canada", "retirement-planning-by-age", "canadian-retirement-calculator", "biggest-retirement-mistakes", "tfsa-retirement-strategy"],
   },
   "retirement/decumulation-rrif": {
     intro: [
@@ -790,8 +790,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the defined benefit versus defined contribution guide, then the commuted value decision if you're leaving an employer. The LIRA unlocking guide explains the rules by province, linked to each pension regulator, because unlocking is set provincially or federally depending on the plan.",
       "Ask the plan administrator for your own figures before acting; these guides explain how to read them.",
     ],
-    decisions: ["What kind of pension do I have?", "Should I take the commuted value?", "Can I unlock my LIRA?", "How much can a LIF pay this year?", "How does my pension fit with CPP and OAS?"],
-    startHere: ["lif-withdrawal-limits-canada", "db-vs-dc-pensions-canada", "commuted-value-pension-canada", "lira-unlocking-by-province"],
+    decisions: ["What kind of pension do I have?", "When does an individual pension plan beat an RRSP for an incorporated owner?", "Should I take the commuted value?", "Can I unlock my LIRA?", "How much can a LIF pay this year?", "How does my pension fit with CPP and OAS?"],
+    startHere: ["individual-pension-plan-canada", "lif-withdrawal-limits-canada", "db-vs-dc-pensions-canada", "commuted-value-pension-canada", "lira-unlocking-by-province"],
   },
   "retirement/cpp-oas-timing": {
     intro: [

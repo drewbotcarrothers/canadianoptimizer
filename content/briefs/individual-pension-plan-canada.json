@@ -1,0 +1,23 @@
+{
+  "slug": "individual-pension-plan-canada",
+  "title": "Individual Pension Plans in Canada: When an IPP Beats an RRSP",
+  "family": "core",
+  "category": "retirement",
+  "subcategory": "pensions-lira",
+  "targetQuery": "individual pension plan canada",
+  "secondaryQueries": [
+    "IPP vs RRSP incorporated owner",
+    "designated plan minimum withdrawal",
+    "individual pension plan defined benefit limit"
+  ],
+  "infoGain": "Labelled comparison of RRSP, IPP and dividend rules from the CRA guides, plus an illustration of the T4084 pension credit at the printed 2026 defined benefit limit of $3,932.22, which is $34,789.98 and is not a corporate contribution.",
+  "money": false,
+  "offers": [],
+  "ebook": "retirement-guide",
+  "publishDate": "2026-12-13",
+  "agentChecks": {
+    "2a": { "pass": true, "by": "drafter a", "on": "2026-12-13", "note": "Direct answer under the hook and each question heading opens with the answer." },
+    "4a": { "pass": true, "by": "drafter a", "on": "2026-12-13", "note": "No invented quotes, experience, tests or review claims. Actuarial contributions are described as not published." },
+    "6a": { "pass": null, "by": "", "on": "", "note": "money pages only: picks by buyer type, one CTA per pick, non-affiliate option shown" }
+  }
+}
