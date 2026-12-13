@@ -16,8 +16,8 @@
   "ebook": "tax-guide",
   "publishDate": "2026-12-13",
   "agentChecks": {
-    "2a": { "pass": true, "by": "drafter a", "on": "2026-12-13", "note": "Direct answer and each question heading open with the answer." },
-    "4a": { "pass": true, "by": "drafter a", "on": "2026-12-13", "note": "No invented quotes, experience, tests, or review claims. The dollar example is the CRA tax tip's, labelled as such." },
-    "6a": { "pass": true, "by": "drafter a", "on": "2026-12-13", "note": "Not a money page. No offers." }
+    "2a": { "pass": true, "by": "cloud checker 2026-12-13 d (fresh)", "on": "2026-12-13", "note": "The opening paragraph and each question heading, including each FAQ, open with the direct answer." },
+    "4a": { "pass": true, "by": "cloud checker 2026-12-13 d (fresh)", "on": "2026-12-13", "note": "No invented quotes, experience, tests, or review claims. The dollar example is the CRA tax tip's, labelled as such. Section 67.7 is not quoted because Justice Laws returned only a browser check." },
+    "6a": { "pass": true, "by": "cloud checker 2026-12-13 d (fresh)", "on": "2026-12-13", "note": "Not a money page. No offers, no affiliate markers. The tax-guide link is present." }
   }
 }

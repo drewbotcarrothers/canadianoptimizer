@@ -12,10 +12,10 @@
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Guide T4036: rental properties have a December 31 year-end; after the first year the from-date is January 1."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same rule and period."
       }
     },
     {
@@ -28,10 +28,10 @@
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Guide T4036: rental properties have a December 31 year-end; after the first year the from-date is January 1."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same rule and period."
       }
     },
     {
@@ -44,10 +44,10 @@
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Guide T4036 Patrick example: three of twelve rooms is 25 percent; personal portion of those shared costs is 75 percent."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same rule and period."
       }
     },
     {
@@ -60,10 +60,10 @@
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Guide T4036 Patrick example: three of twelve rooms is 25 percent; personal portion of those shared costs is 75 percent."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same rule and period."
       }
     },
     {
@@ -73,13 +73,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration household, not a CRA assessment. Arithmetic in model.py: 3200+1200+2400=6800; 6800/8=850; 6800-850=5950; 850+180+90=1120; 6000-1120=4880."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: labelled illustration in the post, not a CRA figure. Independent recompute in recheck.py: 3200+1200+2400=6800; 6800/8=850; 6800-850=5950; 850+180+90=1120; 6000-1120=4880."
       }
     },
     {
@@ -89,13 +89,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration household, not a CRA assessment. Arithmetic in model.py: 3200+1200+2400=6800; 6800/8=850; 6800-850=5950; 850+180+90=1120; 6000-1120=4880."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: labelled illustration in the post, not a CRA figure. Independent recompute in recheck.py: 3200+1200+2400=6800; 6800/8=850; 6800-850=5950; 850+180+90=1120; 6000-1120=4880."
       }
     },
     {
@@ -105,13 +105,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration household, not a CRA assessment. Arithmetic in model.py: 3200+1200+2400=6800; 6800/8=850; 6800-850=5950; 850+180+90=1120; 6000-1120=4880."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: labelled illustration in the post, not a CRA figure. Independent recompute in recheck.py: 3200+1200+2400=6800; 6800/8=850; 6800-850=5950; 850+180+90=1120; 6000-1120=4880."
       }
     },
     {
@@ -121,13 +121,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration household, not a CRA assessment. Arithmetic in model.py: 3200+1200+2400=6800; 6800/8=850; 6800-850=5950; 850+180+90=1120; 6000-1120=4880."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: labelled illustration in the post, not a CRA figure. Independent recompute in recheck.py: 3200+1200+2400=6800; 6800/8=850; 6800-850=5950; 850+180+90=1120; 6000-1120=4880."
       }
     },
     {
@@ -137,13 +137,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration household, not a CRA assessment. Arithmetic in model.py: 3200+1200+2400=6800; 6800/8=850; 6800-850=5950; 850+180+90=1120; 6000-1120=4880."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: labelled illustration in the post, not a CRA figure. Independent recompute in recheck.py: 3200+1200+2400=6800; 6800/8=850; 6800-850=5950; 850+180+90=1120; 6000-1120=4880."
       }
     },
     {
@@ -153,13 +153,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration household, not a CRA assessment. Arithmetic in model.py: 3200+1200+2400=6800; 6800/8=850; 6800-850=5950; 850+180+90=1120; 6000-1120=4880."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: labelled illustration in the post, not a CRA figure. Independent recompute in recheck.py: 3200+1200+2400=6800; 6800/8=850; 6800-850=5950; 850+180+90=1120; 6000-1120=4880."
       }
     },
     {
@@ -169,13 +169,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration household, not a CRA assessment. Arithmetic in model.py: 3200+1200+2400=6800; 6800/8=850; 6800-850=5950; 850+180+90=1120; 6000-1120=4880."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: labelled illustration in the post, not a CRA figure. Independent recompute in recheck.py: 3200+1200+2400=6800; 6800/8=850; 6800-850=5950; 850+180+90=1120; 6000-1120=4880."
       }
     },
     {
@@ -185,13 +185,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration household, not a CRA assessment. Arithmetic in model.py: 3200+1200+2400=6800; 6800/8=850; 6800-850=5950; 850+180+90=1120; 6000-1120=4880."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: labelled illustration in the post, not a CRA figure. Independent recompute in recheck.py: 3200+1200+2400=6800; 6800/8=850; 6800-850=5950; 850+180+90=1120; 6000-1120=4880."
       }
     },
     {
@@ -201,13 +201,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration household, not a CRA assessment. Arithmetic in model.py: 3200+1200+2400=6800; 6800/8=850; 6800-850=5950; 850+180+90=1120; 6000-1120=4880."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: labelled illustration in the post, not a CRA figure. Independent recompute in recheck.py: 3200+1200+2400=6800; 6800/8=850; 6800-850=5950; 850+180+90=1120; 6000-1120=4880."
       }
     },
     {
@@ -217,13 +217,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration household, not a CRA assessment. Arithmetic in model.py: 3200+1200+2400=6800; 6800/8=850; 6800-850=5950; 850+180+90=1120; 6000-1120=4880."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: labelled illustration in the post, not a CRA figure. Independent recompute in recheck.py: 3200+1200+2400=6800; 6800/8=850; 6800-850=5950; 850+180+90=1120; 6000-1120=4880."
       }
     },
     {
@@ -233,13 +233,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration household, not a CRA assessment. Arithmetic in model.py: 3200+1200+2400=6800; 6800/8=850; 6800-850=5950; 850+180+90=1120; 6000-1120=4880."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: labelled illustration in the post, not a CRA figure. Independent recompute in recheck.py: 3200+1200+2400=6800; 6800/8=850; 6800-850=5950; 850+180+90=1120; 6000-1120=4880."
       }
     },
     {
@@ -249,13 +249,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration household, not a CRA assessment. Arithmetic in model.py: 3200+1200+2400=6800; 6800/8=850; 6800-850=5950; 850+180+90=1120; 6000-1120=4880."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: labelled illustration in the post, not a CRA figure. Independent recompute in recheck.py: 3200+1200+2400=6800; 6800/8=850; 6800-850=5950; 850+180+90=1120; 6000-1120=4880."
       }
     },
     {
@@ -265,13 +265,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration household, not a CRA assessment. Arithmetic in model.py: 3200+1200+2400=6800; 6800/8=850; 6800-850=5950; 850+180+90=1120; 6000-1120=4880."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: labelled illustration in the post, not a CRA figure. Independent recompute in recheck.py: 3200+1200+2400=6800; 6800/8=850; 6800-850=5950; 850+180+90=1120; 6000-1120=4880."
       }
     },
     {
@@ -281,13 +281,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Illustration line inside the labelled one-room example box. 6800/8=850. See model.py."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: labelled illustration in the post, not a CRA figure. Independent recompute in recheck.py: 3200+1200+2400=6800; 6800/8=850; 6800-850=5950; 850+180+90=1120; 6000-1120=4880."
       }
     },
     {
@@ -297,13 +297,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration household, not a CRA assessment. Arithmetic in model.py: 3200+1200+2400=6800; 6800/8=850; 6800-850=5950; 850+180+90=1120; 6000-1120=4880."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: labelled illustration in the post, not a CRA figure. Independent recompute in recheck.py: 3200+1200+2400=6800; 6800/8=850; 6800-850=5950; 850+180+90=1120; 6000-1120=4880."
       }
     },
     {
@@ -313,13 +313,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration household, not a CRA assessment. Arithmetic in model.py: 3200+1200+2400=6800; 6800/8=850; 6800-850=5950; 850+180+90=1120; 6000-1120=4880."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: labelled illustration in the post, not a CRA figure. Independent recompute in recheck.py: 3200+1200+2400=6800; 6800/8=850; 6800-850=5950; 850+180+90=1120; 6000-1120=4880."
       }
     },
     {
@@ -329,13 +329,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration household, not a CRA assessment. Arithmetic in model.py: 3200+1200+2400=6800; 6800/8=850; 6800-850=5950; 850+180+90=1120; 6000-1120=4880."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: labelled illustration in the post, not a CRA figure. Independent recompute in recheck.py: 3200+1200+2400=6800; 6800/8=850; 6800-850=5950; 850+180+90=1120; 6000-1120=4880."
       }
     },
     {
@@ -345,13 +345,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration household, not a CRA assessment. Arithmetic in model.py: 3200+1200+2400=6800; 6800/8=850; 6800-850=5950; 850+180+90=1120; 6000-1120=4880."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: labelled illustration in the post, not a CRA figure. Independent recompute in recheck.py: 3200+1200+2400=6800; 6800/8=850; 6800-850=5950; 850+180+90=1120; 6000-1120=4880."
       }
     },
     {
@@ -361,13 +361,13 @@
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustration household, not a CRA assessment. Arithmetic in model.py: 3200+1200+2400=6800; 6800/8=850; 6800-850=5950; 850+180+90=1120; 6000-1120=4880."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: labelled illustration in the post, not a CRA figure. Independent recompute in recheck.py: 3200+1200+2400=6800; 6800/8=850; 6800-850=5950; 850+180+90=1120; 6000-1120=4880."
       }
     },
     {
@@ -380,10 +380,10 @@
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Guide T4036 class heading: Class 1 (4%) for most buildings acquired after 1987."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same rule and period."
       }
     },
     {
@@ -396,10 +396,10 @@
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Guide T4036: partial-change election under 45(2) or 45(3) is available starting March 19, 2019, and was not available before that date."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same rule and period."
       }
     },
     {
@@ -412,10 +412,10 @@
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Guide T4036: partial-change election under 45(2) or 45(3) is available starting March 19, 2019, and was not available before that date."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same rule and period."
       }
     },
     {
@@ -428,10 +428,10 @@
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Guide T4036 definition: short-term rental is rented or offered for less than 90 consecutive days."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same rule and period."
       }
     },
     {
@@ -444,10 +444,10 @@
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Travel and convention GST/HST page: residential unit rented for $20 or less per day is exempt regardless of the rental period."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same rule and period."
       }
     },
     {
@@ -460,10 +460,10 @@
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Guide T4036: rental properties have a December 31 year-end; after the first year the from-date is January 1."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same rule and period."
       }
     },
     {
@@ -476,10 +476,10 @@
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Guide T4036 class heading: Class 1 (4%) for most buildings acquired after 1987."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same rule and period."
       }
     },
     {
@@ -492,10 +492,10 @@
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Travel and convention GST/HST page: residential unit rented for $20 or less per day is exempt regardless of the rental period."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same rule and period."
       }
     },
     {
@@ -508,10 +508,10 @@
       "asOf": "2026-12-13",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Guide T4036: rental properties have a December 31 year-end; after the first year the from-date is January 1."
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same rule and period."
       }
     }
   ]
