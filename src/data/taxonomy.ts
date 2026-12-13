@@ -916,8 +916,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the needs analysis, then term versus whole life and the cost-by-age guide. The comparison guides cover mortgage insurance versus term, group versus personal coverage, and buying online versus through a broker. Product facts come from insurers' own pages with the date checked.",
       "Insurance needs change with your life; each guide says when to review coverage.",
     ],
-    decisions: ["Do I need life insurance, and how much?", "Term or permanent?", "Group coverage or my own policy?", "Online insurer or broker?"],
-    startHere: ["life-insurance-need-analysis-canada", "term-vs-whole-life-insurance-canada", "term-life-insurance-cost-by-age-canada", "best-term-life-insurance-canada", "insurance-shopping-without-over-insuring-canada"],
+    decisions: ["Do I need life insurance, and how much?", "Term or permanent?", "Does universal life fit, or is term plus investing enough?", "Does a segregated fund belong beside my mutual funds?", "Group coverage or my own policy?", "Online insurer or broker?"],
+    startHere: ["life-insurance-need-analysis-canada", "term-vs-whole-life-insurance-canada", "universal-life-insurance-canada", "segregated-funds-canada", "term-life-insurance-cost-by-age-canada", "best-term-life-insurance-canada", "insurance-shopping-without-over-insuring-canada"],
   },
   "insurance/income-protection": {
     intro: [

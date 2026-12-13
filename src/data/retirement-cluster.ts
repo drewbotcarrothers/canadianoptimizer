@@ -1508,6 +1508,8 @@ export const retirementClusterPosts: RetirementPost[] = [
         <li><a href="https://www.canada.ca/en/services/benefits/publicpensions/cpp/amount.html">Canada.ca: CPP amounts</a> and <a href="https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html">OAS payments, October to December 2026</a></li>
     </ul>
 
+    <p><strong>Related:</strong> <a href="/blog/segregated-funds-canada/">Segregated funds: maturity guarantees, not a life annuity</a> &middot; <a href="/blog/universal-life-insurance-canada/">Universal life: an investment account inside a life policy</a> &middot; <a href="/blog/rrif-minimum-withdrawal/">RRIF minimum withdrawals</a></p>
+
     <div class="cta-section">
         <p><strong>The quote is the product. The slip is the tax.</strong></p>
         <p>Eligible pension income, the ALDA penalty, and the brackets on a payment are filing questions. The 2026 tax guide is that side of the contract.</p>
