@@ -1,0 +1,518 @@
+{
+  "slug": "renting-a-room-tax-canada",
+  "publishDate": "2026-12-13",
+  "figures": [
+    {
+      "id": "0ddf17833e42",
+      "value": "December 31",
+      "context": "The guide says all rental properties have a December 31 year-end.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4036/rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Guide T4036: rental properties have a December 31 year-end; after the first year the from-date is January 1."
+      }
+    },
+    {
+      "id": "8f9a8d377ca4",
+      "value": "January 1",
+      "context": "After that, it is January 1 of the current year, and the \"to\" field is the current tax year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4036/rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Guide T4036: rental properties have a December 31 year-end; after the first year the from-date is January 1."
+      }
+    },
+    {
+      "id": "a55ffce1b2ef",
+      "value": "25%",
+      "context": "The guide treats that as 25% of the residence, so he deducts 25% of property taxes, electricity, and insurance.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4036/rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Guide T4036 Patrick example: three of twelve rooms is 25 percent; personal portion of those shared costs is 75 percent."
+      }
+    },
+    {
+      "id": "277db5029de1",
+      "value": "75%",
+      "context": "On Form T776 he enters each full expense in the total column and 75% of the property taxes, electricity, and insurance in the personal-portion column.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4036/rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Guide T4036 Patrick example: three of twelve rooms is 25 percent; personal portion of those shared costs is 75 percent."
+      }
+    },
+    {
+      "id": "8dd33bb60d63",
+      "value": "$6,800",
+      "context": "Shared property tax, insurance, and utilities total $6,800.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration household, not a CRA assessment. Arithmetic in model.py: 3200+1200+2400=6800; 6800/8=850; 6800-850=5950; 850+180+90=1120; 6000-1120=4880."
+      }
+    },
+    {
+      "id": "99e8b91ddd1e",
+      "value": "$850",
+      "context": "One room of eight is $850 of those shared costs.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration household, not a CRA assessment. Arithmetic in model.py: 3200+1200+2400=6800; 6800/8=850; 6800-850=5950; 850+180+90=1120; 6000-1120=4880."
+      }
+    },
+    {
+      "id": "d3086be3fe7f",
+      "value": "$180",
+      "context": "A $180 lock repair and $90 of advertising relate only to the room, so deductible expenses in the illustration are $1,120 against $6,000 of rent, leaving $4,880 of net rental income.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration household, not a CRA assessment. Arithmetic in model.py: 3200+1200+2400=6800; 6800/8=850; 6800-850=5950; 850+180+90=1120; 6000-1120=4880."
+      }
+    },
+    {
+      "id": "9ae90fbf1d00",
+      "value": "$90",
+      "context": "A $180 lock repair and $90 of advertising relate only to the room, so deductible expenses in the illustration are $1,120 against $6,000 of rent, leaving $4,880 of net rental income.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration household, not a CRA assessment. Arithmetic in model.py: 3200+1200+2400=6800; 6800/8=850; 6800-850=5950; 850+180+90=1120; 6000-1120=4880."
+      }
+    },
+    {
+      "id": "4aaf47c9f702",
+      "value": "$1,120",
+      "context": "A $180 lock repair and $90 of advertising relate only to the room, so deductible expenses in the illustration are $1,120 against $6,000 of rent, leaving $4,880 of net rental income.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration household, not a CRA assessment. Arithmetic in model.py: 3200+1200+2400=6800; 6800/8=850; 6800-850=5950; 850+180+90=1120; 6000-1120=4880."
+      }
+    },
+    {
+      "id": "84c09ba6ba75",
+      "value": "$6,000",
+      "context": "A $180 lock repair and $90 of advertising relate only to the room, so deductible expenses in the illustration are $1,120 against $6,000 of rent, leaving $4,880 of net rental income.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration household, not a CRA assessment. Arithmetic in model.py: 3200+1200+2400=6800; 6800/8=850; 6800-850=5950; 850+180+90=1120; 6000-1120=4880."
+      }
+    },
+    {
+      "id": "7f3e3e715ea3",
+      "value": "$4,880",
+      "context": "A $180 lock repair and $90 of advertising relate only to the room, so deductible expenses in the illustration are $1,120 against $6,000 of rent, leaving $4,880 of net rental income.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration household, not a CRA assessment. Arithmetic in model.py: 3200+1200+2400=6800; 6800/8=850; 6800-850=5950; 850+180+90=1120; 6000-1120=4880."
+      }
+    },
+    {
+      "id": "582be77c0d28",
+      "value": "$5,950",
+      "context": "The other $5,950 of shared costs stays personal.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration household, not a CRA assessment. Arithmetic in model.py: 3200+1200+2400=6800; 6800/8=850; 6800-850=5950; 850+180+90=1120; 6000-1120=4880."
+      }
+    },
+    {
+      "id": "1d8f504b3e3a",
+      "value": "$6,000",
+      "context": "Illustration rent received $6,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration household, not a CRA assessment. Arithmetic in model.py: 3200+1200+2400=6800; 6800/8=850; 6800-850=5950; 850+180+90=1120; 6000-1120=4880."
+      }
+    },
+    {
+      "id": "55fdf90ca3d8",
+      "value": "$3,200",
+      "context": "Illustration property tax $3,200",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration household, not a CRA assessment. Arithmetic in model.py: 3200+1200+2400=6800; 6800/8=850; 6800-850=5950; 850+180+90=1120; 6000-1120=4880."
+      }
+    },
+    {
+      "id": "87c24f750672",
+      "value": "$1,200",
+      "context": "Illustration home insurance $1,200",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration household, not a CRA assessment. Arithmetic in model.py: 3200+1200+2400=6800; 6800/8=850; 6800-850=5950; 850+180+90=1120; 6000-1120=4880."
+      }
+    },
+    {
+      "id": "ca1f7c1e44d2",
+      "value": "$2,400",
+      "context": "Illustration utilities $2,400",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration household, not a CRA assessment. Arithmetic in model.py: 3200+1200+2400=6800; 6800/8=850; 6800-850=5950; 850+180+90=1120; 6000-1120=4880."
+      }
+    },
+    {
+      "id": "1bc639358047",
+      "value": "$6,800",
+      "context": "Illustration shared bills $6,800",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration household, not a CRA assessment. Arithmetic in model.py: 3200+1200+2400=6800; 6800/8=850; 6800-850=5950; 850+180+90=1120; 6000-1120=4880."
+      }
+    },
+    {
+      "id": "f7aba80c5f5b",
+      "value": "$850",
+      "context": "One room of eight, shared bills $850",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Illustration line inside the labelled one-room example box. 6800/8=850. See model.py."
+      }
+    },
+    {
+      "id": "cda79caf383d",
+      "value": "$180",
+      "context": "Illustration lock repair, rented room only $180",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration household, not a CRA assessment. Arithmetic in model.py: 3200+1200+2400=6800; 6800/8=850; 6800-850=5950; 850+180+90=1120; 6000-1120=4880."
+      }
+    },
+    {
+      "id": "427bee192c7f",
+      "value": "$90",
+      "context": "Illustration advertising, rented room only $90",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration household, not a CRA assessment. Arithmetic in model.py: 3200+1200+2400=6800; 6800/8=850; 6800-850=5950; 850+180+90=1120; 6000-1120=4880."
+      }
+    },
+    {
+      "id": "964d9b5b677f",
+      "value": "$1,120",
+      "context": "Illustration expenses that relate to the room $1,120",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration household, not a CRA assessment. Arithmetic in model.py: 3200+1200+2400=6800; 6800/8=850; 6800-850=5950; 850+180+90=1120; 6000-1120=4880."
+      }
+    },
+    {
+      "id": "372eba958c90",
+      "value": "$4,880",
+      "context": "Illustration net rental income $4,880",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration household, not a CRA assessment. Arithmetic in model.py: 3200+1200+2400=6800; 6800/8=850; 6800-850=5950; 850+180+90=1120; 6000-1120=4880."
+      }
+    },
+    {
+      "id": "1f7b3c1a574c",
+      "value": "$5,950",
+      "context": "The personal portion of the shared bills in this illustration is $5,950.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustration household, not a CRA assessment. Arithmetic in model.py: 3200+1200+2400=6800; 6800/8=850; 6800-850=5950; 850+180+90=1120; 6000-1120=4880."
+      }
+    },
+    {
+      "id": "462b950535cc",
+      "value": "4%",
+      "context": "The guide's class heading for most buildings acquired after 1987 is Class 1 (4%), unless the building belongs in another class.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4036/rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Guide T4036 class heading: Class 1 (4%) for most buildings acquired after 1987."
+      }
+    },
+    {
+      "id": "16b7d3643ebb",
+      "value": "March 19, 2019",
+      "context": "Before March 19, 2019, you could not elect to avoid the deemed disposition that occurs on a partial change in use.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4036/rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Guide T4036: partial-change election under 45(2) or 45(3) is available starting March 19, 2019, and was not available before that date."
+      }
+    },
+    {
+      "id": "28b61bd69b7a",
+      "value": "March 19, 2019",
+      "context": "Starting on March 19, 2019, you can elect under subsection 45(2) or subsection 45(3), depending on the situation, that the deemed disposition on a partial change in use not apply.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4036/rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Guide T4036: partial-change election under 45(2) or 45(3) is available starting March 19, 2019, and was not available before that date."
+      }
+    },
+    {
+      "id": "240dac19d6a1",
+      "value": "90",
+      "context": "Guide T4036 defines a short-term rental as a residential property rented or offered for rent for less than 90 consecutive days.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4036/rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Guide T4036 definition: short-term rental is rented or offered for less than 90 consecutive days."
+      }
+    },
+    {
+      "id": "eeeabcc516ee",
+      "value": "$20",
+      "context": "You do not have to charge the GST/HST if you rent a residential unit for $20 or less per day of occupancy, whatever the rental period.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-specific-situations/gst-hst-information-travel-convention-industry.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Travel and convention GST/HST page: residential unit rented for $20 or less per day is exempt regardless of the rental period."
+      }
+    },
+    {
+      "id": "11e8ed4143b1",
+      "value": "December 31",
+      "context": "The guide's year-end for a rental is December 31.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4036/rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Guide T4036: rental properties have a December 31 year-end; after the first year the from-date is January 1."
+      }
+    },
+    {
+      "id": "64d0e703b2a1",
+      "value": "4%",
+      "context": "The guide's class heading for most buildings acquired after 1987 is Class 1 (4%).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4036/rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Guide T4036 class heading: Class 1 (4%) for most buildings acquired after 1987."
+      }
+    },
+    {
+      "id": "3d675a69da82",
+      "value": "$20",
+      "context": "A charge of $20 or less per day is also exempt on that page, whatever the length of the stay.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-specific-situations/gst-hst-information-travel-convention-industry.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Travel and convention GST/HST page: residential unit rented for $20 or less per day is exempt regardless of the rental period."
+      }
+    },
+    {
+      "id": "eebfcff4ca88",
+      "value": "December 31",
+      "context": "A rental operation still has a December 31 year-end.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4036/rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Guide T4036: rental properties have a December 31 year-end; after the first year the from-date is January 1."
+      }
+    }
+  ]
+}
