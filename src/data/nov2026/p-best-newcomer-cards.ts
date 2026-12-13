@@ -183,7 +183,7 @@ const content = `<div class="container">
         <li><a href="/blog/best-no-foreign-transaction-fee-credit-cards-canada/">Credit cards with no foreign transaction fee</a></li>
     </ul>
 
-        <p><strong>Related:</strong> <a href="/blog/credit-score-canada-guide/">How credit scores work in Canada: Equifax vs TransUnion</a> &middot; <a href="/blog/best-student-credit-cards-canada/">Best student credit cards in Canada</a> &middot; <a href="/blog/best-secured-credit-cards-canada/">Best secured credit cards in Canada for rebuilding credit</a></p>
+        <p><strong>Related:</strong> <a href="/blog/benefits-for-newcomers-canada/">Government benefits for newcomers to Canada: what to apply for in year one</a> &middot; <a href="/blog/credit-score-canada-guide/">How credit scores work in Canada: Equifax vs TransUnion</a> &middot; <a href="/blog/best-student-credit-cards-canada/">Best student credit cards in Canada</a> &middot; <a href="/blog/best-secured-credit-cards-canada/">Best secured credit cards in Canada for rebuilding credit</a></p>
 
     <p><strong>Related:</strong> <a href="/blog/free-credit-report-canada/">How to get your free credit report in Canada</a> &middot; <a href="/blog/credit-report-error-dispute-canada/">How to fix an error on your credit report in Canada</a></p>
 

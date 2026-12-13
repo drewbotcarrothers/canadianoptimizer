@@ -1026,7 +1026,7 @@ export const governmentBenefitsClusterPosts: BenefitsPost[] = [
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/ontario-trillium-benefit-guide/">Ontario Trillium Benefit: OEPTC, NOEC and the sales tax credit explained</a> &middot; <a href="/blog/canada-workers-benefit-guide/">Canada Workers Benefit: who qualifies and how much you can get</a></p>
+    <p><strong>Related:</strong> <a href="/blog/benefits-for-newcomers-canada/">Government benefits for newcomers to Canada: what to apply for in year one</a> &middot; <a href="/blog/ontario-trillium-benefit-guide/">Ontario Trillium Benefit: OEPTC, NOEC and the sales tax credit explained</a> &middot; <a href="/blog/canada-workers-benefit-guide/">Canada Workers Benefit: who qualifies and how much you can get</a></p>
 
     ${footer(published)}
 
@@ -1161,7 +1161,7 @@ export const governmentBenefitsClusterPosts: BenefitsPost[] = [
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/provincial-drug-plans-canada/">Provincial drug plans: who's covered and what you pay</a> &middot; <a href="/blog/national-pharmacare-canada/">National pharmacare: what the Pharmacare Act covers so far</a></p>
+    <p><strong>Related:</strong> <a href="/blog/benefits-for-newcomers-canada/">Government benefits for newcomers to Canada: what to apply for in year one</a> &middot; <a href="/blog/provincial-drug-plans-canada/">Provincial drug plans: who's covered and what you pay</a> &middot; <a href="/blog/national-pharmacare-canada/">National pharmacare: what the Pharmacare Act covers so far</a></p>
 
     ${footer(published)}
 

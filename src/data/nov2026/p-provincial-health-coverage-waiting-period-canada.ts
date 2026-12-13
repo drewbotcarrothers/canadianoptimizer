@@ -237,6 +237,8 @@ const content = `<div class="container">
         <a href="/ebooks/insurance-guide/" class="cta-button">See the Insurance Guide</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/benefits-for-newcomers-canada/">Government benefits for newcomers to Canada: what to apply for in year one</a> &middot; <a href="/blog/snowbird-health-coverage-absence-rules-canada/">How long you can leave Canada and keep provincial health coverage</a></p>
+
     ${batchFooter(D, 'Insurance', disclaimer)}
 
 </div>`;
