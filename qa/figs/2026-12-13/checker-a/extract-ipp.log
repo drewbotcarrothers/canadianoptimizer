@@ -1,0 +1,5 @@
+
+> site@0.1.0 content:figures
+> node scripts/content/figures.mjs extract individual-pension-plan-canada
+
+individual-pension-plan-canada: 55 figures logged (2 unclassified), 2 stale rows dropped → content/figures/individual-pension-plan-canada.json

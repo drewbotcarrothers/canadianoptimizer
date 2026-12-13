@@ -139,7 +139,7 @@ const content = `<div class="container">
         <a href="/ebooks/tax-guide/" class="cta-button">See the Tax Guide</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/rrsp-deduction-limit-explained/">RRSP deduction limit explained</a> &middot; <a href="/blog/db-vs-dc-pensions-canada/">Defined benefit versus defined contribution</a> &middot; <a href="/blog/rrsp-overcontribution-penalty-canada/">RRSP over-contribution penalty</a> &middot; <a href="/blog/contribution-limits/">Contribution limits</a> &middot; <a href="/blog/lif-withdrawal-limits-canada/">LIF withdrawal limits</a></p>
+    <p><strong>Related:</strong> <a href="/blog/individual-pension-plan-canada/">Individual pension plans for incorporated owners</a> &middot; <a href="/blog/rrsp-deduction-limit-explained/">RRSP deduction limit explained</a> &middot; <a href="/blog/db-vs-dc-pensions-canada/">Defined benefit versus defined contribution</a> &middot; <a href="/blog/rrsp-overcontribution-penalty-canada/">RRSP over-contribution penalty</a> &middot; <a href="/blog/contribution-limits/">Contribution limits</a> &middot; <a href="/blog/lif-withdrawal-limits-canada/">LIF withdrawal limits</a></p>
 
     ${batchFooter(D, 'Taxes', disclaimer)}
 

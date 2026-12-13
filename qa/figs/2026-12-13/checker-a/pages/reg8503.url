@@ -1,0 +1,7 @@
+https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-8503.html
+https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-8503.html
+HTTP 403
+Fetched: 2026-12-13T12:38:00Z
+Tool: Playwright headless Chrome
+Chars of challenge page: 278
+Note: Playwright returned the Cloudflare "validating your browser" page (saved as reg8503-cloudflare.txt and reg8503-retry.txt). A second try with a 25-second wait was also HTTP 403. The regulation text in reg8503.txt is the copy at qa/figs/2026-12-13/draft-a/pages/reg8503.txt, whose .url records HTTP 200 via WebFetch on 2026-12-13T12:40:00Z. That copy says the regulations are current to 2026-11-12 and last amended on 2026-11-04. The checker re-read subsection 8503(26) from that copy on 2026-12-13.

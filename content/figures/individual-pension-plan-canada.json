@@ -1,0 +1,900 @@
+{
+  "slug": "individual-pension-plan-canada",
+  "publishDate": "2026-12-13",
+  "figures": [
+    {
+      "id": "5da45a487c56",
+      "value": "10%",
+      "context": "A connected person, on that same guide, includes someone who owns at least 10% of the issued shares of any class of the employer or of a related corporation.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4099/registered-pension-plan-guide.html",
+      "sourceName": "CRA Guide T4099",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Guide T4099 fetched 2026-12-13 states this figure for the same test."
+      }
+    },
+    {
+      "id": "aa1a5d41fe96",
+      "value": "$3,932.22",
+      "context": "The CRA limits table prints a 2026 defined benefit limit of $3,932.22 and a 2027 defined benefit limit of $4,043.33.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "CRA MP, DB, RRSP, DPSP, ALDA, TFSA, YMPE and YAMPE limits table",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA limits table fetched 2026-12-13 prints this amount on the year named in the sentence. The 2028 defined benefit cell is one-ninth of the money purchase limit, not a dollar."
+      }
+    },
+    {
+      "id": "a4a9ca68d91f",
+      "value": "$4,043.33",
+      "context": "The CRA limits table prints a 2026 defined benefit limit of $3,932.22 and a 2027 defined benefit limit of $4,043.33.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "CRA MP, DB, RRSP, DPSP, ALDA, TFSA, YMPE and YAMPE limits table",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA limits table fetched 2026-12-13 prints this amount on the year named in the sentence. The 2028 defined benefit cell is one-ninth of the money purchase limit, not a dollar."
+      }
+    },
+    {
+      "id": "2d44bfc06449",
+      "value": "$33,810",
+      "context": "The 2026 RRSP dollar limit on that table is $33,810.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "CRA MP, DB, RRSP, DPSP, ALDA, TFSA, YMPE and YAMPE limits table",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA limits table fetched 2026-12-13 prints this amount on the year named in the sentence. The 2028 defined benefit cell is one-ninth of the money purchase limit, not a dollar."
+      }
+    },
+    {
+      "id": "c2d1455cd37b",
+      "value": "$35,390",
+      "context": "The 2027 RRSP dollar limit is $35,390.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "CRA MP, DB, RRSP, DPSP, ALDA, TFSA, YMPE and YAMPE limits table",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA limits table fetched 2026-12-13 prints this amount on the year named in the sentence. The 2028 defined benefit cell is one-ninth of the money purchase limit, not a dollar."
+      }
+    },
+    {
+      "id": "c15e1bee93fb",
+      "value": "$600",
+      "context": "A defined-benefit pension credit, in Guide T4084 , is nine times the benefit earned minus $600.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4084/pension-adjustment-guide.html",
+      "sourceName": "CRA Guide T4084, defined-benefit pension credit",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Guide T4084 fetched 2026-12-13 prints (9 × benefit earned) − $600, and the $600 offset from 1997."
+      }
+    },
+    {
+      "id": "0fe51cebb448",
+      "value": "71",
+      "context": "After the year a person turns 71, section 8503 can make the plan revocable if the required amount was not paid.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-8503.html",
+      "sourceName": "Income Tax Regulations, section 8503",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Subsection 8503(26) states this. Playwright on 2026-12-13 got a Cloudflare 403, so the text read today is the WebFetch copy saved the same day (regulations current to 2026-11-12, last amended 2026-11-04)."
+      }
+    },
+    {
+      "id": "12f3d8579295",
+      "value": "50%",
+      "context": "Guide T4099 says a defined benefit plan is a designated plan throughout a calendar year when it is not maintained under a collective bargaining agreement and the pension credits of specified individuals are more than 50% of all defined-benefit pension credits for the year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4099/registered-pension-plan-guide.html",
+      "sourceName": "CRA Guide T4099",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Guide T4099 fetched 2026-12-13 states this figure for the same test."
+      }
+    },
+    {
+      "id": "c0641abe1c07",
+      "value": "10%",
+      "context": "Guide T4099 says a connected person owns, directly or indirectly, at least 10% of the issued shares of any class of the employer or of a corporation related to the employer, or does not deal with the employer at arm's length, or is a specified shareholder under paragraph (d) of the definition in subsection 248(1).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4099/registered-pension-plan-guide.html",
+      "sourceName": "CRA Guide T4099",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Guide T4099 fetched 2026-12-13 states this figure for the same test."
+      }
+    },
+    {
+      "id": "d04392a0f35d",
+      "value": "10%",
+      "context": "An owner-manager of a private corporation often meets the 10% connected-person test and still has to meet the \"related\" test before the plan is an IPP under the first branch.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4099/registered-pension-plan-guide.html",
+      "sourceName": "CRA Guide T4099",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Guide T4099 fetched 2026-12-13 states this figure for the same test."
+      }
+    },
+    {
+      "id": "4722b6050d99",
+      "value": "10%",
+      "context": "The guide does not say that 10% ownership is enough on its own for that branch.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4099/registered-pension-plan-guide.html",
+      "sourceName": "CRA Guide T4099",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Guide T4099 fetched 2026-12-13 states this figure for the same test."
+      }
+    },
+    {
+      "id": "0e05fb6cb8c5",
+      "value": "50%",
+      "context": "A plan that misses the membership test can still be a designated plan if specified individuals hold more than 50% of the defined-benefit pension credits, and the second branch of the IPP definition catches a designated plan built to dodge the fewer-than-four-members rule.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4099/registered-pension-plan-guide.html",
+      "sourceName": "CRA Guide T4099",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Guide T4099 fetched 2026-12-13 states this figure for the same test."
+      }
+    },
+    {
+      "id": "a871a3e984e3",
+      "value": "$74,600",
+      "context": "The limits table prints a 2026 YMPE of $74,600 and a 2027 YMPE of $76,700.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "CRA MP, DB, RRSP, DPSP, ALDA, TFSA, YMPE and YAMPE limits table",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA limits table fetched 2026-12-13 prints this amount on the year named in the sentence. The 2028 defined benefit cell is one-ninth of the money purchase limit, not a dollar."
+      }
+    },
+    {
+      "id": "c9891e5f1bfb",
+      "value": "$76,700",
+      "context": "The limits table prints a 2026 YMPE of $74,600 and a 2027 YMPE of $76,700.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "CRA MP, DB, RRSP, DPSP, ALDA, TFSA, YMPE and YAMPE limits table",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA limits table fetched 2026-12-13 prints this amount on the year named in the sentence. The 2028 defined benefit cell is one-ninth of the money purchase limit, not a dollar."
+      }
+    },
+    {
+      "id": "2cf19e92e1de",
+      "value": "$186,500",
+      "context": "Labelled illustration of that earnings test only: two and a half times those printed amounts is $186,500 for 2026 and $191,750 for 2027.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-13",
+      "derivedFrom": [
+        "a871a3e984e3"
+      ],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "2.5 × 74600 = 186500. Two and a half times the printed 2026 YMPE. Independent recheck.py on 2026-12-13 agrees."
+      }
+    },
+    {
+      "id": "b96ab4931d8b",
+      "value": "$191,750",
+      "context": "Labelled illustration of that earnings test only: two and a half times those printed amounts is $186,500 for 2026 and $191,750 for 2027.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-13",
+      "derivedFrom": [
+        "c9891e5f1bfb"
+      ],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "2.5 × 76700 = 191750. Two and a half times the printed 2027 YMPE. Independent recheck.py on 2026-12-13 agrees."
+      }
+    },
+    {
+      "id": "e013f0a055b4",
+      "value": "$35,390",
+      "context": "2026 $35,390 $3,932.22 $33,810 $74,600",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "CRA MP, DB, RRSP, DPSP, ALDA, TFSA, YMPE and YAMPE limits table",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA limits table fetched 2026-12-13 prints this amount on the year named in the sentence. The 2028 defined benefit cell is one-ninth of the money purchase limit, not a dollar."
+      }
+    },
+    {
+      "id": "e29dc7363250",
+      "value": "$3,932.22",
+      "context": "2026 $35,390 $3,932.22 $33,810 $74,600",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "CRA MP, DB, RRSP, DPSP, ALDA, TFSA, YMPE and YAMPE limits table",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA limits table fetched 2026-12-13 prints this amount on the year named in the sentence. The 2028 defined benefit cell is one-ninth of the money purchase limit, not a dollar."
+      }
+    },
+    {
+      "id": "d8728d996681",
+      "value": "$33,810",
+      "context": "2026 $35,390 $3,932.22 $33,810 $74,600",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "CRA MP, DB, RRSP, DPSP, ALDA, TFSA, YMPE and YAMPE limits table",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA limits table fetched 2026-12-13 prints this amount on the year named in the sentence. The 2028 defined benefit cell is one-ninth of the money purchase limit, not a dollar."
+      }
+    },
+    {
+      "id": "feead4a6c6bb",
+      "value": "$74,600",
+      "context": "2026 $35,390 $3,932.22 $33,810 $74,600",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "CRA MP, DB, RRSP, DPSP, ALDA, TFSA, YMPE and YAMPE limits table",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA limits table fetched 2026-12-13 prints this amount on the year named in the sentence. The 2028 defined benefit cell is one-ninth of the money purchase limit, not a dollar."
+      }
+    },
+    {
+      "id": "6b384f994ec9",
+      "value": "$36,390",
+      "context": "2027 $36,390 $4,043.33 $35,390 $76,700",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "CRA MP, DB, RRSP, DPSP, ALDA, TFSA, YMPE and YAMPE limits table",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA limits table fetched 2026-12-13 prints this amount on the year named in the sentence. The 2028 defined benefit cell is one-ninth of the money purchase limit, not a dollar."
+      }
+    },
+    {
+      "id": "7311d50ce09c",
+      "value": "$4,043.33",
+      "context": "2027 $36,390 $4,043.33 $35,390 $76,700",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "CRA MP, DB, RRSP, DPSP, ALDA, TFSA, YMPE and YAMPE limits table",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA limits table fetched 2026-12-13 prints this amount on the year named in the sentence. The 2028 defined benefit cell is one-ninth of the money purchase limit, not a dollar."
+      }
+    },
+    {
+      "id": "5496dce13f45",
+      "value": "$35,390",
+      "context": "2027 $36,390 $4,043.33 $35,390 $76,700",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "CRA MP, DB, RRSP, DPSP, ALDA, TFSA, YMPE and YAMPE limits table",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA limits table fetched 2026-12-13 prints this amount on the year named in the sentence. The 2028 defined benefit cell is one-ninth of the money purchase limit, not a dollar."
+      }
+    },
+    {
+      "id": "1aef0f9dfb10",
+      "value": "$76,700",
+      "context": "2027 $36,390 $4,043.33 $35,390 $76,700",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "CRA MP, DB, RRSP, DPSP, ALDA, TFSA, YMPE and YAMPE limits table",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA limits table fetched 2026-12-13 prints this amount on the year named in the sentence. The 2028 defined benefit cell is one-ninth of the money purchase limit, not a dollar."
+      }
+    },
+    {
+      "id": "a52cd1ccf5d3",
+      "value": "$35,390",
+      "context": "The 2027 RRSP dollar limit of $35,390 happens to equal the 2026 money purchase limit.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "CRA MP, DB, RRSP, DPSP, ALDA, TFSA, YMPE and YAMPE limits table",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA limits table fetched 2026-12-13 prints this amount on the year named in the sentence. The 2028 defined benefit cell is one-ninth of the money purchase limit, not a dollar."
+      }
+    },
+    {
+      "id": "3d11e6ed9239",
+      "value": "$3,932.22",
+      "context": "Nine times $3,932.22 is $35,389.98, which is two cents under the printed money purchase limit of $35,390.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "CRA MP, DB, RRSP, DPSP, ALDA, TFSA, YMPE and YAMPE limits table",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA limits table fetched 2026-12-13 prints this amount on the year named in the sentence. The 2028 defined benefit cell is one-ninth of the money purchase limit, not a dollar."
+      }
+    },
+    {
+      "id": "f0e638566516",
+      "value": "$35,389.98",
+      "context": "Nine times $3,932.22 is $35,389.98, which is two cents under the printed money purchase limit of $35,390.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-13",
+      "derivedFrom": [
+        "aa1a5d41fe96"
+      ],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "9 × 3932.22 = 35389.98, using the printed 2026 defined benefit limit. Independent recheck.py on 2026-12-13 agrees."
+      }
+    },
+    {
+      "id": "3b5f115e8bc9",
+      "value": "$35,390",
+      "context": "Nine times $3,932.22 is $35,389.98, which is two cents under the printed money purchase limit of $35,390.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "CRA MP, DB, RRSP, DPSP, ALDA, TFSA, YMPE and YAMPE limits table",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA limits table fetched 2026-12-13 prints this amount on the year named in the sentence. The 2028 defined benefit cell is one-ninth of the money purchase limit, not a dollar."
+      }
+    },
+    {
+      "id": "2cc1a48245e2",
+      "value": "$600",
+      "context": "Guide T4084 gives the defined-benefit pension credit as nine times the benefit earned, minus $600.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4084/pension-adjustment-guide.html",
+      "sourceName": "CRA Guide T4084, defined-benefit pension credit",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Guide T4084 fetched 2026-12-13 prints (9 × benefit earned) − $600, and the $600 offset from 1997."
+      }
+    },
+    {
+      "id": "2882cba8d273",
+      "value": "$600",
+      "context": "The guide says the $600 offset, in place since 1997, is there so that defined-benefit members will in most cases have at least $600 of RRSP room for the following year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4084/pension-adjustment-guide.html",
+      "sourceName": "CRA Guide T4084, defined-benefit pension credit",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Guide T4084 fetched 2026-12-13 prints (9 × benefit earned) − $600, and the $600 offset from 1997."
+      }
+    },
+    {
+      "id": "bf7bba1ed16d",
+      "value": "$600",
+      "context": "Guide T4084 computes the defined-benefit pension credit as nine times the benefit earned, minus $600.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4084/pension-adjustment-guide.html",
+      "sourceName": "CRA Guide T4084, defined-benefit pension credit",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Guide T4084 fetched 2026-12-13 prints (9 × benefit earned) − $600, and the $600 offset from 1997."
+      }
+    },
+    {
+      "id": "0af01c1b9db7",
+      "value": "$3,932.22",
+      "context": "If the benefit earned for 2026 were the defined benefit limit of $3,932.22 , nine times that limit is $35,389.98 and the credit is $34,789.98.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "CRA MP, DB, RRSP, DPSP, ALDA, TFSA, YMPE and YAMPE limits table",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA limits table fetched 2026-12-13 prints this amount on the year named in the sentence. The 2028 defined benefit cell is one-ninth of the money purchase limit, not a dollar."
+      }
+    },
+    {
+      "id": "4c4d56f3d79f",
+      "value": "$35,389.98",
+      "context": "If the benefit earned for 2026 were the defined benefit limit of $3,932.22 , nine times that limit is $35,389.98 and the credit is $34,789.98.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-13",
+      "derivedFrom": [
+        "aa1a5d41fe96"
+      ],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "9 × 3932.22 = 35389.98, using the printed 2026 defined benefit limit. Independent recheck.py on 2026-12-13 agrees."
+      }
+    },
+    {
+      "id": "9d445d4f837a",
+      "value": "$34,789.98",
+      "context": "If the benefit earned for 2026 were the defined benefit limit of $3,932.22 , nine times that limit is $35,389.98 and the credit is $34,789.98.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-13",
+      "derivedFrom": [
+        "f0e638566516",
+        "c15e1bee93fb"
+      ],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "35389.98 − 600 = 34789.98. Nine times the 2026 defined benefit limit, minus the T4084 $600 offset. Independent recheck.py on 2026-12-13 agrees."
+      }
+    },
+    {
+      "id": "6412bbda9237",
+      "value": "$35,390",
+      "context": "The same table's 2026 money purchase limit is $35,390 and its 2026 RRSP dollar limit is $33,810.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "CRA MP, DB, RRSP, DPSP, ALDA, TFSA, YMPE and YAMPE limits table",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA limits table fetched 2026-12-13 prints this amount on the year named in the sentence. The 2028 defined benefit cell is one-ninth of the money purchase limit, not a dollar."
+      }
+    },
+    {
+      "id": "6b4c05ad6665",
+      "value": "$33,810",
+      "context": "The same table's 2026 money purchase limit is $35,390 and its 2026 RRSP dollar limit is $33,810.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "CRA MP, DB, RRSP, DPSP, ALDA, TFSA, YMPE and YAMPE limits table",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA limits table fetched 2026-12-13 prints this amount on the year named in the sentence. The 2028 defined benefit cell is one-ninth of the money purchase limit, not a dollar."
+      }
+    },
+    {
+      "id": "fa577a7586a2",
+      "value": "$33,810",
+      "context": "The RRSP dollar limit for the year: $33,810 for 2026 and $35,390 for 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "CRA MP, DB, RRSP, DPSP, ALDA, TFSA, YMPE and YAMPE limits table",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA limits table fetched 2026-12-13 prints this amount on the year named in the sentence. The 2028 defined benefit cell is one-ninth of the money purchase limit, not a dollar."
+      }
+    },
+    {
+      "id": "4b9e6f3eef6c",
+      "value": "$35,390",
+      "context": "The RRSP dollar limit for the year: $33,810 for 2026 and $35,390 for 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "CRA MP, DB, RRSP, DPSP, ALDA, TFSA, YMPE and YAMPE limits table",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA limits table fetched 2026-12-13 prints this amount on the year named in the sentence. The 2028 defined benefit cell is one-ninth of the money purchase limit, not a dollar."
+      }
+    },
+    {
+      "id": "723040ce7569",
+      "value": "$3,932.22",
+      "context": "The defined benefit limit per year of service: $3,932.22 for 2026 and $4,043.33 for 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "CRA MP, DB, RRSP, DPSP, ALDA, TFSA, YMPE and YAMPE limits table",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA limits table fetched 2026-12-13 prints this amount on the year named in the sentence. The 2028 defined benefit cell is one-ninth of the money purchase limit, not a dollar."
+      }
+    },
+    {
+      "id": "1dec9ff21b8e",
+      "value": "$4,043.33",
+      "context": "The defined benefit limit per year of service: $3,932.22 for 2026 and $4,043.33 for 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "CRA MP, DB, RRSP, DPSP, ALDA, TFSA, YMPE and YAMPE limits table",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA limits table fetched 2026-12-13 prints this amount on the year named in the sentence. The 2028 defined benefit cell is one-ninth of the money purchase limit, not a dollar."
+      }
+    },
+    {
+      "id": "ddcdc6bb90f0",
+      "value": "$600,",
+      "context": "The pension credit, nine times the benefit earned minus $600, is a pension adjustment.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4084/pension-adjustment-guide.html",
+      "sourceName": "CRA Guide T4084, defined-benefit pension credit",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Guide T4084 fetched 2026-12-13 prints (9 × benefit earned) − $600, and the $600 offset from 1997."
+      }
+    },
+    {
+      "id": "af441f849980",
+      "value": "71",
+      "context": "After the year the person turns 71, section 8503 sets the amount that keeps the plan from becoming revocable.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-8503.html",
+      "sourceName": "Income Tax Regulations, section 8503",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Subsection 8503(26) states this. Playwright on 2026-12-13 got a Cloudflare 403, so the text read today is the WebFetch copy saved the same day (regulations current to 2026-11-12, last amended 2026-11-04)."
+      }
+    },
+    {
+      "id": "fad4cb94a562",
+      "value": "November 12, 2026",
+      "context": "Section 8503 of the Income Tax Regulations, current to November 12, 2026 and last amended on November 4, 2026, says an IPP becomes a revocable plan at the end of a year if three things are all true.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-8503.html",
+      "sourceName": "Income Tax Regulations, section 8503 (currency note)",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Subsection 8503(26) states this. Playwright on 2026-12-13 got a Cloudflare 403, so the text read today is the WebFetch copy saved the same day (regulations current to 2026-11-12, last amended 2026-11-04)."
+      }
+    },
+    {
+      "id": "1137efb94c38",
+      "value": "November 4, 2026",
+      "context": "Section 8503 of the Income Tax Regulations, current to November 12, 2026 and last amended on November 4, 2026, says an IPP becomes a revocable plan at the end of a year if three things are all true.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-8503.html",
+      "sourceName": "Income Tax Regulations, section 8503 (currency note)",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Subsection 8503(26) states this. Playwright on 2026-12-13 got a Cloudflare 403, so the text read today is the WebFetch copy saved the same day (regulations current to 2026-11-12, last amended 2026-11-04)."
+      }
+    },
+    {
+      "id": "ec6cfdc85556",
+      "value": "71",
+      "context": "That person turned 71 before the year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4099/registered-pension-plan-guide.html",
+      "sourceName": "CRA Guide T4099",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Guide T4099 fetched 2026-12-13 states this figure for the same test."
+      }
+    },
+    {
+      "id": "87659872d730",
+      "value": "71",
+      "context": "It says an IPP must pay an annual amount, after the year the member turns 71, equal to the retirement benefits under the plan terms or the IPP minimum amount, whichever is greater.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4099/registered-pension-plan-guide.html",
+      "sourceName": "CRA Guide T4099",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Guide T4099 fetched 2026-12-13 states this figure for the same test."
+      }
+    },
+    {
+      "id": "b10f4562854b",
+      "value": "71",
+      "context": "Lifetime retirement benefits, the guide says, usually have to start by the end of the year the member turns 71 and be paid at least once a year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4099/registered-pension-plan-guide.html",
+      "sourceName": "CRA Guide T4099",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Guide T4099 fetched 2026-12-13 states this figure for the same test."
+      }
+    },
+    {
+      "id": "46594be6cf93",
+      "value": "71",
+      "context": "The IPP minimum is an extra annual amount once benefits are already in pay and the person turned 71 before the year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4099/registered-pension-plan-guide.html",
+      "sourceName": "CRA Guide T4099",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Guide T4099 fetched 2026-12-13 states this figure for the same test."
+      }
+    },
+    {
+      "id": "e7b87e7075d2",
+      "value": "71",
+      "context": "They favour the IPP when the owner wants a defined lifetime pension, the corporation can fund an actuarial contribution the CRA will approve, and the household accepts a pension adjustment, a locked-in promise, and the minimum-payment test after 71.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4099/registered-pension-plan-guide.html",
+      "sourceName": "CRA Guide T4099",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Guide T4099 fetched 2026-12-13 states this figure for the same test."
+      }
+    },
+    {
+      "id": "7a598e111ce9",
+      "value": "$34,789.98",
+      "context": "For a member whose benefit earned is near that limit, the pension credit in the labelled illustration is $34,789.98 for one year at the 2026 ceiling, against an RRSP dollar limit of $33,810.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-13",
+      "derivedFrom": [
+        "f0e638566516",
+        "c15e1bee93fb"
+      ],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "35389.98 − 600 = 34789.98. Nine times the 2026 defined benefit limit, minus the T4084 $600 offset. Independent recheck.py on 2026-12-13 agrees."
+      }
+    },
+    {
+      "id": "741d8f16ad18",
+      "value": "$33,810",
+      "context": "For a member whose benefit earned is near that limit, the pension credit in the labelled illustration is $34,789.98 for one year at the 2026 ceiling, against an RRSP dollar limit of $33,810.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "CRA MP, DB, RRSP, DPSP, ALDA, TFSA, YMPE and YAMPE limits table",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "CRA limits table fetched 2026-12-13 prints this amount on the year named in the sentence. The 2028 defined benefit cell is one-ninth of the money purchase limit, not a dollar."
+      }
+    },
+    {
+      "id": "6bf90818b3b7",
+      "value": "$600",
+      "context": "A dividend does not create the $600-offset pension credit.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4084/pension-adjustment-guide.html",
+      "sourceName": "CRA Guide T4084, defined-benefit pension credit",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Guide T4084 fetched 2026-12-13 prints (9 × benefit earned) − $600, and the $600 offset from 1997."
+      }
+    },
+    {
+      "id": "e3a3b6533f14",
+      "value": "10%",
+      "context": "A single member can fit inside \"fewer than four.\" The related-person test still has to be met, and the guide does not say that 10% share ownership replaces it.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4099/registered-pension-plan-guide.html",
+      "sourceName": "CRA Guide T4099",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Guide T4099 fetched 2026-12-13 states this figure for the same test."
+      }
+    },
+    {
+      "id": "03cd859e2683",
+      "value": "10%",
+      "context": "The connected-person test, including the 10% share rule, is what makes a member a specified individual for designated-plan status.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4099/registered-pension-plan-guide.html",
+      "sourceName": "CRA Guide T4099",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Guide T4099 fetched 2026-12-13 states this figure for the same test."
+      }
+    },
+    {
+      "id": "d3c348c75aa7",
+      "value": "71",
+      "context": "After the year the person turns 71, section 8503 requires a payment equal to the greater of the retirement benefits payable for the year and the lesser of the IPP minimum amount and the actuarial surplus, or the plan becomes revocable.",
+      "kind": "sourced",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-8503.html",
+      "sourceName": "Income Tax Regulations, section 8503",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 a (fresh, not the drafter)",
+        "note": "Subsection 8503(26) states this. Playwright on 2026-12-13 got a Cloudflare 403, so the text read today is the WebFetch copy saved the same day (regulations current to 2026-11-12, last amended 2026-11-04)."
+      }
+    }
+  ]
+}

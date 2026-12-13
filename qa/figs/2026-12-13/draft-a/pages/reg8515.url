@@ -1,0 +1,10 @@
+URL: https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-8515.html
+HTTP: 403
+Fetched: 2026-12-13T12:09:39Z
+Tool: google-chrome headless dump-dom
+HTML bytes: 0
+Text chars: 0
+Title: 
+Chrome note: [2373:2373:1213/120939.234299:ERROR:chrome/browser/process_singleton_posix.cc:349] Failed to create /home/ubuntu/.config/google-chrome-cdp/SingletonLock: File exists (17)
+[2373:2373:1213/120939.234573:ERROR:chrome/app/chrome_main_delegate.cc:635] Failed to create a ProcessSingleton for your profile directory. This means that running multiple instances would start multiple browser processes rather than opening a new window in the existing process. Aborting now to avoid profile corruption.
+[2392:2

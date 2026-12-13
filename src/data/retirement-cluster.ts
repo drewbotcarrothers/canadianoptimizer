@@ -1105,7 +1105,7 @@ export const retirementClusterPosts: RetirementPost[] = [
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/lif-withdrawal-limits-canada/">LIF withdrawal limits after locked-in money starts paying out</a></p>
+    <p><strong>Related:</strong> <a href="/blog/individual-pension-plan-canada/">Individual pension plans for an incorporated owner</a> &middot; <a href="/blog/lif-withdrawal-limits-canada/">LIF withdrawal limits after locked-in money starts paying out</a></p>
 
     ${footer}
 

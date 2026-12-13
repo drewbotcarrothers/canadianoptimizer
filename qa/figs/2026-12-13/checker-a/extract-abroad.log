@@ -1,0 +1,5 @@
+
+> site@0.1.0 content:figures
+> node scripts/content/figures.mjs extract retiring-abroad-canadian
+
+retiring-abroad-canadian: 95 figures logged (0 unclassified), 0 stale rows dropped → content/figures/retiring-abroad-canadian.json
