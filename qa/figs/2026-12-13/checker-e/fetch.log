@@ -1,0 +1,43 @@
+FETCH tfsa-transfer
+FETCH tfsa-definitions
+FETCH tfsa-excess
+FETCH tfsa-what
+  DONE tfsa-transfer status=000 https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/transfer.html html=188774 text=15509
+FETCH rc240
+  DONE tfsa-excess status=000 https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/tax-payable-on-tfsas/examples-tax-payable-on-excess-tfsa-amount.html html=186749 text=17747
+FETCH t2033
+  DONE tfsa-what status=000 https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/what.html html=193736 text=19734
+FETCH rrsp-unmatured
+  DONE tfsa-definitions status=000 https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/definitions-tfsa.html html=207970 text=26063
+FETCH rrsp-transferring
+  DONE rc240 status=000 https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/rc240.html html=186202 text=14504
+FETCH rrsp-withdrawals
+  DONE rrsp-transferring status=000 https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/transferring.html html=179445 text=12675
+FETCH rrsp-withholding
+  DONE t2033 status=000 https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/t2033.html html=178726 text=12276
+FETCH cipf-about
+  DONE cipf-about status=200 https://www.cipf.ca/cipf-coverage/about-cipf-coverage html=36564 text=10232
+FETCH cipf-faq
+  DONE rrsp-unmatured status=000 https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/transferring/property-unmatured-rrsp.html html=180478 text=14349
+FETCH ciro-transfer
+  DONE cipf-faq status=200 https://www.cipf.ca/faq html=114348 text=45376
+FETCH folio-qi
+  DONE ciro-transfer status=403 https://www.ciro.ca/office-investor/investing-basics/transferring-accounts-between-firms html=45040 text=345 SHORT
+FETCH finance-exchanges
+  DONE rrsp-withdrawals status=000 https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/making-withdrawals.html html=177674 text=12047
+FETCH cra-crypto-income
+  DONE rrsp-withholding status=000 https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/making-withdrawals/tax-rates-on-withdrawals.html html=176993 text=12273
+FETCH cra-crypto-obligations
+  DONE finance-exchanges status=000 https://www.canada.ca/en/department-finance/services/designated-stock-exchanges.html html=187653 text=23146
+FETCH tfsa-issuer
+  DONE folio-qi status=000 https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-3-property-investments-savings-plans/series-3-property-investments-savings-plan-folio-10-registered-plans-individuals/income-tax-folio-s3-f10-c1-qualified-investments-rrsps-resps-rrifs-rdsps-tfsas.html html=272202 text=76430
+FETCH osc-81336
+  DONE osc-81336 status=200 https://www.osc.ca/en/securities-law/instruments-rules-policies/8/81-336/csa-staff-notice-81-336-guidance-crypto-asset-investment-funds-are-reporting-issuers html=334560 text=58392
+FETCH osc-news
+  DONE osc-news status=200 https://www.osc.ca/en/news-events/news/canadian-securities-regulators-outline-expectations-investment-funds-holding-crypto-assets html=283688 text=18795
+FETCH osc-81102
+  DONE osc-81102 status=200 https://www.osc.ca/en/securities-law/instruments-rules-policies/8/81-102-81-102cp/csa-notice-amendments-national-instrument-81-102-investment-funds-pertaining-crypto html=391814 text=110986
+  DONE cra-crypto-obligations status=000 https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/cryptocurrency-guide/crypto-assets-tax-obligations.html html=183428 text=15551
+  DONE cra-crypto-income status=000 https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/cryptocurrency-guide/income-crypto-transactions.html html=194949 text=21485
+  DONE tfsa-issuer status=000 https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/tax-free-savings-account-tfsa-issuers/taxes.html html=182617 text=14609
+EXIT:0

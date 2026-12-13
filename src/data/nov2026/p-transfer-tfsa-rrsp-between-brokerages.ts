@@ -132,7 +132,7 @@ const content = `<div class="container">
             <li>Treating Form RC240 as the brokerage transfer form.</li>
             <li>Depositing an RRSP cheque into the new RRSP and assuming the withholding was the whole story. The amount is still income, and a new contribution needs its own room.</li>
             <li>Sending an RRSP into an RRSP when you will be over <a href="${RRSP_MOVE}">71</a> at the end of the year.</li>
-            <li>Assuming a separation transfer restores room. A direct one does not, because it was never a withdrawal.</li>
+            <li>Assuming a separation transfer restores room. A direct one does not, because the CRA does not treat it as a withdrawal.</li>
         </ul>
     </div>
 

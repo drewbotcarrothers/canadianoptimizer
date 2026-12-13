@@ -17,8 +17,8 @@
   "ebook": "investing-guide",
   "publishDate": "2026-12-13",
   "agentChecks": {
-    "2a": { "pass": true, "by": "drafter a", "on": "2026-12-13", "note": "Direct answer and each question heading open with the answer." },
-    "4a": { "pass": true, "by": "drafter a", "on": "2026-12-13", "note": "No invented quotes, experience, tests or review claims. RC240 is described as the survivor exempt-contribution form, not a brokerage transfer form, because that is what the CRA page says." },
-    "6a": { "pass": null, "by": "", "on": "", "note": "money pages only: picks by buyer type, one CTA per pick, non-affiliate option shown" }
+    "2a": { "pass": true, "by": "cloud checker 2026-12-13 e (fresh)", "on": "2026-12-13", "note": "The opening paragraph and every question H2 and FAQ answer the question in the first sentence. The receiving-institution script is a template, not a quoted conversation." },
+    "4a": { "pass": true, "by": "cloud checker 2026-12-13 e (fresh)", "on": "2026-12-13", "note": "No first-person experience, invented quotes, tests or review claims. Nia and the dollar figures are labelled illustrations. RC240 is the survivor exempt-contribution form, not a transfer form." },
+    "6a": { "pass": null, "by": "cloud checker 2026-12-13 e (fresh)", "on": "2026-12-13", "note": "N/A. Not a money page: no picks, no offer markers." }
   }
 }
