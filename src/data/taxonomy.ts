@@ -1006,8 +1006,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the benefits stacking map, then the guides to individual programs and the benefit payment dates. Amounts, income thresholds and dates link to the CRA or Canada.ca for the benefit year named, and the stacking map shows the order in which household income affects each program.",
       "Filing on time every year, even with no income, is the step that unlocks most of these benefits.",
     ],
-    decisions: ["Which benefits do I qualify for?", "Do I qualify for the Canada Workers Benefit, and how much is it?", "When are payments made?", "How does my income change each benefit?", "Do I qualify for the dental care plan?"],
-    startHere: ["government-benefits-stacking-map-canada", "canada-workers-benefit-guide", "canada-benefit-payment-dates", "gst-hst-credit-groceries-essentials-benefit", "canadian-dental-care-plan-eligibility"],
+    decisions: ["Which benefits do I qualify for?", "Which benefits can a newcomer apply for in the first year?", "Do I qualify for the Canada Workers Benefit, and how much is it?", "When are payments made?", "How does my income change each benefit?", "Do I qualify for the dental care plan?"],
+    startHere: ["government-benefits-stacking-map-canada", "benefits-for-newcomers-canada", "canada-workers-benefit-guide", "canada-benefit-payment-dates", "gst-hst-credit-groceries-essentials-benefit", "canadian-dental-care-plan-eligibility"],
   },
   "government-benefits/provincial-programs": {
     intro: [
@@ -1015,8 +1015,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the provincial benefits map, which explains how the tests work rather than listing every program. Province pages are added where each province's own programs and amounts justify a separate page, each linked to the province's own site.",
       "First-home programs beyond the FHSA are covered here because most of them are provincial.",
     ],
-    decisions: ["Which provincial programs apply to me?", "How much is the Ontario Trillium Benefit?", "How much is the B.C. family benefit for July 2026 to June 2027?", "How much is the Alberta child and family benefit, and when is it paid?", "How do provincial income tests work?", "Are there first-home programs in my province?", "How do provincial and federal benefits stack?"],
-    startHere: ["provincial-benefits-programs-canada", "ontario-trillium-benefit-guide", "bc-family-benefit-guide", "alberta-child-and-family-benefit-guide", "first-home-buyer-grants-beyond-fhsa-canada"],
+    decisions: ["Which provincial programs apply to me?", "How much is the Quebec solidarity tax credit for July 2026 to June 2027?", "How much is the Ontario Trillium Benefit?", "How much is the B.C. family benefit for July 2026 to June 2027?", "How much is the Alberta child and family benefit, and when is it paid?", "How do provincial income tests work?", "Are there first-home programs in my province?", "How do provincial and federal benefits stack?"],
+    startHere: ["provincial-benefits-programs-canada", "quebec-solidarity-tax-credit", "ontario-trillium-benefit-guide", "bc-family-benefit-guide", "alberta-child-and-family-benefit-guide", "first-home-buyer-grants-beyond-fhsa-canada"],
   },
 };
 
