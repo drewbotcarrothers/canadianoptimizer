@@ -1,0 +1,1238 @@
+{
+  "slug": "short-term-rental-income-tax-canada",
+  "publishDate": "2026-12-13",
+  "figures": [
+    {
+      "id": "4ce85f2950e6",
+      "value": "90",
+      "context": "A short-term rental, in Guide T4036 and in the CRA's tax tip, is a residential property rented or offered for rent for less than 90 consecutive days.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4036/rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "f1ab3ee1cd04",
+      "value": "December 31, 2024",
+      "context": "A 2024-only transition can treat the year as compliant if the rules were met by December 31, 2024.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "7f15bde10572",
+      "value": "90",
+      "context": "The guide's definition of a short-term rental is a residential property that is rented or offered for rent for a period of less than 90 consecutive days.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4036/rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "b570be585059",
+      "value": "January 22, 2025",
+      "context": "The CRA tax tip dated January 22, 2025 says changes to the income tax rules now deny income tax deductions related to non-compliant short-term rentals after 2023.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "8a7d2986a2dc",
+      "value": "December 31, 2024",
+      "context": "If the short-term rental meets all applicable registration, licensing, and permit requirements by December 31, 2024, it is deemed compliant for the entire 2024 tax year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "051438b5908c",
+      "value": "30",
+      "context": "In the tax tip's 2025 example, a unit offered all year for periods of less than 30 consecutive days, rented 300 nights at $250 a night, with expenses of $60,000 and a municipal licence only from July 1, produces $75,000 of revenue and a denied amount of $29,753.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "e2aed86bb52b",
+      "value": "300",
+      "context": "In the tax tip's 2025 example, a unit offered all year for periods of less than 30 consecutive days, rented 300 nights at $250 a night, with expenses of $60,000 and a municipal licence only from July 1, produces $75,000 of revenue and a denied amount of $29,753.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "2491b3baf5bf",
+      "value": "$250",
+      "context": "In the tax tip's 2025 example, a unit offered all year for periods of less than 30 consecutive days, rented 300 nights at $250 a night, with expenses of $60,000 and a municipal licence only from July 1, produces $75,000 of revenue and a denied amount of $29,753.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "49a621ffe3a6",
+      "value": "$60,000",
+      "context": "In the tax tip's 2025 example, a unit offered all year for periods of less than 30 consecutive days, rented 300 nights at $250 a night, with expenses of $60,000 and a municipal licence only from July 1, produces $75,000 of revenue and a denied amount of $29,753.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "cd22c0964fdb",
+      "value": "July 1",
+      "context": "In the tax tip's 2025 example, a unit offered all year for periods of less than 30 consecutive days, rented 300 nights at $250 a night, with expenses of $60,000 and a municipal licence only from July 1, produces $75,000 of revenue and a denied amount of $29,753.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "0f93ee46640d",
+      "value": "$75,000",
+      "context": "In the tax tip's 2025 example, a unit offered all year for periods of less than 30 consecutive days, rented 300 nights at $250 a night, with expenses of $60,000 and a municipal licence only from July 1, produces $75,000 of revenue and a denied amount of $29,753.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "ebdea7e3bbde",
+      "value": "$29,753",
+      "context": "In the tax tip's 2025 example, a unit offered all year for periods of less than 30 consecutive days, rented 300 nights at $250 a night, with expenses of $60,000 and a municipal licence only from July 1, produces $75,000 of revenue and a denied amount of $29,753.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "d897921f4d2c",
+      "value": "$30,247",
+      "context": "Only $30,247 of the expenses are deductible, and the profit is $44,753.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "c660525e4224",
+      "value": "$44,753",
+      "context": "Only $30,247 of the expenses are deductible, and the profit is $44,753.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "f8ab9786fd3f",
+      "value": "$15,000",
+      "context": "The same revenue and the same expenses, if the rental had been compliant all year, would have left a profit of $15,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "c018a2ff0b9b",
+      "value": "January 1",
+      "context": "The CRA's 2025 example treats January 1 through June 30 as 181 non-compliant days and July 1 through December 31 as 184 compliant days, with the property a short-term rental for 365 days.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "a60e29ad89fc",
+      "value": "June 30",
+      "context": "The CRA's 2025 example treats January 1 through June 30 as 181 non-compliant days and July 1 through December 31 as 184 compliant days, with the property a short-term rental for 365 days.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "abddf7c9f73d",
+      "value": "181",
+      "context": "The CRA's 2025 example treats January 1 through June 30 as 181 non-compliant days and July 1 through December 31 as 184 compliant days, with the property a short-term rental for 365 days.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "7a953985e38d",
+      "value": "July 1",
+      "context": "The CRA's 2025 example treats January 1 through June 30 as 181 non-compliant days and July 1 through December 31 as 184 compliant days, with the property a short-term rental for 365 days.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "84188b380a0d",
+      "value": "December 31",
+      "context": "The CRA's 2025 example treats January 1 through June 30 as 181 non-compliant days and July 1 through December 31 as 184 compliant days, with the property a short-term rental for 365 days.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "ef56528aa8ab",
+      "value": "184",
+      "context": "The CRA's 2025 example treats January 1 through June 30 as 181 non-compliant days and July 1 through December 31 as 184 compliant days, with the property a short-term rental for 365 days.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "46bc4601bc2a",
+      "value": "365",
+      "context": "The CRA's 2025 example treats January 1 through June 30 as 181 non-compliant days and July 1 through December 31 as 184 compliant days, with the property a short-term rental for 365 days.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "cb93a39000ca",
+      "value": "$60,000",
+      "context": "It multiplies $60,000 of expenses by 181, divides by 365, and prints $29,753 denied.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "92628653bfc4",
+      "value": "181",
+      "context": "It multiplies $60,000 of expenses by 181, divides by 365, and prints $29,753 denied.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "807ff299a3db",
+      "value": "365",
+      "context": "It multiplies $60,000 of expenses by 181, divides by 365, and prints $29,753 denied.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "4ee8509998d4",
+      "value": "$29,753",
+      "context": "It multiplies $60,000 of expenses by 181, divides by 365, and prints $29,753 denied.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "a0cd69143a6e",
+      "value": "$30,247",
+      "context": "Deductible expenses are the $30,247 it prints.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "08f686511c04",
+      "value": "$44,753",
+      "context": "Profit is $44,753 on $75,000 of revenue, against $15,000 of profit if every day had been compliant.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "cf96d5636c37",
+      "value": "$75,000",
+      "context": "Profit is $44,753 on $75,000 of revenue, against $15,000 of profit if every day had been compliant.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "bba776e4bb45",
+      "value": "$15,000",
+      "context": "Profit is $44,753 on $75,000 of revenue, against $15,000 of profit if every day had been compliant.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "5a24474469e0",
+      "value": "$75,000,",
+      "context": "The tip's example if the licence had covered every day of 2025. $75,000, which is 300 nights at $250.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "91d391e86a22",
+      "value": "300",
+      "context": "The tip's example if the licence had covered every day of 2025. $75,000, which is 300 nights at $250.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "7928aa5296ac",
+      "value": "$250",
+      "context": "The tip's example if the licence had covered every day of 2025. $75,000, which is 300 nights at $250.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "604344bddbf9",
+      "value": "$60,000",
+      "context": "The $60,000 of expenses.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "5b2de613117c",
+      "value": "$15,000",
+      "context": "Profit printed by the tip: $15,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "584f1bcf8c85",
+      "value": "January 1",
+      "context": "Non-compliant from January 1 to June 30 (181 days) and compliant from July 1 to December 31 (184 days).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "dc5b113d2b32",
+      "value": "June 30",
+      "context": "Non-compliant from January 1 to June 30 (181 days) and compliant from July 1 to December 31 (184 days).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "a7e85cf083ec",
+      "value": "181",
+      "context": "Non-compliant from January 1 to June 30 (181 days) and compliant from July 1 to December 31 (184 days).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "aa25f2ee9714",
+      "value": "July 1",
+      "context": "Non-compliant from January 1 to June 30 (181 days) and compliant from July 1 to December 31 (184 days).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "f9c264f92eec",
+      "value": "December 31",
+      "context": "Non-compliant from January 1 to June 30 (181 days) and compliant from July 1 to December 31 (184 days).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "4f0ae94f3a4c",
+      "value": "184",
+      "context": "Non-compliant from January 1 to June 30 (181 days) and compliant from July 1 to December 31 (184 days).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "70fa79eaef78",
+      "value": "365",
+      "context": "The tip uses 365 days as the days it was a short-term rental. $75,000. $29,753 denied. $30,247 deductible.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "0d5c95d8b55d",
+      "value": "$75,000",
+      "context": "The tip uses 365 days as the days it was a short-term rental. $75,000. $29,753 denied. $30,247 deductible.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "82a27795b7b6",
+      "value": "$29,753",
+      "context": "The tip uses 365 days as the days it was a short-term rental. $75,000. $29,753 denied. $30,247 deductible.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "eb3a884210b7",
+      "value": "$30,247",
+      "context": "The tip uses 365 days as the days it was a short-term rental. $75,000. $29,753 denied. $30,247 deductible.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "8b7d84062742",
+      "value": "$44,753",
+      "context": "Profit printed by the tip: $44,753.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "81eae44129f2",
+      "value": "December 31, 2024",
+      "context": "The same pattern in 2024, and the rental meets the registration, licensing, and permit rules by December 31, 2024.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "c42d1b8e0bc9",
+      "value": "$60,000",
+      "context": "The tip says the full $60,000 of short-term rental expenses would be deductible for that 2024 year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "c831bbb16a14",
+      "value": "December 31, 2024",
+      "context": "The same pattern in 2024, and the rental is still non-compliant on December 31, 2024.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "052f438f48c6",
+      "value": "181",
+      "context": "Read the 181, the 184, and the 365 as the tip's day counts, not as a licence term you can copy.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "592b9c611fea",
+      "value": "184",
+      "context": "Read the 181, the 184, and the 365 as the tip's day counts, not as a licence term you can copy.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "9e4206c11e59",
+      "value": "365",
+      "context": "Read the 181, the 184, and the 365 as the tip's day counts, not as a licence term you can copy.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "923724143345",
+      "value": "30",
+      "context": "The tip says the individual offered the unit for periods of less than 30 consecutive days throughout the 2025 calendar year, and obtained the city licence on July 1, 2025, after offering it during the first 181 days.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "a38ce231d32d",
+      "value": "July 1, 2025",
+      "context": "The tip says the individual offered the unit for periods of less than 30 consecutive days throughout the 2025 calendar year, and obtained the city licence on July 1, 2025, after offering it during the first 181 days.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "d689883cd47d",
+      "value": "181",
+      "context": "The tip says the individual offered the unit for periods of less than 30 consecutive days throughout the 2025 calendar year, and obtained the city licence on July 1, 2025, after offering it during the first 181 days.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "7e852480eef8",
+      "value": "$20",
+      "context": "It also says you do not charge the tax if the residential unit is rented for $20 or less per day of occupancy, whatever the length of the stay.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-specific-situations/gst-hst-information-travel-convention-industry.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "57f7f77bbdbe",
+      "value": "$30,000",
+      "context": "The CRA registration page says you are a small supplier if you do not exceed the $30,000 threshold over four consecutive calendar quarters, and you do not have to register.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/when-register-charge.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "2b7d7dfedd0c",
+      "value": "$30,000",
+      "context": "If you exceed $30,000 in a single calendar quarter, you stop being a small supplier and you charge GST/HST on the supply that put you over, with an effective registration date no later than that day.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/when-register-charge.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "c85b6fb89014",
+      "value": "$30,000",
+      "context": "If you exceed $30,000 only by adding quarters, and not inside one quarter, you stop being a small supplier at the end of the month after the quarter in which you went over.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/when-register-charge.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "d8bbfa246fd2",
+      "value": "90",
+      "context": "Guide T4036's definition includes days the property is offered for rent for less than 90 consecutive days.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4036/rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "10dd51331020",
+      "value": "365",
+      "context": "The tax tip's example uses 365 days as C because the unit was offered all year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "b36711978c81",
+      "value": "$30,000",
+      "context": "GST/HST follows the length of the stay and the $30,000 tests, not the income-tax denial.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/when-register-charge.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "1dea6b8b97c8",
+      "value": "$75,000",
+      "context": "The tax tip's non-compliant host still has $75,000 of revenue in the example.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "09ef05f7a284",
+      "value": "$44,753",
+      "context": "The denied expenses make the profit $44,753 instead of $15,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "3f266177b2ec",
+      "value": "$15,000",
+      "context": "The denied expenses make the profit $44,753 instead of $15,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "b750d19e12e3",
+      "value": "90",
+      "context": "A residential property rented or offered for rent for less than 90 consecutive days.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4036/rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "8dc26c1ac180",
+      "value": "30",
+      "context": "The tip's 2025 example happens to describe stays of less than 30 consecutive days.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "db984fdc4994",
+      "value": "December 31, 2024",
+      "context": "A separate transition can deem the rental compliant for the entire 2024 tax year if the registration, licensing, and permit requirements were met by December 31, 2024.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "64c4bbe7b965",
+      "value": "July 1",
+      "context": "Does a licence on July 1 repair the earlier months?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "2470350f6ed5",
+      "value": "July 1",
+      "context": "The licence on July 1 covers the remaining 184 days.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "7c4a71b960e2",
+      "value": "184",
+      "context": "The licence on July 1 covers the remaining 184 days.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "172ddef1627b",
+      "value": "181",
+      "context": "The first 181 days stay non-compliant, and $29,753 of the $60,000 of expenses is denied.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "7bed0af4053e",
+      "value": "$29,753",
+      "context": "The first 181 days stay non-compliant, and $29,753 of the $60,000 of expenses is denied.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "615d714f5e36",
+      "value": "$60,000",
+      "context": "The first 181 days stay non-compliant, and $29,753 of the $60,000 of expenses is denied.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "4585723cfb06",
+      "value": "December 31, 2024",
+      "context": "The 2024 transition is a different rule, and only for that year, and only if the requirements were met by December 31, 2024.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "3a55bcff7540",
+      "value": "$20",
+      "context": "A rent of $20 or less per day is exempt on that page regardless of length.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-specific-situations/gst-hst-information-travel-convention-industry.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    },
+    {
+      "id": "b7227a63f104",
+      "value": "$30,000",
+      "context": "The registration page's line is the $30,000 threshold.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/when-register-charge.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-13",
+        "verifier": "cloud checker 2026-12-13 d (fresh, not the drafter)",
+        "note": "Match: the cited page, read 2026-12-13, states this value for the same entity, meaning, and period. Tax-tip arithmetic recomputed in recheck.py: 300*250=75000; 60000*181/365 rounds half-up to 29753; 60000-29753=30247; 75000-30247=44753; 75000-60000=15000; 181+184=365."
+      }
+    }
+  ]
+}
