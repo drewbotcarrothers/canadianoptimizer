@@ -1,0 +1,24 @@
+{
+  "slug": "crypto-etfs-tfsa-canada",
+  "title": "Crypto ETFs in a TFSA or RRSP: What's Allowed and What to Watch",
+  "family": "core",
+  "category": "investing",
+  "subcategory": "accounts-asset-location",
+  "targetQuery": "crypto etf tfsa",
+  "secondaryQueries": [
+    "crypto etf rrsp",
+    "is bitcoin a qualified investment",
+    "cipf crypto etf",
+    "crypto in a tfsa tax"
+  ],
+  "infoGain": "Labelled table, from the CRA qualified-investments folio: listed ETF units and mutual fund trust units can be qualified investments; cryptocurrencies such as bitcoins held directly cannot; an OTC-only quote and a futures contract that can lose more than it cost cannot.",
+  "money": false,
+  "offers": [],
+  "ebook": "investing-guide",
+  "publishDate": "2026-12-13",
+  "agentChecks": {
+    "2a": { "pass": true, "by": "drafter a", "on": "2026-12-13", "note": "Direct answer and each question heading open with the answer." },
+    "4a": { "pass": true, "by": "drafter a", "on": "2026-12-13", "note": "No invented quotes, experience, tests or review claims. No fund names or fees." },
+    "6a": { "pass": null, "by": "", "on": "", "note": "money pages only: picks by buyer type, one CTA per pick, non-affiliate option shown" }
+  }
+}

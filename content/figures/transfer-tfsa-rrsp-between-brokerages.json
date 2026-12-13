@@ -1,0 +1,888 @@
+{
+  "slug": "transfer-tfsa-rrsp-between-brokerages",
+  "publishDate": "2026-12-13",
+  "figures": [
+    {
+      "id": "3cb3f72e57e0",
+      "value": "1%",
+      "context": "The CRA says a TFSA moved that way does not affect contribution room, while withdrawing and contributing it yourself is a new contribution that can be taxed at 1% a month.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/transfer.html",
+      "sourceName": "CRA",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Transfer page: a do-it-yourself contribution above room is subject to a monthly tax of 1%."
+      }
+    },
+    {
+      "id": "ba2c171dacbb",
+      "value": "January 1, 2026",
+      "context": "The RC240 page says to use the current version if the survivor payment was received on or after January 1, 2026, and to use the December 2025 version if the payment was received before that date.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/rc240.html",
+      "sourceName": "CRA",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "RC240 page: use the current form if the survivor payment was received on or after January 1, 2026."
+      }
+    },
+    {
+      "id": "2869b3a903cb",
+      "value": "71",
+      "context": "The unmatured-RRSP page says amounts cannot be transferred to an RRSP if you were over 71 years old at the end of the tax year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/transferring/property-unmatured-rrsp.html",
+      "sourceName": "CRA",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Cannot transfer to an RRSP if over 71 at the end of the tax year."
+      }
+    },
+    {
+      "id": "88280dd3e0d6",
+      "value": "71",
+      "context": "The transferring overview says that if you transfer the amount to your RRSP, you must be 71 or younger at the end of the year in which you transfer the funds.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/transferring.html",
+      "sourceName": "CRA",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Must be 71 or younger at year-end to transfer to an RRSP."
+      }
+    },
+    {
+      "id": "0757a0bf63cd",
+      "value": "71",
+      "context": "A relationship-breakdown payment has a different destination rule on the unmatured page: it may go directly to another RRSP if you were 71 or younger at the end of the year, or to a RRIF if you were older than 71, using Form T2220 rather than the ordinary T2033 path, and only if you were living separate and apart.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/transferring/property-unmatured-rrsp.html",
+      "sourceName": "CRA",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Cannot transfer to an RRSP if over 71 at the end of the tax year."
+      }
+    },
+    {
+      "id": "86f5029b5f45",
+      "value": "10%",
+      "context": "For a resident of Canada the page prints 10% (5% in Quebec) on amounts up to $5,000, 20% (10% in Quebec) on amounts exceeding $5,000 up to and including $15,000, and 30% (15% in Quebec) on amounts over $15,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/making-withdrawals/tax-rates-on-withdrawals.html",
+      "sourceName": "CRA",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Resident withholding 10/20/30 percent (5/10/15 in Quebec) at $5,000 and $15,000, and 25% for non-residents unless a treaty reduces it."
+      }
+    },
+    {
+      "id": "cf75abfb4a34",
+      "value": "5%",
+      "context": "For a resident of Canada the page prints 10% (5% in Quebec) on amounts up to $5,000, 20% (10% in Quebec) on amounts exceeding $5,000 up to and including $15,000, and 30% (15% in Quebec) on amounts over $15,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/making-withdrawals/tax-rates-on-withdrawals.html",
+      "sourceName": "CRA",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Resident withholding 10/20/30 percent (5/10/15 in Quebec) at $5,000 and $15,000, and 25% for non-residents unless a treaty reduces it."
+      }
+    },
+    {
+      "id": "c29097901156",
+      "value": "$5,000,",
+      "context": "For a resident of Canada the page prints 10% (5% in Quebec) on amounts up to $5,000, 20% (10% in Quebec) on amounts exceeding $5,000 up to and including $15,000, and 30% (15% in Quebec) on amounts over $15,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/making-withdrawals/tax-rates-on-withdrawals.html",
+      "sourceName": "CRA",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Resident withholding 10/20/30 percent (5/10/15 in Quebec) at $5,000 and $15,000, and 25% for non-residents unless a treaty reduces it."
+      }
+    },
+    {
+      "id": "3dbfe6bac1d6",
+      "value": "20%",
+      "context": "For a resident of Canada the page prints 10% (5% in Quebec) on amounts up to $5,000, 20% (10% in Quebec) on amounts exceeding $5,000 up to and including $15,000, and 30% (15% in Quebec) on amounts over $15,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/making-withdrawals/tax-rates-on-withdrawals.html",
+      "sourceName": "CRA",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Resident withholding 10/20/30 percent (5/10/15 in Quebec) at $5,000 and $15,000, and 25% for non-residents unless a treaty reduces it."
+      }
+    },
+    {
+      "id": "529b8d6b34a8",
+      "value": "$5,000",
+      "context": "For a resident of Canada the page prints 10% (5% in Quebec) on amounts up to $5,000, 20% (10% in Quebec) on amounts exceeding $5,000 up to and including $15,000, and 30% (15% in Quebec) on amounts over $15,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/making-withdrawals/tax-rates-on-withdrawals.html",
+      "sourceName": "CRA",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Resident withholding 10/20/30 percent (5/10/15 in Quebec) at $5,000 and $15,000, and 25% for non-residents unless a treaty reduces it."
+      }
+    },
+    {
+      "id": "b7b938779e4f",
+      "value": "$15,000,",
+      "context": "For a resident of Canada the page prints 10% (5% in Quebec) on amounts up to $5,000, 20% (10% in Quebec) on amounts exceeding $5,000 up to and including $15,000, and 30% (15% in Quebec) on amounts over $15,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/making-withdrawals/tax-rates-on-withdrawals.html",
+      "sourceName": "CRA",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Resident withholding 10/20/30 percent (5/10/15 in Quebec) at $5,000 and $15,000, and 25% for non-residents unless a treaty reduces it."
+      }
+    },
+    {
+      "id": "49e05091c02f",
+      "value": "30%",
+      "context": "For a resident of Canada the page prints 10% (5% in Quebec) on amounts up to $5,000, 20% (10% in Quebec) on amounts exceeding $5,000 up to and including $15,000, and 30% (15% in Quebec) on amounts over $15,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/making-withdrawals/tax-rates-on-withdrawals.html",
+      "sourceName": "CRA",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Resident withholding 10/20/30 percent (5/10/15 in Quebec) at $5,000 and $15,000, and 25% for non-residents unless a treaty reduces it."
+      }
+    },
+    {
+      "id": "98d5cb82c688",
+      "value": "15%",
+      "context": "For a resident of Canada the page prints 10% (5% in Quebec) on amounts up to $5,000, 20% (10% in Quebec) on amounts exceeding $5,000 up to and including $15,000, and 30% (15% in Quebec) on amounts over $15,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/making-withdrawals/tax-rates-on-withdrawals.html",
+      "sourceName": "CRA",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Resident withholding 10/20/30 percent (5/10/15 in Quebec) at $5,000 and $15,000, and 25% for non-residents unless a treaty reduces it."
+      }
+    },
+    {
+      "id": "73cf9b709c56",
+      "value": "$15,000",
+      "context": "For a resident of Canada the page prints 10% (5% in Quebec) on amounts up to $5,000, 20% (10% in Quebec) on amounts exceeding $5,000 up to and including $15,000, and 30% (15% in Quebec) on amounts over $15,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/making-withdrawals/tax-rates-on-withdrawals.html",
+      "sourceName": "CRA",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Resident withholding 10/20/30 percent (5/10/15 in Quebec) at $5,000 and $15,000, and 25% for non-residents unless a treaty reduces it."
+      }
+    },
+    {
+      "id": "f3240b141a98",
+      "value": "25%",
+      "context": "For a non-resident, the page says withholding is 25% unless a treaty reduces it.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/making-withdrawals/tax-rates-on-withdrawals.html",
+      "sourceName": "CRA",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Resident withholding 10/20/30 percent (5/10/15 in Quebec) at $5,000 and $15,000, and 25% for non-residents unless a treaty reduces it."
+      }
+    },
+    {
+      "id": "a3a211c327f3",
+      "value": "1%",
+      "context": "The examples of tax on an excess TFSA amount calculate the tax as 1% of the highest excess TFSA amount in each month the excess remains.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/tax-payable-on-tfsas/examples-tax-payable-on-excess-tfsa-amount.html",
+      "sourceName": "CRA",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "1% of the highest excess each month; no $2,000 TFSA grace; tax applies from the first $1; same-month withdrawal still counts."
+      }
+    },
+    {
+      "id": "621d31750b52",
+      "value": "1%",
+      "context": "The page says the 1% applies for a month even if the excess was contributed and withdrawn later in that same month.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/tax-payable-on-tfsas/examples-tax-payable-on-excess-tfsa-amount.html",
+      "sourceName": "CRA",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "1% of the highest excess each month; no $2,000 TFSA grace; tax applies from the first $1; same-month withdrawal still counts."
+      }
+    },
+    {
+      "id": "10ce45c57830",
+      "value": "1%",
+      "context": "It also says the tax resembles the 1% per month tax on excess RRSP contributions, except a TFSA has no $2,000 grace amount: the TFSA tax applies from the first $1 of excess.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/tax-payable-on-tfsas/examples-tax-payable-on-excess-tfsa-amount.html",
+      "sourceName": "CRA",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "1% of the highest excess each month; no $2,000 TFSA grace; tax applies from the first $1; same-month withdrawal still counts."
+      }
+    },
+    {
+      "id": "5369cba3a6d7",
+      "value": "$2,000",
+      "context": "It also says the tax resembles the 1% per month tax on excess RRSP contributions, except a TFSA has no $2,000 grace amount: the TFSA tax applies from the first $1 of excess.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/tax-payable-on-tfsas/examples-tax-payable-on-excess-tfsa-amount.html",
+      "sourceName": "CRA",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "1% of the highest excess each month; no $2,000 TFSA grace; tax applies from the first $1; same-month withdrawal still counts."
+      }
+    },
+    {
+      "id": "009808b0ba78",
+      "value": "$1",
+      "context": "It also says the tax resembles the 1% per month tax on excess RRSP contributions, except a TFSA has no $2,000 grace amount: the TFSA tax applies from the first $1 of excess.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/tax-payable-on-tfsas/examples-tax-payable-on-excess-tfsa-amount.html",
+      "sourceName": "CRA",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "1% of the highest excess each month; no $2,000 TFSA grace; tax applies from the first $1; same-month withdrawal still counts."
+      }
+    },
+    {
+      "id": "46149a4e6017",
+      "value": "1%",
+      "context": "From April through December is nine months, and nine times the 1% rate is 9% of an excess that stays in place for that whole stretch.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/tax-payable-on-tfsas/examples-tax-payable-on-excess-tfsa-amount.html",
+      "sourceName": "CRA",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "CRA examples page: 1% of the highest excess TFSA amount in each month."
+      }
+    },
+    {
+      "id": "d74cf4cf35ef",
+      "value": "9%",
+      "context": "From April through December is nine months, and nine times the 1% rate is 9% of an excess that stays in place for that whole stretch.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-13",
+      "derivedFrom": [
+        "46149a4e6017"
+      ],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "9% = 1% x 9 months, April through December inclusive. The 1% is the CRA monthly excess rate. The nine-month window is the illustration period, not a CRA figure."
+      }
+    },
+    {
+      "id": "005bb3a8c119",
+      "value": "$18,000",
+      "context": "Worked illustration, not a CRA assessment: Nia has no unused TFSA room and moves $18,000 in April.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Illustration amount, labelled in the post."
+      }
+    },
+    {
+      "id": "b7f3f80e7f94",
+      "value": "$18,000",
+      "context": "Cashing the TFSA out and contributing $18,000 the same month creates an $18,000 excess.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Illustration amount, labelled in the post."
+      }
+    },
+    {
+      "id": "febb4568ac82",
+      "value": "$180",
+      "context": "Left in place from April through December, the tax is $180 a month, $1,620 in all.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Illustration amount, labelled in the post."
+      }
+    },
+    {
+      "id": "50773c50f902",
+      "value": "$1,620",
+      "context": "Left in place from April through December, the tax is $180 a month, $1,620 in all.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Illustration amount, labelled in the post."
+      }
+    },
+    {
+      "id": "3bf9abada8a8",
+      "value": "$180,",
+      "context": "Taking the excess out in April still leaves the April month taxable, $180, because the CRA taxes the highest excess in the month.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Illustration amount, labelled in the post."
+      }
+    },
+    {
+      "id": "1e81781f86d2",
+      "value": "$18,000",
+      "context": "Illustration: Nia, two ways to move $18,000 in April",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Illustration amount, labelled in the post."
+      }
+    },
+    {
+      "id": "69dbad4e24b3",
+      "value": "1%",
+      "context": "The 1% rate and the same-month rule are from the CRA examples page.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/tax-payable-on-tfsas/examples-tax-payable-on-excess-tfsa-amount.html",
+      "sourceName": "CRA",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "1% of the highest excess each month; no $2,000 TFSA grace; tax applies from the first $1; same-month withdrawal still counts."
+      }
+    },
+    {
+      "id": "5a3d56eaa980",
+      "value": "$18,000",
+      "context": "Illustration excess if she contributes the $18,000 herself $18,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Illustration amount, labelled in the post."
+      }
+    },
+    {
+      "id": "ae1733c99eb0",
+      "value": "1%",
+      "context": "One month at 1% of that excess $180",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/tax-payable-on-tfsas/examples-tax-payable-on-excess-tfsa-amount.html",
+      "sourceName": "CRA",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "1% of the highest excess each month."
+      }
+    },
+    {
+      "id": "967c9548663f",
+      "value": "$180",
+      "context": "One month at 1% of that excess $180",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Illustration arithmetic on a made-up $18,000 balance. See model.py."
+      }
+    },
+    {
+      "id": "e89584b866a9",
+      "value": "$1,620",
+      "context": "April through December, nine months, if the excess stays $1,620",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Illustration arithmetic on a made-up $18,000 balance. See model.py."
+      }
+    },
+    {
+      "id": "6e749b1b39ee",
+      "value": "$180",
+      "context": "Excess removed later in April $180 for April",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Illustration arithmetic on a made-up $18,000 balance. See model.py."
+      }
+    },
+    {
+      "id": "08829e3f0a48",
+      "value": "$18,000",
+      "context": "Same $18,000 taken as an RRSP cheque, over $15,000 30% withheld, $5,400",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Illustration arithmetic on a made-up $18,000 balance. See model.py."
+      }
+    },
+    {
+      "id": "f0eab42a5663",
+      "value": "$15,000",
+      "context": "Same $18,000 taken as an RRSP cheque, over $15,000 30% withheld, $5,400",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Illustration arithmetic on a made-up $18,000 balance. See model.py."
+      }
+    },
+    {
+      "id": "c1266d2bba4d",
+      "value": "30%",
+      "context": "Same $18,000 taken as an RRSP cheque, over $15,000 30% withheld, $5,400",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Illustration arithmetic on a made-up $18,000 balance. See model.py."
+      }
+    },
+    {
+      "id": "5cf11b1004e2",
+      "value": "$5,400",
+      "context": "Same $18,000 taken as an RRSP cheque, over $15,000 30% withheld, $5,400",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Illustration arithmetic on a made-up $18,000 balance. See model.py."
+      }
+    },
+    {
+      "id": "663c0b0e1777",
+      "value": "$5,400",
+      "context": "The $5,400 is 30% of the illustration $18,000, using the resident rate for an amount over $15,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Illustration amount, labelled in the post."
+      }
+    },
+    {
+      "id": "12636e4fe882",
+      "value": "30%",
+      "context": "The $5,400 is 30% of the illustration $18,000, using the resident rate for an amount over $15,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Illustration amount, labelled in the post."
+      }
+    },
+    {
+      "id": "f0db4019ef07",
+      "value": "$18,000,",
+      "context": "The $5,400 is 30% of the illustration $18,000, using the resident rate for an amount over $15,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Illustration amount, labelled in the post."
+      }
+    },
+    {
+      "id": "c4f126dbe983",
+      "value": "$15,000",
+      "context": "The $5,400 is 30% of the illustration $18,000, using the resident rate for an amount over $15,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Illustration amount, labelled in the post."
+      }
+    },
+    {
+      "id": "f9144e78321d",
+      "value": "$18,000",
+      "context": "The $18,000 would still be included in income.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Illustration amount, labelled in the post."
+      }
+    },
+    {
+      "id": "a0a128131ad9",
+      "value": "71",
+      "context": "An RRSP goes to an RRSP, and only if you will not be over 71 at the end of the year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/transferring/property-unmatured-rrsp.html",
+      "sourceName": "CRA",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Cannot transfer to an RRSP if over 71 at the end of the tax year."
+      }
+    },
+    {
+      "id": "51fe1928ef4c",
+      "value": "71",
+      "context": "Sending an RRSP into an RRSP when you will be over 71 at the end of the year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/transferring/property-unmatured-rrsp.html",
+      "sourceName": "CRA",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Cannot transfer to an RRSP if over 71 at the end of the tax year."
+      }
+    },
+    {
+      "id": "4e73f1e85d93",
+      "value": "180",
+      "context": "Claims must be filed within 180 days of the insolvency date.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cipf.ca/cipf-coverage/about-cipf-coverage",
+      "sourceName": "CIPF",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Claims must be filed within 180 days of the insolvency date."
+      }
+    },
+    {
+      "id": "cab2a68b0fd2",
+      "value": "$1 million",
+      "context": "For an individual, that page sets the limits as $1 million for all general accounts combined, and it lists cash accounts, margin accounts, TFSAs and FHSAs as examples of that general bucket, plus $1 million for all registered retirement accounts combined, with RRSPs, RRIFs and LIFs as examples, plus $1 million for RESPs combined where the client is the subscriber.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cipf.ca/cipf-coverage/about-cipf-coverage",
+      "sourceName": "CIPF",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "About CIPF coverage: $1 million general accounts (includes TFSA) plus $1 million registered retirement accounts (includes RRSP)."
+      }
+    },
+    {
+      "id": "f5033235591d",
+      "value": "$1 million",
+      "context": "The CIPF FAQ repeats those three limits and says a TFSA is eligible and is counted as a general account, so it shares the $1 million general limit with the other general accounts at that firm.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cipf.ca/faq",
+      "sourceName": "CIPF",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "FAQ: TFSA shares the $1 million general-account limit."
+      }
+    },
+    {
+      "id": "4c733b6dcc07",
+      "value": "$1 million",
+      "context": "A TFSA and an RRSP at the same firm are therefore not one shared $1 million.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cipf.ca/cipf-coverage/about-cipf-coverage",
+      "sourceName": "CIPF",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "About CIPF coverage: $1 million general accounts (includes TFSA) plus $1 million registered retirement accounts (includes RRSP)."
+      }
+    },
+    {
+      "id": "4d44ddbc7894",
+      "value": "71",
+      "context": "A tax lawyer or a CPA is the right next call when the account is in an estate, a separation agreement is the reason for the move, the CRA has already assessed an excess, or you are over 71 and the destination plan is unclear.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/transferring/property-unmatured-rrsp.html",
+      "sourceName": "CRA",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Cannot transfer to an RRSP if over 71 at the end of the tax year."
+      }
+    },
+    {
+      "id": "2de5e4b950d6",
+      "value": "1%",
+      "context": "Withdrawing the money yourself and contributing it at the new firm does use room, and it can create an excess taxed at 1% of the highest excess in each month.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/tax-payable-on-tfsas/examples-tax-payable-on-excess-tfsa-amount.html",
+      "sourceName": "CRA",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "1% of the highest excess each month; no $2,000 TFSA grace; tax applies from the first $1; same-month withdrawal still counts."
+      }
+    },
+    {
+      "id": "0609f0faeaf9",
+      "value": "10%",
+      "context": "If you receive cash or a cheque, you report it on line 12900 and tax is withheld at 10%, 20% or 30% for a resident, depending on the amount, with a different federal schedule and extra provincial withholding in Quebec.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/making-withdrawals/tax-rates-on-withdrawals.html",
+      "sourceName": "CRA",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Resident withholding 10/20/30 percent (5/10/15 in Quebec) at $5,000 and $15,000, and 25% for non-residents unless a treaty reduces it."
+      }
+    },
+    {
+      "id": "50950d42e713",
+      "value": "20%",
+      "context": "If you receive cash or a cheque, you report it on line 12900 and tax is withheld at 10%, 20% or 30% for a resident, depending on the amount, with a different federal schedule and extra provincial withholding in Quebec.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/making-withdrawals/tax-rates-on-withdrawals.html",
+      "sourceName": "CRA",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Resident withholding 10/20/30 percent (5/10/15 in Quebec) at $5,000 and $15,000, and 25% for non-residents unless a treaty reduces it."
+      }
+    },
+    {
+      "id": "41749da4f62c",
+      "value": "30%",
+      "context": "If you receive cash or a cheque, you report it on line 12900 and tax is withheld at 10%, 20% or 30% for a resident, depending on the amount, with a different federal schedule and extra provincial withholding in Quebec.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/making-withdrawals/tax-rates-on-withdrawals.html",
+      "sourceName": "CRA",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Resident withholding 10/20/30 percent (5/10/15 in Quebec) at $5,000 and $15,000, and 25% for non-residents unless a treaty reduces it."
+      }
+    },
+    {
+      "id": "dd4d68dada1f",
+      "value": "$1 million",
+      "context": "CIPF's pages put the TFSA in the $1 million general-account limit, together with cash, margin and FHSA accounts, and the RRSP in a separate $1 million retirement-account limit.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cipf.ca/cipf-coverage/about-cipf-coverage",
+      "sourceName": "CIPF",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "About CIPF coverage: $1 million general accounts (includes TFSA) plus $1 million registered retirement accounts (includes RRSP)."
+      }
+    }
+  ]
+}

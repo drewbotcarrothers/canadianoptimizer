@@ -1,0 +1,454 @@
+{
+  "slug": "crypto-etfs-tfsa-canada",
+  "publishDate": "2026-12-13",
+  "figures": [
+    {
+      "id": "0f3b1ec6dc11",
+      "value": "50%",
+      "context": "A non-qualified holding can be taxed at 50% of its value.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-3-property-investments-savings-plans/series-3-property-investments-savings-plan-folio-10-registered-plans-individuals/income-tax-folio-s3-f10-c1-qualified-investments-rrsps-resps-rrifs-rdsps-tfsas.html",
+      "sourceName": "CRA",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Folio S3-F10-C1: 50% of FMV under section 207.04; return due June 30 of the following year; 100% advantage tax on specified non-qualified investment income."
+      }
+    },
+    {
+      "id": "b9350f7e16c0",
+      "value": "50%",
+      "context": "Putting the coins themselves in a TFSA or RRSP is the path to the 50% tax .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-3-property-investments-savings-plans/series-3-property-investments-savings-plan-folio-10-registered-plans-individuals/income-tax-folio-s3-f10-c1-qualified-investments-rrsps-resps-rrifs-rdsps-tfsas.html",
+      "sourceName": "CRA",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Folio S3-F10-C1: 50% of FMV under section 207.04; return due June 30 of the following year; 100% advantage tax on specified non-qualified investment income."
+      }
+    },
+    {
+      "id": "583dc298182e",
+      "value": "July 6, 2023",
+      "context": "A July 6, 2023 CSA notice and later amendments, in force July 16, 2025 if approvals were obtained, set what those funds may hold.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osc.ca/en/securities-law/instruments-rules-policies/8/81-336/csa-staff-notice-81-336-guidance-crypto-asset-investment-funds-are-reporting-issuers",
+      "sourceName": "OSC",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "CSA Staff Notice 81-336, July 6, 2023, on the OSC site. Notice number 81-336."
+      }
+    },
+    {
+      "id": "5bf054196c43",
+      "value": "July 16, 2025",
+      "context": "A July 6, 2023 CSA notice and later amendments, in force July 16, 2025 if approvals were obtained, set what those funds may hold.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osc.ca/en/securities-law/instruments-rules-policies/8/81-102-81-102cp/csa-notice-amendments-national-instrument-81-102-investment-funds-pertaining-crypto",
+      "sourceName": "OSC",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "April 17, 2025 CSA notice: in force July 16, 2025 if approvals obtained; Saskatchewan later-filing caveat; non-alternative mutual funds may hold specified crypto derivatives up to 10% of NAV."
+      }
+    },
+    {
+      "id": "12d44fad2cdf",
+      "value": "50%",
+      "context": "If a line is \"no,\" buying it inside the registered plan is how the 50% tax starts.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-3-property-investments-savings-plans/series-3-property-investments-savings-plan-folio-10-registered-plans-individuals/income-tax-folio-s3-f10-c1-qualified-investments-rrsps-resps-rrifs-rdsps-tfsas.html",
+      "sourceName": "CRA",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Folio S3-F10-C1: 50% of FMV under section 207.04; return due June 30 of the following year; 100% advantage tax on specified non-qualified investment income."
+      }
+    },
+    {
+      "id": "77fd9d37c1d6",
+      "value": "50%",
+      "context": "The holder can owe 50% of the property's fair market value, and the plan can be taxed on income from that property.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-3-property-investments-savings-plans/series-3-property-investments-savings-plan-folio-10-registered-plans-individuals/income-tax-folio-s3-f10-c1-qualified-investments-rrsps-resps-rrifs-rdsps-tfsas.html",
+      "sourceName": "CRA",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Folio S3-F10-C1: 50% of FMV under section 207.04; return due June 30 of the following year; 100% advantage tax on specified non-qualified investment income."
+      }
+    },
+    {
+      "id": "6d71f4c1a56a",
+      "value": "50%",
+      "context": "The folio says that if a registered plan acquires a non-qualified investment, or an existing investment becomes non-qualified, the controlling individual is subject to a tax under section 207.04 equal to 50% of the fair market value at that time.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-3-property-investments-savings-plans/series-3-property-investments-savings-plan-folio-10-registered-plans-individuals/income-tax-folio-s3-f10-c1-qualified-investments-rrsps-resps-rrifs-rdsps-tfsas.html",
+      "sourceName": "CRA",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Folio S3-F10-C1: 50% of FMV under section 207.04; return due June 30 of the following year; 100% advantage tax on specified non-qualified investment income."
+      }
+    },
+    {
+      "id": "98085c8eadac",
+      "value": "June 30",
+      "context": "The form and any balance are due by June 30 of the following year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-3-property-investments-savings-plans/series-3-property-investments-savings-plan-folio-10-registered-plans-individuals/income-tax-folio-s3-f10-c1-qualified-investments-rrsps-resps-rrifs-rdsps-tfsas.html",
+      "sourceName": "CRA",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Folio S3-F10-C1: 50% of FMV under section 207.04; return due June 30 of the following year; 100% advantage tax on specified non-qualified investment income."
+      }
+    },
+    {
+      "id": "c1718165d084",
+      "value": "50%",
+      "context": "The same folio says the 50% tax can be refunded if the investment is disposed of before the end of the calendar year after the year the tax arose, or by a later date the Minister allows.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-3-property-investments-savings-plans/series-3-property-investments-savings-plan-folio-10-registered-plans-individuals/income-tax-folio-s3-f10-c1-qualified-investments-rrsps-resps-rrifs-rdsps-tfsas.html",
+      "sourceName": "CRA",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Folio S3-F10-C1: 50% of FMV under section 207.04; return due June 30 of the following year; 100% advantage tax on specified non-qualified investment income."
+      }
+    },
+    {
+      "id": "2a24d1e712ff",
+      "value": "100%",
+      "context": "The folio adds that a 100% advantage tax can apply to specified non-qualified investment income, which it describes as later-generation income earned on income already taxed in the plan.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-3-property-investments-savings-plans/series-3-property-investments-savings-plan-folio-10-registered-plans-individuals/income-tax-folio-s3-f10-c1-qualified-investments-rrsps-resps-rrifs-rdsps-tfsas.html",
+      "sourceName": "CRA",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Folio S3-F10-C1: 50% of FMV under section 207.04; return due June 30 of the following year; 100% advantage tax on specified non-qualified investment income."
+      }
+    },
+    {
+      "id": "7849718635c8",
+      "value": "81",
+      "context": "CSA Staff Notice 81-336 , dated July 6, 2023, and published on the OSC site, is guidance.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osc.ca/en/securities-law/instruments-rules-policies/8/81-336/csa-staff-notice-81-336-guidance-crypto-asset-investment-funds-are-reporting-issuers",
+      "sourceName": "OSC",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "CSA Staff Notice 81-336, July 6, 2023, on the OSC site. Notice number 81-336."
+      }
+    },
+    {
+      "id": "448cf5faee22",
+      "value": "July 6, 2023",
+      "context": "CSA Staff Notice 81-336 , dated July 6, 2023, and published on the OSC site, is guidance.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osc.ca/en/securities-law/instruments-rules-policies/8/81-336/csa-staff-notice-81-336-guidance-crypto-asset-investment-funds-are-reporting-issuers",
+      "sourceName": "OSC",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "CSA Staff Notice 81-336, July 6, 2023, on the OSC site. Notice number 81-336."
+      }
+    },
+    {
+      "id": "7e26fd29a918",
+      "value": "April 1, 2020",
+      "context": "It says the first prospectus receipt for a Canadian public crypto asset fund was issued on April 1, 2020, after an OSC panel decision, for a non-redeemable fund investing in bitcoin, and that ETFs investing directly in bitcoin and ether followed.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osc.ca/en/securities-law/instruments-rules-policies/8/81-336/csa-staff-notice-81-336-guidance-crypto-asset-investment-funds-are-reporting-issuers",
+      "sourceName": "OSC",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Notice: first prospectus receipt for a Canadian public crypto asset fund on April 1, 2020."
+      }
+    },
+    {
+      "id": "a6cbb34927c1",
+      "value": "April 17, 2025",
+      "context": "The later rule change is the April 17, 2025 CSA notice of amendments on crypto assets.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osc.ca/en/securities-law/instruments-rules-policies/8/81-102-81-102cp/csa-notice-amendments-national-instrument-81-102-investment-funds-pertaining-crypto",
+      "sourceName": "OSC",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "April 17, 2025 CSA notice: in force July 16, 2025 if approvals obtained; Saskatchewan later-filing caveat; non-alternative mutual funds may hold specified crypto derivatives up to 10% of NAV."
+      }
+    },
+    {
+      "id": "a5ff9f895be6",
+      "value": "July 16, 2025",
+      "context": "It says the amendments come into force on July 16, 2025, provided the necessary ministerial approvals are obtained.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osc.ca/en/securities-law/instruments-rules-policies/8/81-102-81-102cp/csa-notice-amendments-national-instrument-81-102-investment-funds-pertaining-crypto",
+      "sourceName": "OSC",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "April 17, 2025 CSA notice: in force July 16, 2025 if approvals obtained; Saskatchewan later-filing caveat; non-alternative mutual funds may hold specified crypto derivatives up to 10% of NAV."
+      }
+    },
+    {
+      "id": "7dc8c5625650",
+      "value": "July 16, 2025",
+      "context": "It also says that in Saskatchewan, if the instrument is filed with the Registrar of Regulations after July 16, 2025, it comes into force in that province on the filing day.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osc.ca/en/securities-law/instruments-rules-policies/8/81-102-81-102cp/csa-notice-amendments-national-instrument-81-102-investment-funds-pertaining-crypto",
+      "sourceName": "OSC",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "April 17, 2025 CSA notice: in force July 16, 2025 if approvals obtained; Saskatchewan later-filing caveat; non-alternative mutual funds may hold specified crypto derivatives up to 10% of NAV."
+      }
+    },
+    {
+      "id": "8f950aba5f37",
+      "value": "10%",
+      "context": "A change described in the notice lets mutual funds that are not alternative mutual funds hold those specified derivatives up to 10% of net asset value at the time of purchase, if the derivative is listed on an exchange a Canadian securities regulator recognizes.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osc.ca/en/securities-law/instruments-rules-policies/8/81-102-81-102cp/csa-notice-amendments-national-instrument-81-102-investment-funds-pertaining-crypto",
+      "sourceName": "OSC",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "April 17, 2025 CSA notice: in force July 16, 2025 if approvals obtained; Saskatchewan later-filing caveat; non-alternative mutual funds may hold specified crypto derivatives up to 10% of NAV."
+      }
+    },
+    {
+      "id": "431494f0f0b7",
+      "value": "$1 million",
+      "context": "The About CIPF coverage page sets an individual's limits, generally, at $1 million for all general accounts combined (cash, margin, TFSAs and FHSAs are the examples), plus $1 million for registered retirement accounts combined (RRSPs, RRIFs and LIFs), plus $1 million for RESPs combined where you are the subscriber.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cipf.ca/cipf-coverage/about-cipf-coverage",
+      "sourceName": "CIPF",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "About CIPF coverage: $1 million limits and 180-day claim deadline. FAQ confirms ETF units can be covered and crypto assets are not."
+      }
+    },
+    {
+      "id": "d7b46a0fce3d",
+      "value": "180",
+      "context": "Claims are due within 180 days of the insolvency date.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cipf.ca/cipf-coverage/about-cipf-coverage",
+      "sourceName": "CIPF",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "About CIPF coverage: $1 million limits and 180-day claim deadline. FAQ confirms ETF units can be covered and crypto assets are not."
+      }
+    },
+    {
+      "id": "cbb9cdbf8e42",
+      "value": "July 6, 2023",
+      "context": "The OSC news release of July 6, 2023, on the CSA notice, says the CSA reminds Canadians that investing in crypto assets, even through public investment funds, is higher risk and may not be suitable for most retail investors.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osc.ca/en/securities-law/instruments-rules-policies/8/81-336/csa-staff-notice-81-336-guidance-crypto-asset-investment-funds-are-reporting-issuers",
+      "sourceName": "OSC",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "July 6, 2023 staff notice."
+      }
+    },
+    {
+      "id": "6c82951465b5",
+      "value": "July 16, 2025",
+      "context": "Using a 2023 \"bitcoin and ether only\" sentence as if the July 16, 2025 amendments had not been published.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osc.ca/en/securities-law/instruments-rules-policies/8/81-102-81-102cp/csa-notice-amendments-national-instrument-81-102-investment-funds-pertaining-crypto",
+      "sourceName": "OSC",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "April 17, 2025 CSA notice: in force July 16, 2025 if approvals obtained; Saskatchewan later-filing caveat; non-alternative mutual funds may hold specified crypto derivatives up to 10% of NAV."
+      }
+    },
+    {
+      "id": "7c2952967fc4",
+      "value": "50%",
+      "context": "A purchase inside the plan is the moment the 50% tax can start if the property is not qualified.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-3-property-investments-savings-plans/series-3-property-investments-savings-plan-folio-10-registered-plans-individuals/income-tax-folio-s3-f10-c1-qualified-investments-rrsps-resps-rrifs-rdsps-tfsas.html",
+      "sourceName": "CRA",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Folio S3-F10-C1: 50% of FMV under section 207.04; return due June 30 of the following year; 100% advantage tax on specified non-qualified investment income."
+      }
+    },
+    {
+      "id": "65b0c06be661",
+      "value": "50%",
+      "context": "The tax on acquiring a non-qualified investment is 50% of its fair market value, due with the special return by June 30 of the next year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-3-property-investments-savings-plans/series-3-property-investments-savings-plan-folio-10-registered-plans-individuals/income-tax-folio-s3-f10-c1-qualified-investments-rrsps-resps-rrifs-rdsps-tfsas.html",
+      "sourceName": "CRA",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Folio S3-F10-C1: 50% of FMV under section 207.04; return due June 30 of the following year; 100% advantage tax on specified non-qualified investment income."
+      }
+    },
+    {
+      "id": "cc7d0c050be4",
+      "value": "June 30",
+      "context": "The tax on acquiring a non-qualified investment is 50% of its fair market value, due with the special return by June 30 of the next year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-3-property-investments-savings-plans/series-3-property-investments-savings-plan-folio-10-registered-plans-individuals/income-tax-folio-s3-f10-c1-qualified-investments-rrsps-resps-rrifs-rdsps-tfsas.html",
+      "sourceName": "CRA",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Folio S3-F10-C1: 50% of FMV under section 207.04; return due June 30 of the following year; 100% advantage tax on specified non-qualified investment income."
+      }
+    },
+    {
+      "id": "b03ae5ee36f4",
+      "value": "$1 million",
+      "context": "Yes, when a CIPF member holds the ETF units for you, up to the account limits on the CIPF coverage page : $1 million for general accounts combined, which is where a TFSA sits, and a separate $1 million for retirement accounts, which is where an RRSP sits.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cipf.ca/cipf-coverage/about-cipf-coverage",
+      "sourceName": "CIPF",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "About CIPF coverage: $1 million limits and 180-day claim deadline. FAQ confirms ETF units can be covered and crypto assets are not."
+      }
+    },
+    {
+      "id": "7b853f9400a1",
+      "value": "July 6, 2023",
+      "context": "That is what the July 6, 2023 staff notice said about the funds that existed then.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osc.ca/en/securities-law/instruments-rules-policies/8/81-336/csa-staff-notice-81-336-guidance-crypto-asset-investment-funds-are-reporting-issuers",
+      "sourceName": "OSC",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "CSA Staff Notice 81-336, July 6, 2023, on the OSC site. Notice number 81-336."
+      }
+    },
+    {
+      "id": "09a9dece05f8",
+      "value": "April 17, 2025",
+      "context": "The April 17, 2025 amendments, in force July 16, 2025 if the approvals were obtained, limit direct crypto holdings to alternative mutual funds and non-redeemable funds, and limit the crypto itself to fungible assets listed on, or underlying a derivative that trades on, an exchange a Canadian securities regulator recognizes.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osc.ca/en/securities-law/instruments-rules-policies/8/81-102-81-102cp/csa-notice-amendments-national-instrument-81-102-investment-funds-pertaining-crypto",
+      "sourceName": "OSC",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "April 17, 2025 CSA notice: in force July 16, 2025 if approvals obtained; Saskatchewan later-filing caveat; non-alternative mutual funds may hold specified crypto derivatives up to 10% of NAV."
+      }
+    },
+    {
+      "id": "4700b78c9034",
+      "value": "July 16, 2025",
+      "context": "The April 17, 2025 amendments, in force July 16, 2025 if the approvals were obtained, limit direct crypto holdings to alternative mutual funds and non-redeemable funds, and limit the crypto itself to fungible assets listed on, or underlying a derivative that trades on, an exchange a Canadian securities regulator recognizes.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.osc.ca/en/securities-law/instruments-rules-policies/8/81-102-81-102cp/csa-notice-amendments-national-instrument-81-102-investment-funds-pertaining-crypto",
+      "sourceName": "OSC",
+      "asOf": "2026-12-13",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "April 17, 2025 CSA notice: in force July 16, 2025 if approvals obtained; Saskatchewan later-filing caveat; non-alternative mutual funds may hold specified crypto derivatives up to 10% of NAV."
+      }
+    }
+  ]
+}

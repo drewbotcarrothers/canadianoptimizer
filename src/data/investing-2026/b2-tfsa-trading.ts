@@ -217,6 +217,8 @@ export const tfsaDayTradingBusinessIncomeCanada = invPost(
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/crypto-etfs-tfsa-canada/">Crypto ETFs in a TFSA or RRSP: what is allowed</a></p>
+
     ${invFooter("General education about trading in a TFSA as of October 23, 2026. It is not tax or legal advice, and only the CRA or a court can decide whether a particular TFSA is carrying on a business. Examples are illustrations. Case summaries marked secondary come from the sources named. Get professional advice about your own situation.")}
 
 </div>`

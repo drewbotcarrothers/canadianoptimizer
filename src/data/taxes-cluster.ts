@@ -1238,6 +1238,8 @@ export const taxesClusterPosts: TaxPost[] = [
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/crypto-etfs-tfsa-canada/">Crypto ETFs in a TFSA or RRSP: what is allowed</a></p>
+
     ${footer(published)}
 
 </div>`
