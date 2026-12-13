@@ -17,8 +17,8 @@
   "ebook": "insurance-guide",
   "publishDate": "2026-12-13",
   "agentChecks": {
-    "2a": { "pass": true, "by": "drafter a", "on": "2026-12-13", "note": "answers read as answers under the title and each question heading" },
-    "4a": { "pass": true, "by": "drafter a", "on": "2026-12-13", "note": "no invented quotes, experience, tests or review claims" },
-    "6a": { "pass": null, "by": "", "on": "", "note": "not a money page" }
+    "2a": { "pass": true, "by": "cloud checker 2026-12-13 b (fresh)", "on": "2026-12-13", "note": "The hook is followed by a direct definition. Each question H2 and each FAQ heading opens with the answer, then the source." },
+    "4a": { "pass": true, "by": "cloud checker 2026-12-13 b (fresh)", "on": "2026-12-13", "note": "No invented experience, quotes, tests or statistics. Byline is Andrew. Examples are labelled illustrations." },
+    "6a": { "pass": null, "by": "cloud checker 2026-12-13 b (fresh)", "on": "2026-12-13", "note": "Not a money page. No offer markers and no product ranking." }
   }
 }
