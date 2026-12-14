@@ -1,0 +1,41 @@
+OK  federal 62k 8906.01 expected 8906.01
+OK  federal avg % 14.36 expected 14.36
+OK  ontario 62k 3463.47 expected 3463.47
+OK  ontario avg % 5.59 expected 5.59
+OK  fed+on 62k 12369.48 expected 12369.48
+OK  combined avg % 19.95 expected 19.95
+OK  marginal fed+on 29.65 expected 29.65
+OK  bpa credit 2303.28 expected 2303.28
+OK  extra federal 1906.01 expected 1906.01
+OK  extra ontario 938.47 expected 938.47
+OK  cpp 50k 2766.75 expected 2766.75
+OK  cpp 62k 3480.75 expected 3480.75
+OK  extra cpp 714.00 expected 714.00
+OK  ei 50k 815.00 expected 815.00
+OK  ei 62k 1010.60 expected 1010.60
+OK  extra ei 195.60 expected 195.60
+OK  four items 3754.08 expected 3754.08
+OK  kept 8245.92 expected 8245.92
+OK  left 50k 36893.25 expected 36893.25
+OK  left 62k 45139.17 expected 45139.17
+OK  left delta 8245.92 expected 8245.92
+OK  after credit 50k 39196.53 expected 39196.53
+OK  after credit 62k 47442.45 expected 47442.45
+OK  still in 14% 8523 expected 8523
+OK  in 20.5% 3477 expected 3477
+OK  still in 5.05% 3891 expected 3891
+OK  in 9.15% 8109 expected 8109
+OK  myth federal 2460.00 expected 2460.00
+OK  myth ontario 1098.00 expected 1098.00
+OK  myth total 3558.00 expected 3558.00
+OK  brackets 2844.48 expected 2844.48
+OK  myth gap 713.52 expected 713.52
+OK  all-in % 31.28 expected 31.28
+OK  next dollar % 37.23 expected 37.23
+OK  deduction federal 410.00 expected 410.00
+OK  deduction ontario 183.00 expected 183.00
+OK  deduction total 593.00 expected 593.00
+OK  445+234 679 expected 679
+OK  445*2 890 expected 890
+OK  dtc credit 1447.74 expected 1447.74
+FAILS 0

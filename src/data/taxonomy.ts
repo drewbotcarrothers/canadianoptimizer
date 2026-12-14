@@ -583,8 +583,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "The guides in this hub explain how the layers stack, how to read take-home pay by province, why a bonus or severance cheque looks over-taxed at source and then settles on the return, and when the alternative minimum tax applies. Every rate is tied to the CRA or the province's own page for the tax year named, and the income tax calculator lets you run your own numbers.",
       "Read this hub before the account and credit hubs: once you know your marginal rate, the RRSP-versus-TFSA question and the value of each credit become arithmetic instead of opinion.",
     ],
-    decisions: ["What is my marginal tax rate in my province?", "How much of a raise or bonus do I actually keep?", "Why was so much withheld from my bonus or severance?", "Could the alternative minimum tax apply to me?", "What is the basic personal amount worth on my return?", "Does the Quebec abatement reduce my federal tax?"],
-    startHere: ["basic-personal-amount-canada", "quebec-abatement-canada", "federal-tax-brackets", "provincial-tax-rates", "canada-income-tax-calculator", "salary-after-tax-by-province-canada"],
+    decisions: ["Will a raise that crosses a bracket cut my take-home pay?", "What is my marginal tax rate in my province?", "How much of a raise or bonus do I actually keep?", "Why was so much withheld from my bonus or severance?", "Could the alternative minimum tax apply to me?", "What is the basic personal amount worth on my return?", "Does the Quebec abatement reduce my federal tax?"],
+    startHere: ["raise-higher-tax-bracket-myth-canada", "basic-personal-amount-canada", "quebec-abatement-canada", "federal-tax-brackets", "provincial-tax-rates", "canada-income-tax-calculator", "salary-after-tax-by-province-canada"],
   },
   "taxes/credits-deductions": {
     intro: [
@@ -988,8 +988,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the disability tax credit guide, which explains Form T2201 and transfers, then the Canada Disability Benefit guide. Eligibility rules and amounts link to Canada.ca for the period named.",
       "Disability insurance through work or privately is covered in the Insurance hub for disability and critical illness.",
     ],
-    decisions: ["Do I qualify for the disability tax credit?", "How do I complete Form T2201?", "Am I eligible for the Canada Disability Benefit?", "Who qualifies for the CPP disability benefit, and how much is it?", "How much RDSP grant and bond can I get?"],
-    startHere: ["cpp-disability-benefit-canada", "disability-tax-credit-canada-guide", "canada-disability-benefit-guide", "rdsp-grants-bonds-canada"],
+    decisions: ["How do CPP disability, the disability tax credit and long-term disability differ?", "Do I qualify for the disability tax credit?", "How do I complete Form T2201?", "Am I eligible for the Canada Disability Benefit?", "Who qualifies for the CPP disability benefit, and how much is it?", "How much RDSP grant and bond can I get?"],
+    startHere: ["cpp-disability-vs-dtc-vs-ltd", "cpp-disability-benefit-canada", "disability-tax-credit-canada-guide", "canada-disability-benefit-guide", "rdsp-grants-bonds-canada"],
   },
   "government-benefits/employment-insurance": {
     intro: [

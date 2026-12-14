@@ -1,0 +1,23 @@
+{
+  "slug": "raise-higher-tax-bracket-myth-canada",
+  "title": "Will a Raise Push You Into a Higher Tax Bracket and Cut Your Take-Home Pay?",
+  "family": "core",
+  "category": "taxes",
+  "subcategory": "brackets-basics",
+  "targetQuery": "raise higher tax bracket canada",
+  "secondaryQueries": [
+    "does a raise put you in a higher tax bracket canada",
+    "marginal vs average tax rate canada",
+    "will I take home less if I cross a tax bracket"
+  ],
+  "infoGain": "A labelled Ontario example, salary rising from $50,000 to $62,000 in the 2026 tax year, showing $8,245.92 of the $12,000 raise left after federal tax, Ontario bracket tax, employee CPP and EI, versus $3,558 of tax if the whole raise were taxed at the new bracket rates.",
+  "money": false,
+  "offers": [],
+  "ebook": "tax-guide",
+  "publishDate": "2026-12-14",
+  "agentChecks": {
+    "2a": { "pass": true, "by": "cloud checker 2026-12-14 b (fresh)", "on": "2026-12-14", "note": "The opening paragraph and each question heading answer the question in the first sentence. The 2027-table sentence now matches the rates page, which prints 2026 only." },
+    "4a": { "pass": true, "by": "cloud checker 2026-12-14 b (fresh)", "on": "2026-12-14", "note": "No invented quotes, experience, tests or review claims. Sam is labelled as an illustration. Byline is Andrew." },
+    "6a": { "pass": true, "by": "cloud checker 2026-12-14 b (fresh)", "on": "2026-12-14", "note": "Not a money page. No product picks, offer markers or affiliate links. Ebook CTA is the live tax guide." }
+  }
+}
