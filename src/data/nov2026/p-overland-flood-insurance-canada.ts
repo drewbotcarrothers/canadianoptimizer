@@ -187,6 +187,8 @@ const content = `<div class="container">
         <a href="/ebooks/insurance-guide/" class="cta-button">Get the Insurance Guide — $29 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/rental-property-insurance-canada/">Landlord insurance: what a home policy does not cover on a rental</a> &middot; <a href="/blog/home-tenant-insurance-coverage-gaps-canada/">Home and tenant coverage gaps</a> &middot; <a href="/blog/condo-insurance-canada/">Condo insurance</a></p>
+
     ${batchFooter(D, 'Insurance', disclaimer)}
 
 </div>`;
