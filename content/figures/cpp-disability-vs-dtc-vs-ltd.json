@@ -12,10 +12,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
@@ -28,10 +28,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
@@ -44,10 +44,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
@@ -60,10 +60,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
@@ -76,10 +76,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
@@ -92,10 +92,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
@@ -108,10 +108,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
@@ -124,10 +124,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
@@ -140,10 +140,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
@@ -156,10 +156,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
@@ -169,13 +169,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "10341 * 0.14 = 1447.74. The 2026 disability amount on the indexation chart times the 14% first federal rate on the 2026 rates page. model.py"
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Recomputed in qa/figs/2026-12-14/checker-c/recheck.py on 2026-12-14 (half-up to the cent). Matched. Not the drafter's model.py. Formula: 10341 * 0.14 = 1447.74. The 2026 disability amount on the indexation chart times the 14% first federal rate on the 2026 rates page. recheck.py"
       }
     },
     {
@@ -188,10 +188,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
@@ -204,10 +204,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
@@ -220,10 +220,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
@@ -236,10 +236,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
@@ -252,10 +252,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
@@ -268,10 +268,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
@@ -284,10 +284,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
@@ -300,10 +300,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
@@ -316,10 +316,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
@@ -332,10 +332,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
@@ -348,10 +348,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
@@ -364,10 +364,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
@@ -380,10 +380,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
@@ -396,10 +396,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
@@ -412,10 +412,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
@@ -428,10 +428,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
@@ -444,26 +444,26 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
-      "id": "64d4b3d6bf09",
+      "id": "6cb9380902f9",
       "value": "15",
-      "context": "Volunteering or school that totals more than 15 hours a week for more than four months has to be reported.",
+      "context": "Volunteering or school that totals more than 15 hours a week for four months or longer has to be reported.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/receive-benefits.html",
-      "sourceName": "Service Canada: 15 hours a week reporting line",
+      "sourceName": "Service Canada: receiving CPP disability benefits",
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Receive-benefits page: combined volunteering or school more than 15 hours a week for 4 months or longer must be reported."
       }
     },
     {
@@ -476,10 +476,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
@@ -492,10 +492,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
@@ -508,10 +508,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
@@ -524,10 +524,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
@@ -540,10 +540,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
@@ -556,10 +556,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
@@ -572,10 +572,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
@@ -588,10 +588,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
@@ -604,10 +604,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
@@ -620,10 +620,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
@@ -633,13 +633,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "10341 * 0.14 = 1447.74. The 2026 disability amount on the indexation chart times the 14% first federal rate on the 2026 rates page. model.py"
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Recomputed in qa/figs/2026-12-14/checker-c/recheck.py on 2026-12-14 (half-up to the cent). Matched. Not the drafter's model.py. Formula: 10341 * 0.14 = 1447.74. The 2026 disability amount on the indexation chart times the 14% first federal rate on the 2026 rates page. recheck.py"
       }
     },
     {
@@ -649,13 +649,13 @@
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "",
+      "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "10341 * 0.14 = 1447.74. The 2026 disability amount on the indexation chart times the 14% first federal rate on the 2026 rates page. model.py"
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Recomputed in qa/figs/2026-12-14/checker-c/recheck.py on 2026-12-14 (half-up to the cent). Matched. Not the drafter's model.py. Formula: 10341 * 0.14 = 1447.74. The 2026 disability amount on the indexation chart times the 14% first federal rate on the 2026 rates page. recheck.py"
       }
     },
     {
@@ -668,10 +668,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
@@ -684,10 +684,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
@@ -700,10 +700,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
@@ -716,10 +716,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
@@ -732,10 +732,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
@@ -748,10 +748,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
@@ -764,10 +764,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
@@ -780,26 +780,26 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
-      "id": "137bf2fff68c",
+      "id": "801407375a6b",
       "value": "18",
-      "context": "Someone under 18 can apply up to six months before turning 18, but the application is not processed, and no payment is made, until that birthday.",
+      "context": "Someone under 18 can apply up to six months before turning 18.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31600-disability-amount-self.html",
-      "sourceName": "CRA: line 31600, under 18 at the end of 2025",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/disability/canada-disability-benefit/eligibility.html",
+      "sourceName": "Canada.ca: Canada Disability Benefit eligibility",
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "CDB eligibility page: someone under 18 may apply up to 6 months before the 18th birthday. Re-pointed off line 31600, which is the 2025 supplement age."
       }
     },
     {
@@ -812,10 +812,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
@@ -828,10 +828,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
@@ -844,10 +844,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
@@ -860,10 +860,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
@@ -876,58 +876,58 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
-      "id": "61f6f22fd508",
+      "id": "85062ef01c94",
       "value": "$3,480",
-      "context": "The indexation chart lists a maximum child disability benefit of $3,480 in its 2026 column and $3,570 in its 2027 column.",
+      "context": "The indexation chart lists a maximum child disability benefit of $3,480 in its 2026 column and $3,570 in its 2027 column, and a family-net-income line where that benefit starts to phase out.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
-      "sourceName": "CRA: indexation chart",
+      "sourceName": "CRA: indexation chart, child disability benefit 2026 column",
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Indexation chart 2026 column, child disability benefit maximum."
       }
     },
     {
-      "id": "de4f3e553e5c",
+      "id": "e08733016752",
       "value": "$3,570",
-      "context": "The indexation chart lists a maximum child disability benefit of $3,480 in its 2026 column and $3,570 in its 2027 column.",
+      "context": "The indexation chart lists a maximum child disability benefit of $3,480 in its 2026 column and $3,570 in its 2027 column, and a family-net-income line where that benefit starts to phase out.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
-      "sourceName": "CRA: indexation chart",
+      "sourceName": "CRA: indexation chart, child disability benefit 2027 column",
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Indexation chart 2027 column, child disability benefit maximum."
       }
     },
     {
-      "id": "e962989e3389",
+      "id": "a024aa93d831",
       "value": "$3,411",
-      "context": "The child-benefit calculation page still walks through a maximum of $3,411 for July 2025 to June 2026.",
+      "context": "The child-benefit calculation page says Canada child benefit payments are not taxable, and it still walks through a child disability benefit maximum of $3,411 for July 2025 to June 2026.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit-overview/canada-child-benefit-we-calculate-your-ccb.html",
-      "sourceName": "CRA: child disability benefit, July 2025 to June 2026",
+      "sourceName": "CRA: Canada child benefit calculation, July 2025 to June 2026",
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Calculation page maximum for July 2025 to June 2026. Not the indexation chart's first link in the paragraph."
       }
     },
     {
@@ -940,10 +940,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
@@ -956,10 +956,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
@@ -972,10 +972,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
@@ -988,10 +988,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
@@ -1004,10 +1004,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
@@ -1020,10 +1020,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
@@ -1036,10 +1036,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
@@ -1052,10 +1052,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     },
     {
@@ -1068,10 +1068,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
       }
     }
   ]
