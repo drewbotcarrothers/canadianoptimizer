@@ -152,6 +152,8 @@ const content = `<div class="container">
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/mortgage-broker-vs-bank-canada/">Mortgage broker vs bank: who pays, and what to ask</a> &middot; <a href="/blog/mortgage-porting-canada/">Porting a mortgage: keep the rate when you move</a></p>
+
     ${batchFooter(D, 'Real Estate', disclaimer)}
 
 </div>`;
