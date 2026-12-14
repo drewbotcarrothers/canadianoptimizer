@@ -155,7 +155,7 @@ const content = `<div class="container">
     <p>If you want a different salary, the <a href="/blog/canada-income-tax-calculator/">income tax calculator</a> is the place to type it. This page's job is the raise that crosses a line, with the arithmetic shown.</p>
 
     <h2 id="faq">Frequently asked questions</h2>
-    <h3>Will I take home less after a small raise that crosses a bracket?</h3>
+    <h3>Will take-home pay fall after a small raise that crosses a bracket?</h3>
     <p>Not because of the bracket. The higher rate hits only the dollars above the threshold. CPP and EI can take a slice as well, until their ceilings, and a benefit can shrink later. The pay still goes up unless something outside the bracket, such as lost hours, eats the raise.</p>
     <h3>Is the marginal rate the rate on my whole salary?</h3>
     <p>No. It is the rate on the next dollar of taxable income. The rate on the whole salary is the average rate, which is lower in a graduated system.</p>

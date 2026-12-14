@@ -114,7 +114,7 @@ const content = `<div class="container">
     <p>An insurer's claim form is whatever the booklet names. FCAC tells you to ask the employer first whether a group plan already exists, and to ask whether benefits are taxable and whether premiums continue while you are disabled, before you buy a second policy. A group plan that ends when the job ends is a different problem from the tax question. The insurance guide is the place for that gap.</p>
 
     <h2 id="faq">Frequently asked questions</h2>
-    <h3>If I get CPP disability, do I automatically get the disability tax credit?</h3>
+    <h3>Does CPP disability approval also approve the disability tax credit?</h3>
     <p>No. The pension asks whether you can work regularly at any job. The credit asks whether a practitioner will certify a marked restriction or life-sustaining therapy, and whether the CRA agrees. Each application stands on its own.</p>
     <h3>Is the disability tax credit a monthly payment?</h3>
     <p>No. It reduces federal tax. The monthly amounts people confuse with it are the CPP disability pension and, for someone who already has the credit, the Canada Disability Benefit.</p>
