@@ -1,0 +1,1366 @@
+{
+  "slug": "us-citizen-living-in-canada-taxes",
+  "publishDate": "2026-12-14",
+  "figures": [
+    {
+      "id": "32aff77dda3b",
+      "value": "$130,000",
+      "context": "The figuring page prints a maximum exclusion of $130,000 for the 2025 tax year and $132,900 for the 2026 tax year, per qualifying person.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/figuring-the-foreign-earned-income-exclusion",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Exclusion amount on the figuring page."
+      }
+    },
+    {
+      "id": "775c12725951",
+      "value": "$132,900",
+      "context": "The figuring page prints a maximum exclusion of $130,000 for the 2025 tax year and $132,900 for the 2026 tax year, per qualifying person.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/figuring-the-foreign-earned-income-exclusion",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Exclusion amount on the figuring page."
+      }
+    },
+    {
+      "id": "6fff69bab70a",
+      "value": "$126,500",
+      "context": "The same page's 2024 example uses $126,500.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/figuring-the-foreign-earned-income-exclusion",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Exclusion amount on the figuring page."
+      }
+    },
+    {
+      "id": "a9c0ddb71ef4",
+      "value": "$10,000",
+      "context": "FinCEN Form 114 is due when the aggregate value of foreign accounts exceeded $10,000 at any time in the year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/businesses/small-businesses-self-employed/report-of-foreign-bank-and-financial-accounts-fbar",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "FBAR threshold or due date."
+      }
+    },
+    {
+      "id": "d3a39688d6af",
+      "value": "April 15",
+      "context": "The due date is April 15, with an automatic extension to October 15.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/businesses/small-businesses-self-employed/report-of-foreign-bank-and-financial-accounts-fbar",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "FBAR due date in the takeaway."
+      }
+    },
+    {
+      "id": "3054711632ea",
+      "value": "October 15",
+      "context": "The due date is April 15, with an automatic extension to October 15.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/businesses/small-businesses-self-employed/report-of-foreign-bank-and-financial-accounts-fbar",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "FBAR due date in the takeaway."
+      }
+    },
+    {
+      "id": "ae0e1d40f991",
+      "value": "26",
+      "context": "The domestic procedures charge a Title 26 miscellaneous offshore penalty of 5 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/u-s-taxpayers-residing-in-the-united-states",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Domestic streamlined 5 percent Title 26 penalty. 26 is the code title."
+      }
+    },
+    {
+      "id": "64d0c6ff237c",
+      "value": "5 percent",
+      "context": "The domestic procedures charge a Title 26 miscellaneous offshore penalty of 5 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/u-s-taxpayers-residing-in-the-united-states",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Domestic streamlined 5 percent Title 26 penalty. 26 is the code title."
+      }
+    },
+    {
+      "id": "7abb4169462d",
+      "value": "$206,000,",
+      "context": "For a 2025 expatriation, the IRS prints an average-tax test of $206,000, a net-worth test of $2 million, and a mark-to-market exclusion of $890,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/expatriation-tax",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Expatriation-tax page figure for 2025 or the net-worth test."
+      }
+    },
+    {
+      "id": "bfa4363d16a0",
+      "value": "$2 million",
+      "context": "For a 2025 expatriation, the IRS prints an average-tax test of $206,000, a net-worth test of $2 million, and a mark-to-market exclusion of $890,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/expatriation-tax",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Expatriation-tax page figure for 2025 or the net-worth test."
+      }
+    },
+    {
+      "id": "3df82878e740",
+      "value": "$890,000",
+      "context": "For a 2025 expatriation, the IRS prints an average-tax test of $206,000, a net-worth test of $2 million, and a mark-to-market exclusion of $890,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/expatriation-tax",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Expatriation-tax page figure for 2025 or the net-worth test."
+      }
+    },
+    {
+      "id": "354f1735bb5b",
+      "value": "April 30, 2026",
+      "context": "Canadian income tax return for the 2025 tax year Canada Revenue Agency The CRA dates page prints April 30, 2026 as the filing deadline for most people, and June 15, 2026 if you or your spouse or common-law partner are self-employed.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/important-dates-individuals.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "CRA dates for the 2025 return."
+      }
+    },
+    {
+      "id": "269150386b2b",
+      "value": "June 15, 2026",
+      "context": "Canadian income tax return for the 2025 tax year Canada Revenue Agency The CRA dates page prints April 30, 2026 as the filing deadline for most people, and June 15, 2026 if you or your spouse or common-law partner are self-employed.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/important-dates-individuals.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "CRA dates for the 2025 return."
+      }
+    },
+    {
+      "id": "8f186f5b312f",
+      "value": "April 30, 2026",
+      "context": "The payment deadline on that page is April 30, 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/important-dates-individuals.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "CRA dates for the 2025 return."
+      }
+    },
+    {
+      "id": "a59275f1029f",
+      "value": "$100,000",
+      "context": "Form T1135, if the cost test is met Canada Revenue Agency, with the income tax return The T1135 page says Canadian resident individuals file when they own specified foreign property costing more than $100,000 at any time in the year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/information-been-moved/foreign-reporting/foreign-income-verification-statement.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "T1135 cost test."
+      }
+    },
+    {
+      "id": "8842fb8d2390",
+      "value": "$100,000",
+      "context": "Part A is for a total cost of more than $100,000 but less than $250,000 throughout the year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/information-been-moved/foreign-reporting/foreign-income-verification-statement.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "T1135 cost test."
+      }
+    },
+    {
+      "id": "1cec02582eeb",
+      "value": "$250,000",
+      "context": "Part A is for a total cost of more than $100,000 but less than $250,000 throughout the year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/information-been-moved/foreign-reporting/foreign-income-verification-statement.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "T1135 cost test."
+      }
+    },
+    {
+      "id": "c713cf3232f0",
+      "value": "$250,000",
+      "context": "Part B applies if the total cost was $250,000 or more at any time.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/information-been-moved/foreign-reporting/foreign-income-verification-statement.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "T1135 cost test."
+      }
+    },
+    {
+      "id": "3feb27770dd6",
+      "value": "April 15",
+      "context": "Form 1040 Internal Revenue Service The citizens-abroad page says a calendar-year filer who resides overseas gets an automatic two-month extension from the regular due date of April 15 to June 15, without requesting it.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/us-citizens-and-resident-aliens-abroad",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Form 1040 extension dates."
+      }
+    },
+    {
+      "id": "2e9d79c1b261",
+      "value": "June 15",
+      "context": "Form 1040 Internal Revenue Service The citizens-abroad page says a calendar-year filer who resides overseas gets an automatic two-month extension from the regular due date of April 15 to June 15, without requesting it.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/us-citizens-and-resident-aliens-abroad",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Form 1040 extension dates."
+      }
+    },
+    {
+      "id": "6d3ab7149a00",
+      "value": "October 15",
+      "context": "Form 4868, filed before that automatic date, can extend filing to October 15.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/us-citizens-and-resident-aliens-abroad",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Form 1040 extension dates."
+      }
+    },
+    {
+      "id": "7bb5a2588093",
+      "value": "$10,000",
+      "context": "FinCEN Form 114, the FBAR, if the account test is met FinCEN, through the BSA e-filing system, not as a schedule of Form 1040 The FBAR page says file when the aggregate value of foreign financial accounts exceeded $10,000 at any time during the calendar year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/businesses/small-businesses-self-employed/report-of-foreign-bank-and-financial-accounts-fbar",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "FBAR threshold or due date."
+      }
+    },
+    {
+      "id": "b8f04cb1f0e8",
+      "value": "April 15",
+      "context": "The report is due April 15, with an automatic extension to October 15.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/businesses/small-businesses-self-employed/report-of-foreign-bank-and-financial-accounts-fbar",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "FBAR threshold or due date."
+      }
+    },
+    {
+      "id": "16a202284dbb",
+      "value": "October 15",
+      "context": "The report is due April 15, with an automatic extension to October 15.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/businesses/small-businesses-self-employed/report-of-foreign-bank-and-financial-accounts-fbar",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "FBAR threshold or due date."
+      }
+    },
+    {
+      "id": "2851db5e04d4",
+      "value": "$100,000",
+      "context": "Form 3520, for certain foreign trusts and certain large foreign gifts Internal Revenue Service The citizens-abroad page says file it for ownership of, transfers to, and distributions from a foreign trust, and for gifts or bequests of more than $100,000 from a nonresident alien individual or a foreign estate.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/us-citizens-and-resident-aliens-abroad",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Form 3520 gift threshold."
+      }
+    },
+    {
+      "id": "09cfb51f9e11",
+      "value": "183",
+      "context": "A person deemed resident under the sojourner rule, 183 days or more in the calendar year without enough residential ties to be factually resident, is liable for tax on worldwide income throughout the year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-5-international-residency/folio-1-residency/income-tax-folio-s5-f1-c1-determining-individual-s-residence-status.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "183-day deemed residence."
+      }
+    },
+    {
+      "id": "9c4e6286762a",
+      "value": "$100,000",
+      "context": "The overview page requires it when the total cost was more than $100,000 at any time in the year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/information-been-moved/foreign-reporting/foreign-income-verification-statement.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "T1135 cost test."
+      }
+    },
+    {
+      "id": "7d5cf89503e3",
+      "value": "$126,500",
+      "context": "The figuring page prints $126,500 for 2024, $130,000 for 2025, and $132,900 for 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/figuring-the-foreign-earned-income-exclusion",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Exclusion amount on the figuring page."
+      }
+    },
+    {
+      "id": "6c961f11607e",
+      "value": "$130,000",
+      "context": "The figuring page prints $126,500 for 2024, $130,000 for 2025, and $132,900 for 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/figuring-the-foreign-earned-income-exclusion",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Exclusion amount on the figuring page."
+      }
+    },
+    {
+      "id": "2f0eb6b229c3",
+      "value": "$132,900",
+      "context": "The figuring page prints $126,500 for 2024, $130,000 for 2025, and $132,900 for 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/figuring-the-foreign-earned-income-exclusion",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Exclusion amount on the figuring page."
+      }
+    },
+    {
+      "id": "6d983991b60a",
+      "value": "March 14, 2026",
+      "context": "The figuring page , last reviewed on that site on March 14, 2026, says the maximum exclusion is adjusted annually for inflation.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/figuring-the-foreign-earned-income-exclusion",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Exclusion amount on the figuring page."
+      }
+    },
+    {
+      "id": "6d7833ae0719",
+      "value": "$130,000",
+      "context": "For the 2025 tax year it is the lesser of the foreign income earned or $130,000 per qualifying person.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/figuring-the-foreign-earned-income-exclusion",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Exclusion amount on the figuring page."
+      }
+    },
+    {
+      "id": "630b6f312785",
+      "value": "$132,900",
+      "context": "For the 2026 tax year the maximum exclusion is $132,900 per person.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/figuring-the-foreign-earned-income-exclusion",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Exclusion amount on the figuring page."
+      }
+    },
+    {
+      "id": "401f712735fe",
+      "value": "$260,000",
+      "context": "The page says together they can exclude as much as $260,000 for the 2025 tax year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/figuring-the-foreign-earned-income-exclusion",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Exclusion amount on the figuring page."
+      }
+    },
+    {
+      "id": "9b00d413fcf9",
+      "value": "$126,500",
+      "context": "An example on the same page treats $126,500 as the maximum exclusion for 2024.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/figuring-the-foreign-earned-income-exclusion",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Exclusion amount on the figuring page."
+      }
+    },
+    {
+      "id": "8cc5cfc97fb9",
+      "value": "June 12, 2026",
+      "context": "The older exclusion overview , last reviewed June 12, 2026, still stops its parenthetical list at $120,000 for 2023.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/foreign-earned-income-exclusion",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Exclusion overview, list ends at 2023."
+      }
+    },
+    {
+      "id": "7649d387b8dd",
+      "value": "$120,000",
+      "context": "The older exclusion overview , last reviewed June 12, 2026, still stops its parenthetical list at $120,000 for 2023.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/foreign-earned-income-exclusion",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Exclusion overview, list ends at 2023."
+      }
+    },
+    {
+      "id": "63ca9c04f95d",
+      "value": "330",
+      "context": "The overview says you need foreign earned income, a tax home in a foreign country, and one of three statuses: a U.S. citizen who is a bona fide resident of a foreign country for an uninterrupted period that includes an entire tax year; a U.S. resident alien who is a citizen or national of a treaty country and who meets that same bona fide residence test; or a U.S. citizen or resident alien who is \u2026",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/foreign-earned-income-exclusion",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Physical-presence test on the exclusion overview."
+      }
+    },
+    {
+      "id": "529f6deb3e47",
+      "value": "12",
+      "context": "The overview says you need foreign earned income, a tax home in a foreign country, and one of three statuses: a U.S. citizen who is a bona fide resident of a foreign country for an uninterrupted period that includes an entire tax year; a U.S. resident alien who is a citizen or national of a treaty country and who meets that same bona fide residence test; or a U.S. citizen or resident alien who is \u2026",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/foreign-earned-income-exclusion",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Physical-presence test on the exclusion overview."
+      }
+    },
+    {
+      "id": "0610c2dfc673",
+      "value": "365",
+      "context": "A partial year uses qualifying days over 365, or 366 in a leap year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/figuring-the-foreign-earned-income-exclusion",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Exclusion amount on the figuring page."
+      }
+    },
+    {
+      "id": "ee67e5e878c1",
+      "value": "366",
+      "context": "A partial year uses qualifying days over 365, or 366 in a leap year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/figuring-the-foreign-earned-income-exclusion",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Exclusion amount on the figuring page."
+      }
+    },
+    {
+      "id": "e0d2ca2aaa00",
+      "value": "$10,000",
+      "context": "The FBAR looks at the highest aggregate balance of foreign accounts and uses $10,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/businesses/small-businesses-self-employed/report-of-foreign-bank-and-financial-accounts-fbar",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "FBAR threshold or due date."
+      }
+    },
+    {
+      "id": "00b248a5edf9",
+      "value": "April 15",
+      "context": "The due date is April 15 following the year, with an automatic extension to October 15 if you miss April 15.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/businesses/small-businesses-self-employed/report-of-foreign-bank-and-financial-accounts-fbar",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "FBAR due date in the takeaway."
+      }
+    },
+    {
+      "id": "2ec546be96f9",
+      "value": "October 15",
+      "context": "The due date is April 15 following the year, with an automatic extension to October 15 if you miss April 15.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/businesses/small-businesses-self-employed/report-of-foreign-bank-and-financial-accounts-fbar",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "FBAR due date in the takeaway."
+      }
+    },
+    {
+      "id": "57f8e081f979",
+      "value": "April 15",
+      "context": "The citizens-abroad page points to the same FinCEN form and the same April 15 timing.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/businesses/small-businesses-self-employed/report-of-foreign-bank-and-financial-accounts-fbar",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "FBAR threshold or due date."
+      }
+    },
+    {
+      "id": "f737d20a2a56",
+      "value": "$50,000",
+      "context": "The comparison page says a specified individual living in the United States files at more than $50,000 on the last day of the tax year or more than $75,000 at any time during the year, if unmarried or if married and filing a separate return.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/businesses/corporations/do-i-need-to-file-form-8938-statement-of-specified-foreign-financial-assets",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Form 8938 threshold or living-abroad test."
+      }
+    },
+    {
+      "id": "be628a8e2911",
+      "value": "$75,000",
+      "context": "The comparison page says a specified individual living in the United States files at more than $50,000 on the last day of the tax year or more than $75,000 at any time during the year, if unmarried or if married and filing a separate return.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/businesses/corporations/do-i-need-to-file-form-8938-statement-of-specified-foreign-financial-assets",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Form 8938 threshold or living-abroad test."
+      }
+    },
+    {
+      "id": "94f58f3a7a2c",
+      "value": "$100,000",
+      "context": "Married taxpayers filing a joint return and living in the United States file at more than $100,000 on the last day or more than $150,000 at any time.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/businesses/corporations/do-i-need-to-file-form-8938-statement-of-specified-foreign-financial-assets",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Form 8938 threshold or living-abroad test."
+      }
+    },
+    {
+      "id": "019c58a18b2d",
+      "value": "$150,000",
+      "context": "Married taxpayers filing a joint return and living in the United States file at more than $100,000 on the last day or more than $150,000 at any time.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/businesses/corporations/do-i-need-to-file-form-8938-statement-of-specified-foreign-financial-assets",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Form 8938 threshold or living-abroad test."
+      }
+    },
+    {
+      "id": "a62c867878cb",
+      "value": "330",
+      "context": "A taxpayer living abroad, on that page, is a U.S. citizen whose tax home is in a foreign country and who is a bona fide resident of a foreign country for an uninterrupted period that includes the entire tax year, or a U.S. citizen or resident who is physically present in a foreign country for at least 330 full days during a period of 12 consecutive months ending in the tax year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/businesses/corporations/do-i-need-to-file-form-8938-statement-of-specified-foreign-financial-assets",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Form 8938 threshold or living-abroad test."
+      }
+    },
+    {
+      "id": "d22bd495146f",
+      "value": "12",
+      "context": "A taxpayer living abroad, on that page, is a U.S. citizen whose tax home is in a foreign country and who is a bona fide resident of a foreign country for an uninterrupted period that includes the entire tax year, or a U.S. citizen or resident who is physically present in a foreign country for at least 330 full days during a period of 12 consecutive months ending in the tax year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/businesses/corporations/do-i-need-to-file-form-8938-statement-of-specified-foreign-financial-assets",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Form 8938 threshold or living-abroad test."
+      }
+    },
+    {
+      "id": "790aacdecc7a",
+      "value": "$200,000",
+      "context": "If you meet that definition and you are not filing a joint return, you file Form 8938 when specified foreign assets are more than $200,000 on the last day or more than $300,000 at any time.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/businesses/corporations/do-i-need-to-file-form-8938-statement-of-specified-foreign-financial-assets",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Form 8938 threshold or living-abroad test."
+      }
+    },
+    {
+      "id": "a824e31c95fb",
+      "value": "$300,000",
+      "context": "If you meet that definition and you are not filing a joint return, you file Form 8938 when specified foreign assets are more than $200,000 on the last day or more than $300,000 at any time.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/businesses/corporations/do-i-need-to-file-form-8938-statement-of-specified-foreign-financial-assets",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Form 8938 threshold or living-abroad test."
+      }
+    },
+    {
+      "id": "106625c1d804",
+      "value": "$400,000",
+      "context": "A joint return uses more than $400,000 on the last day or more than $600,000 at any time.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/businesses/corporations/do-i-need-to-file-form-8938-statement-of-specified-foreign-financial-assets",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Form 8938 threshold or living-abroad test."
+      }
+    },
+    {
+      "id": "7e1ff527a960",
+      "value": "$600,000",
+      "context": "A joint return uses more than $400,000 on the last day or more than $600,000 at any time.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/businesses/corporations/do-i-need-to-file-form-8938-statement-of-specified-foreign-financial-assets",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Form 8938 threshold or living-abroad test."
+      }
+    },
+    {
+      "id": "196970c36816",
+      "value": "330",
+      "context": "A citizen who does not meet the bona fide test or the 330-day test is not \"living abroad\" for this form, even if the mailing address is Canadian, and the page then uses the lower U.S.-resident tests.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/businesses/corporations/do-i-need-to-file-form-8938-statement-of-specified-foreign-financial-assets",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Form 8938 threshold or living-abroad test."
+      }
+    },
+    {
+      "id": "e96d08f93570",
+      "value": "330",
+      "context": "A U.S. citizen meets it if, in any one or more of the most recent three years for which the U.S. return due date has passed, the individual did not have a U.S. abode and was physically outside the United States for at least 330 full days.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/u-s-taxpayers-residing-outside-the-united-states",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Streamlined foreign non-residency test: no U.S. abode and 330 full days."
+      }
+    },
+    {
+      "id": "f2e57d22c450",
+      "value": "26",
+      "context": "They also use three years of amended returns and six years of FBARs, and they add a Title 26 miscellaneous offshore penalty equal to 5 percent of the highest aggregate balance of the foreign financial assets that are subject to that penalty during the covered years.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/u-s-taxpayers-residing-in-the-united-states",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Domestic streamlined 5 percent Title 26 penalty. 26 is the code title."
+      }
+    },
+    {
+      "id": "0bcb2fc79708",
+      "value": "5 percent",
+      "context": "They also use three years of amended returns and six years of FBARs, and they add a Title 26 miscellaneous offshore penalty equal to 5 percent of the highest aggregate balance of the foreign financial assets that are subject to that penalty during the covered years.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/u-s-taxpayers-residing-in-the-united-states",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Domestic streamlined 5 percent Title 26 penalty. 26 is the code title."
+      }
+    },
+    {
+      "id": "faf1fe7fc08b",
+      "value": "5 percent",
+      "context": "A person who qualifies for the foreign procedures is not pushed into that 5 percent charge by the domestic page.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/u-s-taxpayers-residing-in-the-united-states",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Domestic streamlined 5 percent Title 26 penalty. 26 is the code title."
+      }
+    },
+    {
+      "id": "8363e195877d",
+      "value": "330",
+      "context": "A person who has a U.S. abode, or who cannot meet the 330-day test in any of the three years, does not get to choose the foreign page because a Canadian address appears on the envelope.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/u-s-taxpayers-residing-outside-the-united-states",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Streamlined foreign non-residency test: no U.S. abode and 330 full days."
+      }
+    },
+    {
+      "id": "12ee76b37d5f",
+      "value": "5 percent",
+      "context": "The 5 percent figure is on the domestic page only.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/u-s-taxpayers-residing-in-the-united-states",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Domestic streamlined 5 percent Title 26 penalty. 26 is the code title."
+      }
+    },
+    {
+      "id": "f23f520c60a2",
+      "value": "May 8, 2024",
+      "context": "A later bullet points to Revenue Procedure 2020-17 for certain tax-favoured foreign trusts that provide pension or retirement benefits, or medical, disability, or educational benefits, and to proposed regulations under section 6048 that a taxpayer may rely on for tax years ending after May 8, 2024, if the reliance conditions on that page are met.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/us-citizens-and-resident-aliens-abroad",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Proposed-regulation reliance date."
+      }
+    },
+    {
+      "id": "fea57ab5c0c2",
+      "value": "June 17, 2008",
+      "context": "For expatriations on or after June 17, 2008, you are a covered expatriate if your average annual net income tax for the five years before expatriation is more than the inflation-adjusted amount, or your net worth is $2 million or more on the expatriation date, or you fail to certify on Form 8854 that you complied with U.S. federal tax obligations for the five preceding years.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/expatriation-tax",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Expatriation-tax page figure for 2025 or the net-worth test."
+      }
+    },
+    {
+      "id": "55e79041dcd6",
+      "value": "$2 million",
+      "context": "For expatriations on or after June 17, 2008, you are a covered expatriate if your average annual net income tax for the five years before expatriation is more than the inflation-adjusted amount, or your net worth is $2 million or more on the expatriation date, or you fail to certify on Form 8854 that you complied with U.S. federal tax obligations for the five preceding years.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/expatriation-tax",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Expatriation-tax page figure for 2025 or the net-worth test."
+      }
+    },
+    {
+      "id": "991f55f147d7",
+      "value": "$206,000",
+      "context": "The page prints that average-tax amount as $206,000 for 2025, and it prints earlier years back through 2017.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/expatriation-tax",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Expatriation-tax page figure for 2025 or the net-worth test."
+      }
+    },
+    {
+      "id": "dd09b2f5f364",
+      "value": "$2 million",
+      "context": "The net-worth figure on that page is $2 million, not an indexed figure.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/expatriation-tax",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Expatriation-tax page figure for 2025 or the net-worth test."
+      }
+    },
+    {
+      "id": "c50108a6758e",
+      "value": "$890,000",
+      "context": "The page says that exclusion is $890,000 for calendar year 2025, and it tells you to use the Instructions for Form 8854 for other years.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/expatriation-tax",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Expatriation-tax page figure for 2025 or the net-worth test."
+      }
+    },
+    {
+      "id": "78bae33a0728",
+      "value": "$10,000",
+      "context": "The page says a $10,000 penalty may be imposed for failure to file Form 8854 when required.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/expatriation-tax",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Expatriation-tax page figure for 2025 or the net-worth test."
+      }
+    },
+    {
+      "id": "3a3fd7842297",
+      "value": "September 1, 2026",
+      "context": "The relief procedures for certain former citizens , last reviewed on that site on September 1, 2026, are a compliance path for people who expatriate after March 18, 2010, and who want to avoid covered-expatriate tax under section 877A.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/relief-procedures-for-certain-former-citizens",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Relief-procedure figure or the fee the IRS page attributes to State."
+      }
+    },
+    {
+      "id": "b8b19484c095",
+      "value": "March 18, 2010",
+      "context": "The relief procedures for certain former citizens , last reviewed on that site on September 1, 2026, are a compliance path for people who expatriate after March 18, 2010, and who want to avoid covered-expatriate tax under section 877A.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/relief-procedures-for-certain-former-citizens",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Relief-procedure figure or the fee the IRS page attributes to State."
+      }
+    },
+    {
+      "id": "677705b2abe1",
+      "value": "$2 million",
+      "context": "The page says they are available only if net worth is less than $2 million both at expatriation and at the time of the submission, and only if the aggregate tax liability is $25,000 or less for the five tax years before expatriation and the year of expatriation, after deductions, exclusions, exemptions, and credits, including foreign tax credits, and not counting section 877A tax, penalties, or in\u2026",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/expatriation-tax",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Expatriation-tax page figure for 2025 or the net-worth test."
+      }
+    },
+    {
+      "id": "144550513ed8",
+      "value": "$25,000",
+      "context": "The page says they are available only if net worth is less than $2 million both at expatriation and at the time of the submission, and only if the aggregate tax liability is $25,000 or less for the five tax years before expatriation and the year of expatriation, after deductions, exclusions, exemptions, and credits, including foreign tax credits, and not counting section 877A tax, penalties, or in\u2026",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/expatriation-tax",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Expatriation-tax page figure for 2025 or the net-worth test."
+      }
+    },
+    {
+      "id": "fd574ae06961",
+      "value": "$2,350,",
+      "context": "The page says the Department of State sets the consular fee for administrative processing of a request for a certificate of loss of nationality at $2,350, and that the fee cannot be waived.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/relief-procedures-for-certain-former-citizens",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Relief-procedure figure or the fee the IRS page attributes to State."
+      }
+    },
+    {
+      "id": "096b2815a6e6",
+      "value": "$2,350",
+      "context": "The $2,350 figure is the one the IRS page attributes to the State Department.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/relief-procedures-for-certain-former-citizens",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Relief-procedure figure or the fee the IRS page attributes to State."
+      }
+    },
+    {
+      "id": "a1b1f640e008",
+      "value": "$132,900",
+      "context": "Yes, on the figuring page: $132,900 per qualifying person.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/figuring-the-foreign-earned-income-exclusion",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Exclusion amount on the figuring page."
+      }
+    },
+    {
+      "id": "83f8a1ac79e4",
+      "value": "$130,000",
+      "context": "The same page prints $130,000 for 2025 and uses $126,500 as the 2024 maximum in its example.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/figuring-the-foreign-earned-income-exclusion",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Exclusion amount on the figuring page."
+      }
+    },
+    {
+      "id": "2118c7c50fe4",
+      "value": "$126,500",
+      "context": "The same page prints $130,000 for 2025 and uses $126,500 as the 2024 maximum in its example.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/figuring-the-foreign-earned-income-exclusion",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Exclusion amount on the figuring page."
+      }
+    },
+    {
+      "id": "bed717e145ba",
+      "value": "5 percent",
+      "context": "The 5 percent miscellaneous offshore penalty is printed on the domestic procedures page, not on the foreign page.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/u-s-taxpayers-residing-in-the-united-states",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Domestic streamlined 5 percent Title 26 penalty. 26 is the code title."
+      }
+    },
+    {
+      "id": "ec7dbb7bbb8a",
+      "value": "$206,000",
+      "context": "The page prints $206,000 and $890,000 for 2025 and tells you to see the Form 8854 instructions for other years.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/expatriation-tax",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Expatriation-tax page figure for 2025 or the net-worth test."
+      }
+    },
+    {
+      "id": "8aa7c265a59c",
+      "value": "$890,000",
+      "context": "The page prints $206,000 and $890,000 for 2025 and tells you to see the Form 8854 instructions for other years.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/expatriation-tax",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Expatriation-tax page figure for 2025 or the net-worth test."
+      }
+    },
+    {
+      "id": "b677be1553e6",
+      "value": "$2 million",
+      "context": "The net-worth test on that page is $2 million.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/expatriation-tax",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Expatriation-tax page figure for 2025 or the net-worth test."
+      }
+    },
+    {
+      "id": "f765371d605c",
+      "value": "$2 million",
+      "context": "The relief-procedure page, read the same day, still uses net worth under $2 million and aggregate tax of $25,000 or less, and it still states the State Department processing fee as $2,350.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/relief-procedures-for-certain-former-citizens",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Relief-procedure figure or the fee the IRS page attributes to State."
+      }
+    },
+    {
+      "id": "330db6645542",
+      "value": "$25,000",
+      "context": "The relief-procedure page, read the same day, still uses net worth under $2 million and aggregate tax of $25,000 or less, and it still states the State Department processing fee as $2,350.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/relief-procedures-for-certain-former-citizens",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Relief-procedure figure or the fee the IRS page attributes to State."
+      }
+    },
+    {
+      "id": "e5ba20ad74a1",
+      "value": "$2,350",
+      "context": "The relief-procedure page, read the same day, still uses net worth under $2 million and aggregate tax of $25,000 or less, and it still states the State Department processing fee as $2,350.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/relief-procedures-for-certain-former-citizens",
+      "sourceName": "Internal Revenue Service",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Relief-procedure figure or the fee the IRS page attributes to State."
+      }
+    }
+  ]
+}
