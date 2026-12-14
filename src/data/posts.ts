@@ -4651,7 +4651,7 @@ const allPosts: BlogPostRecord[] = [
 <a href="/ebooks/tax-guide/" class="cta-button">See the Tax Guide</a>
 </div>
 
-<p><strong>Related:</strong> <a href="/blog/basic-personal-amount-canada/">Basic personal amount: 2026 federal and provincial amounts</a> &middot; <a href="/blog/quebec-abatement-canada/">Quebec abatement: why Quebec residents pay less federal tax</a> &middot; <a href="/blog/provincial-tax-rates/">Provincial tax rates</a> &middot; <a href="/blog/canada-income-tax-calculator/">Income tax calculator</a></p>
+<p><strong>Related:</strong> <a href="/blog/raise-higher-tax-bracket-myth-canada/">Will a raise push you into a higher tax bracket?</a> &middot; <a href="/blog/basic-personal-amount-canada/">Basic personal amount: 2026 federal and provincial amounts</a> &middot; <a href="/blog/quebec-abatement-canada/">Quebec abatement: why Quebec residents pay less federal tax</a> &middot; <a href="/blog/provincial-tax-rates/">Provincial tax rates</a> &middot; <a href="/blog/canada-income-tax-calculator/">Income tax calculator</a></p>
 
 <div class="article-footer">
 <p><strong>Disclaimer:</strong> This guide is for general education and is not financial, legal or tax advice. The examples are illustrations that use federal tax and the basic personal amount only, not a forecast for your situation. The 2027 figures come from the CRA's payroll formulas, which reflect proposed changes as if enacted. Check your own numbers with the CRA or a qualified professional before you act.</p>
@@ -6043,7 +6043,7 @@ const allPosts: BlogPostRecord[] = [
             <a href="https://canadianoptimizer.com/ebooks/" class="cta-button">Download the Ebook</a>
         </div>
 
-    <p><strong>Related:</strong> <a href="/blog/basic-personal-amount-canada/">Basic personal amount: 2026 federal and provincial amounts</a> &middot; <a href="/blog/quebec-abatement-canada/">Quebec abatement: why Quebec residents pay less federal tax</a> &middot; <a href="/blog/federal-tax-brackets/">Federal tax brackets</a> &middot; <a href="/blog/salary-after-tax-by-province-canada/">Salary after tax by province</a></p>
+    <p><strong>Related:</strong> <a href="/blog/raise-higher-tax-bracket-myth-canada/">Will a raise push you into a higher tax bracket?</a> &middot; <a href="/blog/basic-personal-amount-canada/">Basic personal amount: 2026 federal and provincial amounts</a> &middot; <a href="/blog/quebec-abatement-canada/">Quebec abatement: why Quebec residents pay less federal tax</a> &middot; <a href="/blog/federal-tax-brackets/">Federal tax brackets</a> &middot; <a href="/blog/salary-after-tax-by-province-canada/">Salary after tax by province</a></p>
 
     <div class="article-footer">
         <div class="author-info">
@@ -6417,7 +6417,7 @@ const allPosts: BlogPostRecord[] = [
             <a href="https://canadianoptimizer.com/ebooks/" class="cta-button">Get the Free Ebook</a>
         </div>
 
-    <p><strong>Related:</strong> <a href="/blog/basic-personal-amount-canada/">Basic personal amount: 2026 federal and provincial amounts</a> &middot; <a href="/blog/quebec-abatement-canada/">Quebec abatement: why Quebec residents pay less federal tax</a> &middot; <a href="/blog/federal-tax-brackets/">Federal tax brackets</a> &middot; <a href="/blog/provincial-tax-rates/">Provincial tax rates</a></p>
+    <p><strong>Related:</strong> <a href="/blog/raise-higher-tax-bracket-myth-canada/">Will a raise push you into a higher tax bracket?</a> &middot; <a href="/blog/basic-personal-amount-canada/">Basic personal amount: 2026 federal and provincial amounts</a> &middot; <a href="/blog/quebec-abatement-canada/">Quebec abatement: why Quebec residents pay less federal tax</a> &middot; <a href="/blog/federal-tax-brackets/">Federal tax brackets</a> &middot; <a href="/blog/provincial-tax-rates/">Provincial tax rates</a></p>
 
     <div class="article-footer">
         <div class="footer-content">
@@ -24931,7 +24931,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/home-accessibility-tax-credit-canada/">Home accessibility tax credit: what qualifies and what the cap is worth</a> &middot; <a href="/blog/child-disability-benefit-canada/">Child disability benefit: who gets it and how much it pays</a> &middot; <a href="/blog/rdsp-grants-bonds-canada/">RDSP grants and bonds: how to get the most government money</a> &middot; <a href="/blog/canada-caregiver-credit-canada/">Canada caregiver credit: who qualifies and how much you can claim</a> &middot; <a href="/blog/child-care-expense-deduction-canada/">Child care expense deduction: limits, who claims and what counts</a> &middot; <a href="/blog/ei-caregiving-benefits-canada/">EI caregiving benefits: compassionate care vs family caregiver</a> &middot; <a href="/blog/cpp-disability-benefit-canada/">CPP disability benefit: who qualifies, how much and how to apply</a></p>
+    <p><strong>Related:</strong> <a href="/blog/cpp-disability-vs-dtc-vs-ltd/">CPP disability vs the disability tax credit vs long-term disability</a> &middot; <a href="/blog/home-accessibility-tax-credit-canada/">Home accessibility tax credit: what qualifies and what the cap is worth</a> &middot; <a href="/blog/child-disability-benefit-canada/">Child disability benefit: who gets it and how much it pays</a> &middot; <a href="/blog/rdsp-grants-bonds-canada/">RDSP grants and bonds: how to get the most government money</a> &middot; <a href="/blog/canada-caregiver-credit-canada/">Canada caregiver credit: who qualifies and how much you can claim</a> &middot; <a href="/blog/child-care-expense-deduction-canada/">Child care expense deduction: limits, who claims and what counts</a> &middot; <a href="/blog/ei-caregiving-benefits-canada/">EI caregiving benefits: compassionate care vs family caregiver</a> &middot; <a href="/blog/cpp-disability-benefit-canada/">CPP disability benefit: who qualifies, how much and how to apply</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about the Disability Tax Credit and the RDSP it unlocks. It is not tax, medical, or legal advice, and it is not a statement that any condition qualifies. Form questions, therapy-hour tests, grant tables, and age cut-offs change. No grant dollar amount is stated here. Have the current T2201 completed by a qualified practitioner and confirm RDSP figures with the issuer and ESDC before you contribute or withdraw.</p>

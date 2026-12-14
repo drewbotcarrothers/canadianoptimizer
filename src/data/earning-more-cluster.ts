@@ -513,6 +513,8 @@ const earningMoreClusterPostsRaw: EarningPost[] = [
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/raise-higher-tax-bracket-myth-canada/">Will a raise push you into a higher tax bracket?</a> &middot; <a href="/blog/federal-tax-brackets/">Federal tax brackets</a> &middot; <a href="/blog/provincial-tax-rates/">Provincial tax rates</a> &middot; <a href="/blog/bonus-tax-canada/">Bonus tax in Canada</a> &middot; <a href="/blog/basic-personal-amount-canada/">Basic personal amount</a></p>
+
     ${footer.replace(
       'Published: October 3, 2026 | Category: Earning More',
       'Published: October 3, 2026 | Updated: November 15, 2026 | Category: Earning More'

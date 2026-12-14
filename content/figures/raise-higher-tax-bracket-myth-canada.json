@@ -1,0 +1,3862 @@
+{
+  "slug": "raise-higher-tax-bracket-myth-canada",
+  "publishDate": "2026-12-14",
+  "figures": [
+    {
+      "id": "b49d0223ddb9",
+      "value": "14%",
+      "context": "For income earned in 2026, the CRA's rates page puts federal tax at 14% up to $58,523, then 20.5%, 26%, 29% and 33%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "d2b09025b1bf",
+      "value": "$58,523,",
+      "context": "For income earned in 2026, the CRA's rates page puts federal tax at 14% up to $58,523, then 20.5%, 26%, 29% and 33%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "07993b5ccd40",
+      "value": "20.5%",
+      "context": "For income earned in 2026, the CRA's rates page puts federal tax at 14% up to $58,523, then 20.5%, 26%, 29% and 33%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "3bbfddb51420",
+      "value": "26%",
+      "context": "For income earned in 2026, the CRA's rates page puts federal tax at 14% up to $58,523, then 20.5%, 26%, 29% and 33%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "049dc44b7dd7",
+      "value": "29%",
+      "context": "For income earned in 2026, the CRA's rates page puts federal tax at 14% up to $58,523, then 20.5%, 26%, 29% and 33%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "ab5c64d75708",
+      "value": "33%",
+      "context": "For income earned in 2026, the CRA's rates page puts federal tax at 14% up to $58,523, then 20.5%, 26%, 29% and 33%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "8b36d5b55ce1",
+      "value": "5.05%",
+      "context": "Ontario, on the same page, is 5.05% up to $53,891, then 9.15%, 11.16%, 12.16% and 13.16%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 Ontario rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "1c6d7f38dd99",
+      "value": "$53,891,",
+      "context": "Ontario, on the same page, is 5.05% up to $53,891, then 9.15%, 11.16%, 12.16% and 13.16%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 Ontario rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "055019cdaac1",
+      "value": "9.15%",
+      "context": "Ontario, on the same page, is 5.05% up to $53,891, then 9.15%, 11.16%, 12.16% and 13.16%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 Ontario rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "8d48885ab11c",
+      "value": "11.16%",
+      "context": "Ontario, on the same page, is 5.05% up to $53,891, then 9.15%, 11.16%, 12.16% and 13.16%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 Ontario rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "71aa936d3491",
+      "value": "12.16%",
+      "context": "Ontario, on the same page, is 5.05% up to $53,891, then 9.15%, 11.16%, 12.16% and 13.16%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 Ontario rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "7a3a6cb097fc",
+      "value": "13.16%",
+      "context": "Ontario, on the same page, is 5.05% up to $53,891, then 9.15%, 11.16%, 12.16% and 13.16%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 Ontario rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "393db939741a",
+      "value": "5.95%",
+      "context": "Employee CPP in 2026 is 5.95% between a $3,500 exemption and pensionable earnings of $74,600, a maximum of $4,230.45, plus 4% from there to $85,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+      "sourceName": "CRA: 2026 CPP rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "a147ac2274ee",
+      "value": "$3,500",
+      "context": "Employee CPP in 2026 is 5.95% between a $3,500 exemption and pensionable earnings of $74,600, a maximum of $4,230.45, plus 4% from there to $85,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+      "sourceName": "CRA: 2026 CPP basic exemption",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "bf4c92be63fa",
+      "value": "$74,600,",
+      "context": "Employee CPP in 2026 is 5.95% between a $3,500 exemption and pensionable earnings of $74,600, a maximum of $4,230.45, plus 4% from there to $85,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+      "sourceName": "CRA: 2026 YMPE",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "8f0cf4c0c422",
+      "value": "$4,230.45",
+      "context": "Employee CPP in 2026 is 5.95% between a $3,500 exemption and pensionable earnings of $74,600, a maximum of $4,230.45, plus 4% from there to $85,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+      "sourceName": "CRA: 2026 maximum employee CPP",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "674153f766d5",
+      "value": "4%",
+      "context": "Employee CPP in 2026 is 5.95% between a $3,500 exemption and pensionable earnings of $74,600, a maximum of $4,230.45, plus 4% from there to $85,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/calculating-deductions/making-deductions/second-additional-cpp-contribution-rates-maximums.html",
+      "sourceName": "CRA: CPP2 rate",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "9d62878a1188",
+      "value": "$85,000",
+      "context": "Employee CPP in 2026 is 5.95% between a $3,500 exemption and pensionable earnings of $74,600, a maximum of $4,230.45, plus 4% from there to $85,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/calculating-deductions/making-deductions/second-additional-cpp-contribution-rates-maximums.html",
+      "sourceName": "CRA: 2026 CPP2 ceiling",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "ad70ce657859",
+      "value": "1.63%",
+      "context": "EI outside Quebec is 1.63% up to $68,900, a maximum of $1,123.07.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: 2026 EI rate outside Quebec",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "561312ed3da4",
+      "value": "$68,900,",
+      "context": "EI outside Quebec is 1.63% up to $68,900, a maximum of $1,123.07.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: 2026 maximum insurable earnings",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "52aa14b92bc9",
+      "value": "$1,123.07",
+      "context": "EI outside Quebec is 1.63% up to $68,900, a maximum of $1,123.07.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: 2026 maximum employee EI premium",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "978f8399e10b",
+      "value": "14%",
+      "context": "A move from the 14% federal band into the 20.5% band changes the tax on the overflow.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "bf4e863008e4",
+      "value": "20.5%",
+      "context": "A move from the 14% federal band into the 20.5% band changes the tax on the overflow.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "e864e134bf0a",
+      "value": "14%",
+      "context": "It does not reprice the income that was already inside the 14% band.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "2e2fbe1b9102",
+      "value": "$62,000",
+      "context": "If someone at $62,000 of taxable income in Ontario hears \"you are in the 20.5% federal bracket,\" that sentence is true of the top slice and false of the year.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration amount"
+      }
+    },
+    {
+      "id": "ba46c1876f50",
+      "value": "20.5%",
+      "context": "If someone at $62,000 of taxable income in Ontario hears \"you are in the 20.5% federal bracket,\" that sentence is true of the top slice and false of the year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "8cac2414eaed",
+      "value": "$58,523",
+      "context": "On the 2026 federal table, the first $58,523 is still taxed at 14%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "0924506cd7d2",
+      "value": "14%",
+      "context": "On the 2026 federal table, the first $58,523 is still taxed at 14%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "c63208e06a56",
+      "value": "$62,000,",
+      "context": "Federal tax on $62,000, before any credit, is $8,906.01 in the worked example below.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration amount"
+      }
+    },
+    {
+      "id": "81f9d0c9d97c",
+      "value": "$8,906.01",
+      "context": "Federal tax on $62,000, before any credit, is $8,906.01 in the worked example below.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "round(58523*0.14) + round(3477*0.205) = 8193.22 + 712.79. Federal bracket tax on example $62,000. model.py"
+      }
+    },
+    {
+      "id": "e379e0b68720",
+      "value": "$62,000,",
+      "context": "Divided by $62,000, that is 14.36%.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration amount"
+      }
+    },
+    {
+      "id": "7a1c00b40d24",
+      "value": "14.36%",
+      "context": "Divided by $62,000, that is 14.36%.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "8906.01 / 62000 = 0.143645, rounded to 14.36%. Federal bracket tax on the example $62,000 divided by that income. model.py"
+      }
+    },
+    {
+      "id": "38552767813b",
+      "value": "20.5%",
+      "context": "The marginal federal rate on the next dollar is 20.5%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "885bc3e27bc4",
+      "value": "$62,000",
+      "context": "At $62,000 the Ontario bracket tax in the example is $3,463.47, which is 5.59% of that income, while the next Ontario dollar is taxed at 9.15%.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration amount"
+      }
+    },
+    {
+      "id": "89a7d6347373",
+      "value": "$3,463.47",
+      "context": "At $62,000 the Ontario bracket tax in the example is $3,463.47, which is 5.59% of that income, while the next Ontario dollar is taxed at 9.15%.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "round(53891*0.0505) + round(8109*0.0915) = 2721.50 + 741.97. Ontario bracket tax on example $62,000. model.py"
+      }
+    },
+    {
+      "id": "1f47d7908721",
+      "value": "5.59%",
+      "context": "At $62,000 the Ontario bracket tax in the example is $3,463.47, which is 5.59% of that income, while the next Ontario dollar is taxed at 9.15%.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "3463.47 / 62000 = 0.055862, rounded to 5.59%. Ontario bracket tax on the example $62,000 divided by that income. model.py"
+      }
+    },
+    {
+      "id": "480b17288387",
+      "value": "9.15%",
+      "context": "At $62,000 the Ontario bracket tax in the example is $3,463.47, which is 5.59% of that income, while the next Ontario dollar is taxed at 9.15%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 Ontario rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "4bb623673f78",
+      "value": "$12,369.48",
+      "context": "Federal plus Ontario bracket tax is $12,369.48, or 19.95% of $62,000.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "8906.01 + 3463.47. Federal plus Ontario bracket tax on example $62,000. model.py"
+      }
+    },
+    {
+      "id": "6dd783172b4b",
+      "value": "19.95%",
+      "context": "Federal plus Ontario bracket tax is $12,369.48, or 19.95% of $62,000.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "(8906.01 + 3463.47) / 62000 = 0.199507, rounded to 19.95%. model.py"
+      }
+    },
+    {
+      "id": "4d2c1288407d",
+      "value": "$62,000",
+      "context": "Federal plus Ontario bracket tax is $12,369.48, or 19.95% of $62,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration amount"
+      }
+    },
+    {
+      "id": "362080200da9",
+      "value": "20.5%",
+      "context": "The combined marginal rate on the next dollar, still ignoring surtax, is 20.5% plus 9.15%, or 29.65%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "4286f91c1d1c",
+      "value": "9.15%",
+      "context": "The combined marginal rate on the next dollar, still ignoring surtax, is 20.5% plus 9.15%, or 29.65%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 Ontario rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "cd3f94c39ad8",
+      "value": "29.65%",
+      "context": "The combined marginal rate on the next dollar, still ignoring surtax, is 20.5% plus 9.15%, or 29.65%.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "20.5 + 9.15 = 29.65. Sum of the 2026 federal and Ontario marginal rates above both first thresholds. model.py"
+      }
+    },
+    {
+      "id": "690426c62033",
+      "value": "29.65%",
+      "context": "Planning a raise off 29.65% prices only the next dollar.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "20.5 + 9.15 = 29.65. Sum of the 2026 federal and Ontario marginal rates above both first thresholds. model.py"
+      }
+    },
+    {
+      "id": "1e4e1eb17e23",
+      "value": "29.65%",
+      "context": "Planning the year off 29.65% overstates the bill.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "20.5 + 9.15 = 29.65. Sum of the 2026 federal and Ontario marginal rates above both first thresholds. model.py"
+      }
+    },
+    {
+      "id": "4053ddb01926",
+      "value": "$16,452",
+      "context": "The indexation page lists a maximum basic personal amount of $16,452 for 2026 for someone whose net income is at or below the start of the 29% bracket, which that page puts at $181,440.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA: indexation chart, 2026 basic personal amount",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "baae77f7ed47",
+      "value": "29%",
+      "context": "The indexation page lists a maximum basic personal amount of $16,452 for 2026 for someone whose net income is at or below the start of the 29% bracket, which that page puts at $181,440.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "27a25d647c9d",
+      "value": "$181,440",
+      "context": "The indexation page lists a maximum basic personal amount of $16,452 for 2026 for someone whose net income is at or below the start of the 29% bracket, which that page puts at $181,440.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "da1c9293d4d8",
+      "value": "14%",
+      "context": "The rates page puts the first federal rate at 14%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "43f052391a55",
+      "value": "$16,452",
+      "context": "This page treats the credit as $16,452 times 14%, which is $2,303.28, and says so wherever that product appears.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA: indexation chart, 2026 basic personal amount",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "f3f7bc973455",
+      "value": "14%",
+      "context": "This page treats the credit as $16,452 times 14%, which is $2,303.28, and says so wherever that product appears.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "ea586f9836a6",
+      "value": "$2,303.28",
+      "context": "This page treats the credit as $16,452 times 14%, which is $2,303.28, and says so wherever that product appears.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "16452 * 0.14 = 2303.28. 2026 maximum basic personal amount times the 2026 first federal rate. model.py"
+      }
+    },
+    {
+      "id": "748db02ea602",
+      "value": "29%",
+      "context": "The line-by-line credit, including the income test that shrinks the amount above the 29% threshold, is the basic personal amount .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "d7b161549f58",
+      "value": "$0",
+      "context": "$0 $58,523 14%",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 rates page",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "9effb7e69d63",
+      "value": "$58,523",
+      "context": "$0 $58,523 14%",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "096a89ebe34a",
+      "value": "14%",
+      "context": "$0 $58,523 14%",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "ef73bd10a11c",
+      "value": "$58,523.01",
+      "context": "$58,523.01 $117,045 20.5%",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "6f50d309628e",
+      "value": "$117,045",
+      "context": "$58,523.01 $117,045 20.5%",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "d2e48d1f4486",
+      "value": "20.5%",
+      "context": "$58,523.01 $117,045 20.5%",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "118f797325fa",
+      "value": "$117,045.01",
+      "context": "$117,045.01 $181,440 26%",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "caea21d762f3",
+      "value": "$181,440",
+      "context": "$117,045.01 $181,440 26%",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "a50568c18c38",
+      "value": "26%",
+      "context": "$117,045.01 $181,440 26%",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "2caa217cee0a",
+      "value": "$181,440.01",
+      "context": "$181,440.01 $258,482 29%",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "c24e3af701b7",
+      "value": "$258,482",
+      "context": "$181,440.01 $258,482 29%",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "5108bc8062e6",
+      "value": "29%",
+      "context": "$181,440.01 $258,482 29%",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "eb72d0d6e7b1",
+      "value": "$258,482.01",
+      "context": "$258,482.01 No upper limit on the page 33%",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "3cde2dbf1662",
+      "value": "November 26, 2026",
+      "context": "The indexation page, updated November 26, 2026, already lists where the named higher brackets begin in 2027: the 20.5% bracket at $60,044, the 26% bracket at $120,088, the 29% bracket at $186,157 and the 33% bracket at $265,203.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA: indexation chart",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "3e32b164773e",
+      "value": "20.5%",
+      "context": "The indexation page, updated November 26, 2026, already lists where the named higher brackets begin in 2027: the 20.5% bracket at $60,044, the 26% bracket at $120,088, the 29% bracket at $186,157 and the 33% bracket at $265,203.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "8a4901b52d46",
+      "value": "$60,044,",
+      "context": "The indexation page, updated November 26, 2026, already lists where the named higher brackets begin in 2027: the 20.5% bracket at $60,044, the 26% bracket at $120,088, the 29% bracket at $186,157 and the 33% bracket at $265,203.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA: indexation chart, 2027",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "3988a151cbd9",
+      "value": "26%",
+      "context": "The indexation page, updated November 26, 2026, already lists where the named higher brackets begin in 2027: the 20.5% bracket at $60,044, the 26% bracket at $120,088, the 29% bracket at $186,157 and the 33% bracket at $265,203.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "c2b4b9e96e45",
+      "value": "$120,088,",
+      "context": "The indexation page, updated November 26, 2026, already lists where the named higher brackets begin in 2027: the 20.5% bracket at $60,044, the 26% bracket at $120,088, the 29% bracket at $186,157 and the 33% bracket at $265,203.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA: indexation chart, 2027",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "6d6405a5ec52",
+      "value": "29%",
+      "context": "The indexation page, updated November 26, 2026, already lists where the named higher brackets begin in 2027: the 20.5% bracket at $60,044, the 26% bracket at $120,088, the 29% bracket at $186,157 and the 33% bracket at $265,203.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "73e79d1529fe",
+      "value": "$186,157",
+      "context": "The indexation page, updated November 26, 2026, already lists where the named higher brackets begin in 2027: the 20.5% bracket at $60,044, the 26% bracket at $120,088, the 29% bracket at $186,157 and the 33% bracket at $265,203.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA: indexation chart, 2027",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "91a3ba661de5",
+      "value": "33%",
+      "context": "The indexation page, updated November 26, 2026, already lists where the named higher brackets begin in 2027: the 20.5% bracket at $60,044, the 26% bracket at $120,088, the 29% bracket at $186,157 and the 33% bracket at $265,203.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "18d57c0079e8",
+      "value": "$265,203",
+      "context": "The indexation page, updated November 26, 2026, already lists where the named higher brackets begin in 2027: the 20.5% bracket at $60,044, the 26% bracket at $120,088, the 29% bracket at $186,157 and the 33% bracket at $265,203.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA: indexation chart, 2027",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "776de5c616d4",
+      "value": "2.6%",
+      "context": "The indexation increase on that page is 2.6% for 2027 and 2.0% for 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA: indexation chart",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "f1943fe1215c",
+      "value": "2.0%",
+      "context": "The indexation increase on that page is 2.6% for 2027 and 2.0% for 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA: indexation chart",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "da99b3810c89",
+      "value": "December 31, 2026",
+      "context": "The page says the rate follows your province or territory of residence on December 31, 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 rates page",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "01ac114685ac",
+      "value": "$0",
+      "context": "$0 $53,891 5.05%",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 rates page",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "8ec97074f429",
+      "value": "$53,891",
+      "context": "$0 $53,891 5.05%",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 Ontario rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "123e402d0711",
+      "value": "5.05%",
+      "context": "$0 $53,891 5.05%",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 Ontario rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "3a57f55026ca",
+      "value": "$53,891.01",
+      "context": "$53,891.01 $107,785 9.15%",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 Ontario rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "3c305148c623",
+      "value": "$107,785",
+      "context": "$53,891.01 $107,785 9.15%",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 Ontario rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "507a7b3c3d8b",
+      "value": "9.15%",
+      "context": "$53,891.01 $107,785 9.15%",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 Ontario rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "2755a7024619",
+      "value": "$107,785.01",
+      "context": "$107,785.01 $150,000 11.16%",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 Ontario rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "d067121316e7",
+      "value": "$150,000",
+      "context": "$107,785.01 $150,000 11.16%",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 Ontario rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "1e012e8708ab",
+      "value": "11.16%",
+      "context": "$107,785.01 $150,000 11.16%",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 Ontario rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "28afb0326309",
+      "value": "$150,000.01",
+      "context": "$150,000.01 $220,000 12.16%",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 Ontario rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "703d685d630e",
+      "value": "$220,000",
+      "context": "$150,000.01 $220,000 12.16%",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 Ontario rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "7c830ef48220",
+      "value": "12.16%",
+      "context": "$150,000.01 $220,000 12.16%",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 Ontario rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "26bfca3e5df5",
+      "value": "$220,000.01",
+      "context": "$220,000.01 No upper limit on the page 13.16%",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 Ontario rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "511f82dd9a12",
+      "value": "$53,891,",
+      "context": "Ontario's first threshold, $53,891, is not the same number as the federal first threshold, $58,523.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 Ontario rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "24261721f675",
+      "value": "$58,523",
+      "context": "Ontario's first threshold, $53,891, is not the same number as the federal first threshold, $58,523.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "bffac2304a56",
+      "value": "$74,600,",
+      "context": "The CPP rates table for 2026 shows maximum pensionable earnings of $74,600, a basic exemption of $3,500, a maximum contributory earnings figure of $71,100, an employee and employer rate of 5.95%, and a maximum employee contribution of $4,230.45.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+      "sourceName": "CRA: 2026 YMPE",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "e15068bd085f",
+      "value": "$3,500,",
+      "context": "The CPP rates table for 2026 shows maximum pensionable earnings of $74,600, a basic exemption of $3,500, a maximum contributory earnings figure of $71,100, an employee and employer rate of 5.95%, and a maximum employee contribution of $4,230.45.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+      "sourceName": "CRA: 2026 CPP basic exemption",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "3b854eaced8b",
+      "value": "$71,100,",
+      "context": "The CPP rates table for 2026 shows maximum pensionable earnings of $74,600, a basic exemption of $3,500, a maximum contributory earnings figure of $71,100, an employee and employer rate of 5.95%, and a maximum employee contribution of $4,230.45.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+      "sourceName": "CRA: 2026 maximum contributory earnings",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "196e5ab34597",
+      "value": "5.95%",
+      "context": "The CPP rates table for 2026 shows maximum pensionable earnings of $74,600, a basic exemption of $3,500, a maximum contributory earnings figure of $71,100, an employee and employer rate of 5.95%, and a maximum employee contribution of $4,230.45.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+      "sourceName": "CRA: 2026 CPP rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "7d3717a33545",
+      "value": "$4,230.45",
+      "context": "The CPP rates table for 2026 shows maximum pensionable earnings of $74,600, a basic exemption of $3,500, a maximum contributory earnings figure of $71,100, an employee and employer rate of 5.95%, and a maximum employee contribution of $4,230.45.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+      "sourceName": "CRA: 2026 maximum employee CPP",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "c0f917958d23",
+      "value": "$8,460.90",
+      "context": "The self-employed maximum on that row is $8,460.90, both halves.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+      "sourceName": "CRA: 2026 maximum self-employed CPP",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "578c293f4cb0",
+      "value": "$76,700,",
+      "context": "For 2027 the same table shows $76,700, the same $3,500 exemption, a rate of 5.75% and a maximum employee contribution of $4,209.00.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+      "sourceName": "CRA: 2027 YMPE",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "f623cff3734f",
+      "value": "$3,500",
+      "context": "For 2027 the same table shows $76,700, the same $3,500 exemption, a rate of 5.75% and a maximum employee contribution of $4,209.00.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+      "sourceName": "CRA: 2026 CPP basic exemption",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "7881113d6ed4",
+      "value": "5.75%",
+      "context": "For 2027 the same table shows $76,700, the same $3,500 exemption, a rate of 5.75% and a maximum employee contribution of $4,209.00.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+      "sourceName": "CRA: 2027 CPP rate",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "5e56955bc0db",
+      "value": "$4,209.00",
+      "context": "For 2027 the same table shows $76,700, the same $3,500 exemption, a rate of 5.75% and a maximum employee contribution of $4,209.00.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+      "sourceName": "CRA: 2027 maximum employee CPP",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "5b661afa90d3",
+      "value": "$85,000,",
+      "context": "The CPP2 table for 2026 shows additional maximum pensionable earnings of $85,000, a rate of 4% and a maximum employee contribution of $416.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/calculating-deductions/making-deductions/second-additional-cpp-contribution-rates-maximums.html",
+      "sourceName": "CRA: 2026 CPP2 ceiling",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "91c7f391200d",
+      "value": "4%",
+      "context": "The CPP2 table for 2026 shows additional maximum pensionable earnings of $85,000, a rate of 4% and a maximum employee contribution of $416.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/calculating-deductions/making-deductions/second-additional-cpp-contribution-rates-maximums.html",
+      "sourceName": "CRA: CPP2 rate",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "20adf906d4a9",
+      "value": "$416",
+      "context": "The CPP2 table for 2026 shows additional maximum pensionable earnings of $85,000, a rate of 4% and a maximum employee contribution of $416.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/calculating-deductions/making-deductions/second-additional-cpp-contribution-rates-maximums.html",
+      "sourceName": "CRA: 2026 maximum employee CPP2",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "93ee7b10b84b",
+      "value": "$87,400,",
+      "context": "The 2027 row is $87,400, still 4%, and a maximum of $428.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/calculating-deductions/making-deductions/second-additional-cpp-contribution-rates-maximums.html",
+      "sourceName": "CRA: 2027 CPP2 ceiling",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "497ef13b0e48",
+      "value": "4%",
+      "context": "The 2027 row is $87,400, still 4%, and a maximum of $428.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/calculating-deductions/making-deductions/second-additional-cpp-contribution-rates-maximums.html",
+      "sourceName": "CRA: CPP2 rate",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "65b92a675771",
+      "value": "$428",
+      "context": "The 2027 row is $87,400, still 4%, and a maximum of $428.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/calculating-deductions/making-deductions/second-additional-cpp-contribution-rates-maximums.html",
+      "sourceName": "CRA: 2027 maximum employee CPP2",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "c0320841cb50",
+      "value": "$85,000",
+      "context": "Someone whose salary is already above $85,000 does not pay more CPP or CPP2 on a further raise in 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/calculating-deductions/making-deductions/second-additional-cpp-contribution-rates-maximums.html",
+      "sourceName": "CRA: 2026 CPP2 ceiling",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "f73b815cb80a",
+      "value": "$74,600",
+      "context": "Someone between $74,600 and $85,000 pays the 4% piece on that band and no more of the 5.95% piece.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+      "sourceName": "CRA: 2026 YMPE",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "110a12adff37",
+      "value": "$85,000",
+      "context": "Someone between $74,600 and $85,000 pays the 4% piece on that band and no more of the 5.95% piece.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/calculating-deductions/making-deductions/second-additional-cpp-contribution-rates-maximums.html",
+      "sourceName": "CRA: 2026 CPP2 ceiling",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "76180fe60c2a",
+      "value": "4%",
+      "context": "Someone between $74,600 and $85,000 pays the 4% piece on that band and no more of the 5.95% piece.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/calculating-deductions/making-deductions/second-additional-cpp-contribution-rates-maximums.html",
+      "sourceName": "CRA: CPP2 rate",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "c7e04986a8ea",
+      "value": "5.95%",
+      "context": "Someone between $74,600 and $85,000 pays the 4% piece on that band and no more of the 5.95% piece.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+      "sourceName": "CRA: 2026 CPP rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "b5ec9a6b36e3",
+      "value": "$68,900",
+      "context": "Employment Insurance outside Quebec, on the EI rates table , uses maximum insurable earnings of $68,900 in 2026, a rate of 1.63% and a maximum annual employee premium of $1,123.07.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: 2026 maximum insurable earnings",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "c59b87347d73",
+      "value": "1.63%",
+      "context": "Employment Insurance outside Quebec, on the EI rates table , uses maximum insurable earnings of $68,900 in 2026, a rate of 1.63% and a maximum annual employee premium of $1,123.07.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: 2026 EI rate outside Quebec",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "16a0e5aa0de4",
+      "value": "$1,123.07",
+      "context": "Employment Insurance outside Quebec, on the EI rates table , uses maximum insurable earnings of $68,900 in 2026, a rate of 1.63% and a maximum annual employee premium of $1,123.07.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: 2026 maximum employee EI premium",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "004b8b686f4e",
+      "value": "$1,572.30",
+      "context": "The employer premium on that row is $1,572.30.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: 2026 maximum employer EI premium",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "08e558cb538c",
+      "value": "$70,800,",
+      "context": "For 2027 the table shows $70,800, a rate of 1.64% and an employee maximum of $1,161.12.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: 2027 maximum insurable earnings",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "42abfc6f3df4",
+      "value": "1.64%",
+      "context": "For 2027 the table shows $70,800, a rate of 1.64% and an employee maximum of $1,161.12.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: 2027 EI rate",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "3e37f16cecf9",
+      "value": "$1,161.12",
+      "context": "For 2027 the table shows $70,800, a rate of 1.64% and an employee maximum of $1,161.12.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: 2027 maximum employee EI premium",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "ea084957fb20",
+      "value": "$3,500,",
+      "context": "On a salary under both ceilings, the employee amounts in this article are the annual rate times the base the CRA describes: pensionable earnings minus $3,500, times 5.95%, and insurable earnings times 1.63%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+      "sourceName": "CRA: 2026 CPP basic exemption",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "62eee5ba49db",
+      "value": "5.95%",
+      "context": "On a salary under both ceilings, the employee amounts in this article are the annual rate times the base the CRA describes: pensionable earnings minus $3,500, times 5.95%, and insurable earnings times 1.63%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+      "sourceName": "CRA: 2026 CPP rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "e05a825ce731",
+      "value": "1.63%",
+      "context": "On a salary under both ceilings, the employee amounts in this article are the annual rate times the base the CRA describes: pensionable earnings minus $3,500, times 5.95%, and insurable earnings times 1.63%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: 2026 EI rate outside Quebec",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "f081387786e9",
+      "value": "$37,487",
+      "context": "Under $37,487 there is no reduction.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit-overview/canada-child-benefit-we-calculate-your-ccb.html",
+      "sourceName": "CRA: CCB calculation, July 2025 to June 2026",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "109ec7c32cfa",
+      "value": "$81,222,",
+      "context": "From there up to $81,222, one eligible child is reduced by 7% of income over $37,487.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit-overview/canada-child-benefit-we-calculate-your-ccb.html",
+      "sourceName": "CRA: CCB calculation, July 2025 to June 2026",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "f8254ba4d0cf",
+      "value": "7%",
+      "context": "From there up to $81,222, one eligible child is reduced by 7% of income over $37,487.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit-overview/canada-child-benefit-we-calculate-your-ccb.html",
+      "sourceName": "CRA: CCB calculation, July 2025 to June 2026, one child",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "41c7d7002680",
+      "value": "$37,487",
+      "context": "From there up to $81,222, one eligible child is reduced by 7% of income over $37,487.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit-overview/canada-child-benefit-we-calculate-your-ccb.html",
+      "sourceName": "CRA: CCB calculation, July 2025 to June 2026",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "be8c3153b7ce",
+      "value": "13.5%",
+      "context": "Two eligible children are reduced by 13.5% of income over the same line.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit-overview/canada-child-benefit-we-calculate-your-ccb.html",
+      "sourceName": "CRA: CCB calculation, July 2025 to June 2026, two children",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "14e34413f00e",
+      "value": "$81,222,",
+      "context": "Above $81,222, the page uses a fixed dollar plus a further percentage: $3,061 plus 3.2% for one child, and $5,904 plus 5.7% for two.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit-overview/canada-child-benefit-we-calculate-your-ccb.html",
+      "sourceName": "CRA: CCB calculation, July 2025 to June 2026",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "2e11570a4025",
+      "value": "$3,061",
+      "context": "Above $81,222, the page uses a fixed dollar plus a further percentage: $3,061 plus 3.2% for one child, and $5,904 plus 5.7% for two.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit-overview/canada-child-benefit-we-calculate-your-ccb.html",
+      "sourceName": "CRA: CCB calculation, one child above the second threshold",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "e76c9a4a5cd2",
+      "value": "3.2%",
+      "context": "Above $81,222, the page uses a fixed dollar plus a further percentage: $3,061 plus 3.2% for one child, and $5,904 plus 5.7% for two.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit-overview/canada-child-benefit-we-calculate-your-ccb.html",
+      "sourceName": "CRA: CCB calculation, one child above the second threshold",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "b0798a07c08d",
+      "value": "$5,904",
+      "context": "Above $81,222, the page uses a fixed dollar plus a further percentage: $3,061 plus 3.2% for one child, and $5,904 plus 5.7% for two.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit-overview/canada-child-benefit-we-calculate-your-ccb.html",
+      "sourceName": "CRA: CCB calculation, two children above the second threshold",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "66eff277ce6a",
+      "value": "5.7%",
+      "context": "Above $81,222, the page uses a fixed dollar plus a further percentage: $3,061 plus 3.2% for one child, and $5,904 plus 5.7% for two.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit-overview/canada-child-benefit-we-calculate-your-ccb.html",
+      "sourceName": "CRA: CCB calculation, two children above the second threshold",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "3ed9bd328e4f",
+      "value": "July 1",
+      "context": "The indexation chart has a 2026 column for the Canada child benefit, and the page says child-benefit increases take effect on July 1.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA: indexation page, benefit increases on July 1",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "b3db06671521",
+      "value": "$38,237,",
+      "context": "In that column, phase-out begins at adjusted family net income of $38,237, the second threshold is $82,847, and the base phase-out amount for one eligible child is $3,123.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA: indexation chart, 2026 CCB column",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "3ea34de4e1ef",
+      "value": "$82,847,",
+      "context": "In that column, phase-out begins at adjusted family net income of $38,237, the second threshold is $82,847, and the base phase-out amount for one eligible child is $3,123.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA: indexation chart, 2026 CCB column",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "c2e88814acf2",
+      "value": "$3,123",
+      "context": "In that column, phase-out begins at adjusted family net income of $38,237, the second threshold is $82,847, and the base phase-out amount for one eligible child is $3,123.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA: indexation chart, 2026 CCB base phase-out, one child",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "42d85143ae40",
+      "value": "25%",
+      "context": "The groceries and essentials benefit overview says the Canada Groceries and Essentials Benefit replaced the GST/HST credit in July 2026, that the eligibility, payment calculation and structure are the same, and that a 25% increase in July 2026 remains for five years, from 2026 to 2031.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-groceries-essentials-benefit.html",
+      "sourceName": "CRA: groceries benefit overview, July 2026 increase",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "4575bbe04011",
+      "value": "$679",
+      "context": "Guide RC4210 says that for the 2025 base year, which is the payment period from July 2026 to June 2027, you could get up to $679 if you are single, $890 if you are married or have a common-law partner, and $234 for each child under 19.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4210/canada-groceries-essentials-benefit.html",
+      "sourceName": "CRA: RC4210, July 2026 to June 2027 single maximum",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "d7ceb18bd35a",
+      "value": "$890",
+      "context": "Guide RC4210 says that for the 2025 base year, which is the payment period from July 2026 to June 2027, you could get up to $679 if you are single, $890 if you are married or have a common-law partner, and $234 for each child under 19.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4210/canada-groceries-essentials-benefit.html",
+      "sourceName": "CRA: RC4210, July 2026 to June 2027 couple maximum",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "b8fa5a1d06e5",
+      "value": "$234",
+      "context": "Guide RC4210 says that for the 2025 base year, which is the payment period from July 2026 to June 2027, you could get up to $679 if you are single, $890 if you are married or have a common-law partner, and $234 for each child under 19.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4210/canada-groceries-essentials-benefit.html",
+      "sourceName": "CRA: RC4210 child amount; also the indexation single supplement",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "271009495765",
+      "value": "19",
+      "context": "Guide RC4210 says that for the 2025 base year, which is the payment period from July 2026 to June 2027, you could get up to $679 if you are single, $890 if you are married or have a common-law partner, and $234 for each child under 19.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4210/canada-groceries-essentials-benefit.html",
+      "sourceName": "CRA: RC4210, child under 19",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "6d2e49794b0b",
+      "value": "$445",
+      "context": "The indexation chart's 2026 column lists an adult maximum of $445 and a single supplement of $234.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA: indexation chart, 2026 adult maximum",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "3614df03e893",
+      "value": "$234",
+      "context": "The indexation chart's 2026 column lists an adult maximum of $445 and a single supplement of $234.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA: indexation chart, 2026 single supplement",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "93e24d90b299",
+      "value": "$679,",
+      "context": "Adding those two published figures gives $679, the single maximum in the guide.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4210/canada-groceries-essentials-benefit.html",
+      "sourceName": "CRA: RC4210, July 2026 to June 2027 single maximum",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "2003bd20d997",
+      "value": "$445",
+      "context": "Two times $445 is $890, the couple maximum.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA: indexation chart, 2026 adult maximum",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "63a870116b25",
+      "value": "$890,",
+      "context": "Two times $445 is $890, the couple maximum.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4210/canada-groceries-essentials-benefit.html",
+      "sourceName": "CRA: RC4210, July 2026 to June 2027 couple maximum",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "688f63b34ee9",
+      "value": "$46,432",
+      "context": "The chart says the credit begins to phase out at family net income of $46,432 in that 2026 column.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA: indexation chart, 2026 phase-out start",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "909c55bea962",
+      "value": "March 1, 2027",
+      "context": "The deadline it prints for contributing toward that 2026 deduction is March 1, 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-20800-rrsp-deduction.html",
+      "sourceName": "CRA: line 20800, 2026-return contribution deadline",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "890f100c2c1c",
+      "value": "$33,810",
+      "context": "The registered-plans limits table shows an RRSP dollar limit of $33,810 for 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "CRA: 2026 RRSP dollar limit",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "4bc4b10d46b1",
+      "value": "$8,245.92",
+      "context": "In the labelled Ontario example below, $8,245.92 of a $12,000 raise is left after the extra federal bracket tax, Ontario bracket tax, employee CPP and employee EI.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "12000 - 3754.08, also 45139.17 - 36893.25. Amount of the example raise left after the four items. model.py"
+      }
+    },
+    {
+      "id": "a3a54ddd9ecf",
+      "value": "$12,000",
+      "context": "In the labelled Ontario example below, $8,245.92 of a $12,000 raise is left after the extra federal bracket tax, Ontario bracket tax, employee CPP and employee EI.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration amount"
+      }
+    },
+    {
+      "id": "2a3487b6a7e7",
+      "value": "$3,754.08",
+      "context": "The other $3,754.08 is those four items.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "1906.01 + 938.47 + 714.00 + 195.60. Extra federal tax, Ontario tax, CPP and EI on the example raise. model.py"
+      }
+    },
+    {
+      "id": "98c04df7ff56",
+      "value": "$50,000",
+      "context": "It rises from $50,000 to $62,000 in the 2026 tax year, crossing both the Ontario line at $53,891 and the federal line at $58,523.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration amount"
+      }
+    },
+    {
+      "id": "bc29d180053f",
+      "value": "$62,000",
+      "context": "It rises from $50,000 to $62,000 in the 2026 tax year, crossing both the Ontario line at $53,891 and the federal line at $58,523.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration amount"
+      }
+    },
+    {
+      "id": "87a028862050",
+      "value": "$53,891",
+      "context": "It rises from $50,000 to $62,000 in the 2026 tax year, crossing both the Ontario line at $53,891 and the federal line at $58,523.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 Ontario rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "d3f1cb7cf776",
+      "value": "$58,523",
+      "context": "It rises from $50,000 to $62,000 in the 2026 tax year, crossing both the Ontario line at $53,891 and the federal line at $58,523.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "58043c58eeb1",
+      "value": "$12,000,",
+      "context": "Of the $12,000, $8,245.92 remains after the extra federal tax, Ontario bracket tax, employee CPP and employee EI.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration amount"
+      }
+    },
+    {
+      "id": "5120f20ae448",
+      "value": "$8,245.92",
+      "context": "Of the $12,000, $8,245.92 remains after the extra federal tax, Ontario bracket tax, employee CPP and employee EI.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "12000 - 3754.08, also 45139.17 - 36893.25. Amount of the example raise left after the four items. model.py"
+      }
+    },
+    {
+      "id": "e77561b2ed05",
+      "value": "$3,558",
+      "context": "Taxing the whole raise at the new bracket rates would have been $3,558 of income tax.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2460 + 1098, same myth total written without cents. model.py"
+      }
+    },
+    {
+      "id": "46704664c6ed",
+      "value": "$2,844.48",
+      "context": "The brackets actually add $2,844.48.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "1906.01 + 938.47. Extra federal plus Ontario bracket tax on the example raise. model.py"
+      }
+    },
+    {
+      "id": "7d914a7b2305",
+      "value": "$2,303.28",
+      "context": "The federal basic personal amount credit of $2,303.28 is the same at both salaries because both are under $181,440, so it does not change how much of the raise is kept.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "16452 * 0.14 = 2303.28. 2026 maximum basic personal amount times the 2026 first federal rate. model.py"
+      }
+    },
+    {
+      "id": "0b9ff9273eb1",
+      "value": "$181,440,",
+      "context": "The federal basic personal amount credit of $2,303.28 is the same at both salaries because both are under $181,440, so it does not change how much of the raise is kept.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "32d6b4889dde",
+      "value": "5.95%",
+      "context": "CPP uses 5.95% of earnings above $3,500.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+      "sourceName": "CRA: 2026 CPP rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "e6d235b796a3",
+      "value": "$3,500",
+      "context": "CPP uses 5.95% of earnings above $3,500.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+      "sourceName": "CRA: 2026 CPP basic exemption",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "e3e78b76453f",
+      "value": "1.63%",
+      "context": "EI uses 1.63% of earnings.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: 2026 EI rate outside Quebec",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "21b241d44e5d",
+      "value": "$50,000",
+      "context": "Item Salary $50,000 Salary $62,000 The $12,000 raise",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration amount"
+      }
+    },
+    {
+      "id": "8eb9711208b1",
+      "value": "$62,000",
+      "context": "Item Salary $50,000 Salary $62,000 The $12,000 raise",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration amount"
+      }
+    },
+    {
+      "id": "9c6f03259ecb",
+      "value": "$12,000",
+      "context": "Item Salary $50,000 Salary $62,000 The $12,000 raise",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration amount"
+      }
+    },
+    {
+      "id": "788bbc264f03",
+      "value": "$7,000.00",
+      "context": "Federal bracket tax $7,000.00 $8,906.01 $1,906.01",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "50000 * 0.14. Federal bracket tax on example $50,000. model.py"
+      }
+    },
+    {
+      "id": "496be247c10b",
+      "value": "$8,906.01",
+      "context": "Federal bracket tax $7,000.00 $8,906.01 $1,906.01",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "round(58523*0.14) + round(3477*0.205) = 8193.22 + 712.79. Federal bracket tax on example $62,000. model.py"
+      }
+    },
+    {
+      "id": "dff7a65fd345",
+      "value": "$1,906.01",
+      "context": "Federal bracket tax $7,000.00 $8,906.01 $1,906.01",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "8906.01 - 7000. Extra federal tax on the example raise. model.py"
+      }
+    },
+    {
+      "id": "a7d6b02c5cec",
+      "value": "$2,525.00",
+      "context": "Ontario bracket tax $2,525.00 $3,463.47 $938.47",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "50000 * 0.0505. Ontario bracket tax on example $50,000. model.py"
+      }
+    },
+    {
+      "id": "1c82f3c9d255",
+      "value": "$3,463.47",
+      "context": "Ontario bracket tax $2,525.00 $3,463.47 $938.47",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "round(53891*0.0505) + round(8109*0.0915) = 2721.50 + 741.97. Ontario bracket tax on example $62,000. model.py"
+      }
+    },
+    {
+      "id": "92b202b2ee1a",
+      "value": "$938.47",
+      "context": "Ontario bracket tax $2,525.00 $3,463.47 $938.47",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "3463.47 - 2525. Extra Ontario bracket tax on the example raise. model.py"
+      }
+    },
+    {
+      "id": "7a443311d7fc",
+      "value": "$2,766.75",
+      "context": "Employee CPP $2,766.75 $3,480.75 $714.00",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "(50000-3500)*0.0595. Employee CPP on example $50,000. model.py"
+      }
+    },
+    {
+      "id": "b13a2a1c47ac",
+      "value": "$3,480.75",
+      "context": "Employee CPP $2,766.75 $3,480.75 $714.00",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "(62000-3500)*0.0595. Employee CPP on example $62,000. model.py"
+      }
+    },
+    {
+      "id": "382af7fa7aa7",
+      "value": "$714.00",
+      "context": "Employee CPP $2,766.75 $3,480.75 $714.00",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "3480.75 - 2766.75. Extra employee CPP on the example raise. model.py"
+      }
+    },
+    {
+      "id": "eb9e1ae4d271",
+      "value": "$815.00",
+      "context": "Employee EI $815.00 $1,010.60 $195.60",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "50000 * 0.0163. Employee EI on example $50,000. model.py"
+      }
+    },
+    {
+      "id": "bc7d96793cf7",
+      "value": "$1,010.60",
+      "context": "Employee EI $815.00 $1,010.60 $195.60",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "62000 * 0.0163. Employee EI on example $62,000. model.py"
+      }
+    },
+    {
+      "id": "0ac239f35466",
+      "value": "$195.60",
+      "context": "Employee EI $815.00 $1,010.60 $195.60",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "1010.60 - 815. Extra employee EI on the example raise. model.py"
+      }
+    },
+    {
+      "id": "d0d27a150cd1",
+      "value": "$36,893.25",
+      "context": "Left after those four $36,893.25 $45,139.17 $8,245.92",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "50000 - 7000 - 2525 - 2766.75 - 815. model.py"
+      }
+    },
+    {
+      "id": "74b4dffec50f",
+      "value": "$45,139.17",
+      "context": "Left after those four $36,893.25 $45,139.17 $8,245.92",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "62000 - 8906.01 - 3463.47 - 3480.75 - 1010.60. model.py"
+      }
+    },
+    {
+      "id": "50dd885b8269",
+      "value": "$8,245.92",
+      "context": "Left after those four $36,893.25 $45,139.17 $8,245.92",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "12000 - 3754.08, also 45139.17 - 36893.25. Amount of the example raise left after the four items. model.py"
+      }
+    },
+    {
+      "id": "f06bbe7e5e8f",
+      "value": "$39,196.53",
+      "context": "Same four, after the federal basic personal amount credit $39,196.53 $47,442.45 $8,245.92",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "36893.25 + 2303.28. model.py"
+      }
+    },
+    {
+      "id": "f9b26519b467",
+      "value": "$47,442.45",
+      "context": "Same four, after the federal basic personal amount credit $39,196.53 $47,442.45 $8,245.92",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "45139.17 + 2303.28. model.py"
+      }
+    },
+    {
+      "id": "3db61f497647",
+      "value": "$8,245.92",
+      "context": "Same four, after the federal basic personal amount credit $39,196.53 $47,442.45 $8,245.92",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "12000 - 3754.08, also 45139.17 - 36893.25. Amount of the example raise left after the four items. model.py"
+      }
+    },
+    {
+      "id": "cab5ee761b67",
+      "value": "20.5%",
+      "context": "The raise is not taxed as one lump at 20.5% and 9.15%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "e08ae762ba1b",
+      "value": "9.15%",
+      "context": "The raise is not taxed as one lump at 20.5% and 9.15%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 Ontario rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "828b4593750c",
+      "value": "$12,000,",
+      "context": "Of the $12,000, $8,523 is still inside the 14% federal band (from $50,000 up to $58,523) and $3,477 is in the 20.5% band.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration amount"
+      }
+    },
+    {
+      "id": "6f2022bb335c",
+      "value": "$8,523",
+      "context": "Of the $12,000, $8,523 is still inside the 14% federal band (from $50,000 up to $58,523) and $3,477 is in the 20.5% band.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "58523 - 50000. Part of the example raise still inside the 14% federal band. model.py"
+      }
+    },
+    {
+      "id": "e56411ce4ec5",
+      "value": "14%",
+      "context": "Of the $12,000, $8,523 is still inside the 14% federal band (from $50,000 up to $58,523) and $3,477 is in the 20.5% band.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "c5181a289f05",
+      "value": "$50,000",
+      "context": "Of the $12,000, $8,523 is still inside the 14% federal band (from $50,000 up to $58,523) and $3,477 is in the 20.5% band.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration amount"
+      }
+    },
+    {
+      "id": "61c7e229838a",
+      "value": "$58,523",
+      "context": "Of the $12,000, $8,523 is still inside the 14% federal band (from $50,000 up to $58,523) and $3,477 is in the 20.5% band.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "1321a3db50e6",
+      "value": "$3,477",
+      "context": "Of the $12,000, $8,523 is still inside the 14% federal band (from $50,000 up to $58,523) and $3,477 is in the 20.5% band.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "62000 - 58523. Part of the example raise in the 20.5% federal band. model.py"
+      }
+    },
+    {
+      "id": "20f6c9622351",
+      "value": "20.5%",
+      "context": "Of the $12,000, $8,523 is still inside the 14% federal band (from $50,000 up to $58,523) and $3,477 is in the 20.5% band.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "071420d47ad5",
+      "value": "$1,193.22",
+      "context": "That is $1,193.22 plus $712.79, which is the $1,906.01 of extra federal tax.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "round(8523*0.14). model.py"
+      }
+    },
+    {
+      "id": "3bb8f4c4591c",
+      "value": "$712.79",
+      "context": "That is $1,193.22 plus $712.79, which is the $1,906.01 of extra federal tax.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "round(3477*0.205). model.py"
+      }
+    },
+    {
+      "id": "54516e721cfa",
+      "value": "$1,906.01",
+      "context": "That is $1,193.22 plus $712.79, which is the $1,906.01 of extra federal tax.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "8906.01 - 7000. Extra federal tax on the example raise. model.py"
+      }
+    },
+    {
+      "id": "3224765e82d4",
+      "value": "$3,891",
+      "context": "On the Ontario side, $3,891 is still inside the 5.05% band (from $50,000 up to $53,891) and $8,109 is in the 9.15% band.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "53891 - 50000. Part of the example raise still inside the 5.05% Ontario band. model.py"
+      }
+    },
+    {
+      "id": "a2f9bb525844",
+      "value": "5.05%",
+      "context": "On the Ontario side, $3,891 is still inside the 5.05% band (from $50,000 up to $53,891) and $8,109 is in the 9.15% band.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 Ontario rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "c20bab7b8211",
+      "value": "$50,000",
+      "context": "On the Ontario side, $3,891 is still inside the 5.05% band (from $50,000 up to $53,891) and $8,109 is in the 9.15% band.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration amount"
+      }
+    },
+    {
+      "id": "afef91beef84",
+      "value": "$53,891",
+      "context": "On the Ontario side, $3,891 is still inside the 5.05% band (from $50,000 up to $53,891) and $8,109 is in the 9.15% band.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 Ontario rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "9a0ded1962c0",
+      "value": "$8,109",
+      "context": "On the Ontario side, $3,891 is still inside the 5.05% band (from $50,000 up to $53,891) and $8,109 is in the 9.15% band.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "62000 - 53891. Part of the example raise in the 9.15% Ontario band. model.py"
+      }
+    },
+    {
+      "id": "c979fd54d1af",
+      "value": "9.15%",
+      "context": "On the Ontario side, $3,891 is still inside the 5.05% band (from $50,000 up to $53,891) and $8,109 is in the 9.15% band.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 Ontario rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "9a59d56ed3ff",
+      "value": "$196.50",
+      "context": "That is $196.50 plus $741.97, which is the $938.47 of extra Ontario tax.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "round(3891*0.0505). model.py"
+      }
+    },
+    {
+      "id": "340afc39df09",
+      "value": "$741.97",
+      "context": "That is $196.50 plus $741.97, which is the $938.47 of extra Ontario tax.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "round(8109*0.0915). model.py"
+      }
+    },
+    {
+      "id": "508cfebe3837",
+      "value": "$938.47",
+      "context": "That is $196.50 plus $741.97, which is the $938.47 of extra Ontario tax.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "3463.47 - 2525. Extra Ontario bracket tax on the example raise. model.py"
+      }
+    },
+    {
+      "id": "a908aa584cee",
+      "value": "$12,000",
+      "context": "If the whole $12,000 were taxed at the new rates, federal tax on the raise would be $2,460.00 and Ontario tax would be $1,098.00, together $3,558.00.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration amount"
+      }
+    },
+    {
+      "id": "295af62fe298",
+      "value": "$2,460.00",
+      "context": "If the whole $12,000 were taxed at the new rates, federal tax on the raise would be $2,460.00 and Ontario tax would be $1,098.00, together $3,558.00.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "round(12000*0.205). Myth federal tax if the whole raise were at 20.5%. model.py"
+      }
+    },
+    {
+      "id": "35e9dec9f6cc",
+      "value": "$1,098.00",
+      "context": "If the whole $12,000 were taxed at the new rates, federal tax on the raise would be $2,460.00 and Ontario tax would be $1,098.00, together $3,558.00.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "round(12000*0.0915). Myth Ontario tax if the whole raise were at 9.15%. model.py"
+      }
+    },
+    {
+      "id": "b0632e5c27f2",
+      "value": "$3,558.00",
+      "context": "If the whole $12,000 were taxed at the new rates, federal tax on the raise would be $2,460.00 and Ontario tax would be $1,098.00, together $3,558.00.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2460.00 + 1098.00. model.py"
+      }
+    },
+    {
+      "id": "6e4f0cf9287d",
+      "value": "$2,844.48",
+      "context": "The brackets charge $2,844.48.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "1906.01 + 938.47. Extra federal plus Ontario bracket tax on the example raise. model.py"
+      }
+    },
+    {
+      "id": "ba949390fbe3",
+      "value": "$713.52",
+      "context": "The difference, $713.52, is the tax the myth adds and the law does not.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "3558.00 - 2844.48. Tax the flat new rates would add and the brackets do not. model.py"
+      }
+    },
+    {
+      "id": "8313d301e77d",
+      "value": "$714.00",
+      "context": "CPP and EI still take $714.00 and $195.60, because this raise is below both ceilings.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "3480.75 - 2766.75. Extra employee CPP on the example raise. model.py"
+      }
+    },
+    {
+      "id": "d0e63442e9e8",
+      "value": "$195.60",
+      "context": "CPP and EI still take $714.00 and $195.60, because this raise is below both ceilings.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "1010.60 - 815. Extra employee EI on the example raise. model.py"
+      }
+    },
+    {
+      "id": "cf3015187059",
+      "value": "31.28%",
+      "context": "The all-in cost of the raise on this worksheet is 31.28% ($3,754.08 divided by $12,000).",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "3754.08 / 12000 = 0.31284, rounded to 31.28%. model.py"
+      }
+    },
+    {
+      "id": "0409c8409805",
+      "value": "$3,754.08",
+      "context": "The all-in cost of the raise on this worksheet is 31.28% ($3,754.08 divided by $12,000).",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "1906.01 + 938.47 + 714.00 + 195.60. Extra federal tax, Ontario tax, CPP and EI on the example raise. model.py"
+      }
+    },
+    {
+      "id": "11cb679ebaf3",
+      "value": "$12,000",
+      "context": "The all-in cost of the raise on this worksheet is 31.28% ($3,754.08 divided by $12,000).",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration amount"
+      }
+    },
+    {
+      "id": "0401602f07af",
+      "value": "$62,000,",
+      "context": "The marginal tax rate on the next dollar after $62,000, still below the ceilings, is 20.5% plus 9.15% plus 5.95% plus 1.63%, or 37.23%.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration amount"
+      }
+    },
+    {
+      "id": "ae737d7624f2",
+      "value": "20.5%",
+      "context": "The marginal tax rate on the next dollar after $62,000, still below the ceilings, is 20.5% plus 9.15% plus 5.95% plus 1.63%, or 37.23%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "9d324eb1a0b4",
+      "value": "9.15%",
+      "context": "The marginal tax rate on the next dollar after $62,000, still below the ceilings, is 20.5% plus 9.15% plus 5.95% plus 1.63%, or 37.23%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 Ontario rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "1adec504bd81",
+      "value": "5.95%",
+      "context": "The marginal tax rate on the next dollar after $62,000, still below the ceilings, is 20.5% plus 9.15% plus 5.95% plus 1.63%, or 37.23%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+      "sourceName": "CRA: 2026 CPP rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "902b8718e573",
+      "value": "1.63%",
+      "context": "The marginal tax rate on the next dollar after $62,000, still below the ceilings, is 20.5% plus 9.15% plus 5.95% plus 1.63%, or 37.23%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceName": "CRA: 2026 EI rate outside Quebec",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "0f675bd0611d",
+      "value": "37.23%",
+      "context": "The marginal tax rate on the next dollar after $62,000, still below the ceilings, is 20.5% plus 9.15% plus 5.95% plus 1.63%, or 37.23%.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "20.5 + 9.15 + 5.95 + 1.63 = 37.23. Marginal tax plus CPP plus EI on the next dollar after the example $62,000. model.py"
+      }
+    },
+    {
+      "id": "090932ca120e",
+      "value": "$2,000",
+      "context": "Illustration: Sam deducts $2,000 on the 2026 return",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration amount"
+      }
+    },
+    {
+      "id": "9b59a55b14dc",
+      "value": "$2,000",
+      "context": "The $2,000 is an example deduction, not a recommendation, and it is within the $33,810 dollar limit.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration amount"
+      }
+    },
+    {
+      "id": "d6ae4be07f95",
+      "value": "$33,810",
+      "context": "The $2,000 is an example deduction, not a recommendation, and it is within the $33,810 dollar limit.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "CRA: 2026 RRSP dollar limit",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "b520f03c52f7",
+      "value": "$62,000,",
+      "context": "At $62,000, the entire $2,000 sits above both thresholds, so it comes off the 20.5% federal slice and the 9.15% Ontario slice.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration amount"
+      }
+    },
+    {
+      "id": "b3278aaa8bef",
+      "value": "$2,000",
+      "context": "At $62,000, the entire $2,000 sits above both thresholds, so it comes off the 20.5% federal slice and the 9.15% Ontario slice.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration amount"
+      }
+    },
+    {
+      "id": "69f96542ed6a",
+      "value": "20.5%",
+      "context": "At $62,000, the entire $2,000 sits above both thresholds, so it comes off the 20.5% federal slice and the 9.15% Ontario slice.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "36c1e3a35ffb",
+      "value": "9.15%",
+      "context": "At $62,000, the entire $2,000 sits above both thresholds, so it comes off the 20.5% federal slice and the 9.15% Ontario slice.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 Ontario rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "a534e6a12bd1",
+      "value": "$410.00",
+      "context": "Federal bracket tax falls by $410.00.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "round(2000*0.205). Federal tax change if the example $2,000 deduction comes off the 20.5% slice. model.py"
+      }
+    },
+    {
+      "id": "f039670c976e",
+      "value": "$183.00",
+      "context": "Ontario bracket tax falls by $183.00.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "round(2000*0.0915). Ontario tax change if the example $2,000 deduction comes off the 9.15% slice. model.py"
+      }
+    },
+    {
+      "id": "9c5726b2b9d5",
+      "value": "$593.00",
+      "context": "Together that is $593.00 of bracket tax, before any Ontario surtax.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "410.00 + 183.00. model.py"
+      }
+    },
+    {
+      "id": "d201bd52602d",
+      "value": "$593.00",
+      "context": "It does not print Sam's $593.00.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "410.00 + 183.00. model.py"
+      }
+    },
+    {
+      "id": "8da93ed6fbd9",
+      "value": "20.5%",
+      "context": "The indexation page lists where the 20.5%, 26%, 29% and 33% federal brackets begin in 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "eec84441b59f",
+      "value": "26%",
+      "context": "The indexation page lists where the 20.5%, 26%, 29% and 33% federal brackets begin in 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "c6ce5278f45f",
+      "value": "29%",
+      "context": "The indexation page lists where the 20.5%, 26%, 29% and 33% federal brackets begin in 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "dc8b8e29789e",
+      "value": "33%",
+      "context": "The indexation page lists where the 20.5%, 26%, 29% and 33% federal brackets begin in 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 federal rates",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    }
+  ]
+}

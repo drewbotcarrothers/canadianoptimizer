@@ -202,7 +202,7 @@ const content = `<div class="container">
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/federal-tax-brackets/">Federal tax brackets</a> &middot; <a href="/blog/provincial-tax-rates/">Provincial tax rates</a> &middot; <a href="/blog/how-canadian-taxes-work/">How Canadian taxes work</a> &middot; <a href="/blog/canada-income-tax-calculator/">Income tax calculator</a> &middot; <a href="/blog/salary-after-tax-by-province-canada/">Salary after tax by province</a> &middot; <a href="/blog/bonus-tax-canada/">Bonus tax</a> &middot; <a href="/blog/quebec-abatement-canada/">Quebec abatement</a></p>
+    <p><strong>Related:</strong> <a href="/blog/raise-higher-tax-bracket-myth-canada/">Will a raise push you into a higher tax bracket?</a> &middot; <a href="/blog/federal-tax-brackets/">Federal tax brackets</a> &middot; <a href="/blog/provincial-tax-rates/">Provincial tax rates</a> &middot; <a href="/blog/how-canadian-taxes-work/">How Canadian taxes work</a> &middot; <a href="/blog/canada-income-tax-calculator/">Income tax calculator</a> &middot; <a href="/blog/salary-after-tax-by-province-canada/">Salary after tax by province</a> &middot; <a href="/blog/bonus-tax-canada/">Bonus tax</a> &middot; <a href="/blog/quebec-abatement-canada/">Quebec abatement</a></p>
 
     ${batchFooter(D, 'Taxes', disclaimer)}
 
