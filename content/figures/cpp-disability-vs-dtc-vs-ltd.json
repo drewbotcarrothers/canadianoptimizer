@@ -1,0 +1,1078 @@
+{
+  "slug": "cpp-disability-vs-dtc-vs-ltd",
+  "publishDate": "2026-12-14",
+  "figures": [
+    {
+      "id": "9a7eda0685db",
+      "value": "$610.46",
+      "context": "CPP disability, for 2026, is a basic $610.46 a month plus an amount tied to contributions, up to $1,741.20.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/benefit-amount.html",
+      "sourceName": "Service Canada: 2026 CPP disability amounts",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "22a8360ae655",
+      "value": "$1,741.20",
+      "context": "CPP disability, for 2026, is a basic $610.46 a month plus an amount tied to contributions, up to $1,741.20.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/benefit-amount.html",
+      "sourceName": "Service Canada: 2026 CPP disability amounts",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "6a08de6e40a1",
+      "value": "18",
+      "context": "You must be 18 to 65, unable to work any job regularly, and meet a contribution test.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/eligibility.html",
+      "sourceName": "Service Canada: CPP disability ages 18 to 65",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "ea4995ed41f4",
+      "value": "65",
+      "context": "You must be 18 to 65, unable to work any job regularly, and meet a contribution test.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/eligibility.html",
+      "sourceName": "Service Canada: CPP disability ages 18 to 65",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "0c563179ce5c",
+      "value": "$10,138",
+      "context": "The disability amount on a 2025 return is $10,138 on line 31600 if the CRA has approved Form T2201.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31600-disability-amount-self.html",
+      "sourceName": "CRA: line 31600, 2025 return",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "1a622fe8ac7c",
+      "value": "$10,341",
+      "context": "The indexation chart lists $10,341 for 2026 and $10,610 for 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA: indexation chart",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "662e65007aa8",
+      "value": "$10,610",
+      "context": "The indexation chart lists $10,341 for 2026 and $10,610 for 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA: indexation chart",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "6f6a0bb3285b",
+      "value": "120",
+      "context": "Service Canada aims to decide a CPP disability application in 120 calendar days, or 5 business days when it confirms a terminal illness.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/apply.html",
+      "sourceName": "Service Canada: decision aim, 120 calendar days",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "c01725db13e4",
+      "value": "$10,341",
+      "context": "The 2026 disability amount of $10,341 times the 14% federal rate is $1,447.74, this page's multiplication, not a figure the CRA prints as a refund.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA: indexation chart",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "bf02214399e6",
+      "value": "14%",
+      "context": "The 2026 disability amount of $10,341 times the 14% federal rate is $1,447.74, this page's multiplication, not a figure the CRA prints as a refund.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 first federal rate",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "de2a74f31596",
+      "value": "$1,447.74",
+      "context": "The 2026 disability amount of $10,341 times the 14% federal rate is $1,447.74, this page's multiplication, not a figure the CRA prints as a refund.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Recomputed in qa/figs/2026-12-14/checker-c/recheck.py on 2026-12-14 (half-up to the cent). Matched. Not the drafter's model.py. Formula: 10341 * 0.14 = 1447.74. The 2026 disability amount on the indexation chart times the 14% first federal rate on the 2026 rates page. recheck.py"
+      }
+    },
+    {
+      "id": "3993be119e67",
+      "value": "18",
+      "context": "Who qualifies Age 18 to 65, a disability that stops regular work at any job and is long-term or likely to cause death, plus a contribution test A medical practitioner certifies a severe and prolonged impairment.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/eligibility.html",
+      "sourceName": "Service Canada: CPP disability ages 18 to 65",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "705370e80bc2",
+      "value": "65",
+      "context": "Who qualifies Age 18 to 65, a disability that stops regular work at any job and is long-term or likely to cause death, plus a contribution test A medical practitioner certifies a severe and prolonged impairment.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/eligibility.html",
+      "sourceName": "Service Canada: CPP disability ages 18 to 65",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "befdc9da1e90",
+      "value": "120",
+      "context": "Aim is 120 calendar days Form T2201, digital or by mail.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/apply.html",
+      "sourceName": "Service Canada: decision aim, 120 calendar days",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "178e2efd5278",
+      "value": "$610.46",
+      "context": "For 2026 the basic monthly amount is $610.46 and the maximum monthly payment is $1,741.20.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/benefit-amount.html",
+      "sourceName": "Service Canada: 2026 CPP disability amounts",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "ce469f2d07be",
+      "value": "$1,741.20",
+      "context": "For 2026 the basic monthly amount is $610.46 and the maximum monthly payment is $1,741.20.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/benefit-amount.html",
+      "sourceName": "Service Canada: 2026 CPP disability amounts",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "1e3f51b78297",
+      "value": "18",
+      "context": "Age: between 18 and 65.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/eligibility.html",
+      "sourceName": "Service Canada: CPP disability ages 18 to 65",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "9d6c970597c9",
+      "value": "65",
+      "context": "Age: between 18 and 65.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/eligibility.html",
+      "sourceName": "Service Canada: CPP disability ages 18 to 65",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "380ce82534ec",
+      "value": "65",
+      "context": "Someone who recently turned 65 is still encouraged to apply because a retroactive payment may remain.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/eligibility.html",
+      "sourceName": "Service Canada: CPP disability ages 18 to 65",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "f22db7880122",
+      "value": "15",
+      "context": "Someone already on a CPP retirement pension for less than 15 months may still qualify.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/eligibility.html",
+      "sourceName": "Service Canada: 15 months on a retirement pension",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "7541b444074a",
+      "value": "15",
+      "context": "Someone on that pension for more than 15 months is pointed to the post-retirement disability benefit, and a disability application is also considered for that other payment.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/eligibility.html",
+      "sourceName": "Service Canada: 15 months on a retirement pension",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "5a5258d9e830",
+      "value": "25",
+      "context": "Enough means contributions in 4 of those 6 years, or in 3 of those 6 years with at least 25 years of contributions in total.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/eligibility.html",
+      "sourceName": "Service Canada: 25 years of contributions",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "f502fa3a579f",
+      "value": "$610.46",
+      "context": "The amount page splits the 2026 payment into the basic $610.46 and a further amount based on contributions.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/benefit-amount.html",
+      "sourceName": "Service Canada: 2026 CPP disability amounts",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "48dbb4cf1b50",
+      "value": "$1,741.20",
+      "context": "It prints the maximum of $1,741.20 and says neither the maximum nor an average is guaranteed.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/benefit-amount.html",
+      "sourceName": "Service Canada: 2026 CPP disability amounts",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "4dc4522d48ee",
+      "value": "$1,756.14",
+      "context": "A disability benefit combined with a survivor's pension has a maximum of $1,756.14 as of January 2026 on that page.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/benefit-amount.html",
+      "sourceName": "Service Canada: combined disability and survivor maximum, January 2026",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "96b5c50aad67",
+      "value": "16",
+      "context": "The line 11400 page , written for benefits received in 2025, puts the disability benefit in box 16 of the T4A(P).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-11400-cpp-qpp-benefits.html",
+      "sourceName": "CRA: line 11400, T4A(P) boxes for 2025 benefits",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "d00fd9d64f3f",
+      "value": "20",
+      "context": "That box is included in box 20.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-11400-cpp-qpp-benefits.html",
+      "sourceName": "CRA: line 11400, T4A(P) boxes for 2025 benefits",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "7bb89ea76649",
+      "value": "$7,400",
+      "context": "The receiving page says you must contact Service Canada once you earn over $7,400 before tax in 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/receive-benefits.html",
+      "sourceName": "Service Canada: 2026 earnings to report a return to work",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "6cb9380902f9",
+      "value": "15",
+      "context": "Volunteering or school that totals more than 15 hours a week for four months or longer has to be reported.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/receive-benefits.html",
+      "sourceName": "Service Canada: receiving CPP disability benefits",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Receive-benefits page: combined volunteering or school more than 15 hours a week for 4 months or longer must be reported."
+      }
+    },
+    {
+      "id": "b0f79fb1dad3",
+      "value": "90%",
+      "context": "The restriction is present all or almost all of the time, which the page interprets as generally at least 90%, and it has lasted or is expected to last at least 12 months.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/segments/tax-credits-deductions-persons-disabilities/disability-tax-credit/eligible-dtc.html",
+      "sourceName": "CRA: marked restriction, generally at least 90%",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "38f144ef6e97",
+      "value": "12",
+      "context": "The restriction is present all or almost all of the time, which the page interprets as generally at least 90%, and it has lasted or is expected to last at least 12 months.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/segments/tax-credits-deductions-persons-disabilities/disability-tax-credit/eligible-dtc.html",
+      "sourceName": "CRA: marked restriction expected to last 12 months",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "4879a134a4f9",
+      "value": "$10,138",
+      "context": "Line 31600 says that if you are approved, you may claim a disability amount of $10,138 on the 2025 return, plus up to $5,914 if you were under 18 at the end of 2025.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31600-disability-amount-self.html",
+      "sourceName": "CRA: line 31600, 2025 return",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "de84583e656c",
+      "value": "$5,914",
+      "context": "Line 31600 says that if you are approved, you may claim a disability amount of $10,138 on the 2025 return, plus up to $5,914 if you were under 18 at the end of 2025.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31600-disability-amount-self.html",
+      "sourceName": "CRA: line 31600, 2025 return",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "b338af5508ba",
+      "value": "18",
+      "context": "Line 31600 says that if you are approved, you may claim a disability amount of $10,138 on the 2025 return, plus up to $5,914 if you were under 18 at the end of 2025.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31600-disability-amount-self.html",
+      "sourceName": "CRA: line 31600, under 18 at the end of 2025",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "d19aa8af057e",
+      "value": "$10,341",
+      "context": "The indexation chart lists the disability amount as $10,341 for 2026 and $10,610 for 2027, and the supplement for children with disabilities as $6,032 for 2026 and $6,189 for 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA: indexation chart",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "7d685dd74ae0",
+      "value": "$10,610",
+      "context": "The indexation chart lists the disability amount as $10,341 for 2026 and $10,610 for 2027, and the supplement for children with disabilities as $6,032 for 2026 and $6,189 for 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA: indexation chart",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "2a3d28e40fad",
+      "value": "$6,032",
+      "context": "The indexation chart lists the disability amount as $10,341 for 2026 and $10,610 for 2027, and the supplement for children with disabilities as $6,032 for 2026 and $6,189 for 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA: indexation chart",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "695d2323edc2",
+      "value": "$6,189",
+      "context": "The indexation chart lists the disability amount as $10,341 for 2026 and $10,610 for 2027, and the supplement for children with disabilities as $6,032 for 2026 and $6,189 for 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA: indexation chart",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "7328ae4ca0fd",
+      "value": "14%",
+      "context": "The 2026 rates page puts the first federal rate at 14%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceName": "CRA: 2026 first federal rate",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "2e7422486230",
+      "value": "$1,447.74",
+      "context": "Multiplying the 2026 disability amount by that rate gives $1,447.74.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Recomputed in qa/figs/2026-12-14/checker-c/recheck.py on 2026-12-14 (half-up to the cent). Matched. Not the drafter's model.py. Formula: 10341 * 0.14 = 1447.74. The 2026 disability amount on the indexation chart times the 14% first federal rate on the 2026 rates page. recheck.py"
+      }
+    },
+    {
+      "id": "1a52dc0697cb",
+      "value": "$1,447.74",
+      "context": "It is not a cheque, and the CRA does not print $1,447.74 on the indexation chart.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Recomputed in qa/figs/2026-12-14/checker-c/recheck.py on 2026-12-14 (half-up to the cent). Matched. Not the drafter's model.py. Formula: 10341 * 0.14 = 1447.74. The 2026 disability amount on the indexation chart times the 14% first federal rate on the 2026 rates page. recheck.py"
+      }
+    },
+    {
+      "id": "cbb228fc6b8c",
+      "value": "60%",
+      "context": "The Financial Consumer Agency of Canada says disability insurance generally replaces between 60% and 85% of income, up to a maximum, for a specified time.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/insurance/disability.html",
+      "sourceName": "FCAC: disability insurance, general ranges",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "1113f0f8dcc0",
+      "value": "85%",
+      "context": "The Financial Consumer Agency of Canada says disability insurance generally replaces between 60% and 85% of income, up to a maximum, for a specified time.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/insurance/disability.html",
+      "sourceName": "FCAC: disability insurance, general ranges",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "e5d8adefb5a5",
+      "value": "60%",
+      "context": "It says most long-term plans replace 60% to 70% of normal income, and that long-term coverage generally begins when short-term disability, employer sick leave or EI sickness benefits end.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/insurance/disability.html",
+      "sourceName": "FCAC: disability insurance, general ranges",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "43879b4dc5fb",
+      "value": "70%",
+      "context": "It says most long-term plans replace 60% to 70% of normal income, and that long-term coverage generally begins when short-term disability, employer sick leave or EI sickness benefits end.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/insurance/disability.html",
+      "sourceName": "FCAC: disability insurance, general ranges",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "240f5a652670",
+      "value": "60%",
+      "context": "It also says that with more than one insurance plan, income usually will not be higher than 60% to 85% of regular pay, and that you should ask the insurer how that plan handles the offset.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/insurance/disability.html",
+      "sourceName": "FCAC: disability insurance, general ranges",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "2e10403c4c06",
+      "value": "85%",
+      "context": "It also says that with more than one insurance plan, income usually will not be higher than 60% to 85% of regular pay, and that you should ask the insurer how that plan handles the offset.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/insurance/disability.html",
+      "sourceName": "FCAC: disability insurance, general ranges",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "1da899f3dc94",
+      "value": "18",
+      "context": "The Canada Disability Benefit eligibility page says you must be 18 to 64, approved for the disability tax credit, a resident of Canada for tax purposes, and one of the listed immigration statuses, and that you and a spouse or partner must have filed the 2025 return to receive payments.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/disability/canada-disability-benefit/eligibility.html",
+      "sourceName": "Canada.ca: Canada Disability Benefit ages",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "daf8156103ee",
+      "value": "64",
+      "context": "The Canada Disability Benefit eligibility page says you must be 18 to 64, approved for the disability tax credit, a resident of Canada for tax purposes, and one of the listed immigration statuses, and that you and a spouse or partner must have filed the 2025 return to receive payments.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/disability/canada-disability-benefit/eligibility.html",
+      "sourceName": "Canada.ca: Canada Disability Benefit ages",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "801407375a6b",
+      "value": "18",
+      "context": "Someone under 18 can apply up to six months before turning 18.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/disability/canada-disability-benefit/eligibility.html",
+      "sourceName": "Canada.ca: Canada Disability Benefit eligibility",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "CDB eligibility page: someone under 18 may apply up to 6 months before the 18th birthday. Re-pointed off line 31600, which is the 2025 supplement age."
+      }
+    },
+    {
+      "id": "0b9e90af697d",
+      "value": "$204.20",
+      "context": "The amount page says that for July 2026 to June 2027 the maximum is $204.20 a month, that a single person has a working-income exemption of up to $10,210, and that a couple has a combined exemption of up to $14,294.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/disability/canada-disability-benefit/amount.html",
+      "sourceName": "Canada.ca: CDB maximum, July 2026 to June 2027",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "e03044091a39",
+      "value": "$10,210,",
+      "context": "The amount page says that for July 2026 to June 2027 the maximum is $204.20 a month, that a single person has a working-income exemption of up to $10,210, and that a couple has a combined exemption of up to $14,294.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/disability/canada-disability-benefit/amount.html",
+      "sourceName": "Canada.ca: CDB working-income exemption, July 2026 to June 2027",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "d8d342fe16fd",
+      "value": "$14,294",
+      "context": "The amount page says that for July 2026 to June 2027 the maximum is $204.20 a month, that a single person has a working-income exemption of up to $10,210, and that a couple has a combined exemption of up to $14,294.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/disability/canada-disability-benefit/amount.html",
+      "sourceName": "Canada.ca: CDB working-income exemption, July 2026 to June 2027",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "3919e00bd3a8",
+      "value": "$200",
+      "context": "The same page warns that its worked examples and the estimator are still on July 2025 to June 2026 data, when the maximum was $200 a month and the single exemption was $10,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/disability/canada-disability-benefit/amount.html",
+      "sourceName": "Canada.ca: CDB amount page, July 2025 to June 2026 examples still on the page",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "6e8f40c6b799",
+      "value": "$10,000",
+      "context": "The same page warns that its worked examples and the estimator are still on July 2025 to June 2026 data, when the maximum was $200 a month and the single exemption was $10,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/disability/canada-disability-benefit/amount.html",
+      "sourceName": "Canada.ca: CDB amount page, July 2025 to June 2026 examples still on the page",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "85062ef01c94",
+      "value": "$3,480",
+      "context": "The indexation chart lists a maximum child disability benefit of $3,480 in its 2026 column and $3,570 in its 2027 column, and a family-net-income line where that benefit starts to phase out.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA: indexation chart, child disability benefit 2026 column",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Indexation chart 2026 column, child disability benefit maximum."
+      }
+    },
+    {
+      "id": "e08733016752",
+      "value": "$3,570",
+      "context": "The indexation chart lists a maximum child disability benefit of $3,480 in its 2026 column and $3,570 in its 2027 column, and a family-net-income line where that benefit starts to phase out.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "CRA: indexation chart, child disability benefit 2027 column",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Indexation chart 2027 column, child disability benefit maximum."
+      }
+    },
+    {
+      "id": "a024aa93d831",
+      "value": "$3,411",
+      "context": "The child-benefit calculation page says Canada child benefit payments are not taxable, and it still walks through a child disability benefit maximum of $3,411 for July 2025 to June 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit-overview/canada-child-benefit-we-calculate-your-ccb.html",
+      "sourceName": "CRA: Canada child benefit calculation, July 2025 to June 2026",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Calculation page maximum for July 2025 to June 2026. Not the indexation chart's first link in the paragraph."
+      }
+    },
+    {
+      "id": "54c4492a00d9",
+      "value": "$175",
+      "context": "Service Canada pays up to $175 toward that form.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/apply.html",
+      "sourceName": "Service Canada: payment toward the medical form",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "c673b8d58ff8",
+      "value": "120",
+      "context": "The same page says the aim is a decision within 120 calendar days.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/apply.html",
+      "sourceName": "Service Canada: decision aim, 120 calendar days",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "5922829d7454",
+      "value": "90",
+      "context": "The after-you-apply page says you have 90 days from the date you receive the decision letter to ask for a reconsideration.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/after-apply.html",
+      "sourceName": "Service Canada: 90 days to ask for reconsideration",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "22427a1204a8",
+      "value": "90",
+      "context": "This page does not restate them beyond the 90 days the reconsideration page prints.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/after-apply.html",
+      "sourceName": "Service Canada: 90 days to ask for reconsideration",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "aca9dfe9f722",
+      "value": "$1,741.20",
+      "context": "Service Canada prints $1,741.20 a month, which includes a basic $610.46.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/benefit-amount.html",
+      "sourceName": "Service Canada: 2026 CPP disability amounts",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "b05531208c5a",
+      "value": "$610.46",
+      "context": "Service Canada prints $1,741.20 a month, which includes a basic $610.46.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/benefit-amount.html",
+      "sourceName": "Service Canada: 2026 CPP disability amounts",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "8d19d6c4fe33",
+      "value": "$1,756.14",
+      "context": "A combined disability benefit and survivor's pension is listed at $1,756.14 as of January 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/benefit-amount.html",
+      "sourceName": "Service Canada: combined disability and survivor maximum, January 2026",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "81a9ef55ccf6",
+      "value": "18",
+      "context": "It requires the disability tax credit, age 18 to 64, residence, a filed return, and one of the status tests on the eligibility page.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/disability/canada-disability-benefit/eligibility.html",
+      "sourceName": "Canada.ca: Canada Disability Benefit ages",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    },
+    {
+      "id": "3dc7312e171f",
+      "value": "64",
+      "context": "It requires the disability tax credit, age 18 to 64, residence, a filed return, and one of the status tests on the eligibility page.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/disability/canada-disability-benefit/eligibility.html",
+      "sourceName": "Canada.ca: Canada Disability Benefit ages",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Source page fetched 2026-12-14 states this value for the same item and the same year or benefit period."
+      }
+    }
+  ]
+}

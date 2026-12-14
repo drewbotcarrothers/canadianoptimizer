@@ -149,7 +149,7 @@ const content = `<div class="container">
         <a href="/ebooks/investing-guide/" class="cta-button">See the Canadian Investing Guide</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/us-withholding-tax-by-account-canada/">US withholding tax by account</a> &middot; <a href="/blog/buying-us-stocks-from-canada/">Buying US stocks from Canada</a> &middot; <a href="/blog/final-tax-return-deceased-canada/">The final return when someone dies</a> &middot; <a href="/blog/foreign-tax-credit-canada/">Foreign tax credit on Form T2209</a></p>
+    <p><strong>Related:</strong> <a href="/blog/us-citizen-living-in-canada-taxes/">U.S. citizens living in Canada: what to file on both sides</a> &middot; <a href="/blog/us-withholding-tax-by-account-canada/">US withholding tax by account</a> &middot; <a href="/blog/buying-us-stocks-from-canada/">Buying US stocks from Canada</a> &middot; <a href="/blog/final-tax-return-deceased-canada/">The final return when someone dies</a> &middot; <a href="/blog/foreign-tax-credit-canada/">Foreign tax credit on Form T2209</a></p>
 
     ${batchFooter(D, 'Investing', disclaimer)}
 

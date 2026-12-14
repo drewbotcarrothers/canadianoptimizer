@@ -164,7 +164,7 @@ const content = `<div class="container">
         <a href="/ebooks/insurance-guide/" class="cta-button">See the Insurance Guide</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/ei-caregiving-benefits-canada/">EI caregiving benefits: compassionate care versus family caregiver</a> &middot; <a href="/blog/maternity-parental-benefits-standard-vs-extended/">EI maternity and parental benefits: standard versus extended</a></p>
+    <p><strong>Related:</strong> <a href="/blog/cpp-disability-vs-dtc-vs-ltd/">CPP disability vs the disability tax credit vs long-term disability</a> &middot; <a href="/blog/ei-caregiving-benefits-canada/">EI caregiving benefits: compassionate care versus family caregiver</a> &middot; <a href="/blog/maternity-parental-benefits-standard-vs-extended/">EI maternity and parental benefits: standard versus extended</a></p>
 
     ${batchFooter(D, 'Insurance', disclaimer)}
 

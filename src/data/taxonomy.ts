@@ -583,8 +583,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "The guides in this hub explain how the layers stack, how to read take-home pay by province, why a bonus or severance cheque looks over-taxed at source and then settles on the return, and when the alternative minimum tax applies. Every rate is tied to the CRA or the province's own page for the tax year named, and the income tax calculator lets you run your own numbers.",
       "Read this hub before the account and credit hubs: once you know your marginal rate, the RRSP-versus-TFSA question and the value of each credit become arithmetic instead of opinion.",
     ],
-    decisions: ["What is my marginal tax rate in my province?", "How much of a raise or bonus do I actually keep?", "Why was so much withheld from my bonus or severance?", "Could the alternative minimum tax apply to me?", "What is the basic personal amount worth on my return?", "Does the Quebec abatement reduce my federal tax?"],
-    startHere: ["basic-personal-amount-canada", "quebec-abatement-canada", "federal-tax-brackets", "provincial-tax-rates", "canada-income-tax-calculator", "salary-after-tax-by-province-canada"],
+    decisions: ["Will a raise that crosses a bracket cut my take-home pay?", "What is my marginal tax rate in my province?", "How much of a raise or bonus do I actually keep?", "Why was so much withheld from my bonus or severance?", "Could the alternative minimum tax apply to me?", "What is the basic personal amount worth on my return?", "Does the Quebec abatement reduce my federal tax?"],
+    startHere: ["raise-higher-tax-bracket-myth-canada", "basic-personal-amount-canada", "quebec-abatement-canada", "federal-tax-brackets", "provincial-tax-rates", "canada-income-tax-calculator", "salary-after-tax-by-province-canada"],
   },
   "taxes/credits-deductions": {
     intro: [
@@ -610,8 +610,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "The guides in this hub walk through capital gains and how to calculate them, tax-efficient investing in taxable accounts, crypto (capital versus business income), and RSUs and stock options from an employer. Each rule is tied to the CRA page for the tax year named, with worked numbers so you can check your own situation.",
       "Reporting a sale on the return is covered in the CRA forms hub; account choice and asset location are covered in the Investing hub.",
     ],
-    decisions: ["How is a capital gain calculated and reported?", "How do I claim a foreign tax credit for tax paid abroad?", "How do I carry a net capital loss back or forward?", "Do I have to file Form T1135 for foreign property?", "How is interest on a GIC or savings account taxed, and when is a compound GIC reported?", "Does giving listed shares or fund units to charity zero the capital gain?", "Does selling a home within 365 days make the profit business income?", "How does the principal residence exemption work when I sell a home or a cottage?", "Does the lifetime capital gains exemption apply to this sale of shares or farm property?", "Which investments belong in a taxable account?", "How are my RSUs or stock options taxed?", "Is my crypto activity capital or business income?"],
-    startHere: ["foreign-tax-credit-canada", "lifetime-capital-gains-exemption-canada", "foreign-property-t1135-canada", "interest-income-tax-canada", "donating-securities-capital-gains-canada", "property-flipping-rule-canada", "capital-loss-carryforward-canada", "principal-residence-exemption-canada", "capital-gains-tax-canada", "tax-efficient-investing", "rsu-stock-options-tax-canada", "crypto-tax-canada"],
+    decisions: ["How is a capital gain calculated and reported?", "How do I claim a foreign tax credit for tax paid abroad?", "How do I carry a net capital loss back or forward?", "Do I have to file Form T1135 for foreign property?", "How is interest on a GIC or savings account taxed, and when is a compound GIC reported?", "Does giving listed shares or fund units to charity zero the capital gain?", "Does selling a home within 365 days make the profit business income?", "How does the principal residence exemption work when I sell a home or a cottage?", "Does the lifetime capital gains exemption apply to this sale of shares or farm property?", "Which investments belong in a taxable account?", "How is an employee stock purchase plan discount taxed?", "How are my RSUs or stock options taxed?", "Is my crypto activity capital or business income?"],
+    startHere: ["espp-canada-tax", "foreign-tax-credit-canada", "lifetime-capital-gains-exemption-canada", "foreign-property-t1135-canada", "interest-income-tax-canada", "donating-securities-capital-gains-canada", "property-flipping-rule-canada", "capital-loss-carryforward-canada", "principal-residence-exemption-canada", "capital-gains-tax-canada", "tax-efficient-investing", "rsu-stock-options-tax-canada", "crypto-tax-canada"],
   },
   "taxes/self-employed-business-tax": {
     intro: [
@@ -619,8 +619,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the self-employed tax guide, then the side-hustle guide if the business is small. The incorporation guides cover when a corporation pays off, salary versus dividends, and when a holding company earns its keep. Instalment and GST/HST rules are explained with the thresholds for the year named and linked to the CRA.",
       "Earning the income — rates, clients, registration — lives in the Earning More hubs; this hub prices that income after it exists.",
     ],
-    decisions: ["What can I deduct against business income?", "Do I have to register for GST/HST, and when?", "Do I owe quarterly instalments?", "Would incorporating, salary or dividends lower my tax?"],
-    startHere: ["gst-hst-registration-small-supplier-canada", "self-employed-tax-guide", "side-hustle-taxes-canada", "quarterly-tax-instalments", "should-you-incorporate", "salary-vs-dividends-incorporated-canada"],
+    decisions: ["What can I deduct against business income?", "How is income from Etsy, eBay, Shopify, or Amazon taxed?", "Do I have to register for GST/HST, and when?", "Do I owe quarterly instalments?", "Would incorporating, salary or dividends lower my tax?"],
+    startHere: ["online-seller-taxes-canada", "gst-hst-registration-small-supplier-canada", "self-employed-tax-guide", "side-hustle-taxes-canada", "quarterly-tax-instalments", "should-you-incorporate", "salary-vs-dividends-incorporated-canada"],
   },
   "taxes/life-events-estates": {
     intro: [
@@ -628,8 +628,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "This hub collects the guides that walk through each event in the order the CRA sees it: what changes, what to file, and what deadlines apply. Every rule links to the CRA page that sets it, and worked examples use clearly labelled illustration amounts so you can see the effect before it happens.",
       "If you are handling an estate, the CRA forms hub has the line-by-line guides for the returns; the Retirement estate hub covers wills, beneficiaries and probate.",
     ],
-    decisions: ["What changes on my return when I marry or become common-law?", "What changes when I separate or divorce, and which form do I use?", "How is income taxed when I retire?", "What tax is due when someone dies, and who files?", "Are gifts to family taxed or attributed back to me?", "What is departure tax when I stop being a resident of Canada, and which forms report the deemed sale?"],
-    startHere: ["departure-tax-canada", "separation-divorce-taxes-canada", "life-events-tax-implications", "retirement-income-planning", "common-law-taxes-benefits-canada"],
+    decisions: ["What changes on my return when I marry or become common-law?", "What changes when I separate or divorce, and which form do I use?", "How is income taxed when I retire?", "What tax is due when someone dies, and who files?", "Are gifts to family taxed or attributed back to me?", "What is departure tax when I stop being a resident of Canada, and which forms report the deemed sale?", "What does a U.S. citizen living in Canada file with the CRA and the IRS?", "How is a cottage taxed when you designate it, give it away, or die owning it?"],
+    startHere: ["us-citizen-living-in-canada-taxes", "cottage-tax-succession-canada", "departure-tax-canada", "separation-divorce-taxes-canada", "life-events-tax-implications", "retirement-income-planning", "common-law-taxes-benefits-canada"],
   },
   "taxes/filing-cra": {
     intro: [
@@ -664,8 +664,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the mortgage guide, then the decision you face now: the stress test if you're qualifying, fixed versus variable if you're choosing, the renewal guide if your term is ending, or prepayment versus investing if you have extra cash. Rules come from OSFI, CMHC and the Financial Consumer Agency of Canada, and calculators show the math on your own numbers.",
       "Mortgage rates change constantly, so guides show the method and label any rate used as a scenario, not an offer.",
     ],
-    decisions: ["Fixed or variable?", "Is a 30-year amortization worth it?", "How much do I qualify for under the stress test?", "Should I prepay or invest extra cash?", "Should I renew or switch lenders?", "Should I refinance the mortgage to consolidate other debt?"],
-    startHere: ["refinance-mortgage-debt-consolidation-canada", "mortgage-stress-test-canada", "fixed-vs-variable-mortgage-canada", "mortgage-renewal-strategy-canada", "mortgage-prepayment-calculator", "30-year-amortization-canada"],
+    decisions: ["Fixed or variable?", "Is a 30-year amortization worth it?", "How much do I qualify for under the stress test?", "Should I prepay or invest extra cash?", "Should I renew or switch lenders?", "Should I refinance the mortgage to consolidate other debt?", "Should I use a mortgage broker or the bank?", "Can I port my mortgage when I move?"],
+    startHere: ["mortgage-broker-vs-bank-canada", "mortgage-porting-canada", "refinance-mortgage-debt-consolidation-canada", "mortgage-stress-test-canada", "fixed-vs-variable-mortgage-canada", "mortgage-renewal-strategy-canada", "mortgage-prepayment-calculator", "30-year-amortization-canada"],
   },
   "real-estate/heloc-smith-manoeuvre": {
     intro: [
@@ -916,8 +916,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the needs analysis, then term versus whole life and the cost-by-age guide. The comparison guides cover mortgage insurance versus term, group versus personal coverage, and buying online versus through a broker. Product facts come from insurers' own pages with the date checked.",
       "Insurance needs change with your life; each guide says when to review coverage.",
     ],
-    decisions: ["Do I need life insurance, and how much?", "Term or permanent?", "Does universal life fit, or is term plus investing enough?", "Does a segregated fund belong beside my mutual funds?", "Group coverage or my own policy?", "Online insurer or broker?"],
-    startHere: ["life-insurance-need-analysis-canada", "term-vs-whole-life-insurance-canada", "universal-life-insurance-canada", "segregated-funds-canada", "term-life-insurance-cost-by-age-canada", "best-term-life-insurance-canada", "insurance-shopping-without-over-insuring-canada"],
+    decisions: ["Do I need life insurance, and how much?", "Term or permanent?", "Joint first-to-die, last-to-die, or two policies?", "Does universal life fit, or is term plus investing enough?", "Does a segregated fund belong beside my mutual funds?", "Group coverage or my own policy?", "Online insurer or broker?"],
+    startHere: ["life-insurance-need-analysis-canada", "term-vs-whole-life-insurance-canada", "joint-vs-individual-life-insurance-canada", "universal-life-insurance-canada", "segregated-funds-canada", "term-life-insurance-cost-by-age-canada", "best-term-life-insurance-canada", "insurance-shopping-without-over-insuring-canada"],
   },
   "insurance/income-protection": {
     intro: [
@@ -961,8 +961,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with overland flood if the question is which water event a policy or a disaster program pays, then condo insurance if the question is the corporation's policy versus yours. The coverage gaps guide is the wider map of dwelling, contents, liability, and rental exclusions. Rules below are from statutes and government pages with the date checked.",
       "Landlords should also read the landlords hub in Real Estate for the tax side of a rental.",
     ],
-    decisions: ["What does my home or tenant policy not cover?", "Does my policy cover overland flood, or only a burst pipe?", "Who pays the condo corporation's deductible?", "What changes if I rent out my place?"],
-    startHere: ["overland-flood-insurance-canada", "condo-insurance-canada", "home-tenant-insurance-coverage-gaps-canada"],
+    decisions: ["What does my home or tenant policy not cover?", "Does a homeowner policy cover a rental, or do I need landlord insurance?", "Does my policy cover overland flood, or only a burst pipe?", "Who pays the condo corporation's deductible?", "What changes if I rent out my place?"],
+    startHere: ["rental-property-insurance-canada", "overland-flood-insurance-canada", "condo-insurance-canada", "home-tenant-insurance-coverage-gaps-canada"],
   },
   "government-benefits/family-child": {
     intro: [
@@ -988,8 +988,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the disability tax credit guide, which explains Form T2201 and transfers, then the Canada Disability Benefit guide. Eligibility rules and amounts link to Canada.ca for the period named.",
       "Disability insurance through work or privately is covered in the Insurance hub for disability and critical illness.",
     ],
-    decisions: ["Do I qualify for the disability tax credit?", "How do I complete Form T2201?", "Am I eligible for the Canada Disability Benefit?", "Who qualifies for the CPP disability benefit, and how much is it?", "How much RDSP grant and bond can I get?"],
-    startHere: ["cpp-disability-benefit-canada", "disability-tax-credit-canada-guide", "canada-disability-benefit-guide", "rdsp-grants-bonds-canada"],
+    decisions: ["How do CPP disability, the disability tax credit and long-term disability differ?", "Do I qualify for the disability tax credit?", "How do I complete Form T2201?", "Am I eligible for the Canada Disability Benefit?", "Who qualifies for the CPP disability benefit, and how much is it?", "How much RDSP grant and bond can I get?"],
+    startHere: ["cpp-disability-vs-dtc-vs-ltd", "cpp-disability-benefit-canada", "disability-tax-credit-canada-guide", "canada-disability-benefit-guide", "rdsp-grants-bonds-canada"],
   },
   "government-benefits/employment-insurance": {
     intro: [

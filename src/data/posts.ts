@@ -37,6 +37,7 @@ import { batch20261210Posts } from './nov2026/batch-2026-12-10';
 import { batch20261211Posts } from './nov2026/batch-2026-12-11';
 import { batch20261212Posts } from './nov2026/batch-2026-12-12';
 import { batch20261213Posts } from './nov2026/batch-2026-12-13';
+import { batch20261214Posts } from './nov2026/batch-2026-12-14';
 import { batch20261205Posts } from './nov2026/batch-2026-12-05';
 import { batch20261206Posts } from './nov2026/batch-2026-12-06';
 
@@ -4650,7 +4651,7 @@ const allPosts: BlogPostRecord[] = [
 <a href="/ebooks/tax-guide/" class="cta-button">See the Tax Guide</a>
 </div>
 
-<p><strong>Related:</strong> <a href="/blog/basic-personal-amount-canada/">Basic personal amount: 2026 federal and provincial amounts</a> &middot; <a href="/blog/quebec-abatement-canada/">Quebec abatement: why Quebec residents pay less federal tax</a> &middot; <a href="/blog/provincial-tax-rates/">Provincial tax rates</a> &middot; <a href="/blog/canada-income-tax-calculator/">Income tax calculator</a></p>
+<p><strong>Related:</strong> <a href="/blog/raise-higher-tax-bracket-myth-canada/">Will a raise push you into a higher tax bracket?</a> &middot; <a href="/blog/basic-personal-amount-canada/">Basic personal amount: 2026 federal and provincial amounts</a> &middot; <a href="/blog/quebec-abatement-canada/">Quebec abatement: why Quebec residents pay less federal tax</a> &middot; <a href="/blog/provincial-tax-rates/">Provincial tax rates</a> &middot; <a href="/blog/canada-income-tax-calculator/">Income tax calculator</a></p>
 
 <div class="article-footer">
 <p><strong>Disclaimer:</strong> This guide is for general education and is not financial, legal or tax advice. The examples are illustrations that use federal tax and the basic personal amount only, not a forecast for your situation. The 2027 figures come from the CRA's payroll formulas, which reflect proposed changes as if enacted. Check your own numbers with the CRA or a qualified professional before you act.</p>
@@ -6042,7 +6043,7 @@ const allPosts: BlogPostRecord[] = [
             <a href="https://canadianoptimizer.com/ebooks/" class="cta-button">Download the Ebook</a>
         </div>
 
-    <p><strong>Related:</strong> <a href="/blog/basic-personal-amount-canada/">Basic personal amount: 2026 federal and provincial amounts</a> &middot; <a href="/blog/quebec-abatement-canada/">Quebec abatement: why Quebec residents pay less federal tax</a> &middot; <a href="/blog/federal-tax-brackets/">Federal tax brackets</a> &middot; <a href="/blog/salary-after-tax-by-province-canada/">Salary after tax by province</a></p>
+    <p><strong>Related:</strong> <a href="/blog/raise-higher-tax-bracket-myth-canada/">Will a raise push you into a higher tax bracket?</a> &middot; <a href="/blog/basic-personal-amount-canada/">Basic personal amount: 2026 federal and provincial amounts</a> &middot; <a href="/blog/quebec-abatement-canada/">Quebec abatement: why Quebec residents pay less federal tax</a> &middot; <a href="/blog/federal-tax-brackets/">Federal tax brackets</a> &middot; <a href="/blog/salary-after-tax-by-province-canada/">Salary after tax by province</a></p>
 
     <div class="article-footer">
         <div class="author-info">
@@ -6416,7 +6417,7 @@ const allPosts: BlogPostRecord[] = [
             <a href="https://canadianoptimizer.com/ebooks/" class="cta-button">Get the Free Ebook</a>
         </div>
 
-    <p><strong>Related:</strong> <a href="/blog/basic-personal-amount-canada/">Basic personal amount: 2026 federal and provincial amounts</a> &middot; <a href="/blog/quebec-abatement-canada/">Quebec abatement: why Quebec residents pay less federal tax</a> &middot; <a href="/blog/federal-tax-brackets/">Federal tax brackets</a> &middot; <a href="/blog/provincial-tax-rates/">Provincial tax rates</a></p>
+    <p><strong>Related:</strong> <a href="/blog/raise-higher-tax-bracket-myth-canada/">Will a raise push you into a higher tax bracket?</a> &middot; <a href="/blog/basic-personal-amount-canada/">Basic personal amount: 2026 federal and provincial amounts</a> &middot; <a href="/blog/quebec-abatement-canada/">Quebec abatement: why Quebec residents pay less federal tax</a> &middot; <a href="/blog/federal-tax-brackets/">Federal tax brackets</a> &middot; <a href="/blog/provincial-tax-rates/">Provincial tax rates</a></p>
 
     <div class="article-footer">
         <div class="footer-content">
@@ -20104,7 +20105,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
 <a class="cta-button" href="https://canadianoptimizer.com/ebooks/">Get the Free Ebook →</a>
 </div>
 
-    <p><strong>Related:</strong> <a href="/blog/rrsp-at-death-canada/">What happens to your RRSP or RRIF when you die</a> &middot; <a href="/blog/executor-duties-canada/">Executor duties in Canada</a> &middot; <a href="/blog/power-of-attorney-canada-guide/">Power of attorney by province</a></p>
+    <p><strong>Related:</strong> <a href="/blog/rrsp-at-death-canada/">What happens to your RRSP or RRIF when you die</a> &middot; <a href="/blog/executor-duties-canada/">Executor duties in Canada</a> &middot; <a href="/blog/power-of-attorney-canada-guide/">Power of attorney by province</a> &middot; <a href="/blog/joint-vs-individual-life-insurance-canada/">Joint vs individual life insurance: first-to-die, last-to-die, or two policies</a></p>
 
 <div class="article-footer">
 <p><strong>Disclaimer:</strong> This guide is for informational purposes only and does not constitute financial, legal, or tax advice. Canadian retirement rules are complex and subject to change. Always consult with a qualified financial planner or tax professional before making major retirement decisions.</p>
@@ -23039,7 +23040,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/universal-life-insurance-canada/">Universal life: when the flexible permanent contract fits</a> &middot; <a href="/blog/segregated-funds-canada/">Segregated funds: guarantees versus a mutual fund</a> &middot; <a href="/blog/term-vs-whole-life-insurance-canada/">Term versus whole life</a> &middot; <a href="/blog/corporate-owned-life-insurance-canada/">Corporate-owned life insurance</a></p>
+    <p><strong>Related:</strong> <a href="/blog/universal-life-insurance-canada/">Universal life: when the flexible permanent contract fits</a> &middot; <a href="/blog/segregated-funds-canada/">Segregated funds: guarantees versus a mutual fund</a> &middot; <a href="/blog/term-vs-whole-life-insurance-canada/">Term versus whole life</a> &middot; <a href="/blog/corporate-owned-life-insurance-canada/">Corporate-owned life insurance</a> &middot; <a href="/blog/joint-vs-individual-life-insurance-canada/">Joint vs individual life insurance: first-to-die, last-to-die, or two policies</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about how to estimate a Canadian life insurance need. It is not insurance, tax, legal, or financial advice, and it is not a recommendation to buy a policy or a face amount. CPP survivor benefits, the death-benefit cap, contract definitions, and provincial family law change. Every dollar figure in the worked example is illustrative. It is not your spending, not a discount rate you are entitled to earn, and not a premium. Have a licensed life insurance advisor and, where the estate is involved, a lawyer review the design before you apply.</p>
@@ -23166,7 +23167,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/universal-life-insurance-canada/">Universal life: the investment account, the exempt test and Assuris</a> &middot; <a href="/blog/segregated-funds-canada/">Segregated funds: guarantees, fees and creditor protection</a> &middot; <a href="/blog/life-insurance-need-analysis-canada/">How much life insurance you need</a> &middot; <a href="/blog/corporate-owned-life-insurance-canada/">Corporate-owned life insurance</a></p>
+    <p><strong>Related:</strong> <a href="/blog/universal-life-insurance-canada/">Universal life: the investment account, the exempt test and Assuris</a> &middot; <a href="/blog/segregated-funds-canada/">Segregated funds: guarantees, fees and creditor protection</a> &middot; <a href="/blog/life-insurance-need-analysis-canada/">How much life insurance you need</a> &middot; <a href="/blog/corporate-owned-life-insurance-canada/">Corporate-owned life insurance</a> &middot; <a href="/blog/joint-vs-individual-life-insurance-canada/">Joint vs individual life insurance: first-to-die or last-to-die</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about term and permanent life insurance in Canada. It is not insurance, tax, or investment advice, and it is not a recommendation to buy, convert, or cancel a policy. Contract features, dividend scales, exempt-test status, and premiums differ by insurer and by your health. Nothing here is a premium, a cash value, or a projected return. Have a licensed advisor walk you through the specimen contract and the guaranteed columns before you apply or convert.</p>
@@ -23553,7 +23554,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/overland-flood-insurance-canada/">Overland flood insurance in Canada: what's covered and what isn't</a> &middot; <a href="/blog/condo-insurance-canada/">Condo insurance in Canada: corporation policy versus yours</a></p>
+    <p><strong>Related:</strong> <a href="/blog/overland-flood-insurance-canada/">Overland flood insurance in Canada: what's covered and what isn't</a> &middot; <a href="/blog/condo-insurance-canada/">Condo insurance in Canada: corporation policy versus yours</a> &middot; <a href="/blog/rental-property-insurance-canada/">Landlord insurance: what a home policy does not cover on a rental</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about common gaps in Canadian home, tenant, condo, and landlord policies. It is not insurance, legal, or tax advice, and it is not a quote or a recommendation of any insurer. Wordings, deductibles, flood eligibility, and condo declarations differ. Dollar examples are illustrative patterns, not rebuild costs, deductibles, or premiums. Read your policy and the declarations page, and have a licensed broker confirm endorsements before you rely on them.</p>
@@ -24930,7 +24931,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/home-accessibility-tax-credit-canada/">Home accessibility tax credit: what qualifies and what the cap is worth</a> &middot; <a href="/blog/child-disability-benefit-canada/">Child disability benefit: who gets it and how much it pays</a> &middot; <a href="/blog/rdsp-grants-bonds-canada/">RDSP grants and bonds: how to get the most government money</a> &middot; <a href="/blog/canada-caregiver-credit-canada/">Canada caregiver credit: who qualifies and how much you can claim</a> &middot; <a href="/blog/child-care-expense-deduction-canada/">Child care expense deduction: limits, who claims and what counts</a> &middot; <a href="/blog/ei-caregiving-benefits-canada/">EI caregiving benefits: compassionate care vs family caregiver</a> &middot; <a href="/blog/cpp-disability-benefit-canada/">CPP disability benefit: who qualifies, how much and how to apply</a></p>
+    <p><strong>Related:</strong> <a href="/blog/cpp-disability-vs-dtc-vs-ltd/">CPP disability vs the disability tax credit vs long-term disability</a> &middot; <a href="/blog/home-accessibility-tax-credit-canada/">Home accessibility tax credit: what qualifies and what the cap is worth</a> &middot; <a href="/blog/child-disability-benefit-canada/">Child disability benefit: who gets it and how much it pays</a> &middot; <a href="/blog/rdsp-grants-bonds-canada/">RDSP grants and bonds: how to get the most government money</a> &middot; <a href="/blog/canada-caregiver-credit-canada/">Canada caregiver credit: who qualifies and how much you can claim</a> &middot; <a href="/blog/child-care-expense-deduction-canada/">Child care expense deduction: limits, who claims and what counts</a> &middot; <a href="/blog/ei-caregiving-benefits-canada/">EI caregiving benefits: compassionate care vs family caregiver</a> &middot; <a href="/blog/cpp-disability-benefit-canada/">CPP disability benefit: who qualifies, how much and how to apply</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about the Disability Tax Credit and the RDSP it unlocks. It is not tax, medical, or legal advice, and it is not a statement that any condition qualifies. Form questions, therapy-hour tests, grant tables, and age cut-offs change. No grant dollar amount is stated here. Have the current T2201 completed by a qualified practitioner and confirm RDSP figures with the issuer and ESDC before you contribute or withdraw.</p>
@@ -26887,6 +26888,8 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/espp-canada-tax/">Employee stock purchase plans: how the discount is taxed</a> &middot; <a href="/blog/t5008-slip-cost-base-canada/">T5008 slip and cost base</a> &middot; <a href="/blog/quarterly-tax-instalments/">Quarterly tax instalments</a> &middot; <a href="/blog/capital-gains-tax-canada/">Capital gains tax</a></p>
+
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about employer equity for Canadian residents. It is not tax, securities, or employment advice. Grant terms, the stock-option deduction, CCPC deferral, withholding, foreign tax credits, and alternative minimum tax depend on the plan and the year. No withholding rate, deduction cap, or share value here is a current figure. The vest example is an illustration. Confirm the agreement with the issuer and the tax result with a CPA before you exercise, contribute shares in kind, or file.</p>
         <div class="footer-note">Published: September 19, 2026 | Category: Taxes | Author: Andrew</div>
@@ -27521,6 +27524,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
   ...batch20261211Posts,
   ...batch20261212Posts,
   ...batch20261213Posts,
+  ...batch20261214Posts,
   ...batch20261205Posts,
   ...batch20261206Posts,
 

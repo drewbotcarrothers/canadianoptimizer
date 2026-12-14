@@ -301,7 +301,7 @@ const earningMoreClusterPostsRaw: EarningPost[] = [
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/gst-hst-registration-small-supplier-canada/">GST/HST registration and the $30,000 small-supplier rule</a> &middot; <a href="/blog/rideshare-delivery-driver-taxes-canada/">Rideshare and delivery taxes</a> &middot; <a href="/blog/self-employed-tax-guide/">Self-employed tax guide</a> &middot; <a href="/blog/quarterly-tax-instalments/">Quarterly tax instalments</a> &middot; <a href="/blog/t4a-slip-explained-canada/">T4A slip: fees for services and commissions</a> &middot; <a href="/blog/influencer-gifts-free-products-tax-canada/">When free products are taxable for influencers</a> &middot; <a href="/blog/w-8ben-form-canadians/">W-8BEN for Canadians paid by US platforms</a> &middot; <a href="/category/taxes/">All tax guides</a></p>
+    <p><strong>Related:</strong> <a href="/blog/gst-hst-registration-small-supplier-canada/">GST/HST registration and the $30,000 small-supplier rule</a> &middot; <a href="/blog/rideshare-delivery-driver-taxes-canada/">Rideshare and delivery taxes</a> &middot; <a href="/blog/self-employed-tax-guide/">Self-employed tax guide</a> &middot; <a href="/blog/quarterly-tax-instalments/">Quarterly tax instalments</a> &middot; <a href="/blog/t4a-slip-explained-canada/">T4A slip: fees for services and commissions</a> &middot; <a href="/blog/influencer-gifts-free-products-tax-canada/">When free products are taxable for influencers</a> &middot; <a href="/blog/w-8ben-form-canadians/">W-8BEN for Canadians paid by US platforms</a> &middot; <a href="/blog/online-seller-taxes-canada/">Selling online in Canada: Etsy, eBay, Shopify and Amazon tax</a> &middot; <a href="/category/taxes/">All tax guides</a></p>
 
     ${footer.replace(
       'Published: October 3, 2026 | Category: Earning More',
@@ -512,6 +512,8 @@ const earningMoreClusterPostsRaw: EarningPost[] = [
         <p>Employment amount, medical expenses, and donations move the bill. The 2026 tax guide is the credit list this table refused to invent.</p>
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
+
+    <p><strong>Related:</strong> <a href="/blog/raise-higher-tax-bracket-myth-canada/">Will a raise push you into a higher tax bracket?</a> &middot; <a href="/blog/federal-tax-brackets/">Federal tax brackets</a> &middot; <a href="/blog/provincial-tax-rates/">Provincial tax rates</a> &middot; <a href="/blog/bonus-tax-canada/">Bonus tax in Canada</a> &middot; <a href="/blog/basic-personal-amount-canada/">Basic personal amount</a></p>
 
     ${footer.replace(
       'Published: October 3, 2026 | Category: Earning More',

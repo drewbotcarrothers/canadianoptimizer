@@ -163,6 +163,8 @@ const content = `<div class="container">
         <a href="/ebooks/insurance-guide/" class="cta-button">Get the Insurance Guide — $29 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/joint-vs-individual-life-insurance-canada/">Joint vs individual life insurance: first-to-die, last-to-die, or two policies</a> &middot; <a href="/blog/term-vs-whole-life-insurance-canada/">Term versus whole life</a> &middot; <a href="/blog/life-insurance-need-analysis-canada/">How much life insurance you need</a></p>
+
     ${batchFooter(D, 'Insurance', disclaimer)}
 
 </div>`;

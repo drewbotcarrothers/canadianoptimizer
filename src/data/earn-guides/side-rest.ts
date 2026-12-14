@@ -137,6 +137,8 @@ export const marketplaceContent = `<div class="container">
 
     ${cta('Next step: if the sales are a business, run a sample profit through the income tax calculator before you spend it. The 2026 tax guide covers a T2125 sitting next to a job.')}
 
+    <p><strong>Related:</strong> <a href="/blog/online-seller-taxes-canada/">Selling online in Canada: Etsy, eBay, Shopify and Amazon tax</a> &middot; <a href="/blog/platform-reporting-rules-canada/">When Etsy or eBay has to report you</a> &middot; <a href="/blog/reselling-flipping-canada/">Reselling and flipping</a> &middot; <a href="/blog/side-hustle-taxes-canada/">Side-hustle taxes</a></p>
+
     ${footer}
 </div>`;
 
@@ -282,7 +284,7 @@ export const platformContent = `<div class="container">
 
     ${cta('Next step: report the profit, not the slip, and check the tax with the income tax calculator. The 2026 tax guide is the longer version of a year with platform income and a job.')}
 
-    <p><strong>Related:</strong> <a href="/blog/w-8ben-form-canadians/">W-8BEN for Canadians paid by US platforms</a> &middot; <a href="/blog/influencer-gifts-free-products-tax-canada/">When free products are taxable for influencers</a> &middot; <a href="/blog/content-creator-income-canada/">Creator income, sponsorships and perks</a> &middot; <a href="/blog/short-term-rental-income-tax-canada/">Airbnb income tax: rules, deductions and the denial</a></p>
+    <p><strong>Related:</strong> <a href="/blog/w-8ben-form-canadians/">W-8BEN for Canadians paid by US platforms</a> &middot; <a href="/blog/influencer-gifts-free-products-tax-canada/">When free products are taxable for influencers</a> &middot; <a href="/blog/content-creator-income-canada/">Creator income, sponsorships and perks</a> &middot; <a href="/blog/short-term-rental-income-tax-canada/">Airbnb income tax: rules, deductions and the denial</a> &middot; <a href="/blog/online-seller-taxes-canada/">Selling online in Canada: Etsy, eBay, Shopify and Amazon tax</a></p>
 
     ${footer}
 </div>`;
@@ -426,6 +428,8 @@ export const resellContent = `<div class="container">
     ])}
 
     ${cta('Next step: once a month of flips is real, separate the profit from the float you need to buy the next item, and estimate tax in the calculator. The 2026 tax guide is the T2125 walkthrough.')}
+
+    <p><strong>Related:</strong> <a href="/blog/online-seller-taxes-canada/">Selling online in Canada: Etsy, eBay, Shopify and Amazon tax</a> &middot; <a href="/blog/facebook-marketplace-tax-canada/">Facebook Marketplace tax</a> &middot; <a href="/blog/platform-reporting-rules-canada/">Platform reporting rules</a> &middot; <a href="/blog/side-hustle-taxes-canada/">Side-hustle taxes</a></p>
 
     ${footer}
 </div>`;

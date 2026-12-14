@@ -213,7 +213,7 @@ export const realEstateClusterPosts: EstatePost[] = [
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/minimum-down-payment-canada/">Minimum down payment in Canada: the 5/10/20 rule</a> &middot; <a href="/blog/mortgage-pre-approval-canada/">Mortgage pre-approval: what it locks, and what it does not</a></p>
+    <p><strong>Related:</strong> <a href="/blog/minimum-down-payment-canada/">Minimum down payment in Canada: the 5/10/20 rule</a> &middot; <a href="/blog/mortgage-pre-approval-canada/">Mortgage pre-approval: what it locks, and what it does not</a> &middot; <a href="/blog/mortgage-broker-vs-bank-canada/">Mortgage broker vs bank: who pays, and what to ask</a> &middot; <a href="/blog/mortgage-porting-canada/">Porting a mortgage: keep the rate when you move</a></p>
 
     ${footer(published)}
 
@@ -441,7 +441,7 @@ export const realEstateClusterPosts: EstatePost[] = [
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/refinance-mortgage-debt-consolidation-canada/">Refinance a mortgage to consolidate debt: the 80% limit</a> &middot; <a href="/blog/30-year-amortization-canada/">25 vs 30-year mortgage amortization: the real cost</a></p>
+    <p><strong>Related:</strong> <a href="/blog/refinance-mortgage-debt-consolidation-canada/">Refinance a mortgage to consolidate debt: the 80% limit</a> &middot; <a href="/blog/30-year-amortization-canada/">25 vs 30-year mortgage amortization: the real cost</a> &middot; <a href="/blog/mortgage-broker-vs-bank-canada/">Mortgage broker vs bank: who pays, and what to ask</a> &middot; <a href="/blog/mortgage-porting-canada/">Porting a mortgage: keep the rate when you move</a></p>
 
     ${footer(published)}
 
@@ -933,6 +933,8 @@ export const realEstateClusterPosts: EstatePost[] = [
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/mortgage-broker-vs-bank-canada/">Mortgage broker vs bank: who pays, and what to ask</a> &middot; <a href="/blog/mortgage-porting-canada/">Porting a mortgage: keep the rate when you move</a></p>
+
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about fixed and variable Canadian mortgages as of October 16, 2026. It is not a mortgage offer, a rate quote, or tax, credit, or legal advice. Contract rates, posted rates, penalties, and program limits change, and they depend on the commitment. Official figures are tied to the Bank of Canada, OSFI, CMHC, the Department of Finance, FCAC, TD, or FSRA and were reviewed on October 16, 2026. Dollar payments that use an assumed contract rate are labelled as illustrations, not offers. Confirm the commitment and your lender's penalty calculator before you sign, switch, or break a term. This page has not opened Quebec's AMF rules for caisses or other provinces' credit-union rules; ask the lender which qualifying rate it uses.</p>
         <div class="footer-note">Published: September 27, 2026 | Updated: October 16, 2026 | Category: Real Estate | Author: Andrew</div>
@@ -1199,7 +1201,7 @@ export const realEstateClusterPosts: EstatePost[] = [
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/refinance-mortgage-debt-consolidation-canada/">Refinance a mortgage to consolidate debt: the 80% limit</a></p>
+    <p><strong>Related:</strong> <a href="/blog/refinance-mortgage-debt-consolidation-canada/">Refinance a mortgage to consolidate debt: the 80% limit</a> &middot; <a href="/blog/mortgage-porting-canada/">Porting a mortgage: keep the rate when you move</a> &middot; <a href="/blog/mortgage-broker-vs-bank-canada/">Mortgage broker vs bank: who pays, and what to ask</a></p>
 
     ${footer(published)}
 
@@ -1747,7 +1749,7 @@ export const realEstateClusterPosts: EstatePost[] = [
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/gifted-down-payment-canada/">Gifted down payments: the letter, the minimum and the tax</a> &middot; <a href="/blog/minimum-down-payment-canada/">Minimum down payment in Canada: the 5/10/20 rule</a> &middot; <a href="/blog/how-much-house-can-i-afford-canada/">How much house can I afford in Canada? Income, down payment and rate</a> &middot; <a href="/blog/secondary-suite-house-hacking-canada/">Secondary suites: rent, tax, and financing rules</a></p>
+    <p><strong>Related:</strong> <a href="/blog/gifted-down-payment-canada/">Gifted down payments: the letter, the minimum and the tax</a> &middot; <a href="/blog/minimum-down-payment-canada/">Minimum down payment in Canada: the 5/10/20 rule</a> &middot; <a href="/blog/how-much-house-can-i-afford-canada/">How much house can I afford in Canada? Income, down payment and rate</a> &middot; <a href="/blog/mortgage-porting-canada/">Porting a mortgage: keep the rate when you move</a> &middot; <a href="/blog/secondary-suite-house-hacking-canada/">Secondary suites: rent, tax, and financing rules</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about CMHC mortgage loan insurance as of October 2026. It is not a mortgage offer, a premium quote, or lending, tax, or insurance advice. Schedules, the price cap, and sales tax change. The $600,000 example is arithmetic on CMHC's published equity rule and premium bands, not a payment and not a house. Confirm the commitment and the premium on the lender's disclosure before you waive a condition.</p>

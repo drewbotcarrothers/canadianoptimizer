@@ -1,0 +1,508 @@
+{
+  "slug": "rental-property-insurance-canada",
+  "publishDate": "2026-12-14",
+  "figures": [
+    {
+      "id": "3d392078d1f4",
+      "value": "10",
+      "context": "The guide's own ratio is 4 rooms out of 10, which is 40 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4036/rental-income.html",
+      "sourceName": "CRA Guide T4036 (2025), personal portion of expenses",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Guide T4036 (2025), read 2026-12-14: if you rent 4 rooms of your 10-room house, deduct 100% of expenses that relate only to the rented rooms, plus 40% (4 out of 10 rooms) of whole-building expenses such as insurance."
+      }
+    },
+    {
+      "id": "326e26ea4c2e",
+      "value": "40 percent",
+      "context": "The guide's own ratio is 4 rooms out of 10, which is 40 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4036/rental-income.html",
+      "sourceName": "CRA Guide T4036 (2025), personal portion of expenses",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Guide T4036 (2025), read 2026-12-14: if you rent 4 rooms of your 10-room house, deduct 100% of expenses that relate only to the rented rooms, plus 40% (4 out of 10 rooms) of whole-building expenses such as insurance."
+      }
+    },
+    {
+      "id": "8236cf53180a",
+      "value": "21",
+      "context": "It also covers relatives of you or your spouse who live in the household, and dependants under the age of 21 who are students, either living in the household or temporarily away from the principal residence.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ibc.ca/insurance-basics/home/types-of-home-insurance-coverage",
+      "sourceName": "Insurance Bureau of Canada: Types of home coverage",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Types of home coverage, homeowners section, read 2026-12-14: dependants under the age of 21 who are students, living in the household or temporarily away from the insured principal residence. The page says children are age-limited and does not print that age. It does not say 'at school'."
+      }
+    },
+    {
+      "id": "526b6385d304",
+      "value": "21",
+      "context": "The same note says the home policy covers the personal property and liability of direct family members, and it gives a mother-in-law as the example, and of any person under 21 in your care, such as a foster child.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ibc.ca/news-insights/in-focus/making-room-for-mom-here-s-how-an-in-law-suite-could-affect-your-home-insurance",
+      "sourceName": "IBC: in-law suite note",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "IBC in-law suite note (December 11, 2024), read 2026-12-14: the home policy covers personal property and liability of direct family members, for example a mother-in-law, or any person under 21 in your care."
+      }
+    },
+    {
+      "id": "a1e2953a9179",
+      "value": "30",
+      "context": "The March break note says most homeowner, tenant, and condo policies continue while you are on vacation, with a key exception if the home will be unoccupied for more than 30 days.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ibc.ca/news-insights/in-focus/what-is-covered-when-i-go-on-a-march-break-vacation",
+      "sourceName": "IBC: March break vacation note",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "IBC March break note (March 12, 2026), read 2026-12-14: most homeowner, tenant, and condo policies continue on vacation, except a home unoccupied more than 30 days, which you must tell the insurer about. Away over 30 days without notice, you may not have coverage."
+      }
+    },
+    {
+      "id": "e7c52762d3a8",
+      "value": "30",
+      "context": "The same note says that if you are away for over 30 days and you have not said so, you may not have coverage.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ibc.ca/news-insights/in-focus/what-is-covered-when-i-go-on-a-march-break-vacation",
+      "sourceName": "IBC: March break vacation note",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "IBC March break note (March 12, 2026), read 2026-12-14: most homeowner, tenant, and condo policies continue on vacation, except a home unoccupied more than 30 days, which you must tell the insurer about. Away over 30 days without notice, you may not have coverage."
+      }
+    },
+    {
+      "id": "05d9f96b3a31",
+      "value": "$2,100",
+      "context": "She paid $2,100 for insurance on her rental property, for the current tax year and the two following years.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4036/rental-income.html",
+      "sourceName": "CRA Guide T4036 (2025), Catherine prepaid-insurance example",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Guide T4036 (2025), prepaid-expenses example, read 2026-12-14: Catherine paid $2,100 for insurance covering the current year and the two following years, and can deduct $700 in the current year and $700 in each of the following two years on the accrual method. The guide labels this Example."
+      }
+    },
+    {
+      "id": "b292ae5ba60b",
+      "value": "$700",
+      "context": "The guide says she can deduct $700 in the current tax year and $700 in each of the following two years.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4036/rental-income.html",
+      "sourceName": "CRA Guide T4036 (2025), Catherine prepaid-insurance example",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Guide T4036 (2025), prepaid-expenses example, read 2026-12-14: Catherine paid $2,100 for insurance covering the current year and the two following years, and can deduct $700 in the current year and $700 in each of the following two years on the accrual method. The guide labels this Example."
+      }
+    },
+    {
+      "id": "1c57b9547cec",
+      "value": "$2,100",
+      "context": "Do not use Catherine's $2,100 as your quote.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4036/rental-income.html",
+      "sourceName": "CRA Guide T4036 (2025), Catherine prepaid-insurance example",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Guide T4036 (2025), prepaid-expenses example, read 2026-12-14: Catherine paid $2,100 for insurance covering the current year and the two following years, and can deduct $700 in the current year and $700 in each of the following two years on the accrual method. The guide labels this Example."
+      }
+    },
+    {
+      "id": "afed098be1c0",
+      "value": "10",
+      "context": "Its stated example: if you rent 4 rooms of your 10-room house, you can deduct 100 percent of expenses that relate only to the rented rooms, such as repairs in those rooms, plus 40 percent, which it calls 4 out of 10 rooms, of expenses that relate to the whole building, such as taxes and insurance.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4036/rental-income.html",
+      "sourceName": "CRA Guide T4036 (2025), personal portion of expenses",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Guide T4036 (2025), read 2026-12-14: if you rent 4 rooms of your 10-room house, deduct 100% of expenses that relate only to the rented rooms, plus 40% (4 out of 10 rooms) of whole-building expenses such as insurance."
+      }
+    },
+    {
+      "id": "ddc2f4532819",
+      "value": "100 percent",
+      "context": "Its stated example: if you rent 4 rooms of your 10-room house, you can deduct 100 percent of expenses that relate only to the rented rooms, such as repairs in those rooms, plus 40 percent, which it calls 4 out of 10 rooms, of expenses that relate to the whole building, such as taxes and insurance.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4036/rental-income.html",
+      "sourceName": "CRA Guide T4036 (2025), personal portion of expenses",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Guide T4036 (2025), read 2026-12-14: if you rent 4 rooms of your 10-room house, deduct 100% of expenses that relate only to the rented rooms, plus 40% (4 out of 10 rooms) of whole-building expenses such as insurance."
+      }
+    },
+    {
+      "id": "ea5751fd9056",
+      "value": "40 percent",
+      "context": "Its stated example: if you rent 4 rooms of your 10-room house, you can deduct 100 percent of expenses that relate only to the rented rooms, such as repairs in those rooms, plus 40 percent, which it calls 4 out of 10 rooms, of expenses that relate to the whole building, such as taxes and insurance.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4036/rental-income.html",
+      "sourceName": "CRA Guide T4036 (2025), personal portion of expenses",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Guide T4036 (2025), read 2026-12-14: if you rent 4 rooms of your 10-room house, deduct 100% of expenses that relate only to the rented rooms, plus 40% (4 out of 10 rooms) of whole-building expenses such as insurance."
+      }
+    },
+    {
+      "id": "bce1a83ad5db",
+      "value": "$1,500,",
+      "context": "The whole-building premium for the current year is an illustration $1,500, and 4 of the 10 rooms are rented.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Labelled illustration in the post's example box (or the sentence that points at it). The $1,500 premium is not printed in Guide T4036. The 4-out-of-10 ratio it is multiplied by is the guide's."
+      }
+    },
+    {
+      "id": "9ea190501dec",
+      "value": "10",
+      "context": "The whole-building premium for the current year is an illustration $1,500, and 4 of the 10 rooms are rented.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4036/rental-income.html",
+      "sourceName": "CRA Guide T4036 (2025), personal portion of expenses",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Guide T4036 (2025), read 2026-12-14: if you rent 4 rooms of your 10-room house, deduct 100% of expenses that relate only to the rented rooms, plus 40% (4 out of 10 rooms) of whole-building expenses such as insurance."
+      }
+    },
+    {
+      "id": "c14efa970d5c",
+      "value": "40 percent",
+      "context": "The guide's room method deducts 40 percent of a whole-building expense such as insurance.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4036/rental-income.html",
+      "sourceName": "CRA Guide T4036 (2025), personal portion of expenses",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Guide T4036 (2025), read 2026-12-14: if you rent 4 rooms of your 10-room house, deduct 100% of expenses that relate only to the rented rooms, plus 40% (4 out of 10 rooms) of whole-building expenses such as insurance."
+      }
+    },
+    {
+      "id": "0e138befc7ce",
+      "value": "$1,500",
+      "context": "Forty percent of $1,500 is $600, which is the rental deduction in this illustration.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Labelled illustration in the post's example box (or the sentence that points at it). The $1,500 premium is not printed in Guide T4036. The 4-out-of-10 ratio it is multiplied by is the guide's."
+      }
+    },
+    {
+      "id": "a6b34f702093",
+      "value": "$600,",
+      "context": "Forty percent of $1,500 is $600, which is the rental deduction in this illustration.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-14",
+      "derivedFrom": [
+        "0e138befc7ce",
+        "c14efa970d5c"
+      ],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Independent recompute 2026-12-14: illustration premium 1500 times guide ratio 4/10 = 600. Not the guide's Catherine example."
+      }
+    },
+    {
+      "id": "d0040c5cc745",
+      "value": "$900,",
+      "context": "The rest of the premium is $900, which is the personal portion you do not deduct.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-14",
+      "derivedFrom": [
+        "0e138befc7ce",
+        "c14efa970d5c"
+      ],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Independent recompute 2026-12-14: 1500 minus rental share 600 = 900, the personal portion of the illustration premium."
+      }
+    },
+    {
+      "id": "f73cf6a66d77",
+      "value": "100 percent",
+      "context": "If a repair invoice relates only to the rented rooms, the guide's other branch deducts 100 percent of that invoice.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4036/rental-income.html",
+      "sourceName": "CRA Guide T4036 (2025), personal portion of expenses",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Guide T4036 (2025), read 2026-12-14: if you rent 4 rooms of your 10-room house, deduct 100% of expenses that relate only to the rented rooms, plus 40% (4 out of 10 rooms) of whole-building expenses such as insurance."
+      }
+    },
+    {
+      "id": "14a338c6a5c4",
+      "value": "$1,500,",
+      "context": "This illustration does not apply that branch to the $1,500, because the $1,500 was stated as a whole-building premium.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Labelled illustration in the post's example box (or the sentence that points at it). The $1,500 premium is not printed in Guide T4036. The 4-out-of-10 ratio it is multiplied by is the guide's."
+      }
+    },
+    {
+      "id": "e1fcacc6a298",
+      "value": "$1,500",
+      "context": "This illustration does not apply that branch to the $1,500, because the $1,500 was stated as a whole-building premium.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Labelled illustration in the post's example box (or the sentence that points at it). The $1,500 premium is not printed in Guide T4036. The 4-out-of-10 ratio it is multiplied by is the guide's."
+      }
+    },
+    {
+      "id": "282ace507696",
+      "value": "$1,500",
+      "context": "The $1,500 illustration above is not in the table.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Labelled illustration in the post's example box (or the sentence that points at it). The $1,500 premium is not printed in Guide T4036. The 4-out-of-10 ratio it is multiplied by is the guide's."
+      }
+    },
+    {
+      "id": "c609525027aa",
+      "value": "21",
+      "context": "A parent lives in the suite The suite note: personal property and liability of a direct family member, the example being a mother-in-law, stay on the home policy, as does a person under 21 in your care.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ibc.ca/news-insights/in-focus/making-room-for-mom-here-s-how-an-in-law-suite-could-affect-your-home-insurance",
+      "sourceName": "IBC: in-law suite note",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "IBC in-law suite note (December 11, 2024), read 2026-12-14: the home policy covers personal property and liability of direct family members, for example a mother-in-law, or any person under 21 in your care."
+      }
+    },
+    {
+      "id": "4f688edb9812",
+      "value": "30",
+      "context": "The place sits empty Unoccupied more than 30 days: you must tell the insurer, or you may have no cover.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ibc.ca/news-insights/in-focus/what-is-covered-when-i-go-on-a-march-break-vacation",
+      "sourceName": "IBC: March break vacation note",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "IBC March break note (March 12, 2026), read 2026-12-14: most homeowner, tenant, and condo policies continue on vacation, except a home unoccupied more than 30 days, which you must tell the insurer about. Away over 30 days without notice, you may not have coverage."
+      }
+    },
+    {
+      "id": "33134174a01b",
+      "value": "30",
+      "context": "A vacancy between tenants is the same notice if the empty stretch passes 30 days.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ibc.ca/news-insights/in-focus/what-is-covered-when-i-go-on-a-march-break-vacation",
+      "sourceName": "IBC: March break vacation note",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "IBC March break note (March 12, 2026), read 2026-12-14: most homeowner, tenant, and condo policies continue on vacation, except a home unoccupied more than 30 days, which you must tell the insurer about. Away over 30 days without notice, you may not have coverage."
+      }
+    },
+    {
+      "id": "ea8fdd2864d2",
+      "value": "$2,100",
+      "context": "Catherine's example in the guide is $2,100 over three years, with $700 deductible each year on the accrual method.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4036/rental-income.html",
+      "sourceName": "CRA Guide T4036 (2025), Catherine prepaid-insurance example",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Guide T4036 (2025), prepaid-expenses example, read 2026-12-14: Catherine paid $2,100 for insurance covering the current year and the two following years, and can deduct $700 in the current year and $700 in each of the following two years on the accrual method. The guide labels this Example."
+      }
+    },
+    {
+      "id": "4123ad07ea76",
+      "value": "$700",
+      "context": "Catherine's example in the guide is $2,100 over three years, with $700 deductible each year on the accrual method.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4036/rental-income.html",
+      "sourceName": "CRA Guide T4036 (2025), Catherine prepaid-insurance example",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Guide T4036 (2025), prepaid-expenses example, read 2026-12-14: Catherine paid $2,100 for insurance covering the current year and the two following years, and can deduct $700 in the current year and $700 in each of the following two years on the accrual method. The guide labels this Example."
+      }
+    },
+    {
+      "id": "405e159885da",
+      "value": "10",
+      "context": "The guide's room example is 4 out of 10, or 40 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4036/rental-income.html",
+      "sourceName": "CRA Guide T4036 (2025), personal portion of expenses",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Guide T4036 (2025), read 2026-12-14: if you rent 4 rooms of your 10-room house, deduct 100% of expenses that relate only to the rented rooms, plus 40% (4 out of 10 rooms) of whole-building expenses such as insurance."
+      }
+    },
+    {
+      "id": "b2cc5c41c78a",
+      "value": "40 percent",
+      "context": "The guide's room example is 4 out of 10, or 40 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4036/rental-income.html",
+      "sourceName": "CRA Guide T4036 (2025), personal portion of expenses",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Guide T4036 (2025), read 2026-12-14: if you rent 4 rooms of your 10-room house, deduct 100% of expenses that relate only to the rented rooms, plus 40% (4 out of 10 rooms) of whole-building expenses such as insurance."
+      }
+    },
+    {
+      "id": "623de7e4b3fd",
+      "value": "21",
+      "context": "The Bureau's suite note treats a direct family member, its example is a mother-in-law, as someone whose property and liability stay on the home policy, along with a person under 21 in your care.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ibc.ca/news-insights/in-focus/making-room-for-mom-here-s-how-an-in-law-suite-could-affect-your-home-insurance",
+      "sourceName": "IBC: in-law suite note",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "IBC in-law suite note (December 11, 2024), read 2026-12-14: the home policy covers personal property and liability of direct family members, for example a mother-in-law, or any person under 21 in your care."
+      }
+    },
+    {
+      "id": "96c5819561e5",
+      "value": "30",
+      "context": "If it will be unoccupied for more than 30 days, the Bureau says you have to tell the insurer.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ibc.ca/news-insights/in-focus/what-is-covered-when-i-go-on-a-march-break-vacation",
+      "sourceName": "IBC: March break vacation note",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "IBC March break note (March 12, 2026), read 2026-12-14: most homeowner, tenant, and condo policies continue on vacation, except a home unoccupied more than 30 days, which you must tell the insurer about. Away over 30 days without notice, you may not have coverage."
+      }
+    }
+  ]
+}

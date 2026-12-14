@@ -174,7 +174,7 @@ const content = `<div class="container">
         <a href="/ebooks/insurance-guide/" class="cta-button">See the Insurance Guide</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/insurance-shopping-without-over-insuring-canada/">Shopping for insurance without over-insuring</a> &middot; <a href="/blog/corporate-owned-life-insurance-canada/">Corporate-owned life insurance, and the disability premium fork for owners</a></p>
+    <p><strong>Related:</strong> <a href="/blog/cpp-disability-vs-dtc-vs-ltd/">CPP disability vs the disability tax credit vs long-term disability</a> &middot; <a href="/blog/insurance-shopping-without-over-insuring-canada/">Shopping for insurance without over-insuring</a> &middot; <a href="/blog/corporate-owned-life-insurance-canada/">Corporate-owned life insurance, and the disability premium fork for owners</a></p>
 
     ${batchFooter(D, 'Insurance', disclaimer)}
 
