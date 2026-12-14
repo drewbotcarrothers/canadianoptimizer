@@ -12,10 +12,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "CIBC: delayed/reverse port up to 120 days, and variable replacement if sale and purchase are within 120 days."
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "CIBC: a delayed or reverse port is advanced up to 120 days before the original mortgage is paid off. The variable product is a replacement when you sell and purchase another within 120 days."
       }
     },
     {
@@ -28,10 +28,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "CIBC: delayed/reverse port up to 120 days, and variable replacement if sale and purchase are within 120 days."
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "CIBC: a delayed or reverse port is advanced up to 120 days before the original mortgage is paid off. The variable product is a replacement when you sell and purchase another within 120 days."
       }
     },
     {
@@ -44,10 +44,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "CIBC: delayed/reverse port up to 120 days, and variable replacement if sale and purchase are within 120 days."
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "CIBC: a delayed or reverse port is advanced up to 120 days before the original mortgage is paid off. The variable product is a replacement when you sell and purchase another within 120 days."
       }
     },
     {
@@ -60,10 +60,26 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "CMHC portability page: amortization caps, premium-credit table, or the 0.60 percent surcharge on a blended-amortization increase."
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "CMHC premium-credit table: within 6 months, 100% of the premium previously paid; within 12 months, 50%; within 24 months, 25%. The page also says insurance is portable beyond 2 years with no credit, and, separately, that the insurance request must be received within 6 months of the original closing."
+      }
+    },
+    {
+      "id": "9ba2e6b4e884",
+      "value": "December 14, 2026",
+      "context": "No article was found\" on December 14, 2026, so Scotiabank is not in the table.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Review date of this check's Scotiabank Advice+ read. HTTP 200, body text 'Sorry! No article was found.' Not a program parameter."
       }
     },
     {
@@ -76,10 +92,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Review date printed in the post, not a lender parameter."
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Review date printed in the post. The cited pages were re-read on this date. Not a program parameter."
       }
     },
     {
@@ -92,10 +108,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "CIBC: delayed/reverse port up to 120 days, and variable replacement if sale and purchase are within 120 days."
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "CIBC: a delayed or reverse port is advanced up to 120 days before the original mortgage is paid off. The variable product is a replacement when you sell and purchase another within 120 days."
       }
     },
     {
@@ -108,10 +124,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "CIBC: delayed/reverse port up to 120 days, and variable replacement if sale and purchase are within 120 days."
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "CIBC: a delayed or reverse port is advanced up to 120 days before the original mortgage is paid off. The variable product is a replacement when you sell and purchase another within 120 days."
       }
     },
     {
@@ -124,10 +140,26 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "CIBC: construction draws must begin within 90 days of the sale."
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "CIBC: to qualify for construction financing, begin withdrawing funds within 90 days of the sale. The new home must be completed within one year."
+      }
+    },
+    {
+      "id": "d4a2a7e1c8ce",
+      "value": "120",
+      "context": "The same page prints 120 days for an early renewal before maturity, which is not a port window.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.td.com/ca/en/personal-banking/products/mortgages/what-happens-break-mortgage-penalty",
+      "sourceName": "TD",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "TD's break-mortgage page: 'at TD you can renew 120 days before your mortgage maturity date.' That sentence is the early-renewal alternative, not the port paragraph, which prints no day count."
       }
     },
     {
@@ -140,10 +172,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "CIBC's own straight-port illustration rate, labelled as not a rate on offer."
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "CIBC labels this 'For example on a straight port': 2 years left of a 5-year term at a fixed rate of 2.99% becomes a 2-year mortgage at 2.99%. Not a rate on offer."
       }
     },
     {
@@ -156,10 +188,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "CIBC's own straight-port illustration rate, labelled as not a rate on offer."
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "CIBC labels this 'For example on a straight port': 2 years left of a 5-year term at a fixed rate of 2.99% becomes a 2-year mortgage at 2.99%. Not a rate on offer."
       }
     },
     {
@@ -172,10 +204,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "CIBC's own straight-port illustration rate, labelled as not a rate on offer."
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "CIBC labels this 'For example on a straight port': 2 years left of a 5-year term at a fixed rate of 2.99% becomes a 2-year mortgage at 2.99%. Not a rate on offer."
       }
     },
     {
@@ -188,10 +220,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "CIBC's own straight-port illustration rate, labelled as not a rate on offer."
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "CIBC labels this 'For example on a straight port': 2 years left of a 5-year term at a fixed rate of 2.99% becomes a 2-year mortgage at 2.99%. Not a rate on offer."
       }
     },
     {
@@ -204,10 +236,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Review date printed in the post, not a lender parameter."
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Review date printed in the post. The cited pages were re-read on this date. Not a program parameter."
       }
     },
     {
@@ -220,10 +252,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "CIBC: delayed/reverse port up to 120 days, and variable replacement if sale and purchase are within 120 days."
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "CIBC: a delayed or reverse port is advanced up to 120 days before the original mortgage is paid off. The variable product is a replacement when you sell and purchase another within 120 days."
       }
     },
     {
@@ -236,10 +268,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "CIBC: delayed/reverse port up to 120 days, and variable replacement if sale and purchase are within 120 days."
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "CIBC: a delayed or reverse port is advanced up to 120 days before the original mortgage is paid off. The variable product is a replacement when you sell and purchase another within 120 days."
       }
     },
     {
@@ -252,10 +284,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "CIBC: construction draws must begin within 90 days of the sale."
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "CIBC: to qualify for construction financing, begin withdrawing funds within 90 days of the sale. The new home must be completed within one year."
       }
     },
     {
@@ -268,10 +300,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "CIBC: delayed/reverse port up to 120 days, and variable replacement if sale and purchase are within 120 days."
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "CIBC: a delayed or reverse port is advanced up to 120 days before the original mortgage is paid off. The variable product is a replacement when you sell and purchase another within 120 days."
       }
     },
     {
@@ -284,10 +316,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "CMHC portability page: amortization caps, premium-credit table, or the 0.60 percent surcharge on a blended-amortization increase."
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "CMHC: straight portability caps the new amortization at the remaining amortization, up to 25 years or a 30-year amortization through Home Start. The premium-credit section separately says a full amortization of 25 years, or 30 years through Home Start, is available when the port is inside 2 years."
       }
     },
     {
@@ -300,10 +332,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "CMHC portability page: amortization caps, premium-credit table, or the 0.60 percent surcharge on a blended-amortization increase."
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "CMHC: straight portability caps the new amortization at the remaining amortization, up to 25 years or a 30-year amortization through Home Start. The premium-credit section separately says a full amortization of 25 years, or 30 years through Home Start, is available when the port is inside 2 years."
       }
     },
     {
@@ -316,10 +348,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "CMHC portability page: amortization caps, premium-credit table, or the 0.60 percent surcharge on a blended-amortization increase."
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "CMHC increase-to-loan-amount criteria: a blended amortization is subject to a 0.60% surcharge applied to the increase to the loan amount. Distinct from the 0.60% premium rate in the up-to-65% LTV band."
       }
     },
     {
@@ -332,10 +364,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "CMHC portability page: amortization caps, premium-credit table, or the 0.60 percent surcharge on a blended-amortization increase."
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "CMHC premium-credit table: within 6 months, 100% of the premium previously paid; within 12 months, 50%; within 24 months, 25%. The page also says insurance is portable beyond 2 years with no credit, and, separately, that the insurance request must be received within 6 months of the original closing."
       }
     },
     {
@@ -348,10 +380,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "CMHC portability page: amortization caps, premium-credit table, or the 0.60 percent surcharge on a blended-amortization increase."
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "CMHC premium-credit table: within 6 months, 100% of the premium previously paid; within 12 months, 50%; within 24 months, 25%. The page also says insurance is portable beyond 2 years with no credit, and, separately, that the insurance request must be received within 6 months of the original closing."
       }
     },
     {
@@ -364,10 +396,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "CMHC portability page: amortization caps, premium-credit table, or the 0.60 percent surcharge on a blended-amortization increase."
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "CMHC premium-credit table: within 6 months, 100% of the premium previously paid; within 12 months, 50%; within 24 months, 25%. The page also says insurance is portable beyond 2 years with no credit, and, separately, that the insurance request must be received within 6 months of the original closing."
       }
     },
     {
@@ -380,10 +412,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "CMHC portability page: amortization caps, premium-credit table, or the 0.60 percent surcharge on a blended-amortization increase."
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "CMHC premium-credit table: within 6 months, 100% of the premium previously paid; within 12 months, 50%; within 24 months, 25%. The page also says insurance is portable beyond 2 years with no credit, and, separately, that the insurance request must be received within 6 months of the original closing."
       }
     },
     {
@@ -396,10 +428,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "CMHC portability page: amortization caps, premium-credit table, or the 0.60 percent surcharge on a blended-amortization increase."
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "CMHC premium-credit table: within 6 months, 100% of the premium previously paid; within 12 months, 50%; within 24 months, 25%. The page also says insurance is portable beyond 2 years with no credit, and, separately, that the insurance request must be received within 6 months of the original closing."
       }
     },
     {
@@ -412,10 +444,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "CMHC portability page: amortization caps, premium-credit table, or the 0.60 percent surcharge on a blended-amortization increase."
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "CMHC premium-credit table: within 6 months, 100% of the premium previously paid; within 12 months, 50%; within 24 months, 25%. The page also says insurance is portable beyond 2 years with no credit, and, separately, that the insurance request must be received within 6 months of the original closing."
       }
     },
     {
@@ -428,10 +460,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "CMHC portability page: amortization caps, premium-credit table, or the 0.60 percent surcharge on a blended-amortization increase."
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "CMHC: straight portability caps the new amortization at the remaining amortization, up to 25 years or a 30-year amortization through Home Start. The premium-credit section separately says a full amortization of 25 years, or 30 years through Home Start, is available when the port is inside 2 years."
       }
     },
     {
@@ -444,10 +476,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "CMHC portability page: amortization caps, premium-credit table, or the 0.60 percent surcharge on a blended-amortization increase."
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "CMHC: straight portability caps the new amortization at the remaining amortization, up to 25 years or a 30-year amortization through Home Start. The premium-credit section separately says a full amortization of 25 years, or 30 years through Home Start, is available when the port is inside 2 years."
       }
     },
     {
@@ -460,10 +492,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "CIBC: delayed/reverse port up to 120 days, and variable replacement if sale and purchase are within 120 days."
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "CIBC: a delayed or reverse port is advanced up to 120 days before the original mortgage is paid off. The variable product is a replacement when you sell and purchase another within 120 days."
       }
     },
     {
@@ -476,10 +508,26 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "CIBC: construction draws must begin within 90 days of the sale."
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "CIBC: to qualify for construction financing, begin withdrawing funds within 90 days of the sale. The new home must be completed within one year."
+      }
+    },
+    {
+      "id": "5bab0a24eec4",
+      "value": "120",
+      "context": "The 120 days on that page are for an early renewal.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.td.com/ca/en/personal-banking/products/mortgages/what-happens-break-mortgage-penalty",
+      "sourceName": "TD",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "TD's break-mortgage page: 'at TD you can renew 120 days before your mortgage maturity date.' That sentence is the early-renewal alternative, not the port paragraph, which prints no day count."
       }
     },
     {
@@ -492,10 +540,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "CMHC portability page: amortization caps, premium-credit table, or the 0.60 percent surcharge on a blended-amortization increase."
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "CMHC premium-credit table: within 6 months, 100% of the premium previously paid; within 12 months, 50%; within 24 months, 25%. The page also says insurance is portable beyond 2 years with no credit, and, separately, that the insurance request must be received within 6 months of the original closing."
       }
     },
     {
@@ -508,10 +556,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "CIBC: delayed/reverse port up to 120 days, and variable replacement if sale and purchase are within 120 days."
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "CIBC: a delayed or reverse port is advanced up to 120 days before the original mortgage is paid off. The variable product is a replacement when you sell and purchase another within 120 days."
       }
     },
     {
@@ -524,10 +572,26 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "CIBC: construction draws must begin within 90 days of the sale."
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "CIBC: to qualify for construction financing, begin withdrawing funds within 90 days of the sale. The new home must be completed within one year."
+      }
+    },
+    {
+      "id": "2d42c22320d9",
+      "value": "120",
+      "context": "The 120 days on TD's page are for renewing early, not for a port.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.td.com/ca/en/personal-banking/products/mortgages/what-happens-break-mortgage-penalty",
+      "sourceName": "TD",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "TD's break-mortgage page: 'at TD you can renew 120 days before your mortgage maturity date.' That sentence is the early-renewal alternative, not the port paragraph, which prints no day count."
       }
     },
     {
@@ -540,10 +604,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "CMHC portability page: amortization caps, premium-credit table, or the 0.60 percent surcharge on a blended-amortization increase."
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "CMHC increase-to-loan-amount criteria: a blended amortization is subject to a 0.60% surcharge applied to the increase to the loan amount. Distinct from the 0.60% premium rate in the up-to-65% LTV band."
       }
     },
     {
@@ -556,10 +620,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "CMHC portability page: amortization caps, premium-credit table, or the 0.60 percent surcharge on a blended-amortization increase."
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "CMHC premium-credit table: within 6 months, 100% of the premium previously paid; within 12 months, 50%; within 24 months, 25%. The page also says insurance is portable beyond 2 years with no credit, and, separately, that the insurance request must be received within 6 months of the original closing."
       }
     },
     {
@@ -572,10 +636,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "CMHC portability page: amortization caps, premium-credit table, or the 0.60 percent surcharge on a blended-amortization increase."
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "CMHC premium-credit table: within 6 months, 100% of the premium previously paid; within 12 months, 50%; within 24 months, 25%. The page also says insurance is portable beyond 2 years with no credit, and, separately, that the insurance request must be received within 6 months of the original closing."
       }
     },
     {
@@ -588,10 +652,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "CMHC portability page: amortization caps, premium-credit table, or the 0.60 percent surcharge on a blended-amortization increase."
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "CMHC premium-credit table: within 6 months, 100% of the premium previously paid; within 12 months, 50%; within 24 months, 25%. The page also says insurance is portable beyond 2 years with no credit, and, separately, that the insurance request must be received within 6 months of the original closing."
       }
     },
     {
@@ -604,10 +668,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "CMHC portability page: amortization caps, premium-credit table, or the 0.60 percent surcharge on a blended-amortization increase."
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "CMHC premium-credit table: within 6 months, 100% of the premium previously paid; within 12 months, 50%; within 24 months, 25%. The page also says insurance is portable beyond 2 years with no credit, and, separately, that the insurance request must be received within 6 months of the original closing."
       }
     },
     {
@@ -620,10 +684,10 @@
       "asOf": "2026-12-14",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "CMHC portability page: amortization caps, premium-credit table, or the 0.60 percent surcharge on a blended-amortization increase."
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "CMHC premium-credit table: within 6 months, 100% of the premium previously paid; within 12 months, 50%; within 24 months, 25%. The page also says insurance is portable beyond 2 years with no credit, and, separately, that the insurance request must be received within 6 months of the original closing."
       }
     }
   ]
