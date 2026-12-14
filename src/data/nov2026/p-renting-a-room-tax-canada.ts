@@ -191,7 +191,7 @@ const content = `<div class="container">
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/rental-property-tax-deductions-canada/">Rental property tax deductions: expenses, CCA, and recapture</a> &middot; <a href="/blog/secondary-suite-house-hacking-canada/">Secondary suites: rent, tax, and financing rules</a> &middot; <a href="/blog/principal-residence-exemption-canada/">Principal residence exemption: how it works and how to report a sale</a> &middot; <a href="/blog/primary-residence-vs-rental-property-canada/">Principal residence versus a rental</a> &middot; <a href="/blog/short-term-rental-income-tax-canada/">Short-term rental income tax: the non-compliant expense denial</a></p>
+    <p><strong>Related:</strong> <a href="/blog/rental-property-tax-deductions-canada/">Rental property tax deductions: expenses, CCA, and recapture</a> &middot; <a href="/blog/secondary-suite-house-hacking-canada/">Secondary suites: rent, tax, and financing rules</a> &middot; <a href="/blog/principal-residence-exemption-canada/">Principal residence exemption: how it works and how to report a sale</a> &middot; <a href="/blog/primary-residence-vs-rental-property-canada/">Principal residence versus a rental</a> &middot; <a href="/blog/short-term-rental-income-tax-canada/">Short-term rental income tax: the non-compliant expense denial</a> &middot; <a href="/blog/rental-property-insurance-canada/">Landlord insurance: what a home policy does not cover on a rental</a></p>
 
     ${batchFooter(D, 'Real Estate', disclaimer)}
 

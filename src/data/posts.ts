@@ -20105,7 +20105,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
 <a class="cta-button" href="https://canadianoptimizer.com/ebooks/">Get the Free Ebook →</a>
 </div>
 
-    <p><strong>Related:</strong> <a href="/blog/rrsp-at-death-canada/">What happens to your RRSP or RRIF when you die</a> &middot; <a href="/blog/executor-duties-canada/">Executor duties in Canada</a> &middot; <a href="/blog/power-of-attorney-canada-guide/">Power of attorney by province</a></p>
+    <p><strong>Related:</strong> <a href="/blog/rrsp-at-death-canada/">What happens to your RRSP or RRIF when you die</a> &middot; <a href="/blog/executor-duties-canada/">Executor duties in Canada</a> &middot; <a href="/blog/power-of-attorney-canada-guide/">Power of attorney by province</a> &middot; <a href="/blog/joint-vs-individual-life-insurance-canada/">Joint vs individual life insurance: first-to-die, last-to-die, or two policies</a></p>
 
 <div class="article-footer">
 <p><strong>Disclaimer:</strong> This guide is for informational purposes only and does not constitute financial, legal, or tax advice. Canadian retirement rules are complex and subject to change. Always consult with a qualified financial planner or tax professional before making major retirement decisions.</p>
@@ -23040,7 +23040,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/universal-life-insurance-canada/">Universal life: when the flexible permanent contract fits</a> &middot; <a href="/blog/segregated-funds-canada/">Segregated funds: guarantees versus a mutual fund</a> &middot; <a href="/blog/term-vs-whole-life-insurance-canada/">Term versus whole life</a> &middot; <a href="/blog/corporate-owned-life-insurance-canada/">Corporate-owned life insurance</a></p>
+    <p><strong>Related:</strong> <a href="/blog/universal-life-insurance-canada/">Universal life: when the flexible permanent contract fits</a> &middot; <a href="/blog/segregated-funds-canada/">Segregated funds: guarantees versus a mutual fund</a> &middot; <a href="/blog/term-vs-whole-life-insurance-canada/">Term versus whole life</a> &middot; <a href="/blog/corporate-owned-life-insurance-canada/">Corporate-owned life insurance</a> &middot; <a href="/blog/joint-vs-individual-life-insurance-canada/">Joint vs individual life insurance: first-to-die, last-to-die, or two policies</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about how to estimate a Canadian life insurance need. It is not insurance, tax, legal, or financial advice, and it is not a recommendation to buy a policy or a face amount. CPP survivor benefits, the death-benefit cap, contract definitions, and provincial family law change. Every dollar figure in the worked example is illustrative. It is not your spending, not a discount rate you are entitled to earn, and not a premium. Have a licensed life insurance advisor and, where the estate is involved, a lawyer review the design before you apply.</p>
@@ -23167,7 +23167,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/universal-life-insurance-canada/">Universal life: the investment account, the exempt test and Assuris</a> &middot; <a href="/blog/segregated-funds-canada/">Segregated funds: guarantees, fees and creditor protection</a> &middot; <a href="/blog/life-insurance-need-analysis-canada/">How much life insurance you need</a> &middot; <a href="/blog/corporate-owned-life-insurance-canada/">Corporate-owned life insurance</a></p>
+    <p><strong>Related:</strong> <a href="/blog/universal-life-insurance-canada/">Universal life: the investment account, the exempt test and Assuris</a> &middot; <a href="/blog/segregated-funds-canada/">Segregated funds: guarantees, fees and creditor protection</a> &middot; <a href="/blog/life-insurance-need-analysis-canada/">How much life insurance you need</a> &middot; <a href="/blog/corporate-owned-life-insurance-canada/">Corporate-owned life insurance</a> &middot; <a href="/blog/joint-vs-individual-life-insurance-canada/">Joint vs individual life insurance: first-to-die or last-to-die</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about term and permanent life insurance in Canada. It is not insurance, tax, or investment advice, and it is not a recommendation to buy, convert, or cancel a policy. Contract features, dividend scales, exempt-test status, and premiums differ by insurer and by your health. Nothing here is a premium, a cash value, or a projected return. Have a licensed advisor walk you through the specimen contract and the guaranteed columns before you apply or convert.</p>
@@ -23554,7 +23554,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/overland-flood-insurance-canada/">Overland flood insurance in Canada: what's covered and what isn't</a> &middot; <a href="/blog/condo-insurance-canada/">Condo insurance in Canada: corporation policy versus yours</a></p>
+    <p><strong>Related:</strong> <a href="/blog/overland-flood-insurance-canada/">Overland flood insurance in Canada: what's covered and what isn't</a> &middot; <a href="/blog/condo-insurance-canada/">Condo insurance in Canada: corporation policy versus yours</a> &middot; <a href="/blog/rental-property-insurance-canada/">Landlord insurance: what a home policy does not cover on a rental</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about common gaps in Canadian home, tenant, condo, and landlord policies. It is not insurance, legal, or tax advice, and it is not a quote or a recommendation of any insurer. Wordings, deductibles, flood eligibility, and condo declarations differ. Dollar examples are illustrative patterns, not rebuild costs, deductibles, or premiums. Read your policy and the declarations page, and have a licensed broker confirm endorsements before you rely on them.</p>

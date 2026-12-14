@@ -916,8 +916,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the needs analysis, then term versus whole life and the cost-by-age guide. The comparison guides cover mortgage insurance versus term, group versus personal coverage, and buying online versus through a broker. Product facts come from insurers' own pages with the date checked.",
       "Insurance needs change with your life; each guide says when to review coverage.",
     ],
-    decisions: ["Do I need life insurance, and how much?", "Term or permanent?", "Does universal life fit, or is term plus investing enough?", "Does a segregated fund belong beside my mutual funds?", "Group coverage or my own policy?", "Online insurer or broker?"],
-    startHere: ["life-insurance-need-analysis-canada", "term-vs-whole-life-insurance-canada", "universal-life-insurance-canada", "segregated-funds-canada", "term-life-insurance-cost-by-age-canada", "best-term-life-insurance-canada", "insurance-shopping-without-over-insuring-canada"],
+    decisions: ["Do I need life insurance, and how much?", "Term or permanent?", "Joint first-to-die, last-to-die, or two policies?", "Does universal life fit, or is term plus investing enough?", "Does a segregated fund belong beside my mutual funds?", "Group coverage or my own policy?", "Online insurer or broker?"],
+    startHere: ["life-insurance-need-analysis-canada", "term-vs-whole-life-insurance-canada", "joint-vs-individual-life-insurance-canada", "universal-life-insurance-canada", "segregated-funds-canada", "term-life-insurance-cost-by-age-canada", "best-term-life-insurance-canada", "insurance-shopping-without-over-insuring-canada"],
   },
   "insurance/income-protection": {
     intro: [
@@ -961,8 +961,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with overland flood if the question is which water event a policy or a disaster program pays, then condo insurance if the question is the corporation's policy versus yours. The coverage gaps guide is the wider map of dwelling, contents, liability, and rental exclusions. Rules below are from statutes and government pages with the date checked.",
       "Landlords should also read the landlords hub in Real Estate for the tax side of a rental.",
     ],
-    decisions: ["What does my home or tenant policy not cover?", "Does my policy cover overland flood, or only a burst pipe?", "Who pays the condo corporation's deductible?", "What changes if I rent out my place?"],
-    startHere: ["overland-flood-insurance-canada", "condo-insurance-canada", "home-tenant-insurance-coverage-gaps-canada"],
+    decisions: ["What does my home or tenant policy not cover?", "Does a homeowner policy cover a rental, or do I need landlord insurance?", "Does my policy cover overland flood, or only a burst pipe?", "Who pays the condo corporation's deductible?", "What changes if I rent out my place?"],
+    startHere: ["rental-property-insurance-canada", "overland-flood-insurance-canada", "condo-insurance-canada", "home-tenant-insurance-coverage-gaps-canada"],
   },
   "government-benefits/family-child": {
     intro: [
