@@ -1,0 +1,23 @@
+{
+  "slug": "espp-canada-tax",
+  "title": "Employee Stock Purchase Plans (ESPP) in Canada: How the Discount Is Taxed",
+  "family": "core",
+  "category": "taxes",
+  "subcategory": "investment-tax",
+  "targetQuery": "espp canada tax",
+  "secondaryQueries": [
+    "employee stock purchase plan taxable benefit canada",
+    "espp adjusted cost base canada",
+    "espp t4 code 38"
+  ],
+  "infoGain": "Labelled illustration: 80 shares, example value $25, example price paid $21.25, employment benefit $300, cost base $2,000 using Guide T4037's eligible-security addition, later sale at $28 with a $40 commission for a $200 capital gain. The one-half deduction is not applied.",
+  "money": false,
+  "offers": [],
+  "ebook": "tax-guide",
+  "publishDate": "2026-12-14",
+  "agentChecks": {
+    "2a": { "pass": true, "by": "drafter a", "on": "2026-12-14", "note": "Direct answer under the hook; each question heading is followed by the answer." },
+    "4a": { "pass": true, "by": "drafter a", "on": "2026-12-14", "note": "No invented quotes, experience, tests, or review claims. Illustration amounts are labelled." },
+    "6a": { "pass": null, "by": "", "on": "", "note": "Not a money page." }
+  }
+}

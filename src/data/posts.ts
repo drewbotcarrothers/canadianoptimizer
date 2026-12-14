@@ -26888,6 +26888,8 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/espp-canada-tax/">Employee stock purchase plans: how the discount is taxed</a> &middot; <a href="/blog/t5008-slip-cost-base-canada/">T5008 slip and cost base</a> &middot; <a href="/blog/quarterly-tax-instalments/">Quarterly tax instalments</a> &middot; <a href="/blog/capital-gains-tax-canada/">Capital gains tax</a></p>
+
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about employer equity for Canadian residents. It is not tax, securities, or employment advice. Grant terms, the stock-option deduction, CCPC deferral, withholding, foreign tax credits, and alternative minimum tax depend on the plan and the year. No withholding rate, deduction cap, or share value here is a current figure. The vest example is an illustration. Confirm the agreement with the issuer and the tax result with a CPA before you exercise, contribute shares in kind, or file.</p>
         <div class="footer-note">Published: September 19, 2026 | Category: Taxes | Author: Andrew</div>
