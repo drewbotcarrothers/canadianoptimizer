@@ -1,0 +1,1382 @@
+{
+  "slug": "espp-canada-tax",
+  "publishDate": "2026-12-14",
+  "figures": [
+    {
+      "id": "4d7f24e6c38b",
+      "value": "14",
+      "context": "Guide T4130 puts it in box 14 and in the other-information area under code 38.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4130/employers-guide-taxable-benefits-allowances.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Match. The cited page, fetched 2026-12-14 into checker-b/pages, states this value for the same item and period as the sentence."
+      }
+    },
+    {
+      "id": "ae7a061bb1c0",
+      "value": "38",
+      "context": "Guide T4130 puts it in box 14 and in the other-information area under code 38.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4130/employers-guide-taxable-benefits-allowances.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Match. The cited page, fetched 2026-12-14 into checker-b/pages, states this value for the same item and period as the sentence."
+      }
+    },
+    {
+      "id": "766433740b67",
+      "value": "90",
+      "context": "The same guide says codes 90, 91, and 92 are not used after 2025.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4130/employers-guide-taxable-benefits-allowances.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Match. The cited page, fetched 2026-12-14 into checker-b/pages, states this value for the same item and period as the sentence."
+      }
+    },
+    {
+      "id": "dc514986c324",
+      "value": "91",
+      "context": "The same guide says codes 90, 91, and 92 are not used after 2025.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4130/employers-guide-taxable-benefits-allowances.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Match. The cited page, fetched 2026-12-14 into checker-b/pages, states this value for the same item and period as the sentence."
+      }
+    },
+    {
+      "id": "8a018ce69c8c",
+      "value": "92",
+      "context": "The same guide says codes 90, 91, and 92 are not used after 2025.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4130/employers-guide-taxable-benefits-allowances.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Match. The cited page, fetched 2026-12-14 into checker-b/pages, states this value for the same item and period as the sentence."
+      }
+    },
+    {
+      "id": "b64665e5b2a8",
+      "value": "110",
+      "context": "The one-half deduction under paragraph 110(1)(d) in Guide T4130 requires, among other conditions, that the price not be less than fair market value when the agreement was made.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4130/employers-guide-taxable-benefits-allowances.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Match. The cited page, fetched 2026-12-14 into checker-b/pages, states this value for the same item and period as the sentence."
+      }
+    },
+    {
+      "id": "755cea08e4d8",
+      "value": "14",
+      "context": "Guide T4130 says to include the benefit in box 14, employment income, and in the other-information area under code 38.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4130/employers-guide-taxable-benefits-allowances.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Match. The cited page, fetched 2026-12-14 into checker-b/pages, states this value for the same item and period as the sentence."
+      }
+    },
+    {
+      "id": "6d893ede6291",
+      "value": "38",
+      "context": "Guide T4130 says to include the benefit in box 14, employment income, and in the other-information area under code 38.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4130/employers-guide-taxable-benefits-allowances.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Match. The cited page, fetched 2026-12-14 into checker-b/pages, states this value for the same item and period as the sentence."
+      }
+    },
+    {
+      "id": "0ef0caf3aee8",
+      "value": "14",
+      "context": "The guide also says the benefit in box 14 may be reported under code 90 instead of code 38 if it was received in 2025 or from June 25, 2024 to December 31, 2024.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4130/employers-guide-taxable-benefits-allowances.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Match. The cited page, fetched 2026-12-14 into checker-b/pages, states this value for the same item and period as the sentence."
+      }
+    },
+    {
+      "id": "c7b2e3d32a3b",
+      "value": "90",
+      "context": "The guide also says the benefit in box 14 may be reported under code 90 instead of code 38 if it was received in 2025 or from June 25, 2024 to December 31, 2024.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4130/employers-guide-taxable-benefits-allowances.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Match. The cited page, fetched 2026-12-14 into checker-b/pages, states this value for the same item and period as the sentence."
+      }
+    },
+    {
+      "id": "57906176bdf0",
+      "value": "38",
+      "context": "The guide also says the benefit in box 14 may be reported under code 90 instead of code 38 if it was received in 2025 or from June 25, 2024 to December 31, 2024.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4130/employers-guide-taxable-benefits-allowances.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Match. The cited page, fetched 2026-12-14 into checker-b/pages, states this value for the same item and period as the sentence."
+      }
+    },
+    {
+      "id": "b9bc8303f89b",
+      "value": "June 25, 2024",
+      "context": "The guide also says the benefit in box 14 may be reported under code 90 instead of code 38 if it was received in 2025 or from June 25, 2024 to December 31, 2024.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4130/employers-guide-taxable-benefits-allowances.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Match. The cited page, fetched 2026-12-14 into checker-b/pages, states this value for the same item and period as the sentence."
+      }
+    },
+    {
+      "id": "647aa854cc95",
+      "value": "December 31, 2024",
+      "context": "The guide also says the benefit in box 14 may be reported under code 90 instead of code 38 if it was received in 2025 or from June 25, 2024 to December 31, 2024.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4130/employers-guide-taxable-benefits-allowances.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Match. The cited page, fetched 2026-12-14 into checker-b/pages, states this value for the same item and period as the sentence."
+      }
+    },
+    {
+      "id": "fe8603c5883f",
+      "value": "90",
+      "context": "Codes 90, 91, and 92 will not be used after 2025.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4130/employers-guide-taxable-benefits-allowances.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Match. The cited page, fetched 2026-12-14 into checker-b/pages, states this value for the same item and period as the sentence."
+      }
+    },
+    {
+      "id": "f815ebcbc15d",
+      "value": "91",
+      "context": "Codes 90, 91, and 92 will not be used after 2025.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4130/employers-guide-taxable-benefits-allowances.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Match. The cited page, fetched 2026-12-14 into checker-b/pages, states this value for the same item and period as the sentence."
+      }
+    },
+    {
+      "id": "fb36f6f728f7",
+      "value": "92",
+      "context": "Codes 90, 91, and 92 will not be used after 2025.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4130/employers-guide-taxable-benefits-allowances.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Match. The cited page, fetched 2026-12-14 into checker-b/pages, states this value for the same item and period as the sentence."
+      }
+    },
+    {
+      "id": "d28d593ed96b",
+      "value": "110",
+      "context": "Guide T4130 says the employee can claim a deduction under paragraph 110(1)(d) if all of the following are met.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4130/employers-guide-taxable-benefits-allowances.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Match. The cited page, fetched 2026-12-14 into checker-b/pages, states this value for the same item and period as the sentence."
+      }
+    },
+    {
+      "id": "2c35491b54f4",
+      "value": "July 1, 2021",
+      "context": "There are further conditions for cash instead of securities, and for options granted on or after July 1, 2021.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4130/employers-guide-taxable-benefits-allowances.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Match. The cited page, fetched 2026-12-14 into checker-b/pages, states this value for the same item and period as the sentence."
+      }
+    },
+    {
+      "id": "8c68e9747d42",
+      "value": "39",
+      "context": "The employer identifies it under code 39.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4130/employers-guide-taxable-benefits-allowances.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Match. The cited page, fetched 2026-12-14 into checker-b/pages, states this value for the same item and period as the sentence."
+      }
+    },
+    {
+      "id": "a243e28f8053",
+      "value": "10%",
+      "context": "The guide says a specified shareholder is generally one who owns 10% or more of any class of the corporation's shares.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Match. The cited page, fetched 2026-12-14 into checker-b/pages, states this value for the same item and period as the sentence."
+      }
+    },
+    {
+      "id": "ae77ab4bd67a",
+      "value": "May 22, 1985",
+      "context": "The employee acquired the shares after May 22, 1985.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4130/employers-guide-taxable-benefits-allowances.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Match. The cited page, fetched 2026-12-14 into checker-b/pages, states this value for the same item and period as the sentence."
+      }
+    },
+    {
+      "id": "03d75aacc537",
+      "value": "March 4, 2010",
+      "context": "For an option exercised after 4 pm Eastern Time on March 4, 2010 that was not granted by a Canadian-controlled private corporation, the guide says the election to defer the security option benefit is no longer available.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4130/employers-guide-taxable-benefits-allowances.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Match. The cited page, fetched 2026-12-14 into checker-b/pages, states this value for the same item and period as the sentence."
+      }
+    },
+    {
+      "id": "5b55bd478f24",
+      "value": "110",
+      "context": "Guide T4130 says the employee can claim a deduction under paragraph 110(1)(d.1) if all of the following are met.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4130/employers-guide-taxable-benefits-allowances.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Match. The cited page, fetched 2026-12-14 into checker-b/pages, states this value for the same item and period as the sentence."
+      }
+    },
+    {
+      "id": "f44e9436847c",
+      "value": "110",
+      "context": "The employee did not deduct an amount under paragraph 110(1)(d) for the benefit.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4130/employers-guide-taxable-benefits-allowances.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Match. The cited page, fetched 2026-12-14 into checker-b/pages, states this value for the same item and period as the sentence."
+      }
+    },
+    {
+      "id": "308504c18fcd",
+      "value": "41",
+      "context": "The employer enters it under code 41.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4130/employers-guide-taxable-benefits-allowances.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Match. The cited page, fetched 2026-12-14 into checker-b/pages, states this value for the same item and period as the sentence."
+      }
+    },
+    {
+      "id": "f97e482e8d0f",
+      "value": "March 13, 2025",
+      "context": "The guide's own March 13, 2025 example of a share sale says fifty percent of that capital gain would be taxable.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Match. The cited page, fetched 2026-12-14 into checker-b/pages, states this value for the same item and period as the sentence."
+      }
+    },
+    {
+      "id": "ccbd8eeaffe5",
+      "value": "$200",
+      "context": "You report a net gain or loss on foreign currency itself only for the amount that is more than $200.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Match. The cited page, fetched 2026-12-14 into checker-b/pages, states this value for the same item and period as the sentence."
+      }
+    },
+    {
+      "id": "24dd2c09a109",
+      "value": "$200",
+      "context": "If the net amount is $200 or less, the guide says there is no capital gain or loss and you do not report it.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Match. The cited page, fetched 2026-12-14 into checker-b/pages, states this value for the same item and period as the sentence."
+      }
+    },
+    {
+      "id": "2a3d041f582d",
+      "value": "$200",
+      "context": "That $200 line is about foreign currency as money.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Match. The cited page, fetched 2026-12-14 into checker-b/pages, states this value for the same item and period as the sentence."
+      }
+    },
+    {
+      "id": "d0bd14c736cc",
+      "value": "$200",
+      "context": "It is not a $200 exemption for the gain on the shares.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Match. The cited page, fetched 2026-12-14 into checker-b/pages, states this value for the same item and period as the sentence."
+      }
+    },
+    {
+      "id": "d33cdef37026",
+      "value": "$100,000",
+      "context": "If they are specified foreign property and the total cost of specified foreign property is more than $100,000 at any time in the year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/information-been-moved/foreign-reporting/foreign-income-verification-statement.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Match. The cited page, fetched 2026-12-14 into checker-b/pages, states this value for the same item and period as the sentence."
+      }
+    },
+    {
+      "id": "1faece4e0342",
+      "value": "$100,000",
+      "context": "The CRA's Form T1135 page says Canadian resident individuals, corporations, and certain trusts that, at any time during the year, own specified foreign property costing more than $100,000 must file the form, and so must certain partnerships that hold more than $100,000 of it.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/information-been-moved/foreign-reporting/foreign-income-verification-statement.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Match. The cited page, fetched 2026-12-14 into checker-b/pages, states this value for the same item and period as the sentence."
+      }
+    },
+    {
+      "id": "4f1392a3e50f",
+      "value": "$100,000",
+      "context": "Form T1135 uses Part A as the simplified method if the total cost was more than $100,000 but less than $250,000 throughout the year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/information-been-moved/foreign-reporting/foreign-income-verification-statement.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Match. The cited page, fetched 2026-12-14 into checker-b/pages, states this value for the same item and period as the sentence."
+      }
+    },
+    {
+      "id": "4ce7d7dd14c5",
+      "value": "$250,000",
+      "context": "Form T1135 uses Part A as the simplified method if the total cost was more than $100,000 but less than $250,000 throughout the year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/information-been-moved/foreign-reporting/foreign-income-verification-statement.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Match. The cited page, fetched 2026-12-14 into checker-b/pages, states this value for the same item and period as the sentence."
+      }
+    },
+    {
+      "id": "2311eb2bc66d",
+      "value": "$250,000",
+      "context": "Part B is the detailed method if, at any time in the year, the total cost was $250,000 or more.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/information-been-moved/foreign-reporting/foreign-income-verification-statement.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Match. The cited page, fetched 2026-12-14 into checker-b/pages, states this value for the same item and period as the sentence."
+      }
+    },
+    {
+      "id": "7434a992c9b7",
+      "value": "April 30",
+      "context": "For an individual who is not in the self-employed filing group the page describes, that is on or before April 30.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/information-been-moved/foreign-reporting/foreign-income-verification-statement.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Match. The cited page, fetched 2026-12-14 into checker-b/pages, states this value for the same item and period as the sentence."
+      }
+    },
+    {
+      "id": "584d15777c9b",
+      "value": "80",
+      "context": "In this illustration, 80 shares acquired at an example value of $25, with an example price of $21.25 paid, produce an employment benefit of $300, a cost base of $2,000 if the guide's eligible-security addition is used, and a capital gain of $200 on a later sale at $28 after a $40 commission.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Arithmetic recomputed in qa/figs/2026-12-14/checker-b/recheck.py. Not a published CRA amount."
+      }
+    },
+    {
+      "id": "cb065b6743a1",
+      "value": "$25,",
+      "context": "In this illustration, 80 shares acquired at an example value of $25, with an example price of $21.25 paid, produce an employment benefit of $300, a cost base of $2,000 if the guide's eligible-security addition is used, and a capital gain of $200 on a later sale at $28 after a $40 commission.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Arithmetic recomputed in qa/figs/2026-12-14/checker-b/recheck.py. Not a published CRA amount."
+      }
+    },
+    {
+      "id": "dd3dd45cffe2",
+      "value": "$21.25",
+      "context": "In this illustration, 80 shares acquired at an example value of $25, with an example price of $21.25 paid, produce an employment benefit of $300, a cost base of $2,000 if the guide's eligible-security addition is used, and a capital gain of $200 on a later sale at $28 after a $40 commission.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Arithmetic recomputed in qa/figs/2026-12-14/checker-b/recheck.py. Not a published CRA amount."
+      }
+    },
+    {
+      "id": "46d508e48973",
+      "value": "$300,",
+      "context": "In this illustration, 80 shares acquired at an example value of $25, with an example price of $21.25 paid, produce an employment benefit of $300, a cost base of $2,000 if the guide's eligible-security addition is used, and a capital gain of $200 on a later sale at $28 after a $40 commission.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Arithmetic recomputed in qa/figs/2026-12-14/checker-b/recheck.py. Not a published CRA amount."
+      }
+    },
+    {
+      "id": "47e153542500",
+      "value": "$2,000",
+      "context": "In this illustration, 80 shares acquired at an example value of $25, with an example price of $21.25 paid, produce an employment benefit of $300, a cost base of $2,000 if the guide's eligible-security addition is used, and a capital gain of $200 on a later sale at $28 after a $40 commission.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Arithmetic recomputed in qa/figs/2026-12-14/checker-b/recheck.py. Not a published CRA amount."
+      }
+    },
+    {
+      "id": "bb143360bd41",
+      "value": "$200",
+      "context": "In this illustration, 80 shares acquired at an example value of $25, with an example price of $21.25 paid, produce an employment benefit of $300, a cost base of $2,000 if the guide's eligible-security addition is used, and a capital gain of $200 on a later sale at $28 after a $40 commission.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Arithmetic recomputed in qa/figs/2026-12-14/checker-b/recheck.py. Not a published CRA amount."
+      }
+    },
+    {
+      "id": "b2beab036125",
+      "value": "$28",
+      "context": "In this illustration, 80 shares acquired at an example value of $25, with an example price of $21.25 paid, produce an employment benefit of $300, a cost base of $2,000 if the guide's eligible-security addition is used, and a capital gain of $200 on a later sale at $28 after a $40 commission.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Arithmetic recomputed in qa/figs/2026-12-14/checker-b/recheck.py. Not a published CRA amount."
+      }
+    },
+    {
+      "id": "f7221ace7793",
+      "value": "$40",
+      "context": "In this illustration, 80 shares acquired at an example value of $25, with an example price of $21.25 paid, produce an employment benefit of $300, a cost base of $2,000 if the guide's eligible-security addition is used, and a capital gain of $200 on a later sale at $28 after a $40 commission.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Arithmetic recomputed in qa/figs/2026-12-14/checker-b/recheck.py. Not a published CRA amount."
+      }
+    },
+    {
+      "id": "cd0e9a2f1b02",
+      "value": "80",
+      "context": "Example only: 80 shares, value $25, paid $21.25.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Arithmetic recomputed in qa/figs/2026-12-14/checker-b/recheck.py. Not a published CRA amount."
+      }
+    },
+    {
+      "id": "349bd92b92bf",
+      "value": "$25,",
+      "context": "Example only: 80 shares, value $25, paid $21.25.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Arithmetic recomputed in qa/figs/2026-12-14/checker-b/recheck.py. Not a published CRA amount."
+      }
+    },
+    {
+      "id": "37fa5069e739",
+      "value": "$21.25",
+      "context": "Example only: 80 shares, value $25, paid $21.25.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Arithmetic recomputed in qa/figs/2026-12-14/checker-b/recheck.py. Not a published CRA amount."
+      }
+    },
+    {
+      "id": "07a625814684",
+      "value": "$3.75",
+      "context": "Benefit $3.75 a share, $300 in total.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Arithmetic recomputed in qa/figs/2026-12-14/checker-b/recheck.py. Not a published CRA amount."
+      }
+    },
+    {
+      "id": "55d005a720d2",
+      "value": "$300",
+      "context": "Benefit $3.75 a share, $300 in total.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Arithmetic recomputed in qa/figs/2026-12-14/checker-b/recheck.py. Not a published CRA amount."
+      }
+    },
+    {
+      "id": "84c0a70aa0d6",
+      "value": "$1,700",
+      "context": "Cash paid $1,700.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Arithmetic recomputed in qa/figs/2026-12-14/checker-b/recheck.py. Not a published CRA amount."
+      }
+    },
+    {
+      "id": "96dc51127a30",
+      "value": "$2,000",
+      "context": "Cost base $2,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Arithmetic recomputed in qa/figs/2026-12-14/checker-b/recheck.py. Not a published CRA amount."
+      }
+    },
+    {
+      "id": "9085243c6153",
+      "value": "$28",
+      "context": "A later sale at $28 is proceeds of $2,240.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Arithmetic recomputed in qa/figs/2026-12-14/checker-b/recheck.py. Not a published CRA amount."
+      }
+    },
+    {
+      "id": "ab0a57c8c9b3",
+      "value": "$2,240",
+      "context": "A later sale at $28 is proceeds of $2,240.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Arithmetic recomputed in qa/figs/2026-12-14/checker-b/recheck.py. Not a published CRA amount."
+      }
+    },
+    {
+      "id": "85ed7df922a4",
+      "value": "$40",
+      "context": "After a $40 commission the gain is $200.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Arithmetic recomputed in qa/figs/2026-12-14/checker-b/recheck.py. Not a published CRA amount."
+      }
+    },
+    {
+      "id": "788e3274984a",
+      "value": "$200",
+      "context": "After a $40 commission the gain is $200.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Arithmetic recomputed in qa/figs/2026-12-14/checker-b/recheck.py. Not a published CRA amount."
+      }
+    },
+    {
+      "id": "e9872e34c990",
+      "value": "80",
+      "context": "Example fair market value, not a market quote. 80 shares at $25. $2,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Arithmetic recomputed in qa/figs/2026-12-14/checker-b/recheck.py. Not a published CRA amount."
+      }
+    },
+    {
+      "id": "4216a3da1ef0",
+      "value": "$25",
+      "context": "Example fair market value, not a market quote. 80 shares at $25. $2,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Arithmetic recomputed in qa/figs/2026-12-14/checker-b/recheck.py. Not a published CRA amount."
+      }
+    },
+    {
+      "id": "b20100c72cc0",
+      "value": "$2,000",
+      "context": "Example fair market value, not a market quote. 80 shares at $25. $2,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Arithmetic recomputed in qa/figs/2026-12-14/checker-b/recheck.py. Not a published CRA amount."
+      }
+    },
+    {
+      "id": "9e448c297841",
+      "value": "$21.25",
+      "context": "Example price of $21.25 a share.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Arithmetic recomputed in qa/figs/2026-12-14/checker-b/recheck.py. Not a published CRA amount."
+      }
+    },
+    {
+      "id": "3ca7f724b0e6",
+      "value": "$1,700",
+      "context": "Guide T4130's purchase-plan benefit is value minus this amount. $1,700",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Arithmetic recomputed in qa/figs/2026-12-14/checker-b/recheck.py. Not a published CRA amount."
+      }
+    },
+    {
+      "id": "a87a0fcf73a8",
+      "value": "$2,000",
+      "context": "Employment benefit included for the year of acquisition, unless the private-corporation deferral applies. $2,000 minus $1,700. $300",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Arithmetic recomputed in qa/figs/2026-12-14/checker-b/recheck.py. Not a published CRA amount."
+      }
+    },
+    {
+      "id": "09e6a4ac36f1",
+      "value": "$1,700",
+      "context": "Employment benefit included for the year of acquisition, unless the private-corporation deferral applies. $2,000 minus $1,700. $300",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Arithmetic recomputed in qa/figs/2026-12-14/checker-b/recheck.py. Not a published CRA amount."
+      }
+    },
+    {
+      "id": "1cabf743fc1c",
+      "value": "$300",
+      "context": "Employment benefit included for the year of acquisition, unless the private-corporation deferral applies. $2,000 minus $1,700. $300",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Arithmetic recomputed in qa/figs/2026-12-14/checker-b/recheck.py. Not a published CRA amount."
+      }
+    },
+    {
+      "id": "469ec64e21f8",
+      "value": "$1,700",
+      "context": "Adjusted cost base if the security is eligible and Guide T4037's addition applies: cash paid plus the benefit included. $1,700 plus $300.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Arithmetic recomputed in qa/figs/2026-12-14/checker-b/recheck.py. Not a published CRA amount."
+      }
+    },
+    {
+      "id": "89b5b138c2a7",
+      "value": "$300",
+      "context": "Adjusted cost base if the security is eligible and Guide T4037's addition applies: cash paid plus the benefit included. $1,700 plus $300.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Arithmetic recomputed in qa/figs/2026-12-14/checker-b/recheck.py. Not a published CRA amount."
+      }
+    },
+    {
+      "id": "c19ab5097631",
+      "value": "$2,000",
+      "context": "The guide does not print a different addition where the eligible-security price test fails. $2,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Arithmetic recomputed in qa/figs/2026-12-14/checker-b/recheck.py. Not a published CRA amount."
+      }
+    },
+    {
+      "id": "36ce14b9d1a1",
+      "value": "$28",
+      "context": "Example price of $28 a share.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Arithmetic recomputed in qa/figs/2026-12-14/checker-b/recheck.py. Not a published CRA amount."
+      }
+    },
+    {
+      "id": "31b6c1c48c72",
+      "value": "$2,240",
+      "context": "Proceeds $2,240.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Arithmetic recomputed in qa/figs/2026-12-14/checker-b/recheck.py. Not a published CRA amount."
+      }
+    },
+    {
+      "id": "965b94e23af1",
+      "value": "$40",
+      "context": "Commission, an outlay, of $40.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Arithmetic recomputed in qa/figs/2026-12-14/checker-b/recheck.py. Not a published CRA amount."
+      }
+    },
+    {
+      "id": "1e83efa36ab7",
+      "value": "$2,240",
+      "context": "Gain is proceeds minus cost base minus the commission: $2,240 minus $2,000 minus $40. $200 capital gain",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Arithmetic recomputed in qa/figs/2026-12-14/checker-b/recheck.py. Not a published CRA amount."
+      }
+    },
+    {
+      "id": "0814e700b14f",
+      "value": "$2,000",
+      "context": "Gain is proceeds minus cost base minus the commission: $2,240 minus $2,000 minus $40. $200 capital gain",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Arithmetic recomputed in qa/figs/2026-12-14/checker-b/recheck.py. Not a published CRA amount."
+      }
+    },
+    {
+      "id": "72605514adc4",
+      "value": "$40",
+      "context": "Gain is proceeds minus cost base minus the commission: $2,240 minus $2,000 minus $40. $200 capital gain",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Arithmetic recomputed in qa/figs/2026-12-14/checker-b/recheck.py. Not a published CRA amount."
+      }
+    },
+    {
+      "id": "cfa9f756730d",
+      "value": "$200",
+      "context": "Gain is proceeds minus cost base minus the commission: $2,240 minus $2,000 minus $40. $200 capital gain",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Arithmetic recomputed in qa/figs/2026-12-14/checker-b/recheck.py. Not a published CRA amount."
+      }
+    },
+    {
+      "id": "e95f50b2135d",
+      "value": "$300",
+      "context": "The $300 is employment income for the year of acquisition on the facts above, reported with salary in box 14 and under code 38, unless the private-corporation timing applies.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Arithmetic recomputed in qa/figs/2026-12-14/checker-b/recheck.py. Not a published CRA amount."
+      }
+    },
+    {
+      "id": "7e4fdeab4479",
+      "value": "14",
+      "context": "The $300 is employment income for the year of acquisition on the facts above, reported with salary in box 14 and under code 38, unless the private-corporation timing applies.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Arithmetic recomputed in qa/figs/2026-12-14/checker-b/recheck.py. Not a published CRA amount."
+      }
+    },
+    {
+      "id": "1bdd3bb1f7d7",
+      "value": "38",
+      "context": "The $300 is employment income for the year of acquisition on the facts above, reported with salary in box 14 and under code 38, unless the private-corporation timing applies.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Arithmetic recomputed in qa/figs/2026-12-14/checker-b/recheck.py. Not a published CRA amount."
+      }
+    },
+    {
+      "id": "ab987f9bf358",
+      "value": "$200",
+      "context": "The $200 is the capital gain in the year of sale.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Arithmetic recomputed in qa/figs/2026-12-14/checker-b/recheck.py. Not a published CRA amount."
+      }
+    },
+    {
+      "id": "b2f245ebd3f5",
+      "value": "March 13, 2025",
+      "context": "Guide T4037's March 13, 2025 share example says fifty percent of that style of capital gain would be taxable.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Arithmetic recomputed in qa/figs/2026-12-14/checker-b/recheck.py. Not a published CRA amount."
+      }
+    },
+    {
+      "id": "0f4e08d48ee6",
+      "value": "$200",
+      "context": "This illustration does not multiply $200 by a rate, and it does not compute provincial tax.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Arithmetic recomputed in qa/figs/2026-12-14/checker-b/recheck.py. Not a published CRA amount."
+      }
+    },
+    {
+      "id": "da076db58946",
+      "value": "$2,000",
+      "context": "If the shares were later sold for the $2,000 cost base, with no commission, the capital gain would be nil and the $300 employment benefit would remain.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Arithmetic recomputed in qa/figs/2026-12-14/checker-b/recheck.py. Not a published CRA amount."
+      }
+    },
+    {
+      "id": "dbcca6db04bb",
+      "value": "$300",
+      "context": "If the shares were later sold for the $2,000 cost base, with no commission, the capital gain would be nil and the $300 employment benefit would remain.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Arithmetic recomputed in qa/figs/2026-12-14/checker-b/recheck.py. Not a published CRA amount."
+      }
+    },
+    {
+      "id": "d9d21cf34396",
+      "value": "$2,000",
+      "context": "A sale below $2,000 would be a capital loss against that cost base.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Arithmetic recomputed in qa/figs/2026-12-14/checker-b/recheck.py. Not a published CRA amount."
+      }
+    },
+    {
+      "id": "a2f004468813",
+      "value": "$300",
+      "context": "It would not erase the $300.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Labelled illustration. Arithmetic recomputed in qa/figs/2026-12-14/checker-b/recheck.py. Not a published CRA amount."
+      }
+    },
+    {
+      "id": "e6389bff8786",
+      "value": "May 22, 1985",
+      "context": "Only if, as Guide T4130 lists them, the corporation was a Canadian-controlled private corporation when the agreement was concluded, you acquired the shares after May 22, 1985, and you dealt at arm's length right after the agreement.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4130/employers-guide-taxable-benefits-allowances.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Match. The cited page, fetched 2026-12-14 into checker-b/pages, states this value for the same item and period as the sentence."
+      }
+    },
+    {
+      "id": "b4fdd75d4c94",
+      "value": "14",
+      "context": "The employment inclusion in Guide T4130 stands, including the amount in box 14.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4130/employers-guide-taxable-benefits-allowances.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Match. The cited page, fetched 2026-12-14 into checker-b/pages, states this value for the same item and period as the sentence."
+      }
+    },
+    {
+      "id": "a4a7c710ac9a",
+      "value": "$100,000,",
+      "context": "Whether Form T1135 applies depends on the total cost of specified foreign property, more than $100,000, not on the country printed on the pay stub.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/information-been-moved/foreign-reporting/foreign-income-verification-statement.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-14",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-14",
+        "verifier": "cloud checker 2026-12-14 b (fresh, not the drafter)",
+        "note": "Match. The cited page, fetched 2026-12-14 into checker-b/pages, states this value for the same item and period as the sentence."
+      }
+    }
+  ]
+}
