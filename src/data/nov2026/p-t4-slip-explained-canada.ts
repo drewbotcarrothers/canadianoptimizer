@@ -191,7 +191,7 @@ const content = `<div class="container">
         <a href="/ebooks/tax-guide/" class="cta-button">See the Tax Guide</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/t4a-slip-explained-canada/">T4A slip explained: box 020, 048 and other income codes</a> &middot; <a href="/blog/cpp-contributions-employees-self-employed-canada/">CPP contributions for employees and self-employed people</a> &middot; <a href="/blog/ei-premiums-maximum-insurable-earnings-canada/">EI premiums and the maximum insurable earnings</a> &middot; <a href="/blog/change-tax-return-refile-t1-adj/">Changing a return the CRA has already assessed</a> &middot; <a href="/blog/tax-record-keeping/">What tax records to keep</a></p>
+    <p><strong>Related:</strong> <a href="/blog/t5-slip-explained-canada/">T5 slip: every box and where it goes</a> &middot; <a href="/blog/t4e-slip-explained-canada/">T4E slip: taxes on EI benefits and repayments</a> &middot; <a href="/blog/t4a-slip-explained-canada/">T4A slip explained: box 020, 048 and other income codes</a> &middot; <a href="/blog/cpp-contributions-employees-self-employed-canada/">CPP contributions for employees and self-employed people</a> &middot; <a href="/blog/ei-premiums-maximum-insurable-earnings-canada/">EI premiums and the maximum insurable earnings</a> &middot; <a href="/blog/change-tax-return-refile-t1-adj/">Changing a return the CRA has already assessed</a> &middot; <a href="/blog/tax-record-keeping/">What tax records to keep</a></p>
 
     ${batchFooter(D, 'Taxes', disclaimer)}
 

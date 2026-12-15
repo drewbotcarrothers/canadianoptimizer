@@ -646,8 +646,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "These pages are reference material for filing season. If you need the strategy behind a form — whether to claim, when to file, what it costs you — follow the link at the top of each guide to the hub where that decision lives.",
       "New form guides are added a few at a time, so check back during filing season.",
     ],
-    decisions: ["Which line or form does this amount go on?", "What does each box on this slip mean?", "Which T4 box is income, and which box is already inside it?", "Which T4A code is a pension, a fee for services, or a scholarship?", "Where is the official form on Canada.ca?"],
-    startHere: ["t4-slip-explained-canada", "t4a-slip-explained-canada"],
+    decisions: ["Which line or form does this amount go on?", "What does each box on this slip mean?", "Which T5 box is the cash dividend, and which box is the taxable amount?", "Which T4E box is EI income, and which box is a repayment?", "Which T4 box is income, and which box is already inside it?", "Which T4A code is a pension, a fee for services, or a scholarship?", "Where is the official form on Canada.ca?"],
+    startHere: ["t5-slip-explained-canada", "t4e-slip-explained-canada", "t4-slip-explained-canada", "t4a-slip-explained-canada"],
   },
   "real-estate/first-time-buyers": {
     intro: [

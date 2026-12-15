@@ -1,0 +1,24 @@
+{
+  "slug": "t5-slip-explained-canada",
+  "title": "T5 Slip Explained: Every Box and Where It Goes on Your Return",
+  "family": "core",
+  "category": "taxes",
+  "subcategory": "forms-slips",
+  "targetQuery": "t5 slip",
+  "secondaryQueries": [
+    "t5 slip boxes",
+    "t5 box 13 line",
+    "t5 eligible dividends gross up",
+    "t5 joint account"
+  ],
+  "infoGain": "A box-to-line table from the CRA T5 page and the 2025 Federal Worksheet, plus a labelled example slip that grosses up $1,000 of eligible dividends and $200 of other-than-eligible dividends using the factors guide T4015 prints.",
+  "money": false,
+  "offers": [],
+  "ebook": "tax-guide",
+  "publishDate": "2026-12-15",
+  "agentChecks": {
+    "2a": { "pass": true, "by": "drafter c", "on": "2026-12-15", "note": "Direct answer and each question heading open with the answer." },
+    "4a": { "pass": true, "by": "drafter c", "on": "2026-12-15", "note": "No invented quotes, experience, tests or review claims. Jordan is labelled as an illustration." },
+    "6a": { "pass": null, "by": "", "on": "", "note": "not a money page" }
+  }
+}
