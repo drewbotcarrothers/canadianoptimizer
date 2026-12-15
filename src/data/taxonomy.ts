@@ -898,8 +898,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with vacation pay, which is a percentage of wages with different steps federally and in the provinces whose pages are cited, then termination notice and pay, which compares the federal, Ontario, British Columbia and Alberta week counts. Overtime, stat holiday pay and how to negotiate above the statutory floor stay in the Employee hub.",
       "A contract or collective agreement can require more than the statute. The guides do not fill a province whose own page was not read.",
     ],
-    decisions: ["How much vacation pay am I owed?", "Am I owed overtime?", "What is statutory holiday pay?", "How much notice or termination pay am I owed?", "What must a job posting disclose?"],
-    startHere: ["vacation-pay-canada", "termination-pay-notice-canada"],
+    decisions: ["How much vacation pay am I owed?", "Am I owed overtime?", "What is statutory holiday pay?", "How much notice or termination pay am I owed?", "What is the minimum wage where I work?", "How many paid sick days does the statute give?", "What must a job posting disclose?"],
+    startHere: ["vacation-pay-canada", "termination-pay-notice-canada", "minimum-wage-by-province-canada", "paid-sick-days-canada"],
   },
   "earning-more/creator-online-income": {
     intro: [
