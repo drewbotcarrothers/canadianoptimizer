@@ -970,8 +970,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the Canada Child Benefit guide, which explains adjusted family net income and the July payment-period reset. Every amount and threshold links to the CRA page for the benefit year named, and examples use labelled illustration incomes.",
       "Both parents need to file a return every year to keep benefits flowing, even with little or no income.",
     ],
-    decisions: ["How much Canada Child Benefit will I get?", "Why did my payment change in July?", "Why did my payment go down or stop?", "How much is the child disability benefit?", "How much CESG and Canada Learning Bond can a family collect?", "What income counts toward the test?", "What do I need to file to keep it?"],
-    startHere: ["canada-child-benefit-optimization-canada", "child-disability-benefit-canada", "why-did-my-ccb-change", "resp-grants-cesg-clb-canada"],
+    decisions: ["How much Canada Child Benefit will I get?", "Why did my payment change in July?", "Why did my payment go down or stop?", "How does the CRA split the Canada child benefit when parents share custody?", "How does a newcomer apply for the Canada child benefit?", "How much is the child disability benefit?", "How much CESG and Canada Learning Bond can a family collect?", "What income counts toward the test?", "What do I need to file to keep it?"],
+    startHere: ["canada-child-benefit-optimization-canada", "ccb-shared-custody-canada", "ccb-for-newcomers-canada", "child-disability-benefit-canada", "why-did-my-ccb-change", "resp-grants-cesg-clb-canada"],
   },
   "government-benefits/seniors-cpp-oas": {
     intro: [
