@@ -19,13 +19,23 @@ const RATES: HubReference = {
 const CALCULATOR: HubReference = {
   href: '/tfsa-rrsp-fhsa-calculator/',
   title: 'TFSA vs RRSP vs FHSA calculator',
-  description: 'Compare after-tax outcomes. You type the rates, the contribution, and the return. The caps are the official limits.',
+  description: 'Compare after-tax outcomes using official 2027 CRA limits and automatic provincial marginal rate lookup.',
+};
+
+const ALL_CALCULATORS: HubReference = {
+  href: '/calculators/',
+  title: '2027 Canadian financial calculators',
+  description: 'All 7 interactive calculators plus 13 provincial 2027 income tax, CPP/EI, and RRSP refund calculators.',
 };
 
 const BY_CATEGORY: Record<string, HubReference[]> = {
-  taxes: [LIMITS, RATES, CALCULATOR],
-  retirement: [LIMITS, CALCULATOR],
-  'government-benefits': [LIMITS],
+  taxes: [ALL_CALCULATORS, LIMITS, RATES, CALCULATOR],
+  investing: [ALL_CALCULATORS, LIMITS, CALCULATOR],
+  retirement: [ALL_CALCULATORS, LIMITS, CALCULATOR],
+  'real-estate': [ALL_CALCULATORS],
+  'credit-cards': [ALL_CALCULATORS],
+  'budgeting-saving': [ALL_CALCULATORS],
+  'government-benefits': [LIMITS, ALL_CALCULATORS],
 };
 
 export function referencesForHub(categorySlug: string): HubReference[] {

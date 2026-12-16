@@ -29,6 +29,7 @@ import {
   formatMonthYear,
   blogHeroSrc,
   toMetaDescription,
+  webApplicationSchema,
 } from '@/lib/site';
 import '../blog-content.css';
 
@@ -93,7 +94,9 @@ function BlogBody({
     return (
       <div className="blog-content-exact">
         <div className="container mx-auto py-8">
-          <ClientBlogContent content={content} />
+          <ClientBlogContent>
+            <div className="blog-content-exact" dangerouslySetInnerHTML={{ __html: content }} />
+          </ClientBlogContent>
         </div>
       </div>
     );
@@ -132,7 +135,7 @@ function BlogBody({
         if (tool) {
           const Tool = tool.Component;
           return (
-            <div key={tool.marker} className="mx-auto w-full max-w-[800px] px-5">
+            <div key={tool.marker} className="mx-auto w-full max-w-[800px] px-4 sm:px-5">
               <Tool />
             </div>
           );
@@ -141,7 +144,9 @@ function BlogBody({
         return (
           <div key={`copy-${index}`} className="blog-content-exact">
             <div className="container mx-auto py-8">
-              <ClientBlogContent content={part} />
+              <ClientBlogContent>
+                <div className="blog-content-exact" dangerouslySetInnerHTML={{ __html: part }} />
+              </ClientBlogContent>
             </div>
           </div>
         );
@@ -217,7 +222,7 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
   if (heroSrc && renderedContent.includes('class="hook"')) {
     contentWithImage = renderedContent.replace(
       /(<div class="hook">[\s\S]*?<\/div>)/,
-      `$1<img src="${heroSrc}" alt="${post.title.replace(/"/g, '&quot;')}" class="post-featured-image" />`
+      `$1<img src="${heroSrc}" alt="${post.title.replace(/"/g, '&quot;')}" width="1024" height="1024" fetchpriority="high" class="post-featured-image" />`
     );
   }
 
@@ -257,9 +262,20 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
 
   const faq = extractFaq(post.content);
   const videoSchema = video ? videoObjectSchema(post, video) : null;
+  const hasCalculator = CALCULATOR_MARKERS.some((tool) => post.content.includes(tool.marker));
   const schemas = [
     articleSchema(post),
     breadcrumbSchema(crumbs),
+    ...(hasCalculator
+      ? [
+          webApplicationSchema({
+            name: post.title,
+            description: toMetaDescription(post.excerpt),
+            path: `/blog/${post.slug}/`,
+            dateModified: post.updated || post.date,
+          }),
+        ]
+      : []),
     ...(faq ? [faqSchema(faq)] : []),
     ...(videoSchema ? [videoSchema] : []),
   ];

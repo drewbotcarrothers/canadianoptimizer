@@ -13,11 +13,13 @@ export const LOGO_PATH = '/assets/logo.png';
 /** Bump this when blog hero files change but keep the same filename. */
 export const BLOG_HERO_VERSION = '20261214a';
 
-export function blogHeroSrc(src: string): string {
+export function blogHeroSrc(src: string, opts: { preferWebp?: boolean } = {}): string {
   if (!src.includes('/images/blog/')) return src;
-  if (/[?&]v=/.test(src)) return src;
-  const joiner = src.includes('?') ? '&' : '?';
-  return `${src}${joiner}v=${BLOG_HERO_VERSION}`;
+  const preferWebp = opts.preferWebp ?? true;
+  const normalized = preferWebp ? src.replace(/\.png(\?.*)?$/i, '.webp$1') : src;
+  if (/[?&]v=/.test(normalized)) return normalized;
+  const joiner = normalized.includes('?') ? '&' : '?';
+  return `${normalized}${joiner}v=${BLOG_HERO_VERSION}`;
 }
 
 export type CategorySubcategory = {
@@ -177,7 +179,7 @@ type PageSeo = {
 
 export function buildPageMetadata(opts: PageSeo): Metadata {
   const fullTitle = opts.absoluteTitle ? opts.title : `${opts.title} | ${SITE_NAME}`;
-  const image = absoluteUrl(blogHeroSrc(opts.image ?? LOGO_PATH));
+  const image = absoluteUrl(blogHeroSrc(opts.image ?? LOGO_PATH, { preferWebp: false }));
   const canonical = absoluteUrl(opts.path);
   const imageAlt = opts.imageAlt ?? opts.title;
 
@@ -359,7 +361,7 @@ export function articleSchema(post: {
     '@type': 'BlogPosting',
     headline: post.title,
     description: toMetaDescription(post.excerpt),
-    image: absoluteUrl(blogHeroSrc(post.image)),
+    image: absoluteUrl(blogHeroSrc(post.image, { preferWebp: false })),
     datePublished: post.date,
     dateModified: post.updated || post.date,
     author: {
@@ -431,5 +433,31 @@ export function faqSchema(items: { question: string; answer: string }[]) {
         text: item.answer,
       },
     })),
+  };
+}
+
+export function webApplicationSchema(opts: {
+  name: string;
+  description: string;
+  path: string;
+  dateModified?: string;
+}) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: opts.name,
+    description: opts.description,
+    url: absoluteUrl(opts.path),
+    applicationCategory: 'FinanceApplication',
+    operatingSystem: 'All',
+    browserRequirements: 'Requires JavaScript',
+    inLanguage: 'en-CA',
+    ...(opts.dateModified ? { dateModified: opts.dateModified } : {}),
+    offers: {
+      '@type': 'Offer',
+      price: '0',
+      priceCurrency: 'CAD',
+    },
+    publisher: publisherSchema(),
   };
 }

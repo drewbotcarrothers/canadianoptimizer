@@ -13,6 +13,15 @@ const CATEGORIES = [
   { name: 'Government Benefits', slug: '/category/government-benefits/' },
 ];
 
+const CALCULATOR_LINKS = [
+  { name: 'All Calculators', href: '/calculators/' },
+  { name: '2027 Income Tax Calculator', href: '/blog/canada-income-tax-calculator/' },
+  { name: 'TFSA vs RRSP vs FHSA', href: '/tfsa-rrsp-fhsa-calculator/' },
+  { name: '2027 Marginal Tax Rates', href: '/2027-combined-marginal-tax-rates/' },
+  { name: '2027 Contribution Limits', href: '/2027-contribution-limits/' },
+  { name: 'Retirement Calculator', href: '/blog/canadian-retirement-calculator/' },
+];
+
 const SITES = [
   { name: 'Canadian Credit Card Finder', url: 'https://canadiancreditcardfinder.com' },
   { name: 'Canadian Data Insights', url: 'https://canadiandatainsights.com' },
@@ -27,38 +36,58 @@ const SITES = [
 export default function Footer() {
   return (
     <footer className="bg-charcoal text-white pt-16 pb-8">
-      <div className="container mx-auto px-4 max-w-6xl flex flex-col items-start gap-12 md:flex-row md:justify-between">
-        
+      <div className="container mx-auto px-4 max-w-6xl grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-10">
         {/* Brand Col */}
-        <div className="w-full md:w-1/4">
-          <Link href="/" className="inline-flex items-center gap-2 mb-4 group">
-            <Image 
-              src="/assets/logo.png" 
-              alt="Canadian Optimizer Logo" 
-              width={160} 
-              height={36} 
-              className="h-9 w-auto brightness-0 invert" 
+        <div className="sm:col-span-2 lg:col-span-1">
+          <Link href="/" className="inline-flex items-center gap-2.5 mb-4 group">
+            <Image
+              src="/assets/logo.png"
+              alt="Canadian Optimizer Logo"
+              width={36}
+              height={36}
+              className="h-8 w-8 object-contain brightness-0 invert"
             />
+            <span className="text-base font-extrabold tracking-tight text-white">
+              Canadian Optimizer
+            </span>
           </Link>
           <p className="text-gray-400 text-sm leading-relaxed">
-            Actionable strategies and tips to optimize your financial life, minimize taxes, and maximize wealth in Canada.
+            Actionable strategies, 2027 tax calculators, and practical tips to minimize taxes and build wealth in Canada.
           </p>
         </div>
 
+        {/* Calculators & Reference Col */}
+        <div>
+          <h3 className="text-white font-semibold mb-4 border-b border-gray-700 pb-2">
+            Calculators &amp; 2027 Rates
+          </h3>
+          <ul className="space-y-2 text-sm text-gray-400">
+            {CALCULATOR_LINKS.map((item) => (
+              <li key={item.href}>
+                <Link href={item.href} className="hover:text-white transition-colors">
+                  {item.name}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+
         {/* Categories Col */}
-        <div className="w-full md:w-1/3">
+        <div>
           <h3 className="text-white font-semibold mb-4 border-b border-gray-700 pb-2">Strategies</h3>
-          <ul className="grid grid-cols-2 gap-2 text-sm text-gray-400">
-            {CATEGORIES.map(cat => (
-               <li key={cat.slug}>
-                 <Link href={cat.slug} className="hover:text-canadian-red transition-colors">{cat.name}</Link>
-               </li>
+          <ul className="space-y-2 text-sm text-gray-400">
+            {CATEGORIES.map((cat) => (
+              <li key={cat.slug}>
+                <Link href={cat.slug} className="hover:text-canadian-red transition-colors">
+                  {cat.name}
+                </Link>
+              </li>
             ))}
           </ul>
         </div>
 
         {/* Quick Links Col */}
-        <div className="w-full md:w-1/6">
+        <div>
           <h3 className="text-white font-semibold mb-4 border-b border-gray-700 pb-2">Company</h3>
           <ul className="space-y-2 text-sm text-gray-400">
             <li><Link href="/about/" className="hover:text-white transition-colors">About Andrew</Link></li>
@@ -74,21 +103,29 @@ export default function Footer() {
         </div>
 
         {/* More Sites Col */}
-        <div className="w-full md:w-1/5">
+        <div>
           <h3 className="text-white font-semibold mb-4 border-b border-gray-700 pb-2">More Sites</h3>
           <ul className="space-y-2 text-sm text-gray-400">
-            {SITES.map(site => (
+            {SITES.map((site) => (
               <li key={site.url}>
-                <a href={site.url} target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">{site.name}</a>
+                <a
+                  href={site.url}
+                  target="_blank"
+                  rel={site.url.includes('youtube.com') ? 'noopener noreferrer' : 'nofollow noopener noreferrer'}
+                  className="hover:text-white transition-colors"
+                >
+                  {site.name}
+                </a>
               </li>
             ))}
           </ul>
         </div>
-
       </div>
       <div className="container mx-auto px-4 max-w-6xl mt-12 pt-8 border-t border-gray-800 text-center text-gray-500 text-sm">
         <p>&copy; {new Date().getFullYear()} Canadian Optimizer. All rights reserved.</p>
-        <p className="mt-2 text-xs max-w-2xl mx-auto">The content provided on this website is for informational and educational purposes only and does not constitute financial, investment, or tax advice. Always consult with a qualified professional before making any financial decisions.</p>
+        <p className="mt-2 text-xs max-w-2xl mx-auto">
+          The content provided on this website is for informational and educational purposes only and does not constitute financial, investment, or tax advice. Always consult with a qualified professional before making any financial decisions.
+        </p>
       </div>
     </footer>
   );

@@ -1,6 +1,7 @@
 import { posts } from '@/data/posts';
 import { CATEGORIES, SITE_URL } from '@/lib/site';
 import { ALL_PRODUCTS, formatPrice } from '@/data/ebooks';
+import { PROVINCIAL_CALCULATOR_PAGES } from '@/data/calculators';
 
 const KEY_POSTS = [
   'how-canadian-taxes-work',
@@ -106,6 +107,7 @@ ${subcategoryLines.join('\n')}
 ## Key pages
 
 - [Home](${SITE_URL}/)
+- [All Calculators](${SITE_URL}/calculators/): 2027 Canadian income tax, TFSA/RRSP/FHSA, retirement, mortgage prepayment, rent vs. buy, credit card rewards, and emergency fund calculators
 - [About Andrew](${SITE_URL}/about/)
 - [All articles](${SITE_URL}/blog/)
 - [Ebooks](${SITE_URL}/ebooks/)
@@ -114,7 +116,11 @@ ${ALL_PRODUCTS.map((p) => `- [${p.title}](${SITE_URL}/ebooks/${p.slug}/): ${form
 - [Disclaimer](${SITE_URL}/disclaimer/)
 - [2027 contribution limits](${SITE_URL}/2027-contribution-limits/): 2027 TFSA dollar limit $7,500 (cumulative room since 2009: $116,500), plus RRSP, FHSA, and RESP limits, with the official source and an as-of date
 - [2027 combined marginal tax rates](${SITE_URL}/2027-combined-marginal-tax-rates/): federal plus provincial brackets for all 13 jurisdictions
-- [TFSA vs RRSP vs FHSA calculator](${SITE_URL}/tfsa-rrsp-fhsa-calculator/): after-tax comparison capped at the official limits
+- [TFSA vs RRSP vs FHSA calculator](${SITE_URL}/tfsa-rrsp-fhsa-calculator/): after-tax comparison capped at the official limits with 2027 provincial bracket lookup
+
+## 2027 Provincial Income Tax Calculators
+
+${PROVINCIAL_CALCULATOR_PAGES.map((p) => `- [${p.provinceName} Income Tax Calculator 2027](${SITE_URL}${p.href})`).join('\n')}
 
 ## Key articles
 

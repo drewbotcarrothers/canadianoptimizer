@@ -25,32 +25,34 @@ import {
   TFSA_LIMITS_REVIEWED_LABEL,
 } from '@/data/registered-account-limits';
 import { formatDollars, formatRate } from '@/lib/money';
-import { absoluteUrl, AUTHOR_URL, breadcrumbSchema, buildPageMetadata, SITE_NAME } from '@/lib/site';
+import {
+  breadcrumbSchema,
+  buildPageMetadata,
+  webApplicationSchema,
+} from '@/lib/site';
 
 const PATH = '/tfsa-rrsp-fhsa-calculator/';
 const TITLE = 'TFSA vs RRSP vs FHSA calculator';
+const DESCRIPTION =
+  'Compare a TFSA, RRSP, and FHSA after tax with official 2027 CRA limits and automatic 2027 provincial marginal tax rate lookup.';
 
 export const metadata: Metadata = buildPageMetadata({
   title: TITLE,
-  description:
-    'Compare a TFSA, RRSP, and FHSA after tax. You type the rates and the return. The caps are the official CRA limits.',
+  description: DESCRIPTION,
   path: PATH,
 });
 
 export default function AccountCalculatorPage() {
   const schemas = [
-    {
-      '@context': 'https://schema.org',
-      '@type': 'WebPage',
+    webApplicationSchema({
       name: TITLE,
-      url: absoluteUrl(PATH),
+      description: DESCRIPTION,
+      path: PATH,
       dateModified: TFSA_LIMITS_REVIEWED_ISO,
-      author: { '@type': 'Person', name: 'Andrew', url: AUTHOR_URL },
-      publisher: { '@type': 'Organization', name: SITE_NAME },
-    },
+    }),
     breadcrumbSchema([
       { name: 'Home', path: '/' },
-      { name: 'Taxes', path: '/category/taxes/' },
+      { name: 'Calculators', path: '/calculators/' },
       { name: 'TFSA vs RRSP vs FHSA calculator', path: PATH },
     ]),
   ];
@@ -61,17 +63,17 @@ export default function AccountCalculatorPage() {
       <article className="container mx-auto px-4 max-w-3xl text-gray-700">
         <Breadcrumbs
           items={[
-            { label: 'Taxes', href: '/category/taxes/' },
+            { label: 'Calculators', href: '/calculators/' },
             { label: 'TFSA vs RRSP vs FHSA calculator' },
           ]}
         />
-        <p className="text-sm font-semibold uppercase tracking-wide text-canadian-red mb-3">Reference</p>
+        <p className="text-sm font-semibold uppercase tracking-wide text-canadian-red mb-3">Calculator</p>
         <h1 className="text-4xl font-bold text-charcoal mb-4">{TITLE}</h1>
         <ReferenceByline asOf={TFSA_LIMITS_REVIEWED_LABEL} />
         <p className="text-lg leading-relaxed mb-4">
-          A pre-tax dollar in an RRSP is taxed on the way out. The same dollar in a TFSA is taxed on the way in. An FHSA qualifying withdrawal can be deductible on the way in and untaxed on the way out, inside the official limits. Type your own rates. This calculator does not look up a bracket for you. The caps are the figures on the{' '}
-          <Link href="/2027-contribution-limits/" className="text-canadian-red font-semibold hover:underline">2027 contribution limits</Link> page, which is linked from the{' '}
-          <Link href="/category/taxes/" className="text-canadian-red font-semibold hover:underline">taxes</Link> hub.
+          A pre-tax dollar in an RRSP is taxed on the way out. The same dollar in a TFSA is taxed on the way in. An FHSA qualifying withdrawal can be deductible on the way in and untaxed on the way out, inside the official limits. Pick your province and income below to auto-fill 2027 marginal rates, or type any custom rate. The caps come from the{' '}
+          <Link href="/2027-contribution-limits/" className="text-canadian-red font-semibold hover:underline">2027 contribution limits</Link> page, and you can also model full payroll tax in the{' '}
+          <Link href="/blog/canada-income-tax-calculator/" className="text-canadian-red font-semibold hover:underline">2027 income tax calculator</Link>.
         </p>
         <EducationNote />
 

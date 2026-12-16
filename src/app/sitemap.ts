@@ -2,6 +2,7 @@ import type { MetadataRoute } from 'next';
 import { posts } from '@/data/posts';
 import { CATEGORIES, SITE_URL } from '@/lib/site';
 import { ALL_PRODUCTS } from '@/data/ebooks';
+import { ALL_DYNAMIC_CALCULATOR_PAGES } from '@/data/calculators';
 
 export const dynamic = 'force-static';
 
@@ -9,6 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticPaths = [
     '/',
     '/blog/',
+    '/calculators/',
     '/about/',
     '/how-we-use-ai/',
     '/ebooks/',
@@ -21,7 +23,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const staticEntries: MetadataRoute.Sitemap = staticPaths.map((path) => ({
     url: `${SITE_URL}${path}`,
-    lastModified: '2026-09-26',
+    lastModified: path === '/' || path === '/blog/' || path === '/calculators/' ? '2026-12-15' : '2026-09-26',
   }));
 
   const referenceEntries: MetadataRoute.Sitemap = [
@@ -30,7 +32,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/tfsa-rrsp-fhsa-calculator/',
   ].map((path) => ({
     url: `${SITE_URL}${path}`,
-    lastModified: '2026-11-23',
+    lastModified: '2026-12-15',
+  }));
+
+  const calculatorEntries: MetadataRoute.Sitemap = ALL_DYNAMIC_CALCULATOR_PAGES.map((page) => ({
+    url: `${SITE_URL}${page.href}`,
+    lastModified: '2026-12-15',
   }));
 
   // Sales pages only; thank-you pages are noindex and stay out of the sitemap.
@@ -67,5 +74,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: post.updated || post.date,
   }));
 
-  return [...staticEntries, ...referenceEntries, ...ebookEntries, ...categoryEntries, ...subcategoryEntries, ...postEntries];
+  return [
+    ...staticEntries,
+    ...referenceEntries,
+    ...calculatorEntries,
+    ...ebookEntries,
+    ...categoryEntries,
+    ...subcategoryEntries,
+    ...postEntries,
+  ];
 }

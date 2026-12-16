@@ -1019,3 +1019,41 @@
         grid-template-columns: 1fr 1fr;
     }
 }
+
+/* Mobile overflow guard for articles, tables, and embedded calculators */
+.blog-content-exact {
+    overflow-x: clip;
+}
+
+.blog-content-exact img,
+.blog-content-exact svg,
+.blog-content-exact iframe {
+    max-width: 100%;
+}
+
+.blog-content-exact .table-wrapper table {
+    min-width: 0;
+}
+
+@media (max-width: 640px) {
+    .exact-header {
+        padding: 48px 16px;
+    }
+    .exact-header h1 {
+        font-size: 1.95rem;
+    }
+    .blog-content-exact .container {
+        padding: 0 16px;
+    }
+    .blog-content-exact table {
+        display: block;
+        max-width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+    .blog-content-exact table th,
+    .blog-content-exact table td {
+        padding: 10px 10px;
+        font-size: 0.875rem;
+    }
+}

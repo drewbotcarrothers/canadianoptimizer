@@ -1,0 +1,245 @@
+import type { Metadata } from 'next';
+import Link from 'next/link';
+import Breadcrumbs from '@/components/ui/Breadcrumbs';
+import SchemaMarkup from '@/components/seo/SchemaMarkup';
+import {
+  CORE_CALCULATORS,
+  PROVINCIAL_CALCULATOR_PAGES,
+  REFERENCE_HUBS,
+  SALARY_SCENARIO_PAGES,
+} from '@/data/calculators';
+import {
+  calculateIncomeTax2027,
+  PROVINCES_2027,
+  provincialBasicPersonalAmount2027,
+} from '@/lib/income-tax-2027';
+import { formatCad, formatPercent } from '@/lib/income-tax-2026';
+import { breadcrumbSchema, buildPageMetadata, SITE_URL } from '@/lib/site';
+
+const PATH = '/calculators/';
+const TITLE = 'Canadian Financial Calculators (2027 Tax, TFSA, RRSP & Retirement)';
+const DESCRIPTION =
+  'Free Canadian calculators updated for 2027 CRA tax brackets, CPP/EI maximums, and TFSA/RRSP/FHSA limits—including all 13 provincial tax calculators.';
+
+export const metadata: Metadata = buildPageMetadata({
+  title: TITLE,
+  description: DESCRIPTION,
+  path: PATH,
+});
+
+export default function CalculatorsHubPage() {
+  const itemList = [...CORE_CALCULATORS, ...REFERENCE_HUBS, ...PROVINCIAL_CALCULATOR_PAGES].map(
+    (entry, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      name: 'title' in entry ? entry.title : `${entry.provinceName} 2027 Income Tax Calculator`,
+      url: `${SITE_URL}${entry.href}`,
+    })
+  );
+
+  const schemas = [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'CollectionPage',
+      name: TITLE,
+      description: DESCRIPTION,
+      url: `${SITE_URL}${PATH}`,
+      mainEntity: {
+        '@type': 'ItemList',
+        itemListElement: itemList,
+      },
+    },
+    breadcrumbSchema([
+      { name: 'Home', path: '/' },
+      { name: 'Calculators', path: PATH },
+    ]),
+  ];
+
+  const provinceSummaries = PROVINCES_2027.map((prov) => {
+    const sample100k = calculateIncomeTax2027(100_000, prov.code, { includePayroll: true });
+    const topSample = calculateIncomeTax2027(2_000_000, prov.code, { includePayroll: false });
+    const bpa = provincialBasicPersonalAmount2027(prov, 80_000);
+    return {
+      prov,
+      href: `/calculators/${prov.slug}-income-tax-calculator/`,
+      afterTax100k: sample100k.afterTaxIncome,
+      tax100k: sample100k.totalTax,
+      marginal100k: sample100k.marginalRate,
+      topMarginal: topSample.marginalRate,
+      bpa,
+    };
+  });
+
+  return (
+    <div className="bg-light-slate min-h-screen py-14">
+      <SchemaMarkup data={schemas} />
+      <div className="container mx-auto px-4 max-w-6xl">
+        <Breadcrumbs items={[{ label: 'Calculators' }]} />
+
+        <header className="bg-white rounded-2xl border border-gray-200 p-8 md:p-10 mb-12 shadow-sm">
+          <p className="inline-block bg-red-50 text-canadian-red text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full mb-4">
+            Updated for 2027 CRA T4127 &amp; Registered Account Limits
+          </p>
+          <h1 className="text-3xl md:text-5xl font-bold text-charcoal mb-4 leading-tight">
+            Canadian Financial Calculators
+          </h1>
+          <p className="text-lg text-gray-600 max-w-3xl">
+            Every calculator below uses verified CRA, Service Canada, and provincial figures—no email wall, no invented assumptions, and shareable links so you can save or compare scenarios.
+          </p>
+        </header>
+
+        {/* Core Interactive Calculators */}
+        <section aria-labelledby="core-calculators-heading" className="mb-14">
+          <h2 id="core-calculators-heading" className="text-2xl md:text-3xl font-bold text-charcoal mb-6">
+            Interactive Planning Calculators
+          </h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {CORE_CALCULATORS.map((tool) => (
+              <Link
+                key={tool.id}
+                href={tool.href}
+                className="group bg-white rounded-xl border border-gray-200 p-6 shadow-sm hover:shadow-md hover:border-canadian-red/40 transition-all flex flex-col justify-between"
+              >
+                <div>
+                  <div className="flex items-center justify-between gap-2 mb-3">
+                    <span className="text-xs font-semibold text-gray-500">{tool.category}</span>
+                    <span className="text-[11px] font-bold uppercase tracking-wider text-canadian-red bg-red-50 px-2.5 py-0.5 rounded-full">
+                      {tool.badge}
+                    </span>
+                  </div>
+                  <h3 className="text-xl font-bold text-charcoal group-hover:text-canadian-red transition-colors mb-2">
+                    {tool.title}
+                  </h3>
+                  <p className="text-sm text-gray-600 leading-relaxed">{tool.description}</p>
+                </div>
+                <span className="mt-5 text-sm font-semibold text-canadian-red">
+                  Launch calculator &rarr;
+                </span>
+              </Link>
+            ))}
+          </div>
+        </section>
+
+        {/* 2027 Reference Tables */}
+        <section aria-labelledby="reference-tables-heading" className="mb-14">
+          <h2 id="reference-tables-heading" className="text-2xl md:text-3xl font-bold text-charcoal mb-6">
+            2027 Canadian Tax &amp; Limit Reference Hubs
+          </h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            {REFERENCE_HUBS.map((hub) => (
+              <Link
+                key={hub.id}
+                href={hub.href}
+                className="group bg-white rounded-xl border border-gray-200 p-6 shadow-sm hover:shadow-md hover:border-canadian-red/40 transition-all"
+              >
+                <span className="inline-block text-[11px] font-bold uppercase tracking-wider text-canadian-red bg-red-50 px-2.5 py-0.5 rounded-full mb-3">
+                  {hub.badge}
+                </span>
+                <h3 className="text-xl font-bold text-charcoal group-hover:text-canadian-red transition-colors mb-2">
+                  {hub.title}
+                </h3>
+                <p className="text-sm text-gray-600 leading-relaxed mb-4">{hub.description}</p>
+                <span className="text-sm font-semibold text-canadian-red">Open reference table &rarr;</span>
+              </Link>
+            ))}
+          </div>
+        </section>
+
+        {/* All 13 Provincial 2027 Tax Calculators */}
+        <section id="provincial-tax-calculators" aria-labelledby="provincial-heading" className="mb-14">
+          <h2 id="provincial-heading" className="text-2xl md:text-3xl font-bold text-charcoal mb-2">
+            2027 Income Tax Calculators by Province &amp; Territory
+          </h2>
+          <p className="text-gray-600 mb-6 max-w-3xl">
+            Compare 2027 basic personal amounts, top combined marginal rates, and estimated after-tax take-home pay on $100,000 of employment income across all 13 jurisdictions.
+          </p>
+
+          <div className="overflow-x-auto bg-white rounded-2xl border border-gray-200 shadow-sm">
+            <table className="w-full text-sm border-collapse">
+              <thead>
+                <tr className="bg-charcoal text-white text-left">
+                  <th scope="col" className="px-4 py-3 font-semibold">Province / Territory</th>
+                  <th scope="col" className="px-4 py-3 font-semibold text-right">2027 Prov. BPA</th>
+                  <th scope="col" className="px-4 py-3 font-semibold text-right">$100K Income Tax</th>
+                  <th scope="col" className="px-4 py-3 font-semibold text-right">$100K Take-Home*</th>
+                  <th scope="col" className="px-4 py-3 font-semibold text-right">$100K Marginal</th>
+                  <th scope="col" className="px-4 py-3 font-semibold text-right">Top Marginal</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-gray-100">
+                {provinceSummaries.map((row) => (
+                  <tr key={row.prov.code} className="hover:bg-light-slate transition-colors">
+                    <th scope="row" className="px-4 py-3 text-left font-semibold">
+                      <Link href={row.href} className="text-canadian-red hover:underline">
+                        {row.prov.name} Tax Calculator &rarr;
+                      </Link>
+                      {!row.prov.provincial2027Announced && (
+                        <span className="block text-[11px] font-normal text-gray-500">
+                          Uses 2026 QC provincial brackets
+                        </span>
+                      )}
+                    </th>
+                    <td className="px-4 py-3 text-right tabular-nums whitespace-nowrap">
+                      {formatCad(row.bpa)}
+                    </td>
+                    <td className="px-4 py-3 text-right tabular-nums whitespace-nowrap">
+                      {formatCad(row.tax100k)}
+                    </td>
+                    <td className="px-4 py-3 text-right font-semibold text-charcoal tabular-nums whitespace-nowrap">
+                      {formatCad(row.afterTax100k)}
+                    </td>
+                    <td className="px-4 py-3 text-right tabular-nums whitespace-nowrap">
+                      {formatPercent(row.marginal100k)}
+                    </td>
+                    <td className="px-4 py-3 text-right tabular-nums whitespace-nowrap">
+                      {formatPercent(row.topMarginal)}
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-gray-500 mt-3">
+            *Take-home pay on $100,000 includes 2027 combined federal + provincial income tax plus employee CPP/CPP2 &amp; EI (or QPP/QPP2, EI &amp; QPIP in Quebec) per CRA T4127 (Jan 2027).
+          </p>
+        </section>
+
+        {/* Popular Salary After-Tax Scenarios */}
+        <section aria-labelledby="salary-scenarios-heading" className="bg-white rounded-2xl border border-gray-200 p-6 md:p-8 shadow-sm">
+          <h2 id="salary-scenarios-heading" className="text-2xl font-bold text-charcoal mb-2">
+            Popular 2027 Salary After-Tax Breakdowns
+          </h2>
+          <p className="text-sm text-gray-600 mb-6">
+            Exact 2027 federal tax, provincial tax, CPP/QPP, EI, monthly take-home pay, and RRSP refund math for common Canadian salaries.
+          </p>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            {(['ON', 'BC', 'AB', 'QC'] as const).map((code) => {
+              const items = SALARY_SCENARIO_PAGES.filter((s) => s.provinceCode === code);
+              const provinceName = items[0]?.provinceName ?? code;
+              return (
+                <div key={code}>
+                  <h3 className="text-sm font-bold uppercase tracking-wider text-charcoal mb-3 pb-2 border-b border-gray-200">
+                    {provinceName}
+                  </h3>
+                  <ul className="space-y-2 text-sm">
+                    {items.map((item) => (
+                      <li key={item.slug}>
+                        <Link
+                          href={item.href}
+                          className="text-canadian-red hover:underline font-medium"
+                        >
+                          ${item.salary.toLocaleString('en-CA')} after tax in {item.provinceName}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              );
+            })}
+          </div>
+        </section>
+      </div>
+    </div>
+  );
+}
