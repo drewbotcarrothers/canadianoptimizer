@@ -163,7 +163,7 @@ const content = `<div class="container">
         <a href="/ebooks/raise-guide/" class="cta-button">Get the 2026 Raise Guide — $29 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/vacation-pay-canada/">Vacation pay in Canada</a> &middot; <a href="/blog/how-to-negotiate-severance-canada/">How to negotiate severance</a> &middot; <a href="/blog/severance-pay-tax-canada/">Severance pay and tax</a> &middot; <a href="/blog/record-of-employment-roe-canada/">Record of employment</a> &middot; <a href="/blog/employment-insurance-benefits-canada/">Employment insurance benefits</a></p>
+    <p><strong>Related:</strong> <a href="/blog/vacation-pay-canada/">Vacation pay in Canada</a> &middot; <a href="/blog/how-to-negotiate-severance-canada/">How to negotiate severance</a> &middot; <a href="/blog/severance-pay-tax-canada/">Severance pay and tax</a> &middot; <a href="/blog/record-of-employment-roe-canada/">Record of employment</a> &middot; <a href="/blog/employment-insurance-benefits-canada/">Employment insurance benefits</a> &middot; <a href="/blog/minimum-wage-by-province-canada/">Minimum wage by province</a> &middot; <a href="/blog/temporary-layoff-rules-canada/">Temporary layoffs: how long before a layoff becomes a termination</a> &middot; <a href="/blog/statutory-holidays-canada-by-province/">Statutory holidays by province: who gets paid and the 2027 dates</a></p>
 
     ${batchFooter(D, 'Earning More', disclaimer)}
 

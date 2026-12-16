@@ -1,0 +1,1654 @@
+{
+  "slug": "statutory-holidays-canada-by-province",
+  "publishDate": "2026-12-16",
+  "figures": [
+    {
+      "id": "ba041e8c20c8",
+      "value": "$90",
+      "context": "Every province prints its own list of paid holidays, and the same part-time shift can earn $90 in one province and $150 in another.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on it; formulas are sourced separately. See model.py"
+      }
+    },
+    {
+      "id": "cbdf1e2c4a73",
+      "value": "$150",
+      "context": "Every province prints its own list of paid holidays, and the same part-time shift can earn $90 in one province and $150 in another.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on it; formulas are sourced separately. See model.py"
+      }
+    },
+    {
+      "id": "d52e656ff8cb",
+      "value": "10",
+      "context": "Federally regulated employees get 10 general holidays under the Canada Labour Code, and everyone else follows the province where they work: Ontario prints 9 public holidays, British Columbia 11, Alberta 9, Saskatchewan 10, Manitoba 9 and Nova Scotia 6 paid holidays.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/vacations-holidays.html",
+      "sourceName": "Labour Program: vacations and general holidays",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter a read the source on 2026-12-16; checker re-verifies"
+      }
+    },
+    {
+      "id": "19738fc6f26a",
+      "value": "11",
+      "context": "Federally regulated employees get 10 general holidays under the Canada Labour Code, and everyone else follows the province where they work: Ontario prints 9 public holidays, British Columbia 11, Alberta 9, Saskatchewan 10, Manitoba 9 and Nova Scotia 6 paid holidays.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/statutory-holidays",
+      "sourceName": "B.C. statutory holidays",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter a read the source on 2026-12-16; checker re-verifies"
+      }
+    },
+    {
+      "id": "1222c66d3d80",
+      "value": "11",
+      "context": "The day count runs from 6 in Nova Scotia to 11 in British Columbia.",
+      "kind": "sourced",
+      "sourceUrl": "https://novascotia.ca/lae/employmentrights/holidaypay.asp",
+      "sourceName": "Nova Scotia holiday pay",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter a read the source on 2026-12-16; checker re-verifies"
+      }
+    },
+    {
+      "id": "c0fc788e4891",
+      "value": "5%",
+      "context": "Three jurisdictions use a flat share of recent wages: the federal one-twentieth, Saskatchewan's 5% and Manitoba's 5% for workers whose hours vary.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.saskatchewan.ca/business/employment-standards/public-statutory-holidays/paying-employees-for-public-holidays",
+      "sourceName": "Saskatchewan paying employees for public holidays",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter a read the source on 2026-12-16; checker re-verifies"
+      }
+    },
+    {
+      "id": "52a79bb0f0d9",
+      "value": "12",
+      "context": "For a part-timer who worked 12 days and earned $1,800 in the four weeks before a holiday, a flat share of wages gives $90 and an average day gives $150, on this page's labelled example.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on it; formulas are sourced separately. See model.py"
+      }
+    },
+    {
+      "id": "64de45d76183",
+      "value": "$1,800",
+      "context": "For a part-timer who worked 12 days and earned $1,800 in the four weeks before a holiday, a flat share of wages gives $90 and an average day gives $150, on this page's labelled example.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on it; formulas are sourced separately. See model.py"
+      }
+    },
+    {
+      "id": "33ab364d6759",
+      "value": "$90",
+      "context": "For a part-timer who worked 12 days and earned $1,800 in the four weeks before a holiday, a flat share of wages gives $90 and an average day gives $150, on this page's labelled example.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on it; formulas are sourced separately. See model.py"
+      }
+    },
+    {
+      "id": "8879e46927e7",
+      "value": "$150,",
+      "context": "For a part-timer who worked 12 days and earned $1,800 in the four weeks before a holiday, a flat share of wages gives $90 and an average day gives $150, on this page's labelled example.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on it; formulas are sourced separately. See model.py"
+      }
+    },
+    {
+      "id": "c1f6ad04e735",
+      "value": "10",
+      "context": "A bank, airline, railway or telecom is under the Canada Labour Code, and the Labour Program page lists 10 general holidays: New Year's Day, Good Friday, Victoria Day, Canada Day, Labour Day, the National Day for Truth and Reconciliation, Thanksgiving Day, Remembrance Day, Christmas Day and Boxing Day.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/vacations-holidays.html",
+      "sourceName": "Labour Program: vacations and general holidays",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter a read the source on 2026-12-16; checker re-verifies"
+      }
+    },
+    {
+      "id": "bd4e46f4db0c",
+      "value": "10",
+      "context": "Federal (Canada Labour Code) 10 New Year's Day, Good Friday, Victoria Day, Canada Day, Labour Day, National Day for Truth and Reconciliation, Thanksgiving Day, Remembrance Day, Christmas Day, Boxing Day Not printed on the page read Labour Program: vacations and holidays",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/vacations-holidays.html",
+      "sourceName": "Labour Program: vacations and general holidays",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter a read the source on 2026-12-16; checker re-verifies"
+      }
+    },
+    {
+      "id": "e074adef6228",
+      "value": "11",
+      "context": "British Columbia 11 in the 2027 list New Year's Day, Family Day, Good Friday, Victoria Day, Canada Day, B.C.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/statutory-holidays",
+      "sourceName": "B.C. statutory holidays",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter a read the source on 2026-12-16; checker re-verifies"
+      }
+    },
+    {
+      "id": "48d7eaa35c9b",
+      "value": "10",
+      "context": "Saskatchewan 10 New Year's Day, Family Day, Good Friday, Victoria Day, Canada Day, Saskatchewan Day, Labour Day, Thanksgiving Day, Remembrance Day, Christmas Day Easter Monday, Christmas Eve, Boxing Day.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.saskatchewan.ca/business/employment-standards/public-statutory-holidays/paying-employees-for-public-holidays",
+      "sourceName": "Saskatchewan paying employees for public holidays",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter a read the source on 2026-12-16; checker re-verifies"
+      }
+    },
+    {
+      "id": "0daf85d4218e",
+      "value": "January 1",
+      "context": "New Year's Day Friday, January 1 January 1 January 1 January 1",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/statutory-holidays",
+      "sourceName": "B.C. statutory holidays",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2027 dates table row. Same date is printed in the other columns' pages: AB https://www.alberta.ca/alberta-general-holidays ; SK https://www.saskatchewan.ca/business/employment-standards/public-statutory-holidays/list-of-saskatchewan-public-holidays ; MB https://www.gov.mb.ca/labour/standards/doc,gen-holidays-after-april-30-07,factsheet.html. Check each column against its own page."
+      }
+    },
+    {
+      "id": "a845898f0893",
+      "value": "February 15",
+      "context": "Family Day (Louis Riel Day in Manitoba) Monday, February 15 February 15 February 15 February 15",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/statutory-holidays",
+      "sourceName": "B.C. statutory holidays",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2027 dates table row. Same date is printed in the other columns' pages: AB https://www.alberta.ca/alberta-general-holidays ; SK https://www.saskatchewan.ca/business/employment-standards/public-statutory-holidays/list-of-saskatchewan-public-holidays ; MB https://www.gov.mb.ca/labour/standards/doc,gen-holidays-after-april-30-07,factsheet.html. Check each column against its own page."
+      }
+    },
+    {
+      "id": "d91d96f13adb",
+      "value": "March 26",
+      "context": "Good Friday Friday, March 26 March 26 March 26 March 26",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/statutory-holidays",
+      "sourceName": "B.C. statutory holidays",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2027 dates table row. Same date is printed in the other columns' pages: AB https://www.alberta.ca/alberta-general-holidays ; SK https://www.saskatchewan.ca/business/employment-standards/public-statutory-holidays/list-of-saskatchewan-public-holidays ; MB https://www.gov.mb.ca/labour/standards/doc,gen-holidays-after-april-30-07,factsheet.html. Check each column against its own page."
+      }
+    },
+    {
+      "id": "bd96ae96571d",
+      "value": "May 24",
+      "context": "Victoria Day Monday, May 24 May 24 May 24 May 24",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/statutory-holidays",
+      "sourceName": "B.C. statutory holidays",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2027 dates table row. Same date is printed in the other columns' pages: AB https://www.alberta.ca/alberta-general-holidays ; SK https://www.saskatchewan.ca/business/employment-standards/public-statutory-holidays/list-of-saskatchewan-public-holidays ; MB https://www.gov.mb.ca/labour/standards/doc,gen-holidays-after-april-30-07,factsheet.html. Check each column against its own page."
+      }
+    },
+    {
+      "id": "0d934ab56274",
+      "value": "July 1",
+      "context": "Canada Day Thursday, July 1 July 1 July 1 July 1",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/statutory-holidays",
+      "sourceName": "B.C. statutory holidays",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2027 dates table row. Same date is printed in the other columns' pages: AB https://www.alberta.ca/alberta-general-holidays ; SK https://www.saskatchewan.ca/business/employment-standards/public-statutory-holidays/list-of-saskatchewan-public-holidays ; MB https://www.gov.mb.ca/labour/standards/doc,gen-holidays-after-april-30-07,factsheet.html. Check each column against its own page."
+      }
+    },
+    {
+      "id": "98e6fe5085c5",
+      "value": "August 2",
+      "context": "Day, Monday, August 2 Heritage Day, August 2, optional Saskatchewan Day, August 2 Not a general holiday",
+      "kind": "sourced",
+      "sourceUrl": "https://www.saskatchewan.ca/business/employment-standards/public-statutory-holidays/list-of-saskatchewan-public-holidays",
+      "sourceName": "Saskatchewan list of public holidays",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter a read the source on 2026-12-16; checker re-verifies"
+      }
+    },
+    {
+      "id": "7662bc14715c",
+      "value": "September 6",
+      "context": "Labour Day Monday, September 6 September 6 September 6 September 6",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/statutory-holidays",
+      "sourceName": "B.C. statutory holidays",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2027 dates table row. Same date is printed in the other columns' pages: AB https://www.alberta.ca/alberta-general-holidays ; SK https://www.saskatchewan.ca/business/employment-standards/public-statutory-holidays/list-of-saskatchewan-public-holidays ; MB https://www.gov.mb.ca/labour/standards/doc,gen-holidays-after-april-30-07,factsheet.html. Check each column against its own page."
+      }
+    },
+    {
+      "id": "a0f852c17e29",
+      "value": "September 30",
+      "context": "National Day for Truth and Reconciliation Thursday, September 30 September 30, optional Not a public holiday under the Act September 30 (Orange Shirt Day)",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/statutory-holidays",
+      "sourceName": "B.C. statutory holidays",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2027 dates table row. Same date is printed in the other columns' pages: AB https://www.alberta.ca/alberta-general-holidays ; SK https://www.saskatchewan.ca/business/employment-standards/public-statutory-holidays/list-of-saskatchewan-public-holidays ; MB https://www.gov.mb.ca/labour/standards/doc,gen-holidays-after-april-30-07,factsheet.html. Check each column against its own page."
+      }
+    },
+    {
+      "id": "e629d8a20928",
+      "value": "October 11",
+      "context": "Thanksgiving Day Monday, October 11 October 11 October 11 October 11",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/statutory-holidays",
+      "sourceName": "B.C. statutory holidays",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2027 dates table row. Same date is printed in the other columns' pages: AB https://www.alberta.ca/alberta-general-holidays ; SK https://www.saskatchewan.ca/business/employment-standards/public-statutory-holidays/list-of-saskatchewan-public-holidays ; MB https://www.gov.mb.ca/labour/standards/doc,gen-holidays-after-april-30-07,factsheet.html. Check each column against its own page."
+      }
+    },
+    {
+      "id": "c2e2174e1e88",
+      "value": "November 11",
+      "context": "Remembrance Day Thursday, November 11 November 11 November 11 Not a general holiday",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/statutory-holidays",
+      "sourceName": "B.C. statutory holidays",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2027 dates table row. Same date is printed in the other columns' pages: AB https://www.alberta.ca/alberta-general-holidays ; SK https://www.saskatchewan.ca/business/employment-standards/public-statutory-holidays/list-of-saskatchewan-public-holidays ; MB https://www.gov.mb.ca/labour/standards/doc,gen-holidays-after-april-30-07,factsheet.html. Check each column against its own page."
+      }
+    },
+    {
+      "id": "7f1ce6a2d0be",
+      "value": "December 25",
+      "context": "Christmas Day Saturday, December 25 December 25 December 25 December 25",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/statutory-holidays",
+      "sourceName": "B.C. statutory holidays",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "2027 dates table row. Same date is printed in the other columns' pages: AB https://www.alberta.ca/alberta-general-holidays ; SK https://www.saskatchewan.ca/business/employment-standards/public-statutory-holidays/list-of-saskatchewan-public-holidays ; MB https://www.gov.mb.ca/labour/standards/doc,gen-holidays-after-april-30-07,factsheet.html. Check each column against its own page."
+      }
+    },
+    {
+      "id": "0dac784e3104",
+      "value": "March 29, 2027",
+      "context": "Alberta also prints Easter Monday on March 29, 2027 as an optional day.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/alberta-general-holidays",
+      "sourceName": "Alberta general holidays",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter a read the source on 2026-12-16; checker re-verifies"
+      }
+    },
+    {
+      "id": "b0641fcc70b1",
+      "value": "December 31, 2025",
+      "context": "British Columbia's page was last updated on December 31, 2025.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/statutory-holidays",
+      "sourceName": "B.C. statutory holidays",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter a read the source on 2026-12-16; checker re-verifies"
+      }
+    },
+    {
+      "id": "0a4cd91afe5a",
+      "value": "30",
+      "context": "British Columbia Employed for 30 calendar days Not having worked or earned wages on 15 of the 30 days before the holiday.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/statutory-holidays/qualify-for-statutory-holiday-pay",
+      "sourceName": "B.C. qualify for statutory holiday pay",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter a read the source on 2026-12-16; checker re-verifies"
+      }
+    },
+    {
+      "id": "6f6e35b1a8b6",
+      "value": "15",
+      "context": "British Columbia Employed for 30 calendar days Not having worked or earned wages on 15 of the 30 days before the holiday.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/statutory-holidays/qualify-for-statutory-holiday-pay",
+      "sourceName": "B.C. qualify for statutory holiday pay",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter a read the source on 2026-12-16; checker re-verifies"
+      }
+    },
+    {
+      "id": "3d7382e945c8",
+      "value": "30",
+      "context": "Alberta At least 30 workdays with the same employer in the 12 months before the holiday Being absent when required or scheduled to work on the holiday, or being absent from the last scheduled day before or first scheduled day after without the employer's consent",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/alberta-general-holidays",
+      "sourceName": "Alberta general holidays",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter a read the source on 2026-12-16; checker re-verifies"
+      }
+    },
+    {
+      "id": "a7d5dca34ac3",
+      "value": "12",
+      "context": "Alberta At least 30 workdays with the same employer in the 12 months before the holiday Being absent when required or scheduled to work on the holiday, or being absent from the last scheduled day before or first scheduled day after without the employer's consent",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/alberta-general-holidays",
+      "sourceName": "Alberta general holidays",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter a read the source on 2026-12-16; checker re-verifies"
+      }
+    },
+    {
+      "id": "e6617ae1f580",
+      "value": "15",
+      "context": "Nova Scotia Entitled to receive pay for at least 15 of the 30 calendar days before the holiday.",
+      "kind": "sourced",
+      "sourceUrl": "https://novascotia.ca/lae/employmentrights/holidaypay.asp",
+      "sourceName": "Nova Scotia holiday pay",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter a read the source on 2026-12-16; checker re-verifies"
+      }
+    },
+    {
+      "id": "debc2426c845",
+      "value": "30",
+      "context": "Nova Scotia Entitled to receive pay for at least 15 of the 30 calendar days before the holiday.",
+      "kind": "sourced",
+      "sourceUrl": "https://novascotia.ca/lae/employmentrights/holidaypay.asp",
+      "sourceName": "Nova Scotia holiday pay",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter a read the source on 2026-12-16; checker re-verifies"
+      }
+    },
+    {
+      "id": "970c0b11a98f",
+      "value": "15",
+      "context": "The page says this does not mean 15 days actually worked.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/vacations-holidays.html",
+      "sourceName": "Labour Program: vacations and general holidays",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter a read the source on 2026-12-16; checker re-verifies"
+      }
+    },
+    {
+      "id": "cff85fc6d068",
+      "value": "30",
+      "context": "British Columbia, Alberta and Nova Scotia do, and British Columbia's test is about how many of the last 30 days earned wages, not about the days next to the holiday.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/statutory-holidays/qualify-for-statutory-holiday-pay",
+      "sourceName": "B.C. qualify for statutory holiday pay",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter a read the source on 2026-12-16; checker re-verifies"
+      }
+    },
+    {
+      "id": "d6fa069548cb",
+      "value": "12",
+      "context": "If part of your pay is commission and you have at least 12 weeks of continuous employment, the Labour Program page says it is at least one-sixtieth of the wages, excluding overtime, earned in the 12 weeks before the week of the holiday.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/vacations-holidays.html",
+      "sourceName": "Labour Program: vacations and general holidays",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter a read the source on 2026-12-16; checker re-verifies"
+      }
+    },
+    {
+      "id": "7e66f421bfdd",
+      "value": "5%",
+      "context": "Saskatchewan pays 5% of the wages, excluding overtime, earned in the four weeks (28 days) before the holiday, counting vacation pay for vacation taken in those weeks and public holiday pay for any other holiday in them.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.saskatchewan.ca/business/employment-standards/public-statutory-holidays/paying-employees-for-public-holidays",
+      "sourceName": "Saskatchewan paying employees for public holidays",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter a read the source on 2026-12-16; checker re-verifies"
+      }
+    },
+    {
+      "id": "0b23c416d5cd",
+      "value": "28",
+      "context": "Saskatchewan pays 5% of the wages, excluding overtime, earned in the four weeks (28 days) before the holiday, counting vacation pay for vacation taken in those weeks and public holiday pay for any other holiday in them.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.saskatchewan.ca/business/employment-standards/public-statutory-holidays/paying-employees-for-public-holidays",
+      "sourceName": "Saskatchewan paying employees for public holidays",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter a read the source on 2026-12-16; checker re-verifies"
+      }
+    },
+    {
+      "id": "083643c299eb",
+      "value": "5%",
+      "context": "Manitoba pays a regular day's pay to an employee who consistently works the same hours, and 5% of gross wages in the 4 weeks before the holiday, excluding overtime, when hours or wages vary.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/labour/standards/doc,gen-holidays-after-april-30-07,factsheet.html",
+      "sourceName": "Manitoba general holidays fact sheet",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter a read the source on 2026-12-16; checker re-verifies"
+      }
+    },
+    {
+      "id": "263b21270cc2",
+      "value": "20",
+      "context": "Ontario takes the regular wages from the four work weeks before the work week of the holiday, adds the vacation pay payable for those weeks, and divides by 20.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/public-holidays",
+      "sourceName": "Ontario ESA guide: public holidays",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter a read the source on 2026-12-16; checker re-verifies"
+      }
+    },
+    {
+      "id": "dea54c7aaedc",
+      "value": "30",
+      "context": "In British Columbia, total wages divided by the number of days worked, in the 30 calendar days before the holiday, with all wages counted but no overtime, is the statutory holiday pay.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/statutory-holidays/qualify-for-statutory-holiday-pay",
+      "sourceName": "B.C. qualify for statutory holiday pay",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter a read the source on 2026-12-16; checker re-verifies"
+      }
+    },
+    {
+      "id": "a67c75d44a41",
+      "value": "30",
+      "context": "Nova Scotia pays a regular day's pay and, if hours change from day to day, says the employer should average the hours over the 30 calendar days before the holiday.",
+      "kind": "sourced",
+      "sourceUrl": "https://novascotia.ca/lae/employmentrights/holidaypay.asp",
+      "sourceName": "Nova Scotia holiday pay",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter a read the source on 2026-12-16; checker re-verifies"
+      }
+    },
+    {
+      "id": "2bd45e0f7df0",
+      "value": "$2,040",
+      "context": "Its page works one example as $2,040 of wages over 17 days, an average day's pay of $120.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/vacations-holidays.html",
+      "sourceName": "Labour Program: vacations and general holidays",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter a read the source on 2026-12-16; checker re-verifies"
+      }
+    },
+    {
+      "id": "e0f5836b217f",
+      "value": "17",
+      "context": "Its page works one example as $2,040 of wages over 17 days, an average day's pay of $120.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/vacations-holidays.html",
+      "sourceName": "Labour Program: vacations and general holidays",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter a read the source on 2026-12-16; checker re-verifies"
+      }
+    },
+    {
+      "id": "0494ddebff14",
+      "value": "$120",
+      "context": "Its page works one example as $2,040 of wages over 17 days, an average day's pay of $120.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/vacations-holidays.html",
+      "sourceName": "Labour Program: vacations and general holidays",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter a read the source on 2026-12-16; checker re-verifies"
+      }
+    },
+    {
+      "id": "944a748ce307",
+      "value": "5%",
+      "context": "Saskatchewan's page shows how a salaried day off with pay is subtracted from the 5% figure so only the balance is owed.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.saskatchewan.ca/business/employment-standards/public-statutory-holidays/paying-employees-for-public-holidays",
+      "sourceName": "Saskatchewan paying employees for public holidays",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter a read the source on 2026-12-16; checker re-verifies"
+      }
+    },
+    {
+      "id": "40dcfd561f31",
+      "value": "12",
+      "context": "In the four weeks before a holiday she worked 12 days and earned $1,800 in wages with no overtime, which is $150 for each day she worked.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on it; formulas are sourced separately. See model.py"
+      }
+    },
+    {
+      "id": "909867ebc5cd",
+      "value": "$1,800",
+      "context": "In the four weeks before a holiday she worked 12 days and earned $1,800 in wages with no overtime, which is $150 for each day she worked.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on it; formulas are sourced separately. See model.py"
+      }
+    },
+    {
+      "id": "3f6f73268745",
+      "value": "$150",
+      "context": "In the four weeks before a holiday she worked 12 days and earned $1,800 in wages with no overtime, which is $150 for each day she worked.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on it; formulas are sourced separately. See model.py"
+      }
+    },
+    {
+      "id": "48b9fe3174e2",
+      "value": "12",
+      "context": "This is an illustration, not a real payroll record, and it assumes the same 12 days and $1,800 fall inside every government's look-back window, which in practice differ by a day or two.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on it; formulas are sourced separately. See model.py"
+      }
+    },
+    {
+      "id": "cd70862fd68a",
+      "value": "$1,800",
+      "context": "This is an illustration, not a real payroll record, and it assumes the same 12 days and $1,800 fall inside every government's look-back window, which in practice differ by a day or two.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on it; formulas are sourced separately. See model.py"
+      }
+    },
+    {
+      "id": "056d3710ea37",
+      "value": "12",
+      "context": "Labelled example: 12 days worked, $1,800 earned, no overtime, in the look-back window",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on it; formulas are sourced separately. See model.py"
+      }
+    },
+    {
+      "id": "fac9967f5a8f",
+      "value": "$1,800",
+      "context": "Labelled example: 12 days worked, $1,800 earned, no overtime, in the look-back window",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on it; formulas are sourced separately. See model.py"
+      }
+    },
+    {
+      "id": "83a8c9201384",
+      "value": "$1,800",
+      "context": "Federal, one-twentieth of 4 weeks of wages $1,800 ÷ 20 $90",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on it; formulas are sourced separately. See model.py"
+      }
+    },
+    {
+      "id": "088ecab27f0d",
+      "value": "20",
+      "context": "Federal, one-twentieth of 4 weeks of wages $1,800 ÷ 20 $90",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on it; formulas are sourced separately. See model.py"
+      }
+    },
+    {
+      "id": "6b5d75a491fc",
+      "value": "$90",
+      "context": "Federal, one-twentieth of 4 weeks of wages $1,800 ÷ 20 $90",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on it; formulas are sourced separately. See model.py"
+      }
+    },
+    {
+      "id": "c6d82909f608",
+      "value": "5%",
+      "context": "Saskatchewan, 5% of 4 weeks of wages $1,800 × 5% $90",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on it; formulas are sourced separately. See model.py"
+      }
+    },
+    {
+      "id": "319c7cde37b0",
+      "value": "$1,800",
+      "context": "Saskatchewan, 5% of 4 weeks of wages $1,800 × 5% $90",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on it; formulas are sourced separately. See model.py"
+      }
+    },
+    {
+      "id": "1cd135fe7ec8",
+      "value": "$90",
+      "context": "Saskatchewan, 5% of 4 weeks of wages $1,800 × 5% $90",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on it; formulas are sourced separately. See model.py"
+      }
+    },
+    {
+      "id": "667f8cb2de66",
+      "value": "5%",
+      "context": "Manitoba, hours vary, 5% of 4 weeks of wages $1,800 × 5% $90",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on it; formulas are sourced separately. See model.py"
+      }
+    },
+    {
+      "id": "400eade8c754",
+      "value": "$1,800",
+      "context": "Manitoba, hours vary, 5% of 4 weeks of wages $1,800 × 5% $90",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on it; formulas are sourced separately. See model.py"
+      }
+    },
+    {
+      "id": "119f1026e5b1",
+      "value": "$90",
+      "context": "Manitoba, hours vary, 5% of 4 weeks of wages $1,800 × 5% $90",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on it; formulas are sourced separately. See model.py"
+      }
+    },
+    {
+      "id": "8a0c937d5c47",
+      "value": "20",
+      "context": "Ontario, wages plus vacation pay payable, divided by 20 (no vacation pay in the window) $1,800 ÷ 20 $90",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on it; formulas are sourced separately. See model.py"
+      }
+    },
+    {
+      "id": "1d89ff3ee0d3",
+      "value": "$1,800",
+      "context": "Ontario, wages plus vacation pay payable, divided by 20 (no vacation pay in the window) $1,800 ÷ 20 $90",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on it; formulas are sourced separately. See model.py"
+      }
+    },
+    {
+      "id": "5fe83c31533e",
+      "value": "$90",
+      "context": "Ontario, wages plus vacation pay payable, divided by 20 (no vacation pay in the window) $1,800 ÷ 20 $90",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on it; formulas are sourced separately. See model.py"
+      }
+    },
+    {
+      "id": "882f411fb97b",
+      "value": "$1,800",
+      "context": "British Columbia, average day's pay $1,800 ÷ 12 days worked $150",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on it; formulas are sourced separately. See model.py"
+      }
+    },
+    {
+      "id": "bb294028415c",
+      "value": "12",
+      "context": "British Columbia, average day's pay $1,800 ÷ 12 days worked $150",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on it; formulas are sourced separately. See model.py"
+      }
+    },
+    {
+      "id": "6178d3d00c7f",
+      "value": "$150",
+      "context": "British Columbia, average day's pay $1,800 ÷ 12 days worked $150",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on it; formulas are sourced separately. See model.py"
+      }
+    },
+    {
+      "id": "551fccfc5acb",
+      "value": "$1,800",
+      "context": "Alberta, average daily wage $1,800 ÷ 12 days worked $150",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on it; formulas are sourced separately. See model.py"
+      }
+    },
+    {
+      "id": "4844d0d1404f",
+      "value": "12",
+      "context": "Alberta, average daily wage $1,800 ÷ 12 days worked $150",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on it; formulas are sourced separately. See model.py"
+      }
+    },
+    {
+      "id": "ce597b390fcb",
+      "value": "$150",
+      "context": "Alberta, average daily wage $1,800 ÷ 12 days worked $150",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on it; formulas are sourced separately. See model.py"
+      }
+    },
+    {
+      "id": "ac44aa86e114",
+      "value": "$1,800",
+      "context": "Nova Scotia, average day's pay $1,800 ÷ 12 days worked $150",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on it; formulas are sourced separately. See model.py"
+      }
+    },
+    {
+      "id": "10e71edb13db",
+      "value": "12",
+      "context": "Nova Scotia, average day's pay $1,800 ÷ 12 days worked $150",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on it; formulas are sourced separately. See model.py"
+      }
+    },
+    {
+      "id": "db780c9eecb3",
+      "value": "$150",
+      "context": "Nova Scotia, average day's pay $1,800 ÷ 12 days worked $150",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on it; formulas are sourced separately. See model.py"
+      }
+    },
+    {
+      "id": "478c8d62c23c",
+      "value": "$60,",
+      "context": "The gap is $60, or $150 less $90.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on it; formulas are sourced separately. See model.py"
+      }
+    },
+    {
+      "id": "c8cde6914215",
+      "value": "$150",
+      "context": "The gap is $60, or $150 less $90.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on it; formulas are sourced separately. See model.py"
+      }
+    },
+    {
+      "id": "6c625c576af8",
+      "value": "$90",
+      "context": "The gap is $60, or $150 less $90.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on it; formulas are sourced separately. See model.py"
+      }
+    },
+    {
+      "id": "499af4da199e",
+      "value": "20",
+      "context": "Run the same arithmetic for a full-time employee who worked 20 days and earned $4,000: one-twentieth is $200, 5% is $200 and $4,000 ÷ 20 days is $200.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on it; formulas are sourced separately. See model.py"
+      }
+    },
+    {
+      "id": "e7f038e90cdf",
+      "value": "$4,000",
+      "context": "Run the same arithmetic for a full-time employee who worked 20 days and earned $4,000: one-twentieth is $200, 5% is $200 and $4,000 ÷ 20 days is $200.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on it; formulas are sourced separately. See model.py"
+      }
+    },
+    {
+      "id": "c4a381b906de",
+      "value": "$200,",
+      "context": "Run the same arithmetic for a full-time employee who worked 20 days and earned $4,000: one-twentieth is $200, 5% is $200 and $4,000 ÷ 20 days is $200.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on it; formulas are sourced separately. See model.py"
+      }
+    },
+    {
+      "id": "e411aa1f7bc4",
+      "value": "5%",
+      "context": "Run the same arithmetic for a full-time employee who worked 20 days and earned $4,000: one-twentieth is $200, 5% is $200 and $4,000 ÷ 20 days is $200.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on it; formulas are sourced separately. See model.py"
+      }
+    },
+    {
+      "id": "6e6d5dfd15a0",
+      "value": "$200",
+      "context": "Run the same arithmetic for a full-time employee who worked 20 days and earned $4,000: one-twentieth is $200, 5% is $200 and $4,000 ÷ 20 days is $200.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on it; formulas are sourced separately. See model.py"
+      }
+    },
+    {
+      "id": "83488561509d",
+      "value": "1.5",
+      "context": "Federal At least 1.5 times the regular rate for the time worked, plus the general holiday pay, with no extra day off.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/vacations-holidays.html",
+      "sourceName": "Labour Program: vacations and general holidays",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter a read the source on 2026-12-16; checker re-verifies"
+      }
+    },
+    {
+      "id": "7d464aca9189",
+      "value": "1.5",
+      "context": "Ontario Either public holiday pay plus premium pay of 1.5 times the regular rate for the hours worked, with no substitute day, or regular wages for the hours worked plus a substitute holiday that is paid with public holiday pay.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/public-holidays",
+      "sourceName": "Ontario ESA guide: public holidays",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter a read the source on 2026-12-16; checker re-verifies"
+      }
+    },
+    {
+      "id": "c23b7670bd18",
+      "value": "12",
+      "context": "British Columbia Time-and-a-half for hours worked, double-time for hours over 12, plus an average day's pay.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/statutory-holidays/calculate-statutory-holiday-pay",
+      "sourceName": "B.C. calculate statutory holiday pay",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter a read the source on 2026-12-16; checker re-verifies"
+      }
+    },
+    {
+      "id": "eb9e7459e81e",
+      "value": "$150",
+      "context": "The page's example uses a $150 average day's pay.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/vacations-holidays.html",
+      "sourceName": "Labour Program: vacations and general holidays",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter a read the source on 2026-12-16; checker re-verifies"
+      }
+    },
+    {
+      "id": "b7e3464891cb",
+      "value": "1.5",
+      "context": "Alberta On a regular day of work, the employer chooses between 1.5 times the normal earnings for the hours worked plus the average daily wage, or a future day off with the average daily wage.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/alberta-general-holidays",
+      "sourceName": "Alberta general holidays",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter a read the source on 2026-12-16; checker re-verifies"
+      }
+    },
+    {
+      "id": "714ba0a1147b",
+      "value": "1.5",
+      "context": "On a day that is not a regular day of work, 1.5 times what the employee would normally earn for the hours worked.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/vacations-holidays.html",
+      "sourceName": "Labour Program: vacations and general holidays",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter a read the source on 2026-12-16; checker re-verifies"
+      }
+    },
+    {
+      "id": "5daef86e4209",
+      "value": "1.5",
+      "context": "Saskatchewan 1.5 times the regular hourly rate for all hours worked, in addition to the 5% public holiday pay Not printed on the page read",
+      "kind": "sourced",
+      "sourceUrl": "https://www.saskatchewan.ca/business/employment-standards/public-statutory-holidays/paying-employees-for-public-holidays",
+      "sourceName": "Saskatchewan paying employees for public holidays",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter a read the source on 2026-12-16; checker re-verifies"
+      }
+    },
+    {
+      "id": "94dc7c7c7696",
+      "value": "5%",
+      "context": "Saskatchewan 1.5 times the regular hourly rate for all hours worked, in addition to the 5% public holiday pay Not printed on the page read",
+      "kind": "sourced",
+      "sourceUrl": "https://www.saskatchewan.ca/business/employment-standards/public-statutory-holidays/paying-employees-for-public-holidays",
+      "sourceName": "Saskatchewan paying employees for public holidays",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter a read the source on 2026-12-16; checker re-verifies"
+      }
+    },
+    {
+      "id": "67ae70a152eb",
+      "value": "1.5",
+      "context": "Manitoba Normally 1.5 times the regular rate for the hours worked, in addition to general holiday pay Not printed on the page read",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/labour/standards/doc,gen-holidays-after-april-30-07,factsheet.html",
+      "sourceName": "Manitoba general holidays fact sheet",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter a read the source on 2026-12-16; checker re-verifies"
+      }
+    },
+    {
+      "id": "798d0c1e5330",
+      "value": "1.5",
+      "context": "Nova Scotia A regular or average day's pay plus 1.5 times the regular rate of wages for the hours worked.",
+      "kind": "sourced",
+      "sourceUrl": "https://novascotia.ca/lae/employmentrights/holidaypay.asp",
+      "sourceName": "Nova Scotia holiday pay",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter a read the source on 2026-12-16; checker re-verifies"
+      }
+    },
+    {
+      "id": "4b6d2a4d107c",
+      "value": "32",
+      "context": "Alberta's page adds that the hours worked on a holiday do not count when overtime for that week is calculated if the employer uses the time-and-a-half option, and Saskatchewan's page says the weekly overtime threshold in a week with a public holiday drops to 32 hours, not counting hours worked on the holiday.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.saskatchewan.ca/business/employment-standards/public-statutory-holidays/paying-employees-for-public-holidays",
+      "sourceName": "Saskatchewan paying employees for public holidays",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter a read the source on 2026-12-16; checker re-verifies"
+      }
+    },
+    {
+      "id": "852727962a71",
+      "value": "December 25",
+      "context": "British Columbia's 2027 list prints Saturday, December 25.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/statutory-holidays",
+      "sourceName": "B.C. statutory holidays",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter a read the source on 2026-12-16; checker re-verifies"
+      }
+    },
+    {
+      "id": "6456bd3b0b9b",
+      "value": "70%",
+      "context": "Without a collective agreement it needs the employee's written approval if it applies to that employee only, or approval from at least 70% of affected employees if it applies to several, with the notice posted for at least 30 days before it takes effect.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/vacations-holidays.html",
+      "sourceName": "Labour Program: vacations and general holidays",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter a read the source on 2026-12-16; checker re-verifies"
+      }
+    },
+    {
+      "id": "731ed3ba38b0",
+      "value": "30",
+      "context": "Without a collective agreement it needs the employee's written approval if it applies to that employee only, or approval from at least 70% of affected employees if it applies to several, with the notice posted for at least 30 days before it takes effect.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/vacations-holidays.html",
+      "sourceName": "Labour Program: vacations and general holidays",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter a read the source on 2026-12-16; checker re-verifies"
+      }
+    },
+    {
+      "id": "f9fd8dcfe5c6",
+      "value": "12",
+      "context": "Manitoba allows a substitute day within 12 months, by a collective agreement or the written agreement of a majority of employees, except for Orange Shirt Day.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/labour/standards/doc,gen-holidays-after-april-30-07,factsheet.html",
+      "sourceName": "Manitoba general holidays fact sheet",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter a read the source on 2026-12-16; checker re-verifies"
+      }
+    },
+    {
+      "id": "801bbc7e4188",
+      "value": "12",
+      "context": "Ontario's substitute holidays must be scheduled no later than three months after the holiday, or up to 12 months later if the employee has agreed electronically or in writing.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/public-holidays",
+      "sourceName": "Ontario ESA guide: public holidays",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter a read the source on 2026-12-16; checker re-verifies"
+      }
+    },
+    {
+      "id": "e0428424aa50",
+      "value": "5%",
+      "context": "Manitoba says that if the employee ends the employment before a general holiday there is no entitlement, but if the employer ends it, the employee is still entitled to 5% of total wages for the four-week period before the holiday, excluding overtime but including wages in lieu of notice, paid no later than 10 business days after employment ended.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/labour/standards/doc,gen-holidays-after-april-30-07,factsheet.html",
+      "sourceName": "Manitoba general holidays fact sheet",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter a read the source on 2026-12-16; checker re-verifies"
+      }
+    },
+    {
+      "id": "48ba33f75be6",
+      "value": "10",
+      "context": "Manitoba says that if the employee ends the employment before a general holiday there is no entitlement, but if the employer ends it, the employee is still entitled to 5% of total wages for the four-week period before the holiday, excluding overtime but including wages in lieu of notice, paid no later than 10 business days after employment ended.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/labour/standards/doc,gen-holidays-after-april-30-07,factsheet.html",
+      "sourceName": "Manitoba general holidays fact sheet",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter a read the source on 2026-12-16; checker re-verifies"
+      }
+    },
+    {
+      "id": "088adf6f181a",
+      "value": "15",
+      "context": "British Columbia counts paid vacation days and paid sick days required by employment standards as days of earnings in the 15-of-30 test.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/statutory-holidays",
+      "sourceName": "B.C. statutory holidays",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter a read the source on 2026-12-16; checker re-verifies"
+      }
+    },
+    {
+      "id": "b578ed747257",
+      "value": "15",
+      "context": "Nova Scotia says the 15-of-30 test counts days an employee was entitled to be paid, such as paid sick time, a paid course or vacation.",
+      "kind": "sourced",
+      "sourceUrl": "https://novascotia.ca/lae/employmentrights/holidaypay.asp",
+      "sourceName": "Nova Scotia holiday pay",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter a read the source on 2026-12-16; checker re-verifies"
+      }
+    },
+    {
+      "id": "2d0e4f6dae70",
+      "value": "32",
+      "context": "Alberta excludes hours worked on a holiday from the week's overtime under its time-and-a-half option, and Saskatchewan lowers the weekly overtime threshold to 32 hours in a week with a public holiday.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.saskatchewan.ca/business/employment-standards/public-statutory-holidays/paying-employees-for-public-holidays",
+      "sourceName": "Saskatchewan paying employees for public holidays",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter a read the source on 2026-12-16; checker re-verifies"
+      }
+    }
+  ]
+}

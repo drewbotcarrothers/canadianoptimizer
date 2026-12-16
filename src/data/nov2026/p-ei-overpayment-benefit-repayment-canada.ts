@@ -151,6 +151,8 @@ const content = `<div class="container">
         <a href="/ebooks/government-benefits-guide/" class="cta-button">See the Government Benefits Guide</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/t4e-slip-explained-canada/">T4E slip: taxes on EI benefits and repayments</a> &middot; <a href="/blog/employment-insurance-benefits-canada/">Employment insurance benefits</a> &middot; <a href="/blog/maternity-parental-benefits-standard-vs-extended/">Maternity and parental benefits</a> &middot; <a href="/blog/ei-sickness-benefits-canada/">EI sickness benefits</a> &middot; <a href="/blog/cra-notice-of-objection/">Notice of objection</a></p>
+
     ${batchFooter(D, 'Government Benefits', disclaimer)}
 
 </div>`;

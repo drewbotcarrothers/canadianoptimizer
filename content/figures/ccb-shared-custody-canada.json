@@ -1,0 +1,1592 @@
+{
+  "slug": "ccb-shared-custody-canada",
+  "publishDate": "2026-12-16",
+  "figures": [
+    {
+      "id": "8dce8682cf95",
+      "value": "40%",
+      "context": "Shared custody for the Canada child benefit means the child lives with each parent between 40% and 60% of the time.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "Canada Revenue Agency: guide T4114, Canada child benefit",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "174f1f6cb729",
+      "value": "60%",
+      "context": "Shared custody for the Canada child benefit means the child lives with each parent between 40% and 60% of the time.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "Canada Revenue Agency: guide T4114, Canada child benefit",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "c00fe6a70fb1",
+      "value": "50%",
+      "context": "Each eligible parent then receives 50% of the amount that parent would have received if the child lived with them all of the time, using that parent's own adjusted family net income.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "a5831cffa678",
+      "value": "40%",
+      "context": "Between 40% and 60% is shared custody.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "Canada Revenue Agency: guide T4114, Canada child benefit",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "a89e4151b1fd",
+      "value": "60%",
+      "context": "Between 40% and 60% is shared custody.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "Canada Revenue Agency: guide T4114, Canada child benefit",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "7476cf5b6651",
+      "value": "60%",
+      "context": "More than 60% is full custody for the parent who has the child.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "Canada Revenue Agency: guide T4114, Canada child benefit",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "5540ccb2e12b",
+      "value": "40%",
+      "context": "Less than 40%, such as every second weekend, is not eligibility.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "Canada Revenue Agency: guide T4114, Canada child benefit",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "63e1e422107f",
+      "value": "$8,157",
+      "context": "For July 2026 to June 2027, a child under 6 has a maximum of $8,157.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "41a60c3b5151",
+      "value": "$38,237",
+      "context": "The reduction for one child starts above $38,237 of 2025 adjusted family net income, at 7% of the excess.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "159b4e517b7e",
+      "value": "7%",
+      "context": "The reduction for one child starts above $38,237 of 2025 adjusted family net income, at 7% of the excess.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "4b939877416b",
+      "value": "50%",
+      "context": "The same shared-custody flag cuts the provincial and territorial child benefits the CRA administers to 50% of the full-time amount, and it can cut the Canada Groceries and Essentials Benefit child portion in half.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "Canada Revenue Agency: guide T4114, Canada child benefit",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "6322f9eb4fc2",
+      "value": "40%",
+      "context": "The 40% to 60% test",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "Canada Revenue Agency: guide T4114, Canada child benefit",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "3c7484ee9b29",
+      "value": "60%",
+      "context": "The 40% to 60% test",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "Canada Revenue Agency: guide T4114, Canada child benefit",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "c013fecf3566",
+      "value": "50%",
+      "context": "The 50% calculation",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "f6b2a92bcbcf",
+      "value": "40%",
+      "context": "When the child lives with you between 40% and 60% of the time, generally at a different address from the other parent, on a more or less equal basis.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "Canada Revenue Agency: guide T4114, Canada child benefit",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "4d4d01c327f9",
+      "value": "60%",
+      "context": "When the child lives with you between 40% and 60% of the time, generally at a different address from the other parent, on a more or less equal basis.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "Canada Revenue Agency: guide T4114, Canada child benefit",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "1492d4cf9d08",
+      "value": "40%",
+      "context": "The who-can-apply page puts the equal case at \"between 40% and 60%\" and says both individuals should apply.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "Canada Revenue Agency: guide T4114, Canada child benefit",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "9cfaef416441",
+      "value": "60%",
+      "context": "The who-can-apply page puts the equal case at \"between 40% and 60%\" and says both individuals should apply.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "Canada Revenue Agency: guide T4114, Canada child benefit",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "b515b1fe310f",
+      "value": "60%",
+      "context": "It treats more than 60% of the time as full custody for the parent who has the child, and less than 40% as a reason not to apply.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "Canada Revenue Agency: guide T4114, Canada child benefit",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "6dc11d56fa39",
+      "value": "40%",
+      "context": "It treats more than 60% of the time as full custody for the parent who has the child, and less than 40% as a reason not to apply.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "Canada Revenue Agency: guide T4114, Canada child benefit",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "b0f6f1c8fceb",
+      "value": "40%",
+      "context": "Guide T4114 uses the same band, \"40% to 60% of the time,\" and gives two pictures: one week with each person, or four days with one person and three days with the other.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "Canada Revenue Agency: guide T4114, Canada child benefit",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "b4f067878e0c",
+      "value": "60%",
+      "context": "Guide T4114 uses the same band, \"40% to 60% of the time,\" and gives two pictures: one week with each person, or four days with one person and three days with the other.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "Canada Revenue Agency: guide T4114, Canada child benefit",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "85b870859772",
+      "value": "40%",
+      "context": "If the child lives with you every second weekend, T4114 calls that less than 40% of the time and says you are not eligible for the child and family benefits for that child.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "Canada Revenue Agency: guide T4114, Canada child benefit",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "4d256763414e",
+      "value": "38%",
+      "context": "T4114 notes that illness or a summer vacation schedule can push a particular month to 38% to 62%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "Canada Revenue Agency: guide T4114, Canada child benefit",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "dbbc3a28d37f",
+      "value": "62%",
+      "context": "T4114 notes that illness or a summer vacation schedule can push a particular month to 38% to 62%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "Canada Revenue Agency: guide T4114, Canada child benefit",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "43e55b0eb984",
+      "value": "18",
+      "context": "The child still has to be under 18, living with you at least part of the time, and you still have to be a resident of Canada for tax purposes.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/who-apply.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, who can apply",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "fe422b7898e6",
+      "value": "50%",
+      "context": "Each parent gets 50% of the payment they would have received if the child lived with them all of the time, and that full-time figure is worked out on that parent's own adjusted family net income.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "8451ccead63f",
+      "value": "50%",
+      "context": "The how-much page states the 50% rule and adds that the CRA calculates it from each parent's own income.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "bd3e8d46dade",
+      "value": "50%",
+      "context": "Guide T4114 says the same thing as \"50% of the payment they would have received if the child lived with them 100% of the time,\" and that all payments are calculated on each parent's respective adjusted family net income.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "8b6a54381e10",
+      "value": "100%",
+      "context": "Guide T4114 says the same thing as \"50% of the payment they would have received if the child lived with them 100% of the time,\" and that all payments are calculated on each parent's respective adjusted family net income.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "Canada Revenue Agency: guide T4114, Canada child benefit",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "c8be7761e79d",
+      "value": "$45,000",
+      "context": "Rowan is single, with 2025 adjusted family net income of $45,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration income, equal to the CRA Martha example income but not itself a second official file"
+      }
+    },
+    {
+      "id": "87f2dbc3c69d",
+      "value": "$38,237",
+      "context": "Priya is single, with 2025 adjusted family net income under $38,237.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "32eeca106130",
+      "value": "$45,000",
+      "context": "Rowan, at the CRA's published $45,000 result of $7,683.59 if the child lived there full time, would receive $3,841.80 under shared custody.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "b97567acc05f",
+      "value": "$7,683.59",
+      "context": "Rowan, at the CRA's published $45,000 result of $7,683.59 if the child lived there full time, would receive $3,841.80 under shared custody.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "b7387714b1db",
+      "value": "$3,841.80",
+      "context": "Rowan, at the CRA's published $45,000 result of $7,683.59 if the child lived there full time, would receive $3,841.80 under shared custody.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [
+        "qa/figs/2026-12-15/draft-e/model.py"
+      ],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "round half up of 7683.59/2; model.py rowan_half"
+      }
+    },
+    {
+      "id": "97a02f46894d",
+      "value": "$38,237",
+      "context": "Priya, under the $38,237 threshold, would receive the $8,157 maximum full time and $4,078.50 under shared custody.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "2037b38ca962",
+      "value": "$8,157",
+      "context": "Priya, under the $38,237 threshold, would receive the $8,157 maximum full time and $4,078.50 under shared custody.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "3253e415295e",
+      "value": "$4,078.50",
+      "context": "Priya, under the $38,237 threshold, would receive the $8,157 maximum full time and $4,078.50 under shared custody.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [
+        "qa/figs/2026-12-15/draft-e/model.py"
+      ],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "8157/2; model.py priya_half"
+      }
+    },
+    {
+      "id": "fb345b9d39d9",
+      "value": "$7,920.30",
+      "context": "The two shared deposits add to $7,920.30, which is neither half of one household nor the sum of the two full-time amounts.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [
+        "qa/figs/2026-12-15/draft-e/model.py"
+      ],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "3841.80+4078.50; model.py combined_shared"
+      }
+    },
+    {
+      "id": "b9583dd18320",
+      "value": "$45,000",
+      "context": "Arrangement Rowan (example, $45,000) Priya (example, under $38,237) Both deposits together",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration income, equal to the CRA Martha example income but not itself a second official file"
+      }
+    },
+    {
+      "id": "2d5273ccefed",
+      "value": "$38,237",
+      "context": "Arrangement Rowan (example, $45,000) Priya (example, under $38,237) Both deposits together",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "480010174873",
+      "value": "$7,683.59",
+      "context": "Child lives with that parent all of the time $7,683.59 $8,157 Only one parent is paid",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "7b67e9fb038c",
+      "value": "$8,157",
+      "context": "Child lives with that parent all of the time $7,683.59 $8,157 Only one parent is paid",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "754333bc6bdb",
+      "value": "50%",
+      "context": "Shared custody, 50% of each parent's own full-time amount $3,841.80 $4,078.50 $7,920.30",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "03d451cb7ada",
+      "value": "$3,841.80",
+      "context": "Shared custody, 50% of each parent's own full-time amount $3,841.80 $4,078.50 $7,920.30",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [
+        "qa/figs/2026-12-15/draft-e/model.py"
+      ],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "round half up of 7683.59/2; model.py rowan_half"
+      }
+    },
+    {
+      "id": "6d64550b84e4",
+      "value": "$4,078.50",
+      "context": "Shared custody, 50% of each parent's own full-time amount $3,841.80 $4,078.50 $7,920.30",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [
+        "qa/figs/2026-12-15/draft-e/model.py"
+      ],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "8157/2; model.py priya_half"
+      }
+    },
+    {
+      "id": "ead135b95c57",
+      "value": "$7,920.30",
+      "context": "Shared custody, 50% of each parent's own full-time amount $3,841.80 $4,078.50 $7,920.30",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [
+        "qa/figs/2026-12-15/draft-e/model.py"
+      ],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "3841.80+4078.50; model.py combined_shared"
+      }
+    },
+    {
+      "id": "f7464caf326f",
+      "value": "$45,000",
+      "context": "If the child lives with Rowan all of the time, the how-much page's own one-child example at $45,000 produces $7,683.59 for July 2026 to June 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "6adc3e177b3d",
+      "value": "$7,683.59",
+      "context": "If the child lives with Rowan all of the time, the how-much page's own one-child example at $45,000 produces $7,683.59 for July 2026 to June 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "3d82eb41a1fe",
+      "value": "$38,237",
+      "context": "If the child lives with Priya all of the time and Priya's income stays under $38,237 then Priya receives the maximum of $8,157 and Rowan is not paid.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "96b696d24cdf",
+      "value": "$8,157",
+      "context": "If the child lives with Priya all of the time and Priya's income stays under $38,237 then Priya receives the maximum of $8,157 and Rowan is not paid.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "604e0f6a34e4",
+      "value": "$7,683.59",
+      "context": "If the CRA treats the year as shared custody, Rowan receives half of $7,683.59.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "49ef90905d85",
+      "value": "$3,841.80",
+      "context": "Rounded to the nearest cent, that half is $3,841.80.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [
+        "qa/figs/2026-12-15/draft-e/model.py"
+      ],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "round half up of 7683.59/2; model.py rowan_half"
+      }
+    },
+    {
+      "id": "7eec38b197bd",
+      "value": "$8,157",
+      "context": "Priya receives half of $8,157.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "66ec35238d2f",
+      "value": "$4,078.50",
+      "context": "That half is $4,078.50.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [
+        "qa/figs/2026-12-15/draft-e/model.py"
+      ],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "8157/2; model.py priya_half"
+      }
+    },
+    {
+      "id": "f7c96e962bf2",
+      "value": "$7,683.59",
+      "context": "Nobody receives $7,683.59, and nobody receives $8,157.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "1d7cc78fc3e6",
+      "value": "$8,157",
+      "context": "Nobody receives $7,683.59, and nobody receives $8,157.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "1e838a2081ce",
+      "value": "$7,920.30",
+      "context": "The two cheques together are $7,920.30.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [
+        "qa/figs/2026-12-15/draft-e/model.py"
+      ],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "3841.80+4078.50; model.py combined_shared"
+      }
+    },
+    {
+      "id": "a344ceeecc1a",
+      "value": "$7,683.59",
+      "context": "A court order that awards \"primary residence\" to Rowan does not, by itself, turn Rowan's half into the full $7,683.59 while the child is still in the 40% to 60% band.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "752ff01c19e7",
+      "value": "40%",
+      "context": "A court order that awards \"primary residence\" to Rowan does not, by itself, turn Rowan's half into the full $7,683.59 while the child is still in the 40% to 60% band.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "Canada Revenue Agency: guide T4114, Canada child benefit",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "639e40e46d1b",
+      "value": "60%",
+      "context": "A court order that awards \"primary residence\" to Rowan does not, by itself, turn Rowan's half into the full $7,683.59 while the child is still in the 40% to 60% band.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "Canada Revenue Agency: guide T4114, Canada child benefit",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "818f685e7e4a",
+      "value": "$38,237",
+      "context": "If that income is under $38,237 the page says there is no reduction.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "930db51d30e9",
+      "value": "$8,157",
+      "context": "For each child under 6 the maximum is $8,157 per year ($679.75 per month).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "ab46c8a34cc2",
+      "value": "$679.75",
+      "context": "For each child under 6 the maximum is $8,157 per year ($679.75 per month).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "25325c015475",
+      "value": "17",
+      "context": "For each child aged 6 to 17 the maximum is $6,883 per year ($573.58 per month).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "995af03fda2f",
+      "value": "$6,883",
+      "context": "For each child aged 6 to 17 the maximum is $6,883 per year ($573.58 per month).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "2d8426288f00",
+      "value": "$573.58",
+      "context": "For each child aged 6 to 17 the maximum is $6,883 per year ($573.58 per month).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "9b5c1d03b853",
+      "value": "50%",
+      "context": "A shared-custody half uses whichever of those maximums matches the child's age, then the income reduction, then 50%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "948a992bde70",
+      "value": "$38,237",
+      "context": "With one child, income over $38,237 and up to $82,847 reduces the payment by 7% of the excess over $38,237.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "03a2e1c7444f",
+      "value": "$82,847",
+      "context": "With one child, income over $38,237 and up to $82,847 reduces the payment by 7% of the excess over $38,237.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "125b31e675c6",
+      "value": "7%",
+      "context": "With one child, income over $38,237 and up to $82,847 reduces the payment by 7% of the excess over $38,237.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "23d29da55335",
+      "value": "$45,000",
+      "context": "The page's own example is a parent named Martha with one child under 6 and income of $45,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "50e7a502d60e",
+      "value": "$38,237",
+      "context": "It subtracts $38,237 from $45,000 to get $6,763.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "383c94c2456b",
+      "value": "$45,000",
+      "context": "It subtracts $38,237 from $45,000 to get $6,763.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "e92be323d9b1",
+      "value": "$6,763",
+      "context": "It subtracts $38,237 from $45,000 to get $6,763.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "73ff4f51a217",
+      "value": "7%",
+      "context": "It multiplies by 7% to get a reduction of $473.41.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "372950c8c041",
+      "value": "$473.41",
+      "context": "It multiplies by 7% to get a reduction of $473.41.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "b18310c4d529",
+      "value": "$8,157",
+      "context": "It subtracts that from $8,157 to get $7,683.59 for the year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "7c21e4e6454b",
+      "value": "$7,683.59",
+      "context": "It subtracts that from $8,157 to get $7,683.59 for the year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "218c2a7109d0",
+      "value": "$82,847",
+      "context": "The page prints higher reduction rates when there are two, three, or four or more children, and a different formula above $82,847.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "519210bf3b0d",
+      "value": "50%",
+      "context": "If your household has more than one child, run each parent's full-time amount on the how-much page, or in the child and family benefits calculator the page links, and then take 50% of each result.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "a00ee9e4a3c6",
+      "value": "$20",
+      "context": "A month under $20 is not paid monthly.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "Canada Revenue Agency: guide T4114, Canada child benefit",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "558b00157222",
+      "value": "$20",
+      "context": "Guide T4114 says you are eligible in the month after you become an eligible individual, that the CRA generally pays on the 20th, and that a monthly amount less than $20 is paid as one lump sum on July 20, 2026, or later, for the whole July 2026 to June 2027 period.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "Canada Revenue Agency: guide T4114, Canada child benefit",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "cbf2af16d7c4",
+      "value": "July 20, 2026",
+      "context": "Guide T4114 says you are eligible in the month after you become an eligible individual, that the CRA generally pays on the 20th, and that a monthly amount less than $20 is paid as one lump sum on July 20, 2026, or later, for the whole July 2026 to June 2027 period.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "Canada Revenue Agency: guide T4114, Canada child benefit",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "fc377cc9b83f",
+      "value": "$20",
+      "context": "A shared-custody half can fall under that $20 line even when the full-time amount would not.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "Canada Revenue Agency: guide T4114, Canada child benefit",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "5580c62750ba",
+      "value": "18",
+      "context": "That schedule, and the 18-month temporary-resident test, are on the newcomers page linked above, not in this split.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/who-apply.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, who can apply",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "70c0f3917ca5",
+      "value": "11",
+      "context": "An application that reaches back more than 11 months needs documents for the whole period, not just the current month.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-apply.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how to apply",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "139810d0824f",
+      "value": "90",
+      "context": "The marital-status page says you must tell the CRA by the end of the month after the status changed, and that you do not report a separation until you have been separated for more than 90 days because of a breakdown.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/update-your-marital-status-canada-revenue-agency.html",
+      "sourceName": "Canada Revenue Agency: change your marital status",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "d6c0b30706d7",
+      "value": "50%",
+      "context": "The child portion of the Canada Groceries and Essentials Benefit can be cut in half, and the provincial and territorial child benefits the CRA pays are cut to 50% of the full-time amount.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "Canada Revenue Agency: guide T4114, Canada child benefit",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "8dbec54ae9e6",
+      "value": "50%",
+      "context": "If you share custody, you get 50% of the provincial or territorial payment you would have received if the child lived with you all of the time.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "Canada Revenue Agency: guide T4114, Canada child benefit",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "0741c574b407",
+      "value": "50%",
+      "context": "Do not assume a provincial family allowance follows the 50% sentence if the program is not one of the ten named.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "Canada Revenue Agency: guide T4114, Canada child benefit",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "5d436649c268",
+      "value": "100%",
+      "context": "Guide T4114 says that if you received 100% of the payment because the other shared-custody parent chose not to apply, you may have to repay 50% of the child benefit payments you received, retroactively, once the other parent applies.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "Canada Revenue Agency: guide T4114, Canada child benefit",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "280f8896a757",
+      "value": "50%",
+      "context": "Guide T4114 says that if you received 100% of the payment because the other shared-custody parent chose not to apply, you may have to repay 50% of the child benefit payments you received, retroactively, once the other parent applies.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "1ea0eaa238be",
+      "value": "50%",
+      "context": "Once the CRA treats the arrangement as shared custody, each parent receives 50% of what they would have received with the child all of the time.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "d7ebe0b69947",
+      "value": "40%",
+      "context": "Guide T4114 calls every second weekend less than 40% of the time and says you are not eligible for the child and family benefits for that child.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "Canada Revenue Agency: guide T4114, Canada child benefit",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "14713bc2edee",
+      "value": "50%",
+      "context": "The half is 50% of the full-time amount calculated on your own adjusted family net income, including your spouse or common-law partner.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "a596322a7b6b",
+      "value": "90",
+      "context": "After more than 90 days of living apart because of a breakdown in the relationship.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/update-your-marital-status-canada-revenue-agency.html",
+      "sourceName": "Canada Revenue Agency: change your marital status",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "e85a04db8826",
+      "value": "50%",
+      "context": "Guide T4114 says you receive 50% of the provincial or territorial payment you would have received if the child lived with you all of the time, for the programs on its administered list.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "Canada Revenue Agency: guide T4114, Canada child benefit",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    }
+  ]
+}

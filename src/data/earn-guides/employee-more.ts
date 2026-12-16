@@ -467,7 +467,7 @@ export const overtimeContent = `<div class="container">
 
     ${cta('Next step: if the corrected gross changes your annual pay, run that salary through the income tax calculator. The 2026 tax guide is the place for how a T4 full of overtime is taxed at year end.')}
 
-    <p><strong>Related:</strong> <a href="/blog/vacation-pay-canada/">Vacation pay in Canada: federal and provincial percentages</a> &middot; <a href="/blog/termination-pay-notice-canada/">Termination notice and pay in Canada</a> &middot; <a href="/blog/how-to-negotiate-severance-canada/">How to negotiate severance in Canada</a></p>
+    <p><strong>Related:</strong> <a href="/blog/vacation-pay-canada/">Vacation pay in Canada: federal and provincial percentages</a> &middot; <a href="/blog/termination-pay-notice-canada/">Termination notice and pay in Canada</a> &middot; <a href="/blog/how-to-negotiate-severance-canada/">How to negotiate severance in Canada</a> &middot; <a href="/blog/minimum-wage-by-province-canada/">Minimum wage by province: current rates and the next increase</a> &middot; <a href="/blog/paid-sick-days-canada/">Paid sick days: federal and provincial rules</a> &middot; <a href="/blog/statutory-holidays-canada-by-province/">Statutory holidays by province: who gets paid and the 2027 dates</a> &middot; <a href="/blog/temporary-layoff-rules-canada/">Temporary layoffs: how long before a layoff becomes a termination</a></p>
 
     ${footer}
 </div>`;
