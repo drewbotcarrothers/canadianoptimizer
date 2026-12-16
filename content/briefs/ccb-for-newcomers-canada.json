@@ -1,0 +1,23 @@
+{
+  "slug": "ccb-for-newcomers-canada",
+  "title": "Canada Child Benefit for Newcomers: Eligibility and How to Apply",
+  "family": "core",
+  "category": "government-benefits",
+  "subcategory": "family-child",
+  "targetQuery": "canada child benefit newcomers",
+  "secondaryQueries": [
+    "ccb for newcomers",
+    "canada child benefit temporary resident 18 months",
+    "rc66 rc66sch newcomers"
+  ],
+  "infoGain": "Labelled table of immigration status, documents and form, plus a labelled example timeline (example dates) for a temporary resident's 18-month wait and a permanent resident who can apply on arrival.",
+  "money": false,
+  "offers": [],
+  "ebook": "government-benefits-guide",
+  "publishDate": "2026-12-16",
+  "agentChecks": {
+    "2a": { "pass": true, "by": "drafter e", "on": "2026-12-15", "note": "direct answer and each question heading open with the answer" },
+    "4a": { "pass": true, "by": "drafter e", "on": "2026-12-15", "note": "no invented quotes, experience, tests or review claims; Amira and Jordan are labelled illustrations" },
+    "6a": { "pass": true, "by": "drafter e", "on": "2026-12-15", "note": "not a money page; no offers" }
+  }
+}

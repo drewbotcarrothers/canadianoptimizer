@@ -565,8 +565,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Guides in this hub compare the options by what they do in a portfolio, not by headline yield. Rates and fund facts come from the issuer's own page with the date checked, because they change often. For cash you will spend soon, the Budgeting & Saving hub for savings accounts and GICs is the better starting point.",
       "New guides are being added to this hub.",
     ],
-    decisions: ["How much of my portfolio should be bonds or cash?", "Bond ETF or GIC ladder?", "How is interest taxed in each account?", "Where does a high-interest savings ETF fit?", "How does a treasury bill differ from a GIC or a savings account?", "What happened when Canada stopped issuing real return bonds?"],
-    startHere: ["treasury-bills-canada", "real-return-bonds-canada"],
+    decisions: ["How much of my portfolio should be bonds or cash?", "Bond ETF or GIC ladder?", "How is interest taxed in each account?", "Where does a high-interest savings ETF fit?", "How does a treasury bill differ from a GIC or a savings account?", "What happened when Canada stopped issuing real return bonds?", "How is a strip bond taxed in a year when it pays no cash?", "What happens to a bond's price when the yield moves by one point?"],
+    startHere: ["how-bonds-work-canada", "strip-bonds-canada", "treasury-bills-canada", "real-return-bonds-canada"],
   },
   "investing/us-global": {
     intro: [
@@ -646,8 +646,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "These pages are reference material for filing season. If you need the strategy behind a form — whether to claim, when to file, what it costs you — follow the link at the top of each guide to the hub where that decision lives.",
       "New form guides are added a few at a time, so check back during filing season.",
     ],
-    decisions: ["Which line or form does this amount go on?", "What does each box on this slip mean?", "Which T4 box is income, and which box is already inside it?", "Which T4A code is a pension, a fee for services, or a scholarship?", "Where is the official form on Canada.ca?"],
-    startHere: ["t4-slip-explained-canada", "t4a-slip-explained-canada"],
+    decisions: ["Which line or form does this amount go on?", "What does each box on this slip mean?", "Which T5 box is the cash dividend, and which box is the taxable amount?", "Which T4E box is EI income, and which box is a repayment?", "Which T4 box is income, and which box is already inside it?", "Which T4A code is a pension, a fee for services, or a scholarship?", "Where is the official form on Canada.ca?"],
+    startHere: ["t5-slip-explained-canada", "t4e-slip-explained-canada", "t4-slip-explained-canada", "t4a-slip-explained-canada"],
   },
   "real-estate/first-time-buyers": {
     intro: [
@@ -898,8 +898,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with vacation pay, which is a percentage of wages with different steps federally and in the provinces whose pages are cited, then termination notice and pay, which compares the federal, Ontario, British Columbia and Alberta week counts. Overtime, stat holiday pay and how to negotiate above the statutory floor stay in the Employee hub.",
       "A contract or collective agreement can require more than the statute. The guides do not fill a province whose own page was not read.",
     ],
-    decisions: ["How much vacation pay am I owed?", "Am I owed overtime?", "What is statutory holiday pay?", "How much notice or termination pay am I owed?", "What must a job posting disclose?"],
-    startHere: ["vacation-pay-canada", "termination-pay-notice-canada"],
+    decisions: ["How much vacation pay am I owed?", "Am I owed overtime?", "What is statutory holiday pay?", "How much notice or termination pay am I owed?", "What is the minimum wage where I work?", "How many paid sick days does the statute give?", "Which days are statutory holidays and what do they pay?", "How long can a temporary layoff last?", "What must a job posting disclose?"],
+    startHere: ["vacation-pay-canada", "termination-pay-notice-canada", "temporary-layoff-rules-canada", "statutory-holidays-canada-by-province", "minimum-wage-by-province-canada", "paid-sick-days-canada"],
   },
   "earning-more/creator-online-income": {
     intro: [
@@ -970,8 +970,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the Canada Child Benefit guide, which explains adjusted family net income and the July payment-period reset. Every amount and threshold links to the CRA page for the benefit year named, and examples use labelled illustration incomes.",
       "Both parents need to file a return every year to keep benefits flowing, even with little or no income.",
     ],
-    decisions: ["How much Canada Child Benefit will I get?", "Why did my payment change in July?", "Why did my payment go down or stop?", "How much is the child disability benefit?", "How much CESG and Canada Learning Bond can a family collect?", "What income counts toward the test?", "What do I need to file to keep it?"],
-    startHere: ["canada-child-benefit-optimization-canada", "child-disability-benefit-canada", "why-did-my-ccb-change", "resp-grants-cesg-clb-canada"],
+    decisions: ["How much Canada Child Benefit will I get?", "Why did my payment change in July?", "Why did my payment go down or stop?", "How does the CRA split the Canada child benefit when parents share custody?", "How does a newcomer apply for the Canada child benefit?", "How much is the child disability benefit?", "How much CESG and Canada Learning Bond can a family collect?", "What income counts toward the test?", "What do I need to file to keep it?"],
+    startHere: ["canada-child-benefit-optimization-canada", "ccb-shared-custody-canada", "ccb-for-newcomers-canada", "child-disability-benefit-canada", "why-did-my-ccb-change", "resp-grants-cesg-clb-canada"],
   },
   "government-benefits/seniors-cpp-oas": {
     intro: [

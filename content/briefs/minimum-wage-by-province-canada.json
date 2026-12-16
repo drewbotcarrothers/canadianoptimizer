@@ -1,0 +1,24 @@
+{
+  "slug": "minimum-wage-by-province-canada",
+  "title": "Minimum Wage by Province in Canada: Current Rates and Next Increases",
+  "family": "core",
+  "category": "earning-more",
+  "subcategory": "career-employment-rights",
+  "targetQuery": "minimum wage by province",
+  "secondaryQueries": [
+    "minimum wage canada 2026",
+    "federal minimum wage",
+    "ontario minimum wage",
+    "next minimum wage increase canada"
+  ],
+  "infoGain": "This table is the page's own comparison of the fourteen general minimum wages, each taken from that government's page: the rate, the effective date the page prints, and the next change only where a page has published one. The illustration further down multiplies each general rate by a 37.5-hour week and rounds half up to the cent.",
+  "money": false,
+  "offers": [],
+  "ebook": "raise-guide",
+  "publishDate": "2026-12-16",
+  "agentChecks": {
+    "2a": { "pass": true, "by": "drafter b", "on": "2026-12-15", "note": "Direct answer states the federal rate and that a higher provincial rate replaces it. Each question heading opens with the answer." },
+    "4a": { "pass": true, "by": "drafter b", "on": "2026-12-15", "note": "No invented quotes, experience, tests or review claims. Rates are from government pages read December 15, 2026. Unpublished dates are marked not published." },
+    "6a": { "pass": null, "by": "", "on": "", "note": "money pages only: picks by buyer type, one CTA per pick, non-affiliate option shown" }
+  }
+}

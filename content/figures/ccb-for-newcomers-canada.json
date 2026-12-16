@@ -1,0 +1,902 @@
+{
+  "slug": "ccb-for-newcomers-canada",
+  "publishDate": "2026-12-16",
+  "figures": [
+    {
+      "id": "163c95f40c00",
+      "value": "18",
+      "context": "A temporary resident must have lived in Canada throughout the previous 18 months and hold a valid permit in the 19th month.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "Canada Revenue Agency: guide T4114, Canada child benefit",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "b608c0314eee",
+      "value": "18",
+      "context": "Temporary residents: 18 continuous months in Canada, then a valid permit in the 19th month.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "Canada Revenue Agency: guide T4114, Canada child benefit",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "e3a4ceacfe75",
+      "value": "$8,157",
+      "context": "For July 2026 to June 2027 the how-much page prints a maximum of $8,157 per child under 6 and $6,883 per child aged 6 to 17, before the income reduction.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "b5600f9847d4",
+      "value": "$6,883",
+      "context": "For July 2026 to June 2027 the how-much page prints a maximum of $8,157 per child under 6 and $6,883 per child aged 6 to 17, before the income reduction.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "127dd5d079d0",
+      "value": "17",
+      "context": "For July 2026 to June 2027 the how-much page prints a maximum of $8,157 per child under 6 and $6,883 per child aged 6 to 17, before the income reduction.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "34b1437deae2",
+      "value": "$7,997",
+      "context": "The newcomers overview still prints $7,997 and $6,748.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/individuals-leaving-entering-canada-non-residents/newcomers-canada-immigrants.html",
+      "sourceName": "Canada Revenue Agency: newcomers to Canada and the CRA",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "af41234cb34d",
+      "value": "$6,748",
+      "context": "The newcomers overview still prints $7,997 and $6,748.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/individuals-leaving-entering-canada-non-residents/newcomers-canada-immigrants.html",
+      "sourceName": "Canada Revenue Agency: newcomers to Canada and the CRA",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "39246b7f5880",
+      "value": "11",
+      "context": "The CRA's processing-times data, read the day this page was checked, gives 8 weeks for a My Account or birth-registration application and 11 weeks for a paper RC66, assuming the file is complete.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/includes/chck-cr-prcssng-tms/extract_Benefits_E.json",
+      "sourceName": "Canada Revenue Agency: benefits processing-times data",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "e2a343129fb9",
+      "value": "11",
+      "context": "A claim that reaches back more than 11 months needs a document set.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-apply.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how to apply",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "11251f4eee89",
+      "value": "18",
+      "context": "A person who lives with a child under 18, is primarily responsible for that child, is a resident of Canada for tax purposes, and who, or whose spouse or common-law partner, holds one of the statuses the who-can-apply page lists.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/who-apply.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, who can apply",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "f92733854a4d",
+      "value": "18",
+      "context": "For a temporary resident, both pages use an 18-month clock.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "Canada Revenue Agency: guide T4114, Canada child benefit",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "8f69e51a4e97",
+      "value": "18",
+      "context": "The who-can-apply page says you must have lived in Canada for the previous 18 months and you must have a valid permit in the 19th month which does not state \"does not confer status\" or \"does not confer temporary resident status.\" Guide T4114 says a temporary resident, as defined in the Immigration and Refugee Protection Act, who has lived in Canada throughout the previous 18 months, and who has a …",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/who-apply.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, who can apply",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "14824fdbe5bf",
+      "value": "18",
+      "context": "If the 18 months are not yet met, or the permit has one of those remarks, T4114 says the application will only be used to register the children for the Canada Groceries and Essentials Benefit and other programs the CRA administers.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "Canada Revenue Agency: guide T4114, Canada child benefit",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "bf9f500fb481",
+      "value": "March 3, 2025",
+      "context": "Amira, a temporary resident in the example, arrives March 3, 2025 and is not yet in the 19th month, so the child benefit waits while other CRA programs can still be registered.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled example arrival date, not a CRA file"
+      }
+    },
+    {
+      "id": "d6e81e28cdb9",
+      "value": "January 12, 2026",
+      "context": "Jordan, a permanent resident in the example, arrives January 12, 2026 and can send Form RC66 with Schedule RC66SCH on arrival, including world income for up to two years before that date.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled example arrival date, not a CRA file"
+      }
+    },
+    {
+      "id": "58fadd79767b",
+      "value": "18",
+      "context": "Temporary resident who has not yet lived in Canada throughout the previous 18 months The permit, and identity papers if a social insurance number cannot be issued.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "Canada Revenue Agency: guide T4114, Canada child benefit",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "de06c2f5ea03",
+      "value": "18",
+      "context": "Guide T4114 says a child-benefit application that fails the 18-month test is used only to register the children for the groceries benefit and other CRA programs.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "Canada Revenue Agency: guide T4114, Canada child benefit",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "ac7e9974e201",
+      "value": "11",
+      "context": "Applying for a period that started more than 11 months ago Proof of status for you and your spouse or partner, at least three documents showing you lived in Canada, proof of birth, and at least three documents showing you were primarily responsible for the child, for the whole period.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-apply.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how to apply",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "3429b6b038b9",
+      "value": "March 3, 2025",
+      "context": "Amira arrives in Canada on March 3, 2025 with a work permit and a child.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled example arrival date, not a CRA file"
+      }
+    },
+    {
+      "id": "2d0b6e2668cc",
+      "value": "18",
+      "context": "In the month of arrival the 18-month test is not met, so a child-benefit payment does not start.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "Canada Revenue Agency: guide T4114, Canada child benefit",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "fdfe41f28b60",
+      "value": "January 12, 2026",
+      "context": "Jordan arrives on January 12, 2026 as a permanent resident, with confirmation of permanent residence and a child.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled example arrival date, not a CRA file"
+      }
+    },
+    {
+      "id": "303a7b8b48f3",
+      "value": "18",
+      "context": "Jordan does not wait 18 months.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "Canada Revenue Agency: guide T4114, Canada child benefit",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "0c22cc4653b0",
+      "value": "12",
+      "context": "Guide T4114 is more specific about when you must attach it: you or your spouse or common-law partner became a resident of Canada in the last 2 years, became a Canadian citizen in the last 12 months, are a permanent resident, protected person, or temporary resident who has lived in Canada for the previous 18 months, or are not a Canadian citizen and are registered or entitled to be registered under…",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "Canada Revenue Agency: guide T4114, Canada child benefit",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "b478e3535e29",
+      "value": "18",
+      "context": "Guide T4114 is more specific about when you must attach it: you or your spouse or common-law partner became a resident of Canada in the last 2 years, became a Canadian citizen in the last 12 months, are a permanent resident, protected person, or temporary resident who has lived in Canada for the previous 18 months, or are not a Canadian citizen and are registered or entitled to be registered under…",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "Canada Revenue Agency: guide T4114, Canada child benefit",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "d79ca05d5dec",
+      "value": "19",
+      "context": "A temporary resident before month 19 should read both before choosing RC151 or RC66.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/who-apply.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, who can apply",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "1b939c9e39fa",
+      "value": "11",
+      "context": "Eight weeks for an online or birth-registration application, and 11 weeks for a paper Form RC66, on the CRA's current processing-times data, and only if the file is complete.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/includes/chck-cr-prcssng-tms/extract_Benefits_E.json",
+      "sourceName": "Canada Revenue Agency: benefits processing-times data",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "43a29dc68eb7",
+      "value": "11",
+      "context": "For every submission date in that file from 2025-12-01 through 2026-12-31, a My Account application and an Automated Benefits Application are both described as 8 weeks to issue the notice and any payment, and a paper RC66 is described as 11 weeks.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/includes/chck-cr-prcssng-tms/extract_Benefits_E.json",
+      "sourceName": "Canada Revenue Agency: benefits processing-times data",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "b767f3bb2858",
+      "value": "February 10, 2027",
+      "context": "For an application submitted on 2026-12-16, that data file's target date is February 10, 2027 for My Account and for birth registration, and March 3, 2027 for paper RC66.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/includes/chck-cr-prcssng-tms/extract_Benefits_E.json",
+      "sourceName": "Canada Revenue Agency: benefits processing-times data (extract_Benefits_E.json)",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "target date for a My Account / paper submission dated 2026-12-16 in the CRA data file (Benefit_Applications_digital 2026-12-16: February 10, 2027; Benefit_Applications_paper: March 3, 2027); drafter read file 2026-12-16"
+      }
+    },
+    {
+      "id": "26185ffe06a2",
+      "value": "March 3, 2027",
+      "context": "For an application submitted on 2026-12-16, that data file's target date is February 10, 2027 for My Account and for birth registration, and March 3, 2027 for paper RC66.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/includes/chck-cr-prcssng-tms/extract_Benefits_E.json",
+      "sourceName": "Canada Revenue Agency: benefits processing-times data (extract_Benefits_E.json)",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "target date for a My Account / paper submission dated 2026-12-16 in the CRA data file (Benefit_Applications_digital 2026-12-16: February 10, 2027; Benefit_Applications_paper: March 3, 2027); drafter read file 2026-12-16"
+      }
+    },
+    {
+      "id": "d4e6f625afe1",
+      "value": "April 30, 2026",
+      "context": "Its own illustration is someone arriving in 2025 who files the 2025 return by April 30, 2026.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "3bab26eaefb5",
+      "value": "April 30",
+      "context": "Couples use April 30 for the prior year, and June 15 applies if either partner is self-employed.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "7625013d8863",
+      "value": "June 15",
+      "context": "Couples use April 30 for the prior year, and June 15 applies if either partner is self-employed.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "cdc500b5f377",
+      "value": "11",
+      "context": "You can ask, and a start date more than 11 months ago changes the documents, not a published outer year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-apply.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how to apply",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "c32db80aa19a",
+      "value": "11",
+      "context": "The how-to-apply page says that if you are applying for a child who started living with you more than 11 months ago, you must provide supporting documents for the whole period and mail them with Form RC66.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-apply.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how to apply",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "79cd8dc134b7",
+      "value": "11",
+      "context": "Guide T4114 uses the same 11-month line: if the application includes a period that started more than 11 months ago, attach clear copies, both sides, of proof of citizenship or immigration status, at least three documents showing you resided in Canada, proof of birth, and at least three documents showing you were primarily responsible.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-apply.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how to apply",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "de514dcf370d",
+      "value": "11",
+      "context": "Everyone else should treat the 11-month document rule as the instruction that is printed, and should not invent a ten-year or other cap the pages do not state.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-apply.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how to apply",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "5ef75a84e25a",
+      "value": "$38,237",
+      "context": "If that income is under $38,237 there is no reduction.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "dc56d6f8a734",
+      "value": "$8,157",
+      "context": "The maximum is $8,157 per year ($679.75 per month) for each child under 6, and $6,883 per year ($573.58 per month) for each child aged 6 to 17.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "1a0b40670273",
+      "value": "$679.75",
+      "context": "The maximum is $8,157 per year ($679.75 per month) for each child under 6, and $6,883 per year ($573.58 per month) for each child aged 6 to 17.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "9d37701f8d7e",
+      "value": "$6,883",
+      "context": "The maximum is $8,157 per year ($679.75 per month) for each child under 6, and $6,883 per year ($573.58 per month) for each child aged 6 to 17.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "a277bb40a976",
+      "value": "$573.58",
+      "context": "The maximum is $8,157 per year ($679.75 per month) for each child under 6, and $6,883 per year ($573.58 per month) for each child aged 6 to 17.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "455d830da78a",
+      "value": "17",
+      "context": "The maximum is $8,157 per year ($679.75 per month) for each child under 6, and $6,883 per year ($573.58 per month) for each child aged 6 to 17.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "b5c4fbd9c993",
+      "value": "$38,237",
+      "context": "Above $38,237 the payment is reduced.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, how much you can get",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "c85942cf83d6",
+      "value": "$7,997",
+      "context": "The newcomers overview, read the same day, still says eligible families can get up to $7,997 per year for each child under 6 and up to $6,748 per year for each child aged 6 to 17.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/individuals-leaving-entering-canada-non-residents/newcomers-canada-immigrants.html",
+      "sourceName": "Canada Revenue Agency: newcomers to Canada and the CRA",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "b67f21145327",
+      "value": "$6,748",
+      "context": "The newcomers overview, read the same day, still says eligible families can get up to $7,997 per year for each child under 6 and up to $6,748 per year for each child aged 6 to 17.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/individuals-leaving-entering-canada-non-residents/newcomers-canada-immigrants.html",
+      "sourceName": "Canada Revenue Agency: newcomers to Canada and the CRA",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "d2edf7111318",
+      "value": "17",
+      "context": "The newcomers overview, read the same day, still says eligible families can get up to $7,997 per year for each child under 6 and up to $6,748 per year for each child aged 6 to 17.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/individuals-leaving-entering-canada-non-residents/newcomers-canada-immigrants.html",
+      "sourceName": "Canada Revenue Agency: newcomers to Canada and the CRA",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "162547b621b7",
+      "value": "$7,997",
+      "context": "If a worksheet still shows $7,997 or $6,748 then check it against the how-much page before you budget.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/individuals-leaving-entering-canada-non-residents/newcomers-canada-immigrants.html",
+      "sourceName": "Canada Revenue Agency: newcomers to Canada and the CRA",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "12703bb850da",
+      "value": "$6,748",
+      "context": "If a worksheet still shows $7,997 or $6,748 then check it against the how-much page before you budget.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/individuals-leaving-entering-canada-non-residents/newcomers-canada-immigrants.html",
+      "sourceName": "Canada Revenue Agency: newcomers to Canada and the CRA",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "c8831cc0ef34",
+      "value": "$20",
+      "context": "A monthly amount under $20 is paid as one lump sum rather than monthly.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "Canada Revenue Agency: guide T4114, Canada child benefit",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "2ea1fe6ff5f0",
+      "value": "July 20, 2026",
+      "context": "Guide T4114 puts that lump sum on July 20, 2026, or later, for the whole July 2026 to June 2027 period, and says the regular pay day is generally the 20th.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "Canada Revenue Agency: guide T4114, Canada child benefit",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "00c3b3950a24",
+      "value": "50%",
+      "context": "Shared custody, if it applies, pays 50% of the provincial or territorial amount you would have received if the child lived with you all of the time.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+      "sourceName": "Canada Revenue Agency: guide T4114, Canada child benefit",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "fd6d7136d53b",
+      "value": "18",
+      "context": "The who-can-apply page requires 18 previous months in Canada and a valid permit in the 19th month.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/who-apply.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, who can apply",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "cff178143a65",
+      "value": "18",
+      "context": "Permanent residence is one of the statuses the who-can-apply page accepts without the 18-month wait.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/who-apply.html",
+      "sourceName": "Canada Revenue Agency: Canada child benefit, who can apply",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "b1ddf5e00460",
+      "value": "11",
+      "context": "On the CRA data read the day this page was checked, 8 weeks for My Account or the birth registration, and 11 weeks for a paper RC66, if the file is complete.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/includes/chck-cr-prcssng-tms/extract_Benefits_E.json",
+      "sourceName": "Canada Revenue Agency: benefits processing-times data",
+      "asOf": "2026-12-15",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "drafter e read the source on 2026-12-15; checker re-verifies"
+      }
+    },
+    {
+      "id": "5cac7e980b12",
+      "value": "February 10, 2027",
+      "context": "An application submitted that day has tool targets of February 10, 2027 and March 3, 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/includes/chck-cr-prcssng-tms/extract_Benefits_E.json",
+      "sourceName": "Canada Revenue Agency: benefits processing-times data (extract_Benefits_E.json)",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "target date for a My Account / paper submission dated 2026-12-16 in the CRA data file (Benefit_Applications_digital 2026-12-16: February 10, 2027; Benefit_Applications_paper: March 3, 2027); drafter read file 2026-12-16"
+      }
+    },
+    {
+      "id": "2d9e79d036e8",
+      "value": "March 3, 2027",
+      "context": "An application submitted that day has tool targets of February 10, 2027 and March 3, 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/includes/chck-cr-prcssng-tms/extract_Benefits_E.json",
+      "sourceName": "Canada Revenue Agency: benefits processing-times data (extract_Benefits_E.json)",
+      "asOf": "2026-12-16",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "target date for a My Account / paper submission dated 2026-12-16 in the CRA data file (Benefit_Applications_digital 2026-12-16: February 10, 2027; Benefit_Applications_paper: March 3, 2027); drafter read file 2026-12-16"
+      }
+    }
+  ]
+}

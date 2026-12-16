@@ -1,0 +1,24 @@
+{
+  "slug": "t4e-slip-explained-canada",
+  "title": "T4E Slip Explained: Taxes on EI Benefits and Repayments",
+  "family": "core",
+  "category": "taxes",
+  "subcategory": "forms-slips",
+  "targetQuery": "t4e slip",
+  "secondaryQueries": [
+    "t4e box 14",
+    "t4e repayment chart",
+    "t4e box 30",
+    "where to get t4e"
+  ],
+  "infoGain": "A box-to-line table from the CRA T4E page and the 2025 T4E repayment chart, plus a labelled example that applies the printed 30% rate and $82,125 threshold and lands on a repayment of $2,362.50.",
+  "money": false,
+  "offers": [],
+  "ebook": "tax-guide",
+  "publishDate": "2026-12-16",
+  "agentChecks": {
+    "2a": { "pass": true, "by": "drafter c", "on": "2026-12-15", "note": "Direct answer and each question heading open with the answer." },
+    "4a": { "pass": true, "by": "drafter c", "on": "2026-12-15", "note": "No invented quotes, experience, tests or review claims. Sam is labelled as an illustration." },
+    "6a": { "pass": null, "by": "", "on": "", "note": "not a money page" }
+  }
+}
