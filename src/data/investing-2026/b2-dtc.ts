@@ -263,6 +263,8 @@ export const dividendTaxCreditByProvinceCanada = invPost(
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/t5-slip-explained-canada/">T5 slip: every box and where it goes</a> &middot; <a href="/blog/interest-income-tax-canada/">How interest income is taxed in Canada</a> &middot; <a href="/blog/return-of-capital-t3-t5-slips-canada/">Return of capital on T3 and T5 slips</a> &middot; <a href="/blog/salary-vs-dividends-incorporated-canada/">Salary versus dividends</a></p>
+
     ${invFooter("General education about Canada's dividend tax credit, using 2025 tax-year rates published by CRA and Revenu Québec, reviewed October 23, 2026. It is not tax advice. Rates can change each year; check the current worksheet for your province before filing. Households are labelled illustrations.")}
 
 </div>`

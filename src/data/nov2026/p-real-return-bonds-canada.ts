@@ -138,7 +138,7 @@ const content = `<div class="container">
         <a href="/ebooks/investing-guide/" class="cta-button">See the Canadian Investing Guide</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/bond-etfs-vs-gics-canada/">Bond ETFs versus GICs</a> &middot; <a href="/blog/interest-income-tax-canada/">How interest income is taxed</a> &middot; <a href="/blog/tax-efficient-investing/">Tax-efficient investing</a> &middot; <a href="/blog/treasury-bills-canada/">Treasury bills</a></p>
+    <p><strong>Related:</strong> <a href="/blog/strip-bonds-canada/">Strip bonds in Canada</a> &middot; <a href="/blog/bond-etfs-vs-gics-canada/">Bond ETFs versus GICs</a> &middot; <a href="/blog/interest-income-tax-canada/">How interest income is taxed</a> &middot; <a href="/blog/tax-efficient-investing/">Tax-efficient investing</a> &middot; <a href="/blog/treasury-bills-canada/">Treasury bills</a></p>
 
     ${batchFooter(D, 'Investing', disclaimer)}
 

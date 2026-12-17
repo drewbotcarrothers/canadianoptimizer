@@ -175,7 +175,7 @@ const content = `<div class="container">
         <a href="/ebooks/government-benefits-guide/" class="cta-button">See the Government Benefits Guide</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/canada-child-benefit-optimization-canada/">Canada child benefit: why the amount changes in July</a> &middot; <a href="/blog/gst-hst-credit-groceries-essentials-benefit/">Canada Groceries and Essentials Benefit</a> &middot; <a href="/blog/canadian-dental-care-plan-eligibility/">Canadian Dental Care Plan: eligibility and income tiers</a> &middot; <a href="/blog/provincial-health-coverage-waiting-period-canada/">Provincial health coverage waiting periods</a> &middot; <a href="/blog/best-credit-cards-newcomers-canada/">Best credit cards for newcomers to Canada</a></p>
+    <p><strong>Related:</strong> <a href="/blog/canada-child-benefit-optimization-canada/">Canada child benefit: why the amount changes in July</a> &middot; <a href="/blog/gst-hst-credit-groceries-essentials-benefit/">Canada Groceries and Essentials Benefit</a> &middot; <a href="/blog/canadian-dental-care-plan-eligibility/">Canadian Dental Care Plan: eligibility and income tiers</a> &middot; <a href="/blog/provincial-health-coverage-waiting-period-canada/">Provincial health coverage waiting periods</a> &middot; <a href="/blog/best-credit-cards-newcomers-canada/">Best credit cards for newcomers to Canada</a> &middot; <a href="/blog/ccb-for-newcomers-canada/">Canada child benefit for newcomers</a></p>
 
     ${batchFooter(D, 'Government Benefits', disclaimer)}
 

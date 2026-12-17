@@ -1,0 +1,24 @@
+FETCH fed-hol https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/vacations-holidays.html
+  status=000 https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/vacations-holidays.html html=194259 text=25454
+FETCH ab-hol https://www.alberta.ca/alberta-general-holidays
+  status=200 https://www.alberta.ca/alberta-general-holidays html=73289 text=18985
+FETCH sk-pay https://www.saskatchewan.ca/business/employment-standards/public-statutory-holidays/paying-employees-for-public-holidays
+  status=200 https://www.saskatchewan.ca/business/employment-standards/public-statutory-holidays/paying-employees-for-public-holidays html=83288 text=13292
+FETCH sk-list https://www.saskatchewan.ca/business/employment-standards/public-statutory-holidays/list-of-saskatchewan-public-holidays
+  status=200 https://www.saskatchewan.ca/business/employment-standards/public-statutory-holidays/list-of-saskatchewan-public-holidays html=83363 text=10687
+FETCH on-term https://www.ontario.ca/document/your-guide-employment-standards-act-0/termination-employment
+  status=200 https://www.ontario.ca/document/your-guide-employment-standards-act-0/termination-employment html=157779 text=35190
+FETCH bc-lay https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/termination/temporary-layoffs
+  status=200 https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/termination/temporary-layoffs html=546395 text=7133
+FETCH bc-lay-info https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/termination/temporary-layoffs/employers/get-informed
+  status=200 https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/termination/temporary-layoffs/employers/get-informed html=123272 text=8588
+FETCH ab-lay https://www.alberta.ca/employment-standards-termination-and-lay-off
+  status=200 https://www.alberta.ca/employment-standards-termination-and-lay-off html=92653 text=30678
+FETCH mb-term https://www.gov.mb.ca/labour/standards/doc,terminate-employment-after-apr-30-07,factsheet.html
+  status=200 https://www.gov.mb.ca/labour/standards/doc,terminate-employment-after-apr-30-07,factsheet.html html=43106 text=12694
+FETCH sk-lay https://www.saskatchewan.ca/business/employment-standards/layoffs-and-termination/individual-layoff-or-termination
+  status=200 https://www.saskatchewan.ca/business/employment-standards/layoffs-and-termination/individual-layoff-or-termination html=81335 text=15825
+FETCH ns-end https://novascotia.ca/lae/employmentrights/employernowork.asp
+  status=200 https://novascotia.ca/lae/employmentrights/employernowork.asp html=22157 text=15563
+FETCH on-act https://www.ontario.ca/laws/statute/00e41/
+  status=403 https://www.ontario.ca/laws/statute/00e41/ html=909913 text=511902

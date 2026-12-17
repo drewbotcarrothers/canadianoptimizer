@@ -38,6 +38,7 @@ import { batch20261211Posts } from './nov2026/batch-2026-12-11';
 import { batch20261212Posts } from './nov2026/batch-2026-12-12';
 import { batch20261213Posts } from './nov2026/batch-2026-12-13';
 import { batch20261214Posts } from './nov2026/batch-2026-12-14';
+import { batch20261217Posts } from './nov2026/batch-2026-12-17';
 import { batch20261205Posts } from './nov2026/batch-2026-12-05';
 import { batch20261206Posts } from './nov2026/batch-2026-12-06';
 
@@ -24623,7 +24624,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/why-did-my-ccb-change/">Why did my CCB change? The July reset and other causes</a> &middot; <a href="/blog/maternity-parental-benefits-standard-vs-extended/">EI maternity and parental benefits: standard vs extended</a> &middot; <a href="/blog/resp-grants-cesg-clb-canada/">RESP grants explained: CESG, the Canada Learning Bond and provincial grants</a> &middot; <a href="/blog/separation-divorce-taxes-canada/">Separation and divorce taxes: what changes, and when</a> &middot; <a href="/blog/child-disability-benefit-canada/">Child disability benefit: who gets it and how much it pays</a></p>
+    <p><strong>Related:</strong> <a href="/blog/why-did-my-ccb-change/">Why did my CCB change? The July reset and other causes</a> &middot; <a href="/blog/maternity-parental-benefits-standard-vs-extended/">EI maternity and parental benefits: standard vs extended</a> &middot; <a href="/blog/resp-grants-cesg-clb-canada/">RESP grants explained: CESG, the Canada Learning Bond and provincial grants</a> &middot; <a href="/blog/separation-divorce-taxes-canada/">Separation and divorce taxes: what changes, and when</a> &middot; <a href="/blog/child-disability-benefit-canada/">Child disability benefit: who gets it and how much it pays</a> &middot; <a href="/blog/ccb-shared-custody-canada/">Canada child benefit and shared custody</a> &middot; <a href="/blog/ccb-for-newcomers-canada/">Canada child benefit for newcomers</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about the Canada Child Benefit and the income it reads. It is not tax, family-law, or financial advice. Benefit maximums, thresholds, reduction rates, and provincial top-ups change and are not stated as current figures here. Shared-custody outcomes depend on facts. Confirm amounts in CRA My Account and on the official CCB page, and get advice before you structure custody or support around a payment.</p>
@@ -27525,6 +27526,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
   ...batch20261212Posts,
   ...batch20261213Posts,
   ...batch20261214Posts,
+  ...batch20261217Posts,
   ...batch20261205Posts,
   ...batch20261206Posts,
 

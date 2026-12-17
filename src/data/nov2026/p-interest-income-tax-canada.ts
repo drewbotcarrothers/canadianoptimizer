@@ -148,7 +148,7 @@ const content = `<div class="container">
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/treasury-bills-canada/">Treasury bills in Canada</a> &middot; <a href="/blog/real-return-bonds-canada/">Real return bonds in Canada</a></p>
+    <p><strong>Related:</strong> <a href="/blog/t5-slip-explained-canada/">T5 slip: every box and where it goes</a> &middot; <a href="/blog/strip-bonds-canada/">Strip bonds in Canada</a> &middot; <a href="/blog/treasury-bills-canada/">Treasury bills in Canada</a> &middot; <a href="/blog/real-return-bonds-canada/">Real return bonds in Canada</a></p>
 
     ${batchFooter(D, 'Taxes', disclaimer)}
 
