@@ -110,6 +110,16 @@ export const REFERENCE_HUBS: CalculatorEntry[] = [
     description:
       'Confirmed 2027 TFSA limit ($7,500; $116,500 cumulative since 2009), RRSP limit ($35,390), FHSA ($8,000/$40,000), and RESP lifetime limits.',
   },
+  {
+    id: 'tax-checklist-2027',
+    title: '2027 Canadian Tax & TFSA/RRSP Optimization Checklist',
+    shortTitle: 'Free 2027 Tax Checklist',
+    href: '/2027-tax-checklist/',
+    category: 'Free Checklist + PDF',
+    badge: 'Free PDF',
+    description:
+      'Interactive 16-step 2027 tax checklist and printable 2-page PDF covering Jan 1 TFSA reset, March 1 RRSP deadline, April 30 filing, and CPP/EI caps.',
+  },
 ];
 
 export type ProvincialCalculatorPage = {

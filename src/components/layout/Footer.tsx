@@ -15,6 +15,7 @@ const CATEGORIES = [
 
 const CALCULATOR_LINKS = [
   { name: 'All Calculators', href: '/calculators/' },
+  { name: 'Free 2027 Tax Checklist', href: '/2027-tax-checklist/' },
   { name: '2027 Income Tax Calculator', href: '/blog/canada-income-tax-calculator/' },
   { name: 'TFSA vs RRSP vs FHSA', href: '/tfsa-rrsp-fhsa-calculator/' },
   { name: '2027 Marginal Tax Rates', href: '/2027-combined-marginal-tax-rates/' },

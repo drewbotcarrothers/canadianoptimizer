@@ -28,10 +28,16 @@ const ALL_CALCULATORS: HubReference = {
   description: 'All 7 interactive calculators plus 13 provincial 2027 income tax, CPP/EI, and RRSP refund calculators.',
 };
 
+const CHECKLIST_2027: HubReference = {
+  href: '/2027-tax-checklist/',
+  title: 'Free 2027 tax & TFSA/RRSP checklist',
+  description: 'Printable 2-page PDF and interactive 16-step checklist with CRA T4127 2027 limits, brackets, and deadlines.',
+};
+
 const BY_CATEGORY: Record<string, HubReference[]> = {
-  taxes: [ALL_CALCULATORS, LIMITS, RATES, CALCULATOR],
-  investing: [ALL_CALCULATORS, LIMITS, CALCULATOR],
-  retirement: [ALL_CALCULATORS, LIMITS, CALCULATOR],
+  taxes: [ALL_CALCULATORS, CHECKLIST_2027, LIMITS, RATES, CALCULATOR],
+  investing: [ALL_CALCULATORS, CHECKLIST_2027, LIMITS, CALCULATOR],
+  retirement: [ALL_CALCULATORS, CHECKLIST_2027, LIMITS, CALCULATOR],
   'real-estate': [ALL_CALCULATORS],
   'credit-cards': [ALL_CALCULATORS],
   'budgeting-saving': [ALL_CALCULATORS],

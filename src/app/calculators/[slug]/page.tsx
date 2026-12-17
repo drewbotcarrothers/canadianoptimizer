@@ -6,6 +6,7 @@ import EducationNote from '@/components/reference/EducationNote';
 import ReferenceByline from '@/components/reference/ReferenceByline';
 import SchemaMarkup from '@/components/seo/SchemaMarkup';
 import IncomeTaxCalculator from '@/components/tools/IncomeTaxCalculator';
+import NewsletterSignup from '@/components/newsletter/NewsletterSignup';
 import {
   ALL_DYNAMIC_CALCULATOR_PAGES,
   findDynamicCalculatorPage,
@@ -331,6 +332,11 @@ function ProvinceCalculatorView({ page }: { page: ProvincialCalculatorPage }) {
           </div>
         </section>
 
+        {/* Free 2027 Tax Checklist */}
+        <div className="mb-12">
+          <NewsletterSignup variant="compact" />
+        </div>
+
         {/* Sources */}
         <section className="mb-12 border-t border-gray-200 pt-6 text-sm">
           <h2 className="text-lg font-bold text-charcoal mb-2">Official Sources</h2>
@@ -619,6 +625,11 @@ function SalaryScenarioView({ page }: { page: SalaryScenarioPage }) {
             ))}
           </div>
         </section>
+
+        {/* Free 2027 Tax Checklist */}
+        <div className="mb-12">
+          <NewsletterSignup variant="compact" />
+        </div>
 
         {/* Related Salary & Province Links */}
         <section className="bg-light-slate rounded-2xl border border-gray-200 p-6 space-y-5">

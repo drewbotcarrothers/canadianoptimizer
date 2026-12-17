@@ -5,6 +5,7 @@ import EducationNote from '@/components/reference/EducationNote';
 import ReferenceByline from '@/components/reference/ReferenceByline';
 import SchemaMarkup from '@/components/seo/SchemaMarkup';
 import TfsaRrspFhsaCalculator from '@/components/tools/TfsaRrspFhsaCalculator';
+import NewsletterSignup from '@/components/newsletter/NewsletterSignup';
 import {
   CESG_ANNUAL_BASIC_MAXIMUM,
   CRA_FHSA_PARTICIPATION_URL,
@@ -148,6 +149,10 @@ export default function AccountCalculatorPage() {
           page. The bracket that might match the rate you type is on the{' '}
           <Link href="/2027-combined-marginal-tax-rates/" className="text-canadian-red font-semibold hover:underline">combined marginal tax rates</Link> page. This calculator will not pick the bracket for you.
         </p>
+
+        <div className="my-10">
+          <NewsletterSignup variant="compact" />
+        </div>
 
         <h2 className="text-2xl font-bold text-charcoal mb-3">Sources</h2>
         <ul className="list-disc pl-5 space-y-2 mb-8">

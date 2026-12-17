@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumbs from '@/components/ui/Breadcrumbs';
 import SchemaMarkup from '@/components/seo/SchemaMarkup';
+import NewsletterSignup from '@/components/newsletter/NewsletterSignup';
 import {
   CORE_CALCULATORS,
   PROVINCIAL_CALCULATOR_PAGES,
@@ -125,7 +126,7 @@ export default function CalculatorsHubPage() {
           <h2 id="reference-tables-heading" className="text-2xl md:text-3xl font-bold text-charcoal mb-6">
             2027 Canadian Tax &amp; Limit Reference Hubs
           </h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {REFERENCE_HUBS.map((hub) => (
               <Link
                 key={hub.id}
@@ -239,6 +240,11 @@ export default function CalculatorsHubPage() {
             })}
           </div>
         </section>
+
+        {/* Free 2027 Tax Checklist & Newsletter */}
+        <div className="mt-12">
+          <NewsletterSignup />
+        </div>
       </div>
     </div>
   );

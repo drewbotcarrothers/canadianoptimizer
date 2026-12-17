@@ -27,12 +27,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }));
 
   const referenceEntries: MetadataRoute.Sitemap = [
+    '/2027-tax-checklist/',
     '/2027-contribution-limits/',
     '/2027-combined-marginal-tax-rates/',
     '/tfsa-rrsp-fhsa-calculator/',
   ].map((path) => ({
     url: `${SITE_URL}${path}`,
-    lastModified: '2026-12-15',
+    lastModified: '2026-12-16',
   }));
 
   const calculatorEntries: MetadataRoute.Sitemap = ALL_DYNAMIC_CALCULATOR_PAGES.map((page) => ({

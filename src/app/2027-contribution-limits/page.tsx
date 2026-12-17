@@ -4,6 +4,7 @@ import Breadcrumbs from '@/components/ui/Breadcrumbs';
 import EducationNote from '@/components/reference/EducationNote';
 import ReferenceByline from '@/components/reference/ReferenceByline';
 import SchemaMarkup from '@/components/seo/SchemaMarkup';
+import NewsletterSignup from '@/components/newsletter/NewsletterSignup';
 import {
   CESG_ANNUAL_BASIC_MAXIMUM,
   CESG_ANNUAL_WITH_UNUSED_ROOM,
@@ -195,7 +196,14 @@ export default function ContributionLimitsPage() {
           <li>
             <Link href="/tfsa-rrsp-fhsa-calculator/" className="text-canadian-red font-semibold hover:underline">TFSA vs RRSP vs FHSA calculator</Link>, which caps contributions at the limits on this page.
           </li>
+          <li>
+            <Link href="/2027-tax-checklist/" className="text-canadian-red font-semibold hover:underline">Free 2027 Canadian Tax &amp; TFSA/RRSP Optimization Checklist</Link> (interactive + 2-page PDF).
+          </li>
         </ul>
+
+        <div className="my-10">
+          <NewsletterSignup variant="compact" />
+        </div>
 
         <h2 className="text-2xl font-bold text-charcoal mt-10 mb-3">Sources</h2>
         <ul className="list-disc pl-5 space-y-2 mb-8">

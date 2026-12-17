@@ -14,6 +14,7 @@ import RentVsBuyCalculator from '@/components/tools/RentVsBuyCalculator';
 import MortgagePrepaymentCalculator from '@/components/tools/MortgagePrepaymentCalculator';
 import EmergencyFundCalculator from '@/components/tools/EmergencyFundCalculator';
 import EbookCTA from '@/components/ebooks/EbookCTA';
+import NewsletterSignup from '@/components/newsletter/NewsletterSignup';
 import { ebookForPost, type ProductSlug } from '@/data/ebooks';
 import { posts } from '@/data/posts';
 import { getPostVideo, videoObjectSchema, type PostVideo } from '@/lib/post-video';
@@ -327,6 +328,10 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
 
           {ebook ? <EbookCTA slug={ebook} variant="end" context={post.slug} /> : null}
 
+          <div className="mx-auto w-full max-w-[800px] px-5 pt-2 pb-6">
+            <NewsletterSignup variant="compact" />
+          </div>
+
           <div className="mx-auto w-full max-w-[800px] px-5 pb-8">
             <AffiliateDisclosure />
           </div>
@@ -380,6 +385,9 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
             dangerouslySetInnerHTML={{ __html: renderedContent }}
           />
           {ebook ? <EbookCTA slug={ebook} variant="end" context={post.slug} /> : null}
+          <div className="mt-10">
+            <NewsletterSignup variant="compact" />
+          </div>
           <div className="mt-10">
             <AffiliateDisclosure />
           </div>

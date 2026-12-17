@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Button from '@/components/ui/Button';
 import ArticleCard from '@/components/ui/ArticleCard';
 import SchemaMarkup from '@/components/seo/SchemaMarkup';
+import NewsletterSignup from '@/components/newsletter/NewsletterSignup';
 import Link from 'next/link';
 import Image from 'next/image';
 import { posts } from '@/data/posts';
@@ -46,7 +47,7 @@ export default function Home() {
     .slice(0, 6);
 
   const featuredBook = EBOOKS.find((item) => item.slug === 'tax-guide') ?? EBOOKS[0];
-  const featuredTools = [...CORE_CALCULATORS.slice(0, 2), ...REFERENCE_HUBS];
+  const featuredTools = [...CORE_CALCULATORS.slice(0, 2), ...REFERENCE_HUBS.slice(0, 2)];
   const topProvinces = PROVINCIAL_CALCULATOR_PAGES.filter((p) =>
     ['ON', 'BC', 'AB', 'QC'].includes(p.provinceCode)
   );
@@ -228,6 +229,13 @@ export default function Home() {
               />
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* Free 2027 Tax Checklist & Newsletter Section */}
+      <section className="py-16 bg-white border-b border-gray-100">
+        <div className="container mx-auto px-4 max-w-6xl">
+          <NewsletterSignup />
         </div>
       </section>
 
