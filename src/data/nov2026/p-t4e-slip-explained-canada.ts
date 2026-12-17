@@ -1,6 +1,6 @@
 import { batchFooter, batchPost } from './types';
 
-const D = '2026-12-16';
+const D = '2026-12-17';
 const HUB = '/category/taxes/forms-slips/';
 const T4E = 'https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html';
 const T4EPDF = 'https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t4e/t4e-fill-25e.pdf';
@@ -11,7 +11,7 @@ const ESDC = 'https://www.canada.ca/en/employment-social-development/programs/ei
 const MSCA = 'https://www.canada.ca/en/employment-social-development/services/my-account/ei.html';
 const SLIPS = 'https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips.html';
 
-const disclaimer = `General education, not tax, legal or benefits advice. Box meanings are from the Canada Revenue Agency's T4E page for individuals and from the 2025 T4E fillable slip, form T4E (25), read December 16, 2026. Line 11900, line 11905 and line 23500 are from the CRA pages for those lines, read the same day. The repayment chart, the 30% rate, the $82,125 threshold and the $93,454 Old Age Security instruction are printed on that 2025 T4E. Issue dates, My Service Canada Account, the T4E(Q) and the January 14, 2027 address date are from Employment and Social Development Canada pages read the same day. Sam's boxes, the $12,400, $8,000, $1,860 and $90,000 amounts, and the $7,875 and $2,362.50 results are a labelled illustration. Those two results are this page's arithmetic from the illustration amounts and the chart printed on the 2025 T4E. They are not a filled-in return. Who is left outside the repayment is covered on the linked EI page and is not restated as a second formula. Talk to a tax professional about your own slip.`;
+const disclaimer = `General education, not tax, legal or benefits advice. Box meanings are from the Canada Revenue Agency's T4E page for individuals and from the 2025 T4E fillable slip, form T4E (25), read December 17, 2026. Line 11900, line 11905 and line 23500 are from the CRA pages for those lines, read the same day. The repayment chart, the 30% rate, the $82,125 threshold and the $93,454 Old Age Security instruction are printed on that 2025 T4E. Issue dates, My Service Canada Account, the T4E(Q) and the January 14, 2027 address date are from Employment and Social Development Canada pages read the same day. Sam's boxes, the $12,400, $8,000, $1,860 and $90,000 amounts, and the $7,875 and $2,362.50 results are a labelled illustration. Those two results are this page's arithmetic from the illustration amounts and the chart printed on the 2025 T4E. They are not a filled-in return. Who is left outside the repayment is covered on the linked EI page and is not restated as a second formula. Talk to a tax professional about your own slip.`;
 
 const content = `<div class="container">
 
@@ -58,10 +58,10 @@ const content = `<div class="container">
 
     <h2 id="table">Which box goes on which line?</h2>
     <p>Read box 14 before you read the detail boxes. The <a href="${T4E}">individuals' page</a> and the back of the <a href="${T4EPDF}">2025 T4E</a> use the same routing. The detail boxes are pieces of the total, or a tax figure, or a repayment. They are not a second benefit.</p>
-    <p class="did-you-know" data-info-gain><strong>What this page adds:</strong> the box-to-line table below, from the CRA's T4E page and the 2025 T4E repayment chart as read on December 16, 2026, plus a labelled example that runs that chart on illustration amounts and lands on a repayment of $2,362.50.</p>
+    <p class="did-you-know" data-info-gain><strong>What this page adds:</strong> the box-to-line table below, from the CRA's T4E page and the 2025 T4E repayment chart as read on December 17, 2026, plus a labelled example that runs that chart on illustration amounts and lands on a repayment of $2,362.50.</p>
     <div class="table-wrapper">
         <table>
-            <caption>T4E box and 2025 return line. Routing is the CRA T4E page for individuals and form T4E (25), read December 16, 2026.</caption>
+            <caption>T4E box and 2025 return line. Routing is the CRA T4E page for individuals and form T4E (25), read December 17, 2026.</caption>
             <thead>
                 <tr><th>Box</th><th>What it is</th><th>Where it goes</th><th>What to check</th></tr>
             </thead>
@@ -135,14 +135,14 @@ const content = `<div class="container">
 
     <h2>Sources</h2>
     <ul>
-        <li><a href="${T4E}">Canada Revenue Agency: T4E slip, Statement of Employment Insurance and Other Benefits</a>, reviewed December 16, 2026</li>
-        <li><a href="${T4EPDF}">Canada Revenue Agency: T4E (25), Statement of Employment Insurance and Other Benefits, including the repayment chart</a>, reviewed December 16, 2026</li>
-        <li><a href="${L119}">Canada Revenue Agency: Line 11900, employment insurance and other benefits</a>, reviewed December 16, 2026</li>
-        <li><a href="${L11905}">Canada Revenue Agency: Line 11905, EI maternity and parental benefits and provincial parental insurance plan benefits</a>, reviewed December 16, 2026</li>
-        <li><a href="${L235}">Canada Revenue Agency: Line 23500, social benefits repayment</a>, reviewed December 16, 2026</li>
-        <li><a href="${ESDC}">Employment and Social Development Canada: Employment Insurance tax information</a>, reviewed December 16, 2026</li>
-        <li><a href="${MSCA}">Employment and Social Development Canada: Employment Insurance services in My Service Canada Account</a>, reviewed December 16, 2026</li>
-        <li><a href="${SLIPS}">Canada Revenue Agency: Tax slips</a>, reviewed December 16, 2026</li>
+        <li><a href="${T4E}">Canada Revenue Agency: T4E slip, Statement of Employment Insurance and Other Benefits</a>, reviewed December 17, 2026</li>
+        <li><a href="${T4EPDF}">Canada Revenue Agency: T4E (25), Statement of Employment Insurance and Other Benefits, including the repayment chart</a>, reviewed December 17, 2026</li>
+        <li><a href="${L119}">Canada Revenue Agency: Line 11900, employment insurance and other benefits</a>, reviewed December 17, 2026</li>
+        <li><a href="${L11905}">Canada Revenue Agency: Line 11905, EI maternity and parental benefits and provincial parental insurance plan benefits</a>, reviewed December 17, 2026</li>
+        <li><a href="${L235}">Canada Revenue Agency: Line 23500, social benefits repayment</a>, reviewed December 17, 2026</li>
+        <li><a href="${ESDC}">Employment and Social Development Canada: Employment Insurance tax information</a>, reviewed December 17, 2026</li>
+        <li><a href="${MSCA}">Employment and Social Development Canada: Employment Insurance services in My Service Canada Account</a>, reviewed December 17, 2026</li>
+        <li><a href="${SLIPS}">Canada Revenue Agency: Tax slips</a>, reviewed December 17, 2026</li>
     </ul>
 
     <h2>Related reading</h2>

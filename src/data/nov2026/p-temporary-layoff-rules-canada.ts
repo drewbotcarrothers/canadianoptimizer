@@ -1,6 +1,6 @@
 import { batchFooter, batchPost } from './types';
 
-const D = '2026-12-16';
+const D = '2026-12-17';
 const HUB = '/category/earning-more/career-employment-rights/';
 const ON = 'https://www.ontario.ca/document/your-guide-employment-standards-act-0/termination-employment';
 const BC = 'https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/termination/temporary-layoffs';
@@ -11,7 +11,7 @@ const MB = 'https://www.gov.mb.ca/labour/standards/doc,terminate-employment-afte
 const NS = 'https://novascotia.ca/lae/employmentrights/employernowork.asp';
 const ONM = 'https://www.ontario.ca/document/employment-standard-act-policy-and-interpretation-manual/part-xv-termination-and-severance-employment';
 
-const disclaimer = `General education, not legal or employment advice. The layoff limits, notice rules and exceptions come from the Ontario, British Columbia, Alberta, Saskatchewan, Manitoba and Nova Scotia government pages named beside each row, read on December 16, 2026. Federally regulated employers, Quebec, New Brunswick, Prince Edward Island, Newfoundland and Labrador and the territories were not read for this article and are not described. The layoff timeline table is this page's own labelled illustration of a continuous layoff with no collective agreement, no continued payments and no approved extension. A contract, a collective agreement or a court can give you more than the statute, and a layoff that is not allowed by your contract may be a constructive dismissal.`;
+const disclaimer = `General education, not legal or employment advice. The layoff limits, notice rules and exceptions come from the Ontario, British Columbia, Alberta, Saskatchewan, Manitoba and Nova Scotia government pages named beside each row, read on December 17, 2026. Federally regulated employers, Quebec, New Brunswick, Prince Edward Island, Newfoundland and Labrador and the territories were not read for this article and are not described. The layoff timeline table is this page's own labelled illustration of a continuous layoff with no collective agreement, no continued payments and no approved extension. A contract, a collective agreement or a court can give you more than the statute, and a layoff that is not allowed by your contract may be a constructive dismissal.`;
 
 const content = `<div class="container">
 
@@ -188,14 +188,14 @@ const content = `<div class="container">
 
     <h2>Sources</h2>
     <ul>
-        <li><a href="${ON}">Ontario: Your guide to the Employment Standards Act, termination of employment</a>, reviewed December 16, 2026</li>
-        <li><a href="${ONM}">Ontario: Employment Standards Act policy and interpretation manual, Part XV, termination and severance of employment</a>, reviewed December 16, 2026</li>
-        <li><a href="${BC}">British Columbia: temporary layoffs</a>, reviewed December 16, 2026. The page says it was last updated on January 31, 2024.</li>
-        <li><a href="${BCI}">British Columbia: get informed about extending a temporary layoff</a>, reviewed December 16, 2026. The page says it was last updated on September 3, 2025.</li>
-        <li><a href="${AB}">Alberta: employment standards, termination and lay-off</a>, reviewed December 16, 2026</li>
-        <li><a href="${SK}">Saskatchewan: individual layoff or termination</a>, reviewed December 16, 2026</li>
-        <li><a href="${MB}">Manitoba: termination of employment fact sheet</a>, reviewed December 16, 2026</li>
-        <li><a href="${NS}">Nova Scotia: when the employer ends the employment</a>, reviewed December 16, 2026</li>
+        <li><a href="${ON}">Ontario: Your guide to the Employment Standards Act, termination of employment</a>, reviewed December 17, 2026</li>
+        <li><a href="${ONM}">Ontario: Employment Standards Act policy and interpretation manual, Part XV, termination and severance of employment</a>, reviewed December 17, 2026</li>
+        <li><a href="${BC}">British Columbia: temporary layoffs</a>, reviewed December 17, 2026. The page says it was last updated on January 31, 2024.</li>
+        <li><a href="${BCI}">British Columbia: get informed about extending a temporary layoff</a>, reviewed December 17, 2026. The page says it was last updated on September 3, 2025.</li>
+        <li><a href="${AB}">Alberta: employment standards, termination and lay-off</a>, reviewed December 17, 2026</li>
+        <li><a href="${SK}">Saskatchewan: individual layoff or termination</a>, reviewed December 17, 2026</li>
+        <li><a href="${MB}">Manitoba: termination of employment fact sheet</a>, reviewed December 17, 2026</li>
+        <li><a href="${NS}">Nova Scotia: when the employer ends the employment</a>, reviewed December 17, 2026</li>
     </ul>
 
     <h2>Related reading</h2>

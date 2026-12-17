@@ -189,7 +189,7 @@ const content = `<div class="container">
         <a href="/ebooks/raise-guide/" class="cta-button">Get the 2026 Raise Guide — $29 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/overtime-stat-holiday-pay-canada/">Overtime and stat holiday pay</a> &middot; <a href="/blog/termination-pay-notice-canada/">Termination notice and pay</a> &middot; <a href="/blog/how-to-negotiate-severance-canada/">How to negotiate severance</a> &middot; <a href="/blog/severance-pay-tax-canada/">Severance pay and tax</a> &middot; <a href="/blog/negotiate-job-offer-canada/">How to negotiate a job offer</a> &middot; <a href="/blog/minimum-wage-by-province-canada/">Minimum wage by province</a> &middot; <a href="/blog/paid-sick-days-canada/">Paid sick days in Canada</a> &middot; <a href="/blog/statutory-holidays-canada-by-province/">Statutory holidays by province: who gets paid and the 2027 dates</a></p>
+    <p><strong>Related:</strong> <a href="/blog/overtime-stat-holiday-pay-canada/">Overtime and stat holiday pay</a> &middot; <a href="/blog/termination-pay-notice-canada/">Termination notice and pay</a> &middot; <a href="/blog/how-to-negotiate-severance-canada/">How to negotiate severance</a> &middot; <a href="/blog/severance-pay-tax-canada/">Severance pay and tax</a> &middot; <a href="/blog/negotiate-job-offer-canada/">How to negotiate a job offer</a> &middot; <a href="/blog/minimum-wage-by-province-canada/">Minimum wage by province</a> &middot; <a href="/blog/statutory-holidays-canada-by-province/">Statutory holidays by province: who gets paid and the 2027 dates</a></p>
 
     ${batchFooter(D, 'Earning More', disclaimer)}
 

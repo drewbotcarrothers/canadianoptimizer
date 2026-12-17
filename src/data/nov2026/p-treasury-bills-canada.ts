@@ -150,7 +150,7 @@ const content = `<div class="container">
         <a href="/ebooks/investing-guide/" class="cta-button">See the Canadian Investing Guide</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/how-bonds-work-canada/">How bonds work in Canada</a> &middot; <a href="/blog/strip-bonds-canada/">Strip bonds in Canada</a> &middot; <a href="/blog/interest-income-tax-canada/">How interest income is taxed in Canada</a> &middot; <a href="/blog/bond-etfs-vs-gics-canada/">Bond ETFs versus GICs</a> &middot; <a href="/blog/gic-vs-hisa-canada/">GIC versus HISA</a> &middot; <a href="/blog/gic-ladder-canada/">How to build a GIC ladder</a></p>
+    <p><strong>Related:</strong> <a href="/blog/strip-bonds-canada/">Strip bonds in Canada</a> &middot; <a href="/blog/interest-income-tax-canada/">How interest income is taxed in Canada</a> &middot; <a href="/blog/bond-etfs-vs-gics-canada/">Bond ETFs versus GICs</a> &middot; <a href="/blog/gic-vs-hisa-canada/">GIC versus HISA</a> &middot; <a href="/blog/gic-ladder-canada/">How to build a GIC ladder</a></p>
 
     ${batchFooter(D, 'Investing', disclaimer)}
 

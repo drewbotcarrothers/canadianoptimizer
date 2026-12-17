@@ -1,6 +1,6 @@
 import { batchFooter, batchPost } from './types';
 
-const D = '2026-12-16';
+const D = '2026-12-17';
 const HUB = '/category/earning-more/career-employment-rights/';
 const FED = 'https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/vacations-holidays.html';
 const ON = 'https://www.ontario.ca/document/your-guide-employment-standards-act-0/public-holidays';
@@ -13,7 +13,7 @@ const SKP = 'https://www.saskatchewan.ca/business/employment-standards/public-st
 const MB = 'https://www.gov.mb.ca/labour/standards/doc,gen-holidays-after-april-30-07,factsheet.html';
 const NS = 'https://novascotia.ca/lae/employmentrights/holidaypay.asp';
 
-const disclaimer = `General education, not legal or employment advice. The holiday lists, qualifying tests, pay formulas and 2027 dates come from the federal, Ontario, British Columbia, Alberta, Saskatchewan, Manitoba and Nova Scotia government pages named beside each row, read on December 16, 2026. Quebec, New Brunswick, Prince Edward Island, Newfoundland and Labrador and the territories were not read for this article and are not described. Where a page does not print a date or a test, this article says so. Maya and her pay figures are a labelled illustration, and the dollar results are this page's arithmetic. A contract or collective agreement can give more than the statute, and some industries have their own rules.`;
+const disclaimer = `General education, not legal or employment advice. The holiday lists, qualifying tests, pay formulas and 2027 dates come from the federal, Ontario, British Columbia, Alberta, Saskatchewan, Manitoba and Nova Scotia government pages named beside each row, read on December 17, 2026. Quebec, New Brunswick, Prince Edward Island, Newfoundland and Labrador and the territories were not read for this article and are not described. Where a page does not print a date or a test, this article says so. Maya and her pay figures are a labelled illustration, and the dollar results are this page's arithmetic. A contract or collective agreement can give more than the statute, and some industries have their own rules.`;
 
 const content = `<div class="container">
 
@@ -310,16 +310,16 @@ const content = `<div class="container">
 
     <h2>Sources</h2>
     <ul>
-        <li><a href="${FED}">Labour Program: annual vacations and general holidays for employees working for federally regulated employers</a>, reviewed December 16, 2026</li>
-        <li><a href="${ON}">Ontario: Your guide to the Employment Standards Act, public holidays</a>, reviewed December 16, 2026</li>
-        <li><a href="${BC}">British Columbia: statutory holidays, including the 2027 list</a>, reviewed December 16, 2026. The page says it was last updated on December 31, 2025.</li>
-        <li><a href="${BCQ}">British Columbia: qualify for statutory holiday pay</a>, reviewed December 16, 2026</li>
-        <li><a href="${BCC}">British Columbia: calculate statutory holiday pay</a>, reviewed December 16, 2026</li>
-        <li><a href="${AB}">Alberta: general holidays</a>, reviewed December 16, 2026</li>
-        <li><a href="${SKL}">Saskatchewan: list of public holidays, including 2027</a>, reviewed December 16, 2026</li>
-        <li><a href="${SKP}">Saskatchewan: paying employees for public holidays</a>, reviewed December 16, 2026</li>
-        <li><a href="${MB}">Manitoba: general holidays fact sheet</a>, reviewed December 16, 2026</li>
-        <li><a href="${NS}">Nova Scotia: holiday pay</a>, reviewed December 16, 2026</li>
+        <li><a href="${FED}">Labour Program: annual vacations and general holidays for employees working for federally regulated employers</a>, reviewed December 17, 2026</li>
+        <li><a href="${ON}">Ontario: Your guide to the Employment Standards Act, public holidays</a>, reviewed December 17, 2026</li>
+        <li><a href="${BC}">British Columbia: statutory holidays, including the 2027 list</a>, reviewed December 17, 2026. The page says it was last updated on December 31, 2025.</li>
+        <li><a href="${BCQ}">British Columbia: qualify for statutory holiday pay</a>, reviewed December 17, 2026</li>
+        <li><a href="${BCC}">British Columbia: calculate statutory holiday pay</a>, reviewed December 17, 2026</li>
+        <li><a href="${AB}">Alberta: general holidays</a>, reviewed December 17, 2026</li>
+        <li><a href="${SKL}">Saskatchewan: list of public holidays, including 2027</a>, reviewed December 17, 2026</li>
+        <li><a href="${SKP}">Saskatchewan: paying employees for public holidays</a>, reviewed December 17, 2026</li>
+        <li><a href="${MB}">Manitoba: general holidays fact sheet</a>, reviewed December 17, 2026</li>
+        <li><a href="${NS}">Nova Scotia: holiday pay</a>, reviewed December 17, 2026</li>
     </ul>
 
     <h2>Related reading</h2>
@@ -327,7 +327,6 @@ const content = `<div class="container">
         <li><a href="/blog/overtime-stat-holiday-pay-canada/">Overtime and stat holiday pay: are you being paid right?</a></li>
         <li><a href="/blog/vacation-pay-canada/">Vacation pay in Canada, federally and by province</a></li>
         <li><a href="/blog/minimum-wage-by-province-canada/">Minimum wage by province, the hourly floor for the days you work</a></li>
-        <li><a href="/blog/paid-sick-days-canada/">Paid sick days in Canada, federal and provincial rules compared</a></li>
     </ul>
 
     <div class="cta-section">
@@ -336,7 +335,7 @@ const content = `<div class="container">
         <a href="/ebooks/raise-guide/" class="cta-button">Get the 2026 Raise Guide — $29 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/overtime-stat-holiday-pay-canada/">Overtime and stat holiday pay</a> &middot; <a href="/blog/vacation-pay-canada/">Vacation pay</a> &middot; <a href="/blog/minimum-wage-by-province-canada/">Minimum wage by province</a> &middot; <a href="/blog/paid-sick-days-canada/">Paid sick days</a> &middot; <a href="/blog/termination-pay-notice-canada/">Termination notice and pay</a></p>
+    <p><strong>Related:</strong> <a href="/blog/overtime-stat-holiday-pay-canada/">Overtime and stat holiday pay</a> &middot; <a href="/blog/vacation-pay-canada/">Vacation pay</a> &middot; <a href="/blog/minimum-wage-by-province-canada/">Minimum wage by province</a> &middot; <a href="/blog/termination-pay-notice-canada/">Termination notice and pay</a></p>
 
     ${batchFooter(D, 'Earning More', disclaimer)}
 

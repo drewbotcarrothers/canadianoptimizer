@@ -1,6 +1,6 @@
 import { batchFooter, batchPost } from './types';
 
-const D = '2026-12-16';
+const D = '2026-12-17';
 const HUB = '/category/taxes/forms-slips/';
 const T5I = 'https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t5-slips/t5-statement-investment-income-slip-information-individuals.html';
 const T4015 = 'https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4015/t5-guide-return-investment-income.html';
@@ -12,7 +12,7 @@ const WS = 'https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/5000-d1/5000
 const G5000 = 'https://www.canada.ca/content/dam/cra-arc/formspubs/pub/5000-g/5000-g-25e.pdf';
 const SLIPS = 'https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips.html';
 
-const disclaimer = `General education, not tax, legal or investment advice. Box routing is from the Canada Revenue Agency's T5 page for individuals, read December 16, 2026. Who prepares a slip, the under-$50 rule, the February deadline, the gross-up factors and the federal credit percentages are from guide T4015, including the 2025 PDF T4015-25E, read the same day. Lines 12000, 12010, 12100 and 40425, and the 138% and 115% factors, are from the CRA's 2025 line pages, the 2025 Federal Income Tax and Benefit Guide and Federal Worksheet 5000-D1, read the same day. Jordan's slip, the $1,000, $200, $240, $80 and $12 amounts, and the cents shown for the credits are a labelled illustration. The taxable amounts and credits are this page's arithmetic from those illustration amounts and the published 2012-and-later and 2019-and-later factors. They are not a filled-in return and not a notice of assessment. Provincial dividend tax credit rates are not stated. Talk to a tax professional about your own slips.`;
+const disclaimer = `General education, not tax, legal or investment advice. Box routing is from the Canada Revenue Agency's T5 page for individuals, read December 17, 2026. Who prepares a slip, the under-$50 rule, the February deadline, the gross-up factors and the federal credit percentages are from guide T4015, including the 2025 PDF T4015-25E, read the same day. Lines 12000, 12010, 12100 and 40425, and the 138% and 115% factors, are from the CRA's 2025 line pages, the 2025 Federal Income Tax and Benefit Guide and Federal Worksheet 5000-D1, read the same day. Jordan's slip, the $1,000, $200, $240, $80 and $12 amounts, and the cents shown for the credits are a labelled illustration. The taxable amounts and credits are this page's arithmetic from those illustration amounts and the published 2012-and-later and 2019-and-later factors. They are not a filled-in return and not a notice of assessment. Provincial dividend tax credit rates are not stated. Talk to a tax professional about your own slips.`;
 
 const content = `<div class="container">
 
@@ -61,10 +61,10 @@ const content = `<div class="container">
 
     <h2 id="table">Which box goes on which line?</h2>
     <p>Match the box to the line before you match it to the cash. The routing below is the <a href="${T5I}">individuals' page</a>, read with the <a href="${WS}">2025 Federal Worksheet</a> chart for line 12100. The "what to check" column is the mistake that box usually hides. Provincial credit rates are not in this table. They live on Form 428, line 61520, and in <a href="/blog/dividend-tax-credit-by-province-canada/">the dividend tax credit by province</a>.</p>
-    <p class="did-you-know" data-info-gain><strong>What this page adds:</strong> the box-to-line table below, from the CRA's T5 page for individuals and the 2025 Federal Worksheet as read on December 16, 2026, plus a labelled 2025 example slip that turns $1,000 of eligible dividends and $200 of other-than-eligible dividends into taxable amounts and federal credits using the gross-up factors guide T4015 prints.</p>
+    <p class="did-you-know" data-info-gain><strong>What this page adds:</strong> the box-to-line table below, from the CRA's T5 page for individuals and the 2025 Federal Worksheet as read on December 17, 2026, plus a labelled 2025 example slip that turns $1,000 of eligible dividends and $200 of other-than-eligible dividends into taxable amounts and federal credits using the gross-up factors guide T4015 prints.</p>
     <div class="table-wrapper">
         <table>
-            <caption>T5 box, 2025 return line, and what to check. Routing is the CRA T5 page for individuals and Federal Worksheet 5000-D1, read December 16, 2026. Payer rules in the last column are guide T4015, read the same day.</caption>
+            <caption>T5 box, 2025 return line, and what to check. Routing is the CRA T5 page for individuals and Federal Worksheet 5000-D1, read December 17, 2026. Payer rules in the last column are guide T4015, read the same day.</caption>
             <thead>
                 <tr><th>Box</th><th>What the payer put there</th><th>Where you enter it</th><th>What to check</th></tr>
             </thead>
@@ -142,15 +142,15 @@ const content = `<div class="container">
 
     <h2>Sources</h2>
     <ul>
-        <li><a href="${T5I}">Canada Revenue Agency: T5 Statement of Investment Income, slip information for individuals</a>, reviewed December 16, 2026</li>
-        <li><a href="${T4015}">Canada Revenue Agency: T5 Guide, Return of Investment Income (T4015)</a>, reviewed December 16, 2026</li>
-        <li><a href="${T4015PDF}">Canada Revenue Agency: T5 Guide, Return of Investment Income 2025 (T4015-25E)</a>, reviewed December 16, 2026</li>
-        <li><a href="${L120}">Canada Revenue Agency: Lines 12000 and 12010, taxable amount of dividends</a>, reviewed December 16, 2026</li>
-        <li><a href="${L121}">Canada Revenue Agency: Line 12100, interest and other investment income</a>, reviewed December 16, 2026</li>
-        <li><a href="${L404}">Canada Revenue Agency: Line 40425, federal dividend tax credit, tax year 2025</a>, reviewed December 16, 2026</li>
-        <li><a href="${WS}">Canada Revenue Agency: Federal Worksheet 5000-D1 for 2025</a>, reviewed December 16, 2026</li>
-        <li><a href="${G5000}">Canada Revenue Agency: Federal Income Tax and Benefit Guide 2025 (5000-G)</a>, reviewed December 16, 2026</li>
-        <li><a href="${SLIPS}">Canada Revenue Agency: Tax slips</a>, reviewed December 16, 2026</li>
+        <li><a href="${T5I}">Canada Revenue Agency: T5 Statement of Investment Income, slip information for individuals</a>, reviewed December 17, 2026</li>
+        <li><a href="${T4015}">Canada Revenue Agency: T5 Guide, Return of Investment Income (T4015)</a>, reviewed December 17, 2026</li>
+        <li><a href="${T4015PDF}">Canada Revenue Agency: T5 Guide, Return of Investment Income 2025 (T4015-25E)</a>, reviewed December 17, 2026</li>
+        <li><a href="${L120}">Canada Revenue Agency: Lines 12000 and 12010, taxable amount of dividends</a>, reviewed December 17, 2026</li>
+        <li><a href="${L121}">Canada Revenue Agency: Line 12100, interest and other investment income</a>, reviewed December 17, 2026</li>
+        <li><a href="${L404}">Canada Revenue Agency: Line 40425, federal dividend tax credit, tax year 2025</a>, reviewed December 17, 2026</li>
+        <li><a href="${WS}">Canada Revenue Agency: Federal Worksheet 5000-D1 for 2025</a>, reviewed December 17, 2026</li>
+        <li><a href="${G5000}">Canada Revenue Agency: Federal Income Tax and Benefit Guide 2025 (5000-G)</a>, reviewed December 17, 2026</li>
+        <li><a href="${SLIPS}">Canada Revenue Agency: Tax slips</a>, reviewed December 17, 2026</li>
     </ul>
 
     <h2>Related reading</h2>

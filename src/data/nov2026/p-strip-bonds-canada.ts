@@ -1,6 +1,6 @@
 import { batchFooter, batchPost } from './types';
 
-const D = '2026-12-16';
+const D = '2026-12-17';
 const HUB = '/category/investing/fixed-income-cash/';
 const CIRO = 'https://www.ciro.ca/sites/default/files/2024-05/Strip-bonds-and-strip-bond-packages-information-statement-en.pdf';
 const DEBT = 'https://www.canada.ca/en/department-finance/programs/financial-sector-policy/securities/securities-technical-guide/market-debt-instruments.html';
@@ -8,7 +8,7 @@ const L121 = 'https://www.canada.ca/en/revenue-agency/services/tax/individuals/t
 const CIPF = 'https://www.cipf.ca/cipf-coverage/about-cipf-coverage';
 const CDIC = 'https://www.cdic.ca/depositors/whats-covered/';
 
-const disclaimer = `General education, not investment or tax advice. Strip-bond definitions, commission ranges, the 5.5 percent and 6 percent price illustrations, and the description of annual notional interest are the Canadian Investment Regulatory Organization strip-bond information statement, read December 16, 2026. The $1,000 face-value multiple and the semi-annual coupon on a fixed-coupon Canada bond are Finance Canada's market-debt page, page date July 16, 2026. The $50 slip threshold, the 2025 reporting year, and the July 1, 2024 compound-investment example are the CRA line 12100 page, modified January 20, 2026. The $900 price, the three-year term, the 3.574417 percent rate, and the $32.17, $33.32, and $34.51 accruals are an illustration on this page, not a dealer quote and not a figure printed by CIRO or the CRA. CIPF limits are the CIPF coverage page. The $100,000 category limit, and the listing of stocks and bonds as products that are not eligible, are the CDIC what's-covered page. On December 16, 2026 the Justice Laws HTML for the Income Tax Act and the Income Tax Regulations returned a security check rather than the statute, so this page does not quote section text it could not open. Provincial tax is not calculated.`;
+const disclaimer = `General education, not investment or tax advice. Strip-bond definitions, commission ranges, the 5.5 percent and 6 percent price illustrations, and the description of annual notional interest are the Canadian Investment Regulatory Organization strip-bond information statement, read December 17, 2026. The $1,000 face-value multiple and the semi-annual coupon on a fixed-coupon Canada bond are Finance Canada's market-debt page, page date July 16, 2026. The $50 slip threshold, the 2025 reporting year, and the July 1, 2024 compound-investment example are the CRA line 12100 page, modified January 20, 2026. The $900 price, the three-year term, the 3.574417 percent rate, and the $32.17, $33.32, and $34.51 accruals are an illustration on this page, not a dealer quote and not a figure printed by CIRO or the CRA. CIPF limits are the CIPF coverage page. The $100,000 category limit, and the listing of stocks and bonds as products that are not eligible, are the CDIC what's-covered page. On December 17, 2026 the Justice Laws HTML for the Income Tax Act and the Income Tax Regulations returned a security check rather than the statute, so this page does not quote section text it could not open. Provincial tax is not calculated.`;
 
 const content = `<div class="container">
 
@@ -48,7 +48,7 @@ const content = `<div class="container">
     <h2 id="what">What is a strip bond?</h2>
     <p>It is a fixed-income product sold below face value that pays that face value on one date and nothing before then. The <a href="${CIRO}">CIRO statement</a> says the holder is entitled to the full face value at maturity, that strips do not pay interest along the way, and that the yield at purchase is compounded semi-annually and paid at maturity. The return, if you hold to that date, is the gap between what you paid and the face value. The yield is fixed when you buy. It is not reset when market yields move later.</p>
     <p>The same statement says a strip is created when a conventional debt instrument, the underlying bond, is separated into its interest component and its principal component for resale. Components that share the same issuer, the same payment date, and the same currency, and that have no other distinguishing feature, may be pooled. A strip bond package is two or more of those components sold together. The statement's scope is strips based on bonds of the Government of Canada, a Canadian province, or certain foreign governments or political subdivisions. It says corporate-bond strips, including the CARs and PARs programmes, are outside that scope and are described in shelf documents rather than in this statement.</p>
-    <p>The underlying Canada bond, before anyone strips it, is a different object. <a href="${DEBT}">Finance Canada's market-debt page</a> says that, effective October 1995, Government of Canada marketable bonds are issued in global certificate form in the name of CDS &amp; Co., and that they must be purchased, transferred, or sold through a participant of CDS's Debt Clearing Service, only in integral multiples of $1,000 of face value. All Canadian-dollar marketable bonds on that page are non-callable and pay a fixed rate of interest semi-annually. That page describes the coupon bond. It does not define a strip, a residual, or a coupon strip. The strip is what a dealer creates out of that bond in the secondary market. How a coupon bond's price and yield fit together, before any stripping, is <a href="/blog/how-bonds-work-canada/">how bonds work</a>.</p>
+    <p>The underlying Canada bond, before anyone strips it, is a different object. <a href="${DEBT}">Finance Canada's market-debt page</a> says that, effective October 1995, Government of Canada marketable bonds are issued in global certificate form in the name of CDS &amp; Co., and that they must be purchased, transferred, or sold through a participant of CDS's Debt Clearing Service, only in integral multiples of $1,000 of face value. All Canadian-dollar marketable bonds on that page are non-callable and pay a fixed rate of interest semi-annually. That page describes the coupon bond. It does not define a strip, a residual, or a coupon strip. The strip is what a dealer creates out of that bond in the secondary market.</p>
 
     <h2 id="pieces">How does a coupon strip differ from the residual?</h2>
     <p>They are the two component types, and each one is its own security with its own payment date. The <a href="${CIRO}">statement</a> calls the interest-paying portion the coupon and the principal portion the residual. A coupon strip pays a single coupon amount on the date that coupon was due. A residual pays the principal on the bond's maturity date. Neither pays a series of cheques. Each is bought at a discount to the amount it pays on its own date.</p>
@@ -150,16 +150,15 @@ const content = `<div class="container">
 
     <h2>Sources</h2>
     <ul>
-        <li><a href="${CIRO}">Canadian Investment Regulatory Organization: Strip bonds and strip bond packages information statement</a>, PDF dated May 2024 on the CIRO site path, reviewed December 16, 2026</li>
-        <li><a href="${DEBT}">Department of Finance Canada: Government of Canada market debt instruments</a>, page date July 16, 2026, reviewed December 16, 2026</li>
-        <li><a href="${L121}">Canada Revenue Agency: Line 12100, Interest and other investment income</a>, modified January 20, 2026, reviewed December 16, 2026</li>
-        <li><a href="${CIPF}">Canadian Investor Protection Fund: About CIPF coverage</a>, reviewed December 16, 2026</li>
-        <li><a href="${CDIC}">Canada Deposit Insurance Corporation: What's covered</a>, reviewed December 16, 2026</li>
+        <li><a href="${CIRO}">Canadian Investment Regulatory Organization: Strip bonds and strip bond packages information statement</a>, PDF dated May 2024 on the CIRO site path, reviewed December 17, 2026</li>
+        <li><a href="${DEBT}">Department of Finance Canada: Government of Canada market debt instruments</a>, page date July 16, 2026, reviewed December 17, 2026</li>
+        <li><a href="${L121}">Canada Revenue Agency: Line 12100, Interest and other investment income</a>, modified January 20, 2026, reviewed December 17, 2026</li>
+        <li><a href="${CIPF}">Canadian Investor Protection Fund: About CIPF coverage</a>, reviewed December 17, 2026</li>
+        <li><a href="${CDIC}">Canada Deposit Insurance Corporation: What's covered</a>, reviewed December 17, 2026</li>
     </ul>
 
     <h2>Related reading</h2>
     <ul>
-        <li><a href="/blog/how-bonds-work-canada/">How bonds work: coupon, price, yield, and duration</a></li>
         <li><a href="/blog/treasury-bills-canada/">Treasury bills: auction, yield, and tax</a></li>
         <li><a href="/blog/real-return-bonds-canada/">Real return bonds: indexation and the end of issuance</a></li>
         <li><a href="/blog/bond-etfs-vs-gics-canada/">Bond ETFs versus GICs</a></li>
@@ -175,7 +174,7 @@ const content = `<div class="container">
         <a href="/ebooks/investing-guide/" class="cta-button">See the Canadian Investing Guide</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/how-bonds-work-canada/">How bonds work in Canada</a> &middot; <a href="/blog/treasury-bills-canada/">Treasury bills in Canada</a> &middot; <a href="/blog/interest-income-tax-canada/">How interest income is taxed</a> &middot; <a href="/blog/bond-etfs-vs-gics-canada/">Bond ETFs versus GICs</a> &middot; <a href="/blog/real-return-bonds-canada/">Real return bonds</a></p>
+    <p><strong>Related:</strong> <a href="/blog/treasury-bills-canada/">Treasury bills in Canada</a> &middot; <a href="/blog/interest-income-tax-canada/">How interest income is taxed</a> &middot; <a href="/blog/bond-etfs-vs-gics-canada/">Bond ETFs versus GICs</a> &middot; <a href="/blog/real-return-bonds-canada/">Real return bonds</a></p>
 
     ${batchFooter(D, 'Investing', disclaimer)}
 

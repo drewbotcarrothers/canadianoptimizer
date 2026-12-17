@@ -1,0 +1,17 @@
+u44 403 5484
+u48 ERR APIRequestContext.get: Timeout 120000ms exceeded.
+Call log:
+  - → GET https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4015/t4015-25e.pdf
+    - user-agent: Mozilla/5.0 (X11; Linux x86_64) Appl
+u51 ERR APIRequestContext.get: Timeout 120000ms exceeded.
+Call log:
+  - → GET https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t4e/t4e-fill-25e.pdf
+    - user-agent: Mozilla/5.0 (X11; Linux x86_64) App
+u68 ERR APIRequestContext.get: Timeout 120000ms exceeded.
+Call log:
+  - → GET https://www.canada.ca/content/dam/cra-arc/includes/chck-cr-prcssng-tms/extract_Benefits_E.json
+    - user-agent: Mozilla/5.0 (X11;
+u72 ERR APIRequestContext.get: Timeout 120000ms exceeded.
+Call log:
+  - → GET https://www.canada.ca/content/dam/cra-arc/formspubs/pub/5000-g/5000-g-25e.pdf
+    - user-agent: Mozilla/5.0 (X11; Linux x86_64) Ap

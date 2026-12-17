@@ -1,6 +1,6 @@
 import { batchFooter, batchPost } from './types';
 
-const D = '2026-12-16';
+const D = '2026-12-17';
 const HUB = '/category/government-benefits/family-child/';
 const HOW = 'https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html';
 const WHO = 'https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/who-apply.html';
@@ -12,7 +12,7 @@ const MARITAL = 'https://www.canada.ca/en/revenue-agency/services/child-family-b
 const RC65 = 'https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/rc65.html';
 const RC66 = 'https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/rc66.html';
 
-const disclaimer = `General education, not tax, family-law or benefits advice. The shared-custody test, the 50% rule, the July 2026 to June 2027 maximums and the one-child formula are taken from Canada Revenue Agency pages and guide T4114 read on December 16, 2026. Rowan and Priya are a labelled illustration. Their full-custody figure at $45,000 is the CRA's published result for that income, one child under 6 and that benefit period. The shared-custody halves are this page's arithmetic, rounded to the nearest cent. A separation agreement, a court order and the notice in your CRA account control your own file.`;
+const disclaimer = `General education, not tax, family-law or benefits advice. The shared-custody test, the 50% rule, the July 2026 to June 2027 maximums and the one-child formula are taken from Canada Revenue Agency pages and guide T4114 read on December 17, 2026. Rowan and Priya are a labelled illustration. Their full-custody figure at $45,000 is the CRA's published result for that income, one child under 6 and that benefit period. The shared-custody halves are this page's arithmetic, rounded to the nearest cent. A separation agreement, a court order and the notice in your CRA account control your own file.`;
 
 const content = `<div class="container">
 
@@ -122,15 +122,15 @@ const content = `<div class="container">
 
     <h2>Sources</h2>
     <ul>
-        <li><a href="${HOW}">Canada Revenue Agency: Canada child benefit, how much you can get</a>, reviewed December 16, 2026</li>
-        <li><a href="${WHO}">Canada Revenue Agency: Canada child benefit, who can apply</a>, reviewed December 16, 2026</li>
-        <li><a href="${KEEP}">Canada Revenue Agency: Canada child benefit, keep getting your payments</a>, reviewed December 16, 2026</li>
-        <li><a href="${APPLY}">Canada Revenue Agency: Canada child benefit, how to apply</a>, reviewed December 16, 2026</li>
-        <li><a href="${T4114}">Canada Revenue Agency: guide T4114, Canada child benefit and related provincial and territorial programs</a>, reviewed December 16, 2026</li>
-        <li><a href="${CGEB}">Canada Revenue Agency: Canada Groceries and Essentials Benefit, who is eligible</a>, reviewed December 16, 2026</li>
-        <li><a href="${MARITAL}">Canada Revenue Agency: change your marital status</a>, reviewed December 16, 2026</li>
-        <li><a href="${RC65}">Canada Revenue Agency: Form RC65, Marital Status Change</a>, reviewed December 16, 2026</li>
-        <li><a href="${RC66}">Canada Revenue Agency: Form RC66, Canada Child Benefit Application</a>, reviewed December 16, 2026</li>
+        <li><a href="${HOW}">Canada Revenue Agency: Canada child benefit, how much you can get</a>, reviewed December 17, 2026</li>
+        <li><a href="${WHO}">Canada Revenue Agency: Canada child benefit, who can apply</a>, reviewed December 17, 2026</li>
+        <li><a href="${KEEP}">Canada Revenue Agency: Canada child benefit, keep getting your payments</a>, reviewed December 17, 2026</li>
+        <li><a href="${APPLY}">Canada Revenue Agency: Canada child benefit, how to apply</a>, reviewed December 17, 2026</li>
+        <li><a href="${T4114}">Canada Revenue Agency: guide T4114, Canada child benefit and related provincial and territorial programs</a>, reviewed December 17, 2026</li>
+        <li><a href="${CGEB}">Canada Revenue Agency: Canada Groceries and Essentials Benefit, who is eligible</a>, reviewed December 17, 2026</li>
+        <li><a href="${MARITAL}">Canada Revenue Agency: change your marital status</a>, reviewed December 17, 2026</li>
+        <li><a href="${RC65}">Canada Revenue Agency: Form RC65, Marital Status Change</a>, reviewed December 17, 2026</li>
+        <li><a href="${RC66}">Canada Revenue Agency: Form RC66, Canada Child Benefit Application</a>, reviewed December 17, 2026</li>
     </ul>
 
     <h2>Related reading</h2>

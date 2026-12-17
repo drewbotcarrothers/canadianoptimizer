@@ -1,6 +1,6 @@
 import { batchFooter, batchPost } from './types';
 
-const D = '2026-12-16';
+const D = '2026-12-17';
 const HUB = '/category/earning-more/career-employment-rights/';
 const FED = 'https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/pay-deductions.html';
 const FEDNEWS = 'https://www.canada.ca/en/employment-social-development/news/2026/03/government-of-canada-raises-the-federal-minimum-wage.html';
@@ -21,7 +21,7 @@ const YT = 'https://yukon.ca/en/doing-business/employer-responsibilities/find-mi
 const NT = 'https://www.ece.gov.nt.ca/en/minimum-wage';
 const NU = 'https://www.gov.nu.ca/en/employment-training-and-career-development/labour-and-employment-standards-nunavut';
 
-const disclaimer = `General education, not tax, legal or employment advice. General minimum wages, effective dates, indexation rules and special rates are taken from the government page named beside each figure, read on December 16, 2026. Where that page does not print a date or a next rate, this article says not published. The 37.5-hour week, and every weekly gross calculated from it, is a labelled illustration. It is not a paycheque, a median or a typical Canadian schedule. A contract or collective agreement can require more than the statute. Confirm which government regulates the workplace before you rely on a rate.`;
+const disclaimer = `General education, not tax, legal or employment advice. General minimum wages, effective dates, indexation rules and special rates are taken from the government page named beside each figure, read on December 17, 2026. Where that page does not print a date or a next rate, this article says not published. The 37.5-hour week, and every weekly gross calculated from it, is a labelled illustration. It is not a paycheque, a median or a typical Canadian schedule. A contract or collective agreement can require more than the statute. Confirm which government regulates the workplace before you rely on a rate.`;
 
 const content = `<div class="container">
 
@@ -59,10 +59,10 @@ const content = `<div class="container">
     <p>Coverage is the same Part III question as vacation and termination, which are already set out on <a href="/blog/vacation-pay-canada/">vacation pay</a> and <a href="/blog/termination-pay-notice-canada/">termination notice and pay</a>. This page does not restate that application section. It prices the hourly floor once you know which statute applies. A contract can pay more. None of the pages read here treat the general rate as a cap.</p>
 
     <h2 id="table">What is the general minimum wage in each province, territory and the federal jurisdiction?</h2>
-    <p>Use the row for the government that regulates the job. "Not published" means the page read on December 16, 2026 did not print that date or that next rate. It is not an estimate.</p>
+    <p>Use the row for the government that regulates the job. "Not published" means the page read on December 17, 2026 did not print that date or that next rate. It is not an estimate.</p>
     <p class="did-you-know" data-info-gain>This table is the page's own comparison of the fourteen general minimum wages, each taken from that government's page: the rate, the effective date the page prints, and the next change only where a page has published one. The illustration further down multiplies each general rate by a 37.5-hour week and rounds half up to the cent.</p>
     <table>
-        <caption>General minimum wage by jurisdiction, from each government's page read on December 16, 2026</caption>
+        <caption>General minimum wage by jurisdiction, from each government's page read on December 17, 2026</caption>
         <thead>
             <tr>
                 <th>Jurisdiction</th>
@@ -231,13 +231,13 @@ const content = `<div class="container">
 
     <h2 id="not">What does the general minimum wage not decide?</h2>
     <p>It does not decide overtime, vacation pay, or termination pay. Those are separate minimums, with their own clocks and percentages, on <a href="/blog/overtime-stat-holiday-pay-canada/">overtime and stat holiday pay</a> and <a href="/blog/vacation-pay-canada/">vacation pay</a>, and the statutory weeks when a job ends are on <a href="/blog/termination-pay-notice-canada/">termination notice and pay</a>. A minimum-wage hour can still be an overtime hour once the overtime clock in that statute is passed. The New Brunswick and Newfoundland pages print a minimum overtime wage that is higher than the general hourly minimum. Other provinces describe overtime as a multiple of the employee's own regular rate. That multiple is not recalculated here.</p>
-    <p>It also does not decide what a job offer should be. The general rate is the floor under a wage. Pricing a salary, a range on a posting, or a counter-offer is a different conversation, covered in <a href="/blog/negotiate-job-offer-canada/">how to negotiate a job offer</a>. Sick time, paid or unpaid, is not an hourly rate either. The day counts are on <a href="/blog/paid-sick-days-canada/">paid sick days</a>.</p>
+    <p>It also does not decide what a job offer should be. The general rate is the floor under a wage. Pricing a salary, a range on a posting, or a counter-offer is a different conversation, covered in <a href="/blog/negotiate-job-offer-canada/">how to negotiate a job offer</a>.</p>
 
     <h2 id="faq">FAQ</h2>
     <h3>Does the federal minimum wage apply in every province?</h3>
     <p>No. It applies to employees of a federally regulated employer. The <a href="${FED}">Labour Program pay page</a> says that if the province or territory where you are employed sets a higher minimum, the higher rate applies. A job regulated by the province uses that province's rate even when the provincial rate is lower than $18.15.</p>
     <h3>Why does Alberta's row say the effective date is not published?</h3>
-    <p>Because the <a href="${AB}">Alberta page</a> read on December 16, 2026 prints $15 an hour as the current general minimum and does not print the day that rate took effect. The student wage on the same page does have a date: June 26, 2019. Those are different lines. This article does not borrow a date from memory or from another site.</p>
+    <p>Because the <a href="${AB}">Alberta page</a> read on December 17, 2026 prints $15 an hour as the current general minimum and does not print the day that rate took effect. The student wage on the same page does have a date: June 26, 2019. Those are different lines. This article does not borrow a date from memory or from another site.</p>
     <h3>Is there a lower minimum wage for liquor servers?</h3>
     <p>Not on the pages that used to be the usual place to look, as those pages read today. British Columbia says liquor servers have been on the regular minimum wage since June 1, 2021, which is $18.25 as of June 1, 2026. Ontario's current rate table has no liquor-server line. Quebec does print a lower rate, and it is the tipped rate of $13.30 an hour since May 1, 2026, not a liquor-server label.</p>
     <h3>Can an employer deduct meals and still be at the minimum wage?</h3>
@@ -247,24 +247,24 @@ const content = `<div class="container">
 
     <h2>Sources</h2>
     <ul>
-        <li><a href="${FED}">Labour Program: pay and minimum wage, deductions, and wage recovery</a>, reviewed December 16, 2026</li>
-        <li><a href="${FEDNEWS}">Employment and Social Development Canada: news release, federal minimum wage rising April 1, 2026</a>, reviewed December 16, 2026</li>
-        <li><a href="${ON}">Ontario: Your guide to the Employment Standards Act, minimum wage</a>, reviewed December 16, 2026</li>
-        <li><a href="${BC}">British Columbia: minimum wage</a>, reviewed December 16, 2026. The page says it was last updated on June 1, 2026.</li>
-        <li><a href="${AB}">Alberta: employment standards rules, minimum wage</a>, reviewed December 16, 2026</li>
-        <li><a href="${SK}">Saskatchewan: minimum wage and reporting for duty pay</a>, reviewed December 16, 2026</li>
-        <li><a href="${SKNEWS}">Saskatchewan: news release, minimum wage increase to $15.70 on October 1, 2026</a>, reviewed December 16, 2026</li>
-        <li><a href="${MB}">Manitoba: Employment Standards fact sheet, What is minimum wage?</a>, reviewed December 16, 2026. The fact sheet says it was published October 1, 2026.</li>
-        <li><a href="${MBNEWS}">Manitoba: news bulletin, provincial minimum wage to increase to $16.40</a>, reviewed December 16, 2026</li>
-        <li><a href="${QC}">CNESST: wages, including the general minimum, the tipped minimum, and berry piece rates</a>, reviewed December 16, 2026</li>
-        <li><a href="${NS}">Nova Scotia: minimum wage, Minimum Wage Order (General)</a>, reviewed December 16, 2026</li>
-        <li><a href="${NSNEWS}">Nova Scotia: news release, minimum wage rises to $17</a>, reviewed December 16, 2026</li>
-        <li><a href="${NB}">New Brunswick: minimum wage, overtime and minimum pay for reporting for work</a>, reviewed December 16, 2026</li>
-        <li><a href="${PEI}">Prince Edward Island: Employment Standards Act Minimum Wage Order, office consolidation current to October 1, 2026</a>, reviewed December 16, 2026</li>
-        <li><a href="${NL}">Newfoundland and Labrador: Your Rights at Work, Labour Standards Division booklet last updated April 2026</a>, reviewed December 16, 2026</li>
-        <li><a href="${YT}">Yukon: find the minimum wage</a>, reviewed December 16, 2026. The page says it was last updated on February 5, 2026.</li>
-        <li><a href="${NT}">Northwest Territories: minimum wage</a>, reviewed December 16, 2026</li>
-        <li><a href="${NU}">Nunavut: labour and employment standards</a>, reviewed December 16, 2026</li>
+        <li><a href="${FED}">Labour Program: pay and minimum wage, deductions, and wage recovery</a>, reviewed December 17, 2026</li>
+        <li><a href="${FEDNEWS}">Employment and Social Development Canada: news release, federal minimum wage rising April 1, 2026</a>, reviewed December 17, 2026</li>
+        <li><a href="${ON}">Ontario: Your guide to the Employment Standards Act, minimum wage</a>, reviewed December 17, 2026</li>
+        <li><a href="${BC}">British Columbia: minimum wage</a>, reviewed December 17, 2026. The page says it was last updated on June 1, 2026.</li>
+        <li><a href="${AB}">Alberta: employment standards rules, minimum wage</a>, reviewed December 17, 2026</li>
+        <li><a href="${SK}">Saskatchewan: minimum wage and reporting for duty pay</a>, reviewed December 17, 2026</li>
+        <li><a href="${SKNEWS}">Saskatchewan: news release, minimum wage increase to $15.70 on October 1, 2026</a>, reviewed December 17, 2026</li>
+        <li><a href="${MB}">Manitoba: Employment Standards fact sheet, What is minimum wage?</a>, reviewed December 17, 2026. The fact sheet says it was published October 1, 2026.</li>
+        <li><a href="${MBNEWS}">Manitoba: news bulletin, provincial minimum wage to increase to $16.40</a>, reviewed December 17, 2026</li>
+        <li><a href="${QC}">CNESST: wages, including the general minimum, the tipped minimum, and berry piece rates</a>, reviewed December 17, 2026</li>
+        <li><a href="${NS}">Nova Scotia: minimum wage, Minimum Wage Order (General)</a>, reviewed December 17, 2026</li>
+        <li><a href="${NSNEWS}">Nova Scotia: news release, minimum wage rises to $17</a>, reviewed December 17, 2026</li>
+        <li><a href="${NB}">New Brunswick: minimum wage, overtime and minimum pay for reporting for work</a>, reviewed December 17, 2026</li>
+        <li><a href="${PEI}">Prince Edward Island: Employment Standards Act Minimum Wage Order, office consolidation current to October 1, 2026</a>, reviewed December 17, 2026</li>
+        <li><a href="${NL}">Newfoundland and Labrador: Your Rights at Work, Labour Standards Division booklet last updated April 2026</a>, reviewed December 17, 2026</li>
+        <li><a href="${YT}">Yukon: find the minimum wage</a>, reviewed December 17, 2026. The page says it was last updated on February 5, 2026.</li>
+        <li><a href="${NT}">Northwest Territories: minimum wage</a>, reviewed December 17, 2026</li>
+        <li><a href="${NU}">Nunavut: labour and employment standards</a>, reviewed December 17, 2026</li>
     </ul>
 
     <h2>Related reading</h2>
@@ -272,7 +272,6 @@ const content = `<div class="container">
         <li><a href="/blog/overtime-stat-holiday-pay-canada/">Overtime and stat holiday pay, which start after the hourly floor</a></li>
         <li><a href="/blog/vacation-pay-canada/">Vacation pay, a percentage of wages rather than an hourly minimum</a></li>
         <li><a href="/blog/termination-pay-notice-canada/">Termination notice and pay when the job ends</a></li>
-        <li><a href="/blog/paid-sick-days-canada/">Paid and unpaid sick days, which are days off rather than an hourly rate</a></li>
         <li><a href="/blog/negotiate-job-offer-canada/">How to negotiate a job offer above the statutory floor</a></li>
         <li><a href="/blog/record-of-employment-roe-canada/">The record of employment when hours and wages have to be reported</a></li>
     </ul>
@@ -283,7 +282,7 @@ const content = `<div class="container">
         <a href="/ebooks/raise-guide/" class="cta-button">Get the 2026 Raise Guide — $29 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/overtime-stat-holiday-pay-canada/">Overtime and stat holiday pay</a> &middot; <a href="/blog/vacation-pay-canada/">Vacation pay</a> &middot; <a href="/blog/termination-pay-notice-canada/">Termination notice and pay</a> &middot; <a href="/blog/negotiate-job-offer-canada/">How to negotiate a job offer</a> &middot; <a href="/blog/paid-sick-days-canada/">Paid sick days</a> &middot; <a href="/blog/statutory-holidays-canada-by-province/">Statutory holidays by province: who gets paid and the 2027 dates</a></p>
+    <p><strong>Related:</strong> <a href="/blog/overtime-stat-holiday-pay-canada/">Overtime and stat holiday pay</a> &middot; <a href="/blog/vacation-pay-canada/">Vacation pay</a> &middot; <a href="/blog/termination-pay-notice-canada/">Termination notice and pay</a> &middot; <a href="/blog/negotiate-job-offer-canada/">How to negotiate a job offer</a> &middot; <a href="/blog/statutory-holidays-canada-by-province/">Statutory holidays by province: who gets paid and the 2027 dates</a></p>
 
     ${batchFooter(D, 'Earning More', disclaimer)}
 

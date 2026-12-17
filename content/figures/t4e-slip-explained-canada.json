@@ -1,6 +1,6 @@
 {
   "slug": "t4e-slip-explained-canada",
-  "publishDate": "2026-12-16",
+  "publishDate": "2026-12-17",
   "figures": [
     {
       "id": "850ca62aef58",
@@ -9,13 +9,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.54)."
       }
     },
     {
@@ -25,13 +25,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.46)."
       }
     },
     {
@@ -41,13 +41,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.38)."
       }
     },
     {
@@ -55,15 +55,15 @@
       "value": "30",
       "context": "For the 2025 tax year, the CRA's T4E page says line 11900 is box 14 minus any box 18, box 22 goes on line 43700, and box 30 goes on line 23200.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-11900-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u76 fetched 2026-12-17 (context overlap 0.54)."
       }
     },
     {
@@ -73,13 +73,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t4e/t4e-fill-25e.pdf",
       "sourceName": "Canada Revenue Agency: T4E (25) repayment chart",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u51 fetched 2026-12-17 (context overlap 0.45)."
       }
     },
     {
@@ -89,13 +89,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t4e/t4e-fill-25e.pdf",
       "sourceName": "Canada Revenue Agency: T4E (25) repayment chart",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u51 fetched 2026-12-17 (context overlap 0.36)."
       }
     },
     {
@@ -103,15 +103,15 @@
       "value": "February 1",
       "context": "My Service Canada Account has the slip as early as February 1.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/employment-social-development/services/my-account/ei.html",
-      "sourceName": "Employment and Social Development Canada: My Service Canada Account",
-      "asOf": "2026-12-15",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/tax-slips-itemized.html",
+      "sourceName": "Employment and Social Development Canada: EI tax information",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u53 fetched 2026-12-17 (context overlap 0.71)."
       }
     },
     {
@@ -121,13 +121,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.75)."
       }
     },
     {
@@ -137,13 +137,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.25)."
       }
     },
     {
@@ -153,13 +153,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.25)."
       }
     },
     {
@@ -169,13 +169,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.25)."
       }
     },
     {
@@ -185,13 +185,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.25)."
       }
     },
     {
@@ -201,13 +201,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.25)."
       }
     },
     {
@@ -217,13 +217,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.25)."
       }
     },
     {
@@ -233,13 +233,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.57)."
       }
     },
     {
@@ -249,13 +249,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.57)."
       }
     },
     {
@@ -265,13 +265,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.83)."
       }
     },
     {
@@ -281,13 +281,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.75)."
       }
     },
     {
@@ -297,13 +297,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.80)."
       }
     },
     {
@@ -313,13 +313,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.50)."
       }
     },
     {
@@ -329,13 +329,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.14)."
       }
     },
     {
@@ -345,13 +345,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t4e/t4e-fill-25e.pdf",
       "sourceName": "Canada Revenue Agency: T4E (25) repayment chart",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u51 fetched 2026-12-17 (context overlap 0.36)."
       }
     },
     {
@@ -361,13 +361,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t4e/t4e-fill-25e.pdf",
       "sourceName": "Canada Revenue Agency: T4E (25) repayment chart",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u51 fetched 2026-12-17 (context overlap 0.36)."
       }
     },
     {
@@ -377,13 +377,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t4e/t4e-fill-25e.pdf",
       "sourceName": "Canada Revenue Agency: T4E (25) repayment chart",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u51 fetched 2026-12-17 (context overlap 0.36)."
       }
     },
     {
@@ -393,13 +393,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t4e/t4e-fill-25e.pdf",
       "sourceName": "Canada Revenue Agency: T4E (25) repayment chart",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u51 fetched 2026-12-17 (context overlap 0.36)."
       }
     },
     {
@@ -409,13 +409,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/employment-social-development/services/my-account/ei.html",
       "sourceName": "Employment and Social Development Canada: My Service Canada Account",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u52 fetched 2026-12-17 (context overlap 0.38)."
       }
     },
     {
@@ -425,13 +425,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/tax-slips-itemized.html",
       "sourceName": "Employment and Social Development Canada: EI tax information",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u53 fetched 2026-12-17 (context overlap 0.70)."
       }
     },
     {
@@ -439,15 +439,15 @@
       "value": "December 31",
       "context": "The slip covers one tax year, January 1 to December 31, and it is filed with the return for that year.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
-      "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/tax-slips-itemized.html",
+      "sourceName": "Employment and Social Development Canada: EI tax information",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u53 fetched 2026-12-17 (context overlap 0.70)."
       }
     },
     {
@@ -457,13 +457,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/tax-slips-itemized.html",
       "sourceName": "Employment and Social Development Canada: EI tax information",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u53 fetched 2026-12-17 (context overlap 0.71)."
       }
     },
     {
@@ -473,13 +473,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/tax-slips-itemized.html",
       "sourceName": "Employment and Social Development Canada: EI tax information",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u53 fetched 2026-12-17 (context overlap 0.71)."
       }
     },
     {
@@ -487,15 +487,15 @@
       "value": "14",
       "context": "It says to read the back of the T4E, to enter box 14 minus any tax-exempt amount in box 18, and to look at three other places when they apply: line 11905 for maternity, parental and provincial parental benefits, line 23200 when box 30 is filled, and line 25600 when box 21 is filled.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-11900-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u76 fetched 2026-12-17 (context overlap 0.50)."
       }
     },
     {
@@ -503,15 +503,15 @@
       "value": "18",
       "context": "It says to read the back of the T4E, to enter box 14 minus any tax-exempt amount in box 18, and to look at three other places when they apply: line 11905 for maternity, parental and provincial parental benefits, line 23200 when box 30 is filled, and line 25600 when box 21 is filled.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-11900-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u76 fetched 2026-12-17 (context overlap 0.54)."
       }
     },
     {
@@ -521,13 +521,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.38)."
       }
     },
     {
@@ -537,13 +537,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.23)."
       }
     },
     {
@@ -553,13 +553,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t4e/t4e-fill-25e.pdf",
       "sourceName": "Canada Revenue Agency: T4E (25) repayment chart",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u51 fetched 2026-12-17 (context overlap 0.18)."
       }
     },
     {
@@ -569,13 +569,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/employment-social-development/services/my-account/ei.html",
       "sourceName": "Employment and Social Development Canada: My Service Canada Account",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u52 fetched 2026-12-17 (context overlap 0.73)."
       }
     },
     {
@@ -585,13 +585,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/employment-social-development/services/my-account/ei.html",
       "sourceName": "Employment and Social Development Canada: My Service Canada Account",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u52 fetched 2026-12-17 (context overlap 0.50)."
       }
     },
     {
@@ -601,13 +601,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/tax-slips-itemized.html",
       "sourceName": "Employment and Social Development Canada: EI tax information",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u53 fetched 2026-12-17 (context overlap 0.77)."
       }
     },
     {
@@ -617,19 +617,19 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.25)."
       }
     },
     {
-      "id": "ff77443739d6",
-      "value": "December 16, 2026",
-      "context": "What this page adds: the box-to-line table below, from the CRA's T4E page and the 2025 T4E repayment chart as read on December 16, 2026, plus a labelled example that runs that chart on illustration amounts and lands on a repayment of $2,362.50.",
+      "id": "f48756299d55",
+      "value": "December 17, 2026",
+      "context": "What this page adds: the box-to-line table below, from the CRA's T4E page and the 2025 T4E repayment chart as read on December 17, 2026, plus a labelled example that runs that chart on illustration amounts and lands on a repayment of $2,362.50.",
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
@@ -643,9 +643,9 @@
       }
     },
     {
-      "id": "70f8b1315152",
+      "id": "a1916fddf6e3",
       "value": "$2,362.50",
-      "context": "What this page adds: the box-to-line table below, from the CRA's T4E page and the 2025 T4E repayment chart as read on December 16, 2026, plus a labelled example that runs that chart on illustration amounts and lands on a repayment of $2,362.50.",
+      "context": "What this page adds: the box-to-line table below, from the CRA's T4E page and the 2025 T4E repayment chart as read on December 17, 2026, plus a labelled example that runs that chart on illustration amounts and lands on a repayment of $2,362.50.",
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
@@ -659,9 +659,9 @@
       }
     },
     {
-      "id": "3ec2f5166e9d",
+      "id": "6e140ea51059",
       "value": "25",
-      "context": "Routing is the CRA T4E page for individuals and form T4E (25), read December 16, 2026.",
+      "context": "Routing is the CRA T4E page for individuals and form T4E (25), read December 17, 2026.",
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
@@ -675,19 +675,19 @@
       }
     },
     {
-      "id": "9323f7e02dfa",
-      "value": "December 16, 2026",
-      "context": "Routing is the CRA T4E page for individuals and form T4E (25), read December 16, 2026.",
+      "id": "85ea7fb81cf8",
+      "value": "December 17, 2026",
+      "context": "Routing is the CRA T4E page for individuals and form T4E (25), read December 17, 2026.",
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-12-16",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
         "status": "unverified",
         "checkedOn": "",
         "verifier": "",
-        "note": "review date or form identifier named in prose, not a data figure"
+        "note": ""
       }
     },
     {
@@ -697,13 +697,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t4e/t4e-fill-25e.pdf",
       "sourceName": "Canada Revenue Agency: T4E (25) repayment chart",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u51 fetched 2026-12-17 (context overlap 0.67)."
       }
     },
     {
@@ -713,13 +713,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.75)."
       }
     },
     {
@@ -729,13 +729,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.75)."
       }
     },
     {
@@ -745,13 +745,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.67)."
       }
     },
     {
@@ -761,13 +761,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.67)."
       }
     },
     {
@@ -777,13 +777,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.67)."
       }
     },
     {
@@ -793,13 +793,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.58)."
       }
     },
     {
@@ -809,13 +809,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.50)."
       }
     },
     {
@@ -825,13 +825,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.82)."
       }
     },
     {
@@ -841,13 +841,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.82)."
       }
     },
     {
@@ -857,13 +857,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.50)."
       }
     },
     {
@@ -873,13 +873,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.75)."
       }
     },
     {
@@ -889,13 +889,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.69)."
       }
     },
     {
@@ -905,13 +905,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.69)."
       }
     },
     {
@@ -921,13 +921,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.69)."
       }
     },
     {
@@ -937,13 +937,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.56)."
       }
     },
     {
@@ -953,13 +953,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.62)."
       }
     },
     {
@@ -969,13 +969,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.67)."
       }
     },
     {
@@ -985,13 +985,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.67)."
       }
     },
     {
@@ -1001,13 +1001,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.67)."
       }
     },
     {
@@ -1017,13 +1017,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.67)."
       }
     },
     {
@@ -1033,13 +1033,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.90)."
       }
     },
     {
@@ -1049,13 +1049,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.90)."
       }
     },
     {
@@ -1065,13 +1065,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.90)."
       }
     },
     {
@@ -1081,13 +1081,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.62)."
       }
     },
     {
@@ -1097,13 +1097,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.59)."
       }
     },
     {
@@ -1113,13 +1113,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.59)."
       }
     },
     {
@@ -1129,13 +1129,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.70)."
       }
     },
     {
@@ -1145,13 +1145,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.82)."
       }
     },
     {
@@ -1161,13 +1161,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.82)."
       }
     },
     {
@@ -1177,13 +1177,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.67)."
       }
     },
     {
@@ -1193,13 +1193,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.67)."
       }
     },
     {
@@ -1209,13 +1209,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.67)."
       }
     },
     {
@@ -1225,13 +1225,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.67)."
       }
     },
     {
@@ -1241,13 +1241,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.67)."
       }
     },
     {
@@ -1257,13 +1257,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.60)."
       }
     },
     {
@@ -1273,13 +1273,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.60)."
       }
     },
     {
@@ -1289,13 +1289,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-11900-employment-insurance-other-benefits/line-11905-employment-insurance-maternity-and-parental-benefits-and-provincial-parental-insurance-plan-maternity-and-paternity-benefits.html",
       "sourceName": "Canada Revenue Agency: Line 11905",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u54 fetched 2026-12-17 (context overlap 0.69)."
       }
     },
     {
@@ -1305,13 +1305,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.54)."
       }
     },
     {
@@ -1321,13 +1321,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-11900-employment-insurance-other-benefits/line-11905-employment-insurance-maternity-and-parental-benefits-and-provincial-parental-insurance-plan-maternity-and-paternity-benefits.html",
       "sourceName": "Canada Revenue Agency: Line 11905",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u54 fetched 2026-12-17 (context overlap 0.70)."
       }
     },
     {
@@ -1337,13 +1337,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.50)."
       }
     },
     {
@@ -1353,13 +1353,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t4e/t4e-fill-25e.pdf",
       "sourceName": "Canada Revenue Agency: T4E (25) repayment chart",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u51 fetched 2026-12-17 (context overlap 0.74)."
       }
     },
     {
@@ -1369,13 +1369,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t4e/t4e-fill-25e.pdf",
       "sourceName": "Canada Revenue Agency: T4E (25) repayment chart",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u51 fetched 2026-12-17 (context overlap 0.81)."
       }
     },
     {
@@ -1385,13 +1385,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t4e/t4e-fill-25e.pdf",
       "sourceName": "Canada Revenue Agency: T4E (25) repayment chart",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u51 fetched 2026-12-17 (context overlap 0.67)."
       }
     },
     {
@@ -1401,13 +1401,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t4e/t4e-fill-25e.pdf",
       "sourceName": "Canada Revenue Agency: T4E (25) repayment chart",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u51 fetched 2026-12-17 (context overlap 0.67)."
       }
     },
     {
@@ -1415,15 +1415,15 @@
       "value": "15",
       "context": "The line 23500 page states the same three conditions for benefits received in 2025: an amount in box 15, a 30% rate in box 7, and that income result over $82,125.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-23500-social-benefits-repayment.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u77 fetched 2026-12-17 (context overlap 0.78)."
       }
     },
     {
@@ -1431,15 +1431,15 @@
       "value": "30%",
       "context": "The line 23500 page states the same three conditions for benefits received in 2025: an amount in box 15, a 30% rate in box 7, and that income result over $82,125.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t4e/t4e-fill-25e.pdf",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-23500-social-benefits-repayment.html",
       "sourceName": "Canada Revenue Agency: T4E (25) repayment chart",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u77 fetched 2026-12-17 (context overlap 0.72)."
       }
     },
     {
@@ -1447,15 +1447,15 @@
       "value": "$82,125",
       "context": "The line 23500 page states the same three conditions for benefits received in 2025: an amount in box 15, a 30% rate in box 7, and that income result over $82,125.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t4e/t4e-fill-25e.pdf",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-23500-social-benefits-repayment.html",
       "sourceName": "Canada Revenue Agency: T4E (25) repayment chart",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u77 fetched 2026-12-17 (context overlap 0.67)."
       }
     },
     {
@@ -1465,13 +1465,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t4e/t4e-fill-25e.pdf",
       "sourceName": "Canada Revenue Agency: T4E (25) repayment chart",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u51 fetched 2026-12-17 (context overlap 0.38)."
       }
     },
     {
@@ -1481,13 +1481,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.50)."
       }
     },
     {
@@ -1495,15 +1495,15 @@
       "value": "30",
       "context": "Line 0 is box 15 minus box 30, and a negative becomes zero.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
-      "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t4e/t4e-fill-25e.pdf",
+      "sourceName": "Canada Revenue Agency: T4E (25) repayment chart",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u51 fetched 2026-12-17 (context overlap 0.67)."
       }
     },
     {
@@ -1513,13 +1513,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t4e/t4e-fill-25e.pdf",
       "sourceName": "Canada Revenue Agency: T4E (25) repayment chart",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u51 fetched 2026-12-17 (context overlap 0.71)."
       }
     },
     {
@@ -1529,13 +1529,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t4e/t4e-fill-25e.pdf",
       "sourceName": "Canada Revenue Agency: T4E (25) repayment chart",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u51 fetched 2026-12-17 (context overlap 0.67)."
       }
     },
     {
@@ -1545,13 +1545,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t4e/t4e-fill-25e.pdf",
       "sourceName": "Canada Revenue Agency: T4E (25) repayment chart",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u51 fetched 2026-12-17 (context overlap 0.67)."
       }
     },
     {
@@ -1561,13 +1561,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t4e/t4e-fill-25e.pdf",
       "sourceName": "Canada Revenue Agency: T4E (25) repayment chart",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u51 fetched 2026-12-17 (context overlap 0.52)."
       }
     },
     {
@@ -1577,13 +1577,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.20)."
       }
     },
     {
@@ -1593,13 +1593,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.44)."
       }
     },
     {
@@ -1609,13 +1609,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.27)."
       }
     },
     {
@@ -1625,13 +1625,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.27)."
       }
     },
     {
@@ -1641,13 +1641,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/tax-slips-itemized.html",
       "sourceName": "Employment and Social Development Canada: EI tax information",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u53 fetched 2026-12-17 (context overlap 0.82)."
       }
     },
     {
@@ -1655,15 +1655,15 @@
       "value": "26",
       "context": "Box 26 of the 2026 T4E shows the $100, and the 2024 slip does not change.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
-      "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/tax-slips-itemized.html",
+      "sourceName": "Employment and Social Development Canada: EI tax information",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u53 fetched 2026-12-17 (context overlap 0.67)."
       }
     },
     {
@@ -1673,13 +1673,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/tax-slips-itemized.html",
       "sourceName": "Employment and Social Development Canada: EI tax information",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u53 fetched 2026-12-17 (context overlap 0.67)."
       }
     },
     {
@@ -1689,13 +1689,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t4e/t4e-fill-25e.pdf",
       "sourceName": "Canada Revenue Agency: T4E (25) repayment chart",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u51 fetched 2026-12-17 (context overlap 0.14)."
       }
     },
     {
@@ -1705,13 +1705,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t4e/t4e-fill-25e.pdf",
       "sourceName": "Canada Revenue Agency: T4E (25) repayment chart",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u51 fetched 2026-12-17 (context overlap 0.37)."
       }
     },
     {
@@ -1721,13 +1721,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t4e/t4e-fill-25e.pdf",
       "sourceName": "Canada Revenue Agency: T4E (25) repayment chart",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u51 fetched 2026-12-17 (context overlap 0.53)."
       }
     },
     {
@@ -1737,13 +1737,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.33)."
       }
     },
     {
@@ -1769,13 +1769,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.50)."
       }
     },
     {
@@ -1801,13 +1801,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.50)."
       }
     },
     {
@@ -1833,13 +1833,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.40)."
       }
     },
     {
@@ -1865,13 +1865,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t4e/t4e-fill-25e.pdf",
       "sourceName": "Canada Revenue Agency: T4E (25) repayment chart",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u51 fetched 2026-12-17 (context overlap 0.50)."
       }
     },
     {
@@ -1881,13 +1881,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.50)."
       }
     },
     {
@@ -1913,13 +1913,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.60)."
       }
     },
     {
@@ -1929,13 +1929,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.60)."
       }
     },
     {
@@ -1993,13 +1993,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t4e/t4e-fill-25e.pdf",
       "sourceName": "Canada Revenue Agency: T4E (25) repayment chart",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u51 fetched 2026-12-17 (context overlap 0.57)."
       }
     },
     {
@@ -2012,10 +2012,10 @@
       "asOf": "2026-12-15",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled line 23400 of $90,000 minus the $82,125 threshold printed on the 2025 T4E chart. 90000 − 82125 = 7875. That difference is the smaller of line 0 ($8,000) and line 2."
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "recomputed independently on 2026-12-17: 90,000-82,125=7875; min(8,000,7875)=7875; x30%=2362.50. recomputed independently on 2026-12-17: 90,000-82,125=7875; min(8,000,7875)=7875; x30%=2362.50. recomputed independently on 2026-12-16: 90,000-82,125=7875; min("
       }
     },
     {
@@ -2044,10 +2044,10 @@
       "asOf": "2026-12-15",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled line 23400 of $90,000 minus the $82,125 threshold printed on the 2025 T4E chart. 90000 − 82125 = 7875. That difference is the smaller of line 0 ($8,000) and line 2."
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "recomputed independently on 2026-12-17: 90,000-82,125=7875; min(8,000,7875)=7875; x30%=2362.50. recomputed independently on 2026-12-17: 90,000-82,125=7875; min(8,000,7875)=7875; x30%=2362.50. recomputed independently on 2026-12-16: 90,000-82,125=7875; min("
       }
     },
     {
@@ -2060,10 +2060,10 @@
       "asOf": "2026-12-15",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled line 23400 of $90,000 minus the $82,125 threshold printed on the 2025 T4E chart. 90000 − 82125 = 7875. That difference is the smaller of line 0 ($8,000) and line 2."
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "recomputed independently on 2026-12-17: 90,000-82,125=7875; min(8,000,7875)=7875; x30%=2362.50. recomputed independently on 2026-12-17: 90,000-82,125=7875; min(8,000,7875)=7875; x30%=2362.50. recomputed independently on 2026-12-16: 90,000-82,125=7875; min("
       }
     },
     {
@@ -2073,13 +2073,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t4e/t4e-fill-25e.pdf",
       "sourceName": "Canada Revenue Agency: T4E (25) repayment chart",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u51 fetched 2026-12-17 (context overlap 0.50)."
       }
     },
     {
@@ -2092,10 +2092,10 @@
       "asOf": "2026-12-15",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled line 23400 of $90,000 minus the $82,125 threshold printed on the 2025 T4E chart. 90000 − 82125 = 7875. That difference is the smaller of line 0 ($8,000) and line 2."
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "recomputed independently on 2026-12-17: 90,000-82,125=7875; min(8,000,7875)=7875; x30%=2362.50. recomputed independently on 2026-12-17: 90,000-82,125=7875; min(8,000,7875)=7875; x30%=2362.50. recomputed independently on 2026-12-16: 90,000-82,125=7875; min("
       }
     },
     {
@@ -2108,10 +2108,10 @@
       "asOf": "2026-12-15",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "30% of $7,875, the lesser amount on line 3 of the 2025 T4E chart in this illustration. The chart says to multiply line 3 by 30%. 7875 × 0.30 = 2362.50."
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "recomputed independently on 2026-12-17: 90,000-82,125=7875; min(8,000,7875)=7875; x30%=2362.50. recomputed independently on 2026-12-17: 90,000-82,125=7875; min(8,000,7875)=7875; x30%=2362.50. recomputed independently on 2026-12-16: 90,000-82,125=7875; min("
       }
     },
     {
@@ -2124,10 +2124,10 @@
       "asOf": "2026-12-15",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "30% of $7,875, the lesser amount on line 3 of the 2025 T4E chart in this illustration. The chart says to multiply line 3 by 30%. 7875 × 0.30 = 2362.50."
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "recomputed independently on 2026-12-17: 90,000-82,125=7875; min(8,000,7875)=7875; x30%=2362.50. recomputed independently on 2026-12-17: 90,000-82,125=7875; min(8,000,7875)=7875; x30%=2362.50. recomputed independently on 2026-12-16: 90,000-82,125=7875; min("
       }
     },
     {
@@ -2137,13 +2137,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t4e/t4e-fill-25e.pdf",
       "sourceName": "Canada Revenue Agency: T4E (25) repayment chart",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u51 fetched 2026-12-17 (context overlap 0.62)."
       }
     },
     {
@@ -2153,13 +2153,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.40)."
       }
     },
     {
@@ -2201,13 +2201,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t4e/t4e-fill-25e.pdf",
       "sourceName": "Canada Revenue Agency: T4E (25) repayment chart",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u51 fetched 2026-12-17 (context overlap 0.42)."
       }
     },
     {
@@ -2217,13 +2217,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.18)."
       }
     },
     {
@@ -2265,13 +2265,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t4e/t4e-fill-25e.pdf",
       "sourceName": "Canada Revenue Agency: T4E (25) repayment chart",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u51 fetched 2026-12-17 (context overlap 0.27)."
       }
     },
     {
@@ -2281,13 +2281,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t4e/t4e-fill-25e.pdf",
       "sourceName": "Canada Revenue Agency: T4E (25) repayment chart",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u51 fetched 2026-12-17 (context overlap 0.40)."
       }
     },
     {
@@ -2297,13 +2297,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t4e/t4e-fill-25e.pdf",
       "sourceName": "Canada Revenue Agency: T4E (25) repayment chart",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u51 fetched 2026-12-17 (context overlap 0.50)."
       }
     },
     {
@@ -2313,13 +2313,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.50)."
       }
     },
     {
@@ -2329,13 +2329,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.80)."
       }
     },
     {
@@ -2345,13 +2345,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.45)."
       }
     },
     {
@@ -2361,13 +2361,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.45)."
       }
     },
     {
@@ -2377,13 +2377,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.50)."
       }
     },
     {
@@ -2393,13 +2393,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.50)."
       }
     },
     {
@@ -2409,13 +2409,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.36)."
       }
     },
     {
@@ -2425,13 +2425,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-11900-employment-insurance-other-benefits/line-11905-employment-insurance-maternity-and-parental-benefits-and-provincial-parental-insurance-plan-maternity-and-paternity-benefits.html",
       "sourceName": "Canada Revenue Agency: Line 11905",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u54 fetched 2026-12-17 (context overlap 0.83)."
       }
     },
     {
@@ -2441,13 +2441,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-11900-employment-insurance-other-benefits/line-11905-employment-insurance-maternity-and-parental-benefits-and-provincial-parental-insurance-plan-maternity-and-paternity-benefits.html",
       "sourceName": "Canada Revenue Agency: Line 11905",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u54 fetched 2026-12-17 (context overlap 0.83)."
       }
     },
     {
@@ -2457,13 +2457,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.25)."
       }
     },
     {
@@ -2473,13 +2473,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.36)."
       }
     },
     {
@@ -2487,15 +2487,15 @@
       "value": "21",
       "context": "The tax-information page says boxes 20 and 21 on that second slip are amounts paid by an employment program or a provincial government during the approved activity.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
-      "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/tax-slips-itemized.html",
+      "sourceName": "Employment and Social Development Canada: EI tax information",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u53 fetched 2026-12-17 (context overlap 0.57)."
       }
     },
     {
@@ -2505,13 +2505,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.18)."
       }
     },
     {
@@ -2521,13 +2521,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.09)."
       }
     },
     {
@@ -2537,13 +2537,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.67)."
       }
     },
     {
@@ -2553,13 +2553,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.33)."
       }
     },
     {
@@ -2569,13 +2569,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.60)."
       }
     },
     {
@@ -2585,13 +2585,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.80)."
       }
     },
     {
@@ -2601,13 +2601,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 1.00)."
       }
     },
     {
@@ -2617,13 +2617,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 1.00)."
       }
     },
     {
@@ -2633,13 +2633,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.29)."
       }
     },
     {
@@ -2649,13 +2649,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t4e/t4e-fill-25e.pdf",
       "sourceName": "Canada Revenue Agency: T4E (25) repayment chart",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u51 fetched 2026-12-17 (context overlap 0.54)."
       }
     },
     {
@@ -2665,13 +2665,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t4e/t4e-fill-25e.pdf",
       "sourceName": "Canada Revenue Agency: T4E (25) repayment chart",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u51 fetched 2026-12-17 (context overlap 0.38)."
       }
     },
     {
@@ -2681,13 +2681,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t4e/t4e-fill-25e.pdf",
       "sourceName": "Canada Revenue Agency: T4E (25) repayment chart",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u51 fetched 2026-12-17 (context overlap 0.29)."
       }
     },
     {
@@ -2697,13 +2697,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.67)."
       }
     },
     {
@@ -2713,13 +2713,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.50)."
       }
     },
     {
@@ -2729,13 +2729,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.50)."
       }
     },
     {
@@ -2745,13 +2745,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.33)."
       }
     },
     {
@@ -2761,13 +2761,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.33)."
       }
     },
     {
@@ -2777,13 +2777,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.33)."
       }
     },
     {
@@ -2793,13 +2793,13 @@
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4e-statement-employment-insurance-other-benefits.html",
       "sourceName": "Canada Revenue Agency: T4E slip for individuals",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-17",
+        "verifier": "fresh source checker 2026-12-17 (separate agent, not the drafter)",
+        "note": "value located on u50 fetched 2026-12-17 (context overlap 0.56)."
       }
     }
   ]

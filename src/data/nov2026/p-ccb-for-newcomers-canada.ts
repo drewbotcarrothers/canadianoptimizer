@@ -1,6 +1,6 @@
 import { batchFooter, batchPost } from './types';
 
-const D = '2026-12-16';
+const D = '2026-12-17';
 const HUB = '/category/government-benefits/family-child/';
 const NEW = 'https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/individuals-leaving-entering-canada-non-residents/newcomers-canada-immigrants.html';
 const WHO = 'https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/who-apply.html';
@@ -13,7 +13,7 @@ const ABA = 'https://www.canada.ca/en/revenue-agency/services/child-family-benef
 const TIMES = 'https://www.canada.ca/en/revenue-agency/corporate/contact-information/check-cra-processing-times.html';
 const TIMESJSON = 'https://www.canada.ca/content/dam/cra-arc/includes/chck-cr-prcssng-tms/extract_Benefits_E.json';
 
-const disclaimer = `General education, not tax, immigration or benefits advice. Eligibility, forms, the 18-month temporary-resident test, processing timelines and the July 2026 to June 2027 maximums are from Canada Revenue Agency pages read on December 16, 2026. The newcomers overview still prints older maximums; the how-much page is the one used here for July 2026 to June 2027. Amira and Jordan are a labelled illustration with example dates. The month count in that timeline is this page's reading of "the 19th month," not a CRA determination for those dates. The notice in your CRA account is the authority for your own payment.`;
+const disclaimer = `General education, not tax, immigration or benefits advice. Eligibility, forms, the 18-month temporary-resident test, processing timelines and the July 2026 to June 2027 maximums are from Canada Revenue Agency pages read on December 17, 2026. The newcomers overview still prints older maximums; the how-much page is the one used here for July 2026 to June 2027. Amira and Jordan are a labelled illustration with example dates. The month count in that timeline is this page's reading of "the 19th month," not a CRA determination for those dates. The notice in your CRA account is the authority for your own payment.`;
 
 const content = `<div class="container">
 
@@ -125,16 +125,16 @@ const content = `<div class="container">
 
     <h2>Sources</h2>
     <ul>
-        <li><a href="${NEW}">Canada Revenue Agency: newcomers to Canada and the CRA</a>, reviewed December 16, 2026</li>
-        <li><a href="${WHO}">Canada Revenue Agency: Canada child benefit, who can apply</a>, reviewed December 16, 2026</li>
-        <li><a href="${HOW}">Canada Revenue Agency: Canada child benefit, how much you can get</a>, reviewed December 16, 2026</li>
-        <li><a href="${APPLY}">Canada Revenue Agency: Canada child benefit, how to apply</a>, reviewed December 16, 2026</li>
-        <li><a href="${T4114}">Canada Revenue Agency: guide T4114, Canada child benefit</a>, reviewed December 16, 2026</li>
-        <li><a href="${RC66}">Canada Revenue Agency: Form RC66, Canada Child Benefit Application</a>, reviewed December 16, 2026</li>
-        <li><a href="${RC66SCH}">Canada Revenue Agency: Schedule RC66SCH, Status in Canada and Income Information</a>, reviewed December 16, 2026</li>
-        <li><a href="${ABA}">Canada Revenue Agency: Automated Benefits Application</a>, reviewed December 16, 2026</li>
-        <li><a href="${TIMES}">Canada Revenue Agency: check CRA processing times</a>, reviewed December 16, 2026</li>
-        <li><a href="${TIMESJSON}">Canada Revenue Agency: benefits processing-times data (extract_Benefits_E.json)</a>, reviewed December 16, 2026</li>
+        <li><a href="${NEW}">Canada Revenue Agency: newcomers to Canada and the CRA</a>, reviewed December 17, 2026</li>
+        <li><a href="${WHO}">Canada Revenue Agency: Canada child benefit, who can apply</a>, reviewed December 17, 2026</li>
+        <li><a href="${HOW}">Canada Revenue Agency: Canada child benefit, how much you can get</a>, reviewed December 17, 2026</li>
+        <li><a href="${APPLY}">Canada Revenue Agency: Canada child benefit, how to apply</a>, reviewed December 17, 2026</li>
+        <li><a href="${T4114}">Canada Revenue Agency: guide T4114, Canada child benefit</a>, reviewed December 17, 2026</li>
+        <li><a href="${RC66}">Canada Revenue Agency: Form RC66, Canada Child Benefit Application</a>, reviewed December 17, 2026</li>
+        <li><a href="${RC66SCH}">Canada Revenue Agency: Schedule RC66SCH, Status in Canada and Income Information</a>, reviewed December 17, 2026</li>
+        <li><a href="${ABA}">Canada Revenue Agency: Automated Benefits Application</a>, reviewed December 17, 2026</li>
+        <li><a href="${TIMES}">Canada Revenue Agency: check CRA processing times</a>, reviewed December 17, 2026</li>
+        <li><a href="${TIMESJSON}">Canada Revenue Agency: benefits processing-times data (extract_Benefits_E.json)</a>, reviewed December 17, 2026</li>
     </ul>
 
     <h2>Related reading</h2>
