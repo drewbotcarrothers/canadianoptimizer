@@ -159,6 +159,8 @@ const content = `<div class="container">
 
     <h2>Related reading</h2>
     <ul>
+        <li><a href="/blog/how-bonds-work-canada/">How bonds work: coupon, price and yield</a></li>
+        <li><a href="/blog/preferred-shares-canada/">Preferred shares and the dividend tax credit</a></li>
         <li><a href="/blog/treasury-bills-canada/">Treasury bills: auction, yield, and tax</a></li>
         <li><a href="/blog/real-return-bonds-canada/">Real return bonds: indexation and the end of issuance</a></li>
         <li><a href="/blog/bond-etfs-vs-gics-canada/">Bond ETFs versus GICs</a></li>

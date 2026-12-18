@@ -240,6 +240,8 @@ export const bondEtfsVsGicsCanada = invPost(
 
     <h2>Related reading</h2>
     <ul>
+        <li><a href="/blog/gic-vs-bond-etf-canada/">GIC versus bond ETF: CDIC coverage and liquidity</a></li>
+        <li><a href="/blog/bond-etfs-vs-individual-bonds-canada/">Bond ETFs versus individual bonds</a></li>
         <li><a href="/blog/gic-ladder-canada/">How to build a GIC ladder</a></li>
         <li><a href="/blog/cdic-coverage-explained-canada/">CDIC coverage, explained</a></li>
         <li><a href="/blog/model-etf-portfolios-canada/">Model ETF portfolios by risk level</a></li>

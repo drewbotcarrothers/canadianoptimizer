@@ -1,0 +1,38 @@
+{
+  "slug": "preferred-shares-canada",
+  "title": "Preferred Shares in Canada: Rate-Reset, Perpetual, Dividend Credit",
+  "family": "core",
+  "category": "investing",
+  "subcategory": "fixed-income-cash",
+  "targetQuery": "preferred shares canada",
+  "secondaryQueries": [
+    "rate reset preferred shares",
+    "eligible dividend gross-up",
+    "dividend tax credit 2025"
+  ],
+  "infoGain": "On the 2025 CRA rates, $1,000 of eligible dividends is $1,380 taxable with a federal credit of $207.27, and $1,000 of other-than-eligible dividends is $1,150 taxable with a federal credit of $103.85. No prospectus reset spread is invented.",
+  "money": false,
+  "offers": [],
+  "ebook": "investing-guide",
+  "publishDate": "2026-12-18",
+  "agentChecks": {
+    "2a": {
+      "pass": true,
+      "by": "drafter 2026-12-18",
+      "on": "2026-12-18",
+      "note": "Direct answer opens under the title and each question heading opens with the answer."
+    },
+    "4a": {
+      "pass": true,
+      "by": "drafter 2026-12-18",
+      "on": "2026-12-18",
+      "note": "No invented quotes, experience, tests or review claims. Figures are from official pages read December 18, 2026, or labelled illustrations."
+    },
+    "6a": {
+      "pass": null,
+      "by": "",
+      "on": "",
+      "note": "money pages only: picks by buyer type, one CTA per pick, non-affiliate option shown"
+    }
+  }
+}

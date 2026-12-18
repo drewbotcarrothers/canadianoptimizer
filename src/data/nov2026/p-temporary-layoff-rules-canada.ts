@@ -200,6 +200,9 @@ const content = `<div class="container">
 
     <h2>Related reading</h2>
     <ul>
+        <li><a href="/blog/constructive-dismissal-canada/">Constructive dismissal: when a change ends the job</a></li>
+        <li><a href="/blog/probation-period-rights-canada/">Probation and the first notice threshold</a></li>
+        <li><a href="/blog/non-compete-clause-canada/">Ontario's non-compete ban</a></li>
         <li><a href="/blog/termination-pay-notice-canada/">Termination notice and pay in Canada: what your employer owes</a></li>
         <li><a href="/blog/record-of-employment-roe-canada/">Record of employment and EI</a></li>
         <li><a href="/blog/how-to-negotiate-severance-canada/">How to negotiate severance in Canada</a></li>

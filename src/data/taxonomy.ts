@@ -562,11 +562,11 @@ export const HUB_CONTENT: Record<string, HubContent> = {
   "investing/fixed-income-cash": {
     intro: [
       "Every portfolio has a safe side, and this hub is about choosing it: bond ETFs, GICs, high-interest savings ETFs and plain cash. Each one behaves differently when rates move, and interest is fully taxable in a taxable account, so where you hold it matters.",
-      "Guides in this hub compare the options by what they do in a portfolio, not by headline yield. Rates and fund facts come from the issuer's own page with the date checked, because they change often. For cash you will spend soon, the Budgeting & Saving hub for savings accounts and GICs is the better starting point.",
+      "Guides in this hub compare the options by what they do in a portfolio, not by headline yield. Rates and fund facts come from the issuer's own page with the date checked, because they change often. Start with how a bond's coupon differs from its yield, then the choice between a bond ETF and a single maturity, a GIC and a bond ETF, a bond ladder, and how a preferred-share dividend is taxed. For cash you will spend soon, the Budgeting & Saving hub for savings accounts and GICs is the better starting point.",
       "New guides are being added to this hub.",
     ],
-    decisions: ["How much of my portfolio should be bonds or cash?", "Bond ETF or GIC ladder?", "How is interest taxed in each account?", "Where does a high-interest savings ETF fit?", "How does a treasury bill differ from a GIC or a savings account?", "What happened when Canada stopped issuing real return bonds?", "How is a strip bond taxed in a year when it pays no cash?"],
-    startHere: ["strip-bonds-canada", "treasury-bills-canada", "real-return-bonds-canada"],
+    decisions: ["How much of my portfolio should be bonds or cash?", "Bond ETF or GIC ladder?", "How is interest taxed in each account?", "Where does a high-interest savings ETF fit?", "How does a treasury bill differ from a GIC or a savings account?", "What happened when Canada stopped issuing real return bonds?", "How is a strip bond taxed in a year when it pays no cash?", "What is the difference between a bond's coupon and its yield?", "Does a bond ETF mature?", "Is a GIC or a bond ETF CDIC-insured?", "How do I build a bond ladder?", "How is a preferred-share dividend taxed?"],
+    startHere: ["how-bonds-work-canada", "bond-etfs-vs-individual-bonds-canada", "gic-vs-bond-etf-canada", "preferred-shares-canada", "bond-ladder-canada", "strip-bonds-canada", "treasury-bills-canada", "real-return-bonds-canada"],
   },
   "investing/us-global": {
     intro: [
@@ -895,11 +895,11 @@ export const HUB_CONTENT: Record<string, HubContent> = {
   "earning-more/career-employment-rights": {
     intro: [
       "Employment standards set the minimums every employer must meet: vacation pay, overtime, statutory holiday pay, notice of termination and, where the statute has one, a separate severance amount. They are set by each province, or federally for federally regulated workplaces, so the rules depend on where and for whom you work.",
-      "Start with vacation pay, which is a percentage of wages with different steps federally and in the provinces whose pages are cited, then termination notice and pay, which compares the federal, Ontario, British Columbia and Alberta week counts. Overtime, stat holiday pay and how to negotiate above the statutory floor stay in the Employee hub.",
+      "Start with vacation pay, which is a percentage of wages with different steps federally and in the provinces whose pages are cited, then termination notice and pay, which compares the federal, Ontario, British Columbia and Alberta week counts. Bereavement leave, constructive dismissal, probation notice and Ontario's non-compete ban are in this hub too. Overtime, stat holiday pay and how to negotiate above the statutory floor stay in the Employee hub.",
       "A contract or collective agreement can require more than the statute. The guides do not fill a province whose own page was not read.",
     ],
-    decisions: ["How much vacation pay am I owed?", "Am I owed overtime?", "What is statutory holiday pay?", "How much notice or termination pay am I owed?", "What is the minimum wage where I work?", "Which days are statutory holidays and what do they pay?", "How long can a temporary layoff last?", "What must a job posting disclose?"],
-    startHere: ["vacation-pay-canada", "termination-pay-notice-canada", "temporary-layoff-rules-canada", "statutory-holidays-canada-by-province", "minimum-wage-by-province-canada"],
+    decisions: ["How much vacation pay am I owed?", "Am I owed overtime?", "What is statutory holiday pay?", "How much notice or termination pay am I owed?", "What is the minimum wage where I work?", "Which days are statutory holidays and what do they pay?", "How long can a temporary layoff last?", "What must a job posting disclose?", "What is constructive dismissal federally?", "Does probation remove termination notice?", "How many bereavement days are paid?", "Does Ontario ban a non-compete?"],
+    startHere: ["bereavement-leave-canada", "constructive-dismissal-canada", "probation-period-rights-canada", "non-compete-clause-canada", "vacation-pay-canada", "termination-pay-notice-canada", "temporary-layoff-rules-canada", "statutory-holidays-canada-by-province", "minimum-wage-by-province-canada"],
   },
   "earning-more/creator-online-income": {
     intro: [

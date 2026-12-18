@@ -1,0 +1,486 @@
+{
+  "slug": "probation-period-rights-canada",
+  "publishDate": "2026-12-18",
+  "figures": [
+    {
+      "id": "3d6b56c33b43",
+      "value": "90",
+      "context": "Alberta's page uses 90 days.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/employment-standards-termination-and-lay-off",
+      "sourceName": "Government of Alberta",
+      "asOf": "2026-12-18",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-18",
+        "verifier": "fresh source checker 2026-12-18 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-18."
+      }
+    },
+    {
+      "id": "76be7143ab1b",
+      "value": "90",
+      "context": "Alberta: 90 days or less means no termination notice and no termination pay.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/employment-standards-termination-and-lay-off",
+      "sourceName": "Government of Alberta",
+      "asOf": "2026-12-18",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-18",
+        "verifier": "fresh source checker 2026-12-18 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-18."
+      }
+    },
+    {
+      "id": "73ab0f0b793a",
+      "value": "90",
+      "context": "More than 90 days and under two years means one week.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/employment-standards-termination-and-lay-off",
+      "sourceName": "Government of Alberta",
+      "asOf": "2026-12-18",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-18",
+        "verifier": "fresh source checker 2026-12-18 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-18."
+      }
+    },
+    {
+      "id": "fbcac1cf399d",
+      "value": "90",
+      "context": "The comparison is this page's own grid of the first notice threshold: three months in Ontario and British Columbia, three consecutive months federally, and 90 days in Alberta, set beside what each page requires the day after that threshold.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/employment-standards-termination-and-lay-off",
+      "sourceName": "Government of Alberta",
+      "asOf": "2026-12-18",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-18",
+        "verifier": "fresh source checker 2026-12-18 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-18."
+      }
+    },
+    {
+      "id": "6cc554727be5",
+      "value": "December 18, 2026",
+      "context": "First notice threshold, from each government page read December 18, 2026",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/termination-employment",
+      "sourceName": "Ontario",
+      "asOf": "2026-12-18",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-18",
+        "verifier": "fresh source checker 2026-12-18 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-18."
+      }
+    },
+    {
+      "id": "37765c7e69d3",
+      "value": "90",
+      "context": "Alberta 90 days or less More than 90 days but less than two years: one week Alberta termination and lay-off",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/employment-standards-termination-and-lay-off",
+      "sourceName": "Government of Alberta",
+      "asOf": "2026-12-18",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-18",
+        "verifier": "fresh source checker 2026-12-18 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-18."
+      }
+    },
+    {
+      "id": "cf7e459c6987",
+      "value": "50",
+      "context": "Special rules apply when 50 or more employees are terminated at an establishment within a four-week period.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/termination-employment",
+      "sourceName": "Ontario",
+      "asOf": "2026-12-18",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-18",
+        "verifier": "fresh source checker 2026-12-18 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-18."
+      }
+    },
+    {
+      "id": "42808d5a75c8",
+      "value": "12",
+      "context": "The page says severance is owed if the employee has completed at least 12 consecutive months of continuous employment.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/termination.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-18",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-18",
+        "verifier": "fresh source checker 2026-12-18 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-18."
+      }
+    },
+    {
+      "id": "df33d76948ed",
+      "value": "12",
+      "context": "An employee at four months is past that exception and is not yet at the 12-month severance line.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/termination.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-18",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-18",
+        "verifier": "fresh source checker 2026-12-18 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-18."
+      }
+    },
+    {
+      "id": "e917ebb3e58b",
+      "value": "90",
+      "context": "Alberta's termination page says notice is not required if employment is 90 days or less.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/employment-standards-termination-and-lay-off",
+      "sourceName": "Government of Alberta",
+      "asOf": "2026-12-18",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-18",
+        "verifier": "fresh source checker 2026-12-18 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-18."
+      }
+    },
+    {
+      "id": "645828f5004d",
+      "value": "90",
+      "context": "Employers are not required to give termination notice or termination pay to employees who are employed for 90 days or less, or who are dismissed for just cause, among other listed cases.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/employment-standards-termination-and-lay-off",
+      "sourceName": "Government of Alberta",
+      "asOf": "2026-12-18",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-18",
+        "verifier": "fresh source checker 2026-12-18 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-18."
+      }
+    },
+    {
+      "id": "06f313ef0aa4",
+      "value": "90",
+      "context": "After that, written notice is one week if employment is more than 90 days but less than two years, then two weeks at two years, four weeks at four years, five weeks at six years, six weeks at eight years, and eight weeks at ten years or more.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/employment-standards-termination-and-lay-off",
+      "sourceName": "Government of Alberta",
+      "asOf": "2026-12-18",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-18",
+        "verifier": "fresh source checker 2026-12-18 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-18."
+      }
+    },
+    {
+      "id": "369b7ab4d83e",
+      "value": "90",
+      "context": "Alberta also requires the employee to give notice when the employee quits: one week if employment is more than 90 days but less than two years, and two weeks at two years or more.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/employment-standards-termination-and-lay-off",
+      "sourceName": "Government of Alberta",
+      "asOf": "2026-12-18",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-18",
+        "verifier": "fresh source checker 2026-12-18 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-18."
+      }
+    },
+    {
+      "id": "0d0d5760c9a8",
+      "value": "March 2, 2026",
+      "context": "Priya starts a job on Monday, March 2, 2026.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "c097df4f57ca",
+      "value": "March 2, 2026",
+      "context": "Start date March 2, 2026.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "64c9985dcc44",
+      "value": "June 2, 2026",
+      "context": "Ontario's guide uses three months of continuous employment, which on a calendar lands on June 2, 2026.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "402737eba1cc",
+      "value": "March 2, 2026",
+      "context": "Ninety days after March 2, 2026 is May 31, 2026.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "62722006a4db",
+      "value": "May 31, 2026",
+      "context": "Ninety days after March 2, 2026 is May 31, 2026.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "17f26fd432a4",
+      "value": "90",
+      "context": "It shows why \"three months\" and \"90 days\" are not the same phrase.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "a18979af3d97",
+      "value": "May 20, 2026",
+      "context": "If the employer ends the job on May 20, 2026, every one of these four pages is still inside the no-notice window on the counting above.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "1762012e5f58",
+      "value": "June 10, 2026",
+      "context": "If the employer ends it on June 10, 2026, all four windows have closed, and the next step is the one-week or two-week minimum each page prints, unless a just-cause exception on that page applies.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "063c261fa1ac",
+      "value": "90",
+      "context": "Start date and the page's unit, months or 90 days, written down.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/employment-standards-termination-and-lay-off",
+      "sourceName": "Government of Alberta",
+      "asOf": "2026-12-18",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-18",
+        "verifier": "fresh source checker 2026-12-18 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-18."
+      }
+    },
+    {
+      "id": "369636df363b",
+      "value": "90",
+      "context": "Is 90 days the same as three months?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/employment-standards-termination-and-lay-off",
+      "sourceName": "Government of Alberta",
+      "asOf": "2026-12-18",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-18",
+        "verifier": "fresh source checker 2026-12-18 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-18."
+      }
+    },
+    {
+      "id": "1ec2893a3549",
+      "value": "90",
+      "context": "Alberta prints 90 days.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "c41dd21e4534",
+      "value": "March 2, 2026",
+      "context": "On the illustration starting March 2, 2026, the 90-day count lands on May 31 and the three-month count lands on June 2.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "c38ffb08ce38",
+      "value": "90",
+      "context": "On the illustration starting March 2, 2026, the 90-day count lands on May 31 and the three-month count lands on June 2.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "3a7338fa00b5",
+      "value": "May 31",
+      "context": "On the illustration starting March 2, 2026, the 90-day count lands on May 31 and the three-month count lands on June 2.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "aaedc43d90ad",
+      "value": "June 2",
+      "context": "On the illustration starting March 2, 2026, the 90-day count lands on May 31 and the three-month count lands on June 2.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "cab1e8da3498",
+      "value": "90",
+      "context": "Alberta requires one week once employment is more than 90 days and under two years, and no employee notice at 90 days or less.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/employment-standards-termination-and-lay-off",
+      "sourceName": "Government of Alberta",
+      "asOf": "2026-12-18",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-18",
+        "verifier": "fresh source checker 2026-12-18 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-18."
+      }
+    },
+    {
+      "id": "c2b7149ca02f",
+      "value": "12",
+      "context": "The termination page treats notice, or wages in lieu, as one obligation, and severance after 12 consecutive months as another.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/termination.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-18",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-18",
+        "verifier": "fresh source checker 2026-12-18 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-18."
+      }
+    }
+  ]
+}
