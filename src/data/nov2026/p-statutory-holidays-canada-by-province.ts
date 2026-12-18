@@ -325,6 +325,8 @@ const content = `<div class="container">
     <h2>Related reading</h2>
     <ul>
         <li><a href="/blog/overtime-stat-holiday-pay-canada/">Overtime and stat holiday pay: are you being paid right?</a></li>
+        <li><a href="/blog/paid-sick-days-canada/">Paid sick days, federal and provincial</a></li>
+        <li><a href="/blog/bereavement-leave-canada/">Bereavement leave by the pages that print a day count</a></li>
         <li><a href="/blog/vacation-pay-canada/">Vacation pay in Canada, federally and by province</a></li>
         <li><a href="/blog/minimum-wage-by-province-canada/">Minimum wage by province, the hourly floor for the days you work</a></li>
     </ul>

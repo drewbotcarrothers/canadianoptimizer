@@ -149,6 +149,8 @@ const content = `<div class="container">
 
     <h2>Related reading</h2>
     <ul>
+        <li><a href="/blog/probation-period-rights-canada/">Probation, and when statutory notice starts</a></li>
+        <li><a href="/blog/constructive-dismissal-canada/">Constructive dismissal under the federal labour pages</a></li>
         <li><a href="/blog/vacation-pay-canada/">Vacation pay: the percentage that is still owed when the job ends</a></li>
         <li><a href="/blog/how-to-negotiate-severance-canada/">How to negotiate severance above the statutory floor</a></li>
         <li><a href="/blog/severance-pay-tax-canada/">Tax and withholding on a retiring allowance</a></li>

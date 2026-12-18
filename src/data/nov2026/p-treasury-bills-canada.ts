@@ -137,6 +137,8 @@ const content = `<div class="container">
         <li><a href="/blog/real-return-bonds-canada/">Real return bonds: indexation, tax, and the end of issuance</a></li>
         <li><a href="/blog/gic-vs-hisa-canada/">GIC versus HISA</a></li>
         <li><a href="/blog/gic-ladder-canada/">How to build a GIC ladder</a></li>
+        <li><a href="/blog/how-bonds-work-canada/">How a bond's coupon, price and yield differ</a></li>
+        <li><a href="/blog/bond-ladder-canada/">How to build a bond ladder</a></li>
         <li><a href="/blog/bond-etfs-vs-gics-canada/">Bond ETFs versus GICs</a></li>
         <li><a href="/blog/interest-income-tax-canada/">How interest income is taxed</a></li>
         <li><a href="/blog/hisa-vs-cash-etf-canada/">HISA versus cash ETFs</a></li>
