@@ -175,7 +175,6 @@ const content = `<div class="container">
 
     <h2>Related reading</h2>
     <ul>
-        <li><a href="/blog/paid-sick-days-canada/">Paid sick days, which are not vacation days</a></li>
         <li><a href="/blog/bereavement-leave-canada/">Bereavement leave: paid and unpaid days</a></li>
         <li><a href="/blog/termination-pay-notice-canada/">Termination notice and pay: the statutory weeks, federally and in Ontario, British Columbia and Alberta</a></li>
         <li><a href="/blog/overtime-stat-holiday-pay-canada/">Overtime and stat holiday pay, which are not the vacation percentage</a></li>

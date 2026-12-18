@@ -141,7 +141,7 @@ const content = `<div class="container">
         <a href="/ebooks/raise-guide/" class="cta-button">Get the 2026 Raise Guide — $29 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/probation-period-rights-canada/">Probation period rules</a> &middot; <a href="/blog/termination-pay-notice-canada/">Termination notice and pay</a> &middot; <a href="/blog/constructive-dismissal-canada/">Constructive dismissal</a> &middot; <a href="/blog/bereavement-leave-canada/">Bereavement leave</a> &middot; <a href="/blog/paid-sick-days-canada/">Paid sick days</a></p>
+    <p><strong>Related:</strong> <a href="/blog/probation-period-rights-canada/">Probation period rules</a> &middot; <a href="/blog/termination-pay-notice-canada/">Termination notice and pay</a> &middot; <a href="/blog/constructive-dismissal-canada/">Constructive dismissal</a> &middot; <a href="/blog/bereavement-leave-canada/">Bereavement leave</a></p>
 
     ${batchFooter(D, 'Earning More', disclaimer)}
 

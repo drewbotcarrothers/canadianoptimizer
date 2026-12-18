@@ -1,0 +1,9 @@
+# Fresh source check, 2026-12-18
+
+Independent of the drafter. Every source URL used by the nine shipped posts was fetched on 2026-12-18 (WebFetch where direct GET returned 403 or timed out; Bank of Canada Valet JSON for the benchmark series). Derived rows were recomputed. `paid-sick-days-canada` was not stamped.
+
+Bank of Canada selected benchmark yields, page and Valet series `BD.CDN.*` from 2026-12-01: the newest observation is 2026-12-16. That column is 2-year 3.13, 3-year 3.21, 5-year 3.27, 7-year 3.38, 10-year 3.58, long 4.02, real return 1.93. Benchmark identities and effective dates on the same page: 2-year 2028-11-01 3.00% (2026-10-23), 3-year 2029-09-01 3.50% (2026-10-23), 5-year 2031-09-01 3.00% (2026-09-10), 7-year 2033-12-01 3.25% (2026-12-11), 10-year 2036-12-01 3.50% (2026-12-11), long 2057-12-01 3.50% (2026-03-06), real return 2050-12-01 0.50% (2020-06-01). The effective date is not the yield-column date.
+
+Corrections on `how-bonds-work-canada` before stamping: the real-return sentence now uses the December 16 yield, 1.93 percent; the 1.03 discount factor and the 103.717 price are marked derived from the Finance Canada guide's 6 percent example and divide-by-200 rule; the line 12100 modified-date claim was removed because today's fetch of the page did not print January 20, 2026. The $50 threshold and the July 1, 2024 example are on that page.
+
+Held: `paid-sick-days-canada`. The cited Northwest Territories fact sheet (`https://www.ece.gov.nt.ca/sites/ece/files/resources/2025-09_-employment_standards_fact_sheet.pdf`) returned 301 to the department landing page on 2026-12-18, on direct GET and on WebFetch. The Employment Standards Act text read the same day (section 29) says unpaid sick leave of at least five days in each 12-month period, and a medical certificate when the leave exceeds three consecutive days. The post says "up to five days" and "more than three days."

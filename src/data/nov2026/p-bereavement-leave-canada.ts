@@ -43,7 +43,7 @@ const content = `<div class="container">
     </nav>
 
     <h2 id="which">Which bereavement rule applies to your job?</h2>
-    <p>The statute that regulates the employer. The <a href="${FED}">Labour Program leaves page</a> is the rule for a federally regulated workplace. Ontario, British Columbia and Alberta each print their own leave, and this article uses those four pages only. Quebec and the Atlantic provinces were not read. A collective agreement or contract can give more days or can pay days the statute leaves unpaid. It cannot replace a statutory day with a shorter one where the page says the statute is the minimum. Sick days, which are a different absence, are on <a href="/blog/paid-sick-days-canada/">paid sick days</a>.</p>
+    <p>The statute that regulates the employer. The <a href="${FED}">Labour Program leaves page</a> is the rule for a federally regulated workplace. Ontario, British Columbia and Alberta each print their own leave, and this article uses those four pages only. Quebec and the Atlantic provinces were not read. A collective agreement or contract can give more days or can pay days the statute leaves unpaid. It cannot replace a statutory day with a shorter one where the page says the statute is the minimum. Sick days are a different absence and are not counted on this page. If the absence ends the job, the notice rules are on <a href="/blog/termination-pay-notice-canada/">termination notice and pay</a>.</p>
     <p class="did-you-know" data-info-gain>The grid below is this page's own comparison of four governments: how many days, whether any are paid, how long you must have worked, and whether the count is per death or per year.</p>
 
     <h2 id="table">How many days, and are any of them paid?</h2>
@@ -155,7 +155,6 @@ const content = `<div class="container">
 
     <h2>Related reading</h2>
     <ul>
-        <li><a href="/blog/paid-sick-days-canada/">Paid sick days, a different absence with its own day count</a></li>
         <li><a href="/blog/vacation-pay-canada/">Vacation pay, which is not a bereavement day</a></li>
         <li><a href="/blog/statutory-holidays-canada-by-province/">Statutory holidays, and how a day off is paid</a></li>
         <li><a href="/blog/record-of-employment-roe-canada/">The record of employment if the absence becomes a separation</a></li>
@@ -167,7 +166,7 @@ const content = `<div class="container">
         <a href="/ebooks/raise-guide/" class="cta-button">Get the 2026 Raise Guide — $29 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/paid-sick-days-canada/">Paid sick days</a> &middot; <a href="/blog/vacation-pay-canada/">Vacation pay</a> &middot; <a href="/blog/statutory-holidays-canada-by-province/">Statutory holidays</a> &middot; <a href="/blog/termination-pay-notice-canada/">Termination notice and pay</a> &middot; <a href="/blog/probation-period-rights-canada/">Probation period rules</a></p>
+    <p><strong>Related:</strong> <a href="/blog/vacation-pay-canada/">Vacation pay</a> &middot; <a href="/blog/statutory-holidays-canada-by-province/">Statutory holidays</a> &middot; <a href="/blog/termination-pay-notice-canada/">Termination notice and pay</a> &middot; <a href="/blog/probation-period-rights-canada/">Probation period rules</a></p>
 
     ${batchFooter(D, 'Earning More', disclaimer)}
 
