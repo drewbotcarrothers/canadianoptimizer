@@ -40,6 +40,7 @@ import { batch20261213Posts } from './nov2026/batch-2026-12-13';
 import { batch20261214Posts } from './nov2026/batch-2026-12-14';
 import { batch20261217Posts } from './nov2026/batch-2026-12-17';
 import { batch20261218Posts } from './nov2026/batch-2026-12-18';
+import { batch20261219Posts } from './nov2026/batch-2026-12-19';
 import { batch20261205Posts } from './nov2026/batch-2026-12-05';
 import { batch20261206Posts } from './nov2026/batch-2026-12-06';
 
@@ -8203,7 +8204,7 @@ const allPosts: BlogPostRecord[] = [
             <a href="https://canadianoptimizer.com/ebooks/" class="cta-button">Get the Playbook (Free PDF)</a>
         </div>
 
-    <p><strong>Related:</strong> <a href="/blog/fhsa-transfer-to-rrsp-canada/">Moving an unused FHSA to an RRSP: deadlines and tax</a></p>
+    <p><strong>Related:</strong> <a href="/blog/fhsa-transfer-to-rrsp-canada/">Moving an unused FHSA to an RRSP: deadlines and tax</a> &middot; <a href="/blog/t4fhsa-slip-explained-canada/">T4FHSA slip explained</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This article is for educational purposes only and does not constitute financial advice. Consult with a tax professional or financial advisor to determine the best strategy for your specific situation. FHSA rules and contribution limits may change; verify current limits with the Canada Revenue Agency (CRA).</p>
@@ -9234,7 +9235,7 @@ const allPosts: BlogPostRecord[] = [
             <a href="https://canadianoptimizer.com/ebooks/" class="cta-button">Download Your Free eBook</a>
         </div>
 
-    <p><strong>Related:</strong> <a href="/blog/northern-residents-deductions-canada/">Northern residents deductions: zone A, zone B, and the travel amount</a> &middot; <a href="/blog/moving-expenses-deduction-canada/">Moving expenses deduction in Canada: the 40 km rule</a> &middot; <a href="/blog/home-office-expenses-employees-canada/">Home office expenses for employees: how to claim with Form T777</a> &middot; <a href="/blog/tuition-tax-credit-canada/">Tuition tax credit: claim, transfer, or carry forward</a></p>
+    <p><strong>Related:</strong> <a href="/blog/northern-residents-deductions-canada/">Northern residents deductions: zone A, zone B, and the travel amount</a> &middot; <a href="/blog/moving-expenses-deduction-canada/">Moving expenses deduction in Canada: the 40 km rule</a> &middot; <a href="/blog/home-office-expenses-employees-canada/">Home office expenses for employees: how to claim with Form T777</a> &middot; <a href="/blog/tuition-tax-credit-canada/">Tuition tax credit: claim, transfer, or carry forward</a> &middot; <a href="/blog/t2200-declaration-conditions-employment-canada/">Form T2200 declaration of conditions of employment</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This article is for informational purposes only and does not constitute professional tax advice. Consult a qualified tax professional for advice specific to your situation.</p>
@@ -27529,6 +27530,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
   ...batch20261214Posts,
   ...batch20261217Posts,
   ...batch20261218Posts,
+  ...batch20261219Posts,
   ...batch20261205Posts,
   ...batch20261206Posts,
 

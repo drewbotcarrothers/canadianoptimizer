@@ -1,0 +1,1766 @@
+{
+  "slug": "t4a-p-t4a-oas-slip-explained-canada",
+  "publishDate": "2026-12-19",
+  "figures": [
+    {
+      "id": "3b3ca658ee3f",
+      "value": "20",
+      "context": "Box 20 is the CPP total.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "e79b474355b5",
+      "value": "22",
+      "context": "OAS box 22 can include recovery tax, and neither benefit earns the pension income credit.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "e2299e613910",
+      "value": "20",
+      "context": "The T4A(P) page says box 20 goes on line 11400 and already includes the retirement, survivor, disability, child, death and post-retirement amounts.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "Canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "a2adc22e9ec8",
+      "value": "18",
+      "context": "The T4A(OAS) page says box 18 goes on line 11300 and box 22, income tax deducted, goes on line 43700.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "Canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "9e95cf8a1e43",
+      "value": "22",
+      "context": "The T4A(OAS) page says box 18 goes on line 11300 and box 22, income tax deducted, goes on line 43700.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "Canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "00b7121171a2",
+      "value": "22",
+      "context": "For 2025, the line 23500 page says OAS recovery tax withheld is shown in box 22 of the T4A(OAS).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "Canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "54021764dafa",
+      "value": "20",
+      "context": "Report T4A(P) box 20 on line 11400.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "illustration amount, labelled in the post"
+      }
+    },
+    {
+      "id": "1288f598079d",
+      "value": "16",
+      "context": "Also enter box 16, the disability benefit, on line 11410, but do not add box 16 to income a second time.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-23500-social-benefits-repayment.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "c39eaed4bcdf",
+      "value": "18",
+      "context": "A CPP death benefit in box 18 is in box 20.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-23500-social-benefits-repayment.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "a06a32142dab",
+      "value": "20",
+      "context": "A CPP death benefit in box 18 is in box 20.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-23500-social-benefits-repayment.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "96a1adafb2c4",
+      "value": "18",
+      "context": "OAS box 18 is the taxable pension on line 11300.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-23500-social-benefits-repayment.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "4e7b1527008c",
+      "value": "21",
+      "context": "Box 21, net supplements such as GIS, goes on line 14600 and may be deducted on line 25000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-23500-social-benefits-repayment.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "ba08dafe6f53",
+      "value": "$93,454",
+      "context": "For 2025, OAS repayment can apply when the line 23500 income test is more than $93,454.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-23500-social-benefits-repayment.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "5e3020eb3fbf",
+      "value": "22",
+      "context": "Box 22 is claimed on line 43700, not on line 23200.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-23500-social-benefits-repayment.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "52d63b18cde9",
+      "value": "13",
+      "context": "Box 13 is the onset or effective date.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-11400-cpp-qpp-benefits.html",
+      "sourceName": "Canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "5f25ad61ccad",
+      "value": "14",
+      "context": "Boxes 14, 15, 16, 17, 18 and 19 are components already inside box 20.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-11400-cpp-qpp-benefits.html",
+      "sourceName": "Canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "d2492397efaa",
+      "value": "15",
+      "context": "Boxes 14, 15, 16, 17, 18 and 19 are components already inside box 20.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-11400-cpp-qpp-benefits.html",
+      "sourceName": "Canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "32246aaee81b",
+      "value": "16",
+      "context": "Boxes 14, 15, 16, 17, 18 and 19 are components already inside box 20.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-11400-cpp-qpp-benefits.html",
+      "sourceName": "Canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "e9edd18ce8dd",
+      "value": "17",
+      "context": "Boxes 14, 15, 16, 17, 18 and 19 are components already inside box 20.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-11400-cpp-qpp-benefits.html",
+      "sourceName": "Canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "149e860e1ae4",
+      "value": "18",
+      "context": "Boxes 14, 15, 16, 17, 18 and 19 are components already inside box 20.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-11400-cpp-qpp-benefits.html",
+      "sourceName": "Canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "7865a1b9d7a6",
+      "value": "19",
+      "context": "Boxes 14, 15, 16, 17, 18 and 19 are components already inside box 20.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-11400-cpp-qpp-benefits.html",
+      "sourceName": "Canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "63194818190d",
+      "value": "20",
+      "context": "Boxes 14, 15, 16, 17, 18 and 19 are components already inside box 20.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-11400-cpp-qpp-benefits.html",
+      "sourceName": "Canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "46cbd6d6dfb2",
+      "value": "20",
+      "context": "The line 11400 page says to enter box 20 on line 11400 and box 16 on line 11410, without adding box 16 again.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "Canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "2c3283c2528d",
+      "value": "16",
+      "context": "The line 11400 page says to enter box 20 on line 11400 and box 16 on line 11410, without adding box 16 again.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "Canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "d66615c0d86d",
+      "value": "22",
+      "context": "Box 22, income tax deducted, goes on line 43700.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-11400-cpp-qpp-benefits.html",
+      "sourceName": "Canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "7ca8eadd9caa",
+      "value": "December 19, 2026",
+      "context": "T4A(P) boxes from the CRA slip page, read December 19, 2026.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "illustration amount, labelled in the post"
+      }
+    },
+    {
+      "id": "15151028ccdf",
+      "value": "14",
+      "context": "14 Retirement benefit Already in box 20",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "2dcd15f25d38",
+      "value": "20",
+      "context": "14 Retirement benefit Already in box 20",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "547d85a38d28",
+      "value": "15",
+      "context": "15 Survivor benefit Already in box 20",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "3638bf5ed186",
+      "value": "20",
+      "context": "15 Survivor benefit Already in box 20",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "dd603f0cc11e",
+      "value": "16",
+      "context": "16 Disability benefit Line 11410, and already in box 20",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "c72c3a9ab826",
+      "value": "20",
+      "context": "16 Disability benefit Line 11410, and already in box 20",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "c85cb0197f2f",
+      "value": "17",
+      "context": "17 Child benefit Already in box 20.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "e3695be881d1",
+      "value": "20",
+      "context": "17 Child benefit Already in box 20.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "ff79b2ea3fe0",
+      "value": "18",
+      "context": "18 Death benefit Already in box 20.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "7c453762e924",
+      "value": "20",
+      "context": "18 Death benefit Already in box 20.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "3b10b00a52cf",
+      "value": "19",
+      "context": "19 Post-retirement benefit Already in box 20",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "4f2076fdc3b7",
+      "value": "20",
+      "context": "19 Post-retirement benefit Already in box 20",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "a7aba4ff337e",
+      "value": "20",
+      "context": "20 Taxable CPP benefits Line 11400",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "97fa1a742ca1",
+      "value": "22",
+      "context": "22 Income tax deducted Line 43700",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "d5dc65ed552e",
+      "value": "December 19, 2026",
+      "context": "What this page adds: a December 19, 2026 box table for both slips, including the line 23500 instruction that 2025 OAS recovery tax withheld is in T4A(OAS) box 22 and is claimed on line 43700, plus a labelled pair of slips whose box 20 and box 18 are not added together.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "illustration amount, labelled in the post"
+      }
+    },
+    {
+      "id": "929434eddf02",
+      "value": "22",
+      "context": "What this page adds: a December 19, 2026 box table for both slips, including the line 23500 instruction that 2025 OAS recovery tax withheld is in T4A(OAS) box 22 and is claimed on line 43700, plus a labelled pair of slips whose box 20 and box 18 are not added together.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "illustration amount, labelled in the post"
+      }
+    },
+    {
+      "id": "1095b8deb526",
+      "value": "20",
+      "context": "What this page adds: a December 19, 2026 box table for both slips, including the line 23500 instruction that 2025 OAS recovery tax withheld is in T4A(OAS) box 22 and is claimed on line 43700, plus a labelled pair of slips whose box 20 and box 18 are not added together.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "illustration amount, labelled in the post"
+      }
+    },
+    {
+      "id": "44fd996a7ac5",
+      "value": "18",
+      "context": "What this page adds: a December 19, 2026 box table for both slips, including the line 23500 instruction that 2025 OAS recovery tax withheld is in T4A(OAS) box 22 and is claimed on line 43700, plus a labelled pair of slips whose box 20 and box 18 are not added together.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "illustration amount, labelled in the post"
+      }
+    },
+    {
+      "id": "c168b9b4e4d2",
+      "value": "18",
+      "context": "Box 18 is the taxable pension paid, entered on line 11300.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "1ce2810c1b32",
+      "value": "19",
+      "context": "Box 19 is the gross pension.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "aa13c7ece758",
+      "value": "20",
+      "context": "Box 20 is an overpayment recovered from that gross amount, entered on line 23200.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "1e3991fff6db",
+      "value": "21",
+      "context": "Box 21 is net supplements, including GIS or the Allowance, entered on line 14600.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "432f60202ef9",
+      "value": "21",
+      "context": "If box 21 is negative, enter zero.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "85a106d01def",
+      "value": "22",
+      "context": "Box 22 is income tax deducted, entered on line 43700.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "5d13e7ddffbf",
+      "value": "23",
+      "context": "Box 23 is Quebec income tax deducted.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-oas-statement-old-security.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. source re-pointed from https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html to the page that prints this figure"
+      }
+    },
+    {
+      "id": "a89769603a1b",
+      "value": "December 31",
+      "context": "A Quebec resident on December 31 reports box 23 on the Quebec return.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-oas-statement-old-security.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. source re-pointed from https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html to the page that prints this figure"
+      }
+    },
+    {
+      "id": "48132f4b37d7",
+      "value": "23",
+      "context": "A Quebec resident on December 31 reports box 23 on the Quebec return.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-oas-statement-old-security.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. source re-pointed from https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html to the page that prints this figure"
+      }
+    },
+    {
+      "id": "88ed4b155836",
+      "value": "23",
+      "context": "A person who was not a Quebec resident enters box 23 on line 43700 of the federal return.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-oas-statement-old-security.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. source re-pointed from https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html to the page that prints this figure"
+      }
+    },
+    {
+      "id": "2f196ff8afbd",
+      "value": "$93,454",
+      "context": "The line 23500 page says you may have to repay all or part of OAS or net federal supplements if a stated income calculation is more than $93,454 for 2025.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "6858ddf47ab6",
+      "value": "22",
+      "context": "The page says recovery tax withheld from 2025 OAS is shown in box 22 of the 2025 T4A(OAS).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "d9fbe46524e1",
+      "value": "22",
+      "context": "Use the Federal Worksheet chart, and claim box 22 on line 43700.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "647a2585eb66",
+      "value": "22",
+      "context": "Can tax be withheld if box 22 is blank?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "fbe6dbe542df",
+      "value": "22",
+      "context": "A blank box 22 means no tax was deducted, not that the benefit is tax-free.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "Canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "f979c2396dc1",
+      "value": "22",
+      "context": "The amount withheld then appears in box 22 and is claimed on line 43700.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-43700-total-income-tax-deducted.html",
+      "sourceName": "Canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "0364f1dcefc0",
+      "value": "20",
+      "context": "Use T4A(P) box 20 for CPP and T4A(OAS) box 18 for OAS.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "illustration amount, labelled in the post"
+      }
+    },
+    {
+      "id": "8e9d714b33f2",
+      "value": "18",
+      "context": "Use T4A(P) box 20 for CPP and T4A(OAS) box 18 for OAS.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "illustration amount, labelled in the post"
+      }
+    },
+    {
+      "id": "50681b04a0a0",
+      "value": "20",
+      "context": "Do not add the CPP component boxes on top of box 20.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "28729a42e448",
+      "value": "14",
+      "context": "T4A(P) box 14 retirement, already in box 20 $9,600",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "illustration amount, labelled in the post"
+      }
+    },
+    {
+      "id": "a373199d8348",
+      "value": "20",
+      "context": "T4A(P) box 14 retirement, already in box 20 $9,600",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "illustration amount, labelled in the post"
+      }
+    },
+    {
+      "id": "833910dcc750",
+      "value": "$9,600",
+      "context": "T4A(P) box 14 retirement, already in box 20 $9,600",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "illustration amount, labelled in the post"
+      }
+    },
+    {
+      "id": "660d444d01c7",
+      "value": "20",
+      "context": "T4A(P) box 20 $9,600",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "illustration amount, labelled in the post"
+      }
+    },
+    {
+      "id": "e3029c193f69",
+      "value": "$9,600",
+      "context": "T4A(P) box 20 $9,600",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "illustration amount, labelled in the post"
+      }
+    },
+    {
+      "id": "f68624d4e25a",
+      "value": "$9,600",
+      "context": "Line 11400 $9,600",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "illustration amount, labelled in the post"
+      }
+    },
+    {
+      "id": "9c634030aa96",
+      "value": "18",
+      "context": "T4A(OAS) box 18 $8,400",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "illustration amount, labelled in the post"
+      }
+    },
+    {
+      "id": "167f4574530e",
+      "value": "$8,400",
+      "context": "T4A(OAS) box 18 $8,400",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "illustration amount, labelled in the post"
+      }
+    },
+    {
+      "id": "0f8f9f4d5506",
+      "value": "22",
+      "context": "T4A(OAS) box 22 $600",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "illustration amount, labelled in the post"
+      }
+    },
+    {
+      "id": "9a307e193cc9",
+      "value": "$600",
+      "context": "T4A(OAS) box 22 $600",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "illustration amount, labelled in the post"
+      }
+    },
+    {
+      "id": "b5c113670f37",
+      "value": "$18,000",
+      "context": "Income from the two slips $18,000",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "recomputed independently on 2026-12-19: 9600 + 8400 = 18000"
+      }
+    },
+    {
+      "id": "31022fcebe50",
+      "value": "$18,000",
+      "context": "$18,000 is $9,600 plus $8,400.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "22567f26d51a",
+      "value": "$9,600",
+      "context": "$18,000 is $9,600 plus $8,400.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "a8b43f35a895",
+      "value": "$8,400",
+      "context": "$18,000 is $9,600 plus $8,400.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "0cc63f5d1572",
+      "value": "14",
+      "context": "Box 14 is not added again.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "fb4baaafc02b",
+      "value": "$600",
+      "context": "The $600 is claimed on line 43700.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "abc09836ac96",
+      "value": "$600",
+      "context": "If that $600 includes OAS recovery tax, it is still claimed on line 43700, and the repayment calculation is done on the worksheet for line 23500.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "3fc9b7f288f3",
+      "value": "14",
+      "context": "Watch out: Adding box 14 to box 20 double-counts the CPP retirement pension.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "e7402790bbc3",
+      "value": "20",
+      "context": "Watch out: Adding box 14 to box 20 double-counts the CPP retirement pension.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "931b5d01faae",
+      "value": "18",
+      "context": "Leaving box 18 of the OAS slip off the return because tax was withheld does the opposite: it omits income.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31400-pension-income-amount.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "7a77596936dc",
+      "value": "20",
+      "context": "Enter CPP box 20 on line 11400, and box 16 on line 11410 if it is filled.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "d5336f635a07",
+      "value": "16",
+      "context": "Enter CPP box 20 on line 11400, and box 16 on line 11410 if it is filled.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "d80816a142a4",
+      "value": "18",
+      "context": "Enter OAS box 18 on line 11300, box 20 on line 23200 if filled, and box 21 on line 14600.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "f9d6bdd13a55",
+      "value": "20",
+      "context": "Enter OAS box 18 on line 11300, box 20 on line 23200 if filled, and box 21 on line 14600.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "45cf5639f818",
+      "value": "21",
+      "context": "Enter OAS box 18 on line 11300, box 20 on line 23200 if filled, and box 21 on line 14600.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "fcec1ac09fe8",
+      "value": "22",
+      "context": "Add both box 22 amounts to line 43700.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "594a3a23d273",
+      "value": "20",
+      "context": "Box 20 used, not the sum of the component boxes.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "facb2e28fc4e",
+      "value": "21",
+      "context": "GIS, if paid, is on the OAS slip in box 21 and is generally deducted again so it is not taxed.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "32414f73c127",
+      "value": "$300",
+      "context": "If $300 or more relates to earlier years, the CRA calculates tax as if those parts had been received in those years, if that is better, and shows the result on the assessment.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "e0039257144d",
+      "value": "20",
+      "context": "Do not subtract CPP contributions from box 20.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "5ed0405fd452",
+      "value": "20",
+      "context": "Post-retirement benefits are already inside box 20.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "9cfa26792151",
+      "value": "19",
+      "context": "If box 19 and box 18 differ, look for an overpayment recovery in box 20 before assuming the slip is wrong.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "c0f676f069a3",
+      "value": "18",
+      "context": "If box 19 and box 18 differ, look for an overpayment recovery in box 20 before assuming the slip is wrong.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "8c26f65b8576",
+      "value": "20",
+      "context": "If box 19 and box 18 differ, look for an overpayment recovery in box 20 before assuming the slip is wrong.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "8450ff92ffb8",
+      "value": "18",
+      "context": "A difference is settled on the assessment, not by changing box 18.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31400-pension-income-amount.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. reclassified as sourced: the live page prints this figure; it is not this page's arithmetic"
+      }
+    },
+    {
+      "id": "e853b46b4ca9",
+      "value": "20",
+      "context": "Where does T4A(P) box 20 go?",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "illustration amount, labelled in the post"
+      }
+    },
+    {
+      "id": "f18b762be7d7",
+      "value": "14",
+      "context": "It already includes boxes 14 through 19.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "1fed72c6688b",
+      "value": "19",
+      "context": "It already includes boxes 14 through 19.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "5c8ad0ef198d",
+      "value": "16",
+      "context": "Box 16 is also entered on line 11410, without being added to income again.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31400-pension-income-amount.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. reclassified as sourced: the live page prints this figure; it is not this page's arithmetic"
+      }
+    },
+    {
+      "id": "7a6bf06e0279",
+      "value": "18",
+      "context": "Where does T4A(OAS) box 18 go?",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "illustration amount, labelled in the post"
+      }
+    },
+    {
+      "id": "1042db7ca529",
+      "value": "22",
+      "context": "Box 22 goes on line 43700.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "80df28550e54",
+      "value": "21",
+      "context": "Box 21, net supplements, goes on line 14600 and may be deducted on line 25000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "fccf311f2677",
+      "value": "22",
+      "context": "What is box 22 on a T4A(OAS)?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "761f4f113311",
+      "value": "22",
+      "context": "For 2025, the line 23500 page says OAS recovery tax withheld is shown in box 22.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "8f7d0f48782d",
+      "value": "$93,454",
+      "context": "The line 23500 page says repayment can apply if the stated income calculation is more than $93,454.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "e70643a9a133",
+      "value": "18",
+      "context": "It is in box 18 and box 20.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    },
+    {
+      "id": "009a41b1bd33",
+      "value": "20",
+      "context": "It is in box 18 and box 20.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
+      }
+    }
+  ]
+}
