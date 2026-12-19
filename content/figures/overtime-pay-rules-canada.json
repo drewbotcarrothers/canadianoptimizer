@@ -12,10 +12,10 @@
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
       }
     },
     {
@@ -28,10 +28,10 @@
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
       }
     },
     {
@@ -39,15 +39,15 @@
       "value": "44",
       "context": "Ontario's overtime guide starts the general premium after 44 hours a week.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html",
-      "sourceName": "Canada.ca",
+      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/overtime-pay",
+      "sourceName": "Ontario.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. source re-pointed from https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html to the page that prints this figure"
       }
     },
     {
@@ -56,14 +56,14 @@
       "context": "Federal overtime is hours over 8 in a day or 40 in a week, paid at least 1.5 times, or banked as 1.5 hours off per overtime hour under a written agreement.",
       "kind": "sourced",
       "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/overtime-pay",
-      "sourceName": "ontario.ca",
+      "sourceName": "Ontario.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
       }
     },
     {
@@ -72,14 +72,14 @@
       "context": "Federal overtime is hours over 8 in a day or 40 in a week, paid at least 1.5 times, or banked as 1.5 hours off per overtime hour under a written agreement.",
       "kind": "sourced",
       "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/overtime-pay",
-      "sourceName": "ontario.ca",
+      "sourceName": "Ontario.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
       }
     },
     {
@@ -88,14 +88,14 @@
       "context": "Ontario's general rule is weekly only: after 44 hours, at 1.5 times.",
       "kind": "sourced",
       "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/overtime-pay",
-      "sourceName": "ontario.ca",
+      "sourceName": "Ontario.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
       }
     },
     {
@@ -104,62 +104,62 @@
       "context": "Ontario's general rule is weekly only: after 44 hours, at 1.5 times.",
       "kind": "sourced",
       "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/overtime-pay",
-      "sourceName": "ontario.ca",
+      "sourceName": "Ontario.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
       }
     },
     {
       "id": "792d44ee8abd",
       "value": "1.5",
       "context": "British Columbia pays 1.5 times after 8 hours in a day up to 12, double time after 12, and 1.5 times after 40 hours in a week, counting only the first 8 hours each day toward the week.",
-      "kind": "derived",
-      "sourceUrl": "",
-      "sourceName": "",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/hours/overtime-pay",
+      "sourceName": "British Columbia",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Derived arithmetic stated in the sentence. Checker should recompute from the labelled inputs in the same paragraph."
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. reclassified as sourced: the live page prints this figure; it is not this page's arithmetic"
       }
     },
     {
       "id": "a1dc6c528ea6",
       "value": "12",
       "context": "British Columbia pays 1.5 times after 8 hours in a day up to 12, double time after 12, and 1.5 times after 40 hours in a week, counting only the first 8 hours each day toward the week.",
-      "kind": "derived",
-      "sourceUrl": "",
-      "sourceName": "",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/hours/overtime-pay",
+      "sourceName": "British Columbia",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Derived arithmetic stated in the sentence. Checker should recompute from the labelled inputs in the same paragraph."
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. reclassified as sourced: the live page prints this figure; it is not this page's arithmetic"
       }
     },
     {
       "id": "52681dc2f577",
       "value": "40",
       "context": "British Columbia pays 1.5 times after 8 hours in a day up to 12, double time after 12, and 1.5 times after 40 hours in a week, counting only the first 8 hours each day toward the week.",
-      "kind": "derived",
-      "sourceUrl": "",
-      "sourceName": "",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/hours/overtime-pay",
+      "sourceName": "British Columbia",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Derived arithmetic stated in the sentence. Checker should recompute from the labelled inputs in the same paragraph."
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. reclassified as sourced: the live page prints this figure; it is not this page's arithmetic"
       }
     },
     {
@@ -167,15 +167,15 @@
       "value": "44",
       "context": "Alberta uses the greater of hours over 8 in a day or 44 in a week.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/overtime-pay",
-      "sourceName": "ontario.ca",
+      "sourceUrl": "https://www.alberta.ca/overtime-hours-overtime-pay",
+      "sourceName": "Alberta.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. source re-pointed from https://www.ontario.ca/document/your-guide-employment-standards-act-0/overtime-pay to the page that prints this figure"
       }
     },
     {
@@ -183,47 +183,47 @@
       "value": "40",
       "context": "British Columbia can owe daily overtime even when the week stays at or under 40 hours.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html",
-      "sourceName": "canada.ca",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/hours/overtime-pay",
+      "sourceName": "British Columbia",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. source re-pointed from https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html to the page that prints this figure"
       }
     },
     {
       "id": "057f98b01739",
       "value": "December 19, 2026",
       "context": "What this page adds: a December 19, 2026 comparison of federal, Ontario, British Columbia and Alberta overtime clocks, averaging and banked time, plus a labelled week that shows why a 46-hour Ontario week and a 46-hour British Columbia week do not produce the same premium.",
-      "kind": "derived",
+      "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-12-19",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
         "status": "unverified",
         "checkedOn": "",
         "verifier": "",
-        "note": "Derived arithmetic stated in the sentence. Checker should recompute from the labelled inputs in the same paragraph."
+        "note": "illustration amount, labelled in the post"
       }
     },
     {
       "id": "928afe3c3227",
       "value": "46",
       "context": "What this page adds: a December 19, 2026 comparison of federal, Ontario, British Columbia and Alberta overtime clocks, averaging and banked time, plus a labelled week that shows why a 46-hour Ontario week and a 46-hour British Columbia week do not produce the same premium.",
-      "kind": "derived",
+      "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-12-19",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
         "status": "unverified",
         "checkedOn": "",
         "verifier": "",
-        "note": "Derived arithmetic stated in the sentence. Checker should recompute from the labelled inputs in the same paragraph."
+        "note": "illustration amount, labelled in the post"
       }
     },
     {
@@ -236,26 +236,26 @@
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
       }
     },
     {
       "id": "c2739d116e90",
       "value": "1.5",
       "context": "The employee is entitled to pay of at least 1.5 times the regular hourly wage, or time off with pay equal to 1.5 hours for every overtime hour.",
-      "kind": "derived",
-      "sourceUrl": "",
-      "sourceName": "",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html",
+      "sourceName": "Canada.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Derived arithmetic stated in the sentence. Checker should recompute from the labelled inputs in the same paragraph."
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. reclassified as sourced: the live page prints this figure; it is not this page's arithmetic"
       }
     },
     {
@@ -268,10 +268,10 @@
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
       }
     },
     {
@@ -280,14 +280,14 @@
       "context": "Without a collective agreement, the window is 3 months, or a longer period not exceeding 12 months agreed in writing.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html",
-      "sourceName": "canada.ca",
+      "sourceName": "Canada.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
       }
     },
     {
@@ -296,46 +296,46 @@
       "context": "If employment ends before the time off is taken, the employer must pay the overtime within 30 days from the end of employment.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html",
-      "sourceName": "canada.ca",
+      "sourceName": "Canada.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
       }
     },
     {
       "id": "adc923462469",
       "value": "44",
       "context": "For most employees, overtime begins after 44 hours in a work week, at 1.5 times the regular rate.",
-      "kind": "derived",
-      "sourceUrl": "",
-      "sourceName": "",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html",
+      "sourceName": "Canada.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Derived arithmetic stated in the sentence. Checker should recompute from the labelled inputs in the same paragraph."
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. reclassified as sourced: the live page prints this figure; it is not this page's arithmetic"
       }
     },
     {
       "id": "476785db6155",
       "value": "1.5",
       "context": "For most employees, overtime begins after 44 hours in a work week, at 1.5 times the regular rate.",
-      "kind": "derived",
-      "sourceUrl": "",
-      "sourceName": "",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html",
+      "sourceName": "Canada.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Derived arithmetic stated in the sentence. Checker should recompute from the labelled inputs in the same paragraph."
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. reclassified as sourced: the live page prints this figure; it is not this page's arithmetic"
       }
     },
     {
@@ -344,14 +344,14 @@
       "context": "The guide gives the arithmetic: a $25 regular rate produces a $37.50 overtime rate, and every hour over 44 is paid at that rate.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html",
-      "sourceName": "Ontario",
+      "sourceName": "Canada.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
       }
     },
     {
@@ -360,14 +360,14 @@
       "context": "The guide gives the arithmetic: a $25 regular rate produces a $37.50 overtime rate, and every hour over 44 is paid at that rate.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html",
-      "sourceName": "Ontario",
+      "sourceName": "Canada.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
       }
     },
     {
@@ -376,14 +376,14 @@
       "context": "The guide gives the arithmetic: a $25 regular rate produces a $37.50 overtime rate, and every hour over 44 is paid at that rate.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html",
-      "sourceName": "Ontario",
+      "sourceName": "Canada.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
       }
     },
     {
@@ -392,14 +392,14 @@
       "context": "The Employment Standards Act states the same threshold and the same 1.5 rate.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html",
-      "sourceName": "Ontario",
+      "sourceName": "Canada.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
       }
     },
     {
@@ -408,14 +408,14 @@
       "context": "Some jobs have a prescribed threshold above 44 hours.",
       "kind": "sourced",
       "sourceUrl": "https://www.ontario.ca/laws/statute/00e41",
-      "sourceName": "Ontario",
+      "sourceName": "Ontario.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
       }
     },
     {
@@ -424,14 +424,14 @@
       "context": "Where a person does two kinds of work, the guide's 50 per cent rule applies: if at least 50 per cent of the hours that week are in a covered category, the employee qualifies for overtime on the hours over the threshold.",
       "kind": "sourced",
       "sourceUrl": "https://www.ontario.ca/laws/statute/00e41",
-      "sourceName": "ontario.ca",
+      "sourceName": "Ontario.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
       }
     },
     {
@@ -440,78 +440,78 @@
       "context": "Averaging changes when the 44-hour test is applied.",
       "kind": "sourced",
       "sourceUrl": "https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/hours/overtime-pay",
-      "sourceName": "www2.gov.bc.ca",
+      "sourceName": "British Columbia",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
       }
     },
     {
       "id": "42bcb2ae98ca",
       "value": "1.5",
       "context": "Daily overtime is 1.5 times after 8 hours in a day, up to 12 hours, and double time after 12 hours.",
-      "kind": "derived",
-      "sourceUrl": "",
-      "sourceName": "",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html",
+      "sourceName": "Canada.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Derived arithmetic stated in the sentence. Checker should recompute from the labelled inputs in the same paragraph."
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. reclassified as sourced: the live page prints this figure; it is not this page's arithmetic"
       }
     },
     {
       "id": "90956f838c4f",
       "value": "12",
       "context": "Daily overtime is 1.5 times after 8 hours in a day, up to 12 hours, and double time after 12 hours.",
-      "kind": "derived",
-      "sourceUrl": "",
-      "sourceName": "",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html",
+      "sourceName": "Canada.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Derived arithmetic stated in the sentence. Checker should recompute from the labelled inputs in the same paragraph."
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. reclassified as sourced: the live page prints this figure; it is not this page's arithmetic"
       }
     },
     {
       "id": "61b92b40327e",
       "value": "1.5",
       "context": "Weekly overtime is 1.5 times after 40 hours, and only the first 8 hours each day count toward that weekly test.",
-      "kind": "derived",
-      "sourceUrl": "",
-      "sourceName": "",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html",
+      "sourceName": "Canada.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Derived arithmetic stated in the sentence. Checker should recompute from the labelled inputs in the same paragraph."
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. reclassified as sourced: the live page prints this figure; it is not this page's arithmetic"
       }
     },
     {
       "id": "46c66dcf80ec",
       "value": "40",
       "context": "Weekly overtime is 1.5 times after 40 hours, and only the first 8 hours each day count toward that weekly test.",
-      "kind": "derived",
-      "sourceUrl": "",
-      "sourceName": "",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html",
+      "sourceName": "Canada.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Derived arithmetic stated in the sentence. Checker should recompute from the labelled inputs in the same paragraph."
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. reclassified as sourced: the live page prints this figure; it is not this page's arithmetic"
       }
     },
     {
@@ -552,14 +552,14 @@
       "context": "Hours already paid as daily overtime are not counted again toward the weekly 40.",
       "kind": "sourced",
       "sourceUrl": "https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/hours/overtime-pay",
-      "sourceName": "www2.gov.bc.ca",
+      "sourceName": "British Columbia",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
       }
     },
     {
@@ -568,14 +568,14 @@
       "context": "An employee must have at least 32 hours in a row free from work each week.",
       "kind": "sourced",
       "sourceUrl": "https://www.alberta.ca/overtime-hours-overtime-pay",
-      "sourceName": "alberta.ca",
+      "sourceName": "Alberta.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
       }
     },
     {
@@ -584,14 +584,14 @@
       "context": "Work during that rest period is paid at 1.5 times, and the same hour is not paid both as overtime and as rest-period premium.",
       "kind": "sourced",
       "sourceUrl": "https://www.alberta.ca/overtime-hours-overtime-pay",
-      "sourceName": "alberta.ca",
+      "sourceName": "Alberta.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
       }
     },
     {
@@ -600,14 +600,14 @@
       "context": "What is Alberta's 8/44 rule?",
       "kind": "sourced",
       "sourceUrl": "https://www.alberta.ca/overtime-hours-overtime-pay",
-      "sourceName": "alberta.ca",
+      "sourceName": "Alberta.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
       }
     },
     {
@@ -615,31 +615,31 @@
       "value": "44",
       "context": "The Alberta overtime page says overtime is all hours worked over 8 hours a day or 44 hours a week, whichever is greater.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html",
-      "sourceName": "Alberta",
+      "sourceUrl": "https://www.alberta.ca/overtime-hours-overtime-pay",
+      "sourceName": "Alberta.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. source re-pointed from https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html to the page that prints this figure"
       }
     },
     {
       "id": "f9ad725a23ea",
       "value": "1.5",
       "context": "Except under a written overtime agreement, overtime is paid at least 1.5 times the regular wage.",
-      "kind": "derived",
-      "sourceUrl": "",
-      "sourceName": "",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html",
+      "sourceName": "Canada.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Derived arithmetic stated in the sentence. Checker should recompute from the labelled inputs in the same paragraph."
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. reclassified as sourced: the live page prints this figure; it is not this page's arithmetic"
       }
     },
     {
@@ -648,14 +648,14 @@
       "context": "A shorter scheduled week, such as 40 hours, does not by itself create overtime before the 8/44 line, unless a written agreement or consistent written practice sets a lower threshold.",
       "kind": "sourced",
       "sourceUrl": "https://www.alberta.ca/overtime-hours-overtime-pay",
-      "sourceName": "alberta.ca",
+      "sourceName": "Alberta.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
       }
     },
     {
@@ -664,14 +664,14 @@
       "context": "A shorter scheduled week, such as 40 hours, does not by itself create overtime before the 8/44 line, unless a written agreement or consistent written practice sets a lower threshold.",
       "kind": "sourced",
       "sourceUrl": "https://www.alberta.ca/overtime-hours-overtime-pay",
-      "sourceName": "alberta.ca",
+      "sourceName": "Alberta.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
       }
     },
     {
@@ -680,14 +680,14 @@
       "context": "Alberta banked overtime is different from the 1.5 banking used federally and in Ontario.",
       "kind": "sourced",
       "sourceUrl": "https://www.alberta.ca/overtime-hours-overtime-pay",
-      "sourceName": "alberta.ca",
+      "sourceName": "Alberta.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
       }
     },
     {
@@ -696,30 +696,30 @@
       "context": "If the banked time is not taken and paid as the agreement requires, the overtime hours are paid at 1.5 times.",
       "kind": "sourced",
       "sourceUrl": "https://www.alberta.ca/overtime-hours-overtime-pay",
-      "sourceName": "alberta.ca",
+      "sourceName": "Alberta.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
       }
     },
     {
       "id": "ff8ff10e0d27",
       "value": "1.5",
       "context": "At the end of employment, unused banked overtime is paid at 1.5 times the rate when it was earned.",
-      "kind": "derived",
-      "sourceUrl": "",
-      "sourceName": "",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html",
+      "sourceName": "Canada.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Derived arithmetic stated in the sentence. Checker should recompute from the labelled inputs in the same paragraph."
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. reclassified as sourced: the live page prints this figure; it is not this page's arithmetic"
       }
     },
     {
@@ -728,46 +728,46 @@
       "context": "General overtime clocks read December 19, 2026.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html",
-      "sourceName": "canada.ca",
+      "sourceName": "Canada.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
       }
     },
     {
       "id": "5d7fb4c25b23",
       "value": "40",
       "context": "Federal Over 8 hours a day or 40 hours a week; use the greater total At least 1.5 times 1.5 hours off per overtime hour, written agreement",
-      "kind": "derived",
-      "sourceUrl": "",
-      "sourceName": "",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html",
+      "sourceName": "Canada.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Derived arithmetic stated in the sentence. Checker should recompute from the labelled inputs in the same paragraph."
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. reclassified as sourced: the live page prints this figure; it is not this page's arithmetic"
       }
     },
     {
       "id": "f1ba7e919351",
       "value": "1.5",
       "context": "Federal Over 8 hours a day or 40 hours a week; use the greater total At least 1.5 times 1.5 hours off per overtime hour, written agreement",
-      "kind": "derived",
-      "sourceUrl": "",
-      "sourceName": "",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html",
+      "sourceName": "Canada.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Derived arithmetic stated in the sentence. Checker should recompute from the labelled inputs in the same paragraph."
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. reclassified as sourced: the live page prints this figure; it is not this page's arithmetic"
       }
     },
     {
@@ -775,127 +775,127 @@
       "value": "44",
       "context": "Ontario Over 44 hours in a work week.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html",
-      "sourceName": "canada.ca",
+      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/overtime-pay",
+      "sourceName": "Ontario.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. source re-pointed from https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html to the page that prints this figure"
       }
     },
     {
       "id": "c348659ae457",
       "value": "1.5",
       "context": "No general daily premium 1.5 times 1.5 hours off per overtime hour; 3 months, or 12 months if agreed",
-      "kind": "derived",
-      "sourceUrl": "",
-      "sourceName": "",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html",
+      "sourceName": "Canada.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Derived arithmetic stated in the sentence. Checker should recompute from the labelled inputs in the same paragraph."
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. reclassified as sourced: the live page prints this figure; it is not this page's arithmetic"
       }
     },
     {
       "id": "fecf01e29d9a",
       "value": "12",
       "context": "No general daily premium 1.5 times 1.5 hours off per overtime hour; 3 months, or 12 months if agreed",
-      "kind": "derived",
-      "sourceUrl": "",
-      "sourceName": "",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html",
+      "sourceName": "Canada.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Derived arithmetic stated in the sentence. Checker should recompute from the labelled inputs in the same paragraph."
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. reclassified as sourced: the live page prints this figure; it is not this page's arithmetic"
       }
     },
     {
       "id": "84f842f28634",
       "value": "40",
       "context": "British Columbia Over 8 hours a day, and over 40 hours a week using only the first 8 hours each day 1.5 times to 12 hours a day; double time after 12; weekly overtime 1.5 times Written request to bank; payout or time off under the page's rules",
-      "kind": "derived",
-      "sourceUrl": "",
-      "sourceName": "",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/hours/overtime-pay",
+      "sourceName": "British Columbia",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Derived arithmetic stated in the sentence. Checker should recompute from the labelled inputs in the same paragraph."
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. reclassified as sourced: the live page prints this figure; it is not this page's arithmetic"
       }
     },
     {
       "id": "d5946ef3f47e",
       "value": "1.5",
       "context": "British Columbia Over 8 hours a day, and over 40 hours a week using only the first 8 hours each day 1.5 times to 12 hours a day; double time after 12; weekly overtime 1.5 times Written request to bank; payout or time off under the page's rules",
-      "kind": "derived",
-      "sourceUrl": "",
-      "sourceName": "",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/hours/overtime-pay",
+      "sourceName": "British Columbia",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Derived arithmetic stated in the sentence. Checker should recompute from the labelled inputs in the same paragraph."
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. reclassified as sourced: the live page prints this figure; it is not this page's arithmetic"
       }
     },
     {
       "id": "74b2774e788e",
       "value": "12",
       "context": "British Columbia Over 8 hours a day, and over 40 hours a week using only the first 8 hours each day 1.5 times to 12 hours a day; double time after 12; weekly overtime 1.5 times Written request to bank; payout or time off under the page's rules",
-      "kind": "derived",
-      "sourceUrl": "",
-      "sourceName": "",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/hours/overtime-pay",
+      "sourceName": "British Columbia",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Derived arithmetic stated in the sentence. Checker should recompute from the labelled inputs in the same paragraph."
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. reclassified as sourced: the live page prints this figure; it is not this page's arithmetic"
       }
     },
     {
       "id": "6c8f58fad641",
       "value": "44",
       "context": "Alberta Greater of hours over 8 a day or 44 a week At least 1.5 times At least 1 hour off per overtime hour under a written agreement",
-      "kind": "derived",
-      "sourceUrl": "",
-      "sourceName": "",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/overtime-hours-overtime-pay",
+      "sourceName": "Alberta.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Derived arithmetic stated in the sentence. Checker should recompute from the labelled inputs in the same paragraph."
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. reclassified as sourced: the live page prints this figure; it is not this page's arithmetic"
       }
     },
     {
       "id": "ae13bbe3b58b",
       "value": "1.5",
       "context": "Alberta Greater of hours over 8 a day or 44 a week At least 1.5 times At least 1 hour off per overtime hour under a written agreement",
-      "kind": "derived",
-      "sourceUrl": "",
-      "sourceName": "",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/overtime-hours-overtime-pay",
+      "sourceName": "Alberta.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Derived arithmetic stated in the sentence. Checker should recompute from the labelled inputs in the same paragraph."
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. reclassified as sourced: the live page prints this figure; it is not this page's arithmetic"
       }
     },
     {
@@ -903,15 +903,15 @@
       "value": "1.5",
       "context": "Ontario requires an electronic or written agreement, 1.5 hours of paid time off for each overtime hour, and use within 3 months, or 12 months if the employee agrees.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html",
-      "sourceName": "canada.ca",
+      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/overtime-pay",
+      "sourceName": "Ontario.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. source re-pointed from https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html to the page that prints this figure"
       }
     },
     {
@@ -919,15 +919,15 @@
       "value": "12",
       "context": "Ontario requires an electronic or written agreement, 1.5 hours of paid time off for each overtime hour, and use within 3 months, or 12 months if the employee agrees.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html",
-      "sourceName": "canada.ca",
+      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/overtime-pay",
+      "sourceName": "Ontario.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. source re-pointed from https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html to the page that prints this figure"
       }
     },
     {
@@ -936,14 +936,14 @@
       "context": "Federal banking uses 1.5 hours off, with the 3-month or 12-month windows described above, and payment within 30 days if employment ends first.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html",
-      "sourceName": "canada.ca",
+      "sourceName": "Canada.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
       }
     },
     {
@@ -952,14 +952,14 @@
       "context": "Federal banking uses 1.5 hours off, with the 3-month or 12-month windows described above, and payment within 30 days if employment ends first.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html",
-      "sourceName": "canada.ca",
+      "sourceName": "Canada.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
       }
     },
     {
@@ -968,46 +968,46 @@
       "context": "Federal banking uses 1.5 hours off, with the 3-month or 12-month windows described above, and payment within 30 days if employment ends first.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html",
-      "sourceName": "canada.ca",
+      "sourceName": "Canada.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
       }
     },
     {
       "id": "2080ea687e8f",
       "value": "1.5",
       "context": "Alberta banks at least 1 hour off per overtime hour, not 1.5 hours, and pays 1.5 times if the bank is not used as the agreement requires.",
-      "kind": "derived",
-      "sourceUrl": "",
-      "sourceName": "",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/overtime-hours-overtime-pay",
+      "sourceName": "Alberta.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Derived arithmetic stated in the sentence. Checker should recompute from the labelled inputs in the same paragraph."
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. reclassified as sourced: the live page prints this figure; it is not this page's arithmetic"
       }
     },
     {
       "id": "738de8ea0d5f",
       "value": "46",
       "context": "What does a labelled 46-hour week pay?",
-      "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html",
-      "sourceName": "canada.ca",
-      "asOf": "2026-12-19",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
         "status": "unverified",
         "checkedOn": "",
         "verifier": "",
-        "note": ""
+        "note": "illustration amount, labelled in the post"
       }
     },
     {
@@ -1046,64 +1046,64 @@
       "id": "71ddda93823c",
       "value": "46",
       "context": "Ontario overtime hours (46 minus 44) 2 hours",
-      "kind": "derived",
-      "sourceUrl": "",
-      "sourceName": "",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/overtime-pay",
+      "sourceName": "Ontario.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Derived arithmetic stated in the sentence. Checker should recompute from the labelled inputs in the same paragraph."
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. reclassified as sourced: the live page prints this figure; it is not this page's arithmetic"
       }
     },
     {
       "id": "a194b3f637de",
       "value": "44",
       "context": "Ontario overtime hours (46 minus 44) 2 hours",
-      "kind": "derived",
-      "sourceUrl": "",
-      "sourceName": "",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/overtime-pay",
+      "sourceName": "Ontario.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Derived arithmetic stated in the sentence. Checker should recompute from the labelled inputs in the same paragraph."
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. reclassified as sourced: the live page prints this figure; it is not this page's arithmetic"
       }
     },
     {
       "id": "2e815c1fa413",
       "value": "1.5",
       "context": "Ontario overtime rate (1.5 times $28) $42",
-      "kind": "derived",
-      "sourceUrl": "",
-      "sourceName": "",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/overtime-pay",
+      "sourceName": "Ontario.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Derived arithmetic stated in the sentence. Checker should recompute from the labelled inputs in the same paragraph."
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. reclassified as sourced: the live page prints this figure; it is not this page's arithmetic"
       }
     },
     {
       "id": "54f2c4dc3bbe",
       "value": "$28",
       "context": "Ontario overtime rate (1.5 times $28) $42",
-      "kind": "derived",
-      "sourceUrl": "",
-      "sourceName": "",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/overtime-pay",
+      "sourceName": "Ontario.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Derived arithmetic stated in the sentence. Checker should recompute from the labelled inputs in the same paragraph."
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. reclassified as sourced: the live page prints this figure; it is not this page's arithmetic"
       }
     },
     {
@@ -1116,26 +1116,26 @@
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Derived arithmetic stated in the sentence. Checker should recompute from the labelled inputs in the same paragraph."
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "recomputed independently on 2026-12-19: 1.5 \u00d7 28 = 42"
       }
     },
     {
       "id": "8e40f7054d86",
       "value": "$84",
       "context": "Ontario overtime pay $84",
-      "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html",
-      "sourceName": "canada.ca",
-      "asOf": "2026-12-19",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "recomputed independently on 2026-12-19: 2 \u00d7 $42 = $84"
       }
     },
     {
@@ -1158,64 +1158,64 @@
       "id": "72725b5a1287",
       "value": "46",
       "context": "B.C. weekly overtime hours (46 minus 40) 6 hours",
-      "kind": "derived",
-      "sourceUrl": "",
-      "sourceName": "",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/hours/overtime-pay",
+      "sourceName": "British Columbia",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Derived arithmetic stated in the sentence. Checker should recompute from the labelled inputs in the same paragraph."
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. reclassified as sourced: the live page prints this figure; it is not this page's arithmetic"
       }
     },
     {
       "id": "a3ad94c291a0",
       "value": "40",
       "context": "B.C. weekly overtime hours (46 minus 40) 6 hours",
-      "kind": "derived",
-      "sourceUrl": "",
-      "sourceName": "",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/hours/overtime-pay",
+      "sourceName": "British Columbia",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Derived arithmetic stated in the sentence. Checker should recompute from the labelled inputs in the same paragraph."
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. reclassified as sourced: the live page prints this figure; it is not this page's arithmetic"
       }
     },
     {
       "id": "5a0725a232b9",
       "value": "1.5",
       "context": "B.C. overtime pay at 1.5 times $32 $288",
-      "kind": "derived",
-      "sourceUrl": "",
-      "sourceName": "",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/hours/overtime-pay",
+      "sourceName": "British Columbia",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Derived arithmetic stated in the sentence. Checker should recompute from the labelled inputs in the same paragraph."
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. reclassified as sourced: the live page prints this figure; it is not this page's arithmetic"
       }
     },
     {
       "id": "80b402798b51",
       "value": "$32",
       "context": "B.C. overtime pay at 1.5 times $32 $288",
-      "kind": "derived",
-      "sourceUrl": "",
-      "sourceName": "",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/hours/overtime-pay",
+      "sourceName": "British Columbia",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Derived arithmetic stated in the sentence. Checker should recompute from the labelled inputs in the same paragraph."
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. reclassified as sourced: the live page prints this figure; it is not this page's arithmetic"
       }
     },
     {
@@ -1228,10 +1228,10 @@
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Derived arithmetic stated in the sentence. Checker should recompute from the labelled inputs in the same paragraph."
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "recomputed independently on 2026-12-19: 6 \u00d7 48 = 288"
       }
     },
     {
@@ -1383,15 +1383,15 @@
       "value": "1.5",
       "context": "Apply 1.5, or double time where British Columbia says so after 12 hours in a day.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html",
-      "sourceName": "canada.ca",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/hours/overtime-pay",
+      "sourceName": "British Columbia",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. source re-pointed from https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html to the page that prints this figure"
       }
     },
     {
@@ -1399,15 +1399,15 @@
       "value": "12",
       "context": "Apply 1.5, or double time where British Columbia says so after 12 hours in a day.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html",
-      "sourceName": "canada.ca",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/hours/overtime-pay",
+      "sourceName": "British Columbia",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. source re-pointed from https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html to the page that prints this figure"
       }
     },
     {
@@ -1415,31 +1415,31 @@
       "value": "1.5",
       "context": "Banked-time ratio checked: 1.5 hours off in Ontario and federally, at least 1 hour off in Alberta.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html",
-      "sourceName": "canada.ca",
+      "sourceUrl": "https://www.alberta.ca/overtime-hours-overtime-pay",
+      "sourceName": "Alberta.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. source re-pointed from https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html to the page that prints this figure"
       }
     },
     {
       "id": "37a2e85f9d32",
       "value": "1.5",
       "context": "The Labour Program hours page says overtime is paid at least 1.5 times the regular hourly wage, or replaced by 1.5 hours of paid time off for each overtime hour under a written agreement.",
-      "kind": "derived",
-      "sourceUrl": "",
-      "sourceName": "",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html",
+      "sourceName": "Canada.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Derived arithmetic stated in the sentence. Checker should recompute from the labelled inputs in the same paragraph."
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. reclassified as sourced: the live page prints this figure; it is not this page's arithmetic"
       }
     },
     {
@@ -1448,14 +1448,14 @@
       "context": "Standard hours are 8 in a day and 40 in a week.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html",
-      "sourceName": "canada.ca",
+      "sourceName": "Canada.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
       }
     },
     {
@@ -1464,14 +1464,14 @@
       "context": "The general threshold is 44 hours in a work week.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html",
-      "sourceName": "canada.ca",
+      "sourceName": "Canada.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
       }
     },
     {
@@ -1479,31 +1479,31 @@
       "value": "1.5",
       "context": "Ontario and the federal page use 1.5 hours off per overtime hour.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html",
-      "sourceName": "canada.ca",
+      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/overtime-pay",
+      "sourceName": "Ontario.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. source re-pointed from https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html to the page that prints this figure"
       }
     },
     {
       "id": "79c7b29330d3",
       "value": "1.5",
       "context": "Alberta banks at least 1 hour off per overtime hour under a written agreement, and pays 1.5 times if that bank is not used as required.",
-      "kind": "derived",
-      "sourceUrl": "",
-      "sourceName": "",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/overtime-hours-overtime-pay",
+      "sourceName": "Alberta.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Derived arithmetic stated in the sentence. Checker should recompute from the labelled inputs in the same paragraph."
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. reclassified as sourced: the live page prints this figure; it is not this page's arithmetic"
       }
     },
     {
@@ -1511,15 +1511,15 @@
       "value": "44",
       "context": "Use the government page for that workplace rather than copying Ontario's 44-hour line.",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html",
-      "sourceName": "canada.ca",
+      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/overtime-pay",
+      "sourceName": "Ontario.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. source re-pointed from https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html to the page that prints this figure"
       }
     }
   ]

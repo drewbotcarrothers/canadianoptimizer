@@ -5,7 +5,7 @@ const HUB = '/category/taxes/forms-slips/';
 const T3 = 'https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t3-statement-trust-income-allocations-designations-slip-information-individuals.html';
 const SLIP = 'https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t3/t3-26e.pdf';
 const GUIDE = 'https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4013/t3-trust-guide.html';
-const WHEN = 'https://www.canada.ca/en/revenue-agency/services/tax/trust-administrators/t3-return/when-file-your-t3-return.html';
+const WHEN = 'https://www.canada.ca/en/revenue-agency/services/tax/trust-administrators/t3-return/filing-trust-return/when-file.html';
 const SLIPS = 'https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips.html';
 const TIP = 'https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2026/tax-slips-what-they-are-where-find-why-waiting-can-help-avoid-mistakes.html';
 

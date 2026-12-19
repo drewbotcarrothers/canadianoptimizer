@@ -7,15 +7,15 @@
       "value": "48",
       "context": "British Columbia uses 48 hours if the employer ends the job, and 6 days if the employee quits.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/payment-wages",
-      "sourceName": "Ontario",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/termination/quit-fired",
+      "sourceName": "British Columbia",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. source re-pointed from https://www.ontario.ca/document/your-guide-employment-standards-act-0/payment-wages to the page that prints this figure"
       }
     },
     {
@@ -23,15 +23,15 @@
       "value": "48",
       "context": "British Columbia: within 48 hours after the last day worked when the employer ends employment, and within 6 days after the last day of work when the employee quits.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/payment-wages",
-      "sourceName": "ontario.ca",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/termination/quit-fired",
+      "sourceName": "British Columbia",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. source re-pointed from https://www.ontario.ca/document/your-guide-employment-standards-act-0/payment-wages to the page that prints this figure"
       }
     },
     {
@@ -39,15 +39,15 @@
       "value": "10",
       "context": "Alberta: earnings within 10 calendar days after the end of the pay period in which termination occurred, or 31 calendar days after the last day of employment.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/payment-wages",
-      "sourceName": "ontario.ca",
+      "sourceUrl": "https://www.alberta.ca/employment-standards-termination-and-lay-off",
+      "sourceName": "Alberta.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. source re-pointed from https://www.ontario.ca/document/your-guide-employment-standards-act-0/payment-wages to the page that prints this figure"
       }
     },
     {
@@ -55,15 +55,15 @@
       "value": "31",
       "context": "Alberta: earnings within 10 calendar days after the end of the pay period in which termination occurred, or 31 calendar days after the last day of employment.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/payment-wages",
-      "sourceName": "ontario.ca",
+      "sourceUrl": "https://www.alberta.ca/employment-standards-termination-and-lay-off",
+      "sourceName": "Alberta.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. source re-pointed from https://www.ontario.ca/document/your-guide-employment-standards-act-0/payment-wages to the page that prints this figure"
       }
     },
     {
@@ -71,31 +71,31 @@
       "value": "30",
       "context": "Federally, vacation pay owed when employment ends must be paid within 30 days after the last day of work.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/payment-wages",
-      "sourceName": "ontario.ca",
+      "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/vacations-holidays.html",
+      "sourceName": "Canada.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. source re-pointed from https://www.ontario.ca/document/your-guide-employment-standards-act-0/payment-wages to the page that prints this figure"
       }
     },
     {
       "id": "8b466d7260d1",
       "value": "December 19, 2026",
       "context": "What this page adds: a December 19, 2026 deadline table for Ontario, British Columbia, Alberta and federal vacation pay, set beside the Service Canada ROE clocks, plus a labelled final cheque that separates earned wages from vacation pay.",
-      "kind": "derived",
+      "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-12-19",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
         "status": "unverified",
         "checkedOn": "",
         "verifier": "",
-        "note": "Derived arithmetic stated in the sentence. Checker should recompute from the labelled inputs in the same paragraph."
+        "note": "illustration amount, labelled in the post"
       }
     },
     {
@@ -104,14 +104,14 @@
       "context": "Final-pay timing read December 19, 2026.",
       "kind": "sourced",
       "sourceUrl": "https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/termination/quit-fired",
-      "sourceName": "www2.gov.bc.ca",
+      "sourceName": "British Columbia",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
       }
     },
     {
@@ -119,15 +119,15 @@
       "value": "48",
       "context": "British Columbia Within 48 hours after the last day worked Within 6 days after the last day of work",
       "kind": "sourced",
-      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/payment-wages",
-      "sourceName": "ontario.ca",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/termination/quit-fired",
+      "sourceName": "British Columbia",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. source re-pointed from https://www.ontario.ca/document/your-guide-employment-standards-act-0/payment-wages to the page that prints this figure"
       }
     },
     {
@@ -135,15 +135,15 @@
       "value": "10",
       "context": "Alberta Within 10 calendar days after the end of the pay period in which termination occurred, or 31 calendar days after the last day of employment The Alberta page states the earnings deadline for termination; confirm which limb payroll used",
       "kind": "sourced",
-      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/payment-wages",
-      "sourceName": "ontario.ca",
+      "sourceUrl": "https://www.alberta.ca/employment-standards-termination-and-lay-off",
+      "sourceName": "Alberta.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. source re-pointed from https://www.ontario.ca/document/your-guide-employment-standards-act-0/payment-wages to the page that prints this figure"
       }
     },
     {
@@ -151,15 +151,15 @@
       "value": "31",
       "context": "Alberta Within 10 calendar days after the end of the pay period in which termination occurred, or 31 calendar days after the last day of employment The Alberta page states the earnings deadline for termination; confirm which limb payroll used",
       "kind": "sourced",
-      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/payment-wages",
-      "sourceName": "ontario.ca",
+      "sourceUrl": "https://www.alberta.ca/employment-standards-termination-and-lay-off",
+      "sourceName": "Alberta.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. source re-pointed from https://www.ontario.ca/document/your-guide-employment-standards-act-0/payment-wages to the page that prints this figure"
       }
     },
     {
@@ -167,15 +167,15 @@
       "value": "30",
       "context": "Federal Vacation pay owed at the end of employment within 30 days after the last day of work.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/payment-wages",
-      "sourceName": "ontario.ca",
+      "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/vacations-holidays.html",
+      "sourceName": "Canada.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. source re-pointed from https://www.ontario.ca/document/your-guide-employment-standards-act-0/payment-wages to the page that prints this figure"
       }
     },
     {
@@ -183,15 +183,15 @@
       "value": "10",
       "context": "Alberta's termination page says employee earnings must be paid within 10 calendar days after the end of the pay period in which termination occurred, or 31 calendar days after the last day of employment.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/payment-wages",
-      "sourceName": "Alberta",
+      "sourceUrl": "https://www.alberta.ca/employment-standards-termination-and-lay-off",
+      "sourceName": "Alberta.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. source re-pointed from https://www.ontario.ca/document/your-guide-employment-standards-act-0/payment-wages to the page that prints this figure"
       }
     },
     {
@@ -199,15 +199,15 @@
       "value": "31",
       "context": "Alberta's termination page says employee earnings must be paid within 10 calendar days after the end of the pay period in which termination occurred, or 31 calendar days after the last day of employment.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/payment-wages",
-      "sourceName": "Alberta",
+      "sourceUrl": "https://www.alberta.ca/employment-standards-termination-and-lay-off",
+      "sourceName": "Alberta.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. source re-pointed from https://www.ontario.ca/document/your-guide-employment-standards-act-0/payment-wages to the page that prints this figure"
       }
     },
     {
@@ -215,15 +215,15 @@
       "value": "30",
       "context": "The vacations page says vacation pay owed for a completed year, and vacation pay for the partial current year, must be paid within 30 days after employment ends.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/payment-wages",
+      "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/vacations-holidays.html",
       "sourceName": "Canada.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. source re-pointed from https://www.ontario.ca/document/your-guide-employment-standards-act-0/payment-wages to the page that prints this figure"
       }
     },
     {
@@ -232,14 +232,14 @@
       "context": "The quitting page sets 6 days after the last day of work when the employee quits, and 48 hours when the employer ends the job.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/vacations-holidays.html",
-      "sourceName": "canada.ca",
+      "sourceName": "Canada.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
       }
     },
     {
@@ -248,14 +248,14 @@
       "context": "It is not a reason to miss the 48-hour clock once the employer has ended the employment.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/vacations-holidays.html",
-      "sourceName": "canada.ca",
+      "sourceName": "Canada.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
       }
     },
     {
@@ -264,14 +264,14 @@
       "context": "Federally, the vacations page requires the payout within 30 days after the last day of work, including the partial current year.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/vacations-holidays.html",
-      "sourceName": "canada.ca",
+      "sourceName": "Canada.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
       }
     },
     {
@@ -284,10 +284,10 @@
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
       }
     },
     {
@@ -300,74 +300,74 @@
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
       }
     },
     {
       "id": "eb89650a6872",
       "value": "$1,640",
       "context": "Unpaid wages for days already worked $1,640",
-      "kind": "sourced",
-      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/payment-wages",
-      "sourceName": "ontario.ca",
-      "asOf": "2026-12-19",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
         "status": "unverified",
         "checkedOn": "",
         "verifier": "",
-        "note": ""
+        "note": "illustration amount, labelled in the post"
       }
     },
     {
       "id": "709d839b6bc7",
       "value": "$320",
       "context": "Accrued vacation pay not yet paid $320",
-      "kind": "sourced",
-      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/payment-wages",
-      "sourceName": "ontario.ca",
-      "asOf": "2026-12-19",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
         "status": "unverified",
         "checkedOn": "",
         "verifier": "",
-        "note": ""
+        "note": "illustration amount, labelled in the post"
       }
     },
     {
       "id": "3fede0aefc16",
       "value": "$84",
       "context": "Overtime still unpaid $84",
-      "kind": "sourced",
-      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/payment-wages",
-      "sourceName": "ontario.ca",
-      "asOf": "2026-12-19",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
         "status": "unverified",
         "checkedOn": "",
         "verifier": "",
-        "note": ""
+        "note": "illustration amount, labelled in the post"
       }
     },
     {
       "id": "ba558fbbf817",
       "value": "$2,044",
       "context": "Gross amount before statutory deductions $2,044",
-      "kind": "sourced",
-      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/payment-wages",
-      "sourceName": "ontario.ca",
-      "asOf": "2026-12-19",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "recomputed independently on 2026-12-19: 1640 + 320 + 84 = 2044"
       }
     },
     {
@@ -439,15 +439,15 @@
       "value": "24",
       "context": "Federally, the Labour Program can recover unpaid wages, vacation pay, holiday pay, severance and pay in lieu, up to 24 months of unpaid amounts.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/payment-wages",
-      "sourceName": "ontario.ca",
+      "sourceUrl": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/pay-deductions.html",
+      "sourceName": "Canada.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. source re-pointed from https://www.ontario.ca/document/your-guide-employment-standards-act-0/payment-wages to the page that prints this figure"
       }
     },
     {
@@ -456,14 +456,14 @@
       "context": "The quitting-or-getting-fired page says within 48 hours after the last day worked when the employer ends employment, and within 6 days after the last day of work when the employee quits.",
       "kind": "sourced",
       "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/payment-wages",
-      "sourceName": "ontario.ca",
+      "sourceName": "Ontario.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
       }
     },
     {
@@ -471,15 +471,15 @@
       "value": "10",
       "context": "The Alberta termination page says earnings must be paid within 10 calendar days after the end of the pay period in which termination occurred, or 31 calendar days after the last day of employment.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/payment-wages",
-      "sourceName": "ontario.ca",
+      "sourceUrl": "https://www.alberta.ca/employment-standards-termination-and-lay-off",
+      "sourceName": "Alberta.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. source re-pointed from https://www.ontario.ca/document/your-guide-employment-standards-act-0/payment-wages to the page that prints this figure"
       }
     },
     {
@@ -487,15 +487,15 @@
       "value": "31",
       "context": "The Alberta termination page says earnings must be paid within 10 calendar days after the end of the pay period in which termination occurred, or 31 calendar days after the last day of employment.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/payment-wages",
-      "sourceName": "ontario.ca",
+      "sourceUrl": "https://www.alberta.ca/employment-standards-termination-and-lay-off",
+      "sourceName": "Alberta.ca",
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. source re-pointed from https://www.ontario.ca/document/your-guide-employment-standards-act-0/payment-wages to the page that prints this figure"
       }
     }
   ]

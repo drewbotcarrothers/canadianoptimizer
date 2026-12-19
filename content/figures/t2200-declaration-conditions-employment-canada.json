@@ -12,26 +12,26 @@
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
       }
     },
     {
       "id": "1f5aab4b276a",
       "value": "December 19, 2026",
       "context": "What this page adds: a December 19, 2026 walkthrough of the 2025 T2200 questions, the T777 link to line 22900, and the archived status of T2200S, plus a labelled claim that keeps a reimbursed amount out of the deduction.",
-      "kind": "derived",
+      "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-12-19",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
         "status": "unverified",
         "checkedOn": "",
         "verifier": "",
-        "note": "Derived arithmetic stated in the sentence. Checker should recompute from the labelled inputs in the same paragraph."
+        "note": "illustration amount, labelled in the post"
       }
     },
     {
@@ -44,10 +44,10 @@
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
       }
     },
     {
@@ -60,58 +60,58 @@
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
       }
     },
     {
       "id": "87a2ce4415a6",
       "value": "$420",
       "context": "Supplies the contract required $420",
-      "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/t2200s.html",
-      "sourceName": "canada.ca",
-      "asOf": "2026-12-19",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
         "status": "unverified",
         "checkedOn": "",
         "verifier": "",
-        "note": ""
+        "note": "illustration amount, labelled in the post"
       }
     },
     {
       "id": "0f3b92fdc0ec",
       "value": "$120",
       "context": "Employer reimbursement $120",
-      "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/t2200.html",
-      "sourceName": "canada.ca",
-      "asOf": "2026-12-19",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
         "status": "unverified",
         "checkedOn": "",
         "verifier": "",
-        "note": ""
+        "note": "illustration amount, labelled in the post"
       }
     },
     {
       "id": "0d2b57da82c1",
       "value": "$300",
       "context": "Unreimbursed supplies $300",
-      "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/t2200.html",
-      "sourceName": "canada.ca",
-      "asOf": "2026-12-19",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "recomputed independently on 2026-12-19: 420 \u2212 120 = 300"
       }
     },
     {
@@ -252,10 +252,10 @@
       "asOf": "2026-12-19",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-19",
+        "verifier": "fresh source checker 2026-12-19 (separate agent, not the drafter)",
+        "note": "Value checked against the cited page fetched 2026-12-19. "
       }
     }
   ]

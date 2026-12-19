@@ -9,6 +9,7 @@ const WH = 'https://www.canada.ca/en/revenue-agency/services/tax/individuals/top
 const T4040 = 'https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4040/rrsps-other-registered-plans-retirement.html';
 const PEN = 'https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31400-pension-income-amount.html';
 const GUIDE = 'https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4079/t4rsp-t4rif-guide.html';
+const FAQ = 'https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs.html';
 
 const disclaimer = `General education, not tax advice. T4RSP box routing is from the CRA T4RSP page, the line 12900 questions, and Guide T4040, read December 19, 2026. T4RIF boxes are from the CRA T4RIF page for individuals, read the same day. Withholding rates are from the CRA tax-rates-on-withdrawals page, read the same day. The pension income amount rules and the 2025 federal amount are from the line 31400 page, read the same day. Guide T4040's chart for RRIF reporting names December 31, 2026 as the age-65 date for that guide's year. The illustration withdrawal and the illustration withholding are not a real slip. Spousal attribution details beyond the slip boxes are on the spousal RRSP guide. Talk to a tax professional about your own withdrawals.`;
 
@@ -53,7 +54,7 @@ const content = `<div class="container">
 
     <h2 id="withhold">How much tax is withheld?</h2>
     <p>The <a href="${WH}">withdrawals page</a> says that for residents of Canada the rates are 10 percent, or 5 percent in Quebec, on amounts up to $5,000; 20 percent, or 10 percent in Quebec, on amounts over $5,000 up to and including $15,000; and 30 percent, or 15 percent in Quebec, on amounts over $15,000. Quebec also withholds provincial tax. Non-residents are withheld at 25 percent unless a treaty reduces the rate. The withheld tax is an estimate. You may owe more when the withdrawal is included in income.</p>
-    <p>RRIF withholding is different for the minimum. The CRA's RRSP and RRIF FAQ says no withholding is required on the minimum amount, and amounts above the minimum use the lump-sum rates. The minimum itself is still income. Withholding of zero does not mean the payment is tax-free. RRIF withholding is also covered on <a href="/blog/rrif-withdrawal-withholding-tax-canada/">RRIF withholding tax</a>.</p>
+    <p>RRIF withholding is different for the minimum. The <a href="${FAQ}">CRA RRSP and RRIF FAQ</a> says no withholding is required on the minimum amount, and amounts above the minimum use the lump-sum rates. The minimum itself is still income. Withholding of zero does not mean the payment is tax-free. RRIF withholding is also covered on <a href="/blog/rrif-withdrawal-withholding-tax-canada/">RRIF withholding tax</a>.</p>
 
     <h2 id="rif">Which T4RIF boxes matter?</h2>
     <p>Box 16 is the taxable RRIF payment, including the minimum and any excess. Box 24 is already inside box 16. Box 28 is tax withheld, claimed on line 43700. The table also shows the T4RSP boxes that people mix up with these.</p>
@@ -98,7 +99,7 @@ const content = `<div class="container">
         <p>$1,200 is 20 percent of $6,000. $4,800 is $6,000 minus $1,200. The $6,000 is still the amount for line 12900. The $1,200 is claimed on line 43700. If the person's tax rate on the withdrawal is higher than 20 percent, the return can show a balance owing. The illustration is not a Quebec calculation.</p>
     </div>
     <div class="warning-box">
-        <strong>Watch out:</strong> Taking several withdrawals under $5,000 does not always keep the 10 percent rate. The CRA FAQ says that where separate requests appear designed to minimize withholding, the rate can be based on the total. The return still taxes the total withdrawal at the person's own rate.
+        <strong>Watch out:</strong> Taking several withdrawals under $5,000 does not always keep the 10 percent rate. The <a href="${FAQ}">CRA RRSP and RRIF FAQ</a> says that where separate requests appear designed to minimize withholding, the rate can be based on the total. The return still taxes the total withdrawal at the person's own rate.
     </div>
 
     <h2>How do you file the slips?</h2>
@@ -125,7 +126,7 @@ const content = `<div class="container">
     <p>Several slips are common. Two RRSP withdrawals from two institutions produce two T4RSP slips. Add box 22, and add box 30, before entering the return. Withholding is calculated by each payer on that payer's payment, so two $4,000 withdrawals can each be withheld at 10 percent even though the year's total is $8,000. The return still taxes the total. The credit is the total tax deducted.</p>
     <p>Quebec residents can see different withholding because the federal rate is halved and provincial tax is withheld separately. The income is still reported on the federal return. The Quebec slip amounts belong on the Revenu Quebec return as that return requires. This page does not state the Quebec withholding rate.</p>
     <div class="tip-box">
-        <strong>Pro tip:</strong> If you expect a large withdrawal, ask the issuer whether extra tax can be withheld. The CRA FAQ says annuitants may request increased withholding to reduce a later balance. The request does not change the income box.
+        <strong>Pro tip:</strong> If you expect a large withdrawal, ask the issuer whether extra tax can be withheld. The <a href="${FAQ}">CRA RRSP and RRIF FAQ</a> says annuitants may request that the payer increase withholding to reduce a later balance. The request does not change the income box.
     </div>
     <p>Instalment reminders sometimes follow a year with a large RRSP withdrawal and too little tax withheld. That is a consequence of the return, not a second slip. The fix for the year of withdrawal is to report the slip correctly. The fix for the next year, if the CRA requires instalments, is a separate payment schedule.</p>
     <p>Keep the slips with the withdrawal confirmations. The confirmation shows the gross amount and the tax withheld. The slip is what the return uses. If they disagree, ask the issuer for an amended slip before filing a figure the CRA will not match.</p>
@@ -155,6 +156,7 @@ const content = `<div class="container">
         <li><a href="${T4040}">CRA: Guide T4040</a>, reviewed December 19, 2026</li>
         <li><a href="${PEN}">CRA: pension income amount, line 31400</a>, reviewed December 19, 2026</li>
         <li><a href="${GUIDE}">CRA: Guide T4079, T4RSP and T4RIF</a>, reviewed December 19, 2026</li>
+        <li><a href="${FAQ}">CRA: RRSP and RRIF frequently asked questions, including withholding</a>, reviewed December 19, 2026</li>
     </ul>
 
     <h2>Related reading</h2>
