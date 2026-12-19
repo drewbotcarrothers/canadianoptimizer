@@ -167,6 +167,8 @@ const content = `<div class="container">
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <p><strong>Related:</strong> <a href="/blog/t4fhsa-slip-explained-canada/">T4FHSA slip explained</a> &middot; <a href="/blog/fhsa-guide/">FHSA guide</a></p>
+
     ${batchFooter(D, 'Taxes', disclaimer)}
 
 </div>`;

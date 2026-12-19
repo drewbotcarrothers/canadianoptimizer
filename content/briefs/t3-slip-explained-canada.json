@@ -1,0 +1,39 @@
+{
+  "slug": "t3-slip-explained-canada",
+  "title": "T3 Slip Explained: Trust Income, Capital Gains and Box 42",
+  "family": "core",
+  "category": "taxes",
+  "subcategory": "forms-slips",
+  "targetQuery": "t3 slip explained",
+  "secondaryQueries": [
+    "t3 box 21",
+    "t3 box 42 return of capital",
+    "t3 slip deadline march",
+    "t3 dividend boxes"
+  ],
+  "infoGain": "A December 19, 2026 box-to-line table from the CRA T3 page, including box 42 as a cost-base adjustment rather than income, plus a labelled slip whose box 21 of $800 and box 30 of $0 produce $800 on Schedule 3.",
+  "money": false,
+  "offers": [],
+  "ebook": "tax-guide",
+  "publishDate": "2026-12-19",
+  "agentChecks": {
+    "2a": {
+      "pass": true,
+      "by": "drafter 2026-12-19",
+      "on": "2026-12-19",
+      "note": "Direct answer opens under the hook and each question heading opens with the answer."
+    },
+    "4a": {
+      "pass": true,
+      "by": "drafter 2026-12-19",
+      "on": "2026-12-19",
+      "note": "No invented quotes, experience, tests or review claims. Examples are labelled illustrations."
+    },
+    "6a": {
+      "pass": null,
+      "by": "",
+      "on": "",
+      "note": "not a money page"
+    }
+  }
+}

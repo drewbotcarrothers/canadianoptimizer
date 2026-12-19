@@ -166,7 +166,7 @@ const content = `<div class="container">
         <a href="/ebooks/tax-guide/" class="cta-button">See the Tax Guide</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/tax-deductions-employees/">Every tax deduction Canadian employees should claim</a> &middot; <a href="/blog/moving-expenses-deduction-canada/">Moving expenses deduction in Canada</a> &middot; <a href="/blog/tax-deduction-checklist/">Canadian tax deduction and credit checklist</a> &middot; <a href="/blog/self-employed-tax-guide/">Self-employed tax guide</a> &middot; <a href="/blog/missed-tax-credits/">Canadian tax credits people often miss</a></p>
+    <p><strong>Related:</strong> <a href="/blog/tax-deductions-employees/">Every tax deduction Canadian employees should claim</a> &middot; <a href="/blog/moving-expenses-deduction-canada/">Moving expenses deduction in Canada</a> &middot; <a href="/blog/tax-deduction-checklist/">Canadian tax deduction and credit checklist</a> &middot; <a href="/blog/self-employed-tax-guide/">Self-employed tax guide</a> &middot; <a href="/blog/missed-tax-credits/">Canadian tax credits people often miss</a> &middot; <a href="/blog/t2200-declaration-conditions-employment-canada/">Form T2200 declaration of conditions of employment</a></p>
 
     ${batchFooter(D, 'Taxes', disclaimer)}
 

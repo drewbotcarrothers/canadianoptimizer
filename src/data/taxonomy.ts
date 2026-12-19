@@ -647,7 +647,7 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "New form guides are added a few at a time, so check back during filing season.",
     ],
     decisions: ["Which line or form does this amount go on?", "What does each box on this slip mean?", "Which T5 box is the cash dividend, and which box is the taxable amount?", "Which T4E box is EI income, and which box is a repayment?", "Which T4 box is income, and which box is already inside it?", "Which T4A code is a pension, a fee for services, or a scholarship?", "Where is the official form on Canada.ca?"],
-    startHere: ["t5-slip-explained-canada", "t4e-slip-explained-canada", "t4-slip-explained-canada", "t4a-slip-explained-canada"],
+    startHere: ["t5-slip-explained-canada", "t4e-slip-explained-canada", "t4-slip-explained-canada", "t4a-slip-explained-canada", "t3-slip-explained-canada", "t4fhsa-slip-explained-canada", "t4rsp-t4rif-slip-explained-canada", "t4a-p-t4a-oas-slip-explained-canada", "t2200-declaration-conditions-employment-canada"],
   },
   "real-estate/first-time-buyers": {
     intro: [
@@ -899,7 +899,7 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "A contract or collective agreement can require more than the statute. The guides do not fill a province whose own page was not read.",
     ],
     decisions: ["How much vacation pay am I owed?", "Am I owed overtime?", "What is statutory holiday pay?", "How much notice or termination pay am I owed?", "What is the minimum wage where I work?", "Which days are statutory holidays and what do they pay?", "How long can a temporary layoff last?", "What must a job posting disclose?", "What is constructive dismissal federally?", "Does probation remove termination notice?", "How many bereavement days are paid?", "Does Ontario ban a non-compete?"],
-    startHere: ["bereavement-leave-canada", "constructive-dismissal-canada", "probation-period-rights-canada", "non-compete-clause-canada", "vacation-pay-canada", "termination-pay-notice-canada", "temporary-layoff-rules-canada", "statutory-holidays-canada-by-province", "minimum-wage-by-province-canada"],
+    startHere: ["paid-sick-days-canada", "overtime-pay-rules-canada", "final-paycheque-rules-canada", "wrongful-dismissal-vs-termination-without-cause-canada", "maternity-parental-job-protected-leave-canada", "bereavement-leave-canada", "constructive-dismissal-canada", "probation-period-rights-canada", "non-compete-clause-canada", "vacation-pay-canada", "termination-pay-notice-canada", "temporary-layoff-rules-canada", "statutory-holidays-canada-by-province", "minimum-wage-by-province-canada"],
   },
   "earning-more/creator-online-income": {
     intro: [

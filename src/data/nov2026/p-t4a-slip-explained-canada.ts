@@ -145,7 +145,7 @@ const content = `<div class="container">
         <a href="/ebooks/tax-guide/" class="cta-button">See the Tax Guide</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/t5-slip-explained-canada/">T5 slip: every box and where it goes</a> &middot; <a href="/blog/t4e-slip-explained-canada/">T4E slip: taxes on EI benefits and repayments</a> &middot; <a href="/blog/t4-slip-explained-canada/">T4 slip explained</a> &middot; <a href="/blog/self-employed-tax-guide/">Self-employed tax guide</a> &middot; <a href="/blog/side-hustle-taxes-canada/">Side-hustle taxes</a> &middot; <a href="/blog/tuition-tax-credit-canada/">Tuition tax credit</a> &middot; <a href="/blog/rrif-withdrawal-withholding-tax-canada/">RRIF withholding</a></p>
+    <p><strong>Related:</strong> <a href="/blog/t5-slip-explained-canada/">T5 slip: every box and where it goes</a> &middot; <a href="/blog/t4e-slip-explained-canada/">T4E slip: taxes on EI benefits and repayments</a> &middot; <a href="/blog/t4-slip-explained-canada/">T4 slip explained</a> &middot; <a href="/blog/self-employed-tax-guide/">Self-employed tax guide</a> &middot; <a href="/blog/side-hustle-taxes-canada/">Side-hustle taxes</a> &middot; <a href="/blog/tuition-tax-credit-canada/">Tuition tax credit</a> &middot; <a href="/blog/rrif-withdrawal-withholding-tax-canada/">RRIF withholding</a> &middot; <a href="/blog/t4rsp-t4rif-slip-explained-canada/">T4RSP and T4RIF slips</a> &middot; <a href="/blog/t3-slip-explained-canada/">T3 slip explained</a></p>
 
     ${batchFooter(D, 'Taxes', disclaimer)}
 

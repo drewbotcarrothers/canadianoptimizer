@@ -1,0 +1,262 @@
+{
+  "slug": "t2200-declaration-conditions-employment-canada",
+  "publishDate": "2026-12-19",
+  "figures": [
+    {
+      "id": "b8aa9f8acd4d",
+      "value": "50 percent",
+      "context": "Home-office questions ask whether the employee was required to use part of the home, whether more than 50 percent of the time was worked there for at least four consecutive weeks, and whether the space was used regularly for in-person meetings.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/t2200.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "1f5aab4b276a",
+      "value": "December 19, 2026",
+      "context": "What this page adds: a December 19, 2026 walkthrough of the 2025 T2200 questions, the T777 link to line 22900, and the archived status of T2200S, plus a labelled claim that keeps a reimbursed amount out of the deduction.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived arithmetic stated in the sentence. Checker should recompute from the labelled inputs in the same paragraph."
+      }
+    },
+    {
+      "id": "8fc6f3189a83",
+      "value": "December 19, 2026",
+      "context": "Sources: the 2025 T2200 and the line 22900 page, read December 19, 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-22900-other-employment-expenses.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "b31a0779f4e2",
+      "value": "50 percent",
+      "context": "If yes, the employer answers whether the employee worked more than 50 percent of the time from that space for at least four consecutive weeks in the year, and whether the space was used regularly and continually for in-person meetings with clients or other people.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-22900-other-employment-expenses/work-space-home-expenses/how-claim.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "87a2ce4415a6",
+      "value": "$420",
+      "context": "Supplies the contract required $420",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/t2200s.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "0f3b92fdc0ec",
+      "value": "$120",
+      "context": "Employer reimbursement $120",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/t2200.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "0d2b57da82c1",
+      "value": "$300",
+      "context": "Unreimbursed supplies $300",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/t2200.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "0a705b1385a8",
+      "value": "$780",
+      "context": "Illustration home-office amount from T777 $780",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "7501cab0edfa",
+      "value": "$1,080",
+      "context": "Illustration amount toward line 22900 $1,080",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "c1dbf9c79a43",
+      "value": "$300",
+      "context": "$300 is $420 minus $120. $1,080 is $300 plus $780.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "c42a1399cad4",
+      "value": "$420",
+      "context": "$300 is $420 minus $120. $1,080 is $300 plus $780.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "548785ffdf16",
+      "value": "$120",
+      "context": "$300 is $420 minus $120. $1,080 is $300 plus $780.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "11b2db2f05ab",
+      "value": "$1,080",
+      "context": "$300 is $420 minus $120. $1,080 is $300 plus $780.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "22c15328d559",
+      "value": "$780",
+      "context": "$300 is $420 minus $120. $1,080 is $300 plus $780.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "8c5d794ee966",
+      "value": "$780",
+      "context": "The $780 is a labelled result, not a workspace calculation.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "965f3891839e",
+      "value": "50 percent",
+      "context": "The form asks whether the employee was required to use part of the home, and it asks the 50 percent and meeting questions.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/t2200.html",
+      "sourceName": "canada.ca",
+      "asOf": "2026-12-19",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    }
+  ]
+}
