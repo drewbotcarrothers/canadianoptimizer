@@ -95,12 +95,12 @@ const content = `<div class="container">
 <h2 id="example">What does a labelled week look like against these rules?</h2>
 <p>The hours below are an illustration, not a real schedule. The rules are the ones on the pages read December 20, 2026. The arithmetic is this page's own.</p>
 <div class="example-box">
-    <strong>Example:</strong> an Ontario employee whose regular workday is 8 hours works Monday to Friday, 7:00 a.m. to 4:00 p.m., with a 30-minute unpaid eating period. That is 8.5 hours at the workplace and 8 hours of work each day, so 40 hours of work in the week.
+    <strong>Example:</strong> an Ontario employee whose regular workday is 8 hours works Monday to Friday, 7:00 a.m. to 3:30 p.m., with a 30-minute unpaid eating period. That is 8.5 hours at the workplace and 8 hours of work each day, so 40 hours of work in the week.
     <ul>
         <li>Daily limit: 8 hours of work matches the 8-hour daily limit, so no agreement for extra hours is needed.</li>
         <li>Meal break: each day has no more than 5 hours in a row before the eating period, if the break falls in the middle of the shift.</li>
-        <li>Daily rest: from 4:00 p.m. to 7:00 a.m. the next day is 15 hours off, which is more than the 11 consecutive hours required.</li>
-        <li>Weekly rest: from Friday 4:00 p.m. to Monday 7:00 a.m. is 63 hours off, which is more than 24 consecutive hours.</li>
+        <li>Daily rest: from 3:30 p.m. to 7:00 a.m. the next day is 15.5 hours off, which is more than the 11 consecutive hours required.</li>
+        <li>Weekly rest: from Friday 3:30 p.m. to Monday 7:00 a.m. is 63.5 hours off, which is more than 24 consecutive hours.</li>
     </ul>
     <p>Now suppose the employer adds a Saturday shift of 10 hours without any written agreement. The week becomes 50 hours of work, which is 2 hours over Ontario's 48-hour weekly maximum. Without an electronic or written agreement, that exceeds the weekly limit. If the Saturday shift ends at 6:00 p.m. and Monday starts at 7:00 a.m., the weekend rest is still more than 24 hours.</p>
 </div>

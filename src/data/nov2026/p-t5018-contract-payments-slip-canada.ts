@@ -4,6 +4,7 @@ const D = '2026-12-20';
 const HUB = '/category/taxes/forms-slips/';
 const T5018 = 'https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/completing-filing-information-returns/t5018-slip-statement-contract-payments.html';
 const WHEN = 'https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/file-information-returns-slip-summaries/when-to-file.html';
+const SUM = 'https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/completing-filing-information-returns/t5018-summary-statement-contract-payments.html';
 
 const disclaimer = `General education, not tax advice. Box meanings, return lines, thresholds and dates are from the CRA pages cited in Sources, read December 20, 2026. Labelled example amounts are illustrations, not a real slip or receipt. Quebec reporting can differ. Talk to a tax professional about your own slips and return.`;
 
@@ -97,7 +98,7 @@ const content = `<div class="container">
     <p>If you did not fill out a T5018, the CRA says the payer must send a listing or printout of all payments to subcontractors, line by line, with the information required on the slip, plus summary information and the signature of an authorized person. A subcontractor may therefore receive the information in a listing rather than on a slip.</p>
 
     <h2 id="deadline">When is the T5018 return due?</h2>
-    <p>The <a href="${WHEN}">CRA's when-to-file page</a> says T5018 returns are due 6 months after the end of the reporting period, calendar year or fiscal period, chosen by the payer. A payer can choose a calendar year or its fiscal period. The T5018 Summary totals must agree with the totals on the slips for that payroll account, and a separate summary is filed for each payroll account. If there are no amounts to report, there is no need to send either form.</p>
+    <p>The <a href="${WHEN}">CRA's when-to-file page</a> says T5018 returns are due 6 months after the end of the reporting period, calendar year or fiscal period, chosen by the payer. A payer can choose a calendar year or its fiscal period. The <a href="${SUM}">T5018 Summary page</a> says a separate summary is filed for each payroll account, and the totals on the summary have to agree with the totals of the slips for that payroll account. If there are no amounts to report on a T5018 slip or summary, that page says there is no need to send either form.</p>
 
     <h2 id="example">What do labelled T5018 examples look like?</h2>
     <p>These are illustrations, except the joint-cheque example, which is the CRA's. The payment amounts are not from a real slip, and the arithmetic is this page's own.</p>
@@ -113,7 +114,7 @@ const content = `<div class="container">
     </div>
 
     <h2 id="summary">What does the T5018 Summary report?</h2>
-<p>The T5018 Summary represents the total of the information reported on all of the T5018 slips prepared for each recipient. A separate summary is filed for each payroll account, and its totals must agree with the totals of the slips for that account. Line 80 is the total number of T5018 slips filed, and line 82 is the total construction subcontractor payments. All amounts are reported in Canadian dollars, even if paid in another currency. The summary is not used to change an address.</p>
+<p>The <a href="${SUM}">T5018 Summary page</a> says the summary represents the total of the information reported on all of the T5018 slips prepared for each recipient. A separate summary is filed for each payroll account, and its totals have to agree with the totals of the slips for that account. Line 80 is the total number of T5018 slips filed, and line 82 is the total construction subcontractor payments. All amounts are reported in Canadian dollars, even if paid in another currency. The summary is not used to change an address.</p>
 <p>If a payer has multiple payroll accounts, it files a separate T5018 return for each payroll account, based on the account the payments were made from. The slip guidelines also say not to show negative dollar amounts to change previous years, to leave a box blank if it has no value rather than entering "nil" or "N/A", not to change box headings, and not to enter hyphens, dashes or dollar signs.</p>
 
 <h2 id="activities">Which activities count as construction?</h2>
@@ -144,6 +145,7 @@ const content = `<div class="container">
     <ul>
         <li><a href="${T5018}">CRA: T5018 slip, Statement of Contract Payments</a>, reviewed December 20, 2026</li>
         <li><a href="${WHEN}">CRA: When to file information returns</a>, reviewed December 20, 2026</li>
+        <li><a href="${SUM}">CRA: T5018 Summary, Statement of contract payments</a>, reviewed December 20, 2026</li>
     </ul>
 
     <h2>Related reading</h2>

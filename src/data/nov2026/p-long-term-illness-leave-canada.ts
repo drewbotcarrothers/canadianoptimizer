@@ -6,7 +6,7 @@ const ON = 'https://www.ontario.ca/document/your-guide-employment-standards-act-
 const FED = 'https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/leaves.html';
 const BC = 'https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/time-off/leaves-of-absence';
 
-const disclaimer = `General education, not legal or employment advice. Day counts, hour limits, breaks, pay and eligibility rules are from the official Ontario, federal, British Columbia and Alberta employment standards pages cited in Sources, read December 20, 2026. Only the jurisdictions whose pages were read are compared. Labelled examples use the guides' own figures or arithmetic shown on the page, and are not a ruling on any workplace. A contract or collective agreement can give more than the minimum. Check the rules that apply to your job, or contact the employment standards office, before relying on them.`;
+const disclaimer = `General education, not legal or employment advice. Day counts, hour limits, breaks, pay and eligibility rules are from the official Ontario, federal and British Columbia employment standards pages cited in Sources, read December 20, 2026. Only the jurisdictions whose pages were read are compared. Labelled examples use the guides' own figures or arithmetic shown on the page, and are not a ruling on any workplace. A contract or collective agreement can give more than the minimum. Check the rules that apply to your job, or contact the employment standards office, before relying on them.`;
 
 const content = `<div class="container">
 

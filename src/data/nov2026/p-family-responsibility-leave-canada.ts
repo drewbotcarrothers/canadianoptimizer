@@ -92,7 +92,7 @@ const content = `<div class="container">
         <li>In February, the employee uses the paid personal day because their child is ill. That day counts against the contract and against the ESA family responsibility leave, leaving 2 ESA days.</li>
         <li>In May, the employee takes a morning off to take a daughter to hospital tests. The employer may count the half day as a full day of leave, leaving 1 day if it does, and must still pay for the half day worked.</li>
         <li>In October, the employee takes one full day because a babysitter calls in sick, an urgent matter in the guide's examples. That uses the last day.</li>
-        <li>Unused days at December 31 do not carry into the next calendar year.</li>
+        <li>Unused days at the end of the calendar year do not carry into the next calendar year.</li>
     </ul>
 </div>
 <p>The same employee in Alberta would have up to 5 days in the calendar year after 90 days of employment, and could use them for their own health as well. In a federal workplace, up to 5 days of personal leave would be available, with the first 3 paid after 3 consecutive months of continuous employment.</p>

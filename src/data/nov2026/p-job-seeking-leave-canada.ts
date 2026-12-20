@@ -5,7 +5,7 @@ const HUB = '/category/earning-more/career-employment-rights/';
 const ONJ = 'https://www.ontario.ca/document/your-guide-employment-standards-act-0/job-seeking-leave';
 const ONT = 'https://www.ontario.ca/document/your-guide-employment-standards-act-0/termination-employment';
 
-const disclaimer = `General education, not legal or employment advice. Day counts, hour limits, breaks, pay and eligibility rules are from the official Ontario, federal, British Columbia and Alberta employment standards pages cited in Sources, read December 20, 2026. Only the jurisdictions whose pages were read are compared. Labelled examples use the guides' own figures or arithmetic shown on the page, and are not a ruling on any workplace. A contract or collective agreement can give more than the minimum. Check the rules that apply to your job, or contact the employment standards office, before relying on them.`;
+const disclaimer = `General education, not legal or employment advice. Day counts, notice periods, pay and eligibility rules are from the official Ontario employment standards pages cited in Sources, read December 20, 2026. Only the jurisdictions whose pages were read are compared. Labelled examples use the guides' own figures or arithmetic shown on the page, and are not a ruling on any workplace. A contract or collective agreement can give more than the minimum. Check the rules that apply to your job, or contact the employment standards office, before relying on them.`;
 
 const content = `<div class="container">
 

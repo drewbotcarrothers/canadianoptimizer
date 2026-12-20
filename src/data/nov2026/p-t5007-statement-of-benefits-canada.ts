@@ -110,7 +110,7 @@ const content = `<div class="container">
     <li><strong>Employer continued salary:</strong> if you repaid your employer for workers' compensation benefits, the repayment is claimed on line 22900, as in the CRA's second example.</li>
     <li><strong>Retroactive payment:</strong> a lump sum received in 2026 for earlier years is reported in 2026, the year received.</li>
 </ul>
-<p>The deduction on line 25000 is generally the amount from line 14700, which is the total of line 14400 workers' compensation benefits, line 14500 social assistance payments and line 14600 net federal supplements. If net federal supplements are reported on line 14600, a special calculation can apply, and the deduction may not be the whole amount from line 14700. If your slip shows only box 10 or box 11, the simpler instruction on the line 14400 and line 14500 pages is to claim the same amount on line 25000.</p>
+<p>If your slip shows only box 10 or box 11, the line 14400 and line 14500 pages say to claim the same amount on line 25000.</p>
 <p>Because the amounts are included in net income, they can affect income-tested amounts even though they are not taxed. Keep the slip with your records. If you later find that a T5007 was left off a filed return, the process for changing a return is covered in <a href="/blog/change-tax-return-refile-t1-adj/">changing your tax return</a>. Benefits paid for a disability through a private plan are different from workers' compensation; see <a href="/blog/long-term-disability-benefits-taxable-canada/">whether long-term disability benefits are taxable</a>.</p>
 
 <h2 id="which-benefits">Which workers' compensation benefits appear on a T5007?</h2>

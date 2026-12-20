@@ -59,7 +59,7 @@ const content = `<div class="container">
             </tbody>
         </table>
     </div>
-    <p>The CRA uses "ordinarily" because the exact dates can shift, for example when the 60th day falls on a weekend. The first 60 days are what let a contribution made early in 2027 count toward the 2026 return. The deadline itself is covered in <a href="/blog/rrsp-deadline-first-60-days/">the RRSP first 60 days deadline</a>.</p>
+    <p>The receipt page prints those dates as ordinarily March 2 to December 31 and ordinarily January 1 to March 1. The first 60 days are what let a contribution made early in 2027 count toward the 2026 return. The deadline itself is covered in <a href="/blog/rrsp-deadline-first-60-days/">the RRSP first 60 days deadline</a>.</p>
 
     <h2 id="lines">What is the difference between line 24500 and line 20800?</h2>
     <p>Line 24500 records the contributions. Line 20800 records the deduction you claim. The receipt page says to enter on line 24500 the total RRSP contributions made for both contribution periods, and on line 20800 the RRSP deduction you want to claim. If Schedule 7 is required, follow its instructions; the line 20800 page says to attach Schedule 7 if you are required to fill it out. Schedule 7 covers unused contributions, transfers, and Home Buyers' Plan or Lifelong Learning Plan activities.</p>
