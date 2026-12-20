@@ -174,7 +174,7 @@ const content = `<div class="container">
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/rrif-withdrawal-withholding-tax-canada/">RRIF withholding</a> &middot; <a href="/blog/t4a-slip-explained-canada/">T4A slip explained</a> &middot; <a href="/blog/spousal-rrsp-canada/">Spousal RRSP</a> &middot; <a href="/blog/rrsp-to-rrif-conversion/">RRSP to RRIF conversion</a></p>
+    <p><strong>Related:</strong> <a href="/blog/rrif-withdrawal-withholding-tax-canada/">RRIF withholding</a> &middot; <a href="/blog/t4a-slip-explained-canada/">T4A slip explained</a> &middot; <a href="/blog/spousal-rrsp-canada/">Spousal RRSP</a> &middot; <a href="/blog/rrsp-to-rrif-conversion/">RRSP to RRIF conversion</a> &middot; <a href="/blog/rrsp-contribution-receipt-explained-canada/">RRSP contribution receipt explained</a></p>
 
     ${batchFooter(D, 'Taxes', disclaimer)}
 

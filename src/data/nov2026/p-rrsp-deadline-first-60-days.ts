@@ -172,7 +172,7 @@ const content = `<div class="container">
         <a href="/ebooks/tax-guide/" class="cta-button">See the Tax Guide</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/rrsp-overcontribution-penalty-canada/">RRSP over-contribution: the $2,000 buffer, the 1% tax and how to fix it</a></p>
+    <p><strong>Related:</strong> <a href="/blog/rrsp-overcontribution-penalty-canada/">RRSP over-contribution: the $2,000 buffer, the 1% tax and how to fix it</a> &middot; <a href="/blog/rrsp-contribution-receipt-explained-canada/">RRSP contribution receipt explained</a></p>
 
     ${batchFooter(D, 'Taxes', disclaimer)}
 

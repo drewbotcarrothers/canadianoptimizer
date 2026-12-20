@@ -1,0 +1,34 @@
+{
+  "slug": "t5013-partnership-income-slip-canada",
+  "title": "T5013 Statement of Partnership Income: Boxes and Lines for Partners",
+  "family": "core",
+  "category": "taxes",
+  "subcategory": "forms-slips",
+  "targetQuery": "t5013",
+  "secondaryQueries": [],
+  "infoGain": "A December 20, 2026 map that sorts common T5013 boxes by partner type, sets limited-partner boxes beside active-partner boxes, and shows labelled shares landing on line 12200 or line 13500.",
+  "money": false,
+  "offers": [],
+  "ebook": "tax-guide",
+  "publishDate": "2026-12-20",
+  "agentChecks": {
+    "2a": {
+      "pass": true,
+      "by": "fresh checker 2026-12-20",
+      "on": "2026-12-20",
+      "note": "Opening answer states that the line depends on limited, non-active, or active partner status. Each question H2 opens with the slip, partner type, box-to-line map, losses, or missing-slip answer."
+    },
+    "4a": {
+      "pass": true,
+      "by": "fresh checker 2026-12-20",
+      "on": "2026-12-20",
+      "note": "No invented quotes, tests, or first-person experience. Share amounts are labelled illustrations of where a box is reported."
+    },
+    "6a": {
+      "pass": true,
+      "by": "fresh checker 2026-12-20",
+      "on": "2026-12-20",
+      "note": "not a money page"
+    }
+  }
+}

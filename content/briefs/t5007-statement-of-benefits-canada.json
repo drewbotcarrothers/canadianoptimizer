@@ -1,0 +1,34 @@
+{
+  "slug": "t5007-statement-of-benefits-canada",
+  "title": "T5007 Statement of Benefits: Box 10, Box 11 and Line 25000",
+  "family": "core",
+  "category": "taxes",
+  "subcategory": "forms-slips",
+  "targetQuery": "t5007",
+  "secondaryQueries": [],
+  "infoGain": "A December 20, 2026 box-by-box map of the T5007 that separates box 10 and box 11, shows who in a couple reports social assistance, and walks through the CRA examples of basic reporting, repayment and retroactive payments.",
+  "money": false,
+  "offers": [],
+  "ebook": "tax-guide",
+  "publishDate": "2026-12-20",
+  "agentChecks": {
+    "2a": {
+      "pass": true,
+      "by": "fresh checker 2026-12-20",
+      "on": "2026-12-20",
+      "note": "Opening answer states box 10 to line 14400, box 11 to line 14500, and the line 25000 deduction. Each question H2 opens with the slip, boxes, reporting line, or couple rule."
+    },
+    "4a": {
+      "pass": true,
+      "by": "fresh checker 2026-12-20",
+      "on": "2026-12-20",
+      "note": "No invented quotes, tests, or first-person experience. The CRA examples are attributed. The couple amounts are labelled. The unsourced line 14700 and line 14600 sentence was removed."
+    },
+    "6a": {
+      "pass": true,
+      "by": "fresh checker 2026-12-20",
+      "on": "2026-12-20",
+      "note": "not a money page"
+    }
+  }
+}
