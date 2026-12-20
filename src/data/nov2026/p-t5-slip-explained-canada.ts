@@ -170,7 +170,7 @@ const content = `<div class="container">
         <a href="/ebooks/tax-guide/" class="cta-button">See the Tax Guide</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/t4-slip-explained-canada/">T4 slip: what every box means</a> &middot; <a href="/blog/t4a-slip-explained-canada/">T4A slip: box 020, 048 and other codes</a> &middot; <a href="/blog/interest-income-tax-canada/">How interest income is taxed in Canada</a> &middot; <a href="/blog/dividend-tax-credit-by-province-canada/">Dividend tax credit by province</a> &middot; <a href="/blog/quarterly-tax-instalments/">Quarterly tax instalments</a> &middot; <a href="/blog/t3-slip-explained-canada/">T3 slip explained</a></p>
+    <p><strong>Related:</strong> <a href="/blog/t4-slip-explained-canada/">T4 slip: what every box means</a> &middot; <a href="/blog/t4a-slip-explained-canada/">T4A slip: box 020, 048 and other codes</a> &middot; <a href="/blog/interest-income-tax-canada/">How interest income is taxed in Canada</a> &middot; <a href="/blog/dividend-tax-credit-by-province-canada/">Dividend tax credit by province</a> &middot; <a href="/blog/quarterly-tax-instalments/">Quarterly tax instalments</a> &middot; <a href="/blog/t3-slip-explained-canada/">T3 slip explained</a> &middot; <a href="/blog/t5013-partnership-income-slip-canada/">T5013 partnership income slip</a></p>
 
     ${batchFooter(D, 'Taxes', disclaimer)}
 

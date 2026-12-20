@@ -1,0 +1,34 @@
+{
+  "slug": "t5018-contract-payments-slip-canada",
+  "title": "T5018 Statement of Contract Payments: Who Issues It and Box 22",
+  "family": "core",
+  "category": "taxes",
+  "subcategory": "forms-slips",
+  "targetQuery": "t5018",
+  "secondaryQueries": [],
+  "infoGain": "A December 20, 2026 explanation that separates the $500 T5018 test, which excludes GST/HST, from box 22, which includes GST/HST and PST, with the three conditions and the CRA joint-cheque example.",
+  "money": false,
+  "offers": [],
+  "ebook": "tax-guide",
+  "publishDate": "2026-12-20",
+  "agentChecks": {
+    "2a": {
+      "pass": null,
+      "by": "",
+      "on": "",
+      "note": ""
+    },
+    "4a": {
+      "pass": null,
+      "by": "",
+      "on": "",
+      "note": ""
+    },
+    "6a": {
+      "pass": null,
+      "by": "",
+      "on": "",
+      "note": "not a money page"
+    }
+  }
+}
