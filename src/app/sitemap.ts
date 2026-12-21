@@ -27,6 +27,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }));
 
   const referenceEntries: MetadataRoute.Sitemap = [
+    '/calculators/rrsp-tax-refund-calculator/',
     '/calculators/tfsa-contribution-room-calculator/',
     '/2027-tax-checklist/',
     '/2027-contribution-limits/',
@@ -34,7 +35,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/tfsa-rrsp-fhsa-calculator/',
   ].map((path) => ({
     url: `${SITE_URL}${path}`,
-    lastModified: '2026-12-17',
+    lastModified: '2026-12-21',
   }));
 
   const calculatorEntries: MetadataRoute.Sitemap = ALL_DYNAMIC_CALCULATOR_PAGES.map((page) => ({

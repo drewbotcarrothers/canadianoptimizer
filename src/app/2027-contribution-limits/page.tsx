@@ -194,6 +194,9 @@ export default function ContributionLimitsPage() {
             <Link href="/calculators/tfsa-contribution-room-calculator/" className="text-canadian-red font-semibold hover:underline">2027 TFSA contribution room calculator by birth year (1991–2009)</Link> to calculate your personal remaining room after prior deposits and 2026 withdrawals.
           </li>
           <li>
+            <Link href="/calculators/rrsp-tax-refund-calculator/" className="text-canadian-red font-semibold hover:underline">RRSP tax refund calculator (2026 &amp; 2027)</Link> to estimate your tax savings before the March 1, 2027 deadline across all 13 provinces and territories.
+          </li>
+          <li>
             <Link href="/2027-combined-marginal-tax-rates/" className="text-canadian-red font-semibold hover:underline">2027 combined marginal tax rates</Link> for the bracket that applies to an RRSP deduction.
           </li>
           <li>

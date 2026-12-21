@@ -8,6 +8,7 @@ import SchemaMarkup from '@/components/seo/SchemaMarkup';
 import IncomeTaxCalculator from '@/components/tools/IncomeTaxCalculator';
 import NewsletterSignup from '@/components/newsletter/NewsletterSignup';
 import TfsaBirthYearView, { buildTfsaBirthYearMetadata } from '@/components/tools/TfsaBirthYearView';
+import RrspProvinceView, { buildRrspProvinceMetadata } from '@/components/tools/RrspProvinceView';
 import {
   ALL_DYNAMIC_CALCULATOR_PAGES,
   findDynamicCalculatorPage,
@@ -95,6 +96,15 @@ export async function generateMetadata({
 
   if (page.kind === 'tfsa-birth-year') {
     const { title, description } = buildTfsaBirthYearMetadata(page.birthYear);
+    return buildPageMetadata({
+      title,
+      description,
+      path: page.href,
+    });
+  }
+
+  if (page.kind === 'rrsp-province') {
+    const { title, description } = buildRrspProvinceMetadata(page.provinceCode);
     return buildPageMetadata({
       title,
       description,
@@ -703,6 +713,9 @@ export default async function DynamicCalculatorPageRoute({
   }
   if (page.kind === 'tfsa-birth-year') {
     return <TfsaBirthYearView birthYear={page.birthYear} />;
+  }
+  if (page.kind === 'rrsp-province') {
+    return <RrspProvinceView provinceCode={page.provinceCode} />;
   }
   return <SalaryScenarioView page={page} />;
 }

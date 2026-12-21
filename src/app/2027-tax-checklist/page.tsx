@@ -231,6 +231,12 @@ export default function TaxChecklist2027Page() {
               2027 TFSA Contribution Room Calculator (By Birth Year) &rarr;
             </Link>
             <Link
+              href="/calculators/rrsp-tax-refund-calculator/"
+              className="p-3.5 rounded-xl border border-gray-200 hover:border-canadian-red transition-colors font-semibold text-charcoal hover:text-canadian-red"
+            >
+              RRSP Tax Refund Calculator (Mar 1, 2027 Deadline) &rarr;
+            </Link>
+            <Link
               href="/calculators/"
               className="p-3.5 rounded-xl border border-gray-200 hover:border-canadian-red transition-colors font-semibold text-charcoal hover:text-canadian-red"
             >

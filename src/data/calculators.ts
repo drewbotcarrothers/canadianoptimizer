@@ -6,6 +6,7 @@
 
 import { PROVINCES_2027, type ProvinceCode } from '@/lib/income-tax-2027';
 import { ALL_TFSA_BIRTH_YEAR_SUMMARIES } from '@/lib/tfsa-room-2027';
+import { ALL_PROVINCE_RRSP_SUMMARIES } from '@/lib/rrsp-refund';
 
 export type CalculatorEntry = {
   id: string;
@@ -37,6 +38,16 @@ export const CORE_CALCULATORS: CalculatorEntry[] = [
     badge: '$7,500 New Room',
     description:
       'Find your exact Jan 1, 2027 TFSA contribution limit by birth year (1991–2009), arrival year, prior contributions, and 2026 withdrawals (up to $116,500 cumulative).',
+  },
+  {
+    id: 'rrsp-refund-2027',
+    title: 'RRSP Tax Refund Calculator Canada (2026 & 2027)',
+    shortTitle: 'RRSP Tax Refund Calculator',
+    href: '/calculators/rrsp-tax-refund-calculator/',
+    category: 'Taxes & Retirement',
+    badge: 'Mar 1, 2027 Deadline',
+    description:
+      'Estimate your 2026 or 2027 RRSP tax refund, effective savings rate, net out-of-pocket cost, and marginal bracket shift across all 13 provinces and territories.',
   },
   {
     id: 'tfsa-rrsp-fhsa',
@@ -161,10 +172,20 @@ export type TfsaBirthYearPage = {
   href: string;
 };
 
+export type RrspProvincePage = {
+  kind: 'rrsp-province';
+  slug: string;
+  provinceCode: ProvinceCode;
+  provinceSlug: string;
+  provinceName: string;
+  href: string;
+};
+
 export type DynamicCalculatorPage =
   | ProvincialCalculatorPage
   | SalaryScenarioPage
-  | TfsaBirthYearPage;
+  | TfsaBirthYearPage
+  | RrspProvincePage;
 
 export const PROVINCIAL_CALCULATOR_PAGES: ProvincialCalculatorPage[] = PROVINCES_2027.map((prov) => ({
   kind: 'province',
@@ -204,10 +225,23 @@ export const TFSA_BIRTH_YEAR_PAGES: TfsaBirthYearPage[] = ALL_TFSA_BIRTH_YEAR_SU
   })
 );
 
+/** 13 provincial RRSP tax refund pages for 2026 (March 1, 2027 deadline) and 2027. */
+export const RRSP_PROVINCE_PAGES: RrspProvincePage[] = ALL_PROVINCE_RRSP_SUMMARIES.map(
+  (item) => ({
+    kind: 'rrsp-province',
+    slug: item.pageSlug,
+    provinceCode: item.code,
+    provinceSlug: item.slug,
+    provinceName: item.name,
+    href: item.href,
+  })
+);
+
 export const ALL_DYNAMIC_CALCULATOR_PAGES: DynamicCalculatorPage[] = [
   ...PROVINCIAL_CALCULATOR_PAGES,
   ...SALARY_SCENARIO_PAGES,
   ...TFSA_BIRTH_YEAR_PAGES,
+  ...RRSP_PROVINCE_PAGES,
 ];
 
 export function findDynamicCalculatorPage(slug: string): DynamicCalculatorPage | undefined {

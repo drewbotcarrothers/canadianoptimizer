@@ -15,6 +15,7 @@ const CATEGORIES = [
 
 const CALCULATOR_LINKS = [
   { name: 'All Calculators', href: '/calculators/' },
+  { name: 'RRSP Tax Refund Calculator', href: '/calculators/rrsp-tax-refund-calculator/' },
   { name: '2027 TFSA Room Calculator', href: '/calculators/tfsa-contribution-room-calculator/' },
   { name: 'Free 2027 Tax Checklist', href: '/2027-tax-checklist/' },
   { name: '2027 Income Tax Calculator', href: '/blog/canada-income-tax-calculator/' },

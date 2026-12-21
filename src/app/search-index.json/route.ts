@@ -4,6 +4,7 @@ import {
   CORE_CALCULATORS,
   PROVINCIAL_CALCULATOR_PAGES,
   REFERENCE_HUBS,
+  RRSP_PROVINCE_PAGES,
   TFSA_BIRTH_YEAR_PAGES,
 } from '@/data/calculators';
 
@@ -46,6 +47,13 @@ export function GET() {
       category: 'Taxes & Investing',
       type: 'Calculator' as const,
       excerpt: `Cumulative 2027 TFSA contribution room for Canadians born in ${cohort.label}, including the new $7,500 limit effective January 1, 2027.`,
+    })),
+    ...RRSP_PROVINCE_PAGES.map((prov) => ({
+      title: `${prov.provinceName} RRSP Tax Refund Calculator (2026 & 2027)`,
+      url: prov.href,
+      category: 'Taxes & Retirement',
+      type: 'Calculator' as const,
+      excerpt: `Estimate your ${prov.provinceName} RRSP tax refund before the March 1, 2027 deadline for 2026 taxes, or plan 2027 contributions.`,
     })),
     ...ALL_PRODUCTS.map((product) => ({
       title: product.title,

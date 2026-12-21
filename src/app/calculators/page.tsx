@@ -16,6 +16,7 @@ import {
   provincialBasicPersonalAmount2027,
 } from '@/lib/income-tax-2027';
 import { formatCad, formatPercent } from '@/lib/income-tax-2026';
+import { ALL_PROVINCE_RRSP_SUMMARIES } from '@/lib/rrsp-refund';
 import { breadcrumbSchema, buildPageMetadata, SITE_URL } from '@/lib/site';
 
 const PATH = '/calculators/';
@@ -276,6 +277,46 @@ export default function CalculatorsHubPage() {
                 </span>
                 <span className="text-base font-extrabold text-charcoal tabular-nums">
                   ${item.maxCumulativeRoom2027.toLocaleString('en-CA')}
+                </span>
+              </Link>
+            ))}
+          </div>
+        </section>
+
+        {/* RRSP Tax Refund by Province */}
+        <section
+          id="rrsp-tax-refund-by-province"
+          aria-labelledby="rrsp-province-heading"
+          className="mt-10 bg-white rounded-2xl border border-gray-200 p-6 md:p-8 shadow-sm"
+        >
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-5">
+            <div>
+              <h2 id="rrsp-province-heading" className="text-2xl font-bold text-charcoal mb-1.5">
+                RRSP Tax Refund Calculators by Province (2026 &amp; 2027)
+              </h2>
+              <p className="text-sm text-gray-600">
+                Estimate your tax savings before the March 1, 2027 RRSP deadline. Tiles show the estimated 2026 refund on a $10,000 contribution at $120,000 income.
+              </p>
+            </div>
+            <Link
+              href="/calculators/rrsp-tax-refund-calculator/"
+              className="text-sm font-semibold text-canadian-red hover:underline shrink-0"
+            >
+              Open full RRSP Refund Calculator &rarr;
+            </Link>
+          </div>
+          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-2.5">
+            {ALL_PROVINCE_RRSP_SUMMARIES.map((item) => (
+              <Link
+                key={item.code}
+                href={item.href}
+                className="group rounded-xl border border-gray-200 bg-light-slate hover:bg-white hover:border-canadian-red px-3.5 py-2.5 transition-colors flex flex-col"
+              >
+                <span className="text-xs font-semibold text-gray-500 group-hover:text-canadian-red">
+                  {item.name}
+                </span>
+                <span className="text-base font-extrabold text-charcoal tabular-nums">
+                  {formatCad(item.refund10kAt120k2026)}
                 </span>
               </Link>
             ))}

@@ -5,6 +5,7 @@ import Breadcrumbs from '@/components/ui/Breadcrumbs';
 import AffiliateDisclosure from '@/components/ui/AffiliateDisclosure';
 import SchemaMarkup from '@/components/seo/SchemaMarkup';
 import RelatedPosts from '@/components/blog/RelatedPosts';
+import RelatedCalculatorsForPost from '@/components/blog/RelatedCalculatorsForPost';
 import ClientBlogContent from './ClientBlogContent';
 import LiteYouTube from '@/components/blog/LiteYouTube';
 import IncomeTaxCalculator from '@/components/tools/IncomeTaxCalculator';
@@ -325,6 +326,13 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
           </header>
 
           <BlogBody content={contentWithImage} video={video} ebook={ebook} postSlug={post.slug} />
+
+          <RelatedCalculatorsForPost
+            slug={post.slug}
+            title={post.title}
+            categorySlug={post.categorySlug}
+            subcategory={post.subcategory}
+          />
 
           {ebook ? <EbookCTA slug={ebook} variant="end" context={post.slug} /> : null}
 
