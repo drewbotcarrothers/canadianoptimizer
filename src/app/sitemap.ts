@@ -27,6 +27,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }));
 
   const referenceEntries: MetadataRoute.Sitemap = [
+    '/calculators/hourly-to-salary-calculator/',
+    '/calculators/cpp-ei-oas-clawback-calculator/',
     '/calculators/rrsp-tax-refund-calculator/',
     '/calculators/tfsa-contribution-room-calculator/',
     '/2027-tax-checklist/',

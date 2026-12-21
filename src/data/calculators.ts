@@ -7,6 +7,7 @@
 import { PROVINCES_2027, type ProvinceCode } from '@/lib/income-tax-2027';
 import { ALL_TFSA_BIRTH_YEAR_SUMMARIES } from '@/lib/tfsa-room-2027';
 import { ALL_PROVINCE_RRSP_SUMMARIES } from '@/lib/rrsp-refund';
+import { ALL_HOURLY_SCENARIO_SUMMARIES } from '@/lib/hourly-wage-2027';
 
 export type CalculatorEntry = {
   id: string;
@@ -48,6 +49,26 @@ export const CORE_CALCULATORS: CalculatorEntry[] = [
     badge: 'Mar 1, 2027 Deadline',
     description:
       'Estimate your 2026 or 2027 RRSP tax refund, effective savings rate, net out-of-pocket cost, and marginal bracket shift across all 13 provinces and territories.',
+  },
+  {
+    id: 'hourly-to-salary-2027',
+    title: 'Hourly to Salary & Take-Home Pay Calculator (2027)',
+    shortTitle: 'Hourly to Salary Calculator',
+    href: '/calculators/hourly-to-salary-calculator/',
+    category: 'Taxes & Earning',
+    badge: '1.5x Overtime',
+    description:
+      'Convert hourly pay ($25–$50/hr+ and overtime) into 2027 annual, monthly, and biweekly take-home pay across all 13 provinces and territories.',
+  },
+  {
+    id: 'cpp-ei-oas-2027',
+    title: '2027 CPP, EI & OAS Clawback Calculator',
+    shortTitle: 'CPP, EI & OAS Clawback',
+    href: '/calculators/cpp-ei-oas-clawback-calculator/',
+    category: 'Taxes & Retirement',
+    badge: '2027 CRA Caps',
+    description:
+      'Check 2027 CPP, CPP2, EI, QPP, and QPIP max-out paycheques and estimate your 2025–2027 OAS recovery tax (clawback) above $97,801.',
   },
   {
     id: 'tfsa-rrsp-fhsa',
@@ -181,11 +202,22 @@ export type RrspProvincePage = {
   href: string;
 };
 
+export type HourlyScenarioPage = {
+  kind: 'hourly';
+  slug: string;
+  hourlyRate: number;
+  provinceCode: ProvinceCode;
+  provinceSlug: string;
+  provinceName: string;
+  href: string;
+};
+
 export type DynamicCalculatorPage =
   | ProvincialCalculatorPage
   | SalaryScenarioPage
   | TfsaBirthYearPage
-  | RrspProvincePage;
+  | RrspProvincePage
+  | HourlyScenarioPage;
 
 export const PROVINCIAL_CALCULATOR_PAGES: ProvincialCalculatorPage[] = PROVINCES_2027.map((prov) => ({
   kind: 'province',
@@ -237,11 +269,25 @@ export const RRSP_PROVINCE_PAGES: RrspProvincePage[] = ALL_PROVINCE_RRSP_SUMMARI
   })
 );
 
+/** 20 hourly wage after-tax pages ($25–$50/hr across ON, BC, AB, QC). */
+export const HOURLY_SCENARIO_PAGES: HourlyScenarioPage[] = ALL_HOURLY_SCENARIO_SUMMARIES.map(
+  (item) => ({
+    kind: 'hourly',
+    slug: item.slug,
+    hourlyRate: item.hourlyRate,
+    provinceCode: item.provinceCode,
+    provinceSlug: item.provinceSlug,
+    provinceName: item.provinceName,
+    href: item.href,
+  })
+);
+
 export const ALL_DYNAMIC_CALCULATOR_PAGES: DynamicCalculatorPage[] = [
   ...PROVINCIAL_CALCULATOR_PAGES,
   ...SALARY_SCENARIO_PAGES,
   ...TFSA_BIRTH_YEAR_PAGES,
   ...RRSP_PROVINCE_PAGES,
+  ...HOURLY_SCENARIO_PAGES,
 ];
 
 export function findDynamicCalculatorPage(slug: string): DynamicCalculatorPage | undefined {

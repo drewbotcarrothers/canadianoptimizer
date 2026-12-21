@@ -5,6 +5,7 @@ import SchemaMarkup from '@/components/seo/SchemaMarkup';
 import NewsletterSignup from '@/components/newsletter/NewsletterSignup';
 import {
   CORE_CALCULATORS,
+  HOURLY_SCENARIO_PAGES,
   PROVINCIAL_CALCULATOR_PAGES,
   REFERENCE_HUBS,
   SALARY_SCENARIO_PAGES,
@@ -320,6 +321,55 @@ export default function CalculatorsHubPage() {
                 </span>
               </Link>
             ))}
+          </div>
+        </section>
+
+        {/* 2027 Hourly to Salary & Take-Home Pay */}
+        <section
+          id="hourly-to-salary-scenarios"
+          aria-labelledby="hourly-scenarios-heading"
+          className="mt-10 bg-white rounded-2xl border border-gray-200 p-6 md:p-8 shadow-sm"
+        >
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-5">
+            <div>
+              <h2 id="hourly-scenarios-heading" className="text-2xl font-bold text-charcoal mb-1.5">
+                2027 Hourly Wage After-Tax Breakdowns ($25–$50/hr)
+              </h2>
+              <p className="text-sm text-gray-600">
+                Convert hourly pay (37.5h, 40h, and 1.5x overtime) into 2027 annual and biweekly take-home pay.
+              </p>
+            </div>
+            <Link
+              href="/calculators/hourly-to-salary-calculator/"
+              className="text-sm font-semibold text-canadian-red hover:underline shrink-0"
+            >
+              Open Hourly to Salary Calculator &rarr;
+            </Link>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            {(['ON', 'BC', 'AB', 'QC'] as const).map((code) => {
+              const items = HOURLY_SCENARIO_PAGES.filter((item) => item.provinceCode === code);
+              const provinceName = items[0]?.provinceName ?? code;
+              return (
+                <div key={code}>
+                  <h3 className="text-sm font-bold uppercase tracking-wider text-charcoal mb-3 pb-2 border-b border-gray-200">
+                    {provinceName}
+                  </h3>
+                  <ul className="space-y-2 text-sm">
+                    {items.map((item) => (
+                      <li key={item.slug}>
+                        <Link
+                          href={item.href}
+                          className="text-canadian-red hover:underline font-medium"
+                        >
+                          ${item.hourlyRate}/hr after tax in {item.provinceName}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              );
+            })}
           </div>
         </section>
 

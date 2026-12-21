@@ -68,6 +68,16 @@ const CALC_POOL = {
     label: 'Canadian Emergency Fund Calculator',
     badge: 'Saving',
   },
+  hourlyToSalary: {
+    href: '/calculators/hourly-to-salary-calculator/',
+    label: '2027 Hourly to Salary & Take-Home Calculator',
+    badge: '1.5x Overtime',
+  },
+  cppEiOas: {
+    href: '/calculators/cpp-ei-oas-clawback-calculator/',
+    label: '2027 CPP, EI & OAS Clawback Calculator',
+    badge: '2027 Caps',
+  },
 } as const;
 
 export default function RelatedCalculatorsForPost({
@@ -113,6 +123,12 @@ export default function RelatedCalculatorsForPost({
   }
   if (/fhsa|first-time-home|home-buyer/.test(haystack)) {
     candidates.push(CALC_POOL.tfsaRrspFhsa, CALC_POOL.contributionLimits);
+  }
+  if (/oas|clawback|cpp|ei\b|qpp/.test(haystack)) {
+    candidates.push(CALC_POOL.cppEiOas, CALC_POOL.retirement, CALC_POOL.incomeTax);
+  }
+  if (/hourly|overtime|wage|minimum-wage|raise|severance|pay-transparency/.test(haystack)) {
+    candidates.push(CALC_POOL.hourlyToSalary, CALC_POOL.incomeTax);
   }
   if (/tax|bracket|cpp|ei\b|income|salary|raise|severance|refund|t4/.test(haystack)) {
     candidates.push(
