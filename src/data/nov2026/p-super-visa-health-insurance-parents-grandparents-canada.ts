@@ -149,6 +149,7 @@ const content = `<div class="hook">
     <li><a href="${SVREQ}">IRCC: Super visa, who can apply</a>, reviewed December 21, 2026</li>
     <li><a href="${SVMAN}">IRCC: Temporary residents, super visa (program delivery instructions)</a>, reviewed December 21, 2026</li>
     <li><a href="${SVNOTE}">IRCC: Change to health insurance requirement makes the super visa more accessible</a>, reviewed December 21, 2026</li>
+    <li><a href="${GC}">Government of Canada: Trip interruption and travel health insurance</a>, reviewed December 21, 2026</li>
 </ul>
 
 <h2>Related reading</h2>

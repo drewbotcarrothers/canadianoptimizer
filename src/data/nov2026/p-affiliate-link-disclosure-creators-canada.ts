@@ -2,6 +2,7 @@ import { batchFooter, batchPost } from './types';
 
 const D = '2026-12-21';
 const CB = 'https://competition-bureau.canada.ca/en/deceptive-marketing-practices/types-deceptive-marketing-practices/influencer-marketing-and-competition-act';
+const CB2019 = 'https://www.canada.ca/en/competition-bureau/news/2019/12/influencer-marketing-businesses-and-influencers-must-be-transparent-when-advertising-on-social-media.html';
 const ADS = 'https://adstandards.ca/wp-content/uploads/Ad-Standards-Influencer-Marketing-Disclosure-Guidelines-2025-10-08.pdf';
 const ADSP = 'https://adstandards.ca/resources/influencer-marketing/';
 
@@ -42,7 +43,7 @@ const content = `<div class="hook">
 <div class="did-you-know" data-info-gain><strong>What this page adds:</strong> a December 21, 2026 guide to affiliate disclosure specifically, using Ad Standards' Fall 2025 section on commissions and links together with the Competition Bureau's statement that linking to an affiliate webpage is unlikely to be enough, with a labelled link-roundup example.</div>
 
 <h2 id="what">What counts as an affiliate arrangement?</h2>
-<p>Ad Standards describes the trigger as receiving a commission, discount or free products as a result of sales generated through links that you post. That covers more than cash: a discount on future purchases for each person who signs up using your link is also something to disclose. The guidelines give the example wording "I'll get $1 off future purchases for each person who signs up using my link."</p>
+<p>Ad Standards describes the trigger as receiving a commission, discount or free products as a result of sales generated through links that you post. That covers more than cash: a discount on future purchases for each person who signs up using your link is also something to disclose. The <a href="${ADS}">guidelines</a> give the example wording "I'll get $1 off future purchases for each person who signs up using my link."</p>
 <p>The Competition Bureau also lists discounts and free products or services among material connections, so a link that earns you store credit or products still needs disclosure.</p>
 
 <h2 id="wording">What wording should an affiliate disclosure use?</h2>
@@ -56,7 +57,7 @@ const content = `<div class="hook">
         <tbody>
             <tr class="highlight-row"><td>Hashtag</td><td>#affiliate, #AffiliateLink or #CommissionEarned</td></tr>
             <tr><td>Plain sentence</td><td>"Each time you make a purchase through a link that I provide, I receive a commission."</td></tr>
-            <tr><td>Discount-based reward</td><td>"I'll get $1 off future purchases for each person who signs up using my link."</td></tr>
+            <tr><td>Discount-based reward</td><td>"I'll get $1 off future purchases for each person who signs up using my link." (<a href="${ADS}">guidelines</a>)</td></tr>
         </tbody>
     </table>
 </div>
@@ -111,7 +112,7 @@ const content = `<div class="hook">
 <p>Ad Standards says the connection should be disclosed in whatever language or languages the endorsement is made. If the content and captions are in French, disclosures should be in French; if the content is in English, disclosures should be in English. Use plain language: the Competition Bureau says to avoid ambiguous terms and abbreviations.</p>
 
 <h2 id="responsibility">Who is responsible for affiliate disclosures?</h2>
-<p>Ad Standards says the onus for disclosure compliance is on all parties involved in the influencer marketing collaboration, with a shared burden on any agency, PR firm or company facilitating the sponsorship, in addition to the brand and the influencers. The Competition Bureau said in 2019 that businesses share a responsibility with influencers when they post advertisements on social media, as they may be liable for false or misleading content. Creators should still check their own posts, because they control how the disclosure appears.</p>
+<p>Ad Standards says the onus for disclosure compliance is on all parties involved in the influencer marketing collaboration, with a shared burden on any agency, PR firm or company facilitating the sponsorship, in addition to the brand and the influencers. The Competition Bureau said in 2019 that <a href="${CB2019}">businesses share a responsibility with influencers</a> when they post advertisements on social media, as they may be liable for false or misleading content. Creators should still check their own posts, because they control how the disclosure appears.</p>
 
 <h2 id="records">What records should creators keep?</h2>
 <p>Keep a simple record of your affiliate relationships and how each post disclosed them.</p>
@@ -166,6 +167,7 @@ const content = `<div class="hook">
 <ul>
     <li><a href="${ADS}">Ad Standards: Influencer Marketing Disclosure Guidelines, Fall 2025 (PDF)</a>, reviewed December 21, 2026</li>
     <li><a href="${CB}">Competition Bureau: Influencer marketing and the Competition Act</a>, reviewed December 21, 2026</li>
+    <li><a href="${CB2019}">Competition Bureau: Influencer marketing, businesses and influencers must be transparent (2019)</a>, reviewed December 21, 2026</li>
     <li><a href="${ADSP}">Ad Standards: Influencer marketing</a>, reviewed December 21, 2026</li>
 </ul>
 

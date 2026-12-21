@@ -44,26 +44,26 @@
       "asOf": "2026-12-21",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-21",
+        "verifier": "fresh source checker 2026-12-21 (separate agent, not the writer)",
+        "note": "Value 230 is printed on the cited official page fetched 2026-12-21 and supports this sentence."
       }
     },
     {
-      "id": "4a8707c63e21",
+      "id": "7f21b5d28b3e",
       "value": "24",
-      "context": "For emergencies outside Canada, contact the nearest Canadian embassy or consulate, or the Emergency Watch and Response Centre, which is available 24/7.",
+      "context": "For emergencies outside Canada, the travel insurance factsheet says to call the nearest Canadian embassy or consulate or reach the Emergency Watch and Response Centre 24/7.",
       "kind": "sourced",
-      "sourceUrl": "https://travel.gc.ca/travelling/advisories/faq",
+      "sourceUrl": "https://travel.gc.ca/travelling/publications/insurance-factsheet",
       "sourceName": "Government of Canada (Travel.gc.ca)",
       "asOf": "2026-12-21",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-21",
+        "verifier": "fresh source checker 2026-12-21 (separate agent, not the writer)",
+        "note": "Value 24 is printed on the cited official page fetched 2026-12-21 and supports this sentence."
       }
     },
     {
@@ -76,10 +76,10 @@
       "asOf": "2026-12-21",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-21",
+        "verifier": "fresh source checker 2026-12-21 (separate agent, not the writer)",
+        "note": "Value 230 is printed on the cited official page fetched 2026-12-21 and supports this sentence."
       }
     }
   ]

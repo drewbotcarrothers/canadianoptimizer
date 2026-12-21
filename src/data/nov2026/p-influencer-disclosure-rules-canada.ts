@@ -3,6 +3,7 @@ import { batchFooter, batchPost } from './types';
 const D = '2026-12-21';
 const CB = 'https://competition-bureau.canada.ca/en/deceptive-marketing-practices/types-deceptive-marketing-practices/influencer-marketing-and-competition-act';
 const CB2019 = 'https://www.canada.ca/en/competition-bureau/news/2019/12/influencer-marketing-businesses-and-influencers-must-be-transparent-when-advertising-on-social-media.html';
+const CBREV = 'https://www.canada.ca/en/competition-bureau/news/2024/01/online-reviews-posted-by-employees-businesses-could-be-liable.html';
 const ADS = 'https://adstandards.ca/wp-content/uploads/Ad-Standards-Influencer-Marketing-Disclosure-Guidelines-2025-10-08.pdf';
 const ADSP = 'https://adstandards.ca/resources/influencer-marketing/';
 
@@ -126,7 +127,7 @@ const content = `<div class="hook">
 <p>Separately, Ad Standards administers the Canadian Code of Advertising Standards. Clause 2, Disguised Advertising Techniques, states that an advertisement cannot be presented in a way that conceals the fact that it is an advertisement, which often happens when it is not clear that an influencer's post is actually an advertisement. Clause 7 covers testimonials, endorsements and other representations of opinion, and applies to influencers. Interpretation Guideline #5 requires disclosure of any material connection, clearly, prominently and in close proximity to the representation.</p>
 
 <h2 id="employees">What about employees posting about their employer?</h2>
-<p>Ad Standards says it is a relevant connection that the person posting is an employee of a company, even if they do not post specifically about the retailer's products, and a disclosure such as an employee tag is required. The Competition Bureau has also warned that employees posting online reviews about their company or its competitors must disclose their business connection, even when giving an honest opinion. See <a href="/blog/online-reviews-testimonials-rules-creators-canada/">online reviews and testimonials rules</a>.</p>
+<p>Ad Standards says it is a relevant connection that the person posting is an employee of a company, even if they do not post specifically about the retailer's products, and a disclosure such as an employee tag is required. The Competition Bureau has also warned that <a href="${CBREV}">employees posting online reviews</a> about their company or its competitors must disclose their business connection, even when giving an honest opinion. See <a href="/blog/online-reviews-testimonials-rules-creators-canada/">online reviews and testimonials rules</a>.</p>
 
 <p>For funding and platform income, see <a href="/blog/digital-creator-funding-canada-media-fund/">Canada Media Fund digital creator funding</a>.</p>
 
@@ -148,6 +149,7 @@ const content = `<div class="hook">
 <ul>
     <li><a href="${CB}">Competition Bureau: Influencer marketing and the Competition Act</a>, reviewed December 21, 2026</li>
     <li><a href="${CB2019}">Competition Bureau: Influencer marketing, businesses and influencers must be transparent (2019)</a>, reviewed December 21, 2026</li>
+    <li><a href="${CBREV}">Competition Bureau: Online reviews posted by employees, businesses could be liable</a>, reviewed December 21, 2026</li>
     <li><a href="${ADS}">Ad Standards: Influencer Marketing Disclosure Guidelines, Fall 2025 (PDF)</a>, reviewed December 21, 2026</li>
     <li><a href="${ADSP}">Ad Standards: Influencer marketing</a>, reviewed December 21, 2026</li>
 </ul>

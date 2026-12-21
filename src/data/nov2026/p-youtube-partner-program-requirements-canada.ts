@@ -113,7 +113,7 @@ const content = `<div class="hook">
 <p>YouTube requires creators to follow the YouTube channel monetization policies, a collection of policies and guidelines that allow monetization, and compliance is required when you accept a partner agreement. Channels must also have no active Community Guidelines strikes. YouTube continuously checks channels in YPP to make sure they continue to meet its policies over time.</p>
 
 <h2 id="funding">Are there other funding options for Canadian creators?</h2>
-<p>Yes, for established creators. The Canada Media Fund's Digital Creators Pilot Program supports mid-career Canadian digital content creators and can award up to $40,000, with audience thresholds that are much higher than YouTube's monetization thresholds. See <a href="/blog/digital-creator-funding-canada-media-fund/">Canada Media Fund digital creator funding</a>. Sponsored content brings disclosure duties, covered in <a href="/blog/influencer-disclosure-rules-canada/">influencer disclosure rules in Canada</a>.</p>
+<p>Yes, for established creators. The Canada Media Fund's Digital Creators Pilot Program supports mid-career Canadian digital content creators and, according to the <a href="https://cmf-fmc.ca/document/digital-creators-program-guidelines/">2026-2027 guidelines</a>, can award up to $40,000, with audience thresholds that are much higher than YouTube's monetization thresholds. See <a href="/blog/digital-creator-funding-canada-media-fund/">Canada Media Fund digital creator funding</a>. Sponsored content brings disclosure duties, covered in <a href="/blog/influencer-disclosure-rules-canada/">influencer disclosure rules in Canada</a>.</p>
 
 <h2 id="earnings">What can you earn once you are in the program?</h2>
 <p>Once in YPP, creators can get started in YouTube Studio with Watch Page Ads, Shorts Feed Ads, Memberships, Supers and more, and must review and accept the relevant module terms to turn on monetization features. YouTube's creator page lists Channel Memberships, Gifts, Supers, Shopping and YouTube Creator Partnerships for the earlier tier, and adds ads and YouTube Premium revenue at the 1,000-subscriber tier.</p>
@@ -150,6 +150,7 @@ const content = `<div class="hook">
     <li><a href="${YT}">YouTube Help: YouTube Partner Program overview and eligibility</a>, reviewed December 21, 2026</li>
     <li><a href="${YTO}">YouTube Creators: YouTube Partner Program</a>, reviewed December 21, 2026</li>
     <li><a href="https://cmf-fmc.ca/program/digital-creators-pilot-program/">Canada Media Fund: Digital Creators Pilot Program</a>, reviewed December 21, 2026</li>
+    <li><a href="https://cmf-fmc.ca/document/digital-creators-program-guidelines/">Canada Media Fund: Digital Creators Pilot Program Guidelines 2026-2027 (PDF)</a>, reviewed December 21, 2026</li>
 </ul>
 
 <h2>Related reading</h2>

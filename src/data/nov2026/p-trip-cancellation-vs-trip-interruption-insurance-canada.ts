@@ -4,6 +4,7 @@ const D = '2026-12-21';
 const GC = 'https://travel.gc.ca/travelling/documents/travel-insurance';
 const GCS = 'https://travel.gc.ca/travelling/safe-travel-planner/travel-insurance';
 const FAQ = 'https://travel.gc.ca/travelling/advisories/faq';
+const FACT = 'https://travel.gc.ca/travelling/publications/insurance-factsheet';
 
 const disclaimer = `General education, not insurance, legal or immigration advice. Coverage descriptions, eligibility rules, deadlines and compensation amounts are from the Government of Canada, IRCC and Canadian Transportation Agency pages cited in Sources, read December 21, 2026. Policy terms differ between insurers, and labelled examples use illustration amounts. Read your policy and confirm current rules with the insurer or the responsible agency before relying on them.`;
 
@@ -121,13 +122,13 @@ const content = `<div class="hook">
 <p>So if something changes after you book, contact the insurer before you leave and ask how the change affects your coverage, including any trip cancellation coverage. Ask for the answer in writing. The stability rules themselves are explained in more detail in <a href="/blog/travel-medical-insurance-canada/">travel medical insurance in Canada</a>.</p>
 
 <h2 id="medical-limits">What might travel health insurance not cover?</h2>
-<p>When assessing a travel health plan, the Government of Canada suggests asking whether the plan covers medical treatment, and notes that travel health insurance rarely covers routine health checkups, non-emergency care or cosmetic surgery, and may not cover mental health disorders. It also suggests asking whether the plan covers drug or alcohol-related incidents, and whether it excludes activities such as mountaineering, skiing, scuba diving or extreme sports.</p>
-<p>Other questions the page suggests: whether there is a deductible and how much it is, noting that plans with 100% coverage are more expensive but may save money in the long run; whether the plan offers continuous coverage for the length of your stay and after your return; whether it excludes or limits certain regions or countries; whether it is renewable from abroad and for the maximum period of stay; whether the company has a worldwide, 24-hour emergency contact number; and whether it pays bills or provides cash advances up front.</p>
-<p>The government's factsheet adds that most policies do not automatically cover pregnancy-related conditions, and describes a traveller who was 34 weeks pregnant and faced a bill of $75,000 after her insurance provider would not pay medical or transfer costs. That case is the government's own illustration of why reading the policy before leaving matters.</p>
+<p>When assessing a travel health plan, the Government of Canada's <a href="${GC}">trip interruption and travel health insurance page</a> suggests asking whether the plan covers medical treatment, and notes that travel health insurance rarely covers routine health checkups, non-emergency care or cosmetic surgery, and may not cover mental health disorders. It also suggests asking whether the plan covers drug or alcohol-related incidents, and whether it excludes activities such as mountaineering, skiing, scuba diving or extreme sports.</p>
+<p>Other questions that page suggests: whether there is a deductible and how much it is, noting that plans with 100% coverage are more expensive but may save money in the long run; whether the plan offers continuous coverage for the length of your stay and after your return; whether it excludes or limits certain regions or countries; whether it is renewable from abroad and for the maximum period of stay; whether the company has a worldwide, 24-hour/7-day emergency contact number; and whether it pays bills or provides cash advances up front.</p>
+<p>The government's <a href="${FACT}">Say Yes to Travel Insurance factsheet</a> adds that most policies do not automatically cover pregnancy-related conditions, and describes a traveller who was 34 weeks pregnant and faced a bill of $75,000 after her insurance provider would not pay medical or transfer costs. That case is the government's own illustration of why reading the policy before leaving matters.</p>
 
 <h2 id="claims">What should you do if you need to make a claim?</h2>
 <p>For medical treatment abroad, the Government of Canada says to get a detailed report and invoice from the doctor or hospital before leaving the country where you received treatment, because trying to get paperwork from thousands of kilometres away can be frustrating. It says to always submit the original receipts for medical services or prescriptions received abroad, and to keep a copy for your files.</p>
-<p>For trip cancellation or interruption, keep records of the event that caused the cancellation and of the unused bookings, and contact the insurer promptly. If you need help while outside Canada, the nearest Canadian embassy or consulate can provide emergency assistance, and the Emergency Watch and Response Centre is available 24/7.</p>
+<p>For trip cancellation or interruption, keep records of the event that caused the cancellation and of the unused bookings, and contact the insurer promptly. If you need help while outside Canada, the government's <a href="${FACT}">travel insurance factsheet</a> says to call the nearest Canadian embassy or consulate for emergency assistance or reach the Emergency Watch and Response Centre 24/7.</p>
 
 <h2 id="activities">Does what you do on the trip matter?</h2>
 <p>It can. The Government of Canada suggests asking whether the plan excludes activities such as mountaineering, skiing, scuba diving or extreme sports. If you are driving, it says to make sure you have driver and vehicle coverage in case of an accident. If you are flying, it says to make sure you get insurance for trip interruption, lost luggage and document replacement. Flight disruptions have their own passenger rights, covered in <a href="/blog/flight-delay-cancellation-compensation-canada/">flight delay and cancellation compensation</a> and <a href="/blog/lost-delayed-baggage-compensation-canada/">baggage compensation</a>.</p>
@@ -154,6 +155,7 @@ const content = `<div class="hook">
     <li><a href="${GC}">Government of Canada: Trip interruption and travel health insurance</a>, reviewed December 21, 2026</li>
     <li><a href="${GCS}">Government of Canada: Travel insurance (safe travel planner)</a>, reviewed December 21, 2026</li>
     <li><a href="${FAQ}">Government of Canada: Travel Advice and Advisories explained</a>, reviewed December 21, 2026</li>
+    <li><a href="${FACT}">Government of Canada: Say Yes to Travel Insurance</a>, reviewed December 21, 2026</li>
 </ul>
 
 <h2>Related reading</h2>

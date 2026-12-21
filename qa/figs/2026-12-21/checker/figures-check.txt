@@ -1,0 +1,60 @@
+===== trip-cancellation-vs-trip-interruption-insurance-canada =====
+
+> site@0.1.0 content:figures
+> node scripts/content/figures.mjs check trip-cancellation-vs-trip-interruption-insurance-canada --date 2026-12-21
+
+trip-cancellation-vs-trip-interruption-insurance-canada: PASS {"numbers":9,"rows":9,"missing":0,"sourced":3,"example":6,"derived":0,"unclassified":0,"sources":4}
+===== super-visa-health-insurance-parents-grandparents-canada =====
+
+> site@0.1.0 content:figures
+> node scripts/content/figures.mjs check super-visa-health-insurance-parents-grandparents-canada --date 2026-12-21
+
+super-visa-health-insurance-parents-grandparents-canada: PASS {"numbers":23,"rows":23,"missing":0,"sourced":21,"example":2,"derived":0,"unclassified":0,"sources":5}
+===== travel-advisories-and-travel-insurance-canada =====
+
+> site@0.1.0 content:figures
+> node scripts/content/figures.mjs check travel-advisories-and-travel-insurance-canada --date 2026-12-21
+
+travel-advisories-and-travel-insurance-canada: PASS {"numbers":5,"rows":5,"missing":0,"sourced":3,"example":2,"derived":0,"unclassified":0,"sources":5}
+===== lost-delayed-baggage-compensation-canada =====
+
+> site@0.1.0 content:figures
+> node scripts/content/figures.mjs check lost-delayed-baggage-compensation-canada --date 2026-12-21
+
+lost-delayed-baggage-compensation-canada: PASS {"numbers":59,"rows":58,"missing":0,"sourced":50,"example":8,"derived":0,"unclassified":0,"sources":2}
+===== flight-delay-cancellation-compensation-canada =====
+
+> site@0.1.0 content:figures
+> node scripts/content/figures.mjs check flight-delay-cancellation-compensation-canada --date 2026-12-21
+
+flight-delay-cancellation-compensation-canada: PASS {"numbers":35,"rows":35,"missing":0,"sourced":32,"example":3,"derived":0,"unclassified":0,"sources":1}
+===== influencer-disclosure-rules-canada =====
+
+> site@0.1.0 content:figures
+> node scripts/content/figures.mjs check influencer-disclosure-rules-canada --date 2026-12-21
+
+influencer-disclosure-rules-canada: PASS {"numbers":2,"rows":2,"missing":0,"sourced":0,"example":2,"derived":0,"unclassified":0,"sources":5}
+===== affiliate-link-disclosure-creators-canada =====
+
+> site@0.1.0 content:figures
+> node scripts/content/figures.mjs check affiliate-link-disclosure-creators-canada --date 2026-12-21
+
+affiliate-link-disclosure-creators-canada: PASS {"numbers":5,"rows":5,"missing":0,"sourced":2,"example":3,"derived":0,"unclassified":0,"sources":4}
+===== online-reviews-testimonials-rules-creators-canada =====
+
+> site@0.1.0 content:figures
+> node scripts/content/figures.mjs check online-reviews-testimonials-rules-creators-canada --date 2026-12-21
+
+online-reviews-testimonials-rules-creators-canada: PASS {"numbers":1,"rows":1,"missing":0,"sourced":0,"example":1,"derived":0,"unclassified":0,"sources":5}
+===== youtube-partner-program-requirements-canada =====
+
+> site@0.1.0 content:figures
+> node scripts/content/figures.mjs check youtube-partner-program-requirements-canada --date 2026-12-21
+
+youtube-partner-program-requirements-canada: PASS {"numbers":103,"rows":87,"missing":0,"sourced":77,"example":10,"derived":0,"unclassified":0,"sources":4}
+===== digital-creator-funding-canada-media-fund =====
+
+> site@0.1.0 content:figures
+> node scripts/content/figures.mjs check digital-creator-funding-canada-media-fund --date 2026-12-21
+
+digital-creator-funding-canada-media-fund: PASS {"numbers":85,"rows":84,"missing":0,"sourced":70,"example":14,"derived":0,"unclassified":0,"sources":3}

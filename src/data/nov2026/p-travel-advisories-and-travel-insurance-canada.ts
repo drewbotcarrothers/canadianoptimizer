@@ -97,7 +97,7 @@ const content = `<div class="hook">
     <li>Ask the insurer in writing how it treats advisories issued before and after booking.</li>
     <li>Check the advisory again before you buy insurance and before you leave.</li>
     <li>Register with the Registration of Canadians Abroad service, and include your insurance provider and policy number.</li>
-    <li>For emergencies outside Canada, contact the nearest Canadian embassy or consulate, or the Emergency Watch and Response Centre, which is available 24/7.</li>
+    <li>For emergencies outside Canada, the <a href="${FACT}">travel insurance factsheet</a> says to call the nearest Canadian embassy or consulate or reach the Emergency Watch and Response Centre 24/7.</li>
 </ol>
 
 <h2 id="regional">Can part of a country have a different advisory?</h2>
