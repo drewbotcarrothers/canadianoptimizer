@@ -1227,7 +1227,7 @@ export const creditCardClusterPosts: CardPost[] = [
         <li><a href="/blog/travel-medical-insurance-canada/">Travel medical insurance</a></li>
     </ul>
 
-        <p><strong>Related:</strong> <a href="/blog/amex-simplycash-preferred-review/">Amex SimplyCash Preferred review: when the $119.88 fee pays for itself</a> &middot; <a href="/blog/scotiabank-gold-american-express-review/">Scotiabank Gold American Express review</a> &middot; <a href="/blog/snowbird-health-coverage-absence-rules-canada/">How long you can leave Canada and keep provincial health coverage</a></p>
+        <p><strong>Related:</strong> <a href="/blog/amex-simplycash-preferred-review/">Amex SimplyCash Preferred review: when the $119.88 fee pays for itself</a> &middot; <a href="/blog/scotiabank-gold-american-express-review/">Scotiabank Gold American Express review</a> &middot; <a href="/blog/snowbird-health-coverage-absence-rules-canada/">How long you can leave Canada and keep provincial health coverage</a> &middot; <a href="/blog/lost-delayed-baggage-compensation-canada/">Lost, delayed or damaged baggage compensation</a> &middot; <a href="/blog/flight-delay-cancellation-compensation-canada/">Flight delay and cancellation compensation</a> &middot; <a href="/blog/trip-cancellation-vs-trip-interruption-insurance-canada/">Trip cancellation vs trip interruption insurance</a></p>
 
     <div class="cta-section">
         <p><strong>The certificate is the product. The metal card is the packaging.</strong></p>

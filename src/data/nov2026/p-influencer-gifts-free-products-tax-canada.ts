@@ -168,6 +168,9 @@ const content = `<div class="container">
         <li><a href="/blog/gst-hst-registration-small-supplier-canada/">When taxable supplies cross the small-supplier line</a></li>
         <li><a href="/blog/side-hustle-taxes-canada/">Putting the income on a T2125</a></li>
         <li><a href="/blog/voluntary-disclosures-program-canada/">Voluntary disclosures if a prior year left income out</a></li>
+        <li><a href="/blog/influencer-disclosure-rules-canada/">Influencer disclosure rules in Canada</a></li>
+        <li><a href="/blog/affiliate-link-disclosure-creators-canada/">Affiliate link disclosure for creators</a></li>
+        <li><a href="/blog/online-reviews-testimonials-rules-creators-canada/">Online reviews and testimonials rules for creators</a></li>
     </ul>
 
     <div class="cta-section">

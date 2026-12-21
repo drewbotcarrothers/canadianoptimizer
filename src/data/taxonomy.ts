@@ -907,8 +907,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the W-8BEN page if a US platform is asking for a tax certificate, and with the free-products page if a brand sent goods or a trip instead of a cheque. Platform terms are linked to the platform's own pages. The Side Hustles hub still covers creator income alongside other extra income.",
       "New guides are being added to this hub.",
     ],
-    decisions: ["How do creators actually earn?", "Which treaty line goes on a W-8BEN?", "When is a free product income?", "Which platform terms affect my income?", "What does the CRA expect from online income?"],
-    startHere: ["w-8ben-form-canadians", "influencer-gifts-free-products-tax-canada"],
+    decisions: ["How do I disclose a sponsored post?", "Do affiliate links need disclosure?", "What are the rules for reviews and testimonials?", "What are the YouTube Partner Program requirements?", "Can creators get Canada Media Fund funding?", "How do creators actually earn?", "Which treaty line goes on a W-8BEN?", "When is a free product income?", "Which platform terms affect my income?", "What does the CRA expect from online income?"],
+    startHere: ["influencer-disclosure-rules-canada", "w-8ben-form-canadians", "affiliate-link-disclosure-creators-canada", "online-reviews-testimonials-rules-creators-canada", "youtube-partner-program-requirements-canada", "digital-creator-funding-canada-media-fund", "influencer-gifts-free-products-tax-canada"],
   },
   "insurance/life-insurance": {
     intro: [
@@ -943,8 +943,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the travel medical guide, which explains provincial gaps, pre-existing condition stability clauses and long-stay coverage. Credit card travel insurance is compared in the premium cards hub. Policy terms come from insurers' own wording with the date checked.",
       "Read the stability clause before you buy; it is the most common reason claims are denied.",
     ],
-    decisions: ["What does my provincial plan cover outside Canada?", "How long can I be away and keep my health card?", "What is a stability clause?", "Is my credit card coverage enough?", "What do snowbirds need?"],
-    startHere: ["snowbird-health-coverage-absence-rules-canada", "travel-medical-insurance-canada"],
+    decisions: ["What is the difference between trip cancellation and trip interruption?", "What insurance does a super visa require?", "Can a travel advisory affect my insurance?", "What does the airline owe for lost or delayed baggage?", "How much compensation can I get for a flight delay?", "What does my provincial plan cover outside Canada?", "How long can I be away and keep my health card?", "What is a stability clause?", "Is my credit card coverage enough?", "What do snowbirds need?"],
+    startHere: ["travel-medical-insurance-canada", "trip-cancellation-vs-trip-interruption-insurance-canada", "super-visa-health-insurance-parents-grandparents-canada", "travel-advisories-and-travel-insurance-canada", "lost-delayed-baggage-compensation-canada", "flight-delay-cancellation-compensation-canada", "snowbird-health-coverage-absence-rules-canada"],
   },
   "insurance/auto-insurance": {
     intro: [

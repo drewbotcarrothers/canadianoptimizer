@@ -207,6 +207,9 @@ const content = `<div class="container">
         <li><a href="/blog/healthcare-costs-retirement/">Healthcare costs in retirement</a> — drugs and dental after you are home.</li>
         <li><a href="/blog/housing-decisions-retirement/">Housing decisions in retirement</a> — a long absence is also a housing plan.</li>
         <li><a href="/blog/canadian-insurance-planning-guide/">Insurance planning guide</a> — where this certificate sits among the others.</li>
+        <li><a href="/blog/super-visa-health-insurance-parents-grandparents-canada/">Super visa health insurance for parents and grandparents</a></li>
+        <li><a href="/blog/travel-advisories-and-travel-insurance-canada/">Travel advisories and travel insurance</a></li>
+        <li><a href="/blog/trip-cancellation-vs-trip-interruption-insurance-canada/">Trip cancellation vs trip interruption insurance</a></li>
     </ul>
 
     <div class="cta-section">
