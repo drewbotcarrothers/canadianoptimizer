@@ -7,7 +7,7 @@ const GC = 'https://travel.gc.ca/travelling/documents/travel-insurance';
 const GCS = 'https://travel.gc.ca/travelling/safe-travel-planner/travel-insurance';
 const FACT = 'https://travel.gc.ca/travelling/publications/insurance-factsheet';
 
-const disclaimer = `General education, not insurance, legal or immigration advice. Coverage descriptions, eligibility rules, deadlines and compensation amounts are from the Government of Canada, IRCC, Ontario and Canadian Transportation Agency pages cited in Sources, read December 21, 2026. Policy terms differ between insurers, and labelled examples use illustration amounts. Read your policy and confirm current rules with the insurer or the responsible agency before relying on them.`;
+const disclaimer = `General education, not insurance, legal or immigration advice. Coverage descriptions, eligibility rules, deadlines and compensation amounts are from the Government of Canada, IRCC and Canadian Transportation Agency pages cited in Sources, read December 21, 2026. Policy terms differ between insurers, and labelled examples use illustration amounts. Read your policy and confirm current rules with the insurer or the responsible agency before relying on them.`;
 
 const content = `<div class="hook">
     A travel advisory is about safety, but it can also decide whether your insurance pays. <span class="highlight">If an "Avoid non-essential travel" or "Avoid all travel" advisory is already in place when you book, your insurance coverage may be limited or denied.</span> Here is how Canada's four risk levels work and what they can mean for a claim. This guide is part of the <a href="/category/insurance/travel-insurance/">travel insurance hub</a>.</div>

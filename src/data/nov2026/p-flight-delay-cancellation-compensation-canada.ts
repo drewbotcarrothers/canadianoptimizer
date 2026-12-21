@@ -3,7 +3,7 @@ import { batchFooter, batchPost } from './types';
 const D = '2026-12-21';
 const DELAY = 'https://protection-passager-passenger.otc-cta.gc.ca/en/refunds-and-compensation/flight-delays-cancellations-rebooking-refunds-compensation';
 
-const disclaimer = `General education, not insurance, legal or immigration advice. Coverage descriptions, eligibility rules, deadlines and compensation amounts are from the Government of Canada, IRCC, Ontario and Canadian Transportation Agency pages cited in Sources, read December 21, 2026. Policy terms differ between insurers, and labelled examples use illustration amounts. Read your policy and confirm current rules with the insurer or the responsible agency before relying on them.`;
+const disclaimer = `General education, not insurance, legal or immigration advice. Coverage descriptions, eligibility rules, deadlines and compensation amounts are from the Government of Canada, IRCC and Canadian Transportation Agency pages cited in Sources, read December 21, 2026. Policy terms differ between insurers, and labelled examples use illustration amounts. Read your policy and confirm current rules with the insurer or the responsible agency before relying on them.`;
 
 const content = `<div class="hook">
     A delayed or cancelled flight can cost you a day, a hotel and a missed connection, and what the airline owes depends on why it happened. <span class="highlight">When a delay or cancellation is fully within the airline's control and not required for safety, compensation for inconvenience runs from $400 to $1,000 on large airlines.</span> Here is how the rules separate rebooking, refunds and compensation. This guide is part of the <a href="/category/insurance/travel-insurance/">travel insurance hub</a>.</div>

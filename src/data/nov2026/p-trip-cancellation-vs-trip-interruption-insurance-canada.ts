@@ -5,7 +5,7 @@ const GC = 'https://travel.gc.ca/travelling/documents/travel-insurance';
 const GCS = 'https://travel.gc.ca/travelling/safe-travel-planner/travel-insurance';
 const FAQ = 'https://travel.gc.ca/travelling/advisories/faq';
 
-const disclaimer = `General education, not insurance, legal or immigration advice. Coverage descriptions, eligibility rules, deadlines and compensation amounts are from the Government of Canada, IRCC, Ontario and Canadian Transportation Agency pages cited in Sources, read December 21, 2026. Policy terms differ between insurers, and labelled examples use illustration amounts. Read your policy and confirm current rules with the insurer or the responsible agency before relying on them.`;
+const disclaimer = `General education, not insurance, legal or immigration advice. Coverage descriptions, eligibility rules, deadlines and compensation amounts are from the Government of Canada, IRCC and Canadian Transportation Agency pages cited in Sources, read December 21, 2026. Policy terms differ between insurers, and labelled examples use illustration amounts. Read your policy and confirm current rules with the insurer or the responsible agency before relying on them.`;
 
 const content = `<div class="hook">
     A trip can fall apart before you leave, or halfway through it, and the insurance that pays depends on which happened. <span class="highlight">Trip cancellation covers a trip you cancel before it starts; trip interruption covers a trip you have to cut short after you leave.</span> Knowing the difference tells you which coverage to buy, and when. This guide is part of the <a href="/category/insurance/travel-insurance/">travel insurance hub</a>.</div>
