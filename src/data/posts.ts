@@ -42,6 +42,7 @@ import { batch20261217Posts } from './nov2026/batch-2026-12-17';
 import { batch20261218Posts } from './nov2026/batch-2026-12-18';
 import { batch20261219Posts } from './nov2026/batch-2026-12-19';
 import { batch20261220Posts } from './nov2026/batch-2026-12-20';
+import { batch20261221Posts } from './nov2026/batch-2026-12-21';
 import { batch20261205Posts } from './nov2026/batch-2026-12-05';
 import { batch20261206Posts } from './nov2026/batch-2026-12-06';
 
@@ -23550,6 +23551,9 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <li><a href="/blog/primary-residence-vs-rental-property-canada/">Principal residence versus rental</a> — the tax classification is a different test from the insurance form.</li>
         <li><a href="/blog/landlord-incorporation-when-it-pays-canada/">Landlord incorporation</a> — a corporation is not a liability policy.</li>
         <li><a href="/blog/insurance-shopping-without-over-insuring-canada/">Shopping without over-insuring</a> — deductibles as a deliberate self-insure.</li>
+        <li><a href="/blog/trip-cancellation-vs-trip-interruption-insurance-canada/">Trip cancellation vs trip interruption insurance</a></li>
+        <li><a href="/blog/super-visa-health-insurance-parents-grandparents-canada/">Super visa health insurance for parents and grandparents</a></li>
+        <li><a href="/blog/travel-advisories-and-travel-insurance-canada/">Travel advisories and travel insurance</a></li>
     </ul>
 
     <div class="cta-section">
@@ -27533,6 +27537,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
   ...batch20261218Posts,
   ...batch20261219Posts,
   ...batch20261220Posts,
+  ...batch20261221Posts,
   ...batch20261205Posts,
   ...batch20261206Posts,
 

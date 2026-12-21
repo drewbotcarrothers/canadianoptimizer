@@ -563,7 +563,7 @@ export const creatorContent = `<div class="container">
 
     ${cta('Next step: add cash fees and the fair market value of perks, then estimate the tax in the calculator before you spend the fee. The 2026 tax guide is the longer personal return for that mix.')}
 
-    <p><strong>Related:</strong> <a href="/blog/influencer-gifts-free-products-tax-canada/">Are free products taxable for Canadian influencers?</a> &middot; <a href="/blog/w-8ben-form-canadians/">W-8BEN for Canadians on YouTube and Amazon</a> &middot; <a href="/blog/gst-hst-registration-small-supplier-canada/">GST/HST registration and the small-supplier line</a></p>
+    <p><strong>Related:</strong> <a href="/blog/influencer-gifts-free-products-tax-canada/">Are free products taxable for Canadian influencers?</a> &middot; <a href="/blog/w-8ben-form-canadians/">W-8BEN for Canadians on YouTube and Amazon</a> &middot; <a href="/blog/gst-hst-registration-small-supplier-canada/">GST/HST registration and the small-supplier line</a> &middot; <a href="/blog/affiliate-link-disclosure-creators-canada/">Affiliate link disclosure for creators</a> &middot; <a href="/blog/online-reviews-testimonials-rules-creators-canada/">Online reviews and testimonials rules for creators</a> &middot; <a href="/blog/youtube-partner-program-requirements-canada/">YouTube Partner Program requirements</a> &middot; <a href="/blog/digital-creator-funding-canada-media-fund/">Canada Media Fund digital creators program</a></p>
 
     ${footer}
 </div>`;

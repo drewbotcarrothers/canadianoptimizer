@@ -208,6 +208,9 @@ const content = `<div class="container">
         <li><a href="/blog/us-withholding-tax-by-account-canada/">US withholding on investments, by account type</a></li>
         <li><a href="/blog/side-hustle-taxes-canada/">Side-hustle tax once the payment is in Canada</a></li>
         <li><a href="/blog/platform-reporting-rules-canada/">When a platform also reports you to the CRA</a></li>
+        <li><a href="/blog/influencer-disclosure-rules-canada/">Influencer disclosure rules in Canada</a></li>
+        <li><a href="/blog/youtube-partner-program-requirements-canada/">YouTube Partner Program requirements</a></li>
+        <li><a href="/blog/digital-creator-funding-canada-media-fund/">Canada Media Fund digital creators program</a></li>
     </ul>
 
     <div class="cta-section">
