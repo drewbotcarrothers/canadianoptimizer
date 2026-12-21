@@ -5,6 +5,7 @@
  */
 
 import { PROVINCES_2027, type ProvinceCode } from '@/lib/income-tax-2027';
+import { ALL_TFSA_BIRTH_YEAR_SUMMARIES } from '@/lib/tfsa-room-2027';
 
 export type CalculatorEntry = {
   id: string;
@@ -26,6 +27,16 @@ export const CORE_CALCULATORS: CalculatorEntry[] = [
     badge: 'Updated for 2027',
     description:
       'Calculate 2027 and 2026 federal + provincial tax, CPP/QPP, EI, after-tax pay, marginal rate, and RRSP tax refund across all 13 provinces and territories.',
+  },
+  {
+    id: 'tfsa-room-2027',
+    title: '2027 TFSA Contribution Room Calculator',
+    shortTitle: '2027 TFSA Room Calculator',
+    href: '/calculators/tfsa-contribution-room-calculator/',
+    category: 'Taxes & Investing',
+    badge: '$7,500 New Room',
+    description:
+      'Find your exact Jan 1, 2027 TFSA contribution limit by birth year (1991–2009), arrival year, prior contributions, and 2026 withdrawals (up to $116,500 cumulative).',
   },
   {
     id: 'tfsa-rrsp-fhsa',
@@ -141,7 +152,19 @@ export type SalaryScenarioPage = {
   href: string;
 };
 
-export type DynamicCalculatorPage = ProvincialCalculatorPage | SalaryScenarioPage;
+export type TfsaBirthYearPage = {
+  kind: 'tfsa-birth-year';
+  slug: string;
+  birthYear: number;
+  label: string;
+  maxCumulativeRoom2027: number;
+  href: string;
+};
+
+export type DynamicCalculatorPage =
+  | ProvincialCalculatorPage
+  | SalaryScenarioPage
+  | TfsaBirthYearPage;
 
 export const PROVINCIAL_CALCULATOR_PAGES: ProvincialCalculatorPage[] = PROVINCES_2027.map((prov) => ({
   kind: 'province',
@@ -169,9 +192,22 @@ export const SALARY_SCENARIO_PAGES: SalaryScenarioPage[] = SALARY_PROVINCES.flat
   }));
 });
 
+/** 19 high-intent 2027 TFSA contribution room pages by birth year (1991–2009). */
+export const TFSA_BIRTH_YEAR_PAGES: TfsaBirthYearPage[] = ALL_TFSA_BIRTH_YEAR_SUMMARIES.map(
+  (item) => ({
+    kind: 'tfsa-birth-year',
+    slug: item.slug,
+    birthYear: item.birthYear,
+    label: item.label,
+    maxCumulativeRoom2027: item.maxCumulativeRoom2027,
+    href: item.href,
+  })
+);
+
 export const ALL_DYNAMIC_CALCULATOR_PAGES: DynamicCalculatorPage[] = [
   ...PROVINCIAL_CALCULATOR_PAGES,
   ...SALARY_SCENARIO_PAGES,
+  ...TFSA_BIRTH_YEAR_PAGES,
 ];
 
 export function findDynamicCalculatorPage(slug: string): DynamicCalculatorPage | undefined {

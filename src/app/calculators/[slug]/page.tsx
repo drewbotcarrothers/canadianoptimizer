@@ -7,6 +7,7 @@ import ReferenceByline from '@/components/reference/ReferenceByline';
 import SchemaMarkup from '@/components/seo/SchemaMarkup';
 import IncomeTaxCalculator from '@/components/tools/IncomeTaxCalculator';
 import NewsletterSignup from '@/components/newsletter/NewsletterSignup';
+import TfsaBirthYearView, { buildTfsaBirthYearMetadata } from '@/components/tools/TfsaBirthYearView';
 import {
   ALL_DYNAMIC_CALCULATOR_PAGES,
   findDynamicCalculatorPage,
@@ -88,6 +89,15 @@ export async function generateMetadata({
     return buildPageMetadata({
       title: `${page.provinceName} Income Tax Calculator 2027 (Brackets & Take-Home Pay)`,
       description: `Calculate 2027 ${page.provinceName} federal + provincial tax, CPP/EI, marginal rate, and RRSP refund. A $100,000 salary nets about ${formatCad(sample100k.afterTaxIncome)} after tax and payroll.`,
+      path: page.href,
+    });
+  }
+
+  if (page.kind === 'tfsa-birth-year') {
+    const { title, description } = buildTfsaBirthYearMetadata(page.birthYear);
+    return buildPageMetadata({
+      title,
+      description,
       path: page.href,
     });
   }
@@ -690,6 +700,9 @@ export default async function DynamicCalculatorPageRoute({
   }
   if (page.kind === 'province') {
     return <ProvinceCalculatorView page={page} />;
+  }
+  if (page.kind === 'tfsa-birth-year') {
+    return <TfsaBirthYearView birthYear={page.birthYear} />;
   }
   return <SalaryScenarioView page={page} />;
 }

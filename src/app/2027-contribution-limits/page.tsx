@@ -191,6 +191,9 @@ export default function ContributionLimitsPage() {
         <h2 className="text-2xl font-bold text-charcoal mt-10 mb-3">Use the numbers</h2>
         <ul className="list-disc pl-5 mb-8 space-y-2">
           <li>
+            <Link href="/calculators/tfsa-contribution-room-calculator/" className="text-canadian-red font-semibold hover:underline">2027 TFSA contribution room calculator by birth year (1991–2009)</Link> to calculate your personal remaining room after prior deposits and 2026 withdrawals.
+          </li>
+          <li>
             <Link href="/2027-combined-marginal-tax-rates/" className="text-canadian-red font-semibold hover:underline">2027 combined marginal tax rates</Link> for the bracket that applies to an RRSP deduction.
           </li>
           <li>

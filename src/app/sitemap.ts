@@ -27,18 +27,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }));
 
   const referenceEntries: MetadataRoute.Sitemap = [
+    '/calculators/tfsa-contribution-room-calculator/',
     '/2027-tax-checklist/',
     '/2027-contribution-limits/',
     '/2027-combined-marginal-tax-rates/',
     '/tfsa-rrsp-fhsa-calculator/',
   ].map((path) => ({
     url: `${SITE_URL}${path}`,
-    lastModified: '2026-12-16',
+    lastModified: '2026-12-17',
   }));
 
   const calculatorEntries: MetadataRoute.Sitemap = ALL_DYNAMIC_CALCULATOR_PAGES.map((page) => ({
     url: `${SITE_URL}${page.href}`,
-    lastModified: '2026-12-15',
+    lastModified: '2026-12-17',
   }));
 
   // Sales pages only; thank-you pages are noindex and stay out of the sitemap.

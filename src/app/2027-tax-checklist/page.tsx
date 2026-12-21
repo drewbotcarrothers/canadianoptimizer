@@ -225,6 +225,12 @@ export default function TaxChecklist2027Page() {
           <h2 className="text-xl font-bold text-charcoal mb-3">Companion 2027 Tools &amp; References</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
             <Link
+              href="/calculators/tfsa-contribution-room-calculator/"
+              className="p-3.5 rounded-xl border border-gray-200 hover:border-canadian-red transition-colors font-semibold text-charcoal hover:text-canadian-red"
+            >
+              2027 TFSA Contribution Room Calculator (By Birth Year) &rarr;
+            </Link>
+            <Link
               href="/calculators/"
               className="p-3.5 rounded-xl border border-gray-200 hover:border-canadian-red transition-colors font-semibold text-charcoal hover:text-canadian-red"
             >

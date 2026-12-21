@@ -8,6 +8,7 @@ import {
   PROVINCIAL_CALCULATOR_PAGES,
   REFERENCE_HUBS,
   SALARY_SCENARIO_PAGES,
+  TFSA_BIRTH_YEAR_PAGES,
 } from '@/data/calculators';
 import {
   calculateIncomeTax2027,
@@ -238,6 +239,46 @@ export default function CalculatorsHubPage() {
                 </div>
               );
             })}
+          </div>
+        </section>
+
+        {/* 2027 TFSA Contribution Room by Birth Year */}
+        <section
+          id="tfsa-birth-year-limits"
+          aria-labelledby="tfsa-birth-year-heading"
+          className="mt-10 bg-white rounded-2xl border border-gray-200 p-6 md:p-8 shadow-sm"
+        >
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-5">
+            <div>
+              <h2 id="tfsa-birth-year-heading" className="text-2xl font-bold text-charcoal mb-1.5">
+                2027 TFSA Contribution Room by Birth Year (1991–2009)
+              </h2>
+              <p className="text-sm text-gray-600">
+                Includes the new $7,500 limit effective January 1, 2027 (up to $116,500 cumulative since 2009). Pick your birth year for a pre-loaded room calculator and year-by-year table.
+              </p>
+            </div>
+            <Link
+              href="/calculators/tfsa-contribution-room-calculator/"
+              className="text-sm font-semibold text-canadian-red hover:underline shrink-0"
+            >
+              Open full TFSA Room Calculator &rarr;
+            </Link>
+          </div>
+          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-2.5">
+            {TFSA_BIRTH_YEAR_PAGES.map((item) => (
+              <Link
+                key={item.slug}
+                href={item.href}
+                className="group rounded-xl border border-gray-200 bg-light-slate hover:bg-white hover:border-canadian-red px-3.5 py-2.5 transition-colors flex flex-col"
+              >
+                <span className="text-xs font-semibold text-gray-500 group-hover:text-canadian-red">
+                  Born {item.birthYear === 1991 ? '1991 & earlier' : item.birthYear}
+                </span>
+                <span className="text-base font-extrabold text-charcoal tabular-nums">
+                  ${item.maxCumulativeRoom2027.toLocaleString('en-CA')}
+                </span>
+              </Link>
+            ))}
           </div>
         </section>
 

@@ -115,6 +115,7 @@ ${ALL_PRODUCTS.map((p) => `- [${p.title}](${SITE_URL}/ebooks/${p.slug}/): ${form
 - [Advertising disclosure](${SITE_URL}/disclosure/)
 - [Disclaimer](${SITE_URL}/disclaimer/)
 - [2027 Canadian Tax & TFSA/RRSP Optimization Checklist](${SITE_URL}/2027-tax-checklist/): free printable 2-page PDF and interactive 16-step checklist with CRA T4127 2027 limits, federal brackets, CPP/EI caps, and key deadlines
+- [2027 TFSA Contribution Room Calculator](${SITE_URL}/calculators/tfsa-contribution-room-calculator/): calculate remaining 2027 TFSA room by birth year (1991–2009), arrival year, prior deposits, and 2026 withdrawals (plus 19 dedicated birth-year pages from /calculators/tfsa-limit-born-in-1991/ to /calculators/tfsa-limit-born-in-2009/)
 - [2027 contribution limits](${SITE_URL}/2027-contribution-limits/): 2027 TFSA dollar limit $7,500 (cumulative room since 2009: $116,500), plus RRSP, FHSA, and RESP limits, with the official source and an as-of date
 - [2027 combined marginal tax rates](${SITE_URL}/2027-combined-marginal-tax-rates/): federal plus provincial brackets for all 13 jurisdictions
 - [TFSA vs RRSP vs FHSA calculator](${SITE_URL}/tfsa-rrsp-fhsa-calculator/): after-tax comparison capped at the official limits with 2027 provincial bracket lookup

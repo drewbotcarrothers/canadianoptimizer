@@ -4,6 +4,7 @@ import {
   CORE_CALCULATORS,
   PROVINCIAL_CALCULATOR_PAGES,
   REFERENCE_HUBS,
+  TFSA_BIRTH_YEAR_PAGES,
 } from '@/data/calculators';
 
 export const dynamic = 'force-static';
@@ -38,6 +39,13 @@ export function GET() {
       category: 'Taxes',
       type: 'Calculator' as const,
       excerpt: `2027 federal and ${prov.provinceName} tax brackets, CPP/EI, after-tax income, and RRSP refund calculator.`,
+    })),
+    ...TFSA_BIRTH_YEAR_PAGES.map((cohort) => ({
+      title: `2027 TFSA Limit If Born in ${cohort.label} ($${cohort.maxCumulativeRoom2027.toLocaleString('en-CA')} Max)`,
+      url: cohort.href,
+      category: 'Taxes & Investing',
+      type: 'Calculator' as const,
+      excerpt: `Cumulative 2027 TFSA contribution room for Canadians born in ${cohort.label}, including the new $7,500 limit effective January 1, 2027.`,
     })),
     ...ALL_PRODUCTS.map((product) => ({
       title: product.title,
