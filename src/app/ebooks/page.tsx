@@ -3,7 +3,7 @@ import Link from 'next/link';
 import SchemaMarkup from '@/components/seo/SchemaMarkup';
 import { ProductCard } from '@/components/ebooks/shared';
 import Breadcrumbs from '@/components/ui/Breadcrumbs';
-import { BUNDLES, EBOOKS, REFUND_DAYS, SUPPORT_EMAIL, bundleListPrice, formatPrice, salesPath } from '@/data/ebooks';
+import { BUNDLES, EBOOKS, REFUND_DAYS, SUPPORT_EMAIL, bundleListPrice, formatPrice, priceCad, salesPath } from '@/data/ebooks';
 import { SITE_URL, breadcrumbSchema, buildPageMetadata } from '@/lib/site';
 
 export const metadata: Metadata = buildPageMetadata({
@@ -70,6 +70,10 @@ export default function EbooksIndex() {
           {earnMoreBundle ? (
             <Link
               href={salesPath(earnMoreBundle.slug)}
+              data-ga-begin-checkout=""
+              data-ebook={earnMoreBundle.slug}
+              data-item-name={earnMoreBundle.title}
+              data-value={String(priceCad(earnMoreBundle.slug))}
               className="mt-6 flex flex-col items-start justify-between gap-3 rounded-xl border-2 border-canadian-red/30 bg-white p-6 transition-shadow hover:shadow-md sm:flex-row sm:items-center"
             >
               <div>

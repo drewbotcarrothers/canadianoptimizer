@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
+import { trackGenerateLead } from '@/lib/analytics';
 
 export const REACH_FORM_ID = 'e1c5935a-e523-4e95-a290-d4b348852408';
 export const REACH_EMBED_SCRIPT_SRC = 'https://cdn-reach.hostinger.com/js/embed.js';
@@ -41,11 +42,21 @@ export default function NewsletterSignup({
   className = '',
 }: NewsletterSignupProps) {
   const slotRef = useRef<HTMLDivElement | null>(null);
+  const leadTrackedRef = useRef(false);
   const [submitted, setSubmitted] = useState(false);
 
   useEffect(() => {
     const slot = slotRef.current;
-    const onSubmitted = () => setSubmitted(true);
+    const onSubmitted = () => {
+      setSubmitted(true);
+      if (leadTrackedRef.current) return;
+      leadTrackedRef.current = true;
+      const pagePath = window.location.pathname;
+      trackGenerateLead({
+        form_location: `${pagePath}#newsletter-${variant}`,
+        page_path: pagePath,
+      });
+    };
     slot?.addEventListener('reach:form-submitted', onSubmitted);
 
     if (typeof window !== 'undefined') {
@@ -68,7 +79,7 @@ export default function NewsletterSignup({
     return () => {
       slot?.removeEventListener('reach:form-submitted', onSubmitted);
     };
-  }, []);
+  }, [variant]);
 
   const isCompact = variant === 'compact';
 
