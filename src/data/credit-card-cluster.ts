@@ -878,14 +878,15 @@ export const creditCardClusterPosts: CardPost[] = [
 </div>`
   ),
 
-  cardPost(
+  {
+    ...cardPost(
     'best-aeroplan-credit-cards-canada',
     'Best Aeroplan Credit Cards in Canada for 2026',
-    'As of September 2026, TD and CIBC Aeroplan Visa Infinite cost $139 and earn 1.5 points on gas, grocery, and Air Canada. Amex Aeroplan Reserve costs $599 and earns 3 points on Air Canada.',
+    'TD and CIBC Aeroplan Visa Infinite are $139 and include a first checked bag. Amex Aeroplan is $120. Fees and earn rates checked December 22, 2026.',
     `<div class="container">
 
     <div class="hook">
-        The best Aeroplan card in Canada in 2026 is the cheapest one that earns points on spend you can place on that network and that you will still hold after the welcome bonus. <span class="highlight">As of September 2026, TD and CIBC Aeroplan Visa Infinite are $139 a year and earn 1.5 points per dollar on gas, EV charging, grocery, and Air Canada.</span> The American Express Aeroplan Reserve is $599 and earns 3 points per dollar on purchases made directly with Air Canada. Cobalt is not an Aeroplan card, but it can transfer into Aeroplan.
+        The best Aeroplan card in Canada in 2026 is the cheapest one that earns points on spend you can place on that network and that you will still hold after the welcome bonus. <span class="highlight">As of December 22, 2026, TD and CIBC Aeroplan Visa Infinite are $139 a year and earn 1.5 points per dollar on gas, EV charging, grocery, and Air Canada.</span> Both list a free first checked bag on Air Canada. The American Express Aeroplan card is $120. The Aeroplan Reserve is $599 and earns 3 points per dollar on purchases made directly with Air Canada. Cobalt is not an Aeroplan card, but it can transfer into Aeroplan.
     </div>
 
     <p>This page is a spoke of <a href="/blog/best-credit-cards-canada/">best credit cards in Canada</a>. Cobalt versus the TD Infinite card is its own matchup. How many cents a point is worth on a ticket you will book is the <a href="/blog/credit-card-points-valuations-aeroplan-avion-amex-canada/">valuation guide</a>, not a number printed on the application.</p>
@@ -893,23 +894,25 @@ export const creditCardClusterPosts: CardPost[] = [
     <div class="callout">
         <strong>Key takeaways:</strong>
         <ul>
-            <li>TD Aeroplan Visa Infinite: $139, additional card $75, income $60,000 personal or $100,000 household, 1.5 points on gas, EV charging, grocery, and direct Air Canada, 1 point on other purchases.</li>
-            <li>CIBC Aeroplan Visa Infinite: $139, additional card $50, same 1.5-point categories on CIBC's page, plus a first checked bag on Air Canada for the cardholder, authorized users, and companions, subject to the certificate.</li>
-            <li>Amex Aeroplan card: $120 annual fee on Amex's comparison table. Confirm the accelerated categories on that page before you quote an earn rate.</li>
-            <li>Amex Aeroplan Reserve: $599. 3 points per dollar on direct Air Canada, including Air Canada Vacations. 2 points on eligible dining and food delivery in Canada, not groceries. 1 point on other purchases.</li>
-            <li>TD Aeroplan Visa Infinite Privilege: $599, additional card $199, income $150,000 personal or $200,000 household. 2 points on direct Air Canada, 1.5 on gas, EV, grocery, travel, transit, and dining, 1.25 on other purchases.</li>
+            <li>TD Aeroplan Visa Infinite: $139, additional card $75, income $60,000 personal or $100,000 household, 1.5 points on gas, EV charging, grocery, and direct Air Canada, 1 point on other purchases. First checked bag free for the cardholder and up to 8 companions.</li>
+            <li>CIBC Aeroplan Visa Infinite: $139, additional card $50. CIBC's page says the fee becomes $159 on January 12, 2027. Same 1.5-point categories, plus a first checked bag on Air Canada.</li>
+            <li>Amex Aeroplan card: $120. 2 points on direct Air Canada, 1.5 on dining and food delivery in Canada, 1 on everything else. Amex says the fee becomes $150 on January 12, 2027.</li>
+            <li>Amex Aeroplan Reserve: $599. 3 points per dollar on direct Air Canada, 2 on dining and food delivery in Canada, 1.25 on other purchases. Maple Leaf Lounge access and a first checked bag. Amex says the fee becomes $799 on January 12, 2027.</li>
+            <li>TD Aeroplan Visa Infinite Privilege: $599, additional card $199, income $150,000 personal or $200,000 household. 2 points on direct Air Canada, 1.5 on gas, EV, grocery, travel, transit, and dining, 1.25 on other purchases. Maple Leaf Lounge access and 6 Visa Airport Companion visits.</li>
         </ul>
     </div>
 
     <h2>Which Aeroplan card matches how you fly?</h2>
 
+    <div class="table-wrapper">
     <table>
-        <caption>Aeroplan consumer cards, ongoing terms as of September 2026</caption>
+        <caption>Aeroplan consumer cards, ongoing terms as of December 22, 2026</caption>
         <thead>
             <tr>
                 <th>Card</th>
                 <th>Annual fee</th>
                 <th>Earn rate worth remembering</th>
+                <th>Bag and lounge</th>
                 <th>Pick it when</th>
             </tr>
         </thead>
@@ -918,40 +921,47 @@ export const creditCardClusterPosts: CardPost[] = [
                 <td>TD Aeroplan Visa Infinite</td>
                 <td>$139</td>
                 <td>1.5 on gas, EV charging, grocery, Air Canada. 1 on other purchases.</td>
+                <td>First checked bag free for the cardholder and up to 8 companions. No Maple Leaf Lounge on this page.</td>
                 <td>You want Visa and a mid-tier fee, and you meet $60,000 / $100,000 income.</td>
             </tr>
             <tr>
                 <td>CIBC Aeroplan Visa Infinite</td>
-                <td>$139</td>
-                <td>1.5 on gas, EV charging, groceries, and Air Canada. First checked bag is the published differentiator.</td>
+                <td>$139. $159 from January 12, 2027.</td>
+                <td>1.5 on gas, EV charging, groceries, and Air Canada.</td>
+                <td>First checked bag for the cardholder, authorized users, and up to 8 companions.</td>
                 <td>The bag fee you actually pay is worth more than the small differences versus TD.</td>
             </tr>
             <tr>
                 <td>American Express Aeroplan Card</td>
-                <td>$120</td>
-                <td>Amex's compare table shows a $120 fee and a 1-point base on "everything else." Accelerators: confirm on the page.</td>
+                <td>$120. $150 from January 12, 2027.</td>
+                <td>2 on direct Air Canada. 1.5 on dining and food delivery in Canada. 1 on everything else.</td>
+                <td>First checked bag. Confirm lounge access on the compare page before you count it.</td>
                 <td>You want a lower co-brand fee and you already know Amex is accepted where you spend.</td>
             </tr>
             <tr>
                 <td>American Express Aeroplan Reserve</td>
-                <td>$599</td>
-                <td>3 on direct Air Canada. 2 on dining and food delivery in Canada. 1 on other purchases.</td>
-                <td>Air Canada spend and the insurance or status benefits clear $599 without a fantasy valuation.</td>
+                <td>$599. $799 from January 12, 2027.</td>
+                <td>3 on direct Air Canada. 2 on dining and food delivery in Canada. 1.25 on other purchases.</td>
+                <td>Maple Leaf Lounge in Canada and the U.S., plus a guest. First checked bag. Priority Pass membership, visits charged at the prevailing rate.</td>
+                <td>Air Canada spend and the lounge or bag benefits clear $599 without a fantasy valuation.</td>
             </tr>
             <tr>
                 <td>TD Aeroplan Visa Infinite Privilege</td>
                 <td>$599</td>
-                <td>2 on direct Air Canada. 1.5 on gas, EV, grocery, travel, transit, and dining. 1.25 on the rest. Bonus rates are capped at $100,000 of those purchases a year on the welcome-guide terms.</td>
+                <td>2 on direct Air Canada. 1.5 on gas, EV, grocery, travel, transit, and dining. 1.25 on the rest.</td>
+                <td>Maple Leaf Lounge with a guest. Six Visa Airport Companion visits a year. First checked bag.</td>
                 <td>You meet $150,000 / $200,000 income and the Visa network matters more than Amex's 3x on Air Canada.</td>
             </tr>
             <tr>
                 <td>Amex Cobalt, then transfer</td>
                 <td>$191.88</td>
                 <td>5x on eligible Canadian food, then transfer 1:1 to Aeroplan.</td>
+                <td>Not an Aeroplan co-brand. No Air Canada bag or lounge from the Cobalt page used here.</td>
                 <td>Food, not flying, is where the points should be earned. See the Cobalt review.</td>
             </tr>
         </tbody>
     </table>
+    </div>
 
     <p>Welcome bonuses are omitted. TD, CIBC, and American Express all attach "new cardholder" tests, and Aeroplan's own terms can block a bonus if you recently held another card in the same category. Read the offer on the day you apply. The math for that offer is the <a href="/blog/credit-card-welcome-bonus-math-canada/">welcome-bonus worksheet</a>.</p>
 
@@ -969,13 +979,13 @@ export const creditCardClusterPosts: CardPost[] = [
     <h2>Frequently asked questions</h2>
 
     <h3>What is the best Aeroplan credit card in Canada for 2026?</h3>
-    <p>For most people who simply want Aeroplan points on everyday Visa spend, TD or CIBC Aeroplan Visa Infinite at $139 is the published mid-tier. Pick CIBC when the checked-bag certificate covers bags you would pay for. Pick TD when you already bank there and the earn rate is the same 1.5 points on gas, grocery, EV charging, and Air Canada. Pick a $599 card only after the benefits you will use clear the fee. Pick Cobalt when food, not the co-brand, is the earn engine.</p>
+    <p>For most people who simply want Aeroplan points on everyday Visa spend, TD or CIBC Aeroplan Visa Infinite at $139 is the published mid-tier. Both list a free first checked bag. Pick a $599 card only after the lounge, bag, and Air Canada benefits you will use clear the fee. Pick Cobalt when food, not the co-brand, is the earn engine. Confirm the January 12, 2027 fee changes on the CIBC and Amex pages before you count year-two cost.</p>
 
     <h3>Do Aeroplan points from these cards expire?</h3>
     <p>TD says Aeroplan points will not expire as long as you are a primary cardholder in good standing. That is a cardholder condition, not a promise about the Aeroplan programme itself. If you cancel the card, re-read Aeroplan's current expiry rules before you assume the balance is permanent.</p>
 
     <h3>Is the American Express Aeroplan card the same as Cobalt?</h3>
-    <p>No. The Aeroplan cards earn Aeroplan points directly. Cobalt earns Membership Rewards and can transfer to Aeroplan at 1,000 to 1,000. The core Amex Aeroplan card is listed at $120. Cobalt is $191.88. They also fail at different merchants. Holding both only makes sense if each has a job.</p>
+    <p>No. The Aeroplan cards earn Aeroplan points directly. Cobalt earns Membership Rewards and can transfer to Aeroplan at 1,000 to 1,000. The core Amex Aeroplan card is listed at $120 as of December 22, 2026. Cobalt is $191.88. They also fail at different merchants. Holding both only makes sense if each has a job.</p>
 
     <h3>What income do I need for Visa Infinite?</h3>
     <p>TD publishes $60,000 personal or $100,000 household for the Aeroplan Visa Infinite, and $150,000 personal or $200,000 household for Infinite Privilege. If you miss the Infinite figure, TD's page points you to the Aeroplan Visa Platinum. Do not apply for a product you cannot qualify for just to "see."</p>
@@ -984,38 +994,41 @@ export const creditCardClusterPosts: CardPost[] = [
     <p>Only if you will redeem on a partner you actually book. Aeroplan is one currency. A devaluation hits a co-brand balance directly. If you buy the cheapest cash fare on whoever is flying, a cash-back card is the cleaner rebate. The travel-rewards guide separates that structure from a locked airline programme.</p>
 
     <h3>Can I get the welcome bonus if I had the card before?</h3>
-    <p>Often no. Issuer offers reviewed in September 2026 exclude current and former cardholders of the same product, and Aeroplan's programme terms can exclude people who received a bonus on another issuer's card in the same category. Read the footnote on the application. Do not plan a year of spending around a bonus you are not eligible for.</p>
+    <p>Often no. Issuer offers reviewed on December 22, 2026 exclude current and former cardholders of the same product, and Aeroplan's programme terms can exclude people who received a bonus on another issuer's card in the same category. Read the footnote on the application. Do not plan a year of spending around a bonus you are not eligible for.</p>
 
     <h2>Sources</h2>
     <ul>
-        <li><a href="https://www.td.com/ca/en/personal-banking/products/credit-cards/aeroplan/aeroplan-visa-infinite-card">TD Aeroplan Visa Infinite</a></li>
-        <li><a href="https://www.td.com/ca/en/personal-banking/products/credit-cards/aeroplan/aeroplan-visa-infinite-privilege-card">TD Aeroplan Visa Infinite Privilege</a></li>
-        <li><a href="https://www.cibc.com/en/personal-banking/credit-cards/all-credit-cards/aeroplan-visa-infinite-card.html">CIBC Aeroplan Visa Infinite</a></li>
-        <li><a href="https://www.americanexpress.com/ca/en/credit-cards/aeroplan-cards/compare-cards/">American Express Aeroplan card comparison</a></li>
-        <li><a href="https://www.americanexpress.com/ca/en/membership-benefits/aeroplan-reserve-card/">American Express Aeroplan Reserve benefits</a></li>
+        <li><a href="https://www.td.com/ca/en/personal-banking/products/credit-cards/aeroplan/aeroplan-visa-infinite-card">TD Aeroplan Visa Infinite</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.td.com/ca/en/personal-banking/products/credit-cards/aeroplan/aeroplan-visa-infinite-privilege-card">TD Aeroplan Visa Infinite Privilege</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.cibc.com/en/personal-banking/credit-cards/all-credit-cards/aeroplan-visa-infinite-card.html">CIBC Aeroplan Visa Infinite</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.americanexpress.com/ca/en/credit-cards/aeroplan-cards/compare-cards/">American Express Aeroplan card comparison</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.americanexpress.com/ca/en/membership-benefits/aeroplan-reserve-card/">American Express Aeroplan Reserve benefits</a>, reviewed December 22, 2026</li>
     </ul>
 
-    ${footer('September 27, 2026')}
+    ${footer('September 27, 2026', 'December 22, 2026')}
 
 </div>`
   ),
+    updated: '2026-12-22',
+  },
 
-  cardPost(
+  {
+    ...cardPost(
     'best-no-foreign-transaction-fee-credit-cards-canada',
-    'Best No Foreign Transaction Fee Credit Cards in Canada (2026)',
-    'As of September 2026, Scotiabank Passport Visa Infinite ($150) and Scotiabank Gold American Express ($120) charge no foreign-transaction markup. Scotiabank describes the typical markup as 2.5 percent.',
+    'Best No Foreign Transaction Fee Credit Cards in Canada',
+    'The best no-foreign-transaction-fee cards in Canada are Scotiabank Passport Visa Infinite+ at $150 and Scotiabank Gold Amex at $120. Checked December 22, 2026.',
     `<div class="container">
 
     <div class="hook">
-        As of September 2026, Scotiabank Passport Visa Infinite ($150 a year) and Scotiabank Gold American Express ($120 a year) do not add a foreign-transaction markup. Scotiabank describes the markup other issuers typically add as <span class="highlight">2.5 percent</span>, and says only the exchange rate applies on these two cards. A card with a richer Canadian earn rate still loses on a trip if it adds that markup and you spend enough abroad for the markup to exceed the rewards.
+        As of December 22, 2026, Scotiabank Passport Visa Infinite+ ($150 a year) and Scotiabank Gold American Express ($120 a year) do not add a foreign-transaction markup. Scotiabank describes the markup other issuers typically add as <span class="highlight">2.5 percent</span>, and says only the exchange rate applies on these two cards. A card with a richer Canadian earn rate still loses on a trip if it adds that markup and you spend enough abroad for the markup to exceed the rewards.
     </div>
 
-    <p>This spoke belongs to <a href="/blog/best-credit-cards-canada/">best credit cards in Canada</a>. The travel-structure choice, before the fee, is <a href="/blog/best-travel-rewards-cards-canada/">best travel rewards cards</a>. Whether the annual fee clears at all is the <a href="/blog/credit-card-annual-fee-vs-no-fee-canada/">annual-fee test</a>. The wallet that holds this card next to a grocery card is the <a href="/blog/canadian-credit-card-stack-templates/">stack templates</a> page.</p>
+    <p>The best no-foreign-transaction-fee credit card in Canada for most Visa spend is Scotiabank Passport Visa Infinite+ at $150, with six complimentary lounge visits. Scotiabank Gold American Express states the same waiver at $120, and only where Amex is accepted. This spoke belongs to <a href="/blog/best-credit-cards-canada/">best credit cards in Canada</a>. Whether the annual fee clears at all is the <a href="/blog/credit-card-annual-fee-vs-no-fee-canada/">annual-fee test</a>.</p>
 
     <div class="callout">
         <strong>Key takeaways:</strong>
         <ul>
-            <li>Passport Visa Infinite: $150 a year, no foreign-transaction fee, six complimentary lounge visits, Scene+ points. First additional card $0, then $50. Purchase interest 20.99 percent.</li>
+            <li>Passport Visa Infinite+: $150 a year, no foreign-transaction fee, six complimentary lounge visits, Scene+ points. First additional card $0, then $50. Purchase interest 20.99 percent.</li>
             <li>Passport Infinite Privilege: $599 and the same no-markup language. A premium card, not the default for one trip.</li>
             <li>Scotiabank Gold American Express: $120, no foreign-transaction fee, 6 Scene+ points per dollar at listed Empire-banner grocers and 5 at other grocery, dining, and entertainment. Amex acceptance still limits it.</li>
             <li>A Scotiabank Ultimate Package can rebate up to $150 of one eligible card's annual fee. The chequing account has its own cost. Do not "save" $150 by paying more in account fees.</li>
@@ -1025,8 +1038,9 @@ export const creditCardClusterPosts: CardPost[] = [
 
     <h2>Which no-markup cards did the issuers actually publish?</h2>
 
+    <div class="table-wrapper">
     <table>
-        <caption>No-foreign-transaction-fee cards confirmed on issuer pages, as of September 2026</caption>
+        <caption>No-foreign-transaction-fee cards confirmed on issuer pages, as of December 22, 2026</caption>
         <thead>
             <tr>
                 <th>Card</th>
@@ -1036,11 +1050,11 @@ export const creditCardClusterPosts: CardPost[] = [
             </tr>
         </thead>
         <tbody>
-            <tr>
-                <td>Scotiabank Passport Visa Infinite</td>
+            <tr class="highlight-row">
+                <td>Scotiabank Passport Visa Infinite+</td>
                 <td>$150</td>
                 <td>None. Scotiabank says the typical markup is 2.5 percent and that only the exchange rate applies.</td>
-                <td>Foreign-currency spend on Visa, plus Scene+ on travel. Earn on ordinary travel purchases is 1 Scene+ point per dollar on the product page, with an extra 3 points on hotels and cars booked through Scene+ Travel.</td>
+                <td>Foreign-currency spend on Visa, plus Scene+ on travel. Six complimentary lounge visits. Earn on ordinary travel purchases is 1 Scene+ point per dollar, with an extra 3 points on hotels and cars booked through Scene+ Travel.</td>
             </tr>
             <tr>
                 <td>Scotiabank Passport Visa Infinite Privilege</td>
@@ -1052,12 +1066,13 @@ export const creditCardClusterPosts: CardPost[] = [
                 <td>Scotiabank Gold American Express</td>
                 <td>$120</td>
                 <td>Same waiver language.</td>
-                <td>Foreign spend at merchants that take Amex, and Canadian grocery at Sobeys, IGA, Safeway, Foodland, FreshCo, and the other banners on Scotiabank's list (6 points per dollar).</td>
+                <td>Foreign spend at merchants that take Amex, and Canadian grocery at Sobeys, Safeway, FreshCo, Foodland, and the other banners on Scotiabank's list (6 points per dollar).</td>
             </tr>
         </tbody>
     </table>
+    </div>
 
-    <p>Other fintech and prepaid products advertise no foreign fees. This page does not assign them a rate that was not on an issuer page reviewed in September 2026. If your card's agreement is silent, do not assume the markup is zero. Confirm your own card before you travel. The Financial Consumer Agency of Canada explains credit-card fees in consumer language if the agreement is opaque.</p>
+    <p>Other fintech and prepaid products advertise no foreign fees. This page does not assign them a rate that was not on an issuer page reviewed on December 22, 2026. If your card's agreement is silent, do not assume the markup is zero. Confirm your own card before you travel. The Financial Consumer Agency of Canada explains credit-card fees in consumer language if the agreement is opaque.</p>
 
     <h2>When does avoiding 2.5 percent pay for the annual fee?</h2>
 
@@ -1073,12 +1088,12 @@ export const creditCardClusterPosts: CardPost[] = [
 
     <h2>What about cards that earn more in US dollars but still charge the markup?</h2>
 
-    <p>Rogers Bank's current marketing says the Rogers Red World Elite Mastercard has no annual fee, needs $80,000 personal or $150,000 household income, and earns 3 percent cash back on US-dollar purchases, with "up to 3 percent" cash back value for Rogers customers. The Rogers Bank disclosure summary still converts foreign currency at the Mastercard rate plus 2.5 percent. A 3 percent US-dollar earn rate and a 2.5 percent markup can net a small rebate on US-dollar spend. It is not the same product as a card that charges no markup on euros, pounds, and pesos. Confirm the Canadian-dollar base rate and any annual cap on rogersbank.com before you make it your only card. It is a Mastercard, which matters at Costco, and that question is the <a href="/blog/best-credit-card-for-costco-canada/">Costco guide</a>.</p>
+    <p>Rogers Bank's Red World Elite page, reviewed December 22, 2026, lists a $0 annual fee, $80,000 personal or $150,000 household income, 3 percent cash back on U.S.-dollar purchases, and 2 percent with a qualifying Rogers service. The same page says foreign currency is converted at the Mastercard rate plus 2.5 percent. A 3 percent U.S.-dollar earn rate and a 2.5 percent markup can net a small rebate on U.S.-dollar spend. It is not the same product as a card that charges no markup on euros, pounds, and pesos. It is a Mastercard, which matters at Costco, and that question is the <a href="/blog/best-credit-card-for-costco-canada/">Costco guide</a>.</p>
 
     <h2>Frequently asked questions</h2>
 
     <h3>What is the best no-foreign-transaction-fee credit card in Canada?</h3>
-    <p>As of September 2026, Scotiabank Passport Visa Infinite is the Visa card that states the waiver at a $150 fee, with six complimentary lounge visits. Scotiabank Gold American Express states the same waiver at $120 and earns more at Empire-banner grocers, but only where Amex is accepted. Choose on acceptance and on whether $6,000 or so of foreign spend, at the 2.5 percent figure Scotiabank uses, covers the fee you will actually pay.</p>
+    <p>As of December 22, 2026, Scotiabank Passport Visa Infinite+ is the Visa card that states the waiver at a $150 fee, with six complimentary lounge visits. Scotiabank Gold American Express states the same waiver at $120 and earns more at Empire-banner grocers, but only where Amex is accepted. Choose on acceptance and on whether $6,000 or so of foreign spend, at the 2.5 percent figure Scotiabank uses, covers the fee you will actually pay.</p>
 
     <h3>Does "no foreign transaction fee" mean no exchange rate?</h3>
     <p>No. Scotiabank says you still pay the exchange rate. The waiver is the extra percentage, which Scotiabank describes as typically 2.5 percent. You can still lose money by accepting the merchant's offer to convert the charge into Canadian dollars at a rate the merchant sets.</p>
@@ -1097,36 +1112,48 @@ export const creditCardClusterPosts: CardPost[] = [
 
     <h2>Sources</h2>
     <ul>
-        <li><a href="https://www.scotiabank.com/ca/en/personal/credit-cards/visa/passport-infinite-card.html">Scotiabank Passport Visa Infinite</a></li>
-        <li><a href="https://www.scotiabank.com/ca/en/personal/credit-cards/visa/passport-infinite-privilege-card.html">Scotiabank Passport Visa Infinite Privilege</a></li>
-        <li><a href="https://www.scotiabank.com/ca/en/personal/credit-cards/american-express/gold-card.html">Scotiabank Gold American Express</a></li>
-        <li><a href="https://www.rogersbank.com/">Rogers Bank cards</a> and the <a href="https://www.rogersbank.com/legaldocs/en/Disclosure_0924.pdf">Rogers Bank disclosure summary</a></li>
-        <li><a href="https://www.canada.ca/en/financial-consumer-agency/services/credit-cards.html">FCAC: credit cards</a></li>
+        <li><a href="https://www.scotiabank.com/ca/en/personal/credit-cards/visa/passport-infinite-card.html">Scotiabank Passport Visa Infinite+</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.scotiabank.com/ca/en/personal/credit-cards/visa/passport-infinite-privilege-card.html">Scotiabank Passport Visa Infinite Privilege</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.scotiabank.com/ca/en/personal/credit-cards/american-express/gold-card.html">Scotiabank Gold American Express</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.rogersbank.com/en/rogers_red_worldelite_mastercard_details">Rogers Bank Red World Elite Mastercard</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.canada.ca/en/financial-consumer-agency/services/credit-cards.html">FCAC: credit cards</a>, reviewed December 22, 2026</li>
     </ul>
 
-    ${footer('September 27, 2026')}
+    ${footer('September 27, 2026', 'December 22, 2026')}
 
 </div>`
   ),
+    updated: '2026-12-22',
+  },
 
-  cardPost(
+  {
+    ...cardPost(
     'best-credit-card-for-costco-canada',
-    'Best Credit Card for Costco in Canada: The Mastercard-Only Math',
-    'Costco warehouses take Mastercard, not Visa or American Express. As of September 2026 the CIBC Costco card is $0 and earns 1% in the warehouse.',
+    'Best Costco Credit Cards in Canada: Mastercard Only',
+    'Costco Canada warehouses take Mastercard, not Visa. CIBC Costco Mastercard is $0 and earns 1% in the warehouse. Rates checked December 22, 2026.',
     `<div class="container">
 
     <div class="hook">
-        The best credit card for Costco in Canada is a Mastercard, because that is the credit network Costco warehouses list. <span class="highlight">As of September 2026, the CIBC Costco Mastercard has a $0 annual fee and earns 1 percent on warehouse merchandise</span>, 3 percent at restaurants and Costco gas, and 2 percent at other gas, EV charging, and Costco.ca, with caps on the gas and Costco.ca rates. Visa and American Express are not on Costco's warehouse payment list. Costco.ca does accept Visa.
+        The best credit card for Costco in Canada is a Mastercard, because that is the credit network Costco warehouses list. <span class="highlight">As of December 22, 2026, the CIBC Costco Mastercard has a $0 annual fee and earns 1 percent on warehouse merchandise</span>, 3 percent at restaurants and Costco gas, and 2 percent at other gas, EV charging, and Costco.ca. Visa and American Express are not on Costco's warehouse payment list. Costco.ca does accept Visa.
     </div>
 
-    <p>This is a spoke of <a href="/blog/best-credit-cards-canada/">best credit cards in Canada</a>. Grocery coding, which is a different problem from the warehouse, is the <a href="/blog/best-grocery-credit-cards-canada/">grocery card guide</a>. A $0 fee is not automatically the highest return: the <a href="/blog/best-no-annual-fee-credit-cards-canada/">no-annual-fee guide</a> and the <a href="/blog/best-cash-back-credit-cards-canada/">cash-back guide</a> are the comparison set. Cobalt's 5x rate does not apply inside a warehouse that will not take the card. That limit is spelled out in the <a href="/blog/amex-cobalt-review-canada/">Cobalt review</a>.</p>
+    <p>Costco Canada warehouses take Mastercard credit, not Visa. Costco's payment-methods answer lists Mastercard, debit, cash, Shop Card, cheque and Apple Pay. A Costco Visa does not work in a Canadian warehouse because Visa is not on that list. Mastercard Canada's October 1, 2014 release said Mastercard had entered an agreement with Costco Wholesale Canada so members could use any Mastercard credit card at checkout. This is a spoke of <a href="/blog/best-credit-cards-canada/">best credit cards in Canada</a>. Grocery coding is the <a href="/blog/best-grocery-credit-cards-canada/">grocery card guide</a>.</p>
+
+    <h2>How do you apply for the CIBC Costco Mastercard?</h2>
+    <p>CIBC's Costco Mastercard page says you must be a Costco member, and that the regular card needs $15,000 minimum annual income. The World card needs $50,000 individual or $80,000 household. Applying takes about 5 minutes, and CIBC says you can get a response in as little as 60 seconds. Have your Costco membership details ready. The card also serves as the membership card. The $30 statement-credit offer on that page ended December 20, 2026.</p>
+    <ol>
+        <li>Confirm you have an active Costco membership.</li>
+        <li>Open the <a href="https://www.cibc.com/en/personal-banking/credit-cards/all-credit-cards/costco-mastercard.html">CIBC Costco Mastercard page</a> and start the application.</li>
+        <li>Meet the income test for the card you want: $15,000 for the regular Mastercard, or $50,000 / $80,000 for World.</li>
+        <li>Wait for CIBC's decision. Approval is CIBC's, not Costco's.</li>
+    </ol>
 
     <div class="callout">
         <strong>Key takeaways:</strong>
         <ul>
             <li>Warehouses, per Costco's help centre: Mastercard, debit, cash, Costco Shop Card, personal cheque, and Apple Pay. Gas: Mastercard credit and debit, other debit, and a physical Shop Card. No cash at the pump.</li>
             <li>Costco.ca: Mastercard, Visa, most PIN debit, and the Shop Card. A Visa grocery card can still be right for the website and wrong for the building.</li>
-            <li>CIBC Costco Mastercard and CIBC Costco World Mastercard: $0 annual fee. The regular card publishes a $15,000 minimum income. World publishes $50,000 personal or $80,000 household. You must be a Costco member.</li>
+            <li>CIBC Costco Mastercard and CIBC Costco World Mastercard: $0 annual fee. The regular card publishes a $15,000 minimum income. World publishes $50,000 personal or $80,000 household. You must be a Costco member. Purchase interest on CIBC's October 2026 rate summary is 21.75 percent.</li>
             <li>Cash back is a certificate in January, redeemable at a Canadian warehouse, not a statement credit. The certificate has exclusions, including gas, the food court, and tobacco.</li>
             <li>The 1 percent warehouse rate is the number that matters for the cart. The 3 percent rate is restaurants and Costco gas, not the aisle.</li>
         </ul>
@@ -1134,8 +1161,9 @@ export const creditCardClusterPosts: CardPost[] = [
 
     <h2>What does the CIBC Costco card earn?</h2>
 
+    <div class="table-wrapper">
     <table>
-        <caption>CIBC Costco Mastercard, as of September 2026</caption>
+        <caption>CIBC Costco Mastercard, as of December 22, 2026</caption>
         <thead>
             <tr>
                 <th>Spend</th>
@@ -1147,12 +1175,12 @@ export const creditCardClusterPosts: CardPost[] = [
             <tr>
                 <td>Costco gas in Canada</td>
                 <td>3 percent</td>
-                <td>Shares the gas and EV cap: 3 percent at Costco gas and 2 percent at other gas and at EV charging (MCC 5552) on the first $5,000 net a year, then 1 percent. Resets 1 January.</td>
+                <td>CIBC's product page lists 3 percent at Costco gas. Confirm any annual cap in the current benefits guide before you count it.</td>
             </tr>
             <tr>
                 <td>Other gas and EV charging</td>
                 <td>2 percent, then 1 percent</td>
-                <td>The same $5,000.</td>
+                <td>CIBC's product page lists 2 percent at other gas and EV charging. Confirm any cap in the benefits guide.</td>
             </tr>
             <tr>
                 <td>Restaurants</td>
@@ -1162,7 +1190,7 @@ export const creditCardClusterPosts: CardPost[] = [
             <tr>
                 <td>Costco.ca</td>
                 <td>2 percent, then 1 percent</td>
-                <td>First $8,000 net a year, then 1 percent. Resets 1 January.</td>
+                <td>CIBC's product page lists 2 percent at Costco.ca. Confirm any cap in the benefits guide.</td>
             </tr>
             <tr>
                 <td>Warehouse merchandise and everything else</td>
@@ -1181,14 +1209,31 @@ export const creditCardClusterPosts: CardPost[] = [
             </tr>
         </tbody>
     </table>
+    </div>
 
-    <p>Purchase interest on the Costco cards overview page is 21.75 percent. Cash interest is 22.49 percent outside Quebec and 21.99 percent in Quebec. Interest still dominates 1 percent. Pay the statement in full.</p>
+    <p>CIBC's Credit Card Summary of Annual Interest Rates and Fees, current as of October 14, 2026, lists 21.75 percent on purchases for the Costco Mastercard and Costco World Mastercard, and 22.49 percent on cash advances (21.99 percent in Quebec). Interest still dominates 1 percent. Pay the statement in full.</p>
+
+    <h2>Which Mastercard alternatives work at Costco Canada?</h2>
+    <p>Any Mastercard works in the warehouse. The CIBC Costco card is the membership co-brand. Other no-fee Mastercards can beat 1 percent on the cart if their base rate is higher.</p>
+    <div class="table-wrapper">
+        <table>
+            <caption>Mastercard options that can pay at a Costco Canada warehouse, issuer pages reviewed December 22, 2026</caption>
+            <thead>
+                <tr><th>Card</th><th>Annual fee</th><th>What it pays</th><th>Catch</th></tr>
+            </thead>
+            <tbody>
+                <tr class="highlight-row"><td>CIBC Costco Mastercard</td><td>$0</td><td>1% in the warehouse; 3% restaurants and Costco gas; 2% other gas, EV and Costco.ca</td><td>Members only. Paid as a January certificate.</td></tr>
+                <tr><td>Rogers Red World Elite Mastercard</td><td>$0</td><td>2% with a qualifying Rogers service; otherwise 1.5%. First $61,000 a year, then 1.5%.</td><td>Income $80,000 personal or $150,000 household. Foreign conversion 2.5%.</td></tr>
+                <tr><td>PC World Elite Mastercard</td><td>$0</td><td>1% back in points on dining, transit and everywhere else</td><td>Income $80,000 personal or $150,000 household. Points, not cash. 10,000 points redeem for a $7 statement credit.</td></tr>
+            </tbody>
+        </table>
+    </div>
 
     <h2>Is 1 percent at the warehouse actually the best?</h2>
 
     <div class="example-box">
         <strong>Example: the Leung household in Burnaby</strong>
-        <p>They spend $6,000 a year on warehouse merchandise, $1,200 at Costco gas, $800 at restaurants, and $400 on Costco.ca. On the CIBC schedule that is $60 on the warehouse (1 percent), $36 on Costco gas (3 percent, under the $5,000 gas cap), $24 at restaurants (3 percent), and $8 on Costco.ca (2 percent). Total: $128, paid as a January certificate, fee $0. If a different no-fee Mastercard paid a flat 2 percent on the same $8,400, it would pay $168 and might beat the certificate, including on the warehouse slice ($120 versus $60). This page does not assign that 2 percent to a named card, because a current flat rate that high was not what the issuer pages reviewed here showed for warehouse coding. Rogers Bank markets elevated cash back for Rogers customers on a no-fee World Elite Mastercard, which is a Mastercard and therefore works in the warehouse, and it still adds a 2.5 percent foreign markup. Confirm Rogers' Canadian-dollar base rate and any cap before you assume it beats 1 percent on the cart. PC World Elite is also a Mastercard and states 1 percent back in points on "everywhere else," which is the honest comparison for a warehouse that is not a Loblaw store: about the same 1 percent, in PC Optimum points instead of a Costco certificate.</p>
+        <p>They spend $6,000 a year on warehouse merchandise, $1,200 at Costco gas, $800 at restaurants, and $400 on Costco.ca. On the CIBC schedule that is $60 on the warehouse (1 percent), $36 on Costco gas (3 percent), $24 at restaurants (3 percent), and $8 on Costco.ca (2 percent). Total: $128, paid as a January certificate, fee $0. Rogers Red World Elite at 2 percent with a qualifying service would pay $168 on the same $8,400, including $120 on the warehouse slice, if the spend stays under the $61,000 annual limit. PC World Elite is also a Mastercard and states 1 percent back in points on everywhere else: about the same 1 percent, in PC Optimum points instead of a Costco certificate.</p>
     </div>
 
     <div class="tip-box">
@@ -1199,7 +1244,7 @@ export const creditCardClusterPosts: CardPost[] = [
     <h2>Frequently asked questions</h2>
 
     <h3>Does Costco Canada take Visa?</h3>
-    <p>Not at the warehouse, on the payment list Costco published for Canadian warehouses. Costco.ca does list Visa. Gas stations list Mastercard, not Visa. Apple Pay at the warehouse still has to be a method Costco accepts, which means a Mastercard in that wallet, not a Visa riding Apple Pay.</p>
+    <p>Not at the warehouse, on the payment list Costco published for Canadian warehouses. Costco.ca does list Visa. Gas stations list Mastercard, not Visa. Apple Pay at the warehouse still has to be a method Costco accepts, which means a Mastercard in that wallet, not a Visa riding Apple Pay. Mastercard's 2014 release is the public record of the warehouse agreement.</p>
 
     <h3>Is the CIBC Costco card the highest earn rate inside the warehouse?</h3>
     <p>It is the card Costco and CIBC built for the membership, and the warehouse rate they publish is 1 percent. A different Mastercard with a higher base rate can win on merchandise. The 3 percent headline is restaurants and Costco gas. Run your own split before you collect a certificate for spend that another Mastercard pays as cash.</p>
@@ -1218,35 +1263,45 @@ export const creditCardClusterPosts: CardPost[] = [
 
     <h2>Sources</h2>
     <ul>
-        <li><a href="https://customerservice.costco.ca/app/answers/answer_view/a_id/1017193">Costco Canada: payment methods</a></li>
-        <li><a href="https://www.cibc.com/en/personal-banking/credit-cards/costco-cards.html">CIBC Costco cards</a></li>
-        <li><a href="https://www.cibc.com/en/personal-banking/credit-cards/all-credit-cards/costco-mastercard.html">CIBC Costco Mastercard</a></li>
-        <li><a href="https://www.cibc.com/en/personal-banking/credit-cards/rewards-and-points.html">CIBC rewards footnote for Costco earn rates</a></li>
-        <li><a href="https://www.pcfinancial.ca/en/credit-cards/world-elite/">PC World Elite Mastercard</a></li>
+        <li><a href="https://customerservice.costco.ca/app/answers/detail/a_id/1017193">Costco Canada: payment methods</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.newswire.ca/news-releases/mastercard-now-accepted-at-costco-515731331.html">Mastercard Canada: Mastercard now accepted at Costco</a>, October 1, 2014, reviewed December 22, 2026</li>
+        <li><a href="https://www.cibc.com/en/personal-banking/credit-cards/costco-cards.html">CIBC Costco cards</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.cibc.com/en/personal-banking/credit-cards/all-credit-cards/costco-mastercard.html">CIBC Costco Mastercard</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.cibc.com/content/dam/cibc-public-assets/personal-banking/credit-cards/documents/cibc-creditcard-annual-interest-rate-fees-11995-en.pdf">CIBC Credit Card Summary of Annual Interest Rates and Fees</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.rogersbank.com/en/rogers_red_worldelite_mastercard_details">Rogers Bank Red World Elite Mastercard</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.pcfinancial.ca/en/credit-cards/world-elite">PC World Elite Mastercard</a>, reviewed December 22, 2026</li>
     </ul>
 
-    ${footer('September 27, 2026')}
+    ${footer('September 27, 2026', 'December 22, 2026')}
 
 </div>`
   ),
+    updated: '2026-12-22',
+  },
 
-  cardPost(
+  {
+    ...cardPost(
     'best-no-annual-fee-credit-cards-canada',
     'Best No-Annual-Fee Credit Cards in Canada for 2026',
-    'As of September 2026, Tangerine, Simplii, PC Financials no-fee lineup, BMO CashBack, and Amex SimplyCash charge $0. The best one is the category you actually spend in.',
+    'No-annual-fee cards in Canada still need a credit check. Tangerine, Simplii, PC, BMO CashBack and Amex SimplyCash charge $0. Checked December 22, 2026.',
     `<div class="container">
 
     <div class="hook">
-        The best no-annual-fee credit card in Canada in 2026 is the $0 card whose bonus category matches a bill you already pay. <span class="highlight">As of September 2026, Tangerine Money-Back, Simplii Cash Back Visa, the no-fee PC Mastercard lineup, BMO CashBack Mastercard, and American Express SimplyCash all publish a $0 annual fee.</span> A $120 or $139 card still wins if its extra earn, on spend you can place on it, is larger than the fee. That test is the point of a no-fee list: it is the hurdle, not a moral category.
+        The best no-annual-fee credit card in Canada in 2026 is the $0 card whose bonus category matches a bill you already pay. <span class="highlight">As of December 22, 2026, Tangerine Money-Back, Simplii Cash Back Visa, the no-fee PC Mastercard lineup, BMO CashBack Mastercard, and American Express SimplyCash all publish a $0 annual fee.</span> A $120 or $139 card still wins if its extra earn, on spend you can place on it, is larger than the fee. That test is the point of a no-fee list: it is the hurdle, not a moral category.
     </div>
 
-    <p>Start from <a href="/blog/best-credit-cards-canada/">best credit cards in Canada</a> if you are still choosing a profile. The arithmetic for paying a fee on purpose is the <a href="/blog/credit-card-annual-fee-vs-no-fee-canada/">annual-fee versus no-fee guide</a>. Groceries get their own page because the caps are the whole game. Cash-back structure, without this month's rates, is the <a href="/blog/best-cash-back-credit-cards-canada/">cash-back guide</a>.</p>
+    <p>A $0 annual fee is not a no-credit-check card. Tangerine, Simplii, BMO, PC Financial and American Express all describe an application, eligibility rules, and a credit decision. If you searched for a credit card in Canada with no credit check, start with the <a href="/blog/best-secured-credit-cards-canada/">secured credit cards guide</a>. Those cards still take an application. Some advertise high approval odds once you put down a deposit. Start from <a href="/blog/best-credit-cards-canada/">best credit cards in Canada</a> if you are still choosing a profile. The arithmetic for paying a fee on purpose is the <a href="/blog/credit-card-annual-fee-vs-no-fee-canada/">annual-fee versus no-fee guide</a>.</p>
+
+    <div class="callout">
+        <strong>No annual fee still means a credit check:</strong>
+        <p>Standard no-annual-fee cards in this list require an application and a credit check. Tangerine asks for $12,000 gross annual income. Simplii asks for $15,000 household income and a Canadian citizen or permanent resident outside Quebec. If approval is the problem, compare secured cards rather than applying for another unsecured $0 card.</p>
+    </div>
 
     <div class="callout">
         <strong>Key takeaways:</strong>
         <ul>
             <li>Tangerine Money-Back: $0. 2 percent in two categories, or three if the reward is deposited to a Tangerine Savings Account. 0.5 percent on everything else. Categories can be changed every 90 days.</li>
-            <li>Simplii Cash Back Visa: $0, including up to three additional cards. 1.5 percent on gas, groceries, drugstore, and pre-authorized payments, up to $15,000 a year combined. The page markets up to 4 percent at restaurants. Not offered to Quebec residents, on Simplii's eligibility list. Household income $15,000.</li>
+            <li>Simplii Cash Back Visa: $0, including up to three additional cards. 4 percent at restaurants, bars and coffee shops, up to $5,000 a year. 1.5 percent on gas, groceries, drugstore, and pre-authorized payments, up to $15,000 a year combined. 0.5 percent elsewhere. Not offered to Quebec residents. Household income $15,000.</li>
             <li>PC World Elite: $0, income $80,000 personal or $150,000 household. PC states 4.5 percent back in points at Shoppers Drug Mart and Pharmaprix, 3 percent at participating grocery stores and Joe Fresh, and 1 percent elsewhere.</li>
             <li>BMO CashBack Mastercard: no annual fee on BMO's page. 3 percent on grocery, up to $500 a statement period, then the 0.5 percent base. 1 percent on eligible recurring bills up to $500 a statement.</li>
             <li>Amex SimplyCash: positioned as a no-annual-fee card. 2 percent at stand-alone gas and grocery in Canada, up to $15,000 combined a year ($300), then 1.25 percent. 1.25 percent on other purchases.</li>
@@ -1255,8 +1310,9 @@ export const creditCardClusterPosts: CardPost[] = [
 
     <h2>How do the $0 cards differ?</h2>
 
+    <div class="table-wrapper">
     <table>
-        <caption>No-annual-fee cards, issuer terms as of September 2026</caption>
+        <caption>No-annual-fee cards, issuer terms as of December 22, 2026</caption>
         <thead>
             <tr>
                 <th>Card</th>
@@ -1275,7 +1331,7 @@ export const creditCardClusterPosts: CardPost[] = [
             <tr>
                 <td>Simplii Cash Back Visa</td>
                 <td>$0</td>
-                <td>1.5 percent on gas, groceries, drugstore, and pre-authorized payments, cap $15,000 a year.</td>
+                <td>4 percent restaurants, bars and coffee shops, cap $5,000 a year. 1.5 percent on gas, groceries, drugstore, and pre-authorized payments, cap $15,000 a year. 0.5 percent elsewhere.</td>
                 <td>Excludes Quebec on the eligibility page. Cash back lands as an annual credit on the January statement, not monthly.</td>
             </tr>
             <tr>
@@ -1305,11 +1361,12 @@ export const creditCardClusterPosts: CardPost[] = [
             <tr>
                 <td>Rogers Red World Elite Mastercard</td>
                 <td>$0</td>
-                <td>Rogers markets up to 3 percent cash back value for Rogers customers, and 3 percent on US-dollar purchases.</td>
-                <td>Income $80,000 personal or $150,000 household. Foreign currency still includes a 2.5 percent markup in the disclosure. Confirm the Canadian base rate.</td>
+                <td>2 percent with a qualifying Rogers service; otherwise 1.5 percent. 5 percent on eligible Rogers purchases. First $61,000 a year, then 1.5 percent.</td>
+                <td>Income $80,000 personal or $150,000 household. Foreign currency conversion is 2.5 percent.</td>
             </tr>
         </tbody>
     </table>
+    </div>
 
     <h2>When does a fee card beat all of these?</h2>
 
@@ -1334,8 +1391,11 @@ export const creditCardClusterPosts: CardPost[] = [
     <h3>Do no-fee cards include travel insurance?</h3>
     <p>Some do, in a thinner form, and some sell it as an extra. Simplii's page points to optional CIBC travel medical, which is not included coverage. Do not skip a travel-medical plan because a $0 card exists. Read the certificate. Insurance you do not have is not a saving.</p>
 
-    <h3>Why does Simplii say "up to 4 percent" at restaurants?</h3>
-    <p>That is the wording on Simplii's page, including the "up to." The grocery, gas, drugstore, and pre-authorized rate is stated as 1.5 percent with a $15,000 annual cap. Treat "up to 4 percent" as a claim to verify in the footnote on the day you apply, not as a rate this article will pretend is unconditional.</p>
+    <h3>Does a no-annual-fee credit card skip the credit check?</h3>
+    <p>No. The $0 cards on this page still take an application and a credit decision. If you need a card after a decline, or with a thin file, the <a href="/blog/best-secured-credit-cards-canada/">secured credit cards guide</a> is the next page. A secured card is still an application. It is not a promise that nobody will look at your file.</p>
+
+    <h3>What does Simplii pay at restaurants?</h3>
+    <p>Simplii's page, reviewed December 22, 2026, lists 4 percent on eligible restaurant, bar and coffee shop purchases, up to $5,000 a year. Groceries, gas, drugstore and pre-authorized payments are 1.5 percent, up to $15,000 a year. Everything else is 0.5 percent.</p>
 
     <h3>Can I hold more than one no-fee card?</h3>
     <p>Yes. A common pair is a category card for groceries and a flat card for everything else, which is the stack in the cash-back guide. Each application is still an inquiry. If you are about to apply for a mortgage, stop opening cards. The utilization guide is the timing rule.</p>
@@ -1345,19 +1405,22 @@ export const creditCardClusterPosts: CardPost[] = [
 
     <h2>Sources</h2>
     <ul>
-        <li><a href="https://www.tangerine.ca/en/personal/spend/credit-cards/money-back-credit-card">Tangerine Money-Back Credit Card</a></li>
-        <li><a href="https://www.simplii.com/en/credit-cards/cash-back-visa.html">Simplii Financial Cash Back Visa</a></li>
-        <li><a href="https://www.pcfinancial.ca/en/credit-cards/pc-mastercard/">PC Mastercard lineup</a> and <a href="https://www.pcfinancial.ca/en/credit-cards/world-elite/">PC World Elite</a></li>
-        <li><a href="https://www.bmo.com/main/personal/credit-cards/bmo-cashback-mastercard/">BMO CashBack Mastercard</a></li>
-        <li><a href="https://www.americanexpress.com/en-ca/benefits/simplycash-card/">SimplyCash from American Express</a></li>
+        <li><a href="https://www.tangerine.ca/en/products/spending/creditcard/money-back">Tangerine Money-Back Credit Card</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.simplii.com/en/credit-cards/cash-back-visa.html">Simplii Financial Cash Back Visa</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.pcfinancial.ca/en/credit-cards/world-elite">PC World Elite Mastercard</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.bmo.com/main/personal/credit-cards/bmo-cashback-mastercard/">BMO CashBack Mastercard</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.americanexpress.com/en-ca/credit-cards/simply-cash/">SimplyCash from American Express</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.rogersbank.com/en/rogers_red_worldelite_mastercard_details">Rogers Bank Red World Elite Mastercard</a>, reviewed December 22, 2026</li>
     </ul>
 
         <p><strong>Related:</strong> <a href="/blog/best-credit-cards-newcomers-canada/">Best credit cards for newcomers to Canada (no credit history)</a> &middot; <a href="/blog/neo-credit-card-review/">Neo credit card review: which Neo Mastercard pays you most</a> &middot; <a href="/blog/best-student-credit-cards-canada/">Best student credit cards in Canada</a> &middot; <a href="/blog/credit-score-canada-guide/">How credit scores work in Canada: Equifax vs TransUnion</a></p>
 
-    ${footer('September 27, 2026')}
+    ${footer('September 27, 2026', 'December 22, 2026')}
 
 </div>`
   ),
+    updated: '2026-12-22',
+  },
 
   cardPost(
     'best-grocery-credit-cards-canada',
@@ -2087,17 +2150,18 @@ export const creditCardClusterPosts: CardPost[] = [
     youtubeDuration: 'PT5M37S',
   },
 
-  cardPost(
+  {
+    ...cardPost(
     'premium-credit-cards-canada-comparison',
-    'Best Premium Credit Cards in Canada: Amex Platinum vs Aeroplan Reserve vs Visa Infinite Privilege',
-    'As of September 2026, Amex Platinum costs $799. The Amex Aeroplan Reserve and the TD Aeroplan Visa Infinite Privilege cost $599.',
+    'Amex Platinum Card vs Other Premium Cards in Canada',
+    'The Platinum Card from American Express is $799 with $200 travel and dining credits. Aeroplan Reserve and TD Privilege are $599. Checked December 22, 2026.',
     `<div class="container">
 
     <div class="hook">
-        As of September 2026, The Platinum Card from American Express costs <span class="highlight">$799 a year</span>. The American Express Aeroplan Reserve card and the TD Aeroplan Visa Infinite Privilege card each cost $599. Platinum is the transferable-points card with a $200 travel credit and a $200 dining credit. The other two are Aeroplan cards, one on American Express and one on Visa, with an income test only on the TD card.
+        As of December 22, 2026, The Platinum Card from American Express costs <span class="highlight">$799 a year</span>. The American Express Aeroplan Reserve card and the TD Aeroplan Visa Infinite Privilege card each cost $599. Platinum is the transferable-points card with a $200 travel credit and a $200 dining credit. The other two are Aeroplan cards, one on American Express and one on Visa, with an income test only on the TD card.
     </div>
 
-    <p>The hub is <a href="/blog/best-credit-cards-canada/">best credit cards in Canada</a>. How Aeroplan points are earned and converted is the <a href="/blog/aeroplan-points-guide-canada/">Aeroplan points guide</a>. What the medical certificates actually say is <a href="/blog/credit-card-travel-insurance-canada/">credit card travel insurance</a>. A Cobalt-versus-Infinite comparison at a lower fee is <a href="/blog/amex-cobalt-vs-td-aeroplan-visa-infinite/">Cobalt versus TD Aeroplan Visa Infinite</a>. Price the year-two earn rate in the <a href="/blog/credit-card-rewards-calculator/">rewards calculator</a> after you copy the issuer’s rates. Do not type a rate this page did not quote.</p>
+    <p>The Platinum Card is American Express’s $799 charge card, with a $200 annual travel credit and a $200 annual dining credit. Aeroplan Reserve and TD Aeroplan Visa Infinite Privilege are the $599 Aeroplan alternatives. The hub is <a href="/blog/best-credit-cards-canada/">best credit cards in Canada</a>. How Aeroplan points are earned and converted is the <a href="/blog/aeroplan-points-guide-canada/">Aeroplan points guide</a>.</p>
 
     <div class="callout">
         <strong>Choose Platinum if</strong> you will use the $200 travel credit and the $200 dining credit on spending you already do, you want Membership Rewards rather than Aeroplan-only points, and you accept a 2.5 percent foreign-currency conversion commission.
@@ -2110,7 +2174,7 @@ export const creditCardClusterPosts: CardPost[] = [
         <ul>
             <li>Platinum’s annual fee is $799. An additional Platinum card is $250. The first two additional Gold cards are $0, then $50. There is no income figure on the eligibility lines reviewed: Canadian resident, Canadian credit file, age of majority.</li>
             <li>The $200 travel credit is one booking of $200 or more a year through American Express Travel, and Amex says you cannot use it again that year if you cancel. The $200 dining credit is a statement credit at restaurants on Amex’s list, on a single transaction of $200 or more.</li>
-            <li>Reserve is $599 and earns 3 points per dollar on Air Canada and Air Canada Vacations, 2 on dining and food delivery in Canada, 2 at participating Hyatt, and 1.25 on everything else.</li>
+            <li>Reserve is $599 and earns 3 points per dollar on Air Canada and Air Canada Vacations, 2 on dining and food delivery in Canada, 2 at participating Hyatt, and 1.25 on everything else. Amex says the Reserve fee becomes $799 on January 12, 2027.</li>
             <li>Privilege is $599, additional card $199, purchase interest 21.99 percent, cash advance 22.99 percent. Earn 2 points per dollar on Air Canada, 1.5 on gas, EV charging, groceries, travel, transit, and dining, and 1.25 elsewhere.</li>
             <li>Platinum medical coverage, as stated on the product page, is up to $5 million for 15 days if you are under 65. Privilege states up to $5 million for 31 days, and 4 days if you or your spouse is 65 or older.</li>
         </ul>
@@ -2118,8 +2182,9 @@ export const creditCardClusterPosts: CardPost[] = [
 
     <h2>How do the three annual fees compare?</h2>
 
+    <div class="table-wrapper">
     <table>
-        <caption>Premium cards, issuer pages reviewed September 2026. Blank cells are figures this review did not quote.</caption>
+        <caption>Premium cards, issuer pages reviewed December 22, 2026. Blank cells are figures this review did not quote.</caption>
         <thead>
             <tr>
                 <th></th>
@@ -2131,8 +2196,8 @@ export const creditCardClusterPosts: CardPost[] = [
         <tbody>
             <tr>
                 <td>Annual fee</td>
-                <td>$799</td>
-                <td>$599</td>
+                <td>$799. Additional Platinum card $250.</td>
+                <td>$599. Amex says $799 from January 12, 2027.</td>
                 <td>$599</td>
             </tr>
             <tr>
@@ -2149,7 +2214,7 @@ export const creditCardClusterPosts: CardPost[] = [
             </tr>
             <tr>
                 <td>Network and points</td>
-                <td>American Express. Membership Rewards. Earn rate not quoted here, because the product page reviewed did not state a clean points-per-dollar table in the section that loaded.</td>
+                <td>American Express. Membership Rewards. The product page lists dining, travel, everyday purchases and Amex Travel Online as earn categories. A single points-per-dollar table did not load cleanly, so this review does not invent one.</td>
                 <td>American Express. Aeroplan. 3× on Air Canada and Air Canada Vacations. 2× on dining and food delivery in Canada. 2× at participating Hyatt. 1.25× elsewhere.</td>
                 <td>Visa. Aeroplan. 2× on Air Canada, including Vacations, and 2× at participating Hyatt. 1.5× on gas, EV charging, groceries, travel, transit, and dining. 1.25× elsewhere.</td>
             </tr>
@@ -2179,6 +2244,7 @@ export const creditCardClusterPosts: CardPost[] = [
             </tr>
         </tbody>
     </table>
+    </div>
 
     <h2>When does the credit actually reduce the fee?</h2>
 
@@ -2209,14 +2275,15 @@ export const creditCardClusterPosts: CardPost[] = [
     <p>Amex’s product page says that effective January 1, 2027, complimentary Plaza Premium and Priority Pass visits become a limited number per year, and that other lounges in the Global Lounge Collection stay unlimited. It also says unlimited Plaza Premium and Priority Pass access can be unlocked with $20,000 of eligible spend. The terms are Amex’s. They are a reason to re-read the page before you renew in 2027, not a reason to ignore the $799 fee in 2026.</p>
 
     <h3>Are the welcome bonuses included in the fee test?</h3>
-    <p>Not in year two. Amex’s compare page listed Reserve welcome points of 60,000 after $7,500 in three months and 25,000 after $2,500 in month 13, and it excluded current or former cardmembers. TD listed Privilege bonuses of 20,000 on the first purchase, 30,000 after $12,000 in 180 days, and 50,000 after $24,000 in twelve months. Those are issuer offers as of this review. Price them once, with the valuation guide, then drop them from the keep-or-cancel test.</p>
+    <p>Not in year two. Amex’s compare page, reviewed December 22, 2026, listed Reserve welcome points of 60,000 after $7,500 in three months and 25,000 after $2,500 in month 13, and it excluded current or former cardmembers. TD listed Privilege bonuses of 20,000 on the first purchase, 30,000 after $12,000 in 180 days, and 50,000 after $24,000 in twelve months. Those are issuer offers as of this review. Price them once, with the valuation guide, then drop them from the keep-or-cancel test.</p>
 
     <h2>Sources</h2>
     <ul>
-        <li><a href="https://www.americanexpress.com/en-ca/charge-cards/the-platinum-card/">The Platinum Card, American Express Canada</a></li>
-        <li><a href="https://www.americanexpress.com/en-ca/benefits/travel/the-platinum-card/">Platinum travel benefits, including the $200 travel credit</a></li>
-        <li><a href="https://www.americanexpress.com/ca/en/credit-cards/aeroplan-cards/compare-cards/">American Express: compare Aeroplan cards</a></li>
-        <li><a href="https://www.td.com/ca/en/personal-banking/products/credit-cards/aeroplan/aeroplan-visa-infinite-privilege-card">TD Aeroplan Visa Infinite Privilege</a></li>
+        <li><a href="https://www.americanexpress.com/en-ca/charge-cards/the-platinum-card/">The Platinum Card, American Express Canada</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.americanexpress.com/en-ca/benefits/travel/the-platinum-card/">Platinum travel benefits, including the $200 travel credit</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.americanexpress.com/ca/en/credit-cards/aeroplan-cards/compare-cards/">American Express: compare Aeroplan cards</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.americanexpress.com/ca/en/membership-benefits/aeroplan-reserve-card/">American Express Aeroplan Reserve benefits</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.td.com/ca/en/personal-banking/products/credit-cards/aeroplan/aeroplan-visa-infinite-privilege-card">TD Aeroplan Visa Infinite Privilege</a>, reviewed December 22, 2026</li>
     </ul>
 
     <div class="cta-section">
@@ -2225,8 +2292,10 @@ export const creditCardClusterPosts: CardPost[] = [
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    ${footer('September 27, 2026')}
+    ${footer('September 27, 2026', 'December 22, 2026')}
 
 </div>`
   ),
+    updated: '2026-12-22',
+  },
 ];
