@@ -11,15 +11,26 @@ const T4040 = 'https://www.canada.ca/en/revenue-agency/services/forms-publicatio
 const LIMITS = 'https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html';
 const HUB = '/category/taxes/registered-accounts-tax/';
 
-const disclaimer = `General education, not tax advice. The formula, limits and slip boxes come from the Canada Revenue Agency's RRSP pages, the CRA limits table and Guide T4040 (Chart 3) for the 2026 tax year, all read on November 23, 2026. The room table and Priya's numbers are our own arithmetic, using illustration incomes and a labelled example pension adjustment. The CRA's figure on your notice of assessment or Form T1028 is the one that counts.`;
+const disclaimer = `General education, not tax advice. The formula, limits and slip boxes come from the Canada Revenue Agency's RRSP pages and the CRA limits table for the 2026 and 2027 tax years, read on December 22, 2026. The room table and Priya's numbers are our own arithmetic, using illustration incomes and a labelled example pension adjustment. The CRA's figure on your notice of assessment or Form T1028 is the one that counts.`;
 
 const content = `<div class="container">
 
     <div class="hook">
-        Your RRSP deduction limit is a single line on your notice of assessment, built from four or five numbers you never see together. <span class="highlight">Once you can rebuild it, you can tell whether the CRA's figure is right and how much room next year will bring.</span> This guide, part of our <a href="${HUB}">TFSA, RRSP and FHSA tax rules hub</a>, rebuilds it step by step for the 2026 and 2027 tax years.
+        The RRSP limit for 2026 is a dollar cap of $33,810, and the 2027 cap is $35,390. Your own deduction limit is usually lower. <span class="highlight">It is unused room carried forward, plus the lesser of 18% of last year's earned income and that year's dollar cap, minus your pension adjustment.</span> This guide, part of our <a href="${HUB}">TFSA, RRSP and FHSA tax rules hub</a>, rebuilds the figure step by step.
     </div>
 
-    <p>Your RRSP deduction limit is unused room carried forward, plus the lesser of 18% of last year's earned income and the annual dollar limit, minus your pension adjustment, plus any pension adjustment reversal, minus any net past service adjustment. The CRA sets the 2026 dollar limit at $33,810 and the 2027 limit at $35,390.</p>
+    <p>The CRA lists the 2026 RRSP dollar limit as $33,810 and the 2027 limit as $35,390. Your deduction limit is unused room, plus the lesser of 18% of last year's earned income and the annual dollar limit, minus your pension adjustment, plus any pension adjustment reversal, minus any net past service adjustment. The number that counts is the one on your notice of assessment.</p>
+
+    <div class="table-wrapper">
+        <table>
+            <caption>CRA RRSP dollar limits for 2026 and 2027 (CRA limits table, reviewed December 22, 2026)</caption>
+            <thead><tr><th>Year</th><th>RRSP dollar limit</th><th>Earned income where 18% hits the cap</th></tr></thead>
+            <tbody>
+                <tr><td>2026</td><td>$33,810</td><td>$187,833.33 of 2025 earned income</td></tr>
+                <tr class="highlight-row"><td>2027</td><td>$35,390</td><td>$196,611.11 of 2026 earned income</td></tr>
+            </tbody>
+        </table>
+    </div>
 
     <div class="callout">
         <strong>Key takeaways:</strong>
@@ -129,7 +140,7 @@ const content = `<div class="container">
         <li>Spousal RRSP contributions use your own limit, not your partner's. See <a href="/blog/spousal-rrsp-canada/">spousal RRSPs</a>.</li>
         <li>Home Buyers' Plan and Lifelong Learning Plan repayments are not RRSP contributions for the deduction.</li>
     </ul>
-    <p>Timing has its own rules: the deadline for the 2026 tax year is March 1, 2027, explained in <a href="/blog/rrsp-deadline-first-60-days/">the RRSP deadline and the first 60 days</a>.</p>
+    <p>Timing has its own rules: the CRA's line 20800 page says March 1, 2027 is the deadline for contributing amounts you want to deduct on your 2026 return. That window is explained in <a href="/blog/rrsp-deadline-first-60-days/">the RRSP deadline and the first 60 days</a>. To estimate the tax saved by a contribution, use the <a href="/calculators/rrsp-tax-refund-calculator/">RRSP tax refund calculator</a>.</p>
 
     <h2 id="over">What happens if you go over your RRSP deduction limit?</h2>
     <p>Up to $2,000 over costs nothing; beyond that, 1% a month. The CRA's <a href="${EXCESS}">excess contributions page</a> says the $2,000 allowance applies only if you were 18 or older at some point in the year. If you owe the tax, file a T1-OVP and pay within 90 days of the end of the year.</p>
@@ -157,13 +168,14 @@ const content = `<div class="container">
 
     <h2>Sources</h2>
     <ul>
-        <li><a href="${LIMIT}">CRA: How contributions affect your RRSP deduction limit</a>, reviewed November 23, 2026</li>
-        <li><a href="${WHERE}">CRA: Where can you find your RRSP deduction limit</a>, reviewed November 23, 2026</li>
+        <li><a href="${LIMIT}">CRA: How contributions affect your RRSP deduction limit</a>, reviewed December 22, 2026</li>
+        <li><a href="${WHERE}">CRA: Where can you find your RRSP deduction limit</a>, reviewed December 22, 2026</li>
         <li><a href="${T4040}">CRA: Guide T4040, RRSPs and Other Registered Plans for Retirement (Chart 3, Chapter 7)</a>, reviewed November 23, 2026</li>
-        <li><a href="${LIMITS}">CRA: MP, DB, RRSP, DPSP, ALDA, TFSA limits, YMPE and the YAMPE</a>, reviewed November 23, 2026</li>
+        <li><a href="${LIMITS}">CRA: MP, DB, RRSP, DPSP, ALDA, TFSA limits, YMPE and the YAMPE</a>, reviewed December 22, 2026</li>
         <li><a href="${UNUSED}">CRA: What to do with unused RRSP, PRPP or SPP contributions</a>, reviewed November 23, 2026</li>
-        <li><a href="${EXCESS}">CRA: What happens if you go over your RRSP deduction limit</a>, reviewed November 23, 2026</li>
+        <li><a href="${EXCESS}">CRA: What happens if you go over your RRSP deduction limit</a>, reviewed December 22, 2026</li>
         <li><a href="${CLAIM}">CRA: How to claim your RRSP, PRPP or SPP contributions on your return</a>, reviewed November 23, 2026</li>
+        <li><a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-20800-rrsp-deduction.html">CRA: Line 20800, RRSP deduction, 2026 tax year</a>, reviewed December 22, 2026</li>
     </ul>
 
     <h2>Related reading</h2>
@@ -183,18 +195,21 @@ const content = `<div class="container">
 
     <p><strong>Related:</strong> <a href="/blog/rrsp-overcontribution-penalty-canada/">RRSP over-contribution: the $2,000 buffer, the 1% tax and how to fix it</a> &middot; <a href="/blog/lifelong-learning-plan-llp-canada/">RRSP Lifelong Learning Plan: withdraw for school and repay it</a> &middot; <a href="/blog/rrsp-deadline-first-60-days/">RRSP deadline and the first 60 days</a> &middot; <a href="/blog/rrsp-playbook/">RRSP playbook</a> &middot; <a href="/blog/contribution-limits/">Contribution limits</a> &middot; <a href="/blog/pension-adjustment-canada/">How a pension adjustment cuts RRSP room</a></p>
 
-    ${batchFooter(D, 'Taxes', disclaimer)}
+    ${batchFooter(D, 'Taxes', disclaimer, '2026-12-22')}
 
 </div>`;
 
-export const rrspDeductionLimitExplainedPost = batchPost({
-  date: D,
-  category: 'Taxes',
-  categorySlug: 'taxes',
-  subcategory: 'registered-accounts-tax',
-  slug: 'rrsp-deduction-limit-explained',
-  title: 'RRSP Deduction Limit Explained: How the CRA Works Out Your Room',
-  excerpt:
-    'How the CRA calculates your RRSP deduction limit for the 2026 tax year: 18% of earned income up to $33,810, the pension adjustment, PAR and PSPA, where to find it, and a worked example.',
-  content,
-});
+export const rrspDeductionLimitExplainedPost = {
+  ...batchPost({
+    date: D,
+    category: 'Taxes',
+    categorySlug: 'taxes',
+    subcategory: 'registered-accounts-tax',
+    slug: 'rrsp-deduction-limit-explained',
+    title: 'RRSP Limit 2026: $33,810 Cap and How Room Is Built',
+    excerpt:
+      'The 2026 RRSP dollar limit is $33,810 and the 2027 limit is $35,390. Your deduction limit is 18% of earned income up to that cap, minus any pension adjustment.',
+    content,
+  }),
+  updated: '2026-12-22',
+};
