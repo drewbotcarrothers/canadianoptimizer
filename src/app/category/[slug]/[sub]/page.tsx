@@ -85,7 +85,7 @@ export default async function SubcategoryPage({
     .filter((post): post is (typeof categoryPosts)[number] => Boolean(post));
   const pillar = posts.find((post) => post.slug === PILLAR_SLUGS[slug]);
   const siblings = (categoryData.subcategories ?? []).filter((item) => item.slug !== sub);
-  const updated = [HUB_INTROS_UPDATED, ...categoryPosts.map((post) => post.updated || post.date)].sort().pop() ?? HUB_INTROS_UPDATED;
+  const updated = [content?.updated ?? HUB_INTROS_UPDATED, ...categoryPosts.map((post) => post.updated || post.date)].sort().pop() ?? HUB_INTROS_UPDATED;
   const ebook = ebookForPost(slug, sub);
 
   const pagePath = `/category/${categoryData.slug}/${subcategory.slug}/`;
@@ -123,11 +123,68 @@ export default async function SubcategoryPage({
           </div>
           <h1 className="text-4xl md:text-5xl font-bold text-charcoal mb-4">{subcategory.pageTitle}</h1>
           <p className="text-xl text-gray-600 max-w-3xl mb-6">{subcategory.description}</p>
+          {content?.quickPicks ? (
+            <div className="mb-8 overflow-x-auto" data-hub-quick-picks>
+              <table className="w-full text-left text-sm border border-gray-200">
+                <caption className="text-left font-semibold text-charcoal mb-2">
+                  {content.quickPicks.caption}
+                </caption>
+                <thead>
+                  <tr className="bg-light-slate">
+                    <th className="p-3 border-b border-gray-200">Job</th>
+                    <th className="p-3 border-b border-gray-200">Start here</th>
+                    <th className="p-3 border-b border-gray-200">Fee checked</th>
+                    <th className="p-3 border-b border-gray-200">What to know</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {content.quickPicks.rows.map((row) => (
+                    <tr key={row.job} className="align-top">
+                      <td className="p-3 border-b border-gray-100">{row.job}</td>
+                      <td className="p-3 border-b border-gray-100">
+                        {row.href.startsWith('http') ? (
+                          <a href={row.href} className="font-semibold text-canadian-red hover:underline">
+                            {row.pick}
+                          </a>
+                        ) : (
+                          <Link href={row.href} className="font-semibold text-canadian-red hover:underline">
+                            {row.pick}
+                          </Link>
+                        )}
+                      </td>
+                      <td className="p-3 border-b border-gray-100">{row.fee}</td>
+                      <td className="p-3 border-b border-gray-100">{row.note}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          ) : null}
           {content ? (
             <div className="max-w-3xl space-y-4 text-gray-700 leading-relaxed" data-hub-intro>
               {content.intro.map((paragraph, index) => (
                 <p key={index}>{paragraph}</p>
               ))}
+              {content.related && content.related.length > 0 ? (
+                <div>
+                  <p className="font-semibold text-charcoal">Guides that own each job:</p>
+                  <ul className="list-disc pl-6 space-y-1">
+                    {content.related.map((item) => (
+                      <li key={item.href}>
+                        {item.href.startsWith('http') ? (
+                          <a href={item.href} className="text-canadian-red hover:underline">
+                            {item.label}
+                          </a>
+                        ) : (
+                          <Link href={item.href} className="text-canadian-red hover:underline">
+                            {item.label}
+                          </Link>
+                        )}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ) : null}
               <div>
                 <p className="font-semibold text-charcoal">What this hub helps you decide:</p>
                 <ul className="list-disc pl-6 space-y-1">
