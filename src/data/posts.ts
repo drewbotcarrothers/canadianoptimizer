@@ -2144,249 +2144,348 @@ const allPosts: BlogPostRecord[] = [
 </div>`
   },
   {
-    title: "Best Travel Rewards Cards for Canadians in 2026",
+    title: "Best Travel Credit Card in Canada: 2026 Picks",
     slug: "best-travel-rewards-cards-canada",
     category: "Credit Cards",
     categorySlug: "credit-cards",
     author: "Andrew",
     date: "2026-09-18",
-    updated: "2026-10-11",
+    updated: "2026-12-22",
     youtubeId: "RQdVm27HGTs",
     youtubeTitle: "Best Travel Credit Card in Canada 2026? Pick the Structure First",
     youtubeUploadDate: "2026-10-13T06:48:59-04:00",
     youtubeDuration: "PT5M35S",
-    excerpt: "The best travel rewards card in Canada in 2026 is the structure that matches how you fly: Aeroplan, flexible points, no foreign fee, or cash back.",
+    excerpt: "Best travel credit card in Canada for 2026: compare Aeroplan, flexible points, no-FX-fee and lounge cards, with issuer fees checked December 22, 2026.",
     image: "/images/blog/best-travel-rewards-cards-canada.png",
     content: `<div class="container">
 
     <div class="hook">
-        The best travel rewards card is the <span class="highlight">structure that matches how you fly</span>: an Aeroplan co-brand, flexible points, a no-foreign-fee card, or flat cash back. In Canada in 2026, pick that structure before you pick a logo.
+        The best travel credit card in Canada is the one that matches the trip you actually take. <span class="highlight">Pick Aeroplan or WestJet if that airline is the trip, flexible points if you want a transfer option, and a no-foreign-fee card if the spend happens outside Canada.</span> Lounge visits and travel insurance only count when the certificate covers the trip.
     </div>
 
-    <p>Welcome bonuses change often, and many are once per product. They do not tell you which card is still worth the annual fee in year three. This guide is that year-three question. The spending-profile map above it is <a href="/blog/best-credit-cards-canada/">best credit cards in Canada</a>. More card guides are in <a href="/category/credit-cards/">credit cards</a>.</p>
+    <p>The best travel credit card in Canada in December 2026 depends on how you fly. Issuer pages reviewed December 22, 2026 list TD and CIBC Aeroplan Visa Infinite at $139, Passport Visa Infinite+ at $150 with no foreign-transaction fee and six lounge visits, and Cobalt at $191.88 a year. See the <a href="/category/credit-cards/travel-points/">travel rewards hub</a>.</p>
 
-    <p>The figures below are from issuer pages reviewed on October 11, 2026. Amounts are in Canadian dollars. Confirm on the issuer page before you apply. Welcome bonuses are left out on purpose.</p>
+    <h2 id="compare">Compare the best travel credit cards in Canada</h2>
+
+    <p>Use this table to compare travel credit cards in Canada by the job the card has to do. Fees, earn rates, FX fees and lounge or insurance highlights are from issuer pages reviewed December 22, 2026. Amounts are in Canadian dollars. Welcome bonuses sit further down so the keep-or-cancel test stays on year-two terms. Airline and Air Miles detail lives on the <a href="/category/credit-cards/travel-points/">travel, airline and Air Miles hub</a>.</p>
+
+    <div class="table-wrapper">
+        <table>
+            <caption>Best travel credit card picks for Canadians, issuer pages reviewed December 22, 2026</caption>
+            <thead>
+                <tr>
+                    <th>Card</th>
+                    <th>Best for</th>
+                    <th>Annual fee</th>
+                    <th>Key earn rates</th>
+                    <th>FX fee</th>
+                    <th>Travel insurance / lounge highlight</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr class="highlight-row">
+                    <td><a href="https://www.td.com/ca/en/personal-banking/products/credit-cards/aeroplan/aeroplan-visa-infinite-card">TD Aeroplan Visa Infinite</a></td>
+                    <td>Air Canada and Aeroplan</td>
+                    <td>$139. Additional card $75.</td>
+                    <td>1.5 Aeroplan points per $1 on eligible gas, EV charging, grocery and direct Air Canada, including Air Canada Vacations. 1 point elsewhere. Also 1.5 points at participating Hyatt hotels.</td>
+                    <td>2.5 percent, TD application information box.</td>
+                    <td>First checked bag free for the cardholder and up to 8 companions when travel originates on Air Canada. Travel medical up to $2 million for the first 21 days; 4 days if you or your spouse is 65 or older.</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.cibc.com/en/personal-banking/credit-cards/all-credit-cards/aeroplan-visa-infinite-card.html">CIBC Aeroplan Visa Infinite</a></td>
+                    <td>Air Canada, same Aeroplan earn as TD</td>
+                    <td>$139, rising to $159 on January 12, 2027. Additional cards cost $50 now and $80 from that date.</td>
+                    <td>1.5 points per $1 on eligible gas, EV charging, groceries and Air Canada direct, including Air Canada Vacations. 1 point elsewhere.</td>
+                    <td>2.5 percent, CIBC summary of rates and fees current as of October 14, 2026.</td>
+                    <td>Free first checked bag for the cardholder, authorized users and up to 8 companions on Air Canada. Income $60,000 individual or $100,000 household.</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.americanexpress.com/ca/en/benefits/cobalt-card/">American Express Cobalt</a></td>
+                    <td>Flexible Membership Rewards, food spend</td>
+                    <td>$15.99 a month outside Quebec ($191.88 a year). Quebec: $191.88 a year.</td>
+                    <td>5 points per $1 on eligible eats and drinks in Canada, up to $2,500 a month, then 1 point. 3 points on eligible streaming. 2 points on eligible gas, transit and ride share. Benefits page includes stand-alone grocery in the 5x eats-and-drinks rate.</td>
+                    <td>2.5 percent foreign-currency conversion commission, Cobalt product page.</td>
+                    <td>Out-of-province emergency medical up to $5 million for the first 15 consecutive days if under age 65. No complimentary lounge visits listed on the benefits page.</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.americanexpress.com/ca/en/credit-cards/gold-rewards-card/">American Express Gold Rewards</a></td>
+                    <td>Flexible points plus a travel credit and lounges</td>
+                    <td>$250. First additional card $0; further additional cards $50.</td>
+                    <td>2 points per $1 on eligible travel, and on eligible gas, grocery and drugstore purchases in Canada. 1 point elsewhere. 1 extra point on eligible Amex Travel Online hotel or car rental bookings.</td>
+                    <td>Product page reviewed December 22, 2026 does not print the commission. Check the cardmember agreement.</td>
+                    <td>$100 annual travel credit on Amex Travel Online. Four complimentary Plaza Premium lounge visits per calendar year in Canada. Priority Pass membership; visit fees apply.</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.scotiabank.com/ca/en/personal/credit-cards/visa/passport-infinite-card.html">Scotiabank Passport Visa Infinite+</a></td>
+                    <td>No FX fee and lounge visits</td>
+                    <td>$150, waived with an eligible bank account.</td>
+                    <td>3 Scene+ points at listed grocers such as Sobeys. 2 on dining and other eligible grocery. 1 on other spend and on eligible travel. Extra 3 points on hotels and car rentals booked through Scene+ Travel.</td>
+                    <td>No foreign-transaction fee. Scotiabank calls 2.5 percent typical on cards that charge one.</td>
+                    <td>Six complimentary lounge visits a year. Travel medical up to $2 million. Annual bonus 10,000 Scene+ points at $40,000 spend.</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.scotiabank.com/ca/en/personal/credit-cards/american-express/gold-card.html">Scotiabank Gold American Express</a></td>
+                    <td>No FX fee with richer Canadian earn</td>
+                    <td>$120, waived with an eligible bank account.</td>
+                    <td>6 Scene+ points at Sobeys, Safeway, FreshCo and Foodland. 5 on dining, food delivery and other eligible grocery. 1 on other spend. Foreign-currency purchases earn 1 point.</td>
+                    <td>No foreign-transaction fee.</td>
+                    <td>Travel medical up to $1 million, 25 days under age 65 and 3 days at 65 or older. Priority Pass membership is a discount, with visit fees.</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.rbcroyalbank.com/credit-cards/travel/rbc-avion-visa-infinite.html">RBC Avion Visa Infinite</a></td>
+                    <td>Flexible Avion points on Visa</td>
+                    <td>$120. Additional card $50.</td>
+                    <td>1.25 Avion points per $1 on travel-related purchases. 1 point on other eligible purchases.</td>
+                    <td>2.5 percent over RBC’s benchmark rate, Avion co-applicant disclosure current as of November 5, 2025.</td>
+                    <td>Emergency medical, trip cancellation and interruption listed on the product page. Lounge access is marketed on Avion Visa Infinite Privilege, a different card.</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.td.com/ca/en/personal-banking/products/credit-cards/travel-rewards/first-class-travel-visa-infinite-card">TD First Class Travel Visa Infinite</a></td>
+                    <td>TD Rewards with lounges</td>
+                    <td>$139. First additional card $50.</td>
+                    <td>8 TD Rewards points per $1 on Expedia For TD. 6 on grocery, dining and public transit. 4 on recurring bills and streaming. 2 on other purchases. 200 points = $1 on Expedia For TD.</td>
+                    <td>2.5 percent, TD application information box.</td>
+                    <td>Four complimentary lounge visits. $100 annual TD travel credit on Expedia For TD bookings of $500 or more. Travel medical up to $2 million for the first 21 days.</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <p>Table as of December 22, 2026. Sources are the issuer pages and fee disclosures in the sources list. The <a href="https://www.canada.ca/en/financial-consumer-agency/services/credit-cards.html">Financial Consumer Agency of Canada</a> explains credit-card fees in plain language. How to price a point after you earn it is the <a href="/blog/credit-card-points-valuations-aeroplan-avion-amex-canada/">points valuation guide</a>.</p>
+
+    <p class="did-you-know" data-info-gain><strong>Did you know:</strong> CIBC’s Aeroplan Visa Infinite page, reviewed December 22, 2026, still lists a $139 annual fee and says the fee becomes $159 on January 12, 2027. American Express’s Aeroplan comparison lists the Reserve card at $599 now and $799 for fees charged on or after that same date. A December 2026 comparison that ignores those notices will mis-price year two.</p>
 
     <div class="callout">
-        <strong>Confirm before you apply:</strong>
-        <p>Welcome bonuses, annual fees, transfer partners, and earn rates change. The table below is as of October 2026. Confirm on the issuer page before you apply.</p>
+        <strong>Key takeaways:</strong>
+        <ul>
+            <li>There is no single best Canadian travel credit card. The 2026 pick is the structure: Aeroplan, WestJet, flexible points, no foreign-transaction fee, or cash back.</li>
+            <li>As of December 22, 2026, CIBC’s Aeroplan Visa Infinite page still lists $139 and says the fee becomes $159 on January 12, 2027. American Express lists the Aeroplan Reserve at $599 now and $799 for fees charged on or after that date.</li>
+            <li>A $3,000 foreign-currency trip on a card that charges the typical 2.5 percent fee costs $75. Scotiabank calls 2.5 percent typical. Passport Visa Infinite+ and Scotiabank Gold American Express skip that fee.</li>
+            <li>Welcome offers change and many are closed to people who have held the product. Year-two earn, fees, FX and insurance decide whether the card stays.</li>
+        </ul>
     </div>
 
-    <h2>Which travel rewards structure fits you?</h2>
+    <nav aria-label="On this page">
+        <strong>On this page</strong>
+        <ul>
+            <li><a href="#compare">Compare the best travel credit cards in Canada</a></li>
+            <li><a href="#best-for">Which travel credit card is best for travelling?</a></li>
+            <li><a href="#airline">When does an airline card fit?</a></li>
+            <li><a href="#flexible">When do flexible travel points fit?</a></li>
+            <li><a href="#fx">How much do foreign-transaction fees cost?</a></li>
+            <li><a href="#lounges">When are lounge visits worth the annual fee?</a></li>
+            <li><a href="#insurance">Is card travel insurance worth the fee?</a></li>
+            <li><a href="#pick">How do you pick a travel card this week?</a></li>
+        </ul>
+    </nav>
 
-    <p>The structure that fits you is the one that matches how you fly, not the card with the biggest welcome bonus. Use an Aeroplan co-brand if you fly Air Canada, flexible points if you want a way out of one airline, a no-foreign-fee card if the trip is the spend, or flat cash back if you book travel in cash. In Canada in 2026, pick one of those four and ignore the rest for this decision.</p>
+    <h2 id="best-for">Which travel credit card is best for travelling?</h2>
 
-    <table>
-        <caption>Travel rewards structures for Canada in 2026</caption>
-        <thead>
-            <tr>
-                <th>Structure</th>
-                <th>What you want</th>
-                <th>Typical Canadian examples</th>
-                <th>The constraint</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td>Aeroplan co-brand</td>
-                <td>Air Canada and Star Alliance award seats</td>
-                <td>TD Aeroplan Visa Infinite and CIBC Aeroplan Visa Infinite, both $139. See <a href="/blog/best-aeroplan-credit-cards-canada/">Aeroplan cards</a>.</td>
-                <td>Points stay in one programme. A devaluation hits you directly.</td>
-            </tr>
-            <tr>
-                <td>Flexible bank or Membership Rewards points</td>
-                <td>The option to transfer, or to book travel in a portal</td>
-                <td>American Express Cobalt. Also RBC Avion, and some MBNA, BMO, and Scene+ cards.</td>
-                <td>Transfer partners and portal prices change. American Express is not accepted everywhere.</td>
-            </tr>
-            <tr>
-                <td>No-foreign-fee travel card</td>
-                <td>Spending outside Canada without a 2.5% foreign-transaction fee</td>
-                <td>Scotiabank Passport Visa Infinite, $150, no foreign-transaction fee. See <a href="/blog/best-no-foreign-transaction-fee-credit-cards-canada/">no-foreign-transaction-fee cards</a>.</td>
-                <td>Everyday Canadian earn rates can be ordinary. This card wins abroad, not at a Loblaw-banner grocery store.</td>
-            </tr>
-            <tr>
-                <td>Flat <a href="/blog/best-cash-back-credit-cards-canada/">cash back</a></td>
-                <td>You book travel in cash and want a simple rebate</td>
-                <td>See the cash-back category guide.</td>
-                <td>You give up award seats. Sometimes that is the right trade.</td>
-            </tr>
-        </tbody>
-    </table>
+    <p>The best credit card for travelling is the one that matches the spend on the trip and the airline you will actually fly. If most of the trip spend is in a foreign currency, start with a no-FX-fee card. If the flights are Air Canada, an Aeroplan co-brand can add a free first checked bag. If you book whoever is cheapest, flexible points or cash back usually fit better.</p>
 
-    <table>
-        <caption>Issuer figures as of October 2026</caption>
-        <thead>
-            <tr>
-                <th>Card</th>
-                <th>What the issuer page states</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td><a href="https://www.td.com/ca/en/personal-banking/products/credit-cards/aeroplan/aeroplan-visa-infinite-card">TD Aeroplan Visa Infinite</a></td>
-                <td>$139 annual fee. Personal income of $60,000 or household income of $100,000. First checked bag free for the cardholder and up to 8 companions on the same reservation when travel starts on an Air Canada flight.</td>
-            </tr>
-            <tr>
-                <td><a href="https://www.cibc.com/en/personal-banking/credit-cards/all-credit-cards/aeroplan-visa-infinite-card.html">CIBC Aeroplan Visa Infinite</a></td>
-                <td>$139 annual fee. 1.5 Aeroplan points per $1 on eligible gas, electric vehicle (EV) charging, groceries, and Air Canada direct, and 1 point elsewhere.</td>
-            </tr>
-            <tr>
-                <td><a href="https://www.scotiabank.com/ca/en/personal/credit-cards/visa/passport-infinite-card.html">Scotiabank Passport Visa Infinite</a></td>
-                <td>$150 annual fee. No foreign-transaction fee. Scotiabank calls 2.5% typical. Six complimentary airport lounge passes a year. 10,000 bonus Scene+ points when you spend $40,000 in a year.</td>
-            </tr>
-            <tr>
-                <td><a href="https://www.americanexpress.com/ca/en/benefits/cobalt-card/">American Express Cobalt</a></td>
-                <td>5 Membership Rewards points per $1 on eligible eats and drinks in Canada (restaurants, bars, cafes, stand-alone grocery, and food delivery), up to $2,500 a month, then 1 point.</td>
-            </tr>
-        </tbody>
-    </table>
-
-    <p>Table as of October 2026, from issuer pages reviewed on October 11, 2026. Amounts are in Canadian dollars. Confirm on the issuer page before you apply. The <a href="https://www.canada.ca/en/financial-consumer-agency/services/credit-cards.html">Financial Consumer Agency of Canada</a> explains credit-card fees in plain language.</p>
-
-    <h3>When does an Aeroplan co-brand fit?</h3>
-
-    <p>It fits if you fly Air Canada a few times a year and you will redeem the points on trips you already take. If you fly whoever is cheapest, a locked airline currency is a hobby. Flexible points, or plain cash back, will usually fit better.</p>
-
-    <p>TD and CIBC are two doors into the same Aeroplan points. The choice is not the logo. It is whether the insurance certificate covers the trips you take, whether you will still pay the annual fee after year one, and whether a repeat welcome bonus is even open to you. Many of these products restrict bonuses for recent or former cardholders.</p>
-
-    <p>A co-brand card you do not fly on is an expensive way to pay. <a href="/blog/credit-card-points-valuations-aeroplan-avion-amex-canada/">How to value Aeroplan points</a> is separate from the earn rate. Do not stockpile years of spend in one airline programme unless you have a redemption you can book.</p>
-
-    <h3>When do flexible points fit?</h3>
-
-    <p>Flexible points fit when you want the option to transfer, or to book in a portal, instead of one airline. Cobalt earns the food rate in the table above, and Membership Rewards can transfer, when the store takes American Express. Amex Gold and Platinum charge more and add travel credits that count only if you would have spent that money anyway.</p>
-
-    <p>RBC Avion, and bank programmes such as BMO Rewards, MBNA Rewards, and Scene+, solve a different problem: Visa or Mastercard acceptance. Points sometimes transfer. Sometimes they only make sense in that bank's travel portal. Compare a portal fare with the cash price of the same ticket. A portal that sells a marked-up fare is a discount, not a travel hack.</p>
+    <div class="table-wrapper">
+        <table>
+            <caption>Choose the travel card by the trip, December 2026</caption>
+            <thead>
+                <tr>
+                    <th>If this is the trip</th>
+                    <th>Start with</th>
+                    <th>What you give up</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Air Canada a few times a year</td>
+                    <td>TD or CIBC Aeroplan Visa Infinite, both $139 on December 22, 2026</td>
+                    <td>Points stay in Aeroplan. A devaluation hits you directly.</td>
+                </tr>
+                <tr>
+                    <td>WestJet a few times a year</td>
+                    <td>WestJet RBC World Elite Mastercard, $139. See the <a href="/category/credit-cards/travel-points/">airline hub</a>.</td>
+                    <td>Points stay in WestJet Rewards. Companion-voucher rules apply.</td>
+                </tr>
+                <tr>
+                    <td>Food spend that takes American Express</td>
+                    <td>Cobalt, $191.88 a year, 5 points on eligible Canadian eats and drinks</td>
+                    <td>Many Loblaw-banner stores and Costco do not take Amex. FX commission is 2.5 percent.</td>
+                </tr>
+                <tr>
+                    <td>A month abroad, hotels and restaurants in foreign currency</td>
+                    <td>Passport Visa Infinite+ at $150, or Scotiabank Gold American Express at $120</td>
+                    <td>Everyday Canadian earn on Passport can be ordinary. Gold Amex still needs Amex acceptance.</td>
+                </tr>
+                <tr>
+                    <td>You book travel in cash and want a simple rebate</td>
+                    <td>A cash-back card. See <a href="/blog/best-cash-back-credit-cards-canada/">cash-back cards</a>.</td>
+                    <td>You give up award seats.</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
 
     <div class="example-box">
         <strong>Example: same household, two honest answers</strong>
-        <p>Household A flies Toronto–Vancouver on Air Canada four times a year, buys groceries at a store that takes American Express, and rarely leaves the country. An Aeroplan co-brand, or a Membership Rewards card that transfers to Aeroplan, fits, plus a no-foreign-fee card in a drawer for the odd trip.</p>
-        <p>Household B flies whoever is cheapest, shops at Costco and a Loblaw banner, and spends a month in Europe. They should skip Amex grocery rates, put Canadian spend on a Visa or Mastercard cash-back or flexible-points card, and put every foreign purchase on a no-foreign-fee card. A 2026 list that ranks Household A's card first is the wrong answer for Household B.</p>
+        <p>Household A flies Toronto to Vancouver on Air Canada four times a year, buys groceries at a store that takes American Express, and rarely leaves the country. An Aeroplan co-brand, or Cobalt with a transfer to Aeroplan, fits, plus a no-FX card in a drawer for the odd trip.</p>
+        <p>Household B flies whoever is cheapest, shops at Costco and a Loblaw banner, and spends a month in Europe. They should skip Amex grocery rates, put Canadian spend on a Visa or Mastercard card, and put every foreign purchase on a no-FX card. A 2026 list that ranks Household A’s card first is the wrong answer for Household B.</p>
     </div>
 
-    <h3>When does flat cash back fit?</h3>
+    <h2 id="airline">When does an airline card fit?</h2>
 
-    <p>Flat cash back fits when you pay for flights and hotels in cash and you want a simple rebate. You give up award seats. For many households, that is the right trade. The category map is the <a href="/blog/best-cash-back-credit-cards-canada/">cash-back guide</a>.</p>
+    <p>An airline card fits when you already fly that airline and you will redeem the points on trips you take. TD and CIBC are two doors into the same Aeroplan points. WestJet RBC World Elite is the matching WestJet door. If you fly whoever is cheapest, a locked airline currency is a hobby.</p>
 
-    <h2>Why does card acceptance matter more than the earn rate?</h2>
+    <p>As of December 22, 2026, TD Aeroplan Visa Infinite lists personal income of $60,000 or household income of $100,000, a $139 fee, and a free first checked bag for the cardholder and up to 8 companions when travel originates on Air Canada. CIBC’s page lists the same $139 fee, the same 1.5 / 1 earn pattern, and a free first checked bag for the cardholder, authorized users and up to 8 companions. The full Aeroplan lineup, including the $120 American Express Aeroplan Card and the $599 Reserve, is <a href="/blog/best-aeroplan-credit-cards-canada/">best Aeroplan credit cards</a>.</p>
 
-    <p>Acceptance matters more than the earn rate because a bonus category you cannot use earns nothing. American Express still fails at many Loblaw-banner stores, at Costco, and at many independent shops. If those stores are where you spend, a lower rate on Visa or Mastercard beats a higher rate you never collect.</p>
+    <p>WestJet RBC World Elite, reviewed the same day, costs $139, earns 2 WestJet points per $1 on WestJet flights, WestJet Vacations and Sunwing Vacations, 2 points on grocery and transportation, and 1.5 points elsewhere. Costco and Walmart earn the 1.5 rate. Income is $80,000 personal or $150,000 household. The annual companion voucher needs $5,000 of annual spend after the welcome voucher. WestJet’s page values 100 WestJet points at $1 toward eligible travel.</p>
 
-    <ul>
-        <li><strong>American Express</strong> can earn well on grocery and dining, and still fail at many Loblaw-banner stores, at Costco, and at a long list of independent merchants. If those stores are your life, Amex is a second card at most.</li>
-        <li><strong>Costco</strong> warehouses in Canada take Mastercard only. A Visa grocery rate often misses that spend. Costco's own merchant code is not the same as a supermarket.</li>
-        <li><strong>Foreign spend</strong> is a different problem from the logo. The dollar cost of a foreign-transaction fee is the next section. Carry a no-foreign-fee card for trips even if your daily card is something else.</li>
-    </ul>
+    <p>BMO’s former AIR MILES World Elite page now sells the BMO Blue Rewards World Elite Mastercard. BMO’s November 2, 2026 fee insert lists that card at $150, with a 2.50 percent foreign-currency conversion fee. The product page lists 1 Blue Point per $1, 2 points on grocery, gas, EV charging, wholesale and alcohol, and 10 points at participating partners. Lounge access is Mastercard Travel Pass plus 4 free passes per calendar year. Searchers looking for an Air Miles card should read that rename before they apply. The hub table is on <a href="/category/credit-cards/travel-points/">travel, airline and Air Miles cards</a>.</p>
+
+    <h2 id="flexible">When do flexible travel points fit?</h2>
+
+    <p>Flexible points fit when you want the option to transfer, or to book in a portal, instead of one airline. Cobalt earns the food rate in the table, and Membership Rewards can transfer when the store takes American Express. Gold Rewards charges $250 and adds a $100 travel credit and four Plaza Premium visits in Canada. Those extras count only if you would have used them anyway.</p>
+
+    <p>RBC Avion Visa Infinite costs $120 and earns 1.25 points on travel and 1 point elsewhere. Avion points can convert to WestJet Rewards, British Airways and American Airlines, among other options listed on RBC’s page. TD First Class Travel Visa Infinite costs $139 and earns 6 TD Rewards points on grocery, dining and transit, with 200 points worth $1 on Expedia For TD. CIBC Aventura Visa Infinite costs $139 and earns 1.5 points on gas, EV charging, grocery and drug stores, plus 2 points on travel booked through the CIBC Rewards Centre. Compare a portal fare with the cash price of the same ticket.</p>
+
+    <p>American Express is still refused at many Loblaw-banner stores, at Costco, and at many independent shops. Costco warehouses in Canada take Mastercard. If those stores are where you spend, a lower Visa or Mastercard rate beats a higher Amex rate you never collect. Acceptance is covered again on the <a href="/blog/best-credit-cards-canada/">best credit cards in Canada</a> hub.</p>
 
     <div class="tip-box">
-        <strong>The two-card travel kit:</strong>
-        <p>One card for Canadian category spend you can actually place on that network, and one no-foreign-fee card that lives in the travel wallet. A third card makes sense only when a specific programme, usually Aeroplan, matches flights you already take.</p>
+        <strong>Pro tip:</strong>
+        <p>Keep one card for Canadian category spend you can actually place on that network, and one no-FX card in the travel wallet. A third card makes sense when a specific programme, usually Aeroplan or WestJet, matches flights you already take.</p>
     </div>
 
-    <h2>How much do foreign transaction fees cost on a trip?</h2>
+    <h2 id="fx">How much do foreign-transaction fees cost on a trip?</h2>
 
-    <p>A $3,000 foreign-currency trip on a card with the typical 2.5% foreign-exchange (FX) fee costs $75. Scotiabank calls 2.5% typical. A $150 no-FX card pays for its fee on FX alone at about $6,000 of foreign spend a year, ignoring earn rates, lounge passes, and insurance.</p>
+    <p>A $3,000 foreign-currency trip on a card with a 2.5 percent FX fee costs $75. Scotiabank calls 2.5 percent typical. A $150 no-FX card pays for its fee on FX alone at about $6,000 of foreign spend a year, ignoring earn rates, lounge visits and insurance.</p>
 
     <div class="example-box">
         <strong>Example (illustrative)</strong>
-        <p>A $3,000 foreign-currency trip on a card with the typical 2.5% fee costs $75 in fees. A $150 no-FX card pays for its fee on FX alone at about $6,000 of foreign spend a year. This ignores earn rates, lounge passes, and insurance.</p>
+        <p>A $3,000 foreign-currency trip on a card with a 2.5 percent fee costs $75 in fees. A $150 no-FX card pays for its fee on FX alone at about $6,000 of foreign spend a year. This ignores earn rates, lounge visits and insurance.</p>
     </div>
 
-    <p>As of October 2026, Scotiabank Passport Visa Infinite is $150 and charges no foreign-transaction fee. The same page lists six complimentary airport lounge passes a year, and 10,000 bonus Scene+ points when you spend $40,000 in a year. Confirm on the issuer page before you apply. The wider comparison is <a href="/blog/best-no-foreign-transaction-fee-credit-cards-canada/">no-foreign-transaction-fee cards</a>.</p>
+    <p>As of December 22, 2026, Scotiabank Passport Visa Infinite+ is $150 and charges no foreign-transaction fee. The same page lists six complimentary lounge visits a year. Scotiabank Gold American Express is $120 and also charges no foreign-transaction fee. TD, CIBC, RBC and BMO fee documents list 2.5 percent on the cards in the table above. Cobalt’s product page lists a 2.5 percent commission. The wider comparison is <a href="/blog/best-no-foreign-transaction-fee-credit-cards-canada/">no-foreign-transaction-fee cards</a>.</p>
 
-    <p>On a trip, the fee lands on hotels, transit, and restaurants, not only on the flight. A no-FX card can beat a richer earn rate at home the moment you are outside Canada. Pay in the local currency.</p>
+    <p>On a trip, the fee lands on hotels, transit and restaurants, not only on the flight. Pay in the local currency.</p>
 
     <div class="warning-box">
-        <strong>Dynamic currency conversion:</strong>
-        <p>Even a no-FX card loses if you accept a merchant's offer to charge you in Canadian dollars at the shop's rate. Always pay in the local currency. The card's network rate is the one you meant to buy.</p>
+        <strong>Watch out:</strong>
+        <p>Even a no-FX card loses if you accept a merchant’s offer to charge you in Canadian dollars at the shop’s rate. Always pay in the local currency. The card’s network rate is the one you meant to buy.</p>
     </div>
 
-    <h2>Is travel insurance on a card worth the annual fee?</h2>
+    <h2 id="lounges">When are lounge visits worth the annual fee?</h2>
 
-    <p>Card travel insurance is worth the annual fee only when the certificate covers trips you take and replaces cover you would have bought. Check the age limit, the pre-existing-condition clause, how many days are covered, and whether the full fare had to be charged to the card. If a workplace plan already covers you, you may be paying twice.</p>
+    <p>Lounge visits are worth the fee only when you will use the visits the issuer actually grants, at airports you fly through. As of December 22, 2026, Passport Visa Infinite+ lists six complimentary visits. TD First Class Travel and CIBC Aventura Visa Infinite list four. Gold Rewards lists four Plaza Premium visits in Canada, plus Priority Pass with visit fees. WestJet RBC World Elite lists Mastercard Travel Pass access; complimentary visit counts were not printed as a number on the product page reviewed that day. The longer lounge math is <a href="/blog/credit-card-airport-lounge-travel-portal-canada/">lounges and travel portals</a>.</p>
 
-    <p>Premium travel cards in Canada are sold on emergency medical, trip cancellation, trip interruption, baggage, and car-rental collision. The <a href="/blog/credit-card-travel-insurance-canada/">travel insurance guide</a> is the certificate checklist. Read the certificate, not the marketing tile.</p>
+    <h2 id="insurance">Is travel insurance on a card worth the annual fee?</h2>
+
+    <p>Card travel insurance is worth the annual fee only when the certificate covers trips you take and replaces cover you would have bought. Check the age limit, the pre-existing-condition clause, how many days are covered, and whether the fare had to be charged to the card. If a workplace plan already covers you, you may be paying twice.</p>
 
     <ul>
-        <li>Check the maximum age, the pre-existing-condition clause, and the number of days covered. A policy that ends on day 15 is not coverage for a 21-day trip.</li>
+        <li>TD Aeroplan Visa Infinite lists travel medical up to $2 million for the first 21 days, or 4 days if you or your spouse is 65 or older.</li>
+        <li>Cobalt lists out-of-province emergency medical up to $5 million for the first 15 consecutive days if under age 65.</li>
+        <li>Scotiabank Gold American Express lists up to $1 million, 25 days under 65 and 3 days at 65 or older.</li>
         <li>Check whether the full fare had to be charged to the card. Paying part of the fare with points sometimes voids the coverage.</li>
-        <li>Subtract the <a href="/blog/credit-card-annual-fee-vs-no-fee-canada/">annual fee</a> from the insurance you would otherwise have bought. If you already have a workplace travel-medical plan, you may be paying twice.</li>
+        <li>Subtract the <a href="/blog/credit-card-annual-fee-vs-no-fee-canada/">annual fee</a> from the insurance you would otherwise have bought.</li>
     </ul>
 
-    <p>Put the annual-fee date on the same list you use for minimum spend. Thirty days before it posts, ask one question: in the last year, did the earn plus the insurance you actually used beat the fee versus a no-fee card? If you cannot show that on paper, downgrade or close.</p>
+    <p>The certificate checklist is <a href="/blog/credit-card-travel-insurance-canada/">credit card travel insurance</a>. Read the certificate, then the marketing tile.</p>
 
-    <h2>What should you avoid with travel cards in 2026?</h2>
+    <h2>What welcome offers were posted on December 22, 2026?</h2>
 
-    <p>Avoid a point value you will not redeem, extra annual fees for insurance you do not use, and a new card in the months before a mortgage. Infinite and World Elite cards have income minimums. A declined application is a credit inquiry for nothing, and interest on a carried balance costs more than any earn rate on a Canadian consumer card.</p>
+    <p>Welcome offers are a year-one event. They do not decide which card is still worth the fee in year three. On issuer pages reviewed December 22, 2026, TD Aeroplan Visa Infinite advertised up to 50,000 Aeroplan points and a first-year annual-fee rebate. CIBC’s digital offer also advertised up to 50,000 Aeroplan points and a $139 fee rebate. Cobalt advertised 1,250 points in each of the first 12 months with $750 spend, up to 15,000 points. Gold Rewards advertised 5,000 points in each of those months with $1,000 spend, up to 60,000 points. WestJet RBC World Elite advertised up to 55,000 WestJet points for applications received between November 19, 2026 and February 2, 2027. Passport Visa Infinite+ advertised 20,000 Scene+ points after $10,000 spend in the first 6 months. Confirm the live offer, and whether you are excluded as a current or former cardholder, before you apply. The worksheet is <a href="/blog/credit-card-welcome-bonus-math-canada/">welcome-bonus math</a>.</p>
 
-    <ul>
-        <li><strong>Do not value a point at a headline.</strong> Value it at the redemption you will book in the next 18 months, after taxes and fees on the award ticket. The method is <a href="/blog/credit-card-points-valuations-aeroplan-avion-amex-canada/">how to value Aeroplan, Avion, and Membership Rewards points</a>.</li>
-        <li><strong>Do not hold three annual-fee travel cards</strong> for the insurance if the certificates overlap and you fly twice a year.</li>
-        <li><strong>Do not ignore income and credit requirements.</strong> Infinite and World Elite products have minimums. TD Aeroplan Visa Infinite lists personal income of $60,000 or household income of $100,000. A declined application is a hard inquiry for nothing.</li>
-        <li><strong>Do not open a travel card in the months before a mortgage.</strong> New credit is a complication you do not need while a lender reviews the application.</li>
-        <li><strong>Do not pay interest.</strong> A carried balance costs more than any earn rate on a Canadian consumer card.</li>
-    </ul>
+    <h2 id="pick">How do you pick a travel card this week?</h2>
 
-    <h2>How do you pick a travel card this week?</h2>
-
-    <p>List last year's airline, roughly what you spent abroad, and whether you booked award seats or cash. Cross off any card network your main stores refuse, then pick one structure from the table above. Open the issuer's current page and confirm the fee before you apply.</p>
+    <p>List last year’s airline, roughly what you spent abroad, and whether you booked award seats or cash. Cross off any card network your main stores refuse, then pick one structure from the tables above. Open the issuer’s current page and confirm the fee before you apply.</p>
 
     <ol>
-        <li>List last year's travel: airline, rough spend abroad, and whether you used award seats or cash.</li>
+        <li>List last year’s travel: airline, rough spend abroad, and whether you used award seats or cash.</li>
         <li>Circle the merchants that will not take American Express. If they dominate, drop Amex from the daily-driver slot.</li>
-        <li>Pick one structure from the table. Ignore every other offer for this decision.</li>
-        <li>Open the issuer's current fee and earn page. If you cannot name a redemption that covers the annual fee, choose a cheaper card in the same structure. Confirm on the issuer page before you apply.</li>
-        <li>Add a no-foreign-fee card if the one you picked charges an FX fee and you leave Canada at all.</li>
+        <li>Pick one structure. Ignore every other offer for this decision.</li>
+        <li>Open the issuer’s current fee and earn page. If you cannot name a redemption that covers the annual fee, choose a cheaper card in the same structure.</li>
+        <li>Add a no-FX card if the one you picked charges an FX fee and you leave Canada at all.</li>
     </ol>
 
-    <div class="tip-box">
-        <strong>Minimum spend is a separate problem:</strong>
-        <p>If the card you want comes with a high spend requirement, do not invent purchases to clear it. Concentrate spending you already have, or wait. A travel card that pushes you into interest is an expensive way to buy a flight.</p>
-    </div>
+    <ul class="checklist">
+        <li>Confirm the annual fee, including any January 12, 2027 Aeroplan fee notice.</li>
+        <li>Confirm the FX fee on the card you will carry abroad.</li>
+        <li>Read the insurance certificate for age, days and charge-to-card rules.</li>
+        <li>Price one redemption you will actually book in the next 18 months.</li>
+        <li>Pay the statement in full. Interest costs more than any earn rate on these cards.</li>
+    </ul>
 
     <h2>Frequently asked questions</h2>
 
-    <h3>What is the best travel rewards card in Canada in 2026?</h3>
-    <p>The best one is the structure that matches how you fly: an Aeroplan co-brand, flexible points, a no-foreign-fee card, or flat cash back. There is no single best logo in Canada in 2026. Confirm on the issuer page before you apply.</p>
+    <h3>What is the best travel credit card in Canada in 2026?</h3>
+    <p>The best one is the structure that matches how you fly: Aeroplan, WestJet, flexible points, a no-FX-fee card, or cash back. On issuer pages reviewed December 22, 2026, TD and CIBC Aeroplan Visa Infinite cost $139, Passport Visa Infinite+ costs $150 with no FX fee, and Cobalt costs $191.88 a year. Confirm on the issuer page before you apply.</p>
+
+    <h3>What is the best credit card for travel in Canada?</h3>
+    <p>Start with the trip. Air Canada spend points to an Aeroplan Visa Infinite at $139. Foreign-currency spend points to Passport Visa Infinite+ at $150 or Scotiabank Gold American Express at $120, both with no foreign-transaction fee on December 22, 2026. Flexible Membership Rewards point to Cobalt if the stores take American Express.</p>
+
+    <h3>What is the best Canadian travel credit card for lounges and no FX fees?</h3>
+    <p>As of December 22, 2026, Scotiabank Passport Visa Infinite+ lists a $150 annual fee, no foreign-transaction fee, and six complimentary lounge visits a year. That combination is the lounge-plus-no-FX pick in this comparison. Confirm lounge enrolment rules on the issuer page.</p>
 
     <h3>How much is the TD Aeroplan Visa Infinite card?</h3>
-    <p>As of October 2026, the annual fee is $139. TD lists personal income of $60,000 or household income of $100,000. The first checked bag is free for the cardholder and up to 8 companions on the same reservation when travel starts on an Air Canada flight.</p>
+    <p>As of December 22, 2026, the annual fee is $139 and an additional card is $75. TD lists personal income of $60,000 or household income of $100,000. The first checked bag is free for the cardholder and up to 8 companions when travel originates on Air Canada. The application information box lists a 2.5 percent foreign-currency fee.</p>
 
     <h3>What does the CIBC Aeroplan Visa Infinite card earn?</h3>
-    <p>As of October 2026, the annual fee is $139. It earns 1.5 Aeroplan points per $1 on eligible gas, electric vehicle (EV) charging, groceries, and Air Canada direct, and 1 point elsewhere.</p>
+    <p>As of December 22, 2026, the annual fee is $139, rising to $159 on January 12, 2027. It earns 1.5 Aeroplan points per $1 on eligible gas, EV charging, groceries and Air Canada direct, and 1 point elsewhere. CIBC’s rates summary lists a 2.5 percent foreign-currency conversion fee.</p>
 
-    <h3>Does the Scotiabank Passport Visa Infinite card charge a foreign-transaction fee?</h3>
-    <p>No. As of October 2026, the annual fee is $150 and the card has no foreign-transaction fee. Scotiabank calls 2.5% typical on cards that do charge one. The card includes six complimentary airport lounge passes a year, and 10,000 bonus Scene+ points when you spend $40,000 in a year.</p>
+    <h3>Does the Scotiabank Passport Visa Infinite+ card charge a foreign-transaction fee?</h3>
+    <p>No. As of December 22, 2026, the annual fee is $150 and the card has no foreign-transaction fee. Scotiabank calls 2.5 percent typical on cards that do charge one. The card includes six complimentary lounge visits a year, and 10,000 bonus Scene+ points when you spend $40,000 in a year.</p>
 
     <h3>What does American Express Cobalt earn on food in Canada?</h3>
-    <p>As of October 2026, Cobalt earns 5 Membership Rewards points per $1 on eligible eats and drinks in Canada (restaurants, bars, cafes, stand-alone grocery, and food delivery), up to $2,500 a month, then 1 point. American Express is not accepted everywhere, including many Loblaw-banner stores and Costco. Confirm on the issuer page before you apply.</p>
+    <p>As of December 22, 2026, Cobalt earns 5 Membership Rewards points per $1 on eligible eats and drinks in Canada, up to $2,500 a month, then 1 point. The fee is $15.99 a month outside Quebec, or $191.88 a year. The product page lists a 2.5 percent foreign-currency conversion commission. American Express is not accepted everywhere, including many Loblaw-banner stores and Costco.</p>
 
-    <h3>How much does a 2.5% foreign-transaction fee cost on a trip?</h3>
-    <p>On a $3,000 foreign-currency trip, a 2.5% fee costs $75. That figure is illustrative. A $150 card with no foreign-exchange (FX) fee covers its annual fee on FX alone at about $6,000 of foreign spend a year, ignoring earn rates, lounge passes, and insurance.</p>
+    <h3>How much does a 2.5 percent foreign-transaction fee cost on a trip?</h3>
+    <p>On a $3,000 foreign-currency trip, a 2.5 percent fee costs $75. That figure is illustrative. A $150 card with no FX fee covers its annual fee on FX alone at about $6,000 of foreign spend a year, ignoring earn rates, lounge visits and insurance.</p>
 
     <h2>Sources</h2>
     <ul>
-        <li><a href="https://www.td.com/ca/en/personal-banking/products/credit-cards/aeroplan/aeroplan-visa-infinite-card">TD Aeroplan Visa Infinite</a></li>
-        <li><a href="https://www.cibc.com/en/personal-banking/credit-cards/all-credit-cards/aeroplan-visa-infinite-card.html">CIBC Aeroplan Visa Infinite</a></li>
-        <li><a href="https://www.scotiabank.com/ca/en/personal/credit-cards/visa/passport-infinite-card.html">Scotiabank Passport Visa Infinite</a></li>
-        <li><a href="https://www.americanexpress.com/ca/en/benefits/cobalt-card/">American Express Cobalt</a></li>
-        <li><a href="https://www.canada.ca/en/financial-consumer-agency/services/credit-cards.html">Financial Consumer Agency of Canada: credit cards</a></li>
+        <li><a href="https://www.td.com/ca/en/personal-banking/products/credit-cards/aeroplan/aeroplan-visa-infinite-card">TD Aeroplan Visa Infinite</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.td.com/content/dam/tdct/document/pdf/personal-banking/aeroplan-roc-en.pdf">TD Aeroplan Visa Infinite application information box</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.cibc.com/en/personal-banking/credit-cards/all-credit-cards/aeroplan-visa-infinite-card.html">CIBC Aeroplan Visa Infinite</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.cibc.com/content/dam/cibc-public-assets/personal-banking/credit-cards/documents/cibc-creditcard-annual-interest-rate-fees-11995-en.pdf">CIBC summary of annual interest rates and fees</a>, current as of October 14, 2026, reviewed December 22, 2026</li>
+        <li><a href="https://www.americanexpress.com/ca/en/credit-cards/cobalt-card/">American Express Cobalt</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.americanexpress.com/ca/en/benefits/cobalt-card/">American Express Cobalt benefits</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.americanexpress.com/ca/en/credit-cards/gold-rewards-card/">American Express Gold Rewards</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.americanexpress.com/ca/en/benefits/gold-rewards-card/">American Express Gold Rewards benefits</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.americanexpress.com/ca/en/credit-cards/aeroplan-cards/compare-cards/">American Express Aeroplan cards comparison</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.scotiabank.com/ca/en/personal/credit-cards/visa/passport-infinite-card.html">Scotiabank Passport Visa Infinite+</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.scotiabank.com/ca/en/personal/credit-cards/american-express/gold-card.html">Scotiabank Gold American Express</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.rbcroyalbank.com/credit-cards/travel/rbc-avion-visa-infinite.html">RBC Avion Visa Infinite</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.rbcroyalbank.com/credit-cards/travel/rbc-visa-infinite-avion/rbc-visa-infinite-avion-co-application.pdf">RBC Avion Visa Infinite co-applicant disclosure</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.td.com/ca/en/personal-banking/products/credit-cards/travel-rewards/first-class-travel-visa-infinite-card">TD First Class Travel Visa Infinite</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.td.com/content/dam/tdct/document/pdf/personal-banking/fct-roc-en.pdf">TD First Class Travel Visa Infinite application information box</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.rbcroyalbank.com/credit-cards/travel/westjet-world-elite-mastercard.html">WestJet RBC World Elite Mastercard</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.rbcroyalbank.com/credit-cards/travel/westjet-rbc-world-elite-mastercard/westjet-rbc-world-elite-mastercard-co-application.pdf">WestJet RBC World Elite co-applicant disclosure</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.bmo.com/main/personal/credit-cards/bmo-air-miles-world-elite-mastercard/">BMO Blue Rewards World Elite Mastercard</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.bmo.com/pdf/PDF_MC%207613%20COB_insert_E.pdf">BMO credit card fees and pricing insert</a>, valid as of November 2, 2026, reviewed December 22, 2026</li>
+        <li><a href="https://www.cibc.com/en/personal-banking/credit-cards/all-credit-cards/aventura-visa-infinite-card.html">CIBC Aventura Visa Infinite</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.canada.ca/en/financial-consumer-agency/services/credit-cards.html">Financial Consumer Agency of Canada: credit cards</a>, reviewed December 22, 2026</li>
     </ul>
 
-        <p><strong>Related:</strong> <a href="/blog/cash-back-vs-travel-rewards-credit-card-canada/">Cash back vs travel rewards credit cards: what each is worth</a> &middot; <a href="/blog/scotiabank-gold-american-express-review/">Scotiabank Gold American Express review</a></p>
+    <h2>Related reading</h2>
+    <ul>
+        <li><a href="/category/credit-cards/travel-points/">Travel, airline and Air Miles cards hub</a></li>
+        <li><a href="/blog/best-aeroplan-credit-cards-canada/">Best Aeroplan credit cards in Canada</a></li>
+        <li><a href="/blog/best-no-foreign-transaction-fee-credit-cards-canada/">Credit cards with no foreign-transaction fee</a></li>
+        <li><a href="/blog/credit-card-points-valuations-aeroplan-avion-amex-canada/">How to value Aeroplan, Avion and Membership Rewards points</a></li>
+        <li><a href="/blog/cash-back-vs-travel-rewards-credit-card-canada/">Cash back vs travel rewards</a></li>
+        <li><a href="/blog/credit-card-travel-insurance-canada/">Credit card travel insurance</a></li>
+    </ul>
 
     <div class="cta-section">
         <p><strong>Points do not shelter investment income.</strong></p>
-        <p>The card decision is a few hundred dollars a year. Asset location — what sits in the TFSA versus a taxable account — is larger. The 2026 tax guide is the companion piece.</p>
+        <p>The card decision is a few hundred dollars a year. Asset location, meaning what sits in the TFSA versus a taxable account, is larger. The 2026 tax guide is the companion piece.</p>
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
     <div class="article-footer">
-        <p><strong>Disclaimer:</strong> This article compares categories of Canadian travel rewards cards. It is not a ranking of current welcome offers and not a recommendation to apply for any product. Annual fees, earn rates, welcome bonuses, transfer partners, insurance wording, and eligibility change without notice. Figures in the table are from issuer pages reviewed on October 11, 2026, in Canadian dollars. Confirm on the issuer page before you apply. This is not credit advice.</p>
-        <div class="footer-note">Published: September 18, 2026 | Updated: October 11, 2026 | Category: Credit Cards | Author: Andrew</div>
+        <p><strong>Disclaimer:</strong> This article compares categories of Canadian travel rewards cards. It is not a ranking of current welcome offers and not a recommendation to apply for any product. Annual fees, earn rates, welcome bonuses, transfer partners, insurance wording and eligibility change without notice. Figures in the tables are from issuer pages and fee disclosures reviewed on December 22, 2026, in Canadian dollars. Confirm on the issuer page before you apply. This is not credit advice.</p>
+        <div class="footer-note">Published: September 18, 2026 | Updated: December 22, 2026 | Category: Credit Cards | Author: Andrew</div>
     </div>
 
-</div>`
+</div>
+`
   },
   {
     title: "Best Cash-Back Credit Cards by Spending Category for 2026",

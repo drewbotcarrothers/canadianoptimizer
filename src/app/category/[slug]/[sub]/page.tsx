@@ -124,11 +124,66 @@ export default async function SubcategoryPage({
           <h1 className="text-4xl md:text-5xl font-bold text-charcoal mb-4">{subcategory.pageTitle}</h1>
           <p className="text-xl text-gray-600 max-w-3xl mb-6">{subcategory.description}</p>
           {content ? (
-            <div className="max-w-3xl space-y-4 text-gray-700 leading-relaxed" data-hub-intro>
-              {content.intro.map((paragraph, index) => (
-                <p key={index}>{paragraph}</p>
-              ))}
-              <div>
+            <div className="space-y-4 text-gray-700 leading-relaxed" data-hub-intro>
+              <div className="max-w-3xl space-y-4">
+                {(content.introHtml ?? content.intro).map((paragraph, index) =>
+                  content.introHtml ? (
+                    <p key={index} dangerouslySetInnerHTML={{ __html: paragraph }} />
+                  ) : (
+                    <p key={index}>{paragraph}</p>
+                  )
+                )}
+              </div>
+              {content.quickPicks ? (
+                <div>
+                  <div className="hidden md:block overflow-x-auto">
+                    <table className="min-w-full text-left text-sm bg-light-slate rounded-xl">
+                      <caption className="caption-bottom mt-2 text-left text-gray-500">
+                        {content.quickPicks.caption}
+                      </caption>
+                      <thead>
+                        <tr>
+                          {content.quickPicks.headers.map((header) => (
+                            <th key={header} className="px-3 py-2 font-semibold text-charcoal border-b border-gray-200">
+                              {header}
+                            </th>
+                          ))}
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {content.quickPicks.rows.map((row) => (
+                          <tr key={row.job} className="align-top">
+                            <td className="px-3 py-2 border-b border-gray-100">{row.job}</td>
+                            <td className="px-3 py-2 border-b border-gray-100">
+                              <a href={row.href} className="font-semibold text-canadian-red hover:underline">
+                                {row.pick}
+                              </a>
+                            </td>
+                            <td className="px-3 py-2 border-b border-gray-100">{row.fee}</td>
+                            <td className="px-3 py-2 border-b border-gray-100">{row.note}</td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                  <div className="md:hidden space-y-3">
+                    <p className="text-sm text-gray-500">{content.quickPicks.caption}</p>
+                    {content.quickPicks.rows.map((row) => (
+                      <article key={row.job} className="rounded-xl border border-gray-200 bg-light-slate p-4">
+                        <p className="text-sm font-semibold text-charcoal">{row.job}</p>
+                        <p className="mt-1">
+                          <a href={row.href} className="font-semibold text-canadian-red hover:underline">
+                            {row.pick}
+                          </a>
+                        </p>
+                        <p className="mt-1 text-sm">{row.fee}</p>
+                        <p className="mt-1 text-sm text-gray-700">{row.note}</p>
+                      </article>
+                    ))}
+                  </div>
+                </div>
+              ) : null}
+              <div className="max-w-3xl">
                 <p className="font-semibold text-charcoal">What this hub helps you decide:</p>
                 <ul className="list-disc pl-6 space-y-1">
                   {content.decisions.map((question) => (

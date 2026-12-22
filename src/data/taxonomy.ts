@@ -213,10 +213,10 @@ export const SUBCATEGORIES: Record<string, SubcategoryRecord[]> = {
     {
       slug: "travel-points",
       name: "Travel Rewards & Points",
-      pageTitle: "Travel Rewards Credit Cards and Points in Canada",
+      pageTitle: "Best Airline and Air Miles Cards in Canada",
       metaDescription:
-        "Travel rewards cards and points programs in Canada: Aeroplan, Amex Membership Rewards and bank points, how to value them and which card fits.",
-      description: "Travel cards, points programs, and what a point is actually worth.",
+        "Best airline and Air Miles cards in Canada: Aeroplan, WestJet and Blue Rewards, formerly AIR MILES. Fees checked December 22, 2026.",
+      description: "Airline cards, Air Miles and travel points, with a 2026 quick-picks table.",
     },
     {
       slug: "no-fee-student-newcomer",
@@ -495,9 +495,25 @@ export const SUBCATEGORIES: Record<string, SubcategoryRecord[]> = {
   ],
 };
 
+export type HubQuickPick = {
+  job: string;
+  pick: string;
+  href: string;
+  fee: string;
+  note: string;
+};
+
 export type HubContent = {
   /** 150–300 words, answer first: who the hub is for and how to use it. */
   intro: string[];
+  /** Optional HTML paragraphs. When present, the hub renders these instead of plain intro strings. */
+  introHtml?: string[];
+  /** Optional comparison table shown under the intro. Cells may contain HTML links. */
+  quickPicks?: {
+    caption: string;
+    headers: string[];
+    rows: HubQuickPick[];
+  };
   /** The questions this hub helps the reader decide (shown as a list under the intro). */
   decisions: string[];
   /** 3–5 post slugs in reading order (fewer while the hub is small). */
@@ -714,12 +730,75 @@ export const HUB_CONTENT: Record<string, HubContent> = {
   },
   "credit-cards/travel-points": {
     intro: [
-      "Travel rewards cards pay in points, and a point is only worth what you can redeem it for. This hub is for Canadians who travel enough to make points worth more than cash back, and want to know which program and card fit.",
-      "Start with the points valuation guide so every later comparison uses the same yardstick, then the best travel cards and Aeroplan guides. Reviews and head-to-heads show value for stated spending profiles, with earn rates and fees from the issuer's own pages and the date checked.",
-      "Lounge access, travel insurance and other premium perks are covered in the premium cards hub.",
+      "This hub is the best-of map for travel, airline and Air Miles cards in Canada. The full best travel credit card comparison lives on the dedicated guide.",
     ],
-    decisions: ["What is a point worth in each program?", "Which travel card fits how often I fly?", "Is Aeroplan the right program for me?", "When do points beat cash back?"],
-    startHere: ["credit-card-points-valuations-aeroplan-avion-amex-canada", "best-travel-rewards-cards-canada", "aeroplan-points-guide-canada", "best-aeroplan-credit-cards-canada", "amex-cobalt-review-canada", "scotiabank-gold-american-express-review"],
+    introHtml: [
+      "This hub sorts <strong>airline credit cards</strong> and <strong>Air Miles cards</strong> in Canada, then sends the full best-travel-card comparison to <a href=\"/blog/best-travel-rewards-cards-canada/\">best travel credit cards in Canada</a>. Use this page when the search is Aeroplan, WestJet or Air Miles. Use the guide when the search is the best travel credit card overall.",
+      "On issuer pages reviewed December 22, 2026, TD and CIBC Aeroplan Visa Infinite cost $139, WestJet RBC World Elite Mastercard costs $139, and BMO Blue Rewards World Elite Mastercard, the current name on the former AIR MILES World Elite page, costs $150. Air Canada flyers should start with <a href=\"/blog/best-aeroplan-credit-cards-canada/\">best Aeroplan credit cards</a> and the <a href=\"/blog/aeroplan-points-guide-canada/\">Aeroplan points guide</a>. Flexible points and no-FX cards are compared on the travel-card guide.",
+      "Lounge access, travel insurance and other premium perks are covered in the <a href=\"/category/credit-cards/premium-travel-perks/\">premium cards hub</a>. Point values belong on the <a href=\"/blog/credit-card-points-valuations-aeroplan-avion-amex-canada/\">points valuation guide</a>.",
+    ],
+    quickPicks: {
+      caption: "Quick picks for airline, Air Miles and travel cards in Canada, issuer pages reviewed December 22, 2026",
+      headers: ["Job", "Start here", "Annual fee", "What the issuer page states"],
+      rows: [
+        {
+          job: "Best travel credit card overall",
+          pick: "Best travel credit cards in Canada",
+          href: "/blog/best-travel-rewards-cards-canada/",
+          fee: "See the comparison table",
+          note: "Aeroplan, flexible points, no FX fee and lounge picks, with December 22, 2026 issuer figures.",
+        },
+        {
+          job: "Best airline credit card: Aeroplan",
+          pick: "TD or CIBC Aeroplan Visa Infinite",
+          href: "/blog/best-aeroplan-credit-cards-canada/",
+          fee: "$139. CIBC rises to $159 on January 12, 2027.",
+          note: "1.5 Aeroplan points per $1 on eligible gas, EV charging, grocery and direct Air Canada. First checked bag on Air Canada, subject to the certificate.",
+        },
+        {
+          job: "Best airline credit card: WestJet",
+          pick: "WestJet RBC World Elite Mastercard",
+          href: "https://www.rbcroyalbank.com/credit-cards/travel/westjet-world-elite-mastercard.html",
+          fee: "$139. Additional card $59.",
+          note: "2 WestJet points per $1 on WestJet flights, grocery and transportation. 1.5 points elsewhere. Companion voucher after $5,000 annual spend.",
+        },
+        {
+          job: "Best Air Miles card",
+          pick: "BMO Blue Rewards World Elite Mastercard",
+          href: "https://www.bmo.com/main/personal/credit-cards/bmo-air-miles-world-elite-mastercard/",
+          fee: "$150. Additional card $50.",
+          note: "BMO now brands this as Blue Rewards, formerly AIR MILES. 1 point per $1, 2x on grocery, gas, EV, wholesale and alcohol. 2.50 percent FX fee on BMO's November 2, 2026 insert.",
+        },
+        {
+          job: "Flexible travel points",
+          pick: "American Express Cobalt",
+          href: "/blog/amex-cobalt-review-canada/",
+          fee: "$191.88 a year",
+          note: "5 Membership Rewards points per $1 on eligible Canadian eats and drinks, up to $2,500 a month. 2.5 percent FX commission on the Cobalt page.",
+        },
+        {
+          job: "No foreign-transaction fee",
+          pick: "Scotiabank Passport Visa Infinite+",
+          href: "/blog/best-no-foreign-transaction-fee-credit-cards-canada/",
+          fee: "$150",
+          note: "No foreign-transaction fee. Six complimentary lounge visits a year. Scene+ earn on the issuer page.",
+        },
+      ],
+    },
+    decisions: [
+      "Which airline card fits if I fly Air Canada or WestJet?",
+      "What happened to AIR MILES cards after the Blue Rewards rename?",
+      "Which travel card fits how often I fly?",
+      "When do points beat cash back?",
+    ],
+    startHere: [
+      "best-travel-rewards-cards-canada",
+      "best-aeroplan-credit-cards-canada",
+      "aeroplan-points-guide-canada",
+      "credit-card-points-valuations-aeroplan-avion-amex-canada",
+      "amex-cobalt-review-canada",
+      "scotiabank-gold-american-express-review",
+    ],
   },
   "credit-cards/no-fee-student-newcomer": {
     intro: [
