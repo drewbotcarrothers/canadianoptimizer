@@ -721,7 +721,7 @@ const earningMoreClusterPostsRaw: EarningPost[] = [
 
     <div class="tip-box">
         <strong>A bonus and a raise do different things to next year's room:</strong>
-        <p>Both are employment income. Both can become part of the earned-income base that creates next year's RRSP room, up to the dollar limit. A raise also raises every future stub. A bonus might not repeat. Negotiate them separately. The comparison of staying versus leaving is <a href="/blog/raise-promotion-negotiation-math-canada/">raise math</a>. Equity that arrives in the same year is <a href="/blog/rsu-stock-options-tax-canada/">RSU and stock-option tax</a>, and it can stack into the same brackets as the bonus.</p>
+        <p>Both are employment income. Both can become part of the earned-income base that creates next year's RRSP room, up to the dollar limit. A <a href="/ebooks/raise-guide/">raise</a> also raises every future stub. A bonus might not repeat. Negotiate them separately. The comparison of staying versus leaving is <a href="/blog/raise-promotion-negotiation-math-canada/">raise math</a>. Equity that arrives in the same year is <a href="/blog/rsu-stock-options-tax-canada/">RSU and stock-option tax</a>, and it can stack into the same brackets as the bonus.</p>
     </div>
 
     <h2>What should you check before you spend the deposit?</h2>

@@ -110,7 +110,7 @@ const content = `<div class="container">
             <li><strong>Waiting for tax season.</strong> The deadline is the end of the following month, not April.</li>
             <li><strong>Counting from the wrong date.</strong> The clock starts when you began living together, not when you combined finances.</li>
             <li><strong>Assuming separate finances keep you single.</strong> They don't; the CRA looks at the relationship and the shared home.</li>
-            <li><strong>Missing the CGEB.</strong> The former GST/HST credit is now the Canada Groceries and Essentials Benefit, and the CRA recalculates it when your marital status changes, just like the CCB.</li>
+            <li><strong>Missing the CGEB.</strong> The former GST/HST credit is now the Canada Groceries and Essentials Benefit, and the CRA recalculates it when your <a href="/blog/why-did-my-ccb-change/">marital status changes</a>, just like the CCB.</li>
         </ul>
     </div>
 

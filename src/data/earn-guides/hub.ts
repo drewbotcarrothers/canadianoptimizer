@@ -34,7 +34,7 @@ export const hubContent = `<div class="container">
     ])}
 
     <h2 id="which-path">Which way of earning more fits the hours you have?</h2>
-    <p>If you have a job and a result you can point at, start with the raise. It does not add hours. If you do not have a job, or the job cannot pay more and you can sell a scoped result, start the business path with a rate and ten names. If you must keep the paycheque and you have fewer than 20 hours, start a side hustle and judge it on the hourly, not on a screenshot.</p>
+    <p>If you have a job and a result you can point at, start with the raise. It does not add hours. If you do not have a job, or the job cannot pay more and you can sell a scoped result, start the business path with a rate and ten names. If you must keep the paycheque and you have fewer than 20 hours, start a <a href="/ebooks/side-hustle-guide/">side hustle</a> and judge it on the hourly, not on a screenshot.</p>
     ${flowChart({
       aria: 'Flowchart of three earning paths. Employed with a case: ask for a raise. Ready to invoice: set a rate. Hours left beside a job: one side hustle. Otherwise do not run all three.',
       caption: 'One path for 90 days. The links under each box are the working guides, not a reading list to finish before you act.',

@@ -3,7 +3,7 @@ import Link from 'next/link';
 import SchemaMarkup from '@/components/seo/SchemaMarkup';
 import { ProductCard } from '@/components/ebooks/shared';
 import Breadcrumbs from '@/components/ui/Breadcrumbs';
-import { BUNDLES, EBOOKS, REFUND_DAYS, bundleListPrice, formatPrice, salesPath } from '@/data/ebooks';
+import { BUNDLES, EBOOKS, REFUND_DAYS, SUPPORT_EMAIL, bundleListPrice, formatPrice, salesPath } from '@/data/ebooks';
 import { SITE_URL, breadcrumbSchema, buildPageMetadata } from '@/lib/site';
 
 export const metadata: Metadata = buildPageMetadata({
@@ -42,6 +42,11 @@ export default function EbooksIndex() {
             Long-form PDF guides by Andrew. Each one takes a subject the blog covers one article at a time and puts it in
             order, with worked examples, end-of-chapter tasks and checklists. One-time purchase, instant download,
             {` ${REFUND_DAYS}`}-day refund.
+          </p>
+          <p className="mt-4 max-w-3xl text-base text-gray-700">
+            Every ebook has a {REFUND_DAYS}-day full refund. If a book is not useful to you, email{' '}
+            <a href={`mailto:${SUPPORT_EMAIL}`} className="text-canadian-red hover:underline">{SUPPORT_EMAIL}</a>
+            {' '}within {REFUND_DAYS} days of purchase for a full refund.
           </p>
         </header>
 

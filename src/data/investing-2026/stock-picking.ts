@@ -225,7 +225,7 @@ export const howToPickStocksCanada = invPost(
 
     <h2 id="records">What records do you need?</h2>
 
-    <p>An ACB record for each holding in a taxable account, updated with every purchase, sale, reinvested dividend, and return of capital. Your broker's T5008 slip is not a complete ACB record. Use the <a href="/blog/adjusted-cost-base-canada-guide/">adjusted cost base guide</a> to keep one.</p>
+    <p>An ACB record for each holding in a taxable account, updated with every purchase, sale, reinvested dividend, and return of capital. Your broker's <a href="/blog/t5008-slip-cost-base-canada/">T5008 slip</a> is not a complete ACB record. Use the <a href="/blog/adjusted-cost-base-canada-guide/">adjusted cost base guide</a> to keep one.</p>
 
     <div class="diagram">
         <div class="diagram-step">Buy: record date, shares, price, and commission</div>

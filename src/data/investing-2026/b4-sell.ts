@@ -212,7 +212,7 @@ export const whenToSellAStockCanada = invPost(
     <p>They sell automatically on price alone, which can mean selling in a brief dip. They suit traders more than long-term investors.</p>
 
     <h3>Do ETFs need sell rules too?</h3>
-    <p>Broad index ETFs mostly need rebalancing rules instead. See <a href="/blog/rebalancing-without-tax-events-canada/">how to rebalance</a>.</p>
+    <p>Broad <a href="/ebooks/index-investing-guide/">index ETFs</a> mostly need rebalancing rules instead. See <a href="/blog/rebalancing-without-tax-events-canada/">how to rebalance</a>.</p>
 
     <h2>Sources</h2>
     <ul>

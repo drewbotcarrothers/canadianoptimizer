@@ -32,6 +32,9 @@ export default function About() {
               Andrew is a personal finance expert, DIY investor and life optimizer based in Toronto, Canada. With over 19 years of corporate experience at a leading Canadian company, Andrew combines deep industry knowledge with a passion for technology to help others navigate personal finance and streamline their daily lives.
             </p>
             <p className="mb-4">
+              Canadian Optimizer (canadianoptimizer.com) is an independent Canadian personal finance site run by Andrew in Toronto, Canada. It is not affiliated with Optimize Asset Management or any advisory firm.
+            </p>
+            <p className="mb-4">
               Most personal finance advice stops at &quot;buy index funds&quot; and &quot;max your RRSP.&quot; Andrew started Canadian Optimizer to go further: practical strategies on taxes, registered accounts, investing, real estate, credit cards and government benefits, explained the way the Canadian rules actually work.
             </p>
             <p>

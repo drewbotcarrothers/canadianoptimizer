@@ -91,7 +91,7 @@ const content = `<div class="container">
         </table>
     </div>
 
-    <p class="did-you-know" data-info-gain><strong>What the table shows:</strong> the four providers' own pages differ less on who can open a TFSA than on what happens after, since only one of them (EQ Bank) is a deposit TFSA covered by CDIC, Wealthsimple allows up to 8 trade TFSAs but no joint account, and TD Direct Investing cannot record a successor holder or beneficiary online, so that step needs a separate form or call.</p>
+    <p class="did-you-know" data-info-gain><strong>What the table shows:</strong> the four providers' own pages differ less on who can open a TFSA than on what happens after, since only one of them (EQ Bank) is a deposit TFSA covered by <a href="/blog/cipf-vs-cdic-online-broker-canada/">CDIC</a>, Wealthsimple allows up to 8 trade TFSAs but no joint account, and TD Direct Investing cannot record a successor holder or beneficiary online, so that step needs a separate form or call.</p>
 
     <p>A few points from the providers' pages that trip people up:</p>
     <ul>

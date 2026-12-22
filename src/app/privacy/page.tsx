@@ -36,6 +36,9 @@ export default function PrivacyPolicy() {
         <p>
           We use cookies to compile aggregate data about site traffic and site interactions in order to offer better site experiences and tools in the future.
         </p>
+        <p>
+          This site uses Google Analytics to measure traffic. It also loads Google&apos;s &quot;Add to favorites&quot; publisher script (<code>news.google.com/swg/js/v1/publisher.js</code>) so readers can favourite Canadian Optimizer in Google Search.
+        </p>
         
         <h2 className="text-2xl font-bold text-charcoal mt-8 mb-4">5. Contacting Us</h2>
         <p>
