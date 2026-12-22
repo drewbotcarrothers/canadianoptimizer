@@ -1,6 +1,7 @@
 import { batchFooter, batchPost } from './types';
 
 const D = '2026-12-11';
+const UPDATED = '2026-12-22';
 const HUB = '/category/real-estate/first-time-buyers/';
 const PRE = 'https://www.canada.ca/en/financial-consumer-agency/services/mortgages/preapproval-qualify-mortgage.html';
 const PREP = 'https://www.canada.ca/en/financial-consumer-agency/services/mortgages/preparing-mortgage.html';
@@ -8,15 +9,15 @@ const OSFI = 'https://www.osfi-bsif.gc.ca/en/supervision/financial-institutions/
 const PUR = 'https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase';
 const FCACDP = 'https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html';
 
-const disclaimer = `General education, not a mortgage pre-approval, a rate hold or lending advice. What a pre-approval can include, the 60-to-130-day range, the document list, the credit check and the reasons a later application can be refused come from the Financial Consumer Agency of Canada, read December 11, 2026. The minimum qualifying rate for uninsured mortgages, the greater of the contract rate plus 2% or 5.25%, comes from OSFI, whose page was modified January 29, 2026 and was read December 11, 2026. FCAC's preparing-for-a-mortgage page states the same greater-of test for insured and uninsured mortgages at banks, and it states the 39% and 44% ratios as figures your housing costs and total debt load should not exceed. CMHC states 39% and 44% as maximum thresholds for the loans it insures, calculated at that same qualifying rate, and it states a 25-year maximum amortization on Purchase unless a buyer qualifies for 30 years. The 4% rate is the interest rate FCAC assumed in its down-payment cost example, reused here as an illustration contract rate, not an offer available on December 11, 2026. The $144,000 income, the $800 of other monthly debt, the $400 of property tax and the $175 of heat are illustration assumptions, not a household and not a tax bill. The $610,341 mortgage and the two payments are our arithmetic on those inputs, with semi-annual compounding and the principal rounded to the nearest dollar. A lender can use a stricter ratio, a different heating figure and a different amortization. Confirm the commitment.`;
+const disclaimer = `General education, not a mortgage pre-approval, a rate hold or lending advice. What a pre-approval can include, the 60-to-130-day range, the document list, the credit check and the reasons a later application can be refused come from the Financial Consumer Agency of Canada, read December 22, 2026. The minimum qualifying rate for uninsured mortgages, the greater of the contract rate plus 2% or 5.25%, comes from OSFI, whose page was modified January 29, 2026 and was read December 22, 2026. FCAC's preparing-for-a-mortgage page states the same greater-of test for insured and uninsured mortgages at banks, and it states the 39% and 44% ratios as figures your housing costs and total debt load should not exceed. CMHC states 39% and 44% as maximum thresholds for the loans it insures, calculated at that same qualifying rate, and it states a 25-year maximum amortization on Purchase unless a buyer qualifies for 30 years. The 4% rate is the interest rate FCAC assumed in its down-payment cost example, reused here as an illustration contract rate, not an offer available on December 22, 2026. The $144,000 income, the $800 of other monthly debt, the $400 of property tax and the $175 of heat are illustration assumptions, not a household and not a tax bill. The $610,341 mortgage and the two payments are our arithmetic on those inputs, with semi-annual compounding and the principal rounded to the nearest dollar. A lender can use a stricter ratio, a different heating figure and a different amortization. Confirm the commitment.`;
 
 const content = `<div class="container">
 
     <div class="hook">
-        A pre-approval letter feels like permission to shop. <span class="highlight">It is a rate and a ceiling the lender may still withdraw once it sees the house.</span> This page, in our <a href="${HUB}">first-time buyers hub</a>, sets out what the Financial Consumer Agency of Canada says the letter can lock, the documents it takes, and one illustration of the qualifying math behind the number.
+        A pre-approved mortgage letter feels like permission to shop. <span class="highlight">It is a rate hold and a ceiling the lender may still withdraw once it sees the house.</span> This page, in our <a href="${HUB}">first-time buyers hub</a>, sets out what the Financial Consumer Agency of Canada says the letter can lock, the documents it takes, and one illustration of the qualifying math behind the number.
     </div>
 
-    <p>A mortgage pre-approval is a lender's look at your finances that can show a maximum loan, an estimated payment, and an interest rate held for 60 to 130 days, depending on the lender. The Financial Consumer Agency of Canada says the process does not guarantee approval. The property and the down payment still have to pass.</p>
+    <p>To get a pre-approved mortgage in Canada, a lender reviews your finances and may show a maximum loan, an estimated payment, and a rate held for 60 to 130 days. The Financial Consumer Agency of Canada says this does not guarantee approval. The property and down payment still have to pass. Banks also apply the stress test.</p>
 
     <div class="callout">
         <strong>Key takeaways:</strong>
@@ -26,6 +27,19 @@ const content = `<div class="container">
             <li>Banks must qualify you at the higher of 5.25% and the rate you negotiate plus 2%, on insured and uninsured mortgages. OSFI states that same greater-of test for uninsured mortgages at federally regulated lenders.</li>
             <li>CMHC's insured maxima are 39% gross debt service and 44% total debt service, at that qualifying rate. FCAC uses the same two percentages as a "shouldn't be more than" guide and says you may still qualify slightly above them.</li>
             <li>The dollar result below is one labelled illustration. It is not your letter. The cash you must still bring is the <a href="/blog/minimum-down-payment-canada/">minimum down payment</a>.</li>
+        </ul>
+    </div>
+
+    <div class="checklist">
+        <strong>Pre-approved mortgage checklist, verified December 22, 2026</strong>
+        <ul>
+            <li>Order your Equifax and TransUnion credit reports before the lender pulls them. The FCAC says a lender will look at your credit report.</li>
+            <li>Gather identification, proof of employment, and proof you can pay the down payment and closing costs. Self-employed applicants may need CRA notices of assessment for the past 2 years.</li>
+            <li>Ask how long the rate is guaranteed. FCAC prints 60 to 130 days, depending on the lender. Get the expiry date in writing.</li>
+            <li>Ask whether a lower rate during the hold replaces the held rate, and whether the hold can be extended.</li>
+            <li>Budget for the stress test: banks use the higher of 5.25% and the contract rate plus 2%, on insured and uninsured mortgages.</li>
+            <li>Keep housing costs near 39% of gross income and total debt near 44%, the guides FCAC prints. CMHC uses those same percentages as maxima on insured loans.</li>
+            <li>Treat the letter as a ceiling. FCAC says the approved amount depends on the property value and the down payment.</li>
         </ul>
     </div>
 
@@ -56,7 +70,7 @@ const content = `<div class="container">
 
     <div class="table-wrapper">
         <table>
-            <caption>Document checklist drawn from the Financial Consumer Agency of Canada's pre-approval page, reviewed December 11, 2026. No dollar amount in this table is a fee or a limit.</caption>
+            <caption>Document checklist drawn from the Financial Consumer Agency of Canada's pre-approval page, reviewed December 22, 2026. No dollar amount in this table is a fee or a limit.</caption>
             <thead>
                 <tr><th>What FCAC says to provide</th><th>What it is there to show</th></tr>
             </thead>
@@ -85,7 +99,7 @@ const content = `<div class="container">
 
     <div class="example-box">
         <strong>Illustration, not a pre-approval: one income, other debt, tax and heat are assumed</strong>
-        <p>Gross income is $144,000 a year, which is $12,000 a month. Other debt payments are $800 a month. Property tax is $400 a month. Heat is $175 a month. There are no condo fees. The contract rate is 4%, the rate the <a href="${FCACDP}">Financial Consumer Agency of Canada</a> assumed in its down-payment cost table. It is reused here so the arithmetic has a published starting rate. It is not a rate offered on December 11, 2026. Amortization is 25 years, which is the maximum <a href="${PUR}">CMHC Purchase</a> states on its HTML page unless the buyer qualifies for a 30-year amortization. Payments are monthly. Interest is compounded semi-annually, the Canadian mortgage convention: the monthly rate is 1 plus half the annual rate, raised to the power of one-sixth, minus 1. FCAC's cost table does not state that convention. On the 5% row of that table, this formula matches the printed total when the monthly payment is rounded to the cent. The other two rows differ by a dollar or two, and FCAC does not print the rounding.</p>
+        <p>Gross income is $144,000 a year, which is $12,000 a month. Other debt payments are $800 a month. Property tax is $400 a month. Heat is $175 a month. There are no condo fees. The contract rate is 4%, the rate the <a href="${FCACDP}">Financial Consumer Agency of Canada</a> assumed in its down-payment cost table. It is reused here so the arithmetic has a published starting rate. It is not a rate offered on December 22, 2026. Amortization is 25 years, which is the maximum <a href="${PUR}">CMHC Purchase</a> states on its HTML page unless the buyer qualifies for a 30-year amortization. Payments are monthly. Interest is compounded semi-annually, the Canadian mortgage convention: the monthly rate is 1 plus half the annual rate, raised to the power of one-sixth, minus 1. FCAC's cost table does not state that convention. On the 5% row of that table, this formula matches the printed total when the monthly payment is rounded to the cent. The other two rows differ by a dollar or two, and FCAC does not print the rounding.</p>
         <p>The qualifying rate is the greater of 4% plus 2 percentage points, which is 6%, and the 5.25% floor. The buffer wins. Six percent is the rate in the payment formula. The household would pay 4% if it actually closed at the illustration contract.</p>
         <p>Gross debt service at 39% of $12,000 is $4,680 a month for housing. Total debt service at 44% of $12,000 is $5,280 a month for housing plus other debts. After the $800 of other debt, $4,480 remains for housing. The lower of $4,680 and $4,480 is $4,480, so the total-debt cap binds. Tax and heat take $575 of that ($400 plus $175). The principal-and-interest payment that remains is $3,905 a month.</p>
         <p>A 25-year mortgage at 6%, compounded semi-annually, supports that $3,905 payment at a principal of $610,340.66 before rounding. Rounded to the nearest dollar, the mortgage is $610,341. The qualifying payment on $610,341 rounds to $3,905.00. The payment the household would actually make at the 4% illustration contract rounds to $3,210.52. The gap between those two rounded payments is $694.48 a month. You do not send the lender the qualifying payment. The lender uses it to decide whether the file fits.</p>
@@ -107,6 +121,9 @@ const content = `<div class="container">
 
     <h2 id="faq">Frequently asked questions</h2>
 
+    <h3>How do I get a pre-approved mortgage in Canada?</h3>
+    <p>Ask a lender or a mortgage broker. FCAC says the lender looks at your assets, income and debts, asks for documents, and likely runs a credit check. The letter can show a maximum loan and a rate held for 60 to 130 days. It does not guarantee the mortgage.</p>
+
     <h3>Is a pre-approval the same as a prequalification?</h3>
     <p>Not necessarily. FCAC says the process may be called a mortgage prequalification or a mortgage preauthorization, and that lenders use different definitions for each step. Read the letter for the amount, the rate and the expiry. The heading is not the hold.</p>
 
@@ -127,11 +144,11 @@ const content = `<div class="container">
 
     <h2>Sources</h2>
     <ul>
-        <li><a href="${PRE}">Financial Consumer Agency of Canada: Getting preapproved for a mortgage</a>, reviewed December 11, 2026</li>
-        <li><a href="${PREP}">Financial Consumer Agency of Canada: Preparing to get a mortgage</a>, reviewed December 11, 2026</li>
-        <li><a href="${OSFI}">OSFI: Minimum qualifying rate for uninsured mortgages</a>, reviewed December 11, 2026</li>
-        <li><a href="${PUR}">CMHC: Mortgage loan insurance, Purchase, including debt-service maxima and amortization</a>, reviewed December 11, 2026</li>
-        <li><a href="${FCACDP}">Financial Consumer Agency of Canada: How much you need for a down payment, including the 4% cost example</a>, reviewed December 11, 2026</li>
+        <li><a href="${PRE}">Financial Consumer Agency of Canada: Getting preapproved for a mortgage</a>, reviewed December 22, 2026</li>
+        <li><a href="${PREP}">Financial Consumer Agency of Canada: Preparing to get a mortgage</a>, reviewed December 22, 2026</li>
+        <li><a href="${OSFI}">OSFI: Minimum qualifying rate for uninsured mortgages</a>, reviewed December 22, 2026</li>
+        <li><a href="${PUR}">CMHC: Mortgage loan insurance, Purchase, including debt-service maxima and amortization</a>, reviewed December 22, 2026</li>
+        <li><a href="${FCACDP}">Financial Consumer Agency of Canada: How much you need for a down payment, including the 4% cost example</a>, reviewed December 22, 2026</li>
     </ul>
 
     <h2>Related reading</h2>
@@ -154,18 +171,19 @@ const content = `<div class="container">
 
     <p><strong>Related:</strong> <a href="/blog/mortgage-broker-vs-bank-canada/">Mortgage broker vs bank: who pays, and what to ask</a> &middot; <a href="/blog/mortgage-porting-canada/">Porting a mortgage: keep the rate when you move</a></p>
 
-    ${batchFooter(D, 'Real Estate', disclaimer)}
+    ${batchFooter(D, 'Real Estate', disclaimer, UPDATED)}
 
 </div>`;
 
 export const mortgagePreApprovalCanadaPost = batchPost({
   date: D,
+  updated: UPDATED,
   category: 'Real Estate',
   categorySlug: 'real-estate',
   subcategory: 'first-time-buyers',
   slug: 'mortgage-pre-approval-canada',
-  title: "Mortgage Pre-Approval in Canada: What It Is and What It Isn't",
+  title: 'Get a Pre-Approved Mortgage in Canada: Rate Hold Guide',
   excerpt:
-    'A Canadian mortgage pre-approval can hold a rate for 60 to 130 days and estimate a maximum loan. It does not guarantee the mortgage once the lender sees the house.',
+    'How to get a pre-approved mortgage in Canada: rate hold window, documents needed and the stress test, with a checklist checked December 22, 2026.',
   content,
 });

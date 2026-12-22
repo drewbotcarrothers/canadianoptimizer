@@ -347,229 +347,201 @@ const allPosts: BlogPostRecord[] = [
   },
 
   {
-    title: "Best Online Brokerages in Canada for 2026",
+    title: "Best Online Brokerage Canada: Commissions and FX Fees",
     slug: "best-online-brokerages-canada",
     category: "Investing",
     categorySlug: "investing",
+    subcategory: "brokerages-platforms",
     author: "Andrew",
     date: "2026-09-17",
-    updated: "2026-09-17",
-    excerpt: "Compare Canadian brokers on commissions, foreign exchange, registered accounts, and research — then verify the live fee schedule before you transfer.",
+    updated: "2026-12-22",
+    excerpt: "Compare online brokerage Canada options on commissions, USD and FX fees, and which firms fit beginners versus active investors, checked December 2026.",
     image: "/images/blog/best-online-brokerages-canada.png",
     content: `<div class="container">
 
     <div class="hook">
-        There is no best online brokerage in Canada in 2026. There is a best <span class="highlight">structure</span> for the portfolio you already designed: the foreign-exchange cost you will actually pay, the registered accounts you need, and a transfer-out fee you have read. A zero-commission headline is not a cost.
+        An online brokerage in Canada is the account that holds the ETF, not a slogan about free trades. On the fee pages read December 22, 2026, <span class="highlight">commission is often $0, and the remaining cost is USD conversion</span>. This comparison sits in the <a href="/category/investing/brokerages-platforms/">brokerages and platforms hub</a>.
     </div>
 
-    <p>A generation of Canadian brokers cut the sticker price on stock and ETF trades. That was useful. It also pushed the real cost into the lines the advertisement does not lead with: converting Canadian dollars into US dollars, market data, assisted trades, idle cash, and the fee for leaving. This is a comparison of those structures. It is not a price list, not a ranking, and not a referral. Names you already see elsewhere on this site — Wealthsimple, Questrade, Interactive Brokers, and the bank-owned dealers — are examples. They are not a winner's podium. Dated September 2026 fees for Wealthsimple and Questrade, and the rest of the cluster, are in <a href="/blog/how-to-invest-canada-guide/">how to invest in Canada</a>.</p>
+    <p>Wealthsimple, Questrade, Qtrade and BMO InvestorLine list $0 online stock and ETF commissions on pages read December 22, 2026. Interactive Brokers Canada lists a per-share commission with a CAD 1.00 minimum. Several Big Six dealers still charge about $6.95 to $9.99 a stock trade unless a $0 path applies. USD conversion is a separate line.</p>
 
     <div class="callout">
-        <strong>Verify the schedule you are about to sign:</strong>
-        <p>Commissions, foreign-exchange spreads, account menus, and transfer promotions change without updating the blog that quoted them. Nothing below is a current rate. Open the firm's own fee schedule and the list of account types on the day you apply. If a page elsewhere promises a special rate, it is not real until that firm's page shows it.</p>
+        <strong>Key takeaways:</strong>
+        <ul>
+            <li>Beginners buying Canadian-listed ETFs can start with a $0 commission firm: Wealthsimple, Questrade, Qtrade, National Bank Direct Brokerage or BMO InvestorLine, on the schedules read December 22, 2026.</li>
+            <li>USD and FX: Wealthsimple charges 1.5% to convert in a CAD account. Questrade lists currency conversion at 1.5%. Interactive Brokers charges a spot-currency commission, with a USD 2.00 minimum on the first tier, plus 0.03% on auto-conversion.</li>
+            <li>Active investors who convert often should price Interactive Brokers, or a firm that lets the registered account hold US dollars, before they chase a $0 stock commission.</li>
+            <li>RBC Direct Investing GoSmart accounts list $0 stock and ETF trades. Full-suite RBC is $9.95 a trade, or $6.95 with 150 or more trades a quarter. TD Direct Investing is $9.99, or $7.00 for active traders. Scotia iTRADE is $9.99, or $4.99. CIBC Investor’s Edge is $6.95, or $4.95.</li>
+            <li>CIPF says coverage is generally $1 million for general accounts combined, plus separate $1 million limits for registered retirement accounts and for RESPs. Confirm membership on CIPF’s site.</li>
+        </ul>
     </div>
+
+    <h2 id="compare">How do online brokerage Canada commissions and FX fees compare?</h2>
+    <p>The table uses each firm’s own pricing page or fee schedule, read December 22, 2026. A blank FX cell means that page did not print a percentage this article will repeat.</p>
+
+    <div class="table-wrapper">
+        <table>
+            <caption>Online stock and ETF commissions and printed FX costs, from broker pages read December 22, 2026. Promotions are omitted.</caption>
+            <thead>
+                <tr>
+                    <th>Broker</th>
+                    <th>Online stock / ETF commission</th>
+                    <th>USD / FX cost printed</th>
+                    <th>Fits first when</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Wealthsimple</td>
+                    <td>$0 commission stock trading</td>
+                    <td>1.5% FX in a CAD account. USD account: $10 a month on Core, with conversion from 1.5% down to 0% by transaction size. Core USD-account trial: 30 days.</td>
+                    <td>Beginners buying Canadian-listed ETFs in the app</td>
+                </tr>
+                <tr>
+                    <td>Questrade</td>
+                    <td>$0 on Canadian and US listed stocks and ETFs. Journaling $9.95, or unlimited with Questrade Plus at $19.99 a month.</td>
+                    <td>Currency conversion (USD/CAD) 1.5%</td>
+                    <td>DIY investors who want registered accounts and a desktop platform</td>
+                </tr>
+                <tr class="highlight-row">
+                    <td>Interactive Brokers Canada</td>
+                    <td>Canada stocks: Fixed CAD 0.01 a share, minimum CAD 1.00, maximum 0.5% of trade value. Tiered starts at CAD 0.008 a share, same minimum. US stocks: Fixed USD 0.008 a share, minimum USD 0.80.</td>
+                    <td>Spot FX: 0.20 basis point times trade value, minimum USD 2.00 on the first tier. Auto-conversion typically adds or subtracts 0.03%.</td>
+                    <td>Active investors converting currency or trading often</td>
+                </tr>
+                <tr>
+                    <td>Qtrade</td>
+                    <td>$0 equities and ETFs. Options $0 + $0.75 a contract.</td>
+                    <td>Qtrade says conversion may apply and that it may earn revenue on FX. No percentage was printed on the pricing page.</td>
+                    <td>Investors who want $0 trades plus Qtrade’s research tools</td>
+                </tr>
+                <tr>
+                    <td>RBC Direct Investing</td>
+                    <td>GoSmart TFSA, FHSA, RRSP: $0 stocks and ETFs. Full suite: $9.95, or $6.95 with 150+ trades a quarter. Select ETFs $0.</td>
+                    <td>USD-CAD spread generally 1.6% on $0 to $24,999</td>
+                    <td>Clients who want RBC’s app or full platform</td>
+                </tr>
+                <tr>
+                    <td>TD Direct Investing</td>
+                    <td>Canadian and US stocks $9.99, or $7.00 active. Select ETFs $0. Partial shares $1.99.</td>
+                    <td>TD’s pricing page points to FX conversion rates and does not print a spread percentage there.</td>
+                    <td>Households already inside TD</td>
+                </tr>
+                <tr>
+                    <td>BMO InvestorLine</td>
+                    <td>$0 online or agent-assisted stocks and ETFs, on the September 2026 self-directed fee schedule.</td>
+                    <td>1.6% on conversions under $25,000 USD</td>
+                    <td>BMO clients who want $0 commissions</td>
+                </tr>
+                <tr>
+                    <td>Scotia iTRADE</td>
+                    <td>$9.99 stocks, or $4.99 with 150+ trades a quarter. Commission-free ETFs available, with conditions.</td>
+                    <td>Scotia says FX fees apply. The pricing page does not print a spread percentage.</td>
+                    <td>Scotia clients, including package trade credits</td>
+                </tr>
+                <tr>
+                    <td>CIBC Investor’s Edge</td>
+                    <td>$6.95 stocks and ETFs, or $4.95 active. $0 on more than 200 ETFs. Under 25 with Smart Start: $0 stock and ETF trades.</td>
+                    <td>1.7% on $0 to $24,999.99 USD</td>
+                    <td>CIBC clients, especially under 25</td>
+                </tr>
+                <tr>
+                    <td>National Bank Direct Brokerage</td>
+                    <td>$0 online stocks and ETFs</td>
+                    <td>1.70% on $0 to $24,999 USD</td>
+                    <td>Investors who want a bank broker with $0 commissions</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    <p>TD also lists a $25 quarterly maintenance fee on accounts under $15,000 unless a Household Program waiver applies. Scotia iTRADE lists $100 a year when aggregate accounts are under $25,000 and there are fewer than 12 commissionable trades. National Bank Direct Brokerage lists a $100 annual administration fee with exemptions, including $20,000 of eligible assets on May 31. Confirm those lines on the live schedule.</p>
 
     <h2>The costs that survive a zero-commission headline</h2>
-
-    <p>Price the behaviour you will repeat, not the behaviour in the ad. If the <a href="/blog/diy-etf-portfolio-asset-location-canada/">ETF asset-location guide</a> has you holding a US-listed fund inside an RRSP, the test order is: contribute Canadian dollars, convert, buy. If the portfolio is one Canadian-listed asset-allocation ETF, that test is irrelevant and a simpler platform may be the whole decision.</p>
-
-    <table>
-        <thead>
-            <tr>
-                <th>Cost</th>
-                <th>Why it still matters</th>
-                <th>Where to read it</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td>Online stock and ETF commission</td>
-                <td>Often small or zero. It is not the only line.</td>
-                <td>The commission schedule, including options, mutual funds, and broker-assisted orders. Note any exchange or ECN fee listed separately.</td>
-            </tr>
-            <tr>
-                <td>Foreign exchange</td>
-                <td>A percent-style spread on every Canadian-to-US conversion can dwarf a vanished commission.</td>
-                <td>The conversion preview on a sample order. Not a number you remember from last year.</td>
-            </tr>
-            <tr>
-                <td>US-dollar side, or a journal between listings</td>
-                <td>Some firms let an RRSP or TFSA hold US dollars, and some support moving an interlisted stock from the Canadian listing to the US listing so you are not paying the spread on every contribution. People call that journal Norbert's Gambit. Eligibility, commissions on the two legs, and how long the journal takes are broker-specific.</td>
-                <td>Whether your registered account can hold US dollars, and what a journal costs in fees and in days.</td>
-            </tr>
-            <tr>
-                <td>Market data</td>
-                <td>Real-time quotes are sometimes a subscription on top of "free trades."</td>
-                <td>The data menu. Delayed quotes are enough for a monthly ETF purchase. They are a poor surprise if you thought they were included.</td>
-            </tr>
-            <tr>
-                <td>Idle cash</td>
-                <td>Uninvested cash may earn little until you place it in a specific savings or money-market product.</td>
-                <td>Cash-balance terms. Do not assume the chequing rate at the same brand applies inside the brokerage.</td>
-            </tr>
-            <tr>
-                <td>Transfer and closure</td>
-                <td>Leaving is often when the fee appears. Incoming transfers are sometimes reimbursed, as a promotion, above a balance threshold, if you stay.</td>
-                <td>The current transfer-out fee at the firm you are leaving, and any reimbursement in writing at the firm you are joining.</td>
-            </tr>
-        </tbody>
-    </table>
+    <p>Price the behaviour you will repeat. If the <a href="/blog/diy-etf-portfolio-asset-location-canada/">ETF asset-location guide</a> has you holding a US-listed fund inside an RRSP, the test order is: contribute Canadian dollars, convert, buy. If the portfolio is one Canadian-listed asset-allocation ETF, conversion cost matters less and a simpler platform may be the whole decision.</p>
+    <ul>
+        <li><strong>Commission.</strong> Several firms now print $0. Options, mutual funds, bonds and phone orders are often still priced.</li>
+        <li><strong>Foreign exchange.</strong> A 1.5% conversion on every RRSP contribution can exceed a vanished commission. Preview the order you will place.</li>
+        <li><strong>USD side or a journal.</strong> Questrade charges $9.95 to journal unless you have Plus. National Bank Direct Brokerage lists $9.95 per security for an internal transfer between Canadian and US currency accounts. People call that journal Norbert’s gambit. Eligibility is broker-specific.</li>
+        <li><strong>Account fees.</strong> A $0 trade does not erase a maintenance fee on a small account.</li>
+        <li><strong>Transfer out.</strong> Scotia iTRADE lists $150 per transfer out. National Bank Direct Brokerage lists $150 per account. BMO InvestorLine’s September 2026 schedule lists transfer out at $0. Read the firm you are leaving.</li>
+    </ul>
 
     <div class="tip-box">
-        <strong>Norbert's Gambit is a method, not a personality:</strong>
-        <p>You buy an interlisted security on one side, ask the broker to journal it to the other listing, and sell. The cost is the spread and commission on those legs, plus the time you are in the stock. Some brokers make the journal easy. Some do not allow it. Some app-first platforms would rather you accept their conversion rate. If you will not do the steps, price the ordinary conversion honestly and move on. Confirm the current process with the broker. Do not follow a forum post from a different firm. Where that conversion sits next to hedged funds, US-listed ETFs, and withholding is the <a href="/blog/currency-hedging-us-listed-etfs-canada/">currency and US-listed ETF guide</a>.</p>
+        <strong>Pro tip:</strong> Norbert’s gambit is a method. You buy an interlisted security on one side, ask the broker to journal it to the other listing, and sell. The cost is the spread and commission on those legs, plus the journal fee, plus the time you are in the stock. Confirm the current process with the broker. Where that conversion sits next to hedged funds and US-listed ETFs is the <a href="/blog/currency-hedging-us-listed-etfs-canada/">currency and US-listed ETF guide</a>.
     </div>
 
-    <h2>Four structures, not a ranking</h2>
+    <h2>Which online brokerage fits beginners versus active investors?</h2>
+    <p>Beginners with one Canadian-listed ETF and monthly contributions can start with a $0 commission app or bank broker and ignore FX. Active investors who buy US-listed funds, convert often, or trade options should price Interactive Brokers’ per-share schedule and each firm’s FX line before they pick a logo.</p>
 
-    <h3>App-first platforms</h3>
-
-    <p>Wealthsimple is the example Canadians already use for this structure: a phone-first account for people who will buy Canadian-listed ETFs and do not want a trading terminal. Individual registered accounts have expanded over time. Do not assume today's menu matches the last time you looked. Confirm FHSA, RESP, LIRA, RRIF, and spousal RRSP if your plan needs them. Before you buy a US-listed ETF, open the foreign-exchange preview. A wide conversion spread is how a zero-commission platform can still be the expensive one. US-dollar account features have been bundled, limited to certain account types, and repriced before. Read this month's conditions, including any monthly fee.</p>
-
-    <p>Wealthsimple the broker and Wealthsimple Tax the filing software are different products. Liking the free tax software — covered in the <a href="/blog/best-tax-software/">tax-software comparison</a> — does not answer where the ETF should sit.</p>
-
-    <h3>Independent self-directed brokers</h3>
-
-    <p>Questrade is the long-running example: a Canadian DIY broker used for registered accounts, a desktop platform, and investors who want more than tap-to-buy. Commission schedules, data packages, and research tiers have all been revised. Treat stocks, ETFs, options, and real-time quotes as separate lines. Confirm a US-dollar side inside the TFSA and the RRSP if asset location calls for US-listed funds. This is the structure to price when you want that placement and you do not want either a bank portal or a professional terminal.</p>
-
-    <h3>Multi-currency platforms</h3>
-
-    <p>Interactive Brokers is the example already named on this site when the work is specific listed funds and foreign exchange. The advantage, when it is real for you, is a tighter conversion cost and a wide product list. The cost is complexity: market-data lines, order types you will not use, and an interface that assumes you can read. Canadian residents should confirm, in the year they open the account, which registered plans are actually offered. TFSA, RRSP, FHSA, RESP, and the rest are not a permanent promise on a third-party page. Also confirm any inactivity, minimum, or data charge on the account type you would use. This structure earns its place when US-listed holdings and currency conversion are a large part of the plan. It is a poor home for a single Canadian-listed balanced ETF you buy six times a year, unless you already live in the platform.</p>
-
-    <h3>The bank you already log into</h3>
-
-    <p>RBC Direct Investing, TD Direct Investing, BMO InvestorLine, Scotia iTRADE, CIBC Investor's Edge, National Bank Direct Brokerage, Desjardins Disnat, and their peers are the convenience structure. The chequing account, the mortgage, and the brokerage can sit behind one login, and moving cash is boring in the best way. The risk is paying for a logo out of habit. Several bank-owned dealers have cut online equity and ETF commissions. Some lines have not. At least one has competed by advertising zero-dollar online equity trades. Confirm that the zero, if it is still on the page, covers the order you will place, and read the exclusions: options, mutual funds, assisted orders, and markets outside Canada are the usual footnotes. Research tools are sometimes included. They are worth something only if you will open them.</p>
+    <div class="table-wrapper">
+        <table>
+            <caption>A shortlist by the portfolio you actually have, using December 22, 2026 fee pages</caption>
+            <thead>
+                <tr><th>The portfolio you have</th><th>Start the shortlist with</th><th>Verify before you transfer</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>One Canadian-listed asset-allocation ETF, monthly contributions</td><td>Wealthsimple, Questrade, Qtrade, NBDB or BMO InvestorLine</td><td>Account types, transfer-out fee, and any maintenance fee</td></tr>
+                <tr><td>US-listed ETFs inside the RRSP</td><td>A broker that holds US dollars, or Interactive Brokers</td><td>The FX preview or the IBKR currency commission on the amount you convert</td></tr>
+                <tr><td>150 or more stock trades a quarter</td><td>The active-trader line at RBC, TD, Scotia or CIBC, or a $0 commission firm</td><td>Whether ETF trades count toward the active threshold</td></tr>
+                <tr><td>You want the brokerage beside the chequing account</td><td>That bank’s dealer</td><td>The commission and FX line against the inconvenience you are avoiding</td></tr>
+            </tbody>
+        </table>
+    </div>
 
     <h2>Registered accounts are the filter</h2>
-
-    <p>A broker that cannot receive the account you already have is not a candidate, however elegant the app. Moving a TFSA or an RRSP is a transfer, not a withdrawal. Cashing the RRSP out to "move it" is a taxable withdrawal. Pulling TFSA cash out and putting it back in the same year can be an overcontribution. Use the registered-account transfer form. Ask what happens to a US-dollar side and to fractional shares on the way across.</p>
-
-    <table>
-        <thead>
-            <tr>
-                <th>Account</th>
-                <th>Why it has to be on the menu</th>
-                <th>Read next</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td>TFSA</td>
-                <td>Permanent shelter. January funding is a timing decision, not a broker feature.</td>
-                <td><a href="/blog/tfsa-contribution-optimization/">TFSA contribution guide</a></td>
-            </tr>
-            <tr>
-                <td>RRSP, spousal RRSP, RRIF</td>
-                <td>The deduction, and the account that can hold US-listed funds under the treaty.</td>
-                <td><a href="/blog/rrsp-playbook/">RRSP playbook</a></td>
-            </tr>
-            <tr>
-                <td>FHSA</td>
-                <td>First-home deduction plus shelter. A near-term purchase should not sit in a volatile ETF just because the broker offers the account.</td>
-                <td><a href="/blog/fhsa-guide/">FHSA guide</a></td>
-            </tr>
-            <tr>
-                <td>RESP</td>
-                <td>Only if you have a beneficiary. "RESP" on a menu is not the same as reliable grant processing.</td>
-                <td>Confirm CESG handling with the firm.</td>
-            </tr>
-            <tr>
-                <td>LIRA or locked-in RRSP</td>
-                <td>Pension money already locked in has to land somewhere that will accept the transfer.</td>
-                <td>The relinquishing institution's transfer rules.</td>
-            </tr>
-            <tr>
-                <td>Non-registered</td>
-                <td>Overflow, Canadian dividends, and tax-loss harvesting. You still track adjusted cost base.</td>
-                <td><a href="/blog/tax-record-keeping/">Record keeping</a></td>
-            </tr>
-            <tr>
-                <td>Corporate or joint</td>
-                <td>A different product from a personal account. Do not assume the personal menu applies.</td>
-                <td>The firm's entity application, not the personal one. Whether the corporation should hold the portfolio at all is <a href="/blog/corporate-vs-personal-investing-canada/">corporate versus personal investing</a>.</td>
-            </tr>
-        </tbody>
-    </table>
-
-    <h2>Research, slips, and the week a transfer stalls</h2>
-
-    <p>For a DIY ETF portfolio the research that matters is the fund manufacturer's facts sheet, not a pile of analyst targets. You also need tax slips that arrive intact: T5, T3, T4RSP, T4FHSA, and T5008 are the usual set. The T5008 is a weak adjusted-cost-base record when an ETF reinvests distributions or returns capital. Keep your own figure for the taxable account. The broker's PDF is an input.</p>
-
-    <p>Support matters the week a transfer sits in between institutions. A beautiful app does not phone the other firm. Before you move a large RRSP, find out how you reach a person and which statement they will ask for. None of that is in the commission table.</p>
-
-    <div class="warning-box">
-        <strong>Promotions are one-time. Foreign exchange is every year:</strong>
-        <p>Transfer bonuses and referral cash change, often with a minimum balance and a clawback if you leave early. This page will not quote them. If a credit is large enough to matter, get it in writing from the firm and subtract the fee the firm you are leaving charges to release the account. Do not open a platform you will resent for a credit you will forget. There is no affiliate link here to sweeten the arithmetic.</p>
-    </div>
-
-    <h2>Which structure to price first</h2>
-
-    <table>
-        <thead>
-            <tr>
-                <th>The portfolio you actually have</th>
-                <th>Start the shortlist with</th>
-                <th>Verify before you transfer</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td>One Canadian-listed asset-allocation ETF, monthly contributions</td>
-                <td>App-first, or the bank you already use</td>
-                <td>Account types, transfer-out fee, and whether you care about fractional shares</td>
-            </tr>
-            <tr>
-                <td>US-listed ETFs inside the RRSP, Canadian-listed funds beside them</td>
-                <td>A broker that holds US dollars in an RRSP</td>
-                <td>Conversion preview or journal process, and which registered accounts get the US-dollar side</td>
-            </tr>
-            <tr>
-                <td>Options, several currencies, or a corporate account</td>
-                <td>Full-feature DIY or multi-currency</td>
-                <td>Options commissions, data fees, and whether the entity account exists</td>
-            </tr>
-            <tr>
-                <td>You want the brokerage beside the chequing account and the mortgage</td>
-                <td>That bank's dealer</td>
-                <td>The commission schedule against the inconvenience you are avoiding</td>
-            </tr>
-        </tbody>
-    </table>
-
-    <div class="example-box">
-        <strong>Example: the four-account household</strong>
-        <p>Two TFSAs, one RRSP that holds the US-listed equity sleeve, and a non-registered account that holds a Canadian equity ETF. The broker has to receive registered transfers, keep US dollars inside the RRSP, hold Canadian-listed ETFs everywhere else, and issue a tax package you can reconcile to your own cost base. An app that converts currency at a wide spread on every RRSP contribution fails the second test even when equity trades are free. A professional terminal you will not log into fails the behaviour test. Price both on the order you will actually place. Then pick one.</p>
-    </div>
+    <p>A broker that cannot receive the account you already have is not a candidate. Moving a TFSA or an RRSP is a transfer. Cashing the RRSP out to move it is a taxable withdrawal. Use the registered-account transfer form. Ask what happens to a US-dollar side and to fractional shares on the way across.</p>
+    <p>TFSA room is the <a href="/blog/tfsa-contribution-optimization/">TFSA contribution guide</a>. The RRSP is the <a href="/blog/rrsp-playbook/">RRSP playbook</a>. The FHSA is the <a href="/blog/fhsa-guide/">FHSA guide</a>.</p>
 
     <h2>Protection, briefly</h2>
-
-    <p>Cash on deposit at a bank and securities at a brokerage are different regimes. Bank deposits are a CDIC question. Client property at a member of the Canadian Investor Protection Fund is a CIPF question, and only in the sense CIPF describes: a member fails and client property is missing. CIPF is not insurance against a market decline, and it is not a promise that an ETF was a good idea. Confirm the firm is a current member and read the coverage limit CIPF publishes, including how accounts are combined. Do not treat a dollar figure from a forum as the policy.</p>
+    <p>Cash on deposit at a bank is a CDIC question. Client property at a CIPF member is a CIPF question, and only if the member fails and client property is missing. CIPF’s FAQ, read December 22, 2026, states $1 million for all general accounts combined, plus $1 million for registered retirement accounts combined, plus $1 million for RESPs where the client is the subscriber. CIPF does not protect against a market decline. Confirm the firm is a current member.</p>
 
     <h2>Decide it in an evening</h2>
-
     <ol>
-        <li>Write the portfolio in one line: one-fund, or building blocks, and whether any sleeve is US-listed. The <a href="/blog/diy-etf-portfolio-asset-location-canada/">asset-location guide</a> is that line.</li>
-        <li>Cross off any broker that cannot open the registered accounts you already need. Room and priority sit in the <a href="/blog/rrsp-vs-tfsa-vs-fhsa/">account comparison</a> and the <a href="/blog/contribution-limits/">limits table</a>.</li>
-        <li>On what remains, preview the foreign-exchange cost of the order you will repeat. Keep the screenshot.</li>
-        <li>Read the transfer-out fee on both sides. Get any reimbursement in writing.</li>
-        <li>Open one account. Automate the contribution. A second broker is for a holding the first one cannot keep, not for a hobby.</li>
+        <li>Write the portfolio in one line: one-fund, or building blocks, and whether any sleeve is US-listed.</li>
+        <li>Cross off any broker that cannot open the registered accounts you already need.</li>
+        <li>On what remains, preview the foreign-exchange cost of the order you will repeat.</li>
+        <li>Read the transfer-out fee on both sides.</li>
+        <li>Open one account. Automate the contribution.</li>
     </ol>
 
-    <div class="tip-box">
-        <strong>January does not wait for the perfect platform:</strong>
-        <p>Funding a TFSA on January 1 at a clumsy broker still beats funding it in December at an elegant one, when the cash can stay invested. You can transfer later with a form. You cannot retrieve the year. The contribution rule is the <a href="/blog/tfsa-contribution-optimization/">TFSA guide</a>. The platform is allowed to be good enough.</p>
-    </div>
+    <h2>Frequently asked questions</h2>
+    <h3>What is the best online brokerage in Canada for beginners?</h3>
+    <p>The firm that can hold the registered account you need and charge $0 on the Canadian-listed ETF you will actually buy. On December 22, 2026 that list included Wealthsimple, Questrade, Qtrade, National Bank Direct Brokerage and BMO InvestorLine. Confirm the live schedule.</p>
+    <h3>Which broker is cheaper for active investors?</h3>
+    <p>If you trade often and convert currency, Interactive Brokers’ per-share commission and spot FX commission are the lines to price. A $0 stock commission at another firm can still lose on a 1.5% conversion.</p>
+    <h3>Do Wealthsimple and Questrade charge commission?</h3>
+    <p>Both list $0 commissions on stock trades on pages read December 22, 2026. Wealthsimple lists a 1.5% FX fee in a CAD account. Questrade lists currency conversion at 1.5%.</p>
+    <h3>What do the Big Six brokers charge?</h3>
+    <p>On December 22, 2026: RBC full suite $9.95, TD $9.99, Scotia iTRADE $9.99, CIBC Investor’s Edge $6.95, with lower active-trader rates at those four. BMO InvestorLine and National Bank Direct Brokerage list $0 online stock and ETF commissions. RBC GoSmart registered accounts also list $0.</p>
+    <h3>Are USD accounts worth the fee?</h3>
+    <p>They can be, if you would otherwise convert on every US trade. Wealthsimple lists a Core USD account at $10 a month, with a 30-day trial, and lower conversion fees as the conversion size rises. Questrade says dual-currency is enabled for free.</p>
+    <h3>Does CIPF cover a market loss?</h3>
+    <p>No. CIPF covers missing client property if a member firm becomes insolvent, within the limits CIPF publishes. It does not cover a decline in the ETF.</p>
 
-    <h2>Key takeaways</h2>
-
+    <h2>Sources</h2>
     <ul>
-        <li><strong>Compare structures:</strong> app-first, independent DIY, multi-currency, or the bank you already use. Do not compare slogans.</li>
-        <li><strong>Foreign exchange is the cost</strong> when the portfolio holds US-listed funds. Preview it. A zero commission does not answer it.</li>
-        <li><strong>Registered-account menus are the filter.</strong> Transfer with the form. Do not withdraw to move.</li>
-        <li><strong>Wealthsimple, Questrade, and Interactive Brokers are examples</strong> of different structures, not a ranked list and not a set of live prices.</li>
-        <li><strong>Tax slips are not your adjusted cost base</strong> in a non-registered account.</li>
-        <li><strong>Promotions are written down or they do not exist.</strong> This article does not quote them and does not link to an affiliate offer.</li>
-        <li><strong>Confirm CIPF membership and the current coverage limit</strong> with CIPF, not with a screenshot.</li>
+        <li><a href="https://www.wealthsimple.com/en-ca/pricing">Wealthsimple: plans and fees</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.questrade.com/pricing">Questrade: trading fees and commissions</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.questrade.com/pricing/self-directed-commissions-plans-fees/transaction">Questrade: transaction fees, including 1.5% currency conversion</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.interactivebrokers.ca/en/pricing/commissions-stocks.php">Interactive Brokers Canada: stock commissions</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.interactivebrokers.ca/en/pricing/commissions-spot-currencies.php">Interactive Brokers Canada: spot currency commissions</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.qtrade.ca/en/investor/pricing.html">Qtrade: pricing</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.rbcdirectinvesting.com/pricing/">RBC Direct Investing: commissions, fees and rates</a>, effective December 8, 2026, reviewed December 22, 2026</li>
+        <li><a href="https://www.td.com/ca/en/investing/direct-investing/pricing">TD Direct Investing: pricing</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.bmoinvestorline.com/selfDirected/pdfs/SDFeeSchedule_E.pdf">BMO InvestorLine: self-directed commission and fee schedule, September 2026</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.scotiaitrade.com/en/home/pricing.html">Scotia iTRADE: pricing</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.investorsedge.cibc.com/en/pricing.html">CIBC Investor’s Edge: pricing</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.nbdb.ca/pricing">National Bank Direct Brokerage: pricing</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.cipf.ca/faq">CIPF: FAQ, including coverage limits</a>, reviewed December 22, 2026</li>
+    </ul>
+
+    <h2>Related reading</h2>
+    <ul>
+        <li><a href="/blog/wealthsimple-vs-questrade/">Wealthsimple vs Questrade</a></li>
+        <li><a href="/blog/questrade-vs-interactive-brokers-canada/">Questrade vs Interactive Brokers</a></li>
+        <li><a href="/blog/cipf-vs-cdic-online-broker-canada/">CIPF compared with CDIC</a></li>
+        <li><a href="/blog/norberts-gambit-canada-guide/">Norbert’s gambit</a></li>
+        <li><a href="/blog/how-to-invest-canada-guide/">How to invest in Canada</a></li>
     </ul>
 
     <div class="cta-section">
@@ -581,8 +553,8 @@ const allPosts: BlogPostRecord[] = [
     <p><strong>Related:</strong> <a href="/blog/margin-investing-canada/">Margin accounts in Canada: how they work, and when the interest is deductible</a></p>
 
     <div class="article-footer">
-        <p><strong>Disclaimer:</strong> This is general education about how to compare Canadian self-directed brokerages. It is not a recommendation to open, transfer, or keep an account at any firm, and it is not investment, tax, or legal advice. Commissions, foreign-exchange pricing, account availability, transfer fees, promotions, and CIPF membership and limits change. Confirm every figure on the firm's current schedule and on CIPF's own site before you act. Examples are structural, not quotes.</p>
-        <div class="footer-note">Published: September 17, 2026 | Category: Investing | Author: Andrew</div>
+        <p><strong>Disclaimer:</strong> General education about comparing Canadian self-directed brokerages, not a recommendation to open, transfer or keep an account. Commissions, FX pricing, account fees and CIPF limits come from the broker and CIPF pages listed under Sources, read December 22, 2026. Confirm every figure on the firm’s current schedule before you act.</p>
+        <div class="footer-note">Published: September 17, 2026 | Updated: December 22, 2026 | Category: Investing | Author: Andrew</div>
     </div>
 
 </div>`
