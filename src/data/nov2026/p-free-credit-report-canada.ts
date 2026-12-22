@@ -1,16 +1,17 @@
 import { batchFooter, batchPost } from './types';
 
 const D = '2026-12-10';
+const UPDATED = '2026-12-22';
 
-const disclaimer = `General education, not credit, legal or financial advice. Request steps, identification rules, fees, delivery timing, retention periods and provincial access rights come from the Financial Consumer Agency of Canada, Equifax Canada, TransUnion Canada, and the provincial and territorial pages listed under Sources, reviewed on December 10, 2026. They can change. The section-by-section walk-through uses an illustration file with made-up balances, not a real person's report and not a prediction of any score. Equifax's page says it has three in-person offices but the locations printed in the text retrieved that day name two; confirm the live list before you travel. Canadian Optimizer has no affiliate relationship with Equifax or TransUnion and links to no paid credit-monitoring product.`;
+const disclaimer = `General education, not credit, legal or financial advice. Request steps, identification rules, fees, delivery timing, retention periods and provincial access rights come from the Financial Consumer Agency of Canada, Equifax Canada, TransUnion Canada, and the provincial and territorial pages listed under Sources, reviewed on December 22, 2026. They can change. The section-by-section walk-through uses an illustration file with made-up balances, not a real person's report and not a prediction of any score. Equifax's page says it has three in-person offices but the locations printed in the text retrieved that day name two; confirm the live list before you travel. Canadian Optimizer has no affiliate relationship with Equifax or TransUnion and links to no paid credit-monitoring product.`;
 
 const content = `<div class="container">
 
     <div class="hook">
-        A free credit report is the file itself, not a score in a banking app, and Canada keeps two of them. <span class="highlight">Equifax and TransUnion each publish their own way to get the file online, by phone, by mail and, in a few places, in person, with different identification rules and different clocks.</span> This how-to sits in our <a href="/category/credit-cards/credit-score-building/">credit scores and rebuilding hub</a> and uses bureau and FCAC pages read on December 10, 2026. How a score is calculated is a separate question, covered in <a href="/blog/credit-score-canada-guide/">how credit scores work in Canada</a>.
+        A free Equifax report is the file itself, and Canada keeps two of them. <span class="highlight">You can get the Equifax Canada credit report online without lowering your score</span>, and TransUnion publishes its own free path. This how-to sits in our <a href="/category/credit-cards/credit-score-building/">credit scores and rebuilding hub</a> and uses bureau and FCAC pages read on December 22, 2026. How a score is calculated is a separate question, covered in <a href="/blog/credit-score-canada-guide/">how credit scores work in Canada</a>.
     </div>
 
-    <p>You can get your credit report free from both Equifax and TransUnion, online, by mail or by phone. The Financial Consumer Agency of Canada says Equifax's score is free in every province and territory, while TransUnion includes the score free only for Ontario and Quebec residents. Checking your own report does not lower your score.</p>
+    <p>You can get your free Equifax Canada credit report online through myEquifax, then download the PDF. TransUnion’s consumer disclosure is also free online. The Financial Consumer Agency of Canada says checking your own report will not affect your credit rating. Equifax’s score is free in every province and territory. TransUnion includes the score free for Ontario and Quebec residents.</p>
 
     <div class="callout">
         <strong>Key takeaways:</strong>
@@ -21,6 +22,17 @@ const content = `<div class="container">
             <li>A score is a separate number built from the file. This page is about getting and reading the file.</li>
         </ul>
     </div>
+
+    <h2 id="quick">How do you get a free Equifax report online?</h2>
+    <p>Equifax Canada says the fastest way is online. On December 22, 2026 the steps it printed were these.</p>
+    <ol>
+        <li>Open Equifax’s free credit report page and create or sign in to a myEquifax account.</li>
+        <li>Provide the personal information Equifax asks for to verify your identity.</li>
+        <li>In myEquifax, open the Credit Report link, then use PDF Download / PRINT.</li>
+        <li>Save the file in a password-protected place. Equifax says the Canadian report is shown through its U.S. affiliate, Equifax Consumer Services LLC.</li>
+        <li>Order TransUnion’s consumer disclosure as well. Lenders do not all report to both bureaus.</li>
+    </ol>
+    <p>The FCAC says both bureaus let you download or print the report, with information updated every month. If you cannot use the online path, Equifax’s phone line is 1-800-465-7166 and requires a social insurance number. Mail goes to Box 190 in Montreal. Checking your own file is a soft inquiry.</p>
 
     <nav aria-label="On this page">
         <strong>On this page</strong>
@@ -47,7 +59,7 @@ const content = `<div class="container">
     <p>Equifax Canada says you can request a free copy online, by phone, by mail or in person. Online is the path it calls the fastest. It does not print a number of minutes. You create a myEquifax account, open the credit report link, and use the PDF download. Equifax says the Canadian file is made available through its U.S. affiliate, Equifax Consumer Services LLC, which stores the report so the site can show it. Save a download in a password-protected file, and do not treat a printed copy as something to hand around.</p>
     <p>By phone, Equifax's interactive voice system is 1-800-465-7166. The page says you must enter your social insurance number on that call. If you will not give the number, use mail or an office instead. After the identity check, Equifax mails the report to your home address by Canada Post within 5 to 10 days.</p>
     <p>By mail, download Equifax's Canadian credit report request form and send photocopies of the front and back of two valid, unexpired pieces of Canadian government identification. At least one must show your current home address. Equifax's examples are a driver's licence, Canadian passport, citizenship card, permanent resident card, social insurance card, birth certificate and Certificate of Indian Status. If neither piece shows the current address, add a document under 90 days old, such as a utility bill, phone bill or bank statement, and black out transactions. A social insurance number on the form is optional. Mail the package to Equifax Canada Co., National Consumer Relations, Box 190, Montreal, Quebec H1S 2Z2, and allow 5 to 10 days for delivery. Equifax keeps a copy of what you send to show it checked your identity, and it may use that information to update the file.</p>
-    <p>In person, Equifax says it has three offices where you can get a printed copy after staff confirm your identity, in English only, on weekdays excluding holidays. Bring originals, not photocopies or photos of ID: one current photo ID and proof of address under 90 days old that arrived by mail. The page text read on December 10, 2026 names two of those offices. Halifax is Lyle Tilley Davidson, Chartered Professional Accountants, 1718 Argyle Street, Suite 720, 9:00 am to 4:30 pm. Charlottetown is BDO Canada LLP, 155 Belvedere Avenue, Suite 200, with hours printed only through June 30, 2025. A third street address was not in the text retrieved that day, and the Charlottetown hours on the page do not cover December 2026. Use online, phone or mail unless Equifax confirms a desk is open.</p>
+    <p>In person, Equifax says it has three offices where you can get a printed copy after staff confirm your identity, in English only, on weekdays excluding holidays. Bring originals, not photocopies or photos of ID: one current photo ID and proof of address under 90 days old that arrived by mail. The page text read on December 22, 2026 names two of those offices. Halifax is Lyle Tilley Davidson, Chartered Professional Accountants, 1718 Argyle Street, Suite 720, 9:00 am to 4:30 pm. Charlottetown is BDO Canada LLP, 155 Belvedere Avenue, Suite 200, with hours printed only through June 30, 2025. A third street address was not in the text retrieved that day, and the Charlottetown hours on the page do not cover December 2026. Use online, phone or mail unless Equifax confirms a desk is open.</p>
 
     <h2 id="transunion">How do you get your free TransUnion consumer disclosure?</h2>
     <p>TransUnion calls the free file a consumer disclosure and says you can get it at no cost online, by mail or by phone. Checking your own file does not lower your score. The disclosure is the full consumer version. TransUnion says the business version that a lender buys is shorter: it leaves out account-management inquiries, non-credit inquiries and your own requests for the file. If you want to see who looked, order the disclosure, not a lender-style summary.</p>
@@ -59,11 +71,11 @@ const content = `<div class="container">
     <h2 id="compare">How do the Equifax and TransUnion requests compare?</h2>
     <p>Both bureaus say the consumer file is free, and the FCAC says you can download or print either report with information updated every month. The differences that change the errand are the phone rules, the mail clock, the address, and which score comes with the file.</p>
 
-    <p class="did-you-know" data-info-gain><strong>Did you know:</strong> Equifax prints a 5 to 10 day mail window to Box 190 in Montreal and requires a social insurance number on its phone line, while TransUnion mails every province's disclosure from one Hamilton post office box and does not print a delivery-day count on the consumer disclosure page read December 10, 2026.</p>
+    <p class="did-you-know" data-info-gain><strong>Did you know:</strong> Equifax prints a 5 to 10 day mail window to Box 190 in Montreal and requires a social insurance number on its phone line, while TransUnion mails every province's disclosure from one Hamilton post office box and does not print a delivery-day count on the consumer disclosure page read December 22, 2026.</p>
 
     <div class="table-wrapper">
         <table>
-            <caption>How to request the free file, from Equifax and TransUnion pages and the FCAC order page, read December 10, 2026</caption>
+            <caption>How to request the free file, from Equifax and TransUnion pages and the FCAC order page, read December 22, 2026</caption>
             <thead>
                 <tr><th>Step</th><th>Equifax Canada</th><th>TransUnion Canada</th></tr>
             </thead>
@@ -74,7 +86,7 @@ const content = `<div class="container">
                 <tr><td>Mail identification</td><td>Photocopies, front and back, of two unexpired Canadian government IDs. One must show the current address, or add a document under 90 days old.</td><td>Photocopies, both sides, of two pieces. Together: name, current address, date of birth and signature. One piece must be valid Canadian government ID.</td></tr>
                 <tr><td>Mail address</td><td>Equifax Canada Co., National Consumer Relations, Box 190, Montreal, Quebec H1S 2Z2.</td><td>P.O. Box 338, LCD1, Hamilton, Ontario L8L 7W2. French, and English from Quebec, use the Centre de relations au consommateur at the same box.</td></tr>
                 <tr><td>Mail timing</td><td>Allow 5 to 10 days.</td><td>Not published on the consumer disclosure page.</td></tr>
-                <tr class="highlight-row"><td>In person on December 10, 2026</td><td>Page says three offices. Text names Halifax (9:00 am to 4:30 pm) and Charlottetown (hours printed only through June 30, 2025). Originals required.</td><td>Ontario desks ended July 1, 2026. PEI ended September 30, 2026. Halifax walk-in still listed, 9 am to 5 pm Atlantic, disclosure only.</td></tr>
+                <tr class="highlight-row"><td>In person on December 22, 2026</td><td>Page says three offices. Text names Halifax (9:00 am to 4:30 pm) and Charlottetown (hours printed only through June 30, 2025). Originals required.</td><td>Ontario desks ended July 1, 2026. PEI ended September 30, 2026. Halifax walk-in still listed, 9 am to 5 pm Atlantic, disclosure only.</td></tr>
                 <tr><td>Cost of this file</td><td>Equifax says the copy is free. Ontario law, below, limits how often the free copy must be given.</td><td>TransUnion says the disclosure is at no cost. Quebec's regulator says a mailed copy may carry a reasonable fee.</td></tr>
             </tbody>
         </table>
@@ -117,7 +129,7 @@ const content = `<div class="container">
 
     <h2 id="stay">How long does information stay on the report?</h2>
     <p>The FCAC's retention page and Equifax's own dispute page do not describe every clock the same way, so both are quoted here rather than blended. The FCAC says Equifax keeps open accounts that are paid as agreed for as long as they stay open, and closed accounts for up to 10 years. TransUnion keeps information for up to 20 years even after you close the account. TransUnion's dispute page is more precise on the adverse case: an account with no adverse information stays 20 years from the last date of activity, and an account that was not paid as agreed reports for 6 years from the first delinquency. Six is the FCAC's ceiling for late or unpaid cards and loans at both bureaus.</p>
-    <p>Equifax's dispute page says a credit account purges 6 years from the date of last activity, and that negative banking information on a chequing or savings account purges 6 years from the date reported. That 6-year sentence is not the same as the FCAC's "up to 10 years" for a closed account paid in full. Both sentences were on the pages read on December 10, 2026. If you are counting down a closed card that was paid as agreed, ask Equifax which clock it is using for that account. Do not assume the shorter one.</p>
+    <p>Equifax's dispute page says a credit account purges 6 years from the date of last activity, and that negative banking information on a chequing or savings account purges 6 years from the date reported. That 6-year sentence is not the same as the FCAC's "up to 10 years" for a closed account paid in full. Both sentences were on the pages read on December 22, 2026. If you are counting down a closed card that was paid as agreed, ask Equifax which clock it is using for that account. Do not assume the shorter one.</p>
     <p>Other FCAC periods, which match Equifax's dispute page on the items Equifax spells out: lender inquiries stay 3 years at Equifax (Equifax says 36 months, which is the same span) and 6 years at TransUnion. A debt management plan comes off 2 years after you finish paying, on the FCAC page. Equifax adds a second clock: 2 years from the date the plan is paid in full or 6 years from the start, whichever is first. A consumer proposal comes off 3 years after the debts in it are paid or 6 years after you sign, whichever is first. A first bankruptcy usually comes off 6 years after discharge. TransUnion uses 7 years after discharge in Newfoundland and Labrador, Ontario, Prince Edward Island and Quebec. A second bankruptcy stays 14 years. Court judgments usually stay 6 years. TransUnion keeps them 7 years in Newfoundland and Labrador, Ontario and Quebec, and 10 years in Prince Edward Island.</p>
     <p>Those are bureau retention rules. Provincial statutes set their own ceilings on what a report is allowed to contain, and they are not identical. Saskatchewan's Credit Reporting Act bars bankruptcy information once 6 years have passed since discharge, unless the person was bankrupt more than once, and bars a debt once 6 years have passed since the last payment. Newfoundland and Labrador's Consumer Protection and Business Practices Act bars unfavourable personal information once it is 7 years old, bankruptcies 7 years from discharge unless there was more than one, and debt information 6 years after it became due unless the debtor acknowledged it. Ontario's Consumer Reporting Act page bars a bankruptcy discharged more than 7 years ago unless there was more than one. If an item is still showing after the period the FCAC lists, the FCAC calls that an error worth disputing.</p>
 
@@ -126,7 +138,7 @@ const content = `<div class="container">
     <p>TransUnion's consumer disclosure is the place those soft and personal inquiries show up. The business version omits them. Pulling your own disclosure is the soft kind. It is not a reason to skip the second bureau. How new card applications cluster, and how that interacts with a mortgage, is the subject of the <a href="/blog/credit-card-utilization-applications-credit-score-canada/">utilization and applications guide</a>, not of this request page.</p>
 
     <h2 id="provinces">Which provinces add their own free-report rules?</h2>
-    <p>The bureau pages describe the product they offer nationally. A provincial statute can require a free copy on a schedule, or allow a fee after that schedule is used up. Four pages read on December 10, 2026 state a rule that is easy to miss if you only read the bureau marketing line.</p>
+    <p>The bureau pages describe the product they offer nationally. A provincial statute can require a free copy on a schedule, or allow a fee after that schedule is used up. Four pages read on December 22, 2026 state a rule that is easy to miss if you only read the bureau marketing line.</p>
     <ul>
         <li><strong>Ontario.</strong> The Consumer Reporting Act page, updated June 30, 2026, says you can get a report from any agency online once a month at no charge. From Equifax or TransUnion, a report and score are free online once a month, or by phone or mail twice a year. Requests beyond what the Act prescribes may cost up to $5. The page also says only Equifax and TransUnion must offer a security freeze in Ontario.</li>
         <li><strong>Alberta.</strong> The provincial page on credit bureaus says a free copy must be provided on demand once a year, with proof of identity that usually includes two pieces of signed identification. The page says you can file a protest and add an explanation. It does not print a day count for the protest, and it does not print a fee for a later copy.</li>
@@ -137,7 +149,7 @@ const content = `<div class="container">
 
     <h2 id="someone-else">Can you order a report for someone else?</h2>
     <p>TransUnion will not hand the disclosure to a helper on a verbal request. For a deceased person's file it releases a copy by mail only, to the executor, if you send a death certificate or certificate of appointment, two pieces of acceptable ID for the executor, and one piece for the deceased that verifies the address. A death certificate that shows the address can serve as that address check. If the death certificate shows a social insurance number, TransUnion says it adds that number to a high-risk fraud database and leaves it there indefinitely, and it notes on the report that the person is deceased. More than one executor means identification for each, unless a direction says one may act alone.</p>
-    <p>A power of attorney needs the current power of attorney papers, two pieces of ID for the consumer and two for the attorney. The disclosure is mailed to the attorney. Any other third party needs the consumer's written consent and two pieces of ID from each person. Equifax's request page does not spell out a parallel estate procedure in the text read on December 10, 2026. Use Equifax's form instructions rather than assuming TransUnion's list transfers.</p>
+    <p>A power of attorney needs the current power of attorney papers, two pieces of ID for the consumer and two for the attorney. The disclosure is mailed to the attorney. Any other third party needs the consumer's written consent and two pieces of ID from each person. Equifax's request page does not spell out a parallel estate procedure in the text read on December 22, 2026. Use Equifax's form instructions rather than assuming TransUnion's list transfers.</p>
 
     <div class="tip-box">
         <strong>When to get help:</strong> a wrong address you can document is a dispute, not a legal file. Identity theft, a bankruptcy line you do not recognize, or a bureau that will not correct an item after its own investigation is a point to talk to a lawyer, a licensed insolvency trustee, or the provincial regulator named in the <a href="/blog/credit-report-error-dispute-canada/">error and dispute guide</a>. Nothing on this page is that advice.
@@ -146,6 +158,8 @@ const content = `<div class="container">
     <p>A thin file is a different problem from a wrong line. The usual first cards are compared in the <a href="/blog/best-student-credit-cards-canada/">student card guide</a>, the <a href="/blog/best-credit-cards-newcomers-canada/">newcomer card guide</a> and the <a href="/blog/best-secured-credit-cards-canada/">secured card guide</a>.</p>
 
     <h2>Frequently asked questions</h2>
+    <h3>How do I get my Equifax report for free?</h3>
+    <p>Equifax Canada says you can request a free copy online, by phone, by mail or in person. Online through myEquifax is the path it calls the fastest. The FCAC says checking your own report will not affect your credit rating.</p>
     <h3>Does ordering my credit report lower my score?</h3>
     <p>No. The FCAC and TransUnion both say checking your own report does not lower your score. Equifax classifies your own request as a soft inquiry, visible to you and not to lenders.</p>
     <h3>Does the request require a social insurance number?</h3>
@@ -159,30 +173,30 @@ const content = `<div class="container">
     <h3>Are the Halifax offices the same desk?</h3>
     <p>Both bureaus name Lyle Tilley Davidson at 1718 Argyle Street, Suite 720. Equifax prints 9:00 am to 4:30 pm. TransUnion prints 9 am to 5 pm Atlantic time and says the visit is for a consumer disclosure only. They are separate requests even if the street address matches. Equifax asks for originals: one current photo ID and proof of address under 90 days old that arrived by mail, which it counts as at least two forms of identification. TransUnion's walk-in note also asks for two pieces of identification.</p>
     <h3>What if you live in Yukon, the Northwest Territories or Nunavut?</h3>
-    <p>The Equifax and TransUnion national request pages do not list a territorial walk-in office. Use online, phone or mail. On December 10, 2026 the Yukon laws PDF and the CanLII copy of the Nunavut Act did not return the statute text, so this article does not describe what those consolidations contain. The Northwest Territories consumer-affairs statute list that did load did not name a credit-reporting statute. That MACA page says the site is no longer being updated and points readers to GNWT.ca. The FCAC still says a complaint about a bureau, after you have gone to the bureau, goes to your territorial consumer affairs office. Getting the file itself is still done with Equifax and TransUnion.</p>
+    <p>The Equifax and TransUnion national request pages do not list a territorial walk-in office. Use online, phone or mail. On December 22, 2026 the Yukon laws PDF and the CanLII copy of the Nunavut Act did not return the statute text, so this article does not describe what those consolidations contain. The Northwest Territories consumer-affairs statute list that did load did not name a credit-reporting statute. That MACA page says the site is no longer being updated and points readers to GNWT.ca. The FCAC still says a complaint about a bureau, after you have gone to the bureau, goes to your territorial consumer affairs office. Getting the file itself is still done with Equifax and TransUnion.</p>
 
     <h2>Sources</h2>
     <ul>
-        <li><a href="https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/order-credit-report.html">Financial Consumer Agency of Canada: Getting your credit report and credit score</a>, reviewed December 10, 2026</li>
-        <li><a href="https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/credit-report-score-basics.html">Financial Consumer Agency of Canada: Credit report and score basics</a>, reviewed December 10, 2026</li>
-        <li><a href="https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/information-credit-report.html">Financial Consumer Agency of Canada: How long information stays on your credit report</a>, reviewed December 10, 2026</li>
-        <li><a href="https://www.equifax.ca/personal/education/credit-report/articles/-/learn/how-to-get-a-free-credit-report/">Equifax Canada: How to get a credit report for free</a>, reviewed December 10, 2026</li>
-        <li><a href="https://www.equifax.ca/personal/education/credit-report/articles/-/learn/what-information-is-in-a-credit-report/">Equifax Canada: What information is on a credit report</a>, reviewed December 10, 2026</li>
-        <li><a href="https://www.equifax.ca/personal/education/credit-report/articles/-/learn/understanding-hard-inquiries-on-credit-report/">Equifax Canada: Hard inquiries on your credit report</a>, reviewed December 10, 2026</li>
-        <li><a href="https://www.equifax.ca/personal/dispute-credit-report/">Equifax Canada: How to dispute information on your Equifax credit report</a>, reviewed December 10, 2026</li>
-        <li><a href="https://www.transunion.ca/product/consumer-disclosure">TransUnion Canada: Your consumer disclosure</a>, reviewed December 10, 2026</li>
-        <li><a href="https://www.transunion.ca/consumer/credit-disputes">TransUnion Canada: Credit file disputes</a>, reviewed December 10, 2026</li>
-        <li><a href="https://www.ontario.ca/page/credit-reports">Ontario: Credit reports</a>, reviewed December 10, 2026</li>
-        <li><a href="https://www.alberta.ca/financial-institutions-information-consumers">Alberta: Financial institutions, information for consumers</a>, reviewed December 10, 2026</li>
-        <li><a href="https://www.novascotia.ca/credit-reports-your-rights">Nova Scotia: Credit reports, your rights</a>, reviewed December 10, 2026</li>
-        <li><a href="https://lautorite.qc.ca/en/general-public/personal-finances/credit-report">Autorité des marchés financiers: Understanding your credit report</a>, reviewed December 10, 2026</li>
-        <li><a href="https://www.legisquebec.gouv.qc.ca/en/pdf/cs/A-8.2.pdf">Québec Official Publisher: Credit Assessment Agents Act, PDF updated to October 15, 2026</a>, reviewed December 10, 2026</li>
-        <li><a href="https://www.consumerprotectionbc.ca/consumer-help/credit-reporting/">Consumer Protection BC: Credit reporting</a>, reviewed December 10, 2026</li>
-        <li><a href="https://fcaa.gov.sk.ca/regulated-businesses-persons/businesses/credit-reporting-agencies/general-information">Saskatchewan Financial and Consumer Affairs Authority: Credit reporting agencies</a>, reviewed December 10, 2026</li>
-        <li><a href="https://manitoba.ca/cp/cpo/acts/pia.html">Manitoba Consumer Protection Office: The Personal Investigations Act</a>, reviewed December 10, 2026</li>
-        <li><a href="https://www.princeedwardisland.ca/sites/default/files/legislation/C-20-Consumer%20Reporting%20Act.pdf">Prince Edward Island: Consumer Reporting Act, office consolidation</a>, reviewed December 10, 2026</li>
-        <li><a href="https://www.assembly.nl.ca/legislation/sr/statutes/c31-1.htm">Newfoundland and Labrador: Consumer Protection and Business Practices Act</a>, reviewed December 10, 2026</li>
-        <li><a href="https://www.maca.gov.nt.ca/en/services/consumer-affairs/consumer-affairs-legislation">Northwest Territories Municipal and Community Affairs: Consumer affairs legislation</a>, reviewed December 10, 2026</li>
+        <li><a href="https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/order-credit-report.html">Financial Consumer Agency of Canada: Getting your credit report and credit score</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/credit-report-score-basics.html">Financial Consumer Agency of Canada: Credit report and score basics</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/information-credit-report.html">Financial Consumer Agency of Canada: How long information stays on your credit report</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.equifax.ca/personal/education/credit-report/articles/-/learn/how-to-get-a-free-credit-report/">Equifax Canada: How to get a credit report for free</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.equifax.ca/personal/education/credit-report/articles/-/learn/what-information-is-in-a-credit-report/">Equifax Canada: What information is on a credit report</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.equifax.ca/personal/education/credit-report/articles/-/learn/understanding-hard-inquiries-on-credit-report/">Equifax Canada: Hard inquiries on your credit report</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.equifax.ca/personal/dispute-credit-report/">Equifax Canada: How to dispute information on your Equifax credit report</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.transunion.ca/product/consumer-disclosure">TransUnion Canada: Your consumer disclosure</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.transunion.ca/consumer/credit-disputes">TransUnion Canada: Credit file disputes</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.ontario.ca/page/credit-reports">Ontario: Credit reports</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.alberta.ca/financial-institutions-information-consumers">Alberta: Financial institutions, information for consumers</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.novascotia.ca/credit-reports-your-rights">Nova Scotia: Credit reports, your rights</a>, reviewed December 22, 2026</li>
+        <li><a href="https://lautorite.qc.ca/en/general-public/personal-finances/credit-report">Autorité des marchés financiers: Understanding your credit report</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.legisquebec.gouv.qc.ca/en/pdf/cs/A-8.2.pdf">Québec Official Publisher: Credit Assessment Agents Act, PDF updated to October 15, 2026</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.consumerprotectionbc.ca/consumer-help/credit-reporting/">Consumer Protection BC: Credit reporting</a>, reviewed December 22, 2026</li>
+        <li><a href="https://fcaa.gov.sk.ca/regulated-businesses-persons/businesses/credit-reporting-agencies/general-information">Saskatchewan Financial and Consumer Affairs Authority: Credit reporting agencies</a>, reviewed December 22, 2026</li>
+        <li><a href="https://manitoba.ca/cp/cpo/acts/pia.html">Manitoba Consumer Protection Office: The Personal Investigations Act</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.princeedwardisland.ca/sites/default/files/legislation/C-20-Consumer%20Reporting%20Act.pdf">Prince Edward Island: Consumer Reporting Act, office consolidation</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.assembly.nl.ca/legislation/sr/statutes/c31-1.htm">Newfoundland and Labrador: Consumer Protection and Business Practices Act</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.maca.gov.nt.ca/en/services/consumer-affairs/consumer-affairs-legislation">Northwest Territories Municipal and Community Affairs: Consumer affairs legislation</a>, reviewed December 22, 2026</li>
     </ul>
 
     <h2>Related reading</h2>
@@ -201,18 +215,19 @@ const content = `<div class="container">
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    ${batchFooter(D, 'Credit Cards', disclaimer)}
+    ${batchFooter(D, 'Credit Cards', disclaimer, UPDATED)}
 
 </div>`;
 
 export const freeCreditReportCanadaPost = batchPost({
   date: D,
+  updated: UPDATED,
   category: 'Credit Cards',
   categorySlug: 'credit-cards',
   subcategory: 'credit-score-building',
   slug: 'free-credit-report-canada',
-  title: 'How to Get Your Free Credit Report in Canada (Equifax and TransUnion)',
+  title: 'How to Get Your Free Equifax Report in Canada Online',
   excerpt:
-    'How to order your free Equifax and TransUnion credit files online, by phone, by mail and in person, what ID each bureau wants, and which provinces add their own free-copy rules.',
+    'Get your free Equifax Canada credit report online, and your TransUnion file, without hurting your credit score. Steps checked December 22, 2026.',
   content,
 });

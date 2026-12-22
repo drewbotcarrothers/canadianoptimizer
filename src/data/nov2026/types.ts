@@ -6,6 +6,7 @@ import type { BlogPostRecord } from '../../lib/post-video';
  */
 export function batchPost(fields: {
   date: string;
+  updated?: string;
   category: string;
   categorySlug: string;
   subcategory: string;
@@ -22,7 +23,7 @@ export function batchPost(fields: {
     subcategory: fields.subcategory,
     author: 'Andrew',
     date: fields.date,
-    updated: fields.date,
+    updated: fields.updated ?? fields.date,
     excerpt: fields.excerpt,
     image: `/images/blog/${fields.slug}.png`,
     content: fields.content,

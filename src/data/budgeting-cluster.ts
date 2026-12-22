@@ -861,148 +861,161 @@ export const budgetingClusterPosts: BudgetPost[] = [
 </div>`
   ),
 
-  budgetPost(
+  {
+    ...budgetPost(
     'best-no-fee-chequing-account-canada',
-    'Best No-Fee Chequing Accounts in Canada (2026)',
-    'Simplii, EQ Bank, and Wealthsimple each advertise no monthly fee. They differ on ATMs, the interest hurdle, and which CDIC member holds the dollar.',
+    'Simplii Financial No Fee Chequing vs CIBC Account Fees',
+    'Simplii Financial No Fee Chequing has a $0 monthly fee. Compare it with Tangerine, EQ Bank and CIBC chequing account fees checked December 22, 2026.',
     `<div class="container">
 
     <div class="hook">
-        A no-fee chequing account is a <span class="highlight">$0 monthly fee you will still have in month six</span>, plus a way to pay rent and get cash. On the pages reviewed on 27 September 2026, Simplii, EQ Bank, and Wealthsimple each say they do not charge a monthly account fee. They do not offer the same ATM access, the same interest, or the same deposit-insurance structure. There is no single winner.
+        A no-fee chequing account is a <span class="highlight">$0 monthly fee you will still have in month six</span>, plus a way to pay rent and get cash. On the issuer pages read on December 22, 2026, Simplii Financial No Fee Chequing, Tangerine’s Chequing Account and EQ Bank’s Personal Account each advertise no monthly fee. CIBC’s everyday accounts do not. This comparison sits in the <a href="/category/budgeting-saving/banking/">banking hub</a>.
     </div>
 
-    <p>Where the balance that is not this month’s bills should sit is the <a href="/blog/canadian-cash-management-guide/">cash management guide</a>. The interest rate on savings, including EQ’s bonus and its base, is <a href="/blog/best-high-interest-savings-accounts-canada/">ongoing savings rates versus promos</a>. Who actually insures the dollar is <a href="/blog/cdic-coverage-explained-canada/">CDIC coverage</a>. The transfer that keeps the chequing account thin is the <a href="/blog/cash-flow-system-canada/">cash-flow system</a>.</p>
+    <p>Simplii Financial’s No Fee Chequing Account has no monthly fee, unlimited debit purchases, bill payments and withdrawals, and free access to more than 3,400 CIBC ATMs, on Simplii’s page read December 22, 2026. Tangerine and EQ Bank also print a $0 monthly fee. CIBC Everyday Chequing is $4.00 a month. A CIBC Smart Account is $16.95 unless a rebate applies.</p>
 
     <div class="callout">
         <strong>Key takeaways:</strong>
         <ul>
-            <li>Simplii’s no-fee chequing page says there is no monthly fee, unlimited debit purchases, bill payments, and withdrawals, and free access to over 3,400 CIBC ATMs. Interac e-Transfer is described as free.</li>
-            <li>EQ’s Personal Account: no monthly fee, no minimum balance, free Interac e-Transfers, free bill payments. No cheques, no cash deposits, no bank drafts. Base interest 1.00%, or 2.75% with at least $2,000 a month of qualifying pay deposits, effective 16 September 2026.</li>
-            <li>Wealthsimple chequing: $0 monthly fee, $0 foreign-transaction fee on its card, ATM-provider fees reimbursed. Posted interest is 1.25%, 1.75%, or 2.25% by asset tier. Wealthsimple says it is not a CDIC member.</li>
-            <li>Simplii charges $4.97 in a month you use overdraft, plus 19% interest on the overdrawn balance. EQ says it does not charge overdraft fees. Wealthsimple’s page describes overdraft as no fee plus interest from 3.95%.</li>
-            <li>Tangerine’s rates index calls its chequing account no-monthly-fee. The numeric interest rate did not render in the fetch. It is not in the table below.</li>
+            <li>Simplii Financial No Fee Chequing: $0 monthly fee, unlimited everyday debit use, free Interac e-Transfer, and free access to over 3,400 CIBC ATMs. Overdraft is $4.97 in a month you use it, plus 19% interest.</li>
+            <li>Tangerine Chequing: $0 monthly fee, no minimum balance, free Interac e-Transfer, free access to 3,500+ Scotiabank ABMs. Other Canadian ABM withdrawals are $1.50. Foreign currency conversion is 2.50%.</li>
+            <li>EQ Bank Personal Account: no monthly fees and no minimum balance. Base interest 1.50%, or 3.00% with qualifying direct deposits of at least $2,000 a month, on EQ’s rates page effective December 18, 2026. No cheques, no cash deposits, no bank drafts.</li>
+            <li>CIBC Everyday Chequing is $4.00 a month for 18 transactions, then $1.25 each. CIBC Smart Account is $16.95 a month, or $0 with a $4,000 end-of-day balance every day that month. CIBC says Smart Account fees rise to $17.95 on January 1, 2027.</li>
+            <li>Simplii and Tangerine chequing interest percentages did not render on the issuer pages read December 22, 2026. Those cells stay blank here. CIBC says its chequing accounts do not earn interest.</li>
         </ul>
     </div>
 
+    <h2 id="compare">How do Simplii, Tangerine, EQ Bank and CIBC chequing fees compare?</h2>
+    <p>On December 22, 2026, Simplii, Tangerine and EQ Bank print a $0 monthly fee for everyday banking. CIBC prints $4.00 on Everyday Chequing and $16.95 on the Smart Account. The table uses only figures those institutions printed that day.</p>
+
+    <div class="table-wrapper">
+        <table>
+            <caption>No-fee and CIBC chequing fees from issuer pages read December 22, 2026. A blank interest cell means the live page did not print a readable percentage.</caption>
+            <thead>
+                <tr>
+                    <th></th>
+                    <th>Simplii Financial No Fee Chequing</th>
+                    <th>Tangerine Chequing</th>
+                    <th>EQ Bank Personal Account</th>
+                    <th>CIBC Everyday / Smart Account</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr class="highlight-row">
+                    <td>Monthly fee</td>
+                    <td>$0</td>
+                    <td>$0, no minimum balance</td>
+                    <td>$0, no minimum balance</td>
+                    <td>Everyday: $4.00. Smart Account: $16.95, or $0 with a $4,000 daily balance. Smart fee becomes $17.95 on January 1, 2027.</td>
+                </tr>
+                <tr>
+                    <td>Everyday transactions</td>
+                    <td>Unlimited debit purchases, bill payments and withdrawals. Interac e-Transfer described as free.</td>
+                    <td>Unlimited debit, bill payments and pre-authorized transactions. Interac e-Transfer free.</td>
+                    <td>Unlimited transactions. Free Interac e-Transfers and bill payments.</td>
+                    <td>Everyday: 18 included, then $1.25. Interac e-Transfer fee waived. Smart Account: unlimited, including Interac e-Transfer.</td>
+                </tr>
+                <tr>
+                    <td>ATM access</td>
+                    <td>Free access to over 3,400 CIBC ATMs</td>
+                    <td>Free at 3,500+ Scotiabank ABMs. Other Canadian ABM withdrawals $1.50. Worldwide ABMs outside the Global ATM Alliance $3.</td>
+                    <td>Free at PC Financial ATMs. Other operators may charge a fee. Cash deposits are not accepted.</td>
+                    <td>Everyday: non-CIBC ATM in Canada $2.00 plus any transaction fee. Smart Account Tier 1: one non-CIBC ATM withdrawal in Canada rebated each month.</td>
+                </tr>
+                <tr>
+                    <td>Interest on the chequing balance</td>
+                    <td>Simplii prints tiered rates. The percentages did not render on December 22, 2026.</td>
+                    <td>Tangerine says the account pays some interest. The percentages did not render on December 22, 2026.</td>
+                    <td>1.50% base, or 3.00% with at least $2,000 a month of qualifying direct deposits. Rates effective December 18, 2026.</td>
+                    <td>CIBC says its chequing accounts do not earn interest.</td>
+                </tr>
+                <tr>
+                    <td>Who holds the deposit</td>
+                    <td>Simplii Financial is a trade name of CIBC. CIBC is a CDIC member. Simplii deposits share CIBC’s CDIC coverage.</td>
+                    <td>Tangerine is a trade name of Tangerine Bank, a CDIC member.</td>
+                    <td>EQ Bank is a trade name of Equitable Bank, a CDIC member. EQ and Equitable balances aggregate.</td>
+                    <td>CIBC is a CDIC member.</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    <p>CIBC also rebates the Smart Account monthly fee for listed groups, including youth and students, seniors over 65, newcomers and foreign workers for a stated period, with conditions on CIBC’s pages. Everyday Chequing is CIBC’s low-cost commitment account. It is a different product from Smart Account.</p>
+
+    <p>Where the balance that is not this month’s bills should sit is the <a href="/blog/canadian-cash-management-guide/">cash management guide</a>. The interest rate on savings is <a href="/blog/best-high-interest-savings-accounts-canada/">ongoing savings rates versus promos</a>. Who actually insures the dollar is <a href="/blog/cdic-coverage-explained-canada/">CDIC coverage</a>. The transfer that keeps the chequing account thin is the <a href="/blog/cash-flow-system-canada/">cash-flow system</a>.</p>
+
     <div class="callout">
-        <p><strong>Choose Simplii if…</strong> you want CIBC ATMs and a conventional debit account, and you will confirm the CDIC member yourself. <strong>Choose EQ if…</strong> your pay already qualifies for the 2.75% bonus and you can live without cheques, cash deposits, and drafts. <strong>Choose Wealthsimple if…</strong> you want the prepaid card, no foreign-transaction fee from Wealthsimple, and you have read the trust-and-CDIC paragraph instead of assuming it is a bank.</p>
+        <p><strong>Choose Simplii if…</strong> you want CIBC ATM access and a conventional debit account with no monthly fee. <strong>Choose Tangerine if…</strong> you want Scotiabank ABMs, a first cheque book of 50 cheques at no charge, and you can live with Tangerine’s printed extra-ABM and FX fees. <strong>Choose EQ if…</strong> your pay already qualifies for the 3.00% bonus and you can live without cheques, cash deposits and drafts. <strong>Keep or leave CIBC based on the fee you actually pay</strong> after any rebate, not on the branch alone.</p>
     </div>
 
     <h2>What did each issuer actually say?</h2>
-
-    <table>
-        <caption>No-fee chequing features taken from issuer pages reviewed on 27 September 2026. Blank means the page did not state it in a way this article will repeat. Wealthsimple’s comparison chart is dated by Wealthsimple as collected 11 June 2026; product terms below are from the page text reviewed in September.</caption>
-        <thead>
-            <tr>
-                <th></th>
-                <th>Simplii No Fee Chequing</th>
-                <th>EQ Bank Personal Account</th>
-                <th>Wealthsimple chequing</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td>Monthly account fee</td>
-                <td>None, on Simplii’s description</td>
-                <td>None, and no minimum balance</td>
-                <td>$0, and no minimum balance</td>
-            </tr>
-            <tr>
-                <td>Everyday transfers</td>
-                <td>Unlimited debit, bill payments, and withdrawals. Interac e-Transfer described as free.</td>
-                <td>Free Interac e-Transfers and bill payments. EFT to a linked account up to $30,000 per transaction, arriving in two to three business days.</td>
-                <td>No Interac e-Transfer fee, on its description. Outgoing domestic wire: a flat $15. Incoming wires: $0.</td>
-            </tr>
-            <tr>
-                <td>Cash access</td>
-                <td>Free access to over 3,400 CIBC ATMs</td>
-                <td>No fee at Canadian ATMs. EQ reimburses Canadian ATM-provider fees up to $5 a withdrawal, up to five times a month. You cannot deposit cash.</td>
-                <td>No Wealthsimple ATM fee. Provider fees reimbursed, including outside Canada, on the page’s wording.</td>
-            </tr>
-            <tr>
-                <td>Interest</td>
-                <td>Tiers are on the page. The percentages did not render. Not quoted here.</td>
-                <td>1.00%, or 2.75% with qualifying pay deposits of at least $2,000 a month. Effective 16 September 2026.</td>
-                <td>Core 1.25% under $100,000 in assets. Premium 1.75% above $100,000. Generation 2.25% at $500,000 or more. Core and Premium can add 0.5 point with a $2,000 direct deposit in 30 days, not above 2.25%.</td>
-            </tr>
-            <tr>
-                <td>Cheques and drafts</td>
-                <td>Not stated in the section reviewed</td>
-                <td>No cheques and no bank drafts. EQ lists both under “not right for you.”</td>
-                <td>A chequebook is free if your pay is direct-deposited. Cheque deposits by photo are described as about six business days. Bank drafts can be ordered in the app.</td>
-            </tr>
-            <tr>
-                <td>Overdraft</td>
-                <td>$4.97 in a month you use it, plus 19% interest. Limits up to $5,000 if you qualify.</td>
-                <td>EQ says it does not charge overdraft fees</td>
-                <td>Described as no fee, with interest from 3.95%</td>
-            </tr>
-            <tr>
-                <td>Who holds the deposit</td>
-                <td>Confirm the CDIC member on CDIC’s list. ATM access to CIBC is not that sentence.</td>
-                <td>Equitable Bank, a CDIC member. EQ Bank is a trade name. Balances under both names aggregate.</td>
-                <td>Wealthsimple says it is not a CDIC member. Chequing funds are held in trust at member institutions. Its page describes combined coverage up to $1 million.</td>
-            </tr>
-            <tr>
-                <td>New-client offer on the page</td>
-                <td>$300 and a $50 Skip gift card for a new client who direct-deposits at least $100 for three straight months. Confirm it is still open.</td>
-                <td>The interest bonus is for new and existing customers who meet the deposit test. It is not a one-time cash bonus.</td>
-                <td>No cash bonus was stated in the section reviewed</td>
-            </tr>
-        </tbody>
-    </table>
-
-    <p>Table as of 27 September 2026. A welcome bonus is not a reason to pick an account you will not use. Simplii also describes a $125 referral for the person who invites a friend, and $50 for the friend. Read the conditions. A bonus you miss because the direct deposit was $90 is a bonus you did not get.</p>
+    <p>The top table is the fee comparison. The notes below are the product limits that sit beside those fees.</p>
+    <ul>
+        <li><strong>Simplii.</strong> Overdraft is only on No Fee Chequing, with limits up to $5,000 if you qualify. A new-client offer on December 22, 2026 pays $350 when you set up an eligible direct deposit of $100 or more for 4 straight months. The offer ends January 31, 2027. Simplii also describes a $125 referral for the person who invites a friend.</li>
+        <li><strong>Tangerine.</strong> The first cheque book with 50 cheques is free. Additional books are $50. Canadian drafts are $10. NSF is $10. One stop payment a year is free, then $12.50. A new-client payroll offer pays $250 if conditions on Tangerine’s page are met, including payroll deposits of at least $200 a month. Tangerine Bank is a CDIC member in its own right.</li>
+        <li><strong>EQ Bank.</strong> You can open up to 8 accounts. EFT to a linked account is up to $30,000 per transaction and takes two to three business days. EQ says it does not charge overdraft fees. The account is not the right fit if you want cheques, bank drafts, in-branch support or cash deposits. Quebec customers can open the Personal Account; EQ notes some features such as EQ to EQ transfers are not currently available in Quebec.</li>
+        <li><strong>CIBC.</strong> Smart Account Tier 2 starts at $40,000 to $99,999 in average monthly eligible balances and prints a $0 monthly fee. Tier 3 starts at $100,000. CIBC’s chequing page says that starting January 1, 2027 it is updating the Smart Account and account fees.</li>
+        <li><strong>Wealthsimple chequing</strong> still advertises a $0 monthly fee. On December 22, 2026 Wealthsimple listed Core chequing interest at 0.75% and Premium and Generation at 1.25%. Wealthsimple says it is not a CDIC member and that chequing funds are held in trust at member institutions, with combined coverage it describes as up to $1 million.</li>
+    </ul>
 
     <h2>Which missing feature actually costs you?</h2>
-
-    <p>Monthly fees are the easy comparison, and on these three pages they are zero. The costs that remain are the things the account will not do.</p>
-
+    <p>Monthly fees are the easy comparison. The costs that remain are the things the account will not do, or the CIBC fee you still pay.</p>
     <ul>
-        <li><strong>Cash and cheques.</strong> EQ will not take a cash deposit and will not give you cheques or a draft. If your landlord, your daycare, or your lawyer still wants one of those, EQ is the wrong everyday account. Keep Simplii, or Wealthsimple’s chequebook once pay is deposited there, for that job. The rest of the balance can still earn EQ’s savings rate if you qualify.</li>
-        <li><strong>Foreign purchases.</strong> Wealthsimple says it charges no foreign-transaction fee, and that the card network can still apply a conversion rate. A big-bank debit card often does charge a markup. This page does not copy a percentage Wealthsimple used to describe other banks. The credit-card version of the same question is <a href="/blog/best-no-foreign-transaction-fee-credit-cards-canada/">no-foreign-transaction-fee cards</a>.</li>
+        <li><strong>Cash and cheques.</strong> EQ will not take a cash deposit and will not give you cheques or a draft. If your landlord, daycare or lawyer still wants one of those, keep Simplii, Tangerine or a CIBC account for that job.</li>
+        <li><strong>Foreign purchases.</strong> Tangerine prints a 2.50% foreign currency conversion fee on the chequing account. Wealthsimple says it charges no foreign-transaction fee on its card, and that the card network can still apply a conversion rate. The credit-card version of the same question is <a href="/blog/best-no-foreign-transaction-fee-credit-cards-canada/">no-foreign-transaction-fee cards</a>.</li>
         <li><strong>Overdraft as a habit.</strong> Simplii’s 19% plus $4.97 in a month you dip is a debt product. EQ saying it does not charge an overdraft fee is not a reason to spend money you do not have. The comparison with investing, once you are carrying a balance, is <a href="/blog/debt-payoff-vs-investing-canada/">debt payoff versus investing</a>.</li>
-        <li><strong>A rate you will not qualify for.</strong> EQ at 1.00% without the pay deposit can lose to Wealthsimple Core at 1.25%. EQ at 2.75% with the deposit can beat both. Write the rate you will earn, not the rate in the headline. The full savings table is the HISA post.</li>
+        <li><strong>A CIBC fee you can rebate.</strong> A Smart Account at $16.95 is $203.40 over 12 months if the fee is never rebated. That arithmetic is 16.95 times 12. A $4,000 daily balance, a listed rebate group, or a move to a $0 account changes the bill. Confirm the rebate on your own statement.</li>
     </ul>
 
     <div class="warning-box">
-        <strong>Do not keep the emergency fund in the spending account:</strong>
-        <p>Chequing is where the month’s bills clear. The pile you hope not to spend is a separate transfer, on payday, in the <a href="/blog/money-automation-stack-canada/">automation stack</a>. EQ lets you open up to eight accounts for that split. Two logins at two members is also how you avoid having every dollar at the institution that just failed. Coverage details are the CDIC guide. The size of the second pile is the <a href="/blog/emergency-fund-heloc-investments-canada/">emergency-fund guide</a>.</p>
+        <strong>Watch out:</strong> do not keep the emergency fund in the spending account. Chequing is where the month’s bills clear. The pile you hope not to spend is a separate transfer, on payday, in the <a href="/blog/money-automation-stack-canada/">automation stack</a>. Two logins at two members is also how you avoid having every dollar at the institution that just failed. Coverage details are the CDIC guide. The size of the second pile is the <a href="/blog/emergency-fund-heloc-investments-canada/">emergency-fund guide</a>.
     </div>
 
     <h2>What about the account you already pay for?</h2>
-
-    <p>Wealthsimple’s own chart, collected as of 11 June 2026, describes traditional-bank monthly fees as “up to $30” and digital banks as “up to $22.” Those are Wealthsimple’s figures about other institutions, not fee schedules this article re-fetched from those banks. Before you switch, open your own fee schedule and circle the monthly plan, the extra e-Transfer charges, and the ATM charges you actually paid last quarter. The habit of finding those lines is the <a href="/blog/fixed-cost-audit-canada/">fixed-cost audit</a>. A $0 account that makes you keep a $16 package “for the branch” has not saved the $16.</p>
-
-    <p>Points and cash back on spending belong on a credit card you pay in full, not on the deposit account. The card side is <a href="/blog/best-credit-cards-canada/">best credit cards</a> and the <a href="/blog/credit-card-annual-fee-vs-no-fee-canada/">annual-fee test</a>. A prepaid card, which is what Wealthsimple says its Visa is, does not build a credit file. Simplii’s page points at a separate cash-back credit card. Do not confuse the chequing account with that card.</p>
+    <p>Before you switch, open your own fee schedule and circle the monthly plan, the extra transaction charges, and the ATM charges you actually paid last quarter. The habit of finding those lines is the <a href="/blog/fixed-cost-audit-canada/">fixed-cost audit</a>. A $0 account that makes you keep a paid package for the branch has not saved the monthly fee.</p>
+    <p>Points and cash back on spending belong on a credit card you pay in full, not on the deposit account. The card side is <a href="/blog/best-credit-cards-canada/">best credit cards</a> and the <a href="/blog/credit-card-annual-fee-vs-no-fee-canada/">annual-fee test</a>. A prepaid card does not build a credit file. Simplii’s page points at a separate cash-back credit card. Do not confuse the chequing account with that card.</p>
 
     <h2>Frequently asked questions</h2>
 
-    <h3>What is the best no-fee chequing account in Canada in 2026?</h3>
-    <p>The one whose missing feature you will not hit. Simplii is the ATM account, with a new-client bonus you must still qualify for. EQ is the interest account if your pay clears $2,000 a month and you do not need cheques or cash deposits. Wealthsimple is the card-and-FX account if you accept that the firm is not itself a CDIC member. Tangerine also describes a no-monthly-fee chequing account. Its rate did not render here, so it is not ranked.</p>
+    <h3>What is Simplii Financial No Fee Chequing?</h3>
+    <p>Simplii Financial No Fee Chequing is Simplii’s everyday account with no monthly fee. On December 22, 2026 Simplii said it includes unlimited debit purchases, bill payments and withdrawals, free Interac e-Transfer, and free access to over 3,400 CIBC ATMs. Simplii Financial is a trade name of CIBC.</p>
+
+    <h3>What are CIBC chequing account fees in December 2026?</h3>
+    <p>CIBC Everyday Chequing is $4.00 a month, with 18 transactions included and $1.25 for each extra transaction. The CIBC Smart Account is $16.95 a month, or $0 if you keep an end-of-day balance of $4,000 every day that month, or if a listed rebate applies. CIBC says the Smart Account monthly fee becomes $17.95 on January 1, 2027.</p>
 
     <h3>Is EQ Bank a chequing account?</h3>
-    <p>EQ calls the Personal Account everyday banking: direct deposit, pre-authorized debits, bill payments, and Interac e-Transfers, with no monthly fee. It also says the account is not right for you if you want cheques, drafts, or in-branch service, and you cannot deposit cash. Functionally it replaces chequing for people who live inside those limits. It does not replace a branch account for people who do not.</p>
+    <p>EQ calls the Personal Account everyday banking: direct deposit, pre-authorized debits, bill payments and Interac e-Transfers, with no monthly fee. It also says the account is not right for you if you want cheques, drafts or in-branch service, and you cannot deposit cash.</p>
+
+    <h3>Does Tangerine chequing have a monthly fee?</h3>
+    <p>No. Tangerine’s page on December 22, 2026 says there is no monthly account fee and no minimum balance. Other lines can still cost money, including $1.50 for other Canadian ABM withdrawals and a 2.50% foreign currency conversion fee.</p>
 
     <h3>Does Wealthsimple chequing have CDIC insurance?</h3>
-    <p>Wealthsimple says no, not in its own name. It says the balance is held in trust at CDIC members, up to ten of them, and describes combined protection up to $1 million. Joint balances, it says, are registered under the primary holder. That is a different structure from a bank account in your name at a member. Read the current disclosure beside the <a href="/blog/cdic-coverage-explained-canada/">CDIC guide</a> before you treat the accounts as interchangeable.</p>
-
-    <h3>Are Interac e-Transfers free at these three?</h3>
-    <p>Each page reviewed says yes: Simplii describes free e-Transfers, EQ says it does not charge to send or receive them, and Wealthsimple says it does not charge an e-Transfer fee. Limits still exist. EQ notes that the receiving bank may cap what you can collect in a day. A “free” transfer you have to split across three days is still free. It is not instant for a large down payment.</p>
+    <p>Wealthsimple says no, not in its own name. It says the balance is held in trust at CDIC members and describes combined protection up to $1 million. That is a different structure from a bank account in your name at a member. Read the current disclosure beside the <a href="/blog/cdic-coverage-explained-canada/">CDIC guide</a>.</p>
 
     <h3>Should I switch for a welcome bonus?</h3>
-    <p>Only after the account is one you would keep once the bonus is paid. Simplii’s page offers $300 plus a $50 Skip gift card if you are a new client and you direct-deposit at least $100 for three consecutive months. If the offer has ended by the time you apply, the bonus is zero. The monthly fee you stop paying a former bank is the durable number. Confirm that fee on your own statement.</p>
-
-    <h3>Can two partners use one no-fee account?</h3>
-    <p>EQ offers a joint account with the same 1.00% and 2.75% rate split as the personal account, on the 16 September 2026 rates page. How you split visibility and bills is not a banking feature. It is the <a href="/blog/couples-money-system-canada/">couples money system</a>. A joint login does not replace a written rule for who moves the surplus to savings on payday.</p>
+    <p>Only after the account is one you would keep once the bonus is paid. Simplii’s December 22, 2026 page offers $350 for a new client who direct-deposits at least $100 for 4 consecutive months, with the offer ending January 31, 2027. Tangerine’s page offers $250 for a qualifying payroll switch. If an offer has ended by the time you apply, the bonus is zero.</p>
 
     <h2>Sources</h2>
     <ul>
-        <li><a href="https://www.simplii.com/en/bank-accounts/no-fee-chequing.html">Simplii: No Fee Chequing Account</a></li>
-        <li><a href="https://www.eqbank.ca/personal-banking/personal-account">EQ Bank: Personal Account</a></li>
-        <li><a href="https://www.eqbank.ca/rates">EQ Bank: rates and accounts</a></li>
-        <li><a href="https://www.wealthsimple.com/en-ca/chequing">Wealthsimple: chequing</a></li>
-        <li><a href="https://www.tangerine.ca/en/rates/">Tangerine: rates index</a>, which describes a no-monthly-fee chequing account without a readable interest figure in this fetch</li>
+        <li><a href="https://www.simplii.com/en/bank-accounts/no-fee-chequing.html">Simplii Financial: No Fee Chequing Account</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.simplii.com/en/rates/chequing-account-rates.html">Simplii Financial: No Fee Chequing Account rates</a>, reviewed December 22, 2026. Interest percentages did not render.</li>
+        <li><a href="https://www.tangerine.ca/en/personal/spend/chequing-account/">Tangerine: No-fee daily Chequing Account</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.tangerine.ca/en/faq/will-i-earn-any-interest-on-the-money-i-have-in-my-tangerine-chequing-account">Tangerine: Chequing Account interest and CDIC membership</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.eqbank.ca/personal-banking/personal-account">EQ Bank: Personal Account</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.eqbank.ca/rates">EQ Bank: rates and accounts</a>, rates effective December 18, 2026, reviewed December 22, 2026</li>
+        <li><a href="https://www.cibc.com/en/personal-banking/bank-accounts/chequing-accounts.html">CIBC: Chequing accounts</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.cibc.com/en/personal-banking/bank-accounts/chequing-accounts/everyday-chequing-account.html">CIBC: Everyday Chequing Account</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.cibc.com/en/personal-banking/bank-accounts/chequing-accounts/everyday-chequing-account/fees-and-details.html">CIBC: Everyday Chequing Account fees and details</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.wealthsimple.com/en-ca/chequing">Wealthsimple: chequing</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.wealthsimple.com/en-ca/pricing">Wealthsimple: plans and fees</a>, reviewed December 22, 2026</li>
+    </ul>
+
+    <h2>Related reading</h2>
+    <ul>
+        <li><a href="/blog/low-cost-bank-account-canada/">Low-cost and no-cost bank accounts: who qualifies</a></li>
+        <li><a href="/blog/eq-bank-review/">EQ Bank review</a></li>
+        <li><a href="/blog/cdic-coverage-explained-canada/">How CDIC coverage works</a></li>
+        <li><a href="/blog/best-high-interest-savings-accounts-canada/">Best high-interest savings accounts</a></li>
+        <li><a href="/blog/cheque-hold-periods-canada/">How long a bank can hold a cheque</a></li>
     </ul>
 
         <p><strong>Related:</strong> <a href="/blog/koho-review/">KOHO review: fees, interest and credit building</a> &middot; <a href="/blog/eq-bank-review/">EQ Bank review: Personal Account, GICs and transfers</a> &middot; <a href="/blog/unclaimed-bank-balances-canada/">Unclaimed bank balances: how to find and claim the money</a> &middot; <a href="/blog/bank-complaint-process-canada/">How to complain about a bank</a></p>
@@ -1015,10 +1028,15 @@ export const budgetingClusterPosts: BudgetPost[] = [
 
     <p><strong>Related:</strong> <a href="/blog/low-cost-bank-account-canada/">Low-cost and no-cost bank accounts: who qualifies</a> &middot; <a href="/blog/cheque-hold-periods-canada/">How long a bank can hold a cheque</a></p>
 
-    ${footer}
+    <div class="article-footer">
+        <p><strong>Disclaimer:</strong> General education about Canadian chequing accounts, not a product recommendation or deposit-insurance advice. Monthly fees, ATM fees, overdraft terms, interest rates and welcome offers come from Simplii Financial, Tangerine, EQ Bank, CIBC and Wealthsimple pages read December 22, 2026. Simplii and Tangerine chequing interest percentages did not render on those pages that day and are not quoted. CIBC says Smart Account fees change on January 1, 2027. Confirm the live page before you open or close an account.</p>
+        <div class="footer-note">Published: September 27, 2026 | Updated: December 22, 2026 | Category: Budgeting &amp; Saving | Author: Andrew</div>
+    </div>
 
 </div>`
   ),
+    updated: '2026-12-22',
+  },
 
   {
     ...budgetPost(
