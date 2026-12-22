@@ -205,10 +205,10 @@ export const SUBCATEGORIES: Record<string, SubcategoryRecord[]> = {
     {
       slug: "cash-back",
       name: "Cash Back Cards",
-      pageTitle: "Cash Back Credit Cards in Canada",
+      pageTitle: "Best Cash Back Credit Cards in Canada 2026: Top Picks & Rates",
       metaDescription:
-        "Cash back credit cards in Canada by spending category: groceries, gas, Costco and everyday spend, with the annual-fee math for real budgets.",
-      description: "Cash back cards by spending category, with fee break-even math.",
+        "Compare the best cash back credit cards in Canada for 2026: grocery, gas, no-fee and everyday rates. Issuer fees checked December 22, 2026.",
+      description: "Best cash back cards in Canada for 2026, ranked by groceries, gas, no annual fee and everyday spend.",
     },
     {
       slug: "travel-points",
@@ -722,8 +722,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
   },
   "credit-cards/cash-back": {
     intro: [
-      "Cash back is the simplest reward: a percentage of what you spend comes back as money, with no points to value. This hub is for Canadians who want the card that pays the most on the way they actually spend, whether that's groceries, gas, Costco or everything on one card.",
-      "Start with the best cash back cards guide, then the category guides. Every pick shows the math for a stated monthly budget, the annual fee break-even, and who the card doesn't suit. Earn rates, caps and fees come from the issuer's own page with the date checked, because card terms change often.",
+      "The best cash back credit card in Canada is the one that pays the most on the way you actually spend, after the annual fee, the cap and whether the store takes the card. This hub compares Canadian cash back cards for groceries and recurring bills, no-fee cards, gas and transit, and flat-rate everyday spend.",
+      "Use the table on this page for the December 22, 2026 issuer rates. Then open the spending-category guide for the worked budget, or the grocery, Costco, Tangerine, Amex and Neo guides when one of those is the next question. Earn rates, caps and fees come from the issuer's own page, because card terms change often.",
       "If you travel more than a couple of times a year, compare against the travel rewards hub before you apply.",
     ],
     decisions: ["Which cash back card pays most on my budget?", "Is an annual fee worth it at my spending?", "Which card works at Costco and grocery stores?", "Should I use one card or two?"],
