@@ -994,7 +994,7 @@ export const creditCardClusterPosts: CardPost[] = [
     <p>Only if you will redeem on a partner you actually book. Aeroplan is one currency. A devaluation hits a co-brand balance directly. If you buy the cheapest cash fare on whoever is flying, a cash-back card is the cleaner rebate. The travel-rewards guide separates that structure from a locked airline programme.</p>
 
     <h3>Can I get the welcome bonus if I had the card before?</h3>
-    <p>Often no. Issuer offers reviewed in September 2026 exclude current and former cardholders of the same product, and Aeroplan's programme terms can exclude people who received a bonus on another issuer's card in the same category. Read the footnote on the application. Do not plan a year of spending around a bonus you are not eligible for.</p>
+    <p>Often no. Issuer offers reviewed on December 22, 2026 exclude current and former cardholders of the same product, and Aeroplan's programme terms can exclude people who received a bonus on another issuer's card in the same category. Read the footnote on the application. Do not plan a year of spending around a bonus you are not eligible for.</p>
 
     <h2>Sources</h2>
     <ul>
@@ -1072,7 +1072,7 @@ export const creditCardClusterPosts: CardPost[] = [
     </table>
     </div>
 
-    <p>Other fintech and prepaid products advertise no foreign fees. This page does not assign them a rate that was not on an issuer page reviewed in September 2026. If your card's agreement is silent, do not assume the markup is zero. Confirm your own card before you travel. The Financial Consumer Agency of Canada explains credit-card fees in consumer language if the agreement is opaque.</p>
+    <p>Other fintech and prepaid products advertise no foreign fees. This page does not assign them a rate that was not on an issuer page reviewed on December 22, 2026. If your card's agreement is silent, do not assume the markup is zero. Confirm your own card before you travel. The Financial Consumer Agency of Canada explains credit-card fees in consumer language if the agreement is opaque.</p>
 
     <h2>When does avoiding 2.5 percent pay for the annual fee?</h2>
 

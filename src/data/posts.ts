@@ -2470,7 +2470,7 @@ const allPosts: BlogPostRecord[] = [
                     <td><a href="https://www.scotiabank.com/ca/en/personal/credit-cards/visa/momentum-infinite-card.html">Scotia Momentum Visa Infinite+</a></td>
                     <td>$120</td>
                     <td>4% groceries and recurring payments; 2% gas, EV charging, transit, rideshare and food delivery</td>
-                    <td>Each accelerated rate has its own $25,000 annual spend limit, then 1%. Income bands on the page start at $60,000 personal.</td>
+                    <td>Each accelerated rate has its own $25,000 annual spend limit. After either limit is reached, further purchases earn 1%. Income bands on the page start at $60,000 personal.</td>
                 </tr>
                 <tr>
                     <td><a href="https://www.rogersbank.com/en/rogers_red_worldelite_mastercard_details">Rogers Red World Elite Mastercard</a></td>
@@ -2581,7 +2581,7 @@ const allPosts: BlogPostRecord[] = [
                     <td>$120 ($50 per additional card)</td>
                     <td>4% groceries and recurring bill payments; 2% gas, EV charging, transit, rideshare and food delivery</td>
                     <td>1% after the caps</td>
-                    <td>4% up to $25,000 a year; 2% up to $25,000. Redeem from $25. Income bands on the page start at $60,000 personal or $100,000 household.</td>
+                    <td>4% up to $25,000 a year; 2% up to $25,000. After either limit, further purchases earn 1%. Redeem from $25. Income bands on the page start at $60,000 personal or $100,000 household.</td>
                 </tr>
                 <tr class="highlight-row">
                     <td><a href="https://www.rogersbank.com/en/rogers_red_worldelite_mastercard_details">Rogers Red World Elite Mastercard</a></td>
