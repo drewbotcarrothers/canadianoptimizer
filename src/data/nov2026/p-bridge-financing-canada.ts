@@ -6,7 +6,7 @@ const RBC = 'https://www.rbcroyalbank.com/mortgages/bridge-financing.html';
 const SELL = 'https://www.canada.ca/en/financial-consumer-agency/services/selling-home.html';
 const TD = 'https://www.td.com/ca/en/personal-banking/products/mortgages/financing-between-homes';
 
-const disclaimer = `General education, not legal, tax, or real estate advice. Fees, commission descriptions, disclosure guidance and bridge financing terms are from the Financial Consumer Agency of Canada, Ontario Securities Commission (GetSmarterAboutMoney), Real Estate Council of Ontario, TD and RBC pages cited in Sources, read December 22, 2026. Lender terms and provincial rules differ, and labelled examples use illustration amounts unless they are attributed to a cited source. Confirm current terms with your lender, lawyer or real estate professional before relying on them.`;
+const disclaimer = `General education, not legal, tax, or real estate advice. Bridge financing terms are from the TD and RBC pages cited in Sources, and selling-cost and closing-date notes are from the Financial Consumer Agency of Canada and Real Estate Council of Ontario pages cited in Sources, read December 22, 2026. Lender terms differ, and labelled examples use illustration amounts unless they are attributed to a cited source. Confirm current terms with your lender, lawyer or real estate professional before relying on them.`;
 
 const content = `<div class="container">
 <div class="hook">

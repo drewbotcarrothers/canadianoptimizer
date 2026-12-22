@@ -7,7 +7,7 @@ const CALC = 'https://www.canada.ca/en/revenue-agency/services/tax/individuals/t
 const FOLIO = 'https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-5-international-residency/series-5-international-residency-folio-4-foreign-currency/income-tax-folio-s5-f4-c1-income-tax-reporting-currency.html';
 const T4037 = 'https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html';
 
-const disclaimer = `General education, not financial advice, and not tax or investment advice. Tax rules, exchange-rate guidance and investing descriptions are from the Canada Revenue Agency, Bank of Canada, US Securities and Exchange Commission (Investor.gov) and CIRO pages cited in Sources, read December 22, 2026. Labelled examples use illustration amounts and illustration exchange rates. Rules and product terms can change, so check the current pages before relying on them.`;
+const disclaimer = `General education, not financial advice, and not tax or investment advice. Tax rules and exchange-rate guidance are from the Canada Revenue Agency and Bank of Canada pages cited in Sources, read December 22, 2026. Labelled examples use illustration amounts and illustration exchange rates. Rules and product terms can change, so check the current pages before relying on them.`;
 
 const content = `<div class="container">
 <div class="hook">

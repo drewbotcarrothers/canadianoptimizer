@@ -3,8 +3,9 @@ import { batchFooter, batchPost } from './types';
 const D = '2026-12-22';
 const INTL = 'https://www.investor.gov/introduction-investing/investing-basics/investment-products/international-investing';
 const INTL2 = 'https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/international-investing';
+const T4037 = 'https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html';
 
-const disclaimer = `General education, not financial advice, and not tax or investment advice. Tax rules, exchange-rate guidance and investing descriptions are from the Canada Revenue Agency, Bank of Canada, US Securities and Exchange Commission (Investor.gov) and CIRO pages cited in Sources, read December 22, 2026. Labelled examples use illustration amounts and illustration exchange rates. Rules and product terms can change, so check the current pages before relying on them.`;
+const disclaimer = `General education, not financial advice, and not tax or investment advice. International investing risks are from the US Securities and Exchange Commission (Investor.gov) pages cited in Sources, and the Canadian-dollar capital-gain conversion rule is from the Canada Revenue Agency page cited in Sources, read December 22, 2026. Labelled examples use illustration amounts and illustration exchange rates. Rules and product terms can change, so check the current pages before relying on them.`;
 
 const content = `<div class="container">
 <div class="hook">
@@ -44,7 +45,7 @@ const content = `<div class="container">
 
 <h2 id="why">Why do investors invest internationally?</h2>
 <p>The SEC gives two chief reasons. The first is diversification: international investing may help spread investment risk among foreign companies and markets in addition to domestic ones. The second is growth: international investing takes advantage of the potential for growth in some foreign economies, particularly in emerging markets.</p>
-<p>For a Canadian investor, the domestic market is a small share of the world's stock markets, so international investments are a common part of a diversified portfolio. The reasons are similar, but so are the risks, and this guide focuses on those risks.</p>
+<p>The SEC writes for US investors, but the same two reasons and the same list of risks are the ones a Canadian investor has to weigh when buying outside Canada. This guide focuses on those risks.</p>
 <div class="did-you-know" data-info-gain><strong>What this page adds:</strong> a December 22, 2026 guide to the SEC's list of international investing risks, written for Canadians, that links each risk to the Canadian tax and currency topics that follow from it, with a labelled example showing how a home-market gain can become a Canadian-dollar loss.</div>
 
 <h2 id="diversify">Does international investing always reduce risk?</h2>
@@ -86,7 +87,7 @@ const content = `<div class="container">
 <p>Market operations can differ too. The SEC says there may be different time periods for clearance and settlement, some foreign markets may not report trades within the same period, and rules for safekeeping shares held by foreign custodians may differ. If a foreign custodian has credit problems or fails, shares purchased in a foreign market may have different levels of protection.</p>
 
 <h2 id="canada">Which Canadian tax points apply?</h2>
-<p>International investing brings Canadian tax questions. Foreign income may have foreign tax withheld, and the foreign tax credit may help; see <a href="/blog/foreign-tax-credit-canada/">the foreign tax credit</a>. Gains and losses are calculated in Canadian dollars. Holding foreign property above a cost threshold can require Form T1135, covered in <a href="/blog/foreign-property-t1135-canada/">foreign property and Form T1135</a>. US holdings can raise US estate tax issues, covered in <a href="/blog/us-estate-tax-canadians/">US estate tax for Canadians</a>.</p>
+<p>International investing brings Canadian tax questions. Foreign income may have foreign tax withheld, and the foreign tax credit may help; see <a href="/blog/foreign-tax-credit-canada/">the foreign tax credit</a>. Guide T4037 says that when capital property was bought and sold in a foreign currency, proceeds, adjusted cost base and expenses are converted to Canadian dollars using the exchange rates in effect at the relevant times. Holding foreign property above a cost threshold can require Form T1135, covered in <a href="/blog/foreign-property-t1135-canada/">foreign property and Form T1135</a>. US holdings can raise US estate tax issues, covered in <a href="/blog/us-estate-tax-canadians/">US estate tax for Canadians</a>.</p>
 
 <h2 id="example">Labelled example: a gain at home, a loss in Canadian dollars</h2>
 <p><em>Labelled example with illustration amounts and illustration exchange rates.</em> Suppose a Canadian buys a foreign investment for 1,000 units of a foreign currency when the illustration exchange rate is 1.50 Canadian dollars per unit. Later the investment is worth 1,100 units, a gain in the home market, but the illustration exchange rate has fallen to 1.30.</p>
@@ -139,6 +140,7 @@ const content = `<div class="container">
 <ul>
     <li><a href="${INTL2}">US Securities and Exchange Commission, Investor.gov: Investor Bulletin, International Investing</a>, reviewed December 22, 2026</li>
     <li><a href="${INTL}">US Securities and Exchange Commission, Investor.gov: International Investing</a>, reviewed December 22, 2026</li>
+    <li><a href="${T4037}">Canada Revenue Agency: Guide T4037, Capital Gains</a>, reviewed December 22, 2026</li>
 </ul>
 
 <h2>Related reading</h2>

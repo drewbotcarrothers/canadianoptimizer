@@ -5,7 +5,7 @@ const BREAK = 'https://www.canada.ca/en/financial-consumer-agency/services/mortg
 const DISCH = 'https://www.canada.ca/en/financial-consumer-agency/services/mortgages/mortgage-discharge.html';
 const SELL = 'https://www.canada.ca/en/financial-consumer-agency/services/selling-home.html';
 
-const disclaimer = `General education, not legal, tax, or real estate advice. Fees, commission descriptions, disclosure guidance and bridge financing terms are from the Financial Consumer Agency of Canada, Ontario Securities Commission (GetSmarterAboutMoney), Real Estate Council of Ontario, TD and RBC pages cited in Sources, read December 22, 2026. Lender terms and provincial rules differ, and labelled examples use illustration amounts unless they are attributed to a cited source. Confirm current terms with your lender, lawyer or real estate professional before relying on them.`;
+const disclaimer = `General education, not legal, tax, or real estate advice. Discharge steps, fees and complaint guidance are from the Financial Consumer Agency of Canada pages cited in Sources, read December 22, 2026. Lender terms and provincial rules differ, and labelled examples use illustration amounts unless they are attributed to a cited source. Confirm current terms with your lender, lawyer or real estate professional before relying on them.`;
 
 const content = `<div class="container">
 <div class="hook">
@@ -60,7 +60,7 @@ const content = `<div class="container">
 
 <h2 id="heloc">What if there is a HELOC attached to the mortgage?</h2>
 <p>A home equity line of credit attached to the mortgage generally has to be dealt with before the discharge. The FCAC says that once the mortgage is paid off, you also need to make sure you do not owe any amount on related products. If you have a HELOC with your mortgage, you need to pay it off and close it before getting a mortgage discharge.</p>
-<p>For a seller, that means the payout figure on closing may include more than the mortgage balance. Ask the lender early for a payout statement that lists every product secured by the property, so the lawyer or notary can plan the discharge. If a credit line is left open, the discharge can stall while the lender's charge stays on title.</p>
+<p>For a seller, that means the payout figure on closing may include more than the mortgage balance. Ask the lender early for a payout statement that lists every product secured by the property, so the lawyer or notary can plan the discharge. The FCAC says a HELOC with the mortgage needs to be paid off and closed before getting a mortgage discharge.</p>
 
 <h2 id="cost">How much does discharging a mortgage cost?</h2>
 <p>The cost depends on the lender, the province or territory, and whether a professional handles the paperwork. The FCAC describes three kinds of fees.</p>

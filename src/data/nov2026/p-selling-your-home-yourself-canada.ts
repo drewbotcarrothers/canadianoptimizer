@@ -6,7 +6,7 @@ const CHECK = 'https://www.reco.on.ca/consumers/information-for-sellers/sellers-
 const FSBO = 'https://www.getsmarteraboutmoney.ca/invest/investment-products/real-estate/selling-your-home-without-an-agent/';
 const SELL = 'https://www.canada.ca/en/financial-consumer-agency/services/selling-home.html';
 
-const disclaimer = `General education, not legal, tax, or real estate advice. Fees, commission descriptions, disclosure guidance and bridge financing terms are from the Financial Consumer Agency of Canada, Ontario Securities Commission (GetSmarterAboutMoney), Real Estate Council of Ontario, TD and RBC pages cited in Sources, read December 22, 2026. Lender terms and provincial rules differ, and labelled examples use illustration amounts unless they are attributed to a cited source. Confirm current terms with your lender, lawyer or real estate professional before relying on them.`;
+const disclaimer = `General education, not legal, tax, or real estate advice. Commission ranges, private-sale costs and disclosure guidance are from the Financial Consumer Agency of Canada, Ontario Securities Commission (GetSmarterAboutMoney) and Real Estate Council of Ontario pages cited in Sources, read December 22, 2026. Provincial rules differ, and labelled examples use illustration amounts unless they are attributed to a cited source. Confirm current terms with your lawyer or real estate professional before relying on them.`;
 
 const content = `<div class="container">
 <div class="hook">
@@ -72,7 +72,7 @@ const content = `<div class="container">
         </tbody>
     </table>
 </div>
-<p>GetSmarterAboutMoney suggests asking yourself two questions: whether you are confident you can sell for a price close to what an agent would get, and whether you are comfortable negotiating with buyers and their agents. If the answer to either is no, it says, the sale may take longer and require more of your own time and effort, and using an agent may be worth considering. It also notes that selling your own home can be easier when the market is active, while finding a buyer yourself may not be so easy when sales are slower.</p>
+<p>GetSmarterAboutMoney lists five questions to ask before deciding, including whether you are confident you can sell for a price close to what an agent would get, whether you want to be highly involved, whether you will have time to show the home, whether you are comfortable showing it, and whether you are comfortable negotiating with buyers and their agents. If the answer to any of those questions is no, it says the process may take longer and require more of your own time and effort, and using an agent may be worth considering. It also notes that selling your own home can be easier when the market is active, while finding a buyer yourself may not be so easy when sales are slower.</p>
 
 <h2 id="price">How do you set the sale price yourself?</h2>
 <p>Setting the right sale price matters on either route. The FCAC says that to set it, you can compare current listings of similar homes in your neighbourhood, ask a realtor to suggest a price, or hire a professional appraiser to determine the house value. It also reminds sellers to factor selling costs into the sale price.</p>

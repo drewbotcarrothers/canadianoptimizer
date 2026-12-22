@@ -3,12 +3,13 @@ import { batchFooter, batchPost } from './types';
 const D = '2026-12-22';
 const ADR = 'https://www.investor.gov/additional-resources/news-alerts/alerts-bulletins/investor-bulletin-american-depositary-receipts';
 const INTL = 'https://www.investor.gov/introduction-investing/investing-basics/investment-products/international-investing';
+const T4037 = 'https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html';
 
-const disclaimer = `General education, not financial advice, and not tax or investment advice. Tax rules, exchange-rate guidance and investing descriptions are from the Canada Revenue Agency, Bank of Canada, US Securities and Exchange Commission (Investor.gov) and CIRO pages cited in Sources, read December 22, 2026. Labelled examples use illustration amounts and illustration exchange rates. Rules and product terms can change, so check the current pages before relying on them.`;
+const disclaimer = `General education, not financial advice, and not tax or investment advice. ADR descriptions are from the US Securities and Exchange Commission (Investor.gov) pages cited in Sources, and the Canadian-dollar capital-gain conversion rule is from the Canada Revenue Agency page cited in Sources, read December 22, 2026. Labelled examples use illustration amounts. Rules and product terms can change, so check the current pages before relying on them.`;
 
 const content = `<div class="container">
 <div class="hook">
-    Many non-US companies reach North American investors through a US-dollar security rather than their home-market shares. <span class="highlight">An American depositary receipt (ADR) is a security that represents shares of a non-US company held by a US depositary bank, trades in US dollars, and can carry custody fees that are often deducted from dividends.</span> This guide explains how ADRs work, the levels and fees, and what Canadian investors should check, based on the US Securities and Exchange Commission's investor bulletin. It is part of the <a href="/category/investing/us-global/">US and global investing hub</a>.</div>
+    Many non-US companies reach investors through a US-dollar security rather than their home-market shares. <span class="highlight">An American depositary receipt (ADR) is a security that represents shares of a non-US company held by a US depositary bank, trades in US dollars, and can carry custody fees that are often deducted from dividends.</span> This guide explains how ADRs work, the levels and fees, and what Canadian investors should check, based on the US Securities and Exchange Commission's investor bulletin. It is part of the <a href="/category/investing/us-global/">US and global investing hub</a>.</div>
 
 <p>An ADR is a security that represents shares of non-US companies held by a US depositary bank outside the United States, according to the SEC's investor bulletin on ADRs. ADRs trade in US dollars and clear through US settlement systems, which lets holders avoid transacting in a foreign currency. Depositary banks may charge custody fees, and other fees can apply, so the costs deserve a look before buying.</p>
 
@@ -84,7 +85,7 @@ const content = `<div class="container">
 
 <h2 id="canada">What should a Canadian investor consider?</h2>
 <p>ADRs trade in US dollars, so a Canadian buying them generally needs US dollars, which brings currency conversion into the cost. Conversion methods are covered in <a href="/blog/norberts-gambit-canada-guide/">Norbert's Gambit step by step</a>. Dividends paid on foreign shares may have foreign tax withheld, and the account type can affect what is lost, as explained in <a href="/blog/us-withholding-tax-by-account-canada/">US withholding tax by account type</a>. Foreign tax paid may be relevant to <a href="/blog/foreign-tax-credit-canada/">the foreign tax credit</a>.</p>
-<p>When an ADR is sold, the gain or loss is calculated in Canadian dollars, converting proceeds and cost at the exchange rates on their own dates, as explained in <a href="/blog/exchange-rates-for-foreign-investments-tax-canada/">exchange rates for foreign investments</a>. Foreign holdings can also bring reporting requirements, covered in <a href="/blog/foreign-property-t1135-canada/">foreign property and Form T1135</a>, and US estate tax issues, covered in <a href="/blog/us-estate-tax-canadians/">US estate tax for Canadians</a>.</p>
+<p>When capital property bought in a foreign currency is sold, Guide T4037 says the proceeds must be converted to Canadian dollars using the exchange rate in effect at the time of the sale, and the adjusted cost base using the exchange rate in effect at the time the property was acquired. That date-by-date conversion is explained in <a href="/blog/exchange-rates-for-foreign-investments-tax-canada/">exchange rates for foreign investments</a>. Foreign holdings can also bring reporting requirements, covered in <a href="/blog/foreign-property-t1135-canada/">foreign property and Form T1135</a>, and US estate tax issues, covered in <a href="/blog/us-estate-tax-canadians/">US estate tax for Canadians</a>.</p>
 <p>Some foreign companies also list shares directly in the US rather than through ADRs, and Canadian investors can also buy international exposure through funds and ETFs. Those routes are compared in <a href="/blog/international-investing-risks-canadians/">international investing risks for Canadians</a>.</p>
 
 <h2 id="example">Labelled example: an ADR custody fee</h2>
@@ -135,6 +136,7 @@ const content = `<div class="container">
 <ul>
     <li><a href="${ADR}">US Securities and Exchange Commission, Investor.gov: Investor Bulletin, American Depositary Receipts</a>, reviewed December 22, 2026</li>
     <li><a href="${INTL}">US Securities and Exchange Commission, Investor.gov: International Investing</a>, reviewed December 22, 2026</li>
+    <li><a href="${T4037}">Canada Revenue Agency: Guide T4037, Capital Gains</a>, reviewed December 22, 2026</li>
 </ul>
 
 <h2>Related reading</h2>

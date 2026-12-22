@@ -13,21 +13,21 @@
   "publishDate": "2026-12-22",
   "agentChecks": {
     "2a": {
-      "pass": null,
-      "by": "",
-      "on": "",
-      "note": ""
+      "pass": true,
+      "by": "fresh source checker 2026-12-22 (separate agent, not the writer)",
+      "on": "2026-12-22",
+      "note": "Opening answer states that an ADR represents non-US shares held by a US depositary bank, trades in US dollars, and can carry custody fees. Each question H2 opens with the ADR definition, ratio, creation, sponsored versus unsponsored, levels, fees, disclosure, Canadian considerations, the labelled fee example, or the checklist."
     },
     "4a": {
-      "pass": null,
-      "by": "",
-      "on": "",
-      "note": ""
+      "pass": true,
+      "by": "fresh source checker 2026-12-22 (separate agent, not the writer)",
+      "on": "2026-12-22",
+      "note": "No invented quotes, tests, or first-person experience. The 1,000 ADR fee range is the SEC example and is labelled as such. The Canadian-dollar gain sentence now cites Guide T4037, which was added to Sources. Disclaimer now names Investor.gov and the CRA."
     },
     "6a": {
-      "pass": null,
-      "by": "",
-      "on": "",
+      "pass": true,
+      "by": "fresh source checker 2026-12-22 (separate agent, not the writer)",
+      "on": "2026-12-22",
       "note": "not a money page"
     }
   }

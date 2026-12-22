@@ -9,7 +9,7 @@ const INSP = 'https://www.reco.on.ca/consumers/information-for-buyers/home-inspe
 const PIS = 'https://www.reco.on.ca/consumers/information-for-sellers/property-information-statements/';
 const SELL = 'https://www.canada.ca/en/financial-consumer-agency/services/selling-home.html';
 
-const disclaimer = `General education, not legal, tax, or real estate advice. Fees, commission descriptions, disclosure guidance and bridge financing terms are from the Financial Consumer Agency of Canada, Ontario Securities Commission (GetSmarterAboutMoney), Real Estate Council of Ontario, TD and RBC pages cited in Sources, read December 22, 2026. Lender terms and provincial rules differ, and labelled examples use illustration amounts unless they are attributed to a cited source. Confirm current terms with your lender, lawyer or real estate professional before relying on them.`;
+const disclaimer = `General education, not legal, tax, or real estate advice. Defect, material-fact, stigma and property-information guidance is from the Real Estate Council of Ontario and Financial Consumer Agency of Canada pages cited in Sources, read December 22, 2026. Provincial rules differ, and labelled examples are illustrations, not legal advice. Confirm current duties with a lawyer or real estate professional before relying on them.`;
 
 const content = `<div class="container">
 <div class="hook">
