@@ -6,8 +6,10 @@ import NewsletterSignup from '@/components/newsletter/NewsletterSignup';
 import {
   CORE_CALCULATORS,
   HOURLY_SCENARIO_PAGES,
+  PROVINCE_COMPARISON_PAGES,
   PROVINCIAL_CALCULATOR_PAGES,
   REFERENCE_HUBS,
+  RRSP_INCOME_SCENARIO_PAGES,
   SALARY_SCENARIO_PAGES,
   TFSA_BIRTH_YEAR_PAGES,
 } from '@/data/calculators';
@@ -363,6 +365,70 @@ export default function CalculatorsHubPage() {
                           className="text-canadian-red hover:underline font-medium"
                         >
                           ${item.hourlyRate}/hr after tax in {item.provinceName}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              );
+            })}
+          </div>
+        </section>
+
+        {/* 2027 Province-vs-Province Tax Comparisons */}
+        <section
+          id="province-vs-province-tax"
+          aria-labelledby="province-comparison-heading"
+          className="mt-10 bg-white rounded-2xl border border-gray-200 p-6 md:p-8 shadow-sm"
+        >
+          <h2 id="province-comparison-heading" className="text-2xl font-bold text-charcoal mb-1.5">
+            2027 Province-vs-Province Income Tax Comparisons
+          </h2>
+          <p className="text-sm text-gray-600 mb-5">
+            Side-by-side 2027 take-home pay, federal/provincial brackets, CPP/QPP, and EI comparisons for popular Canadian relocation pairs.
+          </p>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+            {PROVINCE_COMPARISON_PAGES.map((pair) => (
+              <Link
+                key={pair.slug}
+                href={pair.href}
+                className="rounded-xl border border-gray-200 bg-light-slate hover:bg-white hover:border-canadian-red px-4 py-3 text-sm font-semibold text-charcoal hover:text-canadian-red transition-colors"
+              >
+                {pair.nameA} vs. {pair.nameB} (2027) &rarr;
+              </Link>
+            ))}
+          </div>
+        </section>
+
+        {/* RRSP Tax Refund by Province & Income */}
+        <section
+          id="rrsp-refund-by-income"
+          aria-labelledby="rrsp-income-heading"
+          className="mt-10 bg-white rounded-2xl border border-gray-200 p-6 md:p-8 shadow-sm"
+        >
+          <h2 id="rrsp-income-heading" className="text-2xl font-bold text-charcoal mb-1.5">
+            RRSP Tax Refund by Province &amp; Income ($60K–$150K)
+          </h2>
+          <p className="text-sm text-gray-600 mb-5">
+            Exact 2026 (March 1, 2027 deadline) and 2027 RRSP tax savings from $2,500 up to 18% of income.
+          </p>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            {(['ON', 'BC', 'AB', 'QC'] as const).map((code) => {
+              const items = RRSP_INCOME_SCENARIO_PAGES.filter((item) => item.provinceCode === code);
+              const provinceName = items[0]?.provinceName ?? code;
+              return (
+                <div key={code}>
+                  <h3 className="text-sm font-bold uppercase tracking-wider text-charcoal mb-3 pb-2 border-b border-gray-200">
+                    {provinceName}
+                  </h3>
+                  <ul className="space-y-2 text-sm">
+                    {items.map((item) => (
+                      <li key={item.slug}>
+                        <Link
+                          href={item.href}
+                          className="text-canadian-red hover:underline font-medium"
+                        >
+                          RRSP refund on ${item.income.toLocaleString('en-CA')}
                         </Link>
                       </li>
                     ))}

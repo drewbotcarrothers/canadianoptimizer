@@ -3,8 +3,10 @@ import { ALL_PRODUCTS } from '@/data/ebooks';
 import {
   CORE_CALCULATORS,
   HOURLY_SCENARIO_PAGES,
+  PROVINCE_COMPARISON_PAGES,
   PROVINCIAL_CALCULATOR_PAGES,
   REFERENCE_HUBS,
+  RRSP_INCOME_SCENARIO_PAGES,
   RRSP_PROVINCE_PAGES,
   TFSA_BIRTH_YEAR_PAGES,
 } from '@/data/calculators';
@@ -62,6 +64,20 @@ export function GET() {
       category: 'Taxes & Earning',
       type: 'Calculator' as const,
       excerpt: `2027 annual, monthly, and biweekly take-home pay for $${item.hourlyRate}/hr in ${item.provinceName} (37.5h, 40h, and 1.5x overtime).`,
+    })),
+    ...RRSP_INCOME_SCENARIO_PAGES.map((item) => ({
+      title: `RRSP Tax Refund on $${item.income.toLocaleString('en-CA')} in ${item.provinceName}`,
+      url: item.href,
+      category: 'Taxes & Retirement',
+      type: 'Calculator' as const,
+      excerpt: `2026 (March 1, 2027 deadline) and 2027 RRSP tax refund breakdown for $${item.income.toLocaleString('en-CA')} income in ${item.provinceName}.`,
+    })),
+    ...PROVINCE_COMPARISON_PAGES.map((item) => ({
+      title: `${item.nameA} vs. ${item.nameB} Income Tax 2027`,
+      url: item.href,
+      category: 'Taxes',
+      type: 'Calculator' as const,
+      excerpt: `Side-by-side 2027 ${item.nameA} vs. ${item.nameB} income tax, CPP/QPP, EI, and after-tax take-home pay comparison.`,
     })),
     ...ALL_PRODUCTS.map((product) => ({
       title: product.title,

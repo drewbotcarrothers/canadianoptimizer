@@ -8,6 +8,10 @@ import { PROVINCES_2027, type ProvinceCode } from '@/lib/income-tax-2027';
 import { ALL_TFSA_BIRTH_YEAR_SUMMARIES } from '@/lib/tfsa-room-2027';
 import { ALL_PROVINCE_RRSP_SUMMARIES } from '@/lib/rrsp-refund';
 import { ALL_HOURLY_SCENARIO_SUMMARIES } from '@/lib/hourly-wage-2027';
+import {
+  ALL_RRSP_INCOME_SCENARIOS,
+  PROVINCE_COMPARISON_PAIRS,
+} from '@/lib/province-comparison-2027';
 
 export type CalculatorEntry = {
   id: string;
@@ -212,12 +216,34 @@ export type HourlyScenarioPage = {
   href: string;
 };
 
+export type RrspIncomeScenarioPage = {
+  kind: 'rrsp-income';
+  slug: string;
+  income: number;
+  provinceCode: ProvinceCode;
+  provinceSlug: string;
+  provinceName: string;
+  href: string;
+};
+
+export type ProvinceComparisonPage = {
+  kind: 'province-comparison';
+  slug: string;
+  codeA: ProvinceCode;
+  codeB: ProvinceCode;
+  nameA: string;
+  nameB: string;
+  href: string;
+};
+
 export type DynamicCalculatorPage =
   | ProvincialCalculatorPage
   | SalaryScenarioPage
   | TfsaBirthYearPage
   | RrspProvincePage
-  | HourlyScenarioPage;
+  | HourlyScenarioPage
+  | RrspIncomeScenarioPage
+  | ProvinceComparisonPage;
 
 export const PROVINCIAL_CALCULATOR_PAGES: ProvincialCalculatorPage[] = PROVINCES_2027.map((prov) => ({
   kind: 'province',
@@ -282,12 +308,40 @@ export const HOURLY_SCENARIO_PAGES: HourlyScenarioPage[] = ALL_HOURLY_SCENARIO_S
   })
 );
 
+/** 20 RRSP refund pages by province and income ($60k–$150k across ON, BC, AB, QC). */
+export const RRSP_INCOME_SCENARIO_PAGES: RrspIncomeScenarioPage[] = ALL_RRSP_INCOME_SCENARIOS.map(
+  (item) => ({
+    kind: 'rrsp-income',
+    slug: item.slug,
+    income: item.income,
+    provinceCode: item.provinceCode,
+    provinceSlug: item.provinceSlug,
+    provinceName: item.provinceName,
+    href: item.href,
+  })
+);
+
+/** 12 high-intent 2027 province-vs-province tax comparison pages. */
+export const PROVINCE_COMPARISON_PAGES: ProvinceComparisonPage[] = PROVINCE_COMPARISON_PAIRS.map(
+  (item) => ({
+    kind: 'province-comparison',
+    slug: item.slug,
+    codeA: item.codeA,
+    codeB: item.codeB,
+    nameA: item.nameA,
+    nameB: item.nameB,
+    href: item.href,
+  })
+);
+
 export const ALL_DYNAMIC_CALCULATOR_PAGES: DynamicCalculatorPage[] = [
   ...PROVINCIAL_CALCULATOR_PAGES,
   ...SALARY_SCENARIO_PAGES,
   ...TFSA_BIRTH_YEAR_PAGES,
   ...RRSP_PROVINCE_PAGES,
   ...HOURLY_SCENARIO_PAGES,
+  ...RRSP_INCOME_SCENARIO_PAGES,
+  ...PROVINCE_COMPARISON_PAGES,
 ];
 
 export function findDynamicCalculatorPage(slug: string): DynamicCalculatorPage | undefined {

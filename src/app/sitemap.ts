@@ -42,7 +42,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const calculatorEntries: MetadataRoute.Sitemap = ALL_DYNAMIC_CALCULATOR_PAGES.map((page) => ({
     url: `${SITE_URL}${page.href}`,
-    lastModified: '2026-12-17',
+    lastModified: '2026-12-22',
   }));
 
   // Sales pages only; thank-you pages are noindex and stay out of the sitemap.

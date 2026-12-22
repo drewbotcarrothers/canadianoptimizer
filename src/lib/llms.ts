@@ -1,7 +1,7 @@
 import { posts } from '@/data/posts';
 import { CATEGORIES, SITE_URL } from '@/lib/site';
 import { ALL_PRODUCTS, formatPrice } from '@/data/ebooks';
-import { PROVINCIAL_CALCULATOR_PAGES } from '@/data/calculators';
+import { PROVINCE_COMPARISON_PAGES, PROVINCIAL_CALCULATOR_PAGES } from '@/data/calculators';
 
 const KEY_POSTS = [
   'how-canadian-taxes-work',
@@ -126,6 +126,10 @@ ${ALL_PRODUCTS.map((p) => `- [${p.title}](${SITE_URL}/ebooks/${p.slug}/): ${form
 ## 2027 Provincial Income Tax Calculators
 
 ${PROVINCIAL_CALCULATOR_PAGES.map((p) => `- [${p.provinceName} Income Tax Calculator 2027](${SITE_URL}${p.href})`).join('\n')}
+
+## 2027 Province-vs-Province Tax Comparisons
+
+${PROVINCE_COMPARISON_PAGES.map((p) => `- [${p.nameA} vs. ${p.nameB} Income Tax 2027](${SITE_URL}${p.href})`).join('\n')}
 
 ## Key articles
 
