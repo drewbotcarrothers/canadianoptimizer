@@ -1839,6 +1839,10 @@ export const creditCardClusterPosts: CardPost[] = [
 
     <p class="did-you-know" data-info-gain><strong>Did you know:</strong> BMO’s Preferred Rate terms, read December 22, 2026, apply 0 percent only to transfers posted in the first 18 statement periods after the account opens. A transfer made in month 6 therefore gets the leftover periods, and any unpaid amount after that window moves to the 15.99 percent cash-advance rate on BMO’s November 2, 2026 cost-of-borrowing summary.</p>
 
+    <h2>How we compared these cards</h2>
+
+    <p>We opened the issuer’s own Canadian page for each card on December 22, 2026, and copied the promotional rate, the clock, the transfer fee, the regular purchase and balance-transfer rates, and the annual fee. If a page did not print a number clearly, the figure is omitted. Aggregator roundups were not used as the source for any rate in the table.</p>
+
     <h2>Which balance transfer credit cards publish a promo in December 2026?</h2>
 
     <p>Six issuer pages stated a balance-transfer promo clearly enough to quote on December 22, 2026. Four of those promos are 0 percent. Tangerine lists 1.95 percent, and RBC Visa Classic Low Rate Option lists 1.9 percent. If your bank is missing from this table, its offer was not verified here. Open that issuer’s page.</p>
@@ -1993,6 +1997,8 @@ export const creditCardClusterPosts: CardPost[] = [
     <p>MBNA’s legal text adds a second trap. The promotional rate ends, and the remaining transferred balance moves to the 17.99 percent standard rate, from the second statement period after any late minimum payment. One missed autopay can cost you the rest of the clock. RBC’s Classic Low Rate page says a missed minimum that is still unpaid when the next statement is prepared ends the 1.9 percent introductory rate.</p>
 
     <h2>How do you do a balance transfer, step by step?</h2>
+
+    <p>Write down the current rate and balance, pick a monthly payment that finishes inside the promo, request the transfer in the issuer’s window, keep paying the old card until the transfer posts, automate the payment, and mark the promo end date.</p>
 
     <ol>
         <li><strong>Write down your current rate and balance.</strong> Use your statement.</li>
