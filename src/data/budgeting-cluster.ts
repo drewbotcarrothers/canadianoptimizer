@@ -691,7 +691,7 @@ export const budgetingClusterPosts: BudgetPost[] = [
     <p>It depends on the term. EQ says terms over one year, other than 15 and 27 months, can pay simple interest annually or compound to maturity. The one-year and shorter terms pay at maturity. The 15- and 27-month terms compound and pay at maturity.</p>
 
     <h3>Does a GIC ladder replace bonds in a portfolio?</h3>
-    <p>Not by itself. A GIC is a term deposit with a known end value if you hold it and the issuer pays. A bond ETF can fall when yields rise, and it can be sold. The portfolio decision, once the cash has a long horizon, is <a href="/blog/diy-etf-portfolio-asset-location-canada/">asset location</a> and <a href="/blog/how-to-invest-canada-guide/">how to invest</a>. Do not call a ladder a bond allocation because both feel safe.</p>
+    <p>Not by itself. A GIC is a term deposit with a known end value if you hold it and the issuer pays. A <a href="/blog/bond-etfs-vs-gics-canada/">bond ETF</a> can fall when yields rise, and it can be sold. The portfolio decision, once the cash has a long horizon, is <a href="/blog/diy-etf-portfolio-asset-location-canada/">asset location</a> and <a href="/blog/how-to-invest-canada-guide/">how to invest</a>. Do not call a ladder a bond allocation because both feel safe.</p>
 
     <h2>Sources</h2>
     <ul>

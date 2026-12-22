@@ -11,7 +11,7 @@ export const tooManyEtfsOverlapMistakesCanada = invPost(
   `<div class="container">
 
     <div class="hook">
-        A "diversified" account with twelve Canadian ETFs can still be <span class="highlight">mostly the same US stocks</span> three times over. Overlap hides in the holdings page, not in the ticker list on your statement.
+        A "diversified" account with twelve Canadian <a href="/blog/all-in-one-etfs-vs-diy-canada/">ETFs</a> can still be <span class="highlight">mostly the same US stocks</span> three times over. Overlap hides in the holdings page, not in the ticker list on your statement.
     </div>
 
     <p>iShares Core Equity ETF Portfolio (XEQT) is itself a portfolio of five underlying iShares funds. On the fact sheet reviewed for this article, the top lines included about 30.78% in a US total-market iShares fund, 24.89% in the S&amp;P/TSX Capped Composite fund, 24.26% in MSCI EAFE IMI, 14.99% in another US total-market sleeve and 4.89% in emerging markets. Adding VFV or XUS on top of XEQT is not more diversification. It is more of the same US exposure.</p>
