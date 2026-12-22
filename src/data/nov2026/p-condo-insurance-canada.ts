@@ -1,23 +1,59 @@
 import { batchFooter, batchPost } from './types';
 
 const D = '2026-12-09';
+const UPDATED = '2026-12-22';
 const HUB = '/category/insurance/home-tenant/';
 const ACT = 'https://www.ontario.ca/laws/statute/98c19';
 const CAO = 'https://www.condoauthorityontario.ca/before-you-buy-or-rent-a-condo/fees-and-finances/insurance/';
+const CAOQ = 'https://www.condoauthorityontario.ca/knowledge-base/what-does-condo-insurance-cover/';
+const CAOG = 'https://www.condoauthorityontario.ca/wp-content/uploads/2023/09/CAOs-Buyers-Guide_2025.pdf';
 const SPA = 'https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/98043_09';
 const REG = 'https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/12_43_2000';
 const BCC = 'https://www2.gov.bc.ca/gov/content/housing-tenancy/strata-housing/operating-a-strata/finances-and-insurance/strata-corporation-insurance';
 const BCO = 'https://www2.gov.bc.ca/gov/content/housing-tenancy/strata-housing/operating-a-strata/finances-and-insurance/strata-owner-and-tenant-insurance';
 
-const disclaimer = `General education, not insurance, legal, or tax advice, and not a reading of your declaration or by-laws. Ontario text is the Condominium Act, 1998 as consolidated to December 31, 2025, e-Laws currency date November 27, 2026. British Columbia text is the Strata Property Act, Part 9, current to November 24, 2026, and the Strata Property Regulation, current to December 1, 2026. The B.C. owner page was published July 23, 2025. The Condominium Authority of Ontario insurance page was read the same day as the statutes, December 9, 2026. Dollar figures in the labelled illustration are made up so the statutory "lesser of" test can be shown. They are not a deductible, a premium, or a repair invoice. A standard unit is whatever your by-law or declarant's schedule says. Have the corporation's certificate and a licensed broker in front of you before you buy or decline an endorsement.`;
+const disclaimer = `General education, not insurance, legal, or tax advice, and not a reading of your declaration or by-laws. Ontario text is the Condominium Act, 1998 as consolidated to December 31, 2025, e-Laws currency date December 9, 2026. British Columbia text is the Strata Property Act, Part 9, current to December 15, 2026, and the Strata Property Regulation, current to December 15, 2026. The B.C. owner page was published July 23, 2025. The Condominium Authority of Ontario insurance pages and buyers' guide were read on December 22, 2026. Dollar figures in the labelled illustration are made up so the statutory "lesser of" test can be shown. They are not a deductible, a premium, or a repair invoice. A standard unit is whatever your by-law or declarant's schedule says. Have the corporation's certificate and a licensed broker in front of you before you buy or decline an endorsement.`;
 
 const content = `<div class="container">
 
     <div class="hook">
-        The corporation's policy and yours do not cover the same things, and a water leak is where that split becomes a bill. <span class="highlight">Ontario and British Columbia both put the building policy on the corporation, then let the deductible land on an owner who is tied to the loss.</span> The short version of the gaps sits in the <a href="${HUB}">home and tenant insurance hub</a>.
+        Ontario condo insurance coverage is a split. <span class="highlight">The corporation insures the standard unit and the common elements. You insure improvements, contents, and any loss assessment or deductible the corporation charges back to your unit.</span> The short version of the gaps sits in the <a href="${HUB}">home and tenant insurance hub</a>.
     </div>
 
-    <p>The corporation insures the building. You insure what the statute leaves out. <a href="${ACT}">Ontario section 99</a> requires cover on units and common elements for major perils, including water escape, at replacement cost subject to a reasonable deductible. Improvements are excluded. <a href="${SPA}">British Columbia section 149</a> requires cover on common property, common assets, buildings on the strata plan, and original fixtures. Contents, betterments, and a deductible charged to a responsible owner sit on your policy.</p>
+    <p>Ontario <a href="${ACT}">section 99</a> requires the corporation to insure units and common elements for major perils, including water escape, at replacement cost subject to a reasonable deductible. Improvements above the standard unit are left out. Deductible and loss assessment cover on the owner policy pays when you must cover the corporation's deductible.</p>
+
+    <table>
+        <caption>Ontario condo insurance coverage: corporation policy versus owner policy, reviewed December 22, 2026</caption>
+        <thead>
+            <tr>
+                <th>Item</th>
+                <th>Who insures it in Ontario</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Standard unit and common elements, major perils</td>
+                <td>Corporation, under section 99. Replacement cost, subject to a reasonable deductible.</td>
+            </tr>
+            <tr>
+                <td>Improvements or betterments above the standard unit</td>
+                <td>Owner. Section 99 does not insure improvements. The standard unit is the section 56 by-law, or the section 43 schedule if there is no by-law.</td>
+            </tr>
+            <tr>
+                <td>Contents, and living elsewhere after a loss</td>
+                <td>Owner. The Authority tells owners to keep their own insurance for fixtures, furnishings, equipment, and personal property.</td>
+            </tr>
+            <tr>
+                <td>Corporation deductible at the start</td>
+                <td>Common expense under section 105, shared by the owners.</td>
+            </tr>
+            <tr>
+                <td>Loss assessment or deductible chargeback</td>
+                <td>The owner, if section 105 or a by-law adds the amount to that unit. The buyers' guide calls the matching owner cover deductible and loss assessment.</td>
+            </tr>
+        </tbody>
+    </table>
+    <p>The household stack around that unit policy is in the <a href="/ebooks/insurance-guide/">Canadian Insurance Guide</a>. British Columbia uses a strata policy with the same split in different words: original fixtures on the strata policy, later betterments and a deductible charged to a responsible owner on yours. <a href="${SPA}">Section 149</a> is the strata duty.</p>
 
     <div class="callout">
         <strong>Key takeaways:</strong>
@@ -25,13 +61,14 @@ const content = `<div class="container">
             <li>Ontario section 99 defines major perils, including water escape, and excludes improvements measured against a standard unit. The standard unit is the by-law, or, if there is no by-law, the declarant's schedule.</li>
             <li>Ontario section 105 makes the corporation's deductible a common expense, then adds the lesser of the repair cost and the deductible to the owner's common expenses if the owner, a lessee, or a permitted resident causes the damage by an act or omission. A by-law can widen that charge.</li>
             <li>British Columbia section 158 makes the deductible a common expense, and section 158 also lets the strata sue an owner who is responsible for the loss. The province's own page says responsibility does not require negligence.</li>
-            <li>The <a href="${REG}">Strata Property Regulation</a>, current to December 1, 2026, sets a liability minimum of $2,000,000 and defines fixtures. It does not set your deductible.</li>
+            <li>The <a href="${REG}">Strata Property Regulation</a>, current to December 15, 2026, sets a liability minimum of $2,000,000 and defines fixtures. It does not set your deductible.</li>
             <li>The <a href="${BCO}">owner page</a> published July 23, 2025 says strata deductibles can range from $100,000 to $750,000 or higher.</li>
         </ul>
     </div>
 
     <nav aria-label="On this page">
         <ul>
+            <li><a href="#ontario">Ontario coverage summary</a></li>
             <li><a href="#split">Corporation versus owner</a></li>
             <li><a href="#betterments">Betterments</a></li>
             <li><a href="#deductible">Who pays the deductible</a></li>
@@ -43,11 +80,14 @@ const content = `<div class="container">
 
     <p class="did-you-know" data-info-gain>From the statutes linked below: an Ontario water-escape loss to a standard unit is the corporation's section 99 policy, and the deductible starts as a common expense under section 105 unless the owner caused the damage or a by-law widens the charge. In British Columbia the same leak is the strata's section 149 policy, the deductible is a common expense under section 158, and the strata may sue a responsible owner for that deductible even when the province's page says negligence is not required.</p>
 
+    <h2 id="ontario">What does Ontario condo insurance coverage include?</h2>
+    <p>The corporation's property policy covers the standard unit and the common elements. Your policy covers the rest, including improvements and a deductible or loss assessment charged to your unit. The <a href="${CAOQ}">Authority's condo-insurance explainer</a> says the corporation's insurance covers what is in the standard unit, and that personal insurance covers the gaps for non-standard parts of the unit. The <a href="${CAOG}">CAO buyers' guide</a> lists improvements, contents, liability, deductible and loss assessment, additional living expense, and locker or parking cover as the usual owner-policy pieces.</p>
+
     <h2 id="split">What does the corporation insure, and what is left to you?</h2>
     <p>In Ontario the corporation insures the units and the common elements for a listed set of perils, on its own behalf and on behalf of the owners. <a href="${ACT}">Section 99</a> says the perils are the major perils, plus any other perils the declaration or the by-laws add. Major perils mean fire, lightning, smoke, windstorm, hail, explosion, water escape, strikes, riots or civil commotion, impact by aircraft or vehicles, and vandalism or malicious acts. The policy must cover replacement cost, subject to a reasonable deductible. An exclusion for faulty or improper material, workmanship, or design is not effective against damage that would otherwise be insured. No act of a person is a breach of the policy if the act is prejudicial to the corporation or the owners. The insurer cannot terminate unless it gives the corporation, and any insurance trustee, at least 60 days' notice by registered mail.</p>
     <p>Improvements are the carve-out. Section 99 says the duty to insure does not include damage to improvements made to a unit. What counts as an improvement is measured against a standard unit for that class of unit. The standard unit is the one in a by-law made under section 56, if the board has passed that by-law. If it has not, it is the schedule in section 43. The <a href="${CAO}">Condominium Authority of Ontario</a> tells owners to read that definition. It says fixtures, furnishings, equipment, and personal property are generally not part of a standard unit, and that owners should keep their own insurance for those items. "Generally" is the authority's word. Your schedule can differ. The wider gaps page, which is not this statute walk-through, is <a href="/blog/home-tenant-insurance-coverage-gaps-canada/">home and tenant coverage gaps</a>.</p>
     <p>Small insurance cheques have a routing rule. <a href="${ACT}">Section 100</a> says that if the proceeds are less than 15 per cent of the replacement cost of the property the policy covers, the insurer pays the corporation or the person the corporation names, despite an insurance trust agreement. The corporation then uses the money to repair, unless the owners vote to terminate. This page does not walk through termination. The 15 per cent line is only the routing rule for a smaller payout.</p>
-    <p>British Columbia's list is in the Act and the regulation, not in a brochure. <a href="${SPA}">Section 149</a>, in a Part 9 that is current to November 24, 2026, requires property insurance on common property, common assets, buildings shown on the strata plan, and fixtures built or installed on a strata lot by the owner developer as part of the original construction. That fixtures clause does not apply to a bare land strata plan. The property insurance must be full replacement value, except in prescribed circumstances, and it must insure against major perils set out in the regulations, plus any perils the bylaws add. <a href="${REG}">Section 9.1 of the Strata Property Regulation</a>, current to December 1, 2026, defines major perils as fire, lightning, smoke, windstorm, hail, explosion, water escape, strikes, riots or civil commotion, impact by aircraft and vehicles, and vandalism and malicious acts. The same section defines fixtures as items attached to a building, including floor and wall coverings and electrical and plumbing fixtures, but not refrigerators, stoves, dishwashers, microwaves, washers, dryers, or other items that can be removed without damage to the building.</p>
+    <p>British Columbia's list is in the Act and the regulation, not in a brochure. <a href="${SPA}">Section 149</a>, in a Part 9 that is current to December 15, 2026, requires property insurance on common property, common assets, buildings shown on the strata plan, and fixtures built or installed on a strata lot by the owner developer as part of the original construction. That fixtures clause does not apply to a bare land strata plan. The property insurance must be full replacement value, except in prescribed circumstances, and it must insure against major perils set out in the regulations, plus any perils the bylaws add. <a href="${REG}">Section 9.1 of the Strata Property Regulation</a>, current to December 15, 2026, defines major perils as fire, lightning, smoke, windstorm, hail, explosion, water escape, strikes, riots or civil commotion, impact by aircraft and vehicles, and vandalism and malicious acts. The same section defines fixtures as items attached to a building, including floor and wall coverings and electrical and plumbing fixtures, but not refrigerators, stoves, dishwashers, microwaves, washers, dryers, or other items that can be removed without damage to the building.</p>
     <p>Liability is a separate duty. Section 150 requires the strata to insure against liability for property damage and bodily injury, of at least the amount in the regulations. <a href="${REG}">Section 9.2</a> sets that minimum at $2,000,000. Ontario's section 102 requires liability insurance for the corporation as occupier of the common elements, or of land the corporation holds as an asset, and for boilers, machinery, pressure vessels, and motor vehicles. Section 102 does not print a dollar minimum. This page will not supply one. Water that enters from the street, rather than from a pipe the corporation insures, is a home-policy question of its own, in <a href="/blog/overland-flood-insurance-canada/">overland flood insurance</a>.</p>
 
     <h2 id="betterments">What is a betterment, and who insures it?</h2>
@@ -119,12 +159,16 @@ const content = `<div class="container">
     </table>
 
     <h2 id="faq">Frequently asked questions</h2>
+    <h3>What does Ontario condo insurance coverage include?</h3>
+    <p>The corporation insures the standard unit and the common elements for major perils. The owner insures improvements, contents, liability, and any deductible or loss assessment charged to the unit. The standard unit is the by-law or the declarant's schedule.</p>
+    <h3>What is loss assessment coverage on a condo policy?</h3>
+    <p>The Condominium Authority of Ontario buyers' guide lists deductible and loss assessment as owner-policy cover for when you must pay the corporation's deductible or repair damage to common elements and other units. Ask a broker whether your unit policy includes that cover, and for how much.</p>
     <h3>Does the condo corporation's insurance cover my renovations?</h3>
     <p>Not the improvements above the standard the statute uses. Ontario section 99 leaves improvements out and measures them against the standard unit. British Columbia section 149 covers original-construction fixtures. Later improvements are the owner's section 161 policy unless the strata has chosen to insure them. Read the schedule or the by-law before you assume a new floor is included.</p>
     <h3>If a toilet leaks into the unit below, does the owner pay the whole deductible?</h3>
     <p>Only if the rule that applies to you says so. In Ontario, section 105 adds the lesser of the repair cost and the deductible to your common expenses when you, your lessee, or a permitted resident caused damage to your unit. A by-law may widen that. In British Columbia, section 158 lets the strata sue if you are responsible, and the government page says that does not require negligence. The amount is the deductible on the certificate, not a number from this article.</p>
     <h3>What is a standard unit in Ontario?</h3>
-    <p>It is the description in a by-law under section 56, if one exists. If the board has not passed that by-law, it is the schedule the declarant must deliver under <a href="${ACT}">section 43</a> within 30 days after the turnover meeting. The same consolidation runs to December 31, 2025, with an e-Laws currency date of November 27, 2026. Your corporation's document controls the list of items.</p>
+    <p>It is the description in a by-law under section 56, if one exists. If the board has not passed that by-law, it is the schedule the declarant must deliver under <a href="${ACT}">section 43</a> within 30 days after the turnover meeting. The same consolidation runs to December 31, 2025, with an e-Laws currency date of December 9, 2026. Your corporation's document controls the list of items.</p>
     <h3>How large can a B.C. strata deductible be?</h3>
     <p>The <a href="${BCO}">owner page</a> published July 23, 2025 says deductibles can range from $100,000 to $750,000 or higher.</p>
     <p>The <a href="${BCC}">corporation page</a> uses $50,000 as its example of a set deductible on other coverages, and it says earthquake deductibles are typically 10% to 20% of full replacement value. Neither figure is your building. Ask for the certificate.</p>
@@ -133,12 +177,14 @@ const content = `<div class="container">
 
     <h2>Sources</h2>
     <ul>
-        <li><a href="${ACT}">Ontario e-Laws: Condominium Act, 1998, S.O. 1998, c. 19 (consolidation period December 31, 2025; currency date November 27, 2026)</a>, reviewed December 9, 2026</li>
-        <li><a href="${CAO}">Condominium Authority of Ontario: Insurance</a>, reviewed December 9, 2026</li>
-        <li><a href="${SPA}">King's Printer, British Columbia: Strata Property Act, Part 9 (current to November 24, 2026)</a>, reviewed December 9, 2026</li>
-        <li><a href="${REG}">King's Printer, British Columbia: Strata Property Regulation, Part 9 (current to December 1, 2026)</a>, reviewed December 9, 2026</li>
-        <li><a href="${BCC}">Province of British Columbia: Insurance for strata corporations</a>, reviewed December 9, 2026</li>
-        <li><a href="${BCO}">Province of British Columbia: Strata owner and tenant insurance (publication date July 23, 2025)</a>, reviewed December 9, 2026</li>
+        <li><a href="${ACT}">Ontario e-Laws: Condominium Act, 1998, S.O. 1998, c. 19 (consolidation period December 31, 2025; currency date December 9, 2026)</a>, reviewed December 22, 2026</li>
+        <li><a href="${CAO}">Condominium Authority of Ontario: Insurance</a>, reviewed December 22, 2026</li>
+        <li><a href="${CAOQ}">Condominium Authority of Ontario: How does condo insurance work</a>, reviewed December 22, 2026</li>
+        <li><a href="${CAOG}">Condominium Authority of Ontario: Residential Condo Buyers' Guide (deductible and loss assessment)</a>, reviewed December 22, 2026</li>
+        <li><a href="${SPA}">King's Printer, British Columbia: Strata Property Act, Part 9 (current to December 15, 2026)</a>, reviewed December 22, 2026</li>
+        <li><a href="${REG}">King's Printer, British Columbia: Strata Property Regulation, Part 9 (current to December 15, 2026)</a>, reviewed December 22, 2026</li>
+        <li><a href="${BCC}">Province of British Columbia: Insurance for strata corporations</a>, reviewed December 22, 2026</li>
+        <li><a href="${BCO}">Province of British Columbia: Strata owner and tenant insurance (publication date July 23, 2025)</a>, reviewed December 22, 2026</li>
     </ul>
 
     <h2>Related reading</h2>
@@ -158,18 +204,21 @@ const content = `<div class="container">
 
     <p><strong>Related:</strong> <a href="/blog/rental-property-insurance-canada/">Landlord insurance: what a home policy does not cover on a rental</a> &middot; <a href="/blog/home-tenant-insurance-coverage-gaps-canada/">Home and tenant coverage gaps</a> &middot; <a href="/blog/overland-flood-insurance-canada/">Overland flood insurance</a></p>
 
-    ${batchFooter(D, 'Insurance', disclaimer)}
+    ${batchFooter(D, 'Insurance', disclaimer, UPDATED)}
 
 </div>`;
 
-export const condoInsuranceCanadaPost = batchPost({
+export const condoInsuranceCanadaPost = {
+  ...batchPost({
   date: D,
   category: 'Insurance',
   categorySlug: 'insurance',
   subcategory: 'home-tenant',
   slug: 'condo-insurance-canada',
-  title: 'Condo Insurance in Canada: What the Corporation Covers vs What You Need',
+  title: 'Ontario Condo Insurance Coverage: Unit vs Deductible',
   excerpt:
-    'What an Ontario condominium corporation must insure under the Condominium Act, and what a B.C. strata must insure under the Strata Property Act, including betterments and the deductible an owner can be charged.',
+    'Ontario condo insurance coverage explained: the corporation insures the standard unit, you insure improvements, and loss assessment can charge the deductible.',
   content,
-});
+  }),
+  updated: UPDATED,
+};
