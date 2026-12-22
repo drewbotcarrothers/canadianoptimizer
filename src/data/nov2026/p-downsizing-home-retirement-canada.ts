@@ -156,6 +156,9 @@ const content = `<div class="container">
         <li><a href="/blog/oas-gis-clawback-canada/">OAS recovery tax and the GIS</a></li>
         <li><a href="/blog/tfsa-retirement-strategy/">TFSA strategy in retirement</a></li>
         <li><a href="/blog/land-transfer-tax-ontario/">Ontario land transfer tax</a></li>
+        <li><a href="/blog/bridge-financing-canada/">Bridge financing in Canada</a></li>
+        <li><a href="/blog/mortgage-discharge-when-selling-home-canada/">Mortgage discharge when selling a home</a></li>
+        <li><a href="/blog/selling-your-home-yourself-canada/">Selling your home yourself in Canada</a></li>
     </ul>
 
     <div class="cta-section">

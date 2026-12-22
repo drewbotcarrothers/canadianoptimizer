@@ -159,6 +159,9 @@ const content = `<div class="container">
         <li><a href="/blog/change-tax-return-refile-t1-adj/">Changing a return the CRA has assessed</a></li>
         <li><a href="/blog/voluntary-disclosures-program-canada/">The CRA Voluntary Disclosures Program</a></li>
         <li><a href="/blog/interest-income-tax-canada/">How interest income is taxed in Canada</a></li>
+        <li><a href="/blog/foreign-currency-gains-losses-canada/">Foreign currency gains and losses: the CRA's $200 rule</a></li>
+        <li><a href="/blog/exchange-rates-for-foreign-investments-tax-canada/">Exchange rates for foreign investments</a></li>
+        <li><a href="/blog/usd-traded-securities-canadian-exchanges/">USD-traded securities on Canadian exchanges</a></li>
     </ul>
 
     <div class="cta-section">

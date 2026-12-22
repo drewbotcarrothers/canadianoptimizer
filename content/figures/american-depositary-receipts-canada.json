@@ -1,0 +1,326 @@
+{
+  "slug": "american-depositary-receipts-canada",
+  "publishDate": "2026-12-22",
+  "figures": [
+    {
+      "id": "b419376069ed",
+      "value": "000",
+      "context": "The SEC bulletin gives an example in which 1,000 ADRs could be assessed a fee ranging from $20 to $50.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on illustration amounts, not a sourced figure"
+      }
+    },
+    {
+      "id": "a07af08a1798",
+      "value": "$20",
+      "context": "The SEC bulletin gives an example in which 1,000 ADRs could be assessed a fee ranging from $20 to $50.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.investor.gov/additional-resources/news-alerts/alerts-bulletins/investor-bulletin-american-depositary-receipts",
+      "sourceName": "Bank of Canada",
+      "asOf": "2026-12-22",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; value string found in saved text of boc-bg, cra-ic72, cra-line12100, fin-treaties; awaiting independent checker"
+      }
+    },
+    {
+      "id": "9785370739e1",
+      "value": "$50",
+      "context": "The SEC bulletin gives an example in which 1,000 ADRs could be assessed a fee ranging from $20 to $50.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.investor.gov/additional-resources/news-alerts/alerts-bulletins/investor-bulletin-american-depositary-receipts",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-22",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; value string found in saved text of cra-116, cra-ic72, cra-line12100, fin-treaty-home; awaiting independent checker"
+      }
+    },
+    {
+      "id": "ecdc7639989c",
+      "value": "1927",
+      "context": "The SEC notes the first ADR was created in 1927 by a US bank to allow US investors to invest in shares of a British department store, and that today there are more than 2,000 ADRs representing shares of companies located in more than 70 countries.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.investor.gov/additional-resources/news-alerts/alerts-bulletins/investor-bulletin-american-depositary-receipts",
+      "sourceName": "US Securities and Exchange Commission (Investor.gov)",
+      "asOf": "2026-12-22",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; value string found in saved text of sec-adr; awaiting independent checker"
+      }
+    },
+    {
+      "id": "b45bb178440f",
+      "value": "000",
+      "context": "The SEC notes the first ADR was created in 1927 by a US bank to allow US investors to invest in shares of a British department store, and that today there are more than 2,000 ADRs representing shares of companies located in more than 70 countries.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on illustration amounts, not a sourced figure"
+      }
+    },
+    {
+      "id": "0b513fdc0bc1",
+      "value": "70",
+      "context": "The SEC notes the first ADR was created in 1927 by a US bank to allow US investors to invest in shares of a British department store, and that today there are more than 2,000 ADRs representing shares of companies located in more than 70 countries.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.investor.gov/additional-resources/news-alerts/alerts-bulletins/investor-bulletin-american-depositary-receipts",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-22",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; value string found in saved text of cra-ic72, cra-pre, fin-treaty-home, folio-pre; awaiting independent checker"
+      }
+    },
+    {
+      "id": "e57ba45c4ba2",
+      "value": "December 22, 2026",
+      "context": "What this page adds: a December 22, 2026 explanation of ADRs for Canadian investors, drawn from the SEC's investor bulletin, covering ratios, sponsored and unsponsored programs, the three levels, custody fees and disclosure, plus the Canadian tax points that apply to any foreign holding.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "review date of this page, not a sourced figure"
+      }
+    },
+    {
+      "id": "f1c40bf912dd",
+      "value": "1934",
+      "context": "The SEC adds that an ADR may not be established unless the non-US company is either subject to the reporting requirements under the Securities Exchange Act of 1934 or exempt under the Act.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.investor.gov/additional-resources/news-alerts/alerts-bulletins/investor-bulletin-american-depositary-receipts",
+      "sourceName": "CIRO",
+      "asOf": "2026-12-22",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; value string found in saved text of ciro-usd, sec-adr; awaiting independent checker"
+      }
+    },
+    {
+      "id": "72e00c8b72c4",
+      "value": "December 22, 2026",
+      "context": "ADR levels, from the SEC investor bulletin read December 22, 2026.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "review date of this page, not a sourced figure"
+      }
+    },
+    {
+      "id": "a84ae64b901a",
+      "value": "000",
+      "context": "For example, 1,000 ADRs could be assessed a fee ranging from $20 to $50.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on illustration amounts, not a sourced figure"
+      }
+    },
+    {
+      "id": "094892b60be0",
+      "value": "$20",
+      "context": "For example, 1,000 ADRs could be assessed a fee ranging from $20 to $50.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.investor.gov/additional-resources/news-alerts/alerts-bulletins/investor-bulletin-american-depositary-receipts",
+      "sourceName": "Bank of Canada",
+      "asOf": "2026-12-22",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; value string found in saved text of boc-bg, cra-ic72, cra-line12100, fin-treaties; awaiting independent checker"
+      }
+    },
+    {
+      "id": "234574117855",
+      "value": "$50",
+      "context": "For example, 1,000 ADRs could be assessed a fee ranging from $20 to $50.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.investor.gov/additional-resources/news-alerts/alerts-bulletins/investor-bulletin-american-depositary-receipts",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-22",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; value string found in saved text of cra-116, cra-ic72, cra-line12100, fin-treaty-home; awaiting independent checker"
+      }
+    },
+    {
+      "id": "bbc558e791a0",
+      "value": "000",
+      "context": "Suppose an investor holds 1,000 ADRs of a company that pays a dividend.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on illustration amounts, not a sourced figure"
+      }
+    },
+    {
+      "id": "a0964e7637ae",
+      "value": "000",
+      "context": "The SEC's example says 1,000 ADRs could be assessed a fee ranging from $20 to $50.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on illustration amounts, not a sourced figure"
+      }
+    },
+    {
+      "id": "cca99d3b2500",
+      "value": "$20",
+      "context": "The SEC's example says 1,000 ADRs could be assessed a fee ranging from $20 to $50.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on illustration amounts, not a sourced figure"
+      }
+    },
+    {
+      "id": "cd9e9d198b89",
+      "value": "$50",
+      "context": "The SEC's example says 1,000 ADRs could be assessed a fee ranging from $20 to $50.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on illustration amounts, not a sourced figure"
+      }
+    },
+    {
+      "id": "438dbff0fae8",
+      "value": "000",
+      "context": "Labelled example based on the SEC's illustration of a fee range for 1,000 ADRs.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on illustration amounts, not a sourced figure"
+      }
+    },
+    {
+      "id": "dfbbb040be86",
+      "value": "000",
+      "context": "ADRs held 1,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on illustration amounts, not a sourced figure"
+      }
+    },
+    {
+      "id": "a621a9320aed",
+      "value": "$20",
+      "context": "Possible custody fee, SEC example range $20 to $50",
+      "kind": "sourced",
+      "sourceUrl": "https://www.investor.gov/additional-resources/news-alerts/alerts-bulletins/investor-bulletin-american-depositary-receipts",
+      "sourceName": "Bank of Canada",
+      "asOf": "2026-12-22",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; value string found in saved text of boc-bg, cra-ic72, cra-line12100, fin-treaties; awaiting independent checker"
+      }
+    },
+    {
+      "id": "bffaaee4866c",
+      "value": "$50",
+      "context": "Possible custody fee, SEC example range $20 to $50",
+      "kind": "sourced",
+      "sourceUrl": "https://www.investor.gov/additional-resources/news-alerts/alerts-bulletins/investor-bulletin-american-depositary-receipts",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-22",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; value string found in saved text of cra-116, cra-ic72, cra-line12100, fin-treaty-home; awaiting independent checker"
+      }
+    }
+  ]
+}

@@ -43,6 +43,7 @@ import { batch20261218Posts } from './nov2026/batch-2026-12-18';
 import { batch20261219Posts } from './nov2026/batch-2026-12-19';
 import { batch20261220Posts } from './nov2026/batch-2026-12-20';
 import { batch20261221Posts } from './nov2026/batch-2026-12-21';
+import { batch20261222Posts } from './nov2026/batch-2026-12-22';
 import { batch20261205Posts } from './nov2026/batch-2026-12-05';
 import { batch20261206Posts } from './nov2026/batch-2026-12-06';
 
@@ -27538,6 +27539,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
   ...batch20261219Posts,
   ...batch20261220Posts,
   ...batch20261221Posts,
+  ...batch20261222Posts,
   ...batch20261205Posts,
   ...batch20261206Posts,
 

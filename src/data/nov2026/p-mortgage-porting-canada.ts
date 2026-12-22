@@ -161,6 +161,9 @@ const content = `<div class="container">
         <li><a href="/blog/cmhc-mortgage-insurance-canada/">CMHC insurance premiums</a></li>
         <li><a href="/blog/mortgage-pre-approval-canada/">What a pre-approval locks</a></li>
         <li><a href="/blog/canadian-mortgage-guide/">The Canadian mortgage guide</a></li>
+        <li><a href="/blog/bridge-financing-canada/">Bridge financing in Canada</a></li>
+        <li><a href="/blog/mortgage-discharge-when-selling-home-canada/">Mortgage discharge when selling a home</a></li>
+        <li><a href="/blog/competing-offers-home-sellers-ontario/">Competing offers for home sellers in Ontario</a></li>
     </ul>
 
     <div class="cta-section">

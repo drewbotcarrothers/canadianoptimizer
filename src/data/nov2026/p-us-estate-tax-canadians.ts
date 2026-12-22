@@ -141,6 +141,9 @@ const content = `<div class="container">
         <li><a href="/blog/final-tax-return-deceased-canada/">The final return when someone dies</a></li>
         <li><a href="/blog/estate-planning-wills-poa/">Wills and powers of attorney</a></li>
         <li><a href="/blog/tax-efficient-wealth-transfer/">Tax-efficient wealth transfer</a></li>
+        <li><a href="/blog/american-depositary-receipts-canada/">American depositary receipts for Canadians</a></li>
+        <li><a href="/blog/international-investing-risks-canadians/">International investing risks for Canadians</a></li>
+        <li><a href="/blog/usd-traded-securities-canadian-exchanges/">USD-traded securities on Canadian exchanges</a></li>
     </ul>
 
     <div class="cta-section">
