@@ -360,35 +360,77 @@ export const insuranceClusterPosts: InsurancePost[] = [
     youtubeDuration: 'PT5M56S',
   },
 
-  insurancePost(
+  {
+    ...insurancePost(
     'best-term-life-insurance-canada',
-    'Best Term Life Insurance in Canada (2026)',
-    'The best term policy in 2026 matches the years you need, guarantees that premium, and names your beneficiary. This page does not rank insurers.',
+    'Best Term Life Insurance in Canada: Quotes and Costs',
+    'Get a term life insurance quote in Canada by matching the term to the years you need. Age, health, smoking, face amount, and term length drive the cost.',
     `<div class="container">
 
     <div class="hook">
-        The best term life insurance in Canada in 2026 is the contract that <span class="highlight">matches the years you need, locks the premium for those years, and pays a beneficiary you named</span>. It is not a carrier this page scores. Premiums vary by person and insurer. Any "best of" list that prints a winner without your age, health, and term is a ranking this site will not copy.
+        To buy term life insurance in Canada, get a quote on a face amount and a term you already chose. <span class="highlight">The premium on that quote is priced from your age, health, smoking status, coverage amount, and how long the term runs.</span> A useful quote names those inputs. A ranking that skips them is a slogan.
     </div>
 
-    <p>This page is a spoke of the <a href="/blog/canadian-insurance-planning-guide/">Canadian insurance planning guide</a>. Size the benefit in the <a href="/blog/life-insurance-need-analysis-canada/">need analysis</a> before you compare prices. What those prices respond to is <a href="/blog/term-life-insurance-cost-by-age-canada/">term life cost by age</a>. If the need does not end, stop and read <a href="/blog/term-vs-whole-life-insurance-canada/">term versus whole life</a>.</p>
+    <p>Start with the years someone still depends on the income, then ask two insurers or a broker for the same face amount and the same term. This page sits in the <a href="/category/insurance/life-insurance/">life insurance hub</a> and under the <a href="/blog/canadian-insurance-planning-guide/">Canadian insurance planning guide</a>. Size the benefit in the <a href="/blog/life-insurance-need-analysis-canada/">need analysis</a> before you compare prices. What those prices respond to is <a href="/blog/term-life-insurance-cost-by-age-canada/">term life cost by age</a>.</p>
 
     <div class="callout">
-        <strong>Choose on the contract, not on a logo:</strong>
+        <strong>How to get a term life insurance quote, and what drives the cost:</strong>
         <ul>
-            <li>Choose the term that covers the last year someone still depends on the income. A shorter term is the right product when the need is shorter.</li>
-            <li>Choose a premium that is guaranteed for that initial term. Read what happens the year after, in the renewal schedule, before you treat a low start as the cost of the whole need.</li>
-            <li>Choose conversion only if a permanent need is plausible later. Canada Life's My Term sheet lists conversion options. Another contract may not.</li>
-            <li>Choose a beneficiary who is a person, not a default to your estate, unless the estate is a deliberate choice. FCAC says an estate beneficiary pulls the death benefit into the estate.</li>
-            <li>This page has no affiliate links and no winner.</li>
+            <li>Decide the face amount and the last year of the need first. A quote on the wrong term is a cheap number for the wrong job.</li>
+            <li>Canada Life says a life-insurance premium depends on age and gender, the coverage amount, the type of policy, health history and family health history, smoking and other lifestyle choices, and occupation.</li>
+            <li>FCAC says term premiums are generally set by the length of the term, and that premiums may increase when you renew. Canada Life says the premium stays level for the initial term, then follows the renewal schedule in the policy.</li>
+            <li>Ask for two illustrations on the same amount and term. Compare the guaranteed premium, conversion, and the beneficiary, then buy the contract that matches the need.</li>
+            <li>Name a beneficiary when you apply. FCAC says that if you do not, the insurer assumes the estate by default, and an estate beneficiary pulls the death benefit into the estate.</li>
         </ul>
     </div>
+
+    <h2>What should you line up before you ask for a quote?</h2>
+    <p>A quote is only comparable when the inputs match. Hold these five items still, then read the premium.</p>
+    <table>
+        <caption>Quote and cost factors for term life insurance in Canada, reviewed December 22, 2026</caption>
+        <thead>
+            <tr>
+                <th>Decision</th>
+                <th>What to put on the quote</th>
+                <th>Where the rule comes from</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Face amount</td>
+                <td>The gap from the need analysis, after savings, group coverage, and debts you actually want paid.</td>
+                <td>Household calculation. Canada Life lists coverage amount as a premium factor.</td>
+            </tr>
+            <tr>
+                <td>Term length</td>
+                <td>The years until the dependency ends. Canada Life My Simple Term offers 10, 15, 20, or 25 years. My Term offers 5 to 50 years, until age 85.</td>
+                <td>Canada Life product pages and the My Term product information sheet</td>
+            </tr>
+            <tr>
+                <td>Health and smoking</td>
+                <td>Answer the application as asked. Canada Life prices My Term by age, gender, smoking status, risk class, and face amount.</td>
+                <td>Canada Life My Term product information; Canada Life life-insurance 101 page</td>
+            </tr>
+            <tr>
+                <td>Premium guarantee</td>
+                <td>Level for the initial term. Renewal, if you still need cover, follows the schedule in the policy.</td>
+                <td>Canada Life: level initial term, then yearly increases; My Term renewal rates guaranteed if coverage is unchanged</td>
+            </tr>
+            <tr>
+                <td>How you buy</td>
+                <td>An online application or a broker can place the same kind of contract. Compare the illustration, the underwriting, and the premium.</td>
+                <td>FCAC life-insurance page; this site has no referral link</td>
+            </tr>
+        </tbody>
+    </table>
+    <p>The household stack around that quote, including home, disability, and beneficiary choices, is in the <a href="/ebooks/insurance-guide/">Canadian Insurance Guide</a>.</p>
 
     <h2>What should you compare on two real quotes?</h2>
 
     <p>Hold the face amount and the term still. Then read the rows that actually differ. Canada Life, Manulife, Sun Life, RBC Insurance, iA, and Desjardins are examples of carriers advisors use. That list is not a ranking, not an offer, and not a link. The <a href="/blog/insurance-shopping-without-over-insuring-canada/">shopping guide</a> uses the same rule.</p>
 
     <table>
-        <caption>Term contract features to compare, as of September 2026. Cells describe what to read, not a score.</caption>
+        <caption>Term contract features to compare, reviewed December 22, 2026. Cells describe what to read, not a score.</caption>
         <thead>
             <tr>
                 <th>Feature</th>
@@ -452,6 +494,9 @@ export const insuranceClusterPosts: InsurancePost[] = [
 
     <h2>Frequently asked questions</h2>
 
+    <h3>How do I get a term life insurance quote in Canada?</h3>
+    <p>Choose the face amount and the term first, then ask an insurer or a broker for an illustration on those two numbers. Canada Life says the premium depends on age, gender, coverage amount, policy type, health, smoking, and occupation. Get two quotes on the same amount and term before you buy.</p>
+
     <h3>What is the best term life insurance in Canada in 2026?</h3>
     <p>The policy whose term matches your need, whose premium is guaranteed for that term, and whose beneficiary is someone you chose. Insurers price the same person differently. This page does not name a winner, and it does not print a premium, because a premium that is not yours is a fiction. Get two illustrations on the same amount and term.</p>
 
@@ -472,23 +517,29 @@ export const insuranceClusterPosts: InsurancePost[] = [
 
     <h2>Sources</h2>
     <ul>
-        <li><a href="https://www.canadalife.com/insurance/life-insurance/term-life-insurance/when-should-you-get-term-life-insurance.html">Canada Life: term life, including My Simple Term lengths</a></li>
-        <li><a href="https://www.acp.canadalife.com/content/dam/advisors/documents/marketing/insurance/en_ca/term_life/canada-life-my-term-product-information-page.pdf">Canada Life My Term product information</a></li>
-        <li><a href="https://www.acp.canadalife.com/content/dam/advisors/documents/marketing/insurance/en_ca/term_life/canada-life-my-term-advisor-guide-99-10988.pdf">Canada Life My Term advisor guide</a></li>
-        <li><a href="https://assuris.ca/how-am-i-protected/assuris-protection/life-insurance/individual/term-life/">Assuris: term life protection</a></li>
-        <li><a href="https://www.canada.ca/en/financial-consumer-agency/services/insurance/life.html">FCAC: life insurance</a></li>
+        <li><a href="https://www.canadalife.com/insurance/life-insurance/term-life-insurance/when-should-you-get-term-life-insurance.html">Canada Life: term life, including My Simple Term lengths</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.canadalife.com/insurance/life-insurance/how-does-life-insurance-work.html">Canada Life: how life insurance works, including premium factors</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.acp.canadalife.com/content/dam/advisors/documents/marketing/insurance/en_ca/term_life/canada-life-my-term-product-information-page.pdf">Canada Life My Term product information</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.acp.canadalife.com/content/dam/advisors/documents/marketing/insurance/en_ca/term_life/canada-life-my-term-advisor-guide-99-10988.pdf">Canada Life My Term advisor guide</a>, reviewed December 22, 2026</li>
+        <li><a href="https://assuris.ca/how-am-i-protected/assuris-protection/life-insurance/individual/term-life/">Assuris: term life protection</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.canada.ca/en/financial-consumer-agency/services/insurance/life.html">FCAC: life insurance</a>, reviewed December 22, 2026</li>
     </ul>
 
     <div class="cta-section">
-        <p><strong>The winning contract is the one that matches the need.</strong></p>
-        <p>The tax on the accounts behind that need is a separate return. The 2026 tax guide covers that file.</p>
-        <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
+        <p><strong>The quote is useful after the face amount and the term are chosen.</strong></p>
+        <p>The Canadian Insurance Guide covers term life, beneficiaries, and the other household policies that sit beside it. $29 CAD.</p>
+        <a href="/ebooks/insurance-guide/" class="cta-button">Get the Insurance Guide — $29 CAD</a>
     </div>
 
-    ${footer(published)}
+    <div class="article-footer">
+        <p><strong>Disclaimer:</strong> This is general education about term life insurance quotes and costs in Canada as of December 2026. It is not a premium quote, a carrier ranking, or insurance, tax, or legal advice. Premiums depend on the person, the insurer, and the contract. Product facts below are tied to FCAC, Assuris, and Canada Life pages reviewed on December 22, 2026. Confirm the illustration and the policy before you buy, cancel, convert, or decline coverage.</p>
+        <div class="footer-note">Published: September 27, 2026 | Updated: December 22, 2026 | Category: Insurance | Author: Andrew</div>
+    </div>
 
 </div>`
   ),
+    updated: '2026-12-22',
+  },
 
   insurancePost(
     'mortgage-life-insurance-vs-term-life-canada',

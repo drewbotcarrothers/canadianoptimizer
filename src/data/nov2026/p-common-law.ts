@@ -1,16 +1,17 @@
 import { batchFooter, batchPost } from './types';
 
 const D = '2026-11-20';
+const UPDATED = '2026-12-22';
 
-const disclaimer = `General education, not tax or legal advice. The definition of common-law, the reporting deadline and the benefit formulas come from the Canada Revenue Agency pages listed under Sources, read on November 20, 2026; benefit amounts are for the July 2026 to June 2027 payment period, which uses 2025 income. Sam and Jordan are an illustration with round example incomes. The example counts only the federal Canada child benefit and Canada Groceries and Essentials Benefit, not provincial benefits, and assumes a full payment year at each status. Family law has its own definitions of common-law that can differ from the CRA's; speak to a family lawyer about property and support.`;
+const disclaimer = `General education, not tax or legal advice. The definition of common-law, the reporting deadline and the benefit formulas come from the Canada Revenue Agency pages listed under Sources, read on December 22, 2026; benefit amounts are for the July 2026 to June 2027 payment period, which uses 2025 income. Sam and Jordan are an illustration with round example incomes. The example counts only the federal Canada child benefit and Canada Groceries and Essentials Benefit, not provincial benefits, and assumes a full payment year at each status. Family law has its own definitions of common-law that can differ from the CRA's; speak to a family lawyer about property and support.`;
 
 const content = `<div class="container">
 
     <div class="hook">
-        Moving in together is a romantic decision. <span class="highlight">To the Canada Revenue Agency it is also a date on a calendar, and 12 months after it your benefits start to be based on two incomes instead of one.</span> This guide, part of our <a href="/category/taxes/life-events-estates/">life events and taxes hub</a>, explains when the CRA says you are common-law, what you must report and what it costs a real-looking family.
+        The CRA common-law definition is a living-together test. <span class="highlight">You are common-law for tax purposes when you live with a partner in a conjugal relationship for 12 continuous months, or sooner if you share a child.</span> This guide, part of our <a href="/category/taxes/life-events-estates/">life events and taxes hub</a>, explains when that status starts, what you must report, and what it costs a real-looking family.
     </div>
 
-    <p>The CRA treats you as common-law once you have lived with a partner in a conjugal relationship for 12 continuous months, or sooner if you have a child together. From then on, your benefits are based on your combined income, and you must tell the CRA by the end of the month after your status changed.</p>
+    <p>The CRA common-law definition is a person you live with in a conjugal relationship, whom you are not married to, after 12 continuous months together, or sooner if you share a child. Benefits then use combined income, and you must tell the CRA by the end of the month after your status changed.</p>
 
     <div class="callout">
         <strong>Key takeaways:</strong>
@@ -37,7 +38,7 @@ const content = `<div class="container">
 
     <h2 id="when">When does the CRA say you are common-law?</h2>
     <p>You are common-law partners when you live with someone in a conjugal relationship, are not married to them, and one of three things is true: you have lived together for at least 12 continuous months, they are the parent of your child by birth or adoption, or they have custody and control of your child and the child depends on them for support.</p>
-    <p>The wording is on the CRA's <a href="https://www.canada.ca/en/revenue-agency/services/child-family-benefits/update-your-marital-status-canada-revenue-agency.html">page about updating your marital status</a>. Three points follow from it:</p>
+    <p>The wording is on the CRA's <a href="https://www.canada.ca/en/revenue-agency/services/child-family-benefits/update-your-marital-status-canada-revenue-agency.html">page about updating your marital status</a> and on the <a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-address-information/marital-status.html">tax-return marital status page</a>, both read December 22, 2026. Three points follow from it:</p>
     <ul>
         <li><strong>The clock is continuous.</strong> A separation of less than 90 days because of a breakdown in the relationship does not reset the 12 months.</li>
         <li><strong>A child changes the date.</strong> If you have a baby together, you are common-law from the birth, not after 12 months.</li>
@@ -114,6 +115,8 @@ const content = `<div class="container">
     </div>
 
     <h2>Frequently asked questions</h2>
+    <h3>What is the common law definition in Canada for the CRA?</h3>
+    <p>You are common-law when you live with a partner in a conjugal relationship, are not married to them, and have lived together for 12 continuous months, or share a child, or your partner has custody of your child who depends on them. The 12 months include separations of less than 90 days because of a breakdown.</p>
     <h3>How long do you have to live together to be common-law in Canada?</h3>
     <p>For the CRA, 12 continuous months, counting short separations of less than 90 days as continuous. You are common-law sooner if you have a child together, or if your partner has custody and control of your child who depends on them.</p>
     <h3>Do common-law partners file taxes together?</h3>
@@ -127,16 +130,17 @@ const content = `<div class="container">
 
     <h2>Sources</h2>
     <ul>
-        <li><a href="https://www.canada.ca/en/revenue-agency/services/child-family-benefits/update-your-marital-status-canada-revenue-agency.html">CRA: Change your marital status (definition of common-law partner)</a>, reviewed November 20, 2026</li>
-        <li><a href="https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html">CRA: How much you can get, Canada child benefit (July 2026 to June 2027)</a>, reviewed November 20, 2026</li>
-        <li><a href="https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-groceries-essentials-benefit/how-much.html">CRA: How much you can get, Canada Groceries and Essentials Benefit</a>, reviewed November 20, 2026</li>
-        <li><a href="https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-groceries-essentials-benefit/how-much/payments-chart.html">CRA: CGEB payments chart, July 2026 to June 2027 (2025 base year)</a>, reviewed November 20, 2026</li>
-        <li><a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html">CRA: Indexation adjustment for personal income tax and benefit amounts (2026 column)</a>, reviewed November 20, 2026</li>
-        <li><a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html">CRA: Current year tax rates and income brackets (2026)</a>, reviewed November 20, 2026</li>
-        <li><a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30400-amount-eligible-dependant.html">CRA: Line 30400, amount for an eligible dependant</a>, reviewed November 20, 2026</li>
-        <li><a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30300-spouse-common-law-partner-amount.html">CRA: Line 30300, spouse or common-law partner amount</a>, reviewed November 20, 2026</li>
-        <li><a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-32600-amounts-transferred-your-spouse-common-law-partner.html">CRA: Line 32600, amounts transferred from your spouse or common-law partner</a>, reviewed November 20, 2026</li>
-        <li><a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/pension-income-splitting.html">CRA: Pension income splitting</a>, reviewed November 20, 2026</li>
+        <li><a href="https://www.canada.ca/en/revenue-agency/services/child-family-benefits/update-your-marital-status-canada-revenue-agency.html">CRA: Change your marital status (definition of common-law partner)</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-address-information/marital-status.html">CRA: Marital status on the tax return (common-law definition)</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html">CRA: How much you can get, Canada child benefit (July 2026 to June 2027)</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-groceries-essentials-benefit/how-much.html">CRA: How much you can get, Canada Groceries and Essentials Benefit</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-groceries-essentials-benefit/how-much/payments-chart.html">CRA: CGEB payments chart, July 2026 to June 2027 (2025 base year)</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html">CRA: Indexation adjustment for personal income tax and benefit amounts (2026 column)</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html">CRA: Current year tax rates and income brackets (2026)</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30400-amount-eligible-dependant.html">CRA: Line 30400, amount for an eligible dependant</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30300-spouse-common-law-partner-amount.html">CRA: Line 30300, spouse or common-law partner amount</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-32600-amounts-transferred-your-spouse-common-law-partner.html">CRA: Line 32600, amounts transferred from your spouse or common-law partner</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/pension-income-splitting.html">CRA: Pension income splitting</a>, reviewed December 22, 2026</li>
     </ul>
 
     <h2>Related reading</h2>
@@ -156,18 +160,21 @@ const content = `<div class="container">
 
     <p><strong>Related:</strong> <a href="/blog/cpp-credit-splitting-canada/">CPP credit splitting after divorce or separation</a> &middot; <a href="/blog/separation-divorce-taxes-canada/">Separation and divorce taxes: what changes, and when</a></p>
 
-    ${batchFooter(D, 'Taxes', disclaimer)}
+    ${batchFooter(D, 'Taxes', disclaimer, UPDATED)}
 
 </div>`;
 
-export const commonLawPost = batchPost({
+export const commonLawPost = {
+  ...batchPost({
   date: D,
   category: 'Taxes',
   categorySlug: 'taxes',
   subcategory: 'life-events-estates',
   slug: 'common-law-taxes-benefits-canada',
-  title: "Common-Law in Canada: When the CRA Says You Are, and What It Costs",
+  title: 'Common Law Definition in Canada: CRA Rules for Taxes',
   excerpt:
-    "The CRA\u2019s three tests for common-law status, the reporting deadline, and a worked example of what the CCB and Canada Groceries and Essentials Benefit pay before and after.",
+    "The CRA common-law definition is 12 continuous months living together in a conjugal relationship, or sharing a child. Benefits then use both partners' incomes.",
   content,
-});
+  }),
+  updated: UPDATED,
+};
