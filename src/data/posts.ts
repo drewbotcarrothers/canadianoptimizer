@@ -2389,18 +2389,18 @@ const allPosts: BlogPostRecord[] = [
 </div>`
   },
   {
-    title: "Best Cash-Back Credit Cards by Spending Category for 2026",
+    title: "Best Cash-Back Credit Cards in Canada for 2026",
     slug: "best-cash-back-credit-cards-canada",
     category: "Credit Cards",
     categorySlug: "credit-cards",
     author: "Andrew",
     date: "2026-09-19",
-    updated: "2026-10-21",
+    updated: "2026-12-22",
     youtubeId: "jVoqWmuiweE",
     youtubeTitle: "Best Cash Back Credit Cards in Canada 2026: 7 Cards Compared",
     youtubeUploadDate: "2026-10-23T02:36:07-04:00",
     youtubeDuration: "PT6M29S",
-    excerpt: "Best cash-back credit cards in Canada for 2026, with issuer rates checked October 21, 2026, a $30,000 net-of-fee example, and the Costco and Rogers catches.",
+    excerpt: "Best cash-back credit cards in Canada for 2026: SimplyCash Preferred, CIBC Dividend and Scotia Momentum pay 4% on groceries. Checked December 22, 2026.",
     image: "/images/blog/best-cash-back-credit-cards-canada.png",
     content: `<div class="container">
 
@@ -2408,14 +2408,14 @@ const allPosts: BlogPostRecord[] = [
         Cash back is the only rewards currency with an honest price: one cent is one cent. The 2026 optimization is not a single “best card.” It is a <span class="highlight">two- or three-card stack</span> matched to the categories you actually spend in — groceries, gas, recurring bills, foreign spend, and everything else — after annual fees.
     </div>
 
-    <p>The best cash-back credit card in Canada for 2026 depends on where you spend. On issuer pages checked October 21, 2026, the top grocery rates are 4% (Amex SimplyCash Preferred, CIBC Dividend Visa Infinite, Scotia Momentum Visa Infinite, each about $120 a year). The strongest no-fee flat rate is Rogers Red World Elite at 2% for Rogers customers.</p>
+    <p>The best cash-back credit card in Canada for 2026 depends on where you spend. On issuer pages checked December 22, 2026, the top grocery rates are 4% (Amex SimplyCash Preferred at $119.88 a year, CIBC Dividend Visa Infinite at $120, and Scotia Momentum Visa Infinite+ at $120). The strongest no-fee flat rate is Rogers Red World Elite at 2% for Rogers customers. More cash-back guides sit in the <a href="/category/credit-cards/cash-back/">cash-back credit cards hub</a>.</p>
 
     <div class="callout">
         <strong>Key takeaways:</strong>
         <ul>
             <li>In our $30,000-a-year example, the best single card nets $780 after its fee and the weakest nets $300. The fee card wins only if your grocery spend codes as grocery and the store takes the card.</li>
             <li>Costco warehouses in Canada take Mastercard only, so a Visa or Amex grocery card earns nothing there.</li>
-            <li>Rogers Bank ends its 1.5x redemption bonus on November 18, 2026, and moves to 5% on certain Rogers purchases.</li>
+            <li>Rogers Bank ended its 1.5x redemption bonus on November 18, 2026. The World Elite card now pays 5% on eligible Rogers purchases, within the annual limit.</li>
             <li>A 2.5% foreign-currency fee (Tangerine, Rogers) cancels a 2% cash-back rate abroad. Keep one no-foreign-fee card.</li>
             <li>Pay in full every month: purchase rates on these cards are about 21% to 22%.</li>
         </ul>
@@ -2428,7 +2428,7 @@ const allPosts: BlogPostRecord[] = [
             <li><a href="#rates-2026">What do the main Canadian cash-back cards pay in 2026?</a></li>
             <li><a href="#thirty-thousand">Which card wins on $30,000 of spending?</a></li>
             <li><a href="#flat-or-category">Flat rate or category card: which pays more?</a></li>
-            <li><a href="#rogers-november-2026">What changes for Rogers cash back on November 18, 2026?</a></li>
+            <li><a href="#rogers-november-2026">What changed for Rogers cash back on November 18, 2026?</a></li>
             <li><a href="#which-job">Which cash-back cards fit which job?</a></li>
             <li><a href="#how-many-cards">How many cash-back cards should you hold?</a></li>
             <li><a href="#redemption-rules">Which redemption rules change the winner?</a></li>
@@ -2440,7 +2440,47 @@ const allPosts: BlogPostRecord[] = [
 
     <p>Category bonuses in Canada are real, and they are also a trap. A card that pays more at “grocery stores” may pay the base rate at Walmart, Costco, or a Superstore, because the merchant category code (MCC) — the payment network's label for the type of store — is not what you call the store. A card that looks rich on a Rogers, Fido, or Shaw bill only wins if you are the customer who can redeem that way. Earn rates, fee waivers, and bonus categories change. This guide gives you the decision frame and the names of the usual contenders. It does not give you a rate to memorize. For the current dated figures, start at the <a href="/blog/best-credit-cards-canada/">best credit cards in Canada</a> hub and the grocery and no-fee spokes linked from it.</p>
 
-    <p>More card guides are in the <a href="/category/credit-cards/">Credit Cards hub</a>. The rates below are from issuer pages reviewed October 21, 2026. Re-open the issuer page before you apply.</p>
+    <p>More card guides are in the <a href="/category/credit-cards/">Credit Cards hub</a> and the <a href="/category/credit-cards/cash-back/">cash-back hub</a>. The rates below are from issuer pages reviewed December 22, 2026. Re-open the issuer page before you apply.</p>
+
+    <div class="table-wrapper">
+        <table>
+            <caption>Top Canadian cash-back cards, issuer pages reviewed December 22, 2026</caption>
+            <thead>
+                <tr>
+                    <th>Card</th>
+                    <th>Annual fee</th>
+                    <th>Top published rates</th>
+                    <th>Catch</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr class="highlight-row">
+                    <td><a href="https://www.americanexpress.com/en-ca/credit-cards/simply-cash-preferred/">Amex SimplyCash Preferred</a></td>
+                    <td>$9.99 a month ($119.88 a year; $119 in Quebec)</td>
+                    <td>4% eligible gas and groceries in Canada; 2% everything else</td>
+                    <td>Grocery cash back capped at $1,200 a year. The store has to take American Express.</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.cibc.com/en/personal-banking/credit-cards/all-credit-cards/dividend-visa-infinite-card.html">CIBC Dividend Visa Infinite</a></td>
+                    <td>$120</td>
+                    <td>4% gas, EV charging and groceries; 2% transportation, dining, recurring payments and CIBC by Expedia; 1% elsewhere</td>
+                    <td>4% and 2% apply to the first $50,000 of net annual purchases or $20,000 in those categories, whichever comes first. Income $60,000 individual or $100,000 household.</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.scotiabank.com/ca/en/personal/credit-cards/visa/momentum-infinite-card.html">Scotia Momentum Visa Infinite+</a></td>
+                    <td>$120</td>
+                    <td>4% groceries and recurring payments; 2% gas, EV charging, transit, rideshare and food delivery</td>
+                    <td>Each accelerated rate has its own $25,000 annual spend limit, then 1%. Income bands on the page start at $60,000 personal.</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.rogersbank.com/en/rogers_red_worldelite_mastercard_details">Rogers Red World Elite Mastercard</a></td>
+                    <td>$0</td>
+                    <td>2% with a qualifying Rogers, Fido, Shaw or Comwave service; otherwise 1.5%. 5% on eligible Rogers purchases. 3% on U.S.-dollar purchases</td>
+                    <td>Accelerated rates apply to the first $61,000 a year, then 1.5%. Foreign-currency conversion 2.5%. Income $80,000 personal or $150,000 household.</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
 
     <div class="callout">
         <strong>Verify before you apply:</strong>
@@ -2482,7 +2522,7 @@ const allPosts: BlogPostRecord[] = [
                 <tr>
                     <td>Recurring bills</td>
                     <td>A recurring-payment bonus, or Rogers if you have a qualifying service</td>
-                    <td>Rogers Bank ends the 1.5x redemption bonus on November 18, 2026.</td>
+                    <td>Rogers Bank ended the 1.5x redemption bonus on November 18, 2026. Eligible Rogers purchases now earn 5% within the annual limit.</td>
                 </tr>
                 <tr>
                     <td>Foreign spend</td>
@@ -2500,18 +2540,18 @@ const allPosts: BlogPostRecord[] = [
 
     <div class="did-you-know">
         <strong>Did you know:</strong>
-        <p>The <a href="https://customerservice.costco.ca/app/answers/detail/a_id/1017193">Costco Canada payment-methods answer</a>, reviewed October 21, 2026, says warehouses take Mastercard, plus debit, cash, Shop Card, cheque and Apple Pay. No Visa or Amex credit in the warehouse. Costco gas takes Mastercard credit and debit. Costco.ca takes Mastercard and Visa.</p>
+        <p>The <a href="https://customerservice.costco.ca/app/answers/detail/a_id/1017193">Costco Canada payment-methods answer</a>, reviewed December 22, 2026, says warehouses take Mastercard, plus debit, cash, Shop Card, cheque and Apple Pay. No Visa or Amex credit in the warehouse. Costco gas takes Mastercard credit and debit. Costco.ca takes Mastercard and Visa.</p>
     </div>
 
     <p>Those buckets are only useful once you know what each card actually pays. That is the next table.</p>
 
     <h2 id="rates-2026">What do the main Canadian cash-back cards pay in 2026?</h2>
 
-    <p>On issuer pages reviewed October 21, 2026, three cards post <strong>4% on groceries</strong>, each with a fee near $120: Amex SimplyCash Preferred, CIBC Dividend Visa Infinite, and Scotia Momentum Visa Infinite. The strongest no-fee flat rate here is <strong>2%</strong> on Rogers Red World Elite with one qualifying Rogers, Fido, Shaw or Comwave service. Without that service, Rogers pays 1.5%.</p>
+    <p>On issuer pages reviewed December 22, 2026, three cards post <strong>4% on groceries</strong>, each with a fee near $120: Amex SimplyCash Preferred, CIBC Dividend Visa Infinite, and Scotia Momentum Visa Infinite+. The strongest no-fee flat rate here is <strong>2%</strong> on Rogers Red World Elite with one qualifying Rogers, Fido, Shaw or Comwave service. Without that service, Rogers pays 1.5%. Eligible Rogers purchases earn 5% within the annual limit.</p>
 
     <div class="table-wrapper">
         <table>
-            <caption>Cash-back rates and fees from issuer pages reviewed October 21, 2026</caption>
+            <caption>Cash-back rates and fees from issuer pages reviewed December 22, 2026</caption>
             <thead>
                 <tr>
                     <th>Card</th>
@@ -2537,18 +2577,18 @@ const allPosts: BlogPostRecord[] = [
                     <td>4% and 2% apply to the first $50,000 of net annual purchases or $20,000 in those categories, whichever comes first, then 1%. Redeem from $10. Income: $60,000 individual or $100,000 household.</td>
                 </tr>
                 <tr>
-                    <td><a href="https://www.scotiabank.com/ca/en/personal/credit-cards/visa/momentum-infinite-card.html">Scotia Momentum Visa Infinite</a></td>
+                    <td><a href="https://www.scotiabank.com/ca/en/personal/credit-cards/visa/momentum-infinite-card.html">Scotia Momentum Visa Infinite+</a></td>
                     <td>$120 ($50 per additional card)</td>
                     <td>4% groceries and recurring bill payments; 2% gas, EV charging, transit, rideshare and food delivery</td>
                     <td>1% after the caps</td>
-                    <td>4% up to $25,000 a year; 2% up to $25,000. Redeem from $25. Income: about $60,000 personal or $100,000 household.</td>
+                    <td>4% up to $25,000 a year; 2% up to $25,000. Redeem from $25. Income bands on the page start at $60,000 personal or $100,000 household.</td>
                 </tr>
                 <tr class="highlight-row">
                     <td><a href="https://www.rogersbank.com/en/rogers_red_worldelite_mastercard_details">Rogers Red World Elite Mastercard</a></td>
                     <td>$0</td>
-                    <td>2% with a qualifying Rogers, Fido, Shaw or Comwave service; otherwise 1.5%. 3% on U.S.-dollar purchases</td>
+                    <td>2% with a qualifying Rogers, Fido, Shaw or Comwave service; otherwise 1.5%. 5% on eligible Rogers purchases. 3% on U.S.-dollar purchases</td>
                     <td>1.5% after the cap</td>
-                    <td>Rates apply to the first $61,000 a year, then 1.5%. Foreign-currency conversion 2.5%. Income: $80,000 personal or $150,000 household. Redeem from $10. Rules change November 18, 2026.</td>
+                    <td>Rates apply to the first $61,000 a year, then 1.5%. Foreign-currency conversion 2.5%. Income: $80,000 personal or $150,000 household. Redeem from $10.</td>
                 </tr>
                 <tr>
                     <td><a href="https://www.americanexpress.com/en-ca/credit-cards/simply-cash/">Amex SimplyCash</a></td>
@@ -2575,9 +2615,9 @@ const allPosts: BlogPostRecord[] = [
         </table>
     </div>
 
-    <p>Welcome offers are left out of the example because they end. Scotia's current offer, for accounts opened by November 1, 2026, is 15% on the first $2,000 for three months and a waived first-year fee.</p>
+    <p>Welcome offers are left out of the example because they end. On December 22, 2026, CIBC Dividend Visa Infinite listed a 10% welcome bonus of up to $300 on the first $3,000 in the first 4 statements, a $50 bonus for one pre-authorized payment, and a first-year annual fee rebate. Scotia Momentum Visa Infinite+ listed a first-year annual fee waiver. Confirm the live offer the day you apply.</p>
 
-    <p>Two cards in the same aisle are not cash. <a href="https://www.pcfinancial.ca/en/credit-cards/world-elite">PC World Elite Mastercard</a> ($0 fee) earns PC Optimum points: 3% in points at their grocery stores, 4.5% at Shoppers Drug Mart and Pharmaprix, and 1% everywhere else. Income is $80,000 personal or $150,000 household. The PC Financial page lists redeeming 10,000 points for a $7 statement credit, so those points are not a cent each. <a href="https://www.triangle.com/en/credit-cards/triangle-world-elite-mastercard">Triangle World Elite</a> pays Canadian Tire Money, not cash. Its grocery rate covers the first $12,000 a year and excludes Walmart, Walmart Superstore and Costco.</p>
+    <p>Two cards in the same aisle are not cash. <a href="https://www.pcfinancial.ca/en/credit-cards/world-elite">PC World Elite Mastercard</a> ($0 fee) earns PC Optimum points: 3% in points at their grocery stores, 4.5% at Shoppers Drug Mart and Pharmaprix, and 1% everywhere else. Income is $80,000 personal or $150,000 household. The PC Financial page lists redeeming 10,000 points for a $7 statement credit, so those points are not a cent each. <a href="https://customerauth.triangle.com/en/credit-cards/triangle-world-elite-mastercard.html">Triangle World Elite</a> pays Canadian Tire Money, not cash. Its grocery rate is 3% on the first $12,000 a year and excludes Costco and Walmart.</p>
 
     <p>Quebec is a different price on two of these products. SimplyCash Preferred is <strong>$119 a year in Quebec</strong>. Simplii is not offered there. The <a href="https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/choose-credit-card.html">FCAC page on choosing a credit card</a> also says merchants may add a credit-card surcharge of up to 2.4%, and that surcharge is not used in Quebec.</p>
 
@@ -2587,11 +2627,11 @@ const allPosts: BlogPostRecord[] = [
 
     <div class="example-box">
         <strong>Example (illustrative)</strong>
-        <p>A household spends $12,000 a year at stores that code as grocery, $3,000 on gas, $2,400 on recurring bills and $12,600 on everything else ($30,000 total). Each line is cash back minus the annual fee. No welcome offers. Rates are from issuer pages reviewed October 21, 2026. Spend is in Canadian dollars.</p>
+        <p>A household spends $12,000 a year at stores that code as grocery, $3,000 on gas, $2,400 on recurring bills and $12,600 on everything else ($30,000 total). Each line is cash back minus the annual fee. No welcome offers. Rates are from issuer pages reviewed December 22, 2026. Spend is in Canadian dollars.</p>
         <div class="example-calculation">
             <div class="line total"><span>Amex SimplyCash Preferred</span><span>$900 − $119.88 = $780.12</span></div>
             <div class="line"><span>CIBC Dividend Visa Infinite</span><span>$774 − $120 = $654</span></div>
-            <div class="line"><span>Scotia Momentum Visa Infinite</span><span>$762 − $120 = $642</span></div>
+            <div class="line"><span>Scotia Momentum Visa Infinite+</span><span>$762 − $120 = $642</span></div>
             <div class="line"><span>Rogers, with a qualifying service</span><span>$600</span></div>
             <div class="line"><span>Amex SimplyCash</span><span>$487.50</span></div>
             <div class="line"><span>Rogers, no qualifying service</span><span>$450</span></div>
@@ -2637,7 +2677,7 @@ const allPosts: BlogPostRecord[] = [
                 <div class="bar-wrapper"><div class="bar" style="width: 38.46%;"><span>$300</span></div></div>
             </div>
         </div>
-        <p>Example net cash back after fees on $30,000 of spending; rates from issuer pages October 21, 2026. Widths are proportional to $780.12. Amex P. is SimplyCash Preferred. Rogers+ has a qualifying service. Tang. is Tangerine with three 2% categories.</p>
+        <p>Example net cash back after fees on $30,000 of spending; rates from issuer pages December 22, 2026. Widths are proportional to $780.12. Amex P. is SimplyCash Preferred. Rogers+ has a qualifying service. Tang. is Tangerine with three 2% categories.</p>
     </div>
 
     <p><strong>The Costco twist.</strong> If $4,000 of that $12,000 is at Costco, the Amex card cannot be used there. SimplyCash Preferred then earns <strong>$740 − $119.88 = $620.12</strong>. Putting the Costco $4,000 on Rogers Red World Elite at 2% adds <strong>$80</strong>, for <strong>$700.12</strong> across the two cards. The stack beats any single card when one store refuses your best card. Warehouse acceptance is the <a href="/blog/best-credit-card-for-costco-canada/">Costco card guide</a>.</p>
@@ -2653,11 +2693,11 @@ const allPosts: BlogPostRecord[] = [
         <p>Write four numbers from your own year: grocery that codes as grocery, gas, recurring bills, and everything else. Apply the live rate, subtract the annual fee, and compare the net with the best $0-fee card you can use at those stores. If the fee card is not clearly ahead, do not pay the fee. The $30,000 lines are an illustration, not your assessment.</p>
     </div>
 
-    <h2 id="rogers-november-2026">What changes for Rogers cash back on November 18, 2026?</h2>
+    <h2 id="rogers-november-2026">What changed for Rogers cash back on November 18, 2026?</h2>
 
-    <p>On the <a href="https://www.rogersbank.com/en/rogers_red_worldelite_mastercard_details">Rogers Bank Red World Elite page</a> and the <a href="https://www.rogersbank.com/en/legal">Rogers Bank legal page</a>, reviewed October 21, 2026, a change effective <strong>November 18, 2026</strong> ends the 1.5x Redemption Bonus on Rogers purchases. After that date all rewards redeem at <strong>1 point = $0.01</strong>, even for purchases posted before November 18. Cash back rises to <strong>5%</strong> on certain eligible Rogers purchases, within the card's annual limits. Trip Cancellation, Trip Interruption and Trip Delay insurance are removed from the World Elite card.</p>
+    <p>On the <a href="https://www.rogersbank.com/en/rogers_red_worldelite_mastercard_details">Rogers Bank Red World Elite page</a>, reviewed December 22, 2026, the card pays <strong>5%</strong> on eligible Rogers purchases, 2% on other eligible purchases with a qualifying Rogers service, and 1.5% without that service. Those rates apply to the first $61,000 a year, then 1.5%. The 1.5x redemption bonus ended on November 18, 2026. Rogers Bank's legal page lists a World Elite certificate of insurance effective November 18, 2026.</p>
 
-    <p>If you were holding Rogers rewards to redeem at 1.5x on a Rogers bill, check the Rogers Bank page and the timing before November 18, 2026. After that date the edge is the 5% earn rate on eligible Rogers purchases, not the redemption. The $30,000 example uses the everyday earn rates on the page reviewed October 21, 2026 (2% with a qualifying service, 1.5% without, 3% on U.S.-dollar purchases, on the first $61,000). It does not assume the 1.5x bonus, and it does not assume the new 5% rate.</p>
+    <p>The $30,000 example uses the everyday earn rates on the page reviewed December 22, 2026 (2% with a qualifying service, 1.5% without, 3% on U.S.-dollar purchases, on the first $61,000). It does not assume the 5% Rogers-purchase rate, because that rate depends on paying an eligible Rogers, Fido or Shaw bill with the card.</p>
 
     <h2 id="which-job">Which cash-back cards fit which job?</h2>
 
@@ -2665,7 +2705,7 @@ const allPosts: BlogPostRecord[] = [
 
     <h3>Grocery and recurring-bill accelerators</h3>
 
-    <p>Scotia Momentum Visa Infinite and CIBC Dividend Visa Infinite are the Visa cards people compare when groceries and recurring payments are the fat part of the budget. They work in more places than Amex, and each charges a $120 annual fee that has to be earned back. Scotia also charges $50 per additional card. Confirm which merchant codes the current terms include. Grocery is a defined list, not a feeling.</p>
+    <p>Scotia Momentum Visa Infinite+ and CIBC Dividend Visa Infinite are the Visa cards people compare when groceries and recurring payments are the fat part of the budget. They work in more places than Amex, and each charges a $120 annual fee that has to be earned back. Scotia also charges $50 per additional card. Confirm which merchant codes the current terms include. Grocery is a defined list, not a feeling.</p>
 
     <h3>Pick-your-category, and the card that is not one</h3>
 
@@ -2683,7 +2723,7 @@ const allPosts: BlogPostRecord[] = [
 
     <h3>Telecom redemption</h3>
 
-    <p>Rogers Red World Elite has a $0 annual fee. With one qualifying Rogers, Fido, Shaw or Comwave service it earns 2%; otherwise 1.5%. The 1.5x redemption bonus on Rogers purchases ends on November 18, 2026, including for purchases posted before that date. Cash back then rises to 5% on certain eligible Rogers purchases, within the card's annual limits. If you are not a qualifying customer, you get 1.5%, not 2%. Read the dated change above before you treat this as the everything-card.</p>
+    <p>Rogers Red World Elite has a $0 annual fee. With one qualifying Rogers, Fido, Shaw or Comwave service it earns 2%; otherwise 1.5%. Eligible Rogers purchases earn 5% within the card's annual limits. If you are not a qualifying customer, you get 1.5% on ordinary spend, not 2%. Read the dated change above before you treat this as the everything-card.</p>
 
     <h3>No-foreign-fee cash back</h3>
 
@@ -2718,14 +2758,14 @@ const allPosts: BlogPostRecord[] = [
     <ul>
         <li><strong>Credit you do not have to remember.</strong> Cash back that sits in a portal is not cash yet. Prefer a statement credit or a deposit on a schedule.</li>
         <li><strong>Minimum redemption.</strong> Redeem before you product-switch. A $25 or $10 floor can strand the last balance.</li>
-        <li><strong>Rogers, before November 18, 2026.</strong> The 1.5x bonus ends that day, including on purchases already posted. Waiting to redeem a Rogers bill at 1.5x is the miss.</li>
+        <li><strong>Rogers, after November 18, 2026.</strong> The 1.5x bonus has ended. The current edge is 5% on eligible Rogers purchases, within the annual limit.</li>
         <li><strong>Fee refunds.</strong> Some issuers rebate an annual fee on a quick downgrade, and some do not. Ask. This page does not quote a refund window.</li>
         <li><strong>Income tests.</strong> Visa Infinite and World Elite have floors. Scotia is about $60,000 personal or $100,000 household. CIBC is $60,000 individual or $100,000 household. Rogers and PC World Elite are $80,000 personal or $150,000 household. Tangerine states $12,000. Simplii states $15,000 household and is not offered in Quebec. Applying when you do not qualify is a wasted inquiry. Amex and Triangle income floors were not on the pages used here, so they are not invented.</li>
     </ul>
 
     <h2 id="welcome-bonuses">How do welcome bonuses fit in?</h2>
 
-    <p>A welcome bonus can change year one and should not choose the card you still hold in year two. The only current cash-back welcome offer on the pages reviewed October 21, 2026 is Scotia Momentum Visa Infinite: <strong>15% on the first $2,000 for three months</strong>, and the first-year fee waived, for accounts opened by <strong>November 1, 2026</strong>. The $30,000 example leaves it out. When the offer ends, the card is the $120 fee and the capped rates.</p>
+    <p>A welcome bonus can change year one and should not choose the card you still hold in year two. On pages reviewed December 22, 2026, CIBC Dividend Visa Infinite listed a 10% welcome bonus of up to $300, and Scotia Momentum Visa Infinite+ listed a first-year fee waiver. The $30,000 example leaves welcome offers out. When the offer ends, the card is the fee and the capped rates.</p>
 
     <p>A cash-back <a href="/blog/credit-card-welcome-bonus-math-canada/">welcome bonus</a> is usually a smaller, clearer number than a travel-points bonus. If you will manage a minimum-spend window, read that guide before you apply, and keep the long-term cash-back stack for the spending that remains. Do not let a one-time bonus replace Card B. The bonus ends. Groceries do not.</p>
 
@@ -2751,9 +2791,9 @@ const allPosts: BlogPostRecord[] = [
     <ol>
         <li>Sort a year, or an honest month, into grocery, warehouse, gas, recurring, foreign, and everything else.</li>
         <li>Mark which stores take Visa, Mastercard, or American Express. Costco warehouses take Mastercard only.</li>
-        <li>Read the rate, the cap, and the merchant category codes. Subtract the annual fee. Ignore a welcome offer that ends, including Scotia's offer on November 1, 2026.</li>
+        <li>Read the rate, the cap, and the merchant category codes. Subtract the annual fee. Ignore a welcome offer that ends.</li>
         <li>Check the income minimum before you apply for Visa Infinite or World Elite.</li>
-        <li>If Rogers rewards are waiting on a 1.5x bill redemption, read the Rogers Bank page before November 18, 2026.</li>
+        <li>If you hold Rogers Red World Elite, confirm the current 5% Rogers-purchase rate and the $61,000 annual limit on the Rogers Bank page.</li>
     </ol>
 
     <ul class="checklist">
@@ -2772,7 +2812,7 @@ const allPosts: BlogPostRecord[] = [
 
     <div class="table-wrapper">
         <table>
-            <caption>Where to confirm a card before you apply, reviewed October 21, 2026</caption>
+            <caption>Where to confirm a card before you apply, reviewed December 22, 2026</caption>
             <thead>
                 <tr>
                     <th>Tool</th>
@@ -2800,38 +2840,40 @@ const allPosts: BlogPostRecord[] = [
     <h2 id="frequently-asked-questions">Frequently asked questions</h2>
 
     <h3>What is the best cash-back credit card in Canada for 2026?</h3>
-    <p>It depends on where you spend. On issuer pages checked October 21, 2026, the top grocery rate is 4% on Amex SimplyCash Preferred, CIBC Dividend Visa Infinite, and Scotia Momentum Visa Infinite, each about $120 a year. In this page's $30,000 illustration, SimplyCash Preferred netted $780.12 after its $119.88 fee. Rogers Red World Elite paid $600 with no fee for a customer with a qualifying Rogers, Fido, Shaw or Comwave service.</p>
+    <p>It depends on where you spend. On issuer pages checked December 22, 2026, the top grocery rate is 4% on Amex SimplyCash Preferred, CIBC Dividend Visa Infinite, and Scotia Momentum Visa Infinite+, each about $120 a year. In this page's $30,000 illustration, SimplyCash Preferred netted $780.12 after its $119.88 fee. Rogers Red World Elite paid $600 with no fee for a customer with a qualifying Rogers, Fido, Shaw or Comwave service.</p>
 
     <h3>Which no-fee card pays 2% cash back in Canada?</h3>
-    <p>On pages reviewed October 21, 2026, Rogers Red World Elite pays 2% with one qualifying Rogers, Fido, Shaw or Comwave service, on the first $61,000 a year, then 1.5%. Without that service it pays 1.5%. Tangerine Money-Back pays 2% in two or three categories you choose and 0.5% on everything else. Amex SimplyCash pays 2% on eligible gas and groceries in Canada, with grocery cash back capped at $300 a year, and 1.25% on everything else. All three have a $0 annual fee.</p>
+    <p>On pages reviewed December 22, 2026, Rogers Red World Elite pays 2% with one qualifying Rogers, Fido, Shaw or Comwave service, on the first $61,000 a year, then 1.5%. Without that service it pays 1.5%. Tangerine Money-Back pays 2% in two or three categories you choose and 0.5% on everything else. Amex SimplyCash pays 2% on eligible gas and groceries in Canada, with grocery cash back capped at $300 a year, and 1.25% on everything else. All three have a $0 annual fee.</p>
 
     <h3>Is the Amex SimplyCash Preferred fee worth it?</h3>
     <p>In the 2026 illustration of $30,000 of spending, SimplyCash Preferred earned $900 and netted $780.12 after the $119.88 fee. The fee is $9.99 a month, or $119 a year in Quebec. It is worth paying only when the grocery spend codes as grocery and the store takes American Express. With $4,000 of that grocery bucket at Costco, where the warehouse does not take Amex credit, the same card netted $620.12.</p>
 
     <h3>Which cash-back card works at Costco in Canada?</h3>
-    <p>Costco warehouses take Mastercard, plus debit, cash, Shop Card, cheque and Apple Pay. They do not take Visa or American Express credit. Costco gas takes Mastercard credit and debit. Costco.ca takes Mastercard and Visa. On the pages reviewed October 21, 2026, Rogers Red World Elite is the cash-back card in this guide that can pay inside the warehouse. PC World Elite and Triangle World Elite are Mastercards too, but they earn points or Canadian Tire Money, not cash.</p>
+    <p>Costco warehouses take Mastercard, plus debit, cash, Shop Card, cheque and Apple Pay. They do not take Visa or American Express credit. Costco gas takes Mastercard credit and debit. Costco.ca takes Mastercard and Visa. On the pages reviewed December 22, 2026, Rogers Red World Elite is the cash-back card in this guide that can pay inside the warehouse. PC World Elite and Triangle World Elite are Mastercards too, but they earn points or Canadian Tire Money, not cash.</p>
 
-    <h3>What is changing with the Rogers Red World Elite on November 18, 2026?</h3>
-    <p>Rogers Bank ends the 1.5x Redemption Bonus on Rogers purchases on November 18, 2026. Rewards then redeem at 1 point equals $0.01, even for purchases posted before that date. Cash back rises to 5% on certain eligible Rogers purchases, within the card's annual limits. Trip Cancellation, Trip Interruption and Trip Delay insurance are removed from the World Elite card. The pages were reviewed October 21, 2026.</p>
+    <h3>What changed with the Rogers Red World Elite on November 18, 2026?</h3>
+    <p>Rogers Bank ended the 1.5x redemption bonus on November 18, 2026. On the World Elite page reviewed December 22, 2026, eligible Rogers purchases earn 5% cash back within the card's annual limits. Other eligible purchases earn 2% with a qualifying Rogers service, or 1.5% without it, on the first $61,000 a year.</p>
 
     <h3>Do cash-back cards charge foreign transaction fees?</h3>
-    <p>Tangerine Money-Back and Rogers Red World Elite both charge a 2.5% foreign-currency conversion fee, on issuer pages reviewed October 21, 2026. That fee cancels a 2% cash-back rate abroad. This page does not name a no-foreign-fee cash-back rate, because that figure was not on the pages reviewed. Keep a separate card with no foreign-transaction fee for travel.</p>
+    <p>Tangerine Money-Back and Rogers Red World Elite both charge a 2.5% foreign-currency conversion fee, on issuer pages reviewed December 22, 2026. That fee cancels a 2% cash-back rate abroad. Keep a separate card with no foreign-transaction fee for travel.</p>
 
     <h2 id="sources">Sources</h2>
     <ul>
-        <li><a href="https://www.scotiabank.com/ca/en/personal/credit-cards/visa/momentum-infinite-card.html">Scotiabank Momentum Visa Infinite</a>, reviewed October 21, 2026</li>
-        <li><a href="https://www.cibc.com/en/personal-banking/credit-cards/all-credit-cards/dividend-visa-infinite-card.html">CIBC Dividend Visa Infinite</a>, reviewed October 21, 2026</li>
-        <li><a href="https://www.americanexpress.com/en-ca/credit-cards/simply-cash-preferred/">American Express SimplyCash Preferred</a>, reviewed October 21, 2026</li>
-        <li><a href="https://www.americanexpress.com/en-ca/credit-cards/simply-cash/">American Express SimplyCash</a>, reviewed October 21, 2026</li>
-        <li><a href="https://www.rogersbank.com/en/rogers_red_worldelite_mastercard_details">Rogers Bank Red World Elite Mastercard details</a>, reviewed October 21, 2026</li>
-        <li><a href="https://www.rogersbank.com/en/legal">Rogers Bank legal</a>, reviewed October 21, 2026</li>
-        <li><a href="https://www.tangerine.ca/en/products/spending/creditcard/money-back">Tangerine Money-Back Credit Card</a>, reviewed October 21, 2026</li>
-        <li><a href="https://www.simplii.com/en/credit-cards/cash-back-visa.html">Simplii Financial Cash Back Visa</a>, reviewed October 21, 2026</li>
-        <li><a href="https://www.pcfinancial.ca/en/credit-cards/world-elite">PC Financial World Elite Mastercard</a>, reviewed October 21, 2026</li>
-        <li><a href="https://www.triangle.com/en/credit-cards/triangle-world-elite-mastercard">Triangle World Elite Mastercard</a>, reviewed October 21, 2026</li>
-        <li><a href="https://customerservice.costco.ca/app/answers/detail/a_id/1017193">Costco Canada payment methods</a>, reviewed October 21, 2026</li>
-        <li><a href="https://itools-ioutils.fcac-acfc.gc.ca/CCCT-OCCC/SearchFilter-eng.aspx">FCAC Credit Card Comparison Tool</a>, reviewed October 21, 2026</li>
-        <li><a href="https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/choose-credit-card.html">FCAC: Choosing a credit card</a>, reviewed October 21, 2026</li>
+        <li><a href="https://www.scotiabank.com/ca/en/personal/credit-cards/visa/momentum-infinite-card.html">Scotiabank Momentum Visa Infinite+</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.scotiabank.com/ca/en/personal/credit-cards/visa/momentum-infinite-card/welcome-kit/terms-conditions-momentum-infinite.html">Scotia Momentum Visa Infinite+ cash-back terms</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.cibc.com/en/personal-banking/credit-cards/all-credit-cards/dividend-visa-infinite-card.html">CIBC Dividend Visa Infinite</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.cibc.com/content/dam/personal_banking/credit_cards/agreements_and_insurance/dividend-infinite-bengd-en.pdf">CIBC Dividend Visa Infinite benefits guide</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.americanexpress.com/en-ca/credit-cards/simply-cash-preferred/">American Express SimplyCash Preferred</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.americanexpress.com/en-ca/credit-cards/simply-cash/">American Express SimplyCash</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.rogersbank.com/en/rogers_red_worldelite_mastercard_details">Rogers Bank Red World Elite Mastercard details</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.rogersbank.com/en/legal">Rogers Bank legal</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.tangerine.ca/en/products/spending/creditcard/money-back">Tangerine Money-Back Credit Card</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.simplii.com/en/credit-cards/cash-back-visa.html">Simplii Financial Cash Back Visa</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.pcfinancial.ca/en/credit-cards/world-elite">PC Financial World Elite Mastercard</a>, reviewed December 22, 2026</li>
+        <li><a href="https://customerauth.triangle.com/en/credit-cards/triangle-world-elite-mastercard.html">Triangle World Elite Mastercard</a>, reviewed December 22, 2026</li>
+        <li><a href="https://customerservice.costco.ca/app/answers/detail/a_id/1017193">Costco Canada payment methods</a>, reviewed December 22, 2026</li>
+        <li><a href="https://itools-ioutils.fcac-acfc.gc.ca/CCCT-OCCC/SearchFilter-eng.aspx">FCAC Credit Card Comparison Tool</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/choose-credit-card.html">FCAC: Choosing a credit card</a>, reviewed December 22, 2026</li>
     </ul>
 
     <h2 id="related-reading">Related reading</h2>
@@ -2853,8 +2895,8 @@ const allPosts: BlogPostRecord[] = [
     </div>
 
     <div class="article-footer">
-        <p><strong>Disclaimer:</strong> Rates and fees are from issuer pages reviewed October 21, 2026. Examples are illustrative. Offers change. Confirm the current earn table, annual fee, income minimum, and redemption rule on the issuer page before applying. This is general education, not a recommendation of any card and not credit advice.</p>
-        <div class="footer-note">Published: September 19, 2026 | Updated: October 21, 2026 | Category: Credit Cards | Author: Andrew</div>
+        <p><strong>Disclaimer:</strong> Rates and fees are from issuer pages reviewed December 22, 2026. Examples are illustrative. Offers change. Confirm the current earn table, annual fee, income minimum, and redemption rule on the issuer page before applying. This is general education, not a recommendation of any card and not credit advice.</p>
+        <div class="footer-note">Published: September 19, 2026 | Updated: December 22, 2026 | Category: Credit Cards | Author: Andrew</div>
     </div>
 
 </div>
