@@ -2,15 +2,15 @@ import { batchFooter, batchPost } from './types';
 
 const D = '2026-11-18';
 
-const disclaimer = `General education, not financial or immigration advice. Program rules, eligible statuses, time limits, documents and credit limits were read from each bank's and the Government of Canada's pages listed under Sources on November 18, 2026; they change, so confirm with the bank before you go to a branch. A program's maximum limit is not a promise: every bank says your limit depends on its own review, including income. The $1,500 monthly spending figure is our illustration. Canadian Optimizer has no affiliate relationship with any bank or card issuer named here at the time of writing and links to no application page.`;
+const disclaimer = `General education, not financial or immigration advice. Program rules, eligible statuses, time limits, documents and credit limits were read from each bank's and the Government of Canada's pages listed under Sources on December 22, 2026; they change, so confirm with the bank before you go to a branch. A program's maximum limit is not a promise: every bank says your limit depends on its own review, including income. The $1,500 monthly spending figure is our illustration. Canadian Optimizer has no affiliate relationship with any bank or card issuer named here at the time of writing and links to no application page.`;
 
 const content = `<div class="container">
 
     <div class="hook">
-        Arriving in Canada with no credit file does not mean starting with a secured card. <span class="highlight">Four big banks run newcomer programs that can approve an unsecured card with no Canadian credit history, and each asks for a different set of documents.</span> This guide, part of our <a href="/category/credit-cards/no-fee-student-newcomer/">no-fee, student and newcomer cards hub</a>, puts their rules side by side, as printed on November 18, 2026.
+        Easy-to-get credit cards for newcomers to Canada are the bank newcomer programs, not a secured card. <span class="highlight">RBC, CIBC and Scotiabank print unsecured limits of up to $15,000 with no Canadian credit history, and each bank asks for a different set of documents.</span> This guide, part of our <a href="/category/credit-cards/no-fee-student-newcomer/">no-fee, student and newcomer cards hub</a>, puts their rules side by side, as printed on December 22, 2026.
     </div>
 
-    <p>The best credit card for a newcomer to Canada usually comes through a bank newcomer program. RBC, CIBC and Scotiabank advertise unsecured cards with limits of up to $15,000 without Canadian credit history, and BMO says no credit history is required. If you held an American Express card abroad, Amex can approve you without a Canadian credit report.</p>
+    <p>The easy-to-get credit card for a newcomer is usually a bank newcomer card. RBC, CIBC and Scotiabank advertise unsecured cards with limits of up to $15,000 without Canadian credit history, and BMO says no credit history is required. If you held an American Express card abroad, Amex can approve you without a Canadian credit report.</p>
 
     <div class="callout">
         <strong>Key takeaways:</strong>
@@ -35,7 +35,7 @@ const content = `<div class="container">
     </nav>
 
     <h2 id="how">How we compared newcomer programs</h2>
-    <p>We read the newcomer credit card pages of RBC, CIBC, Scotiabank, BMO and TD, plus American Express Canada's Global Card Transfer page, on November 18, 2026. For each program, we recorded who qualifies and for how long after arrival, the maximum limit the bank prints, whether Canadian credit history is needed, the documents it asks for, and whether you can apply online or must visit a branch. TD's newcomer page did not set out card-specific rules or documents, so TD is not in the table. We also read the Government of Canada's SIN Code of Practice and the Financial Consumer Agency of Canada (FCAC) pages on credit scores and secured cards. Our method and limits are on <a href="/how-we-use-ai/">how we use AI</a>; there are no affiliate links, as our <a href="/disclosure/">disclosure page</a> explains.</p>
+    <p>We read the newcomer credit card pages of RBC, CIBC, Scotiabank, BMO and TD, plus American Express Canada's Global Card Transfer page, on December 22, 2026. For each program, we recorded who qualifies and for how long after arrival, the maximum limit the bank prints, whether Canadian credit history is needed, the documents it asks for, and whether you can apply online or must visit a branch. TD's newcomer page did not set out card-specific rules or documents, so TD is not in the table. We also read the Government of Canada's SIN Code of Practice and the Financial Consumer Agency of Canada (FCAC) pages on credit scores and secured cards. Our method and limits are on <a href="/how-we-use-ai/">how we use AI</a>; there are no affiliate links, as our <a href="/disclosure/">disclosure page</a> explains.</p>
     <p>We ranked programs by how well they serve three common situations: no SIN yet, a SIN but no Canadian credit history, and an established credit history in another country. We did not rank on rewards, because a newcomer's first card is mainly a credit-building tool, and every program lets you choose from several of the bank's regular cards.</p>
 
     <h2 id="programs">Which banks give newcomers a credit card without credit history?</h2>
@@ -43,12 +43,12 @@ const content = `<div class="container">
 
     <div class="table-wrapper" data-info-gain>
         <table>
-            <caption>Newcomer credit card programs and the documents each asks for (bank pages, reviewed November 18, 2026)</caption>
+            <caption>Easy-to-get newcomer credit card programs and the documents each asks for (bank pages, reviewed December 22, 2026)</caption>
             <thead>
                 <tr><th>Program</th><th>Who qualifies, per the bank</th><th>Maximum limit printed</th><th>Documents the page lists</th><th>How to apply</th></tr>
             </thead>
             <tbody>
-                <tr><td>RBC newcomer credit cards</td><td>Limit offer: permanent residents who arrived within the last 12 months, or temporary resident workers who arrived within the last 48 months; existing RBC cardholders excluded</td><td>Up to $15,000, with no Canadian credit history</td><td>Government ID (passport, Permanent Resident Card, study or work permit), proof of Canadian address (utility bill, bank statement or lease); SIN listed as optional; original documents, not photocopies</td><td>Open an RBC Advantage bank account, then apply online or at a branch</td></tr>
+                <tr><td>RBC newcomer credit cards</td><td>No-credit-history card: permanent residents and international students who arrived within the last 12 months, or temporary resident workers within the last 48 months. The up-to-$15,000 limit offer names permanent residents within 12 months and temporary resident workers within 48 months; existing RBC cardholders excluded</td><td>Up to $15,000, with no Canadian credit history</td><td>Government ID (passport, Permanent Resident Card, study or work permit), proof of Canadian address (utility bill, bank statement or lease); SIN listed as optional; original documents, not photocopies</td><td>Open an RBC Advantage bank account, then apply online or at a branch</td></tr>
                 <tr><td>CIBC newcomer offer</td><td>Landed or permanent resident within the last 5 years, living in Canada, age of majority, no existing CIBC credit card</td><td>Up to $15,000 on your first CIBC card, without a security deposit</td><td>Government-issued photo ID; valid immigration document (IMM 5292 or IMM 5688, or a permanent resident card)</td><td>Higher-limit program at a CIBC Banking Centre only</td></tr>
                 <tr><td>Scotiabank StartRight</td><td>Permanent residents in Canada less than five years, foreign workers, international students</td><td>Up to $15,000 on an unsecured card, with no Canadian credit history</td><td>Valid foreign passport or a Canadian government-issued document (to open the bank account)</td><td>Apply online or book an appointment</td></tr>
                 <tr><td>BMO NewStart</td><td>Permanent residents and foreign workers in their first five years in Canada</td><td>Not printed on the page we read; no credit history required</td><td>Proof of status (Permanent Resident Card, IMM 5292 or IMM 5688, or work permit IM 1442) and one government photo ID (passport or Canadian driver's licence)</td><td>Visit a BMO branch</td></tr>
@@ -60,7 +60,7 @@ const content = `<div class="container">
     <p class="did-you-know"><strong>Did you know:</strong> the time windows differ a lot. RBC's up-to-$15,000 offer is for permanent residents in their first 12 months but temporary resident workers in their first 48 months, while CIBC, Scotiabank and BMO use five years for permanent residents. A permanent resident in month 14 has missed RBC's window but not the others.</p>
 
     <h3>RBC</h3>
-    <p>RBC says newcomers can get a card with up to a $15,000 limit even with no Canadian credit history, and that the limit is based on financial information including income. You open an RBC Advantage bank account first, then apply online or with an advisor. RBC's page lists the documents above, notes that it verifies status with original documents, and asks you to bring two pieces of valid ID to a branch. Its featured no-fee card for newcomers is the RBC Cash Back Mastercard, with 2% on groceries and a 5% extra cash back welcome offer on the first $2,000 over six months.</p>
+    <p>RBC says newcomers can get a card with up to a $15,000 limit even with no Canadian credit history, and that the limit is based on financial information including income. You open an RBC Advantage bank account first, then apply online or with an advisor. RBC's page lists the documents above, notes that it verifies status with original documents, and asks you to bring two pieces of valid ID to a branch. Its featured no-fee card for newcomers is the RBC Cash Back Mastercard, with 2% on groceries, 1% on gas, EV charging, transit and rideshare, 0.5% on other purchases, and a 5% extra cash back offer on the first $2,000 of spend for 6 months if you apply by February 2, 2027.</p>
 
     <h3>CIBC</h3>
     <p>CIBC says newcomers need no security deposit or credit history, and that you may be eligible for up to a $15,000 limit on your first CIBC card. The higher-limit program is only available in CIBC Banking Centres, where you present your immigration documents (IMM5292 or IMM5688). It applies if you are new to CIBC or a CIBC client without a CIBC credit card. CIBC pairs the card with its Smart Account for Newcomers, and international students apply through a separate student banking route.</p>
@@ -161,18 +161,18 @@ const content = `<div class="container">
 
     <h2>Sources</h2>
     <ul>
-        <li><a href="https://www.rbcroyalbank.com/new-to-canada/credit-cards/index.html">RBC Royal Bank: Credit cards for newcomers to Canada</a>, reviewed November 18, 2026</li>
-        <li><a href="https://www.cibc.com/en/journeys/banking-offers-for-newcomers/newcomer-credit-cards.html">CIBC: Credit cards for newcomers</a>, reviewed November 18, 2026</li>
-        <li><a href="https://www.cibc.com/en/journeys/banking-offers-for-newcomers/permanent-residents-card-account-offer.html">CIBC: Card and account offer for permanent residents</a>, reviewed November 18, 2026</li>
-        <li><a href="https://startright.scotiabank.com/ca/en/credit-cards.html">Scotiabank StartRight: Credit cards for newcomers</a>, reviewed November 18, 2026</li>
-        <li><a href="https://startright.scotiabank.com/ca/en.html">Scotiabank StartRight: Banking for newcomers</a>, reviewed November 18, 2026</li>
-        <li><a href="https://startright.scotiabank.com/ca/en/higher-credit-limit-for-newcomers-to-canada.html">Scotiabank: Higher credit limit for newcomers with Nova Credit</a>, reviewed November 18, 2026</li>
-        <li><a href="https://www.bmo.com/en-ca/main/personal/newcomers-to-canada/">BMO: Banking for newcomers to Canada</a>, reviewed November 18, 2026</li>
-        <li><a href="https://www.americanexpress.com/en-ca/support/customer-service/global-card-transfer/">American Express Canada: Global Card Transfer</a>, reviewed November 18, 2026</li>
-        <li><a href="https://www.canada.ca/en/employment-social-development/services/sin/reports/code-of-practice.html">Employment and Social Development Canada: The Social Insurance Number Code of Practice</a>, reviewed November 18, 2026</li>
-        <li><a href="https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/choose-credit-card.html">Financial Consumer Agency of Canada: Choosing a credit card</a>, reviewed November 18, 2026</li>
-        <li><a href="https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/credit-report-score-basics.html">Financial Consumer Agency of Canada: Credit report and score basics</a>, reviewed November 18, 2026</li>
-        <li><a href="https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/improve-credit-score.html">Financial Consumer Agency of Canada: Improving your credit score</a>, reviewed November 18, 2026</li>
+        <li><a href="https://www.rbcroyalbank.com/new-to-canada/credit-cards/index.html">RBC Royal Bank: Credit cards for newcomers to Canada</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.cibc.com/en/journeys/banking-offers-for-newcomers/newcomer-credit-cards.html">CIBC: Credit cards for newcomers</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.cibc.com/en/journeys/banking-offers-for-newcomers/permanent-residents-card-account-offer.html">CIBC: Card and account offer for permanent residents</a>, reviewed December 22, 2026</li>
+        <li><a href="https://startright.scotiabank.com/ca/en/credit-cards.html">Scotiabank StartRight: Credit cards for newcomers</a>, reviewed December 22, 2026</li>
+        <li><a href="https://startright.scotiabank.com/ca/en.html">Scotiabank StartRight: Banking for newcomers</a>, reviewed December 22, 2026</li>
+        <li><a href="https://startright.scotiabank.com/ca/en/higher-credit-limit-for-newcomers-to-canada.html">Scotiabank: Higher credit limit for newcomers with Nova Credit</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.bmo.com/en-ca/main/personal/newcomers-to-canada/">BMO: Banking for newcomers to Canada</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.americanexpress.com/en-ca/support/customer-service/global-card-transfer/">American Express Canada: Global Card Transfer</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.canada.ca/en/employment-social-development/services/sin/reports/code-of-practice.html">Employment and Social Development Canada: The Social Insurance Number Code of Practice</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/choose-credit-card.html">Financial Consumer Agency of Canada: Choosing a credit card</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/credit-report-score-basics.html">Financial Consumer Agency of Canada: Credit report and score basics</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/improve-credit-score.html">Financial Consumer Agency of Canada: Improving your credit score</a>, reviewed December 22, 2026</li>
     </ul>
 
     <h2>Related reading</h2>
@@ -187,18 +187,21 @@ const content = `<div class="container">
 
     <p><strong>Related:</strong> <a href="/blog/free-credit-report-canada/">How to get your free credit report in Canada</a> &middot; <a href="/blog/credit-report-error-dispute-canada/">How to fix an error on your credit report in Canada</a></p>
 
-    ${batchFooter(D, 'Credit Cards', disclaimer)}
+    ${batchFooter(D, 'Credit Cards', disclaimer, '2026-12-22')}
 
 </div>`;
 
-export const bestNewcomerCardsPost = batchPost({
-  date: D,
-  category: 'Credit Cards',
-  categorySlug: 'credit-cards',
-  subcategory: 'no-fee-student-newcomer',
-  slug: 'best-credit-cards-newcomers-canada',
-  title: "Best Credit Cards for Newcomers to Canada (No Credit History)",
-  excerpt:
-    "Bank newcomer programs can approve an unsecured card with no Canadian credit history. We compare who qualifies, the documents each bank asks for, and the best route if you have no SIN, no history or a foreign credit file.",
-  content,
-});
+export const bestNewcomerCardsPost = {
+  ...batchPost({
+    date: D,
+    category: 'Credit Cards',
+    categorySlug: 'credit-cards',
+    subcategory: 'no-fee-student-newcomer',
+    slug: 'best-credit-cards-newcomers-canada',
+    title: 'Easy-to-Get Credit Cards for Newcomers to Canada',
+    excerpt:
+      'Easy-to-get credit cards for newcomers: RBC, CIBC and Scotiabank print limits up to $15,000 with no Canadian credit history. Checked December 22, 2026.',
+    content,
+  }),
+  updated: '2026-12-22',
+};

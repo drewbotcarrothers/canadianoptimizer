@@ -2,15 +2,15 @@ import { batchFooter, batchPost } from './types';
 
 const D = '2026-11-21';
 
-const disclaimer = `General education, not financial advice. The card's earn rates, fees, category list and rules were read from Tangerine's own pages listed under Sources on November 20, 2026 and can change without notice; check Tangerine's page before you apply. The three monthly budgets, their category splits and the foreign-spending amount are our illustrations, not averages, forecasts or your result. The figures leave out interest, which can wipe out the cash back if you carry a balance. Canadian Optimizer has no affiliate relationship with Tangerine at the time of writing and links to no application page. Approval and credit limits are Tangerine's decision.`;
+const disclaimer = `General education, not financial advice. The card's earn rates, fees, category list and rules were read from Tangerine's own pages listed under Sources on December 22, 2026 and can change without notice; check Tangerine's page before you apply. The three monthly budgets, their category splits and the foreign-spending amount are our illustrations, not averages, forecasts or your result. The figures leave out interest, which can wipe out the cash back if you carry a balance. Canadian Optimizer has no affiliate relationship with Tangerine at the time of writing and links to no application page. Approval and credit limits are Tangerine's decision.`;
 
 const content = `<div class="container">
 
     <div class="hook">
-        Tangerine lets you choose where your card pays 2%, and most people pick the obvious two and never look again. <span class="highlight">We ran every possible pair and trio of Tangerine's 13 categories against three sample budgets to see which choice actually pays most.</span> This review from our <a href="/category/credit-cards/cash-back/">cash back cards hub</a> uses the rates on Tangerine's pages, read on November 20, 2026.
+        The Tangerine Money-Back Credit Card has a $0 annual fee and pays 2% cash back in two categories you choose, or three if the cash back goes to a Tangerine Savings Account. <span class="highlight">Everything else earns 0.5%. We ran every possible pair and trio of Tangerine's 13 categories against three sample budgets to see which choice pays most.</span> This review from our <a href="/category/credit-cards/cash-back/">cash back cards hub</a> uses the rates on Tangerine's pages, read on December 22, 2026.
     </div>
 
-    <p>The Tangerine Money-Back Credit Card has no annual fee and pays 2% in two categories you choose, or three if your cash back goes to a Tangerine Savings Account, and 0.5% on everything else, according to Tangerine in November 2026. In our sample budgets, the best picks earned $283.80 to $618.00 a year.</p>
+    <p>Tangerine's page, read on December 22, 2026, lists a $0 annual fee, 2% in up to three chosen categories, 0.5% on other purchases, a 20.95% purchase rate and a 2.50% foreign currency conversion fee. In our sample budgets, the best three-category picks earned $283.80 to $618.00 a year.</p>
 
     <div class="callout">
         <strong>Key takeaways:</strong>
@@ -35,14 +35,14 @@ const content = `<div class="container">
     </nav>
 
     <h2 id="how">How we compared the category choices</h2>
-    <p>We took the card's earn rates, fee and full category list from Tangerine's <a href="https://www.tangerine.ca/en/personal/spend/credit-cards/money-back-credit-card">Money-Back Credit Card page</a> and <a href="https://www.tangerine.ca/en/personal/spend/credit-cards/benefits-features">benefits page</a> on November 20, 2026. We then built three monthly budgets, split each one across Tangerine's category names, and calculated a year of cash back for every possible combination of two categories and of three. The combination that paid most is the one we report. The budgets are examples, not averages, and the model is saved with the article's working files. We explain our method and the limits of AI help on <a href="/how-we-use-ai/">how we use AI</a>, and we have no affiliate link to this card, as our <a href="/disclosure/">disclosure page</a> sets out.</p>
+    <p>We took the card's earn rates, fee and full category list from Tangerine's <a href="https://www.tangerine.ca/en/personal/spend/credit-cards/money-back-credit-card">Money-Back Credit Card page</a> and <a href="https://www.tangerine.ca/en/personal/spend/credit-cards/benefits-features">benefits page</a> on December 22, 2026. We then built three monthly budgets, split each one across Tangerine's category names, and calculated a year of cash back for every possible combination of two categories and of three. The combination that paid most is the one we report. The budgets are examples, not averages, and the model is saved with the article's working files. We explain our method and the limits of AI help on <a href="/how-we-use-ai/">how we use AI</a>, and we have no affiliate link to this card, as our <a href="/disclosure/">disclosure page</a> sets out.</p>
 
     <h2 id="card">What does the Tangerine Money-Back Credit Card pay?</h2>
     <p>It pays 2% cash back in the categories you choose and 0.5% on all other purchases, with no annual fee. You get two 2% categories if the cash back is applied to your card balance, and a third if it is deposited to a Tangerine Savings Account. Tangerine pays the rewards every month on your statement date.</p>
 
     <div class="table-wrapper">
         <table>
-            <caption>Tangerine Money-Back Credit Card at a glance (Tangerine pages, reviewed November 20, 2026)</caption>
+            <caption>Tangerine Money-Back Credit Card at a glance (Tangerine pages, reviewed December 22, 2026)</caption>
             <thead>
                 <tr><th>Feature</th><th>What Tangerine prints</th></tr>
             </thead>
@@ -178,7 +178,7 @@ const content = `<div class="container">
     <p>The purchase rate is 20.95%, and Tangerine says it rises to 25.95% on purchases if you miss two consecutive minimum payments. A $1,000 balance carried for a year at 20.95% costs about $210 in interest, more than the renter's best-case cash back. Category cash back only works for people who pay in full every month.</p>
 
     <h2>What is the welcome offer today?</h2>
-    <p>As of November 20, 2026, Tangerine's page shows 10% cash back for 2 months, up to $100, for new cardholders who apply by November 30, 2026, activate within 45 days and have up to $1,000 of net purchases in the 60 days after activation. It also shows a promotional balance transfer rate. We left the offer out of every figure above, because it is one-time and the category choice is for every year. If you are weighing a one-time bonus against yearly earnings, our <a href="/blog/credit-card-welcome-bonus-math-canada/">welcome bonus math</a> shows how.</p>
+    <p>As of December 22, 2026, Tangerine's page shows 10% cash back for 2 months, up to $100, for new cardholders who apply by March 15, 2027, activate within 45 days and have up to $1,000 of net purchases in the 60 days after activation. The page also lists a gross annual income requirement of $12,000 or more. We left the offer out of every figure above, because it is one-time and the category choice is for every year. If you are weighing a one-time bonus against yearly earnings, our <a href="/blog/credit-card-welcome-bonus-math-canada/">welcome bonus math</a> shows how.</p>
 
     <h2 id="picks">Who should pick it? Picks by buyer type</h2>
     <p>Pick it if two or three of your categories are large and you want no fee. Skip it if your spending is spread thinly, if you shop mostly at a store that does not code as Grocery, or if a grocery card that pays more than 2% would still come out ahead after its fee at your spending.</p>
@@ -201,7 +201,7 @@ const content = `<div class="container">
 
     <h2>Frequently asked questions</h2>
     <h3>Does the Tangerine Money-Back Credit Card have an annual fee?</h3>
-    <p>No. Tangerine lists the annual fee as $0, and additional cards for up to five users are free, as of November 20, 2026.</p>
+    <p>No. Tangerine lists the annual fee as $0, and additional cards for up to five users are free, as of December 22, 2026.</p>
     <h3>How many 2% categories do you get?</h3>
     <p>Two if your cash back is applied to your card balance, and three if it is deposited to a Tangerine Savings Account. Everything else earns 0.5%.</p>
     <h3>What are the best Tangerine categories to choose?</h3>
@@ -213,11 +213,11 @@ const content = `<div class="container">
     <h3>When is the cash back paid?</h3>
     <p>Monthly. Tangerine applies the rewards on your statement date, either to your card balance or to your Tangerine Savings Account.</p>
     <h3>Who can apply for a Tangerine credit card?</h3>
-    <p>Tangerine says you need to be the age of majority in your province or territory, a permanent resident of Canada, and clear of bankruptcy for at least 7 years, and that it checks other criteria such as income after you apply.</p>
+    <p>Tangerine says you need to be the age of majority in your province or territory, a Canadian resident, clear of bankruptcy for at least 7 years, and have gross annual income of $12,000 or more.</p>
 
     <h2>Sources</h2>
     <ul>
-        <li><a href="https://www.tangerine.ca/en/personal/spend/credit-cards/money-back-credit-card">Tangerine: Money-Back Credit Card</a>, reviewed November 20, 2026</li>
+        <li><a href="https://www.tangerine.ca/en/personal/spend/credit-cards/money-back-credit-card">Tangerine: Money-Back Credit Card</a>, reviewed December 22, 2026</li>
         <li><a href="https://www.tangerine.ca/en/personal/spend/credit-cards/benefits-features">Tangerine: Credit Card benefits and features</a>, reviewed November 20, 2026</li>
         <li><a href="https://www.tangerine.ca/en/personal/spend/credit-cards/merchant-category-codes">Tangerine: Merchant Category Codes list for Tangerine Credit Cards</a>, reviewed November 20, 2026</li>
         <li><a href="https://www.tangerine.ca/en/faq/how-do-the-tangerine-credit-card-rewards-work">Tangerine: How do the Tangerine Credit Card Rewards work?</a>, reviewed November 20, 2026</li>
@@ -232,18 +232,21 @@ const content = `<div class="container">
         <li><a href="/blog/best-no-foreign-transaction-fee-credit-cards-canada/">Credit cards with no foreign transaction fee</a></li>
     </ul>
 
-    ${batchFooter(D, 'Credit Cards', disclaimer)}
+    ${batchFooter(D, 'Credit Cards', disclaimer, '2026-12-22')}
 
 </div>`;
 
-export const tangerineMoneyBackPost = batchPost({
-  date: D,
-  category: 'Credit Cards',
-  categorySlug: 'credit-cards',
-  subcategory: 'cash-back',
-  slug: 'tangerine-money-back-credit-card-review',
-  title: "Tangerine Money-Back Credit Card Review: Choosing Your 2% Categories",
-  excerpt:
-    "Tangerine's no-fee Money-Back card pays 2% in two or three categories you pick. Our optimizer tests every combination on three budgets to show which pays most.",
-  content,
-});
+export const tangerineMoneyBackPost = {
+  ...batchPost({
+    date: D,
+    category: 'Credit Cards',
+    categorySlug: 'credit-cards',
+    subcategory: 'cash-back',
+    slug: 'tangerine-money-back-credit-card-review',
+    title: 'Tangerine Money-Back Card: $0 Fee and 2% Categories',
+    excerpt:
+      'Tangerine Money-Back has a $0 fee and pays 2% in two or three categories you pick, plus 0.5% elsewhere. Checked December 22, 2026.',
+    content,
+  }),
+  updated: '2026-12-22',
+};

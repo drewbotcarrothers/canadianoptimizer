@@ -13453,377 +13453,188 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
 </div>`
   },
   {
-    title: "Best Canadian Tax Software 2026 | Free & Paid Options",
+    title: "Best Tax Software Canada for Deductions",
     slug: "best-tax-software",
     category: "Taxes",
     categorySlug: "taxes",
     author: "Andrew",
     date: "2026-03-06",
-    updated: "2026-03-06",
+    updated: "2026-12-22",
     youtubeId: "2axJrm4NSB8",
     youtubeTitle: "Best Canadian Tax Software 2026 | Free & Paid Options",
     youtubeUploadDate: "2026-05-16T10:57:36Z",
     youtubeDuration: "PT13M23S",
-    excerpt: "The right Canadian tax software can save about 1 to 3 hours of filing. This guide compares what each program does.",
+    excerpt: "Tax deductions software in Canada: Wealthsimple Tax from $0, TurboTax $0 to $60, H&R Block $0 to $59.99. Prices checked December 22, 2026.",
     image: "/images/blog/best-tax-software.png",
     content: `<div class="container">
 
     <div class="hook">
-        <p><strong>Did you know?</strong> Canadians who use the right tax software can save an average of 1–3 hours on filing and potentially uncover hundreds of dollars in missed deductions. With over 30 CRA-certified options available, choosing the wrong tool can cost you in both time and refund.</p>
+        <p>Tax deductions software in Canada is the NETFILE program that finds the credits and deductions on your return and files it with the CRA. <span class="highlight">For most people the practical choice is free software that includes every form, or a paid tier only when you want extra review or expert help.</span> This guide compares the prices printed on the software makers' pages on December 22, 2026.</p>
     </div>
 
-    <h2>The Tax Software Landscape in 2026</h2>
+    <p>The best tax software for deductions is the certified program that lets you claim the slips and receipts you actually have, without locking common claims behind a higher tier. Wealthsimple Tax's Basic plan is pay-what-you-want, including $0, and the company says donations, medical expenses and investment income are included. TurboTax and H&R Block both have a $0 tier for simpler returns and charge more once donations, medical expenses, investments or self-employment enter the return.</p>
 
-        <p>Filing your taxes has never been more accessible in Canada. The Canada Revenue Agency (CRA) maintains a list of NETFILE-certified software platforms that allow you to file electronically, get refunds in as little as 8 days, and reduce the risk of errors. Whether you're self-employed, have investment income, or simply need to file a straightforward return, there's a solution tailored to your situation.</p>
-
-        <p>In this guide, we compare the most popular tax software options available for the 2025 tax year (filed in 2026), breaking down pricing, features, and which solution works best for different tax situations. We've also included essential information about the CRA's <strong>Auto-Fill My Return (AFR)</strong> feature, which can save you significant time during filing.</p>
-
-        <h2>Free Tax Software Options for Canada</h2>
-
-        <p>The best part? You don't always have to pay. Canada has genuinely excellent free tax software options that handle complex tax situations without any cost.</p>
-
-        <h3>Wealthsimple Tax: The Best Free Option</h3>
-
-        <p><strong>Price:</strong> <span class="price-highlight">Free (donation-based)</span></p>
-
-        <p>Wealthsimple Tax is the gold standard for free tax software in Canada. Built on a donation model, you decide what to pay—$0, $20, $50, or whatever feels fair. The software includes everything for free: crypto support, rental properties, self-employment income, medical expenses, donations, investment income, and more. There are no paywalls for any tax forms or situations.</p>
-
-        <p><strong>Key Features:</strong></p>
-
-        <ul class="feature-list">
-<li>NETFILE-certified for secure electronic filing</li>
-<li>Import tax slips directly from CRA (Auto-Fill My Return compatible)</li>
-<li>Handles all income types, deductions, and credits</li>
-<li>File unlimited returns in the same tax year</li>
-<li>Clean, intuitive interface</li>
-<li>Mobile app for convenient filing</li>
-<li>Strong privacy protections—no advertising or upselling</li>
-</ul>
-
-        <div class="callout">
-<h4>Who Should Choose Wealthsimple Tax?</h4>
-<p>Anyone looking for a truly free option that doesn't compromise on features. Whether you're a student filing your first return, a freelancer with multiple income streams, or an investor with capital gains, Wealthsimple Tax handles it all without pushing you toward premium tiers.</p>
-</div>
-
-        <h3>StudioTax: The Lightweight Alternative</h3>
-
-        <p><strong>Price:</strong> <span class="price-highlight">Free (or $15 single license)</span></p>
-
-        <p>StudioTax is an open-source tax software that's completely free for individuals earning under $20,000, residents of Canada's Northern Territories, and anyone filing in Quebec. For others, a single-license costs $15 (valid for up to 10 returns of the same tax year). The software runs locally on your computer—absolutely no personal information leaves your device, making it an excellent choice for privacy-conscious filers.</p>
-
-        <p><strong>Key Features:</strong></p>
-
-        <ul class="feature-list">
-<li>NETFILE-certified</li>
-<li>Free for lower-income earners and Northern residents</li>
-<li>Open-source software (transparent and auditable)</li>
-<li>No cloud storage—data stays on your computer</li>
-<li>Handles complex tax scenarios</li>
-<li>Auto-Fill My Return (AFR) compatible</li>
-</ul>
-
-        <h3>GenuTax: Windows Desktop Solution</h3>
-
-        <p><strong>Price:</strong> <span class="price-highlight">Completely Free</span></p>
-
-        <p>GenuTax Standard is entirely free with no limitations. The software handles tax years from 2003 through 2025, and annual updates are also free. It's available as a Windows desktop application and supports an interview-based approach that guides you through complex tax situations step by step. You can prepare and file up to 20 tax returns without income restrictions.</p>
-
-        <p><strong>Key Features:</strong></p>
-
-        <ul class="feature-list">
-<li>NETFILE-certified</li>
-<li>No cost for the software or annual updates</li>
-<li>Handles multiple years and complex scenarios</li>
-<li>File up to 20 returns per tax year</li>
-<li>Windows desktop application (no installation required)</li>
-</ul>
-
-        <h2>Paid Tax Software Options for 2026</h2>
-
-        <p>If you need advanced features, dedicated support, or a more guided experience, paid options offer additional value. Most include features like real-time refund tracking, optimization tools, and comprehensive audit support.</p>
-
-        <h3>TurboTax Canada: The Market Leader</h3>
-
-        <p><strong>Price:</strong> <span class="price-highlight">Free to $120+ depending on edition</span></p>
-
-        <p>TurboTax is Canada's most popular tax software, powering over 50 million returns annually. It excels at guiding first-time filers through a step-by-step process and includes robust support options. The software offers multiple editions to match your tax complexity, from simple returns to self-employment and investment income.</p>
-
-        <p><strong>Editions & Pricing:</strong></p>
-
+    <div class="callout">
+        <strong>Key takeaways:</strong>
         <ul>
-<li><strong>Free Edition:</strong> $0 — for simple returns with basic deductions</li>
-<li><strong>Standard Edition:</strong> ~$50–$70 — adds RRSP optimization and advanced deductions</li>
-<li><strong>Self-Employed Edition:</strong> $60–$80 — designed for freelancers and small business owners</li>
-<li><strong>Premier Edition:</strong> ~$100–$120 — includes investment income, rental properties, and priority support</li>
-</ul>
+            <li>CRA's certified-software list, reviewed December 22, 2026, includes Wealthsimple Tax, TurboTax, H&R Block, UFile, GenuTax Standard and StudioTax for 2025 returns.</li>
+            <li>NETFILE is open until January 29, 2027 for 2018 through 2025 returns.</li>
+            <li>Wealthsimple Tax Basic is pay-what-you-want, including $0, and covers up to 2 returns. Plus is $40 plus tax. Pro is $80 plus tax.</li>
+            <li>TurboTax Do It Yourself prices printed on December 22, 2026 are Free $0, Deluxe $21, Premier $40 and Self-Employed $60 per return.</li>
+            <li>H&R Block online prices printed the same day are Free $0, Deluxe $20.99, Premier $39.99 and Self Employed $59.99.</li>
+        </ul>
+    </div>
 
-        <p><strong>Key Features:</strong></p>
+    <h2>Which tax software should you use for deductions?</h2>
+    <p>Start with whether your return is simple enough for a free tier, then check whether the free tier includes the deductions you need. A T4 and an RRSP receipt is a different job from rental income or a side business. The table uses only prices the makers printed on December 22, 2026. UFile's public pages advertised free filing for many taxpayers and a discount, but they did not print a current dollar price, so UFile is listed without a paid-tier amount.</p>
 
-        <ul class="feature-list">
-<li>Step-by-step guidance ideal for first-time filers</li>
-<li>RRSP Optimizer to maximize your contribution room</li>
-<li>Auto Search for deductions across your return</li>
-<li>Year-Over-Year transfer of information</li>
-<li>Comprehensive audit support and defense</li>
-<li>Real-time refund tracking</li>
-<li>Mobile app with cross-device syncing</li>
-<li>Maximum Refund Guarantee</li>
-<li>Special pricing for those 25 and under</li>
-</ul>
+    <div class="table-wrapper">
+        <table class="comparison-table">
+            <caption>Canadian tax software prices printed on maker pages, December 22, 2026</caption>
+            <thead>
+                <tr>
+                    <th>Software</th>
+                    <th>Price printed</th>
+                    <th>What the page says it covers</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Wealthsimple Tax Basic</td>
+                    <td>Pay what you want, including $0</td>
+                    <td>Every form, including donations, medical expenses and investment income; up to 2 returns</td>
+                </tr>
+                <tr>
+                    <td>Wealthsimple Tax Plus</td>
+                    <td>$40 + tax</td>
+                    <td>Up to 8 returns, priority email support and audit protection</td>
+                </tr>
+                <tr>
+                    <td>Wealthsimple Tax Pro</td>
+                    <td>$80 + tax</td>
+                    <td>9 or more returns and one-on-one guidance; not available for Quebec residents or in French</td>
+                </tr>
+                <tr>
+                    <td>TurboTax Free</td>
+                    <td>$0</td>
+                    <td>Simple tax situations only</td>
+                </tr>
+                <tr>
+                    <td>TurboTax Deluxe</td>
+                    <td>$21</td>
+                    <td>Adds donations, medical expenses and employment expenses</td>
+                </tr>
+                <tr>
+                    <td>TurboTax Premier</td>
+                    <td>$40</td>
+                    <td>Adds capital gains, investment income and foreign income</td>
+                </tr>
+                <tr>
+                    <td>TurboTax Self-Employed</td>
+                    <td>$60</td>
+                    <td>Adds self-employment and rental income</td>
+                </tr>
+                <tr>
+                    <td>H&R Block Free</td>
+                    <td>$0</td>
+                    <td>T4 and RL slips, tuition, RRSP contributions; free for returns that qualify</td>
+                </tr>
+                <tr>
+                    <td>H&R Block Deluxe</td>
+                    <td>$20.99</td>
+                    <td>Donations, medical expenses and employment expenses</td>
+                </tr>
+                <tr>
+                    <td>H&R Block Premier</td>
+                    <td>$39.99</td>
+                    <td>Capital gains and foreign income</td>
+                </tr>
+                <tr>
+                    <td>H&R Block Self Employed</td>
+                    <td>$59.99</td>
+                    <td>Business expenses and rental income</td>
+                </tr>
+                <tr>
+                    <td>GenuTax Standard</td>
+                    <td>Free</td>
+                    <td>2025 returns, including capital gains, rentals and small business; up to 20 returns</td>
+                </tr>
+                <tr>
+                    <td>UFile ONLINE</td>
+                    <td>Free for many taxpayers; paid price not printed on the pages we read</td>
+                    <td>Self-employment, investment income and rentals; NETFILE certified</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
 
-        <div class="callout">
-<h4>Special Offer: TurboTax 25 and Under</h4>
-<p>If you're 25 or younger, TurboTax offers every package (including Self-Employed) for just $20. No income caps, no forced upsells.</p>
-</div>
+    <h2>Free tax software that still handles deductions</h2>
+    <p>Wealthsimple Tax says its Basic plan includes every form, with no paywall for donations, medical expenses or investment income. You can file up to 2 returns on Basic. The CRA lists Wealthsimple Tax as free, with optional paid services.</p>
+    <p>GenuTax Standard says the software and annual updates are free. It prepares 2025 returns and earlier years back to 2003, supports Auto-fill My Return for 2017 through 2025, and allows up to 20 returns for each tax year. It is a Windows download.</p>
+    <p>TurboTax Free and H&R Block Free are $0, but both pages limit the free tier. TurboTax says Free covers simple situations only. H&R Block says Free is for returns that qualify, including T slips, tuition and RRSP contributions. Donations and medical expenses sit on H&R Block Deluxe at $20.99 and on TurboTax Deluxe at $21.</p>
+    <p>The CRA lists StudioTax as free on the mobile app and paid for the computer download, with free offerings based on tax situation. StudioTax's own site did not print a current dollar price we could read on December 22, 2026.</p>
 
-        <h3>H&R Block: User-Friendly with Flexible Pricing</h3>
+    <h2>Paid tiers, and when a deduction moves you up</h2>
+    <p>On TurboTax, Deluxe at $21 is the first paid step for donations, medical expenses and employment expenses. Premier at $40 adds capital gains and investment income. Self-Employed at $60 adds self-employment and rental income.</p>
+    <p>H&R Block uses the same split at slightly different prices: Deluxe $20.99, Premier $39.99 and Self Employed $59.99. Its Free tier already lists RRSP contributions, tuition and T slips.</p>
+    <p>Wealthsimple Tax keeps the forms on the $0 Basic plan. Plus at $40 plus tax adds priority email support and audit protection. Pro at $80 plus tax adds one-on-one guidance and is not offered to Quebec residents or in French.</p>
 
-        <p><strong>Price:</strong> <span class="price-highlight">Free to $80 depending on edition</span></p>
+    <h2>Auto-fill My Return and NETFILE</h2>
+    <p>Auto-fill My Return copies slips the CRA already has, such as T4s and T5s, into certified software. You still enter receipts the CRA does not hold, including many medical expenses, donations and business costs. Wealthsimple, TurboTax, H&R Block, UFile and GenuTax all describe CRA auto-fill on the pages we read.</p>
+    <p>The CRA says NETFILE and ReFILE are open from February 23, 2026 until January 29, 2027. You can NETFILE 2018 through 2025 initial returns, and ReFILE amended 2022 through 2025 returns. Software certified for 2025 is the list that applies to a 2025 return filed now. A 2026 return is filed in 2027, after the 2026 software is certified.</p>
+    <p>If you need the slips first, the steps are in the <a href="/blog/cra-my-account-guide/">CRA My Account guide</a>. RRSP receipts and the deduction limit are covered in <a href="/blog/rrsp-deduction-limit-explained/">RRSP deduction limit explained</a>. To estimate the refund from a contribution, use the <a href="/calculators/rrsp-tax-refund-calculator/">RRSP tax refund calculator</a>.</p>
 
-        <p>H&R Block Canada offers both online and desktop versions, with pricing that's generally 20–40% cheaper than TurboTax for comparable tiers. The company is known for user-friendly interfaces and comprehensive features, including the Deduction Maximizer tool and integrated expense tracking.</p>
+    <h2>How to choose</h2>
+    <ol>
+        <li><strong>List the slips and receipts.</strong> If you only have T slips, tuition and an RRSP receipt, a free tier may be enough.</li>
+        <li><strong>Check whether donations, medical expenses, investments or self-employment are included.</strong> On TurboTax and H&R Block those claims move you to a paid tier. On Wealthsimple Tax Basic they stay included.</li>
+        <li><strong>Confirm the software is on the CRA certified list</strong> for the year you are filing.</li>
+        <li><strong>Use Auto-fill My Return, then check the download</strong> against your own slips and receipts.</li>
+        <li><strong>Keep the return and receipts.</strong> The <a href="/blog/tax-record-keeping/">tax record keeping guide</a> covers what to store.</li>
+    </ol>
 
-        <p><strong>Key Features:</strong></p>
+    <h2>Frequently asked questions</h2>
+    <h3>What is the best tax software in Canada for deductions?</h3>
+    <p>For a return with donations, medical expenses or investments, Wealthsimple Tax Basic includes those forms at a pay-what-you-want price, including $0. TurboTax and H&R Block charge for those claims on Deluxe and higher tiers. The right program is the certified one that includes the claims on your return.</p>
+    <h3>Is there free tax software in Canada?</h3>
+    <p>Yes. The CRA lists Wealthsimple Tax and GenuTax Standard as free, and several other programs as free for some tax situations. TurboTax Free and H&R Block Free are $0 for returns that meet each company's free-tier rules.</p>
+    <h3>How much does TurboTax cost in Canada?</h3>
+    <p>On December 22, 2026, TurboTax's Do It Yourself page listed Free at $0, Deluxe at $21, Premier at $40 and Self-Employed at $60 per return.</p>
+    <h3>Can tax software find deductions for me?</h3>
+    <p>The programs search for credits and deductions, and Auto-fill My Return imports slips the CRA already has. You still have to enter receipts the CRA does not hold. Software does not replace those records.</p>
+    <h3>Is UFile free?</h3>
+    <p>UFile says UFile ONLINE offers free tax filing to many Canadian taxpayers. The product pages we read on December 22, 2026 did not print a current paid price.</p>
 
-        <ul class="feature-list">
-<li>NETFILE-certified</li>
-<li>Free version for simple returns</li>
-<li>Deduction Maximizer tool to uncover missed deductions</li>
-<li>Built-in expense tracking for self-employed filers</li>
-<li>Provincial returns included in standard pricing</li>
-<li>Auto-Fill My Return (AFR) compatibility</li>
-<li>8-day refund option with direct deposit</li>
-<li>Free for anyone 25 and under (all packages, no limits)</li>
-</ul>
+    <h2>Sources</h2>
+    <ul>
+        <li><a href="https://www.canada.ca/en/revenue-agency/services/e-services/digital-services-individuals/netfile-overview/certified-software-netfile-program.html">CRA: Find certified tax software</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.wealthsimple.com/en-ca/tax">Wealthsimple Tax</a>, reviewed December 22, 2026</li>
+        <li><a href="https://turbotax.intuit.ca/tax/software/online">TurboTax Canada: Do It Yourself pricing</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.hrblock.ca/online-tax-software">H&R Block Canada: online tax software</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.ufile.ca/products/ufile-online">UFile ONLINE</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.genutax.ca/">GenuTax Standard</a>, reviewed December 22, 2026</li>
+    </ul>
 
-        <h3>UFile: The Professional's Choice</h3>
-
-        <p><strong>Price:</strong> <span class="price-highlight">Free to $48.95 depending on platform</span></p>
-
-        <p>UFile offers both online and desktop versions and is favored by accountants and serious DIY filers alike. The software is free for students, first-time filers, those earning under $20,000, and Northern Territory residents. UFile Premium ($32.95–$48.95) includes advanced features and support for complex tax situations.</p>
-
-        <p><strong>Pricing Options:</strong></p>
-
-        <ul>
-<li><strong>UFile FREE:</strong> $0 — for eligible lower-income and student filers</li>
-<li><strong>UFile ONLINE:</strong> ~$20–$35 — web-based, no installation needed</li>
-<li><strong>UFile PREMIUM:</strong> $32.95–$48.95 — desktop or family bundle options</li>
-</ul>
-
-        <p><strong>Key Features:</strong></p>
-
-        <ul class="feature-list">
-<li>NETFILE-certified</li>
-<li>Supports 230+ forms and tax slips</li>
-<li>Auto-import CRA tax data</li>
-<li>9-year return history storage</li>
-<li>Web-based option (UFile ONLINE) requires no software installation</li>
-<li>Works for personal, self-employed, rental, and Quebec returns</li>
-<li>8-day refund option available</li>
-</ul>
-
-        <h2>Comparison Table: Tax Software at a Glance</h2>
-
-        <div class="table-wrapper">
-<table class="comparison-table">
-<thead>
-<tr>
-<th>Software</th>
-<th>Price</th>
-<th>Best For</th>
-<th>Key Strength</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>Wealthsimple Tax</strong></td>
-<td><span class="price-highlight">Free</span></td>
-<td>Everyone — simple to complex returns</td>
-<td>No paywalls, all features included free</td>
-</tr>
-<tr>
-<td><strong>StudioTax</strong></td>
-<td><span class="price-highlight">Free–$15</span></td>
-<td>Privacy-conscious filers</td>
-<td>Open-source, data stays on your computer</td>
-</tr>
-<tr>
-<td><strong>GenuTax</strong></td>
-<td><span class="price-highlight">Free</span></td>
-<td>Windows desktop users, no cost constraint</td>
-<td>Multi-year support, unlimited returns</td>
-</tr>
-<tr>
-<td><strong>TurboTax</strong></td>
-<td><span class="price-highlight">Free–$120</span></td>
-<td>First-time filers, those wanting guidance</td>
-<td>Step-by-step interface, comprehensive support</td>
-</tr>
-<tr>
-<td><strong>H&R Block</strong></td>
-<td><span class="price-highlight">Free–$80</span></td>
-<td>Those wanting value pricing, self-employed</td>
-<td>Deduction Maximizer, 20–40% cheaper than TurboTax</td>
-</tr>
-<tr>
-<td><strong>UFile</strong></td>
-<td><span class="price-highlight">Free–$48.95</span></td>
-<td>Professional filers, accountants, complex returns</td>
-<td>230+ form support, professional-grade features</td>
-</tr>
-</tbody>
-</table>
-</div>
-
-        <h2>Understanding Auto-Fill My Return (AFR)</h2>
-
-        <p>One of the most valuable features in modern tax software is the CRA's <strong>Auto-Fill My Return (AFR)</strong> service. This feature can save you 30–45 minutes of data entry and significantly reduce the risk of errors on your return.</p>
-
-        <h3>What is AFR?</h3>
-
-        <p>Auto-Fill My Return is a secure service that downloads your tax information directly from the CRA into your tax software. This includes tax slips like T4s (employment income), T5s (investment income), RL-1s (Quebec employment), and other documents the CRA already has on file for you.</p>
-
-        <h3>How AFR Works</h3>
-
-        <p><strong>Step 1: Registration</strong> — You must be registered for CRA My Account to use AFR. If you've filed before, you're likely already registered.</p>
-
-        <p><strong>Step 2: Authorization</strong> — When you're ready to use AFR in your tax software, the software will prompt you to authorize access to your CRA information. You'll be redirected to the CRA's secure login portal.</p>
-
-        <p><strong>Step 3: Download</strong> — Once authorized, your tax slips and information automatically transfer from the CRA to your return. The CRA window closes, and you're returned to your software.</p>
-
-        <p><strong>Step 4: Review</strong> — Always review the downloaded information carefully. While the CRA typically has your major income slips, they may not have everything you need to file (such as business expenses, investment transactions, or medical receipts).</p>
-
-        <div class="callout">
-<h4>AFR Availability</h4>
-<p>AFR services for tax year 2025 opened on <strong>February 23, 2026</strong>. If this date has passed, AFR should be available in all CRA-certified tax software.</p>
-</div>
-
-        <h3>Advantages of AFR</h3>
-
-        <ul>
-<li><strong>Speed:</strong> Download your slips in seconds instead of manually entering them</li>
-<li><strong>Accuracy:</strong> Reduces transcription errors and mismatches</li>
-<li><strong>Convenience:</strong> Works with all NETFILE-certified software</li>
-<li><strong>Security:</strong> Uses CRA-approved encrypted connections</li>
-</ul>
-
-        <h3>Important Limitations</h3>
-
-        <p>The CRA may not have all your tax documents on file. AFR won't include self-employment income, rental expenses, investment transactions you initiated outside of major institutions, or personal expenses like medical costs. You'll still need to manually enter these items and gather supporting documentation.</p>
-
-        <h2>Choosing the Right Tax Software for Your Situation</h2>
-
-        <h3>If You Have a Simple Return</h3>
-
-        <div class="tip-box">
-<h4>Recommendation: Wealthsimple Tax</h4>
-<p><strong>Why:</strong> Completely free, handles all situations, no paywalls, and exceptionally user-friendly. Perfect for T4 employment income, basic deductions, and modest investment income.</p>
-<p><strong>Cost:</strong> Free (donation-based)</p>
-</div>
-
-        <h3>If You're Self-Employed or Have Business Income</h3>
-
-        <div class="tip-box">
-<h4>Primary Choice: Wealthsimple Tax</h4>
-<p><strong>Why:</strong> Handles self-employment income, business deductions, GST/HST, and more—all free. Excellent for freelancers and consultants.</p>
-<p><strong>Alternative:</strong> TurboTax Self-Employed ($60–$80) for those wanting professional guidance and advanced optimization tools.</p>
-<p><strong>Cost:</strong> Wealthsimple Tax (free) or TurboTax Self-Employed ($60–$80)</p>
-</div>
-
-        <h3>If You Have Significant Investment Income</h3>
-
-        <div class="tip-box">
-<h4>Recommendation: TurboTax Premier or H&R Block Premier</h4>
-<p><strong>Why:</strong> These editions include advanced investment income reporting, capital gains tracking, and dividend optimization. Essential for managing multiple investment accounts and complex transactions.</p>
-<p><strong>Cost:</strong> TurboTax Premier ($100–$120) or H&R Block Premier (~$70–$80)</p>
-</div>
-
-        <h3>If You Rent Out Property</h3>
-
-        <div class="tip-box">
-<h4>Recommendation: Wealthsimple Tax or UFile</h4>
-<p><strong>Why:</strong> Both handle rental property deductions, capital cost allowance (CCA), and mortgage interest tracking without upselling. Wealthsimple Tax is free; UFile is affordable and professional-grade.</p>
-<p><strong>Cost:</strong> Wealthsimple Tax (free) or UFile Premium ($32.95–$48.95)</p>
-</div>
-
-        <h3>If You Want the Most Affordable Option</h3>
-
-        <div class="tip-box">
-<h4>Recommendation: Wealthsimple Tax</h4>
-<p><strong>Why:</strong> Genuinely free for all filers, no hidden tiers, and includes every feature. You decide what to donate, with zero obligation.</p>
-<p><strong>Cost:</strong> Free</p>
-</div>
-
-        <h3>If You're 25 or Younger</h3>
-
-        <div class="tip-box">
-<h4>Recommendation: TurboTax or H&R Block</h4>
-<p><strong>Why:</strong> Both offer <strong>all</strong> packages (including Self-Employed and Premier) for just $20. Exceptional value for comprehensive features.</p>
-<p><strong>Cost:</strong> $20 for any TurboTax or H&R Block package</p>
-</div>
-
-        <h3>If Privacy is Your Priority</h3>
-
-        <div class="tip-box">
-<h4>Recommendation: StudioTax</h4>
-<p><strong>Why:</strong> Open-source software means the code is publicly auditable. All data stays on your computer—nothing is uploaded to cloud servers. Perfect for privacy-conscious filers.</p>
-<p><strong>Cost:</strong> Free for qualified earners; $15 for others</p>
-</div>
-
-        <h2>Quick Decision Tree</h2>
-
-        <p>Use this simplified guide to narrow down your choice:</p>
-
-        <ol>
-<li><strong>Do you want completely free software?</strong> → Wealthsimple Tax or GenuTax</li>
-<li><strong>Are you 25 or younger?</strong> → TurboTax or H&R Block (all packages for $20)</li>
-<li><strong>Do you have a complex tax situation (self-employment, investments, rental property)?</strong> → Wealthsimple Tax (free) or TurboTax/H&R Block (paid tier)</li>
-<li><strong>Is privacy your main concern?</strong> → StudioTax</li>
-<li><strong>Are you filing for the first time or want step-by-step guidance?</strong> → TurboTax</li>
-<li><strong>Do you want the cheapest paid option?</strong> → H&R Block (20–40% less than TurboTax)</li>
-</ol>
-
-        <h2>Key Takeaways</h2>
-
-        <ul>
-<li><strong>Free is genuinely good in Canada.</strong> Wealthsimple Tax, StudioTax, and GenuTax rival paid software in features and quality.</li>
-<li><strong>All recommended options are NETFILE-certified.</strong> You get fast refunds (8 days or less) and CRA-approved security regardless of which software you choose.</li>
-<li><strong>AFR saves time.</strong> Use Auto-Fill My Return to download your tax slips in seconds, but always review the information carefully.</li>
-<li><strong>Match the software to your complexity.</strong> Simple returns don't need $100+ software. Self-employed filers and investors may benefit from advanced features and support.</li>
-<li><strong>Your age and income matter.</strong> If you're under 25, paid software is often a better deal. If you earn under $20,000, several options are free.</li>
-</ul>
-
-        <h2>Additional Resources</h2>
-
-        <p>For more information on optimizing your tax situation, explore these related articles:</p>
-
-        <ul>
-<li><a href="/blog/tax-deduction-checklist/">Tax Filing Checklist: Everything You Need Before April 30</a> — a comprehensive pre-filing checklist to ensure you don't miss deductions</li>
-<li><a href="/blog/tax-planning-calendar/">Canada's Tax Calendar 2026: Key Deadlines & Milestones</a> — important tax dates and filing deadlines</li>
-<li><a href="/blog/self-employed-tax-guide/">Self-Employed Tax Deductions: A Complete Guide</a> — maximize deductions if you run a business or are a freelancer</li>
-<li><a href="/blog/rrsp-playbook/">RRSP Contribution Guide: Maximize Your Deduction Room</a> — optimize your retirement savings and tax deductions</li>
-</ul>
-
-        <div class="final-cta">
-<p><strong>This article is adapted from</strong> <em>How To Reduce Your Taxes & Maximize Your Tax Refund — 2026 Edition</em>, a comprehensive 100+ page guide covering every strategy in this article and more. The guide includes advanced deduction strategies, tax deferral tactics, incorporation planning, and year-round optimization techniques.</p>
-<p><strong><a href="https://canadianoptimizer.com/ebooks/">Get the full playbook →</a></strong></p>
-</div>
+    <h2>Related reading</h2>
+    <ul>
+        <li><a href="/blog/tax-deduction-checklist/">Tax filing checklist</a></li>
+        <li><a href="/blog/tax-planning-calendar/">Canada tax calendar</a></li>
+        <li><a href="/blog/self-employed-tax-guide/">Self-employed tax deductions</a></li>
+        <li><a href="/blog/rrsp-deduction-limit-explained/">RRSP deduction limit explained</a></li>
+        <li><a href="/calculators/rrsp-tax-refund-calculator/">RRSP tax refund calculator</a></li>
+    </ul>
 
     <div class="cta-section">
-            <p><strong>Ready to file your taxes accurately and maximize your refund?</strong></p>
-            <p>Explore our detailed tax-filing walkthrough and optimization checklist for step-by-step guidance tailored to your situation.</p>
-            <a href="https://canadianoptimizer.com/ebooks/" class="cta-button">Get the Full Tax-Filing Guide →</a>
-        </div>
+        <p><strong>Software files the return. The deductions still have to be on it.</strong></p>
+        <p>The Canadian Optimizer Tax Guide walks through the T1 line by line, including RRSP deductions and the credits people miss.</p>
+        <a href="/ebooks/tax-guide/" class="cta-button">See the Tax Guide</a>
+    </div>
 
     <p><strong>Related:</strong> <a href="/blog/cra-my-account-guide/">CRA My Account: how to register, sign in and what to check</a> &middot; <a href="/blog/change-tax-return-refile-t1-adj/">How to change your tax return: Change my return, ReFILE or T1-ADJ</a></p>
 
     <div class="article-footer">
-        <p class="article-meta">
-<strong>Published by Canadian Optimizer</strong> | canadianoptimizer.com<br/>
-            Article by Andrew | Last Updated: April 2026
-        </p>
-<p style="margin-top: 15px; font-size: 0.85rem;">
-            Disclaimer: This article is for educational purposes and does not constitute tax, investment, or legal advice. Consult a tax professional for advice specific to your situation.
-        </p>
+        <p><strong>Disclaimer:</strong> General education, not tax advice. Prices, tiers and NETFILE dates were read from the software makers' pages and the CRA certified-software list on December 22, 2026. Prices change, and a free tier may not cover your return. Confirm the price and the forms included before you file. Canadian Optimizer has no affiliate relationship with the software companies named here.</p>
+        <div class="footer-note">Published: March 6, 2026 | Updated: December 22, 2026 | Category: Taxes | Author: Andrew</div>
     </div>
 
 </div>`

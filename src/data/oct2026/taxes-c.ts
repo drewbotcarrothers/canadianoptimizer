@@ -1,7 +1,7 @@
 import { articleFooter, octPost } from './types';
 
 const taxDisclaimer =
-  'This is general education about Canadian income tax as of October 4, 2026. It is not tax, legal, or investment advice, and it is not a filing position. Withholding rates and brackets change. The withholding table is CRA’s withdrawals page and Revenu Québec’s source-deduction page, reviewed on October 4, 2026. The “tax on the extra income” figures use this site’s 2026 taxable-income calculator: federal and provincial tax after the basic personal amount, Quebec abatement where it applies, and Ontario surtax. They omit CPP, EI, the Ontario health premium, and every other credit. They are illustrations, not a T1. Confirm the slip and consult a tax professional for your file.';
+  'This is general education about Canadian income tax as of December 22, 2026. It is not tax, legal, or investment advice, and it is not a filing position. Withholding rates and brackets change. The withholding table is CRA’s withdrawals page and Revenu Québec’s source-deduction page, reviewed on December 22, 2026. The “tax on the extra income” figures use this site’s 2026 taxable-income calculator: federal and provincial tax after the basic personal amount, Quebec abatement where it applies, and Ontario surtax. They omit CPP, EI, the Ontario health premium, and every other credit. They are illustrations, not a T1. Confirm the slip and consult a tax professional for your file.';
 
 const footer = articleFooter('Taxes', taxDisclaimer);
 
@@ -10,12 +10,12 @@ export const oct2026TaxPostsC = [
     'Taxes',
     'taxes',
     'rrsp-withdrawal-tax-by-province',
-    'How Much Tax Do You Pay on an RRSP Withdrawal? Withholding vs What You Owe',
-    'Outside Quebec, RRSP withholding is 10, 20, or 30 percent. The tax you owe is your bracket. Splitting withdrawals does not change the bill.',
+    'Withdrawing an RRSP: 10%, 20% or 30% Withholding Tax',
+    'Withdrawing from an RRSP: outside Quebec the bank withholds 10%, 20% or 30%. In Quebec the combined rate is 19%, 24% or 29%. The tax you owe is your bracket.',
     `<div class="container">
 
     <div class="hook">
-        The bank takes 30 percent of a $20,000 RRSP withdrawal and calls it tax. It is a down payment. In April the withdrawal is just income, stacked on everything else you earned, and the province you live in decides whether that 30 percent was too much, about right, or <span class="highlight">a few thousand dollars short</span>.
+        Withdrawing from an RRSP triggers withholding, not the final tax. Outside Quebec the bank holds back 10%, 20% or 30%, depending on the size of the withdrawal. In Quebec the combined federal and provincial withholding on a lump sum is 19%, 24% or 29%. <span class="highlight">The tax you actually owe is your bracket when you file, and splitting withdrawals does not change that bill.</span>
     </div>
 
     <div class="callout">
@@ -33,7 +33,7 @@ export const oct2026TaxPostsC = [
 
     <h2>What does the issuer have to withhold?</h2>
 
-    <p>CRA's page "Tax rates on withdrawals," updated on the site with a January 29, 2026 page date, states the resident scale. The financial institution withholds and remits. You get the rest. Quebec is called out on that page: the federal percentages in parentheses are lower, and provincial tax is also withheld. Revenu Québec's page on payments from an RRSP says to withhold 14 percent on a single payment. A periodic annuity payment from an RRSP is a different instruction on that page: Revenu Québec says not to withhold on a periodical annuity. A lump sum is not an annuity. Read the slip you were actually issued.</p>
+    <p>CRA's page "Tax rates on withdrawals," reviewed on December 22, 2026, states the resident scale. The financial institution withholds and remits. You get the rest. Quebec is called out on that page: the federal percentages in parentheses are lower, and provincial tax is also withheld. Revenu Québec's page on payments from an RRSP says to withhold 14 percent on a single payment. A periodic annuity payment from an RRSP is a different instruction on that page: Revenu Québec says not to withhold on a periodical annuity. A lump sum is not an annuity. Read the slip you were actually issued.</p>
 
     <table>
         <caption>Lump-sum RRSP withholding for residents, from CRA and Revenu Québec</caption>
@@ -130,9 +130,9 @@ export const oct2026TaxPostsC = [
             <tr>
                 <td>British Columbia</td>
                 <td>$90,000</td>
-                <td>$5,899.62</td>
+                <td>$5,899.61</td>
                 <td>$6,000</td>
-                <td>Refund position of $100.38</td>
+                <td>Refund position of $100.39</td>
             </tr>
             <tr>
                 <td>Alberta</td>
@@ -167,7 +167,7 @@ export const oct2026TaxPostsC = [
 
     <h2>What else rides along with the income</h2>
 
-    <p>The withdrawal raises net income, not just tax. The Canada Child Benefit and the GST/HST credit use family income. Old Age Security recovery tax uses individual net world income. For the July 2026 to June 2027 recovery period, ESDC's threshold is $93,454 of 2025 net world income, repaid at 15 percent of the excess. A withdrawal that pushes a retiree over that line costs 15 cents of OAS on each dollar over, on top of the income tax. The recovery-tax article is <a href="/blog/oas-gis-clawback-canada/">OAS, GIS, and the clawback</a>. GIS is harsher and is not modelled here. If GIS is in the household, an RRSP withdrawal is a conversation with the benefit rules before it is a conversation with the withholding table.</p>
+    <p>The withdrawal raises net income, not just tax. The Canada Child Benefit and the GST/HST credit use family income. Old Age Security recovery tax uses individual net world income. ESDC's recovery-tax page, reviewed December 22, 2026, lists a $93,454 threshold on 2025 income for the July 2026 to June 2027 period, and a $95,323 threshold on 2026 income for July 2027 to June 2028. The repayment is 15 percent of the excess. A withdrawal that pushes a retiree over that line costs 15 cents of OAS on each dollar over, on top of the income tax. The recovery-tax article is <a href="/blog/oas-gis-clawback-canada/">OAS, GIS, and the clawback</a>. GIS is harsher and is not modelled here. If GIS is in the household, an RRSP withdrawal is a conversation with the benefit rules before it is a conversation with the withholding table. To estimate the tax on the extra income, use the <a href="/blog/canada-income-tax-calculator/">income tax calculator</a>.</p>
 
     <p>A withdrawal in the same year as a severance can stack two lumps into one bracket. The severance side is <a href="/blog/severance-pay-tax-canada/">severance pay tax</a>. Neither the employer nor the RRSP issuer coordinates with the other. You do.</p>
 
@@ -203,9 +203,10 @@ export const oct2026TaxPostsC = [
 
     <h2>Sources</h2>
     <ul>
-        <li><a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/making-withdrawals/tax-rates-on-withdrawals.html">CRA: tax rates on withdrawals</a></li>
-        <li><a href="https://www.revenuquebec.ca/en/businesses/source-deductions-and-employer-contributions/calculating-source-deductions-and-contributions/special-cases-source-deductions-and-employer-contributions/payments-from-an-rrsp-a-vrsp-a-prpp-or-a-rrif/">Revenu Québec: payments from an RRSP, including the 14 percent single-payment rate and the HBP and LLP exclusions</a></li>
-        <li><a href="https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html">ESDC: OAS recovery tax thresholds</a></li>
+        <li><a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/making-withdrawals/tax-rates-on-withdrawals.html">CRA: tax rates on withdrawals</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/making-withdrawals.html">CRA: making withdrawals from an RRSP</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.revenuquebec.ca/en/businesses/source-deductions-and-employer-contributions/calculating-source-deductions-and-contributions/special-cases-source-deductions-and-employer-contributions/payments-from-an-rrsp-a-vrsp-a-prpp-or-a-rrif/">Revenu Québec: payments from an RRSP, including the 14 percent single-payment rate and the HBP and LLP exclusions</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html">ESDC: OAS recovery tax thresholds</a>, reviewed December 22, 2026</li>
     </ul>
 
     <div class="cta-section">
@@ -218,6 +219,7 @@ export const oct2026TaxPostsC = [
 
     ${footer}
 
-</div>`
+</div>`,
+    '2026-12-22'
   ),
 ];
