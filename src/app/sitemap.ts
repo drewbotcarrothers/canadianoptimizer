@@ -40,6 +40,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: '2026-12-21',
   }));
 
+  const inflationCalculatorEntry: MetadataRoute.Sitemap = [
+    {
+      url: `${SITE_URL}/calculators/inflation-calculator/`,
+      lastModified: '2026-12-22',
+    },
+  ];
+
   const calculatorEntries: MetadataRoute.Sitemap = ALL_DYNAMIC_CALCULATOR_PAGES.map((page) => ({
     url: `${SITE_URL}${page.href}`,
     lastModified: '2026-12-22',
@@ -82,6 +89,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     ...staticEntries,
     ...referenceEntries,
+    ...inflationCalculatorEntry,
     ...calculatorEntries,
     ...ebookEntries,
     ...categoryEntries,
