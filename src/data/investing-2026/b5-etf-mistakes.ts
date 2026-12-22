@@ -69,7 +69,7 @@ export const tooManyEtfsOverlapMistakesCanada = invPost(
     </div>
 
     <h2 id="home">What is home bias?</h2>
-    <p>Canada is a small share of world equity markets. A global index fund will usually hold much less Canada than a Canadian investor's comfort zone. Many Canadians deliberately hold more Canada for currency, tax (eligible dividends in non-registered accounts) and familiarity. That can be rational. Accidental home bias is different: buying every Canadian bank ETF, every Canadian dividend ETF and a TSX index fund until half the portfolio is the same ten stocks.</p>
+    <p>Canada is a small share of world equity markets. A global <a href="/ebooks/index-investing-guide/">index fund</a> will usually hold much less Canada than a Canadian investor's comfort zone. Many Canadians deliberately hold more Canada for currency, tax (eligible dividends in non-registered accounts) and familiarity. That can be rational. Accidental home bias is different: buying every Canadian bank ETF, every Canadian dividend ETF and a TSX index fund until half the portfolio is the same ten stocks.</p>
     <p>VBAL's fact sheet allocation shows a Canadian equity sleeve around 18% of the fund through FTSE Canada All Cap, plus Canadian bonds. That is intentional design inside one product. Eight overlapping Canadian equity ETFs are not the same thing.</p>
 
     <h2 id="mistakes">Which passive mistakes show up most often?</h2>

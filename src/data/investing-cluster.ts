@@ -559,7 +559,7 @@ const investingClusterPostsRaw: InvestingPost[] = [
         As of October 24, 2026, XEQT and VEQT both list a <span class="highlight">0.17% management fee</span>. Pick VEQT if you want more Canada and more emerging markets in an all-equity fund that pays once a year. Pick XEQT if you want more developed markets outside North America and quarterly distributions. The reported MER gap is not the decision. The same pattern, with bonds, is XGRO versus VGRO.
     </div>
 
-    <p>Both are Canadian-listed asset-allocation ETFs under the <a href="/blog/how-to-invest-canada-guide/">how to invest in Canada</a> hub. They are examples of a structure, not a recommendation to concentrate a household in one ticker. When one fund is the wrong design entirely, read <a href="/blog/all-in-one-etfs-vs-diy-canada/">all-in-one versus DIY</a>. Where that one fund should sit is the <a href="/blog/diy-etf-portfolio-asset-location-canada/">asset-location guide</a>.</p>
+    <p>Both are Canadian-listed <a href="/ebooks/index-investing-guide/">asset-allocation ETFs</a> under the <a href="/blog/how-to-invest-canada-guide/">how to invest in Canada</a> hub. They are examples of a structure, not a recommendation to concentrate a household in one ticker. When one fund is the wrong design entirely, read <a href="/blog/all-in-one-etfs-vs-diy-canada/">all-in-one versus DIY</a>. Where that one fund should sit is the <a href="/blog/diy-etf-portfolio-asset-location-canada/">asset-location guide</a>.</p>
 
     <div class="callout">
         <strong>Key takeaways:</strong>
