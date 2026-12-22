@@ -1,0 +1,550 @@
+{
+  "slug": "exchange-rates-for-foreign-investments-tax-canada",
+  "publishDate": "2026-12-22",
+  "figures": [
+    {
+      "id": "c0110f81da37",
+      "value": "February 28, 2017",
+      "context": "The CRA's folio says the relevant spot rate for a day after February 28, 2017 is the rate quoted by the Bank of Canada on that day.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-5-international-residency/series-5-international-residency-folio-4-foreign-currency/income-tax-folio-s5-f4-c1-income-tax-reporting-currency.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-22",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-22",
+        "verifier": "fresh source checker 2026-12-22 (separate agent, not the writer)",
+        "note": "Value February 28, 2017 is printed on the cited page fetched 2026-12-22 and supports this sentence."
+      }
+    },
+    {
+      "id": "3ec44e2d316a",
+      "value": "16",
+      "context": "The Bank of Canada publishes daily average rates by 16:30 ET on business days, expressed as Canadian dollars per unit of foreign currency.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.bankofcanada.ca/rates/exchange/background-information-on-foreign-exchange-rates/",
+      "sourceName": "Bank of Canada",
+      "asOf": "2026-12-22",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-22",
+        "verifier": "fresh source checker 2026-12-22 (separate agent, not the writer)",
+        "note": "Extractor records 16 and 30 from the printed time 16:30 ET on the Bank of Canada page fetched 2026-12-22."
+      }
+    },
+    {
+      "id": "8dd155295b3a",
+      "value": "30",
+      "context": "The Bank of Canada publishes daily average rates by 16:30 ET on business days, expressed as Canadian dollars per unit of foreign currency.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.bankofcanada.ca/rates/exchange/background-information-on-foreign-exchange-rates/",
+      "sourceName": "Bank of Canada",
+      "asOf": "2026-12-22",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-22",
+        "verifier": "fresh source checker 2026-12-22 (separate agent, not the writer)",
+        "note": "Extractor records 16 and 30 from the printed time 16:30 ET on the Bank of Canada page fetched 2026-12-22."
+      }
+    },
+    {
+      "id": "9cd61021d9d1",
+      "value": "December 22, 2026",
+      "context": "What this page adds: a December 22, 2026 walkthrough of the CRA's date-by-date conversion rule for capital property bought in a foreign currency, paired with the CRA folio's definition of the relevant spot rate and the Bank of Canada's explanation of how its daily rates are built, with a labelled calculation.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "review date of this page, not a sourced figure"
+      }
+    },
+    {
+      "id": "f78927ed54a7",
+      "value": "February 28, 2017",
+      "context": "For a particular day after February 28, 2017, where one of the currencies is Canadian currency, the relevant spot rate is the rate quoted by the Bank of Canada on that day.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-5-international-residency/series-5-international-residency-folio-4-foreign-currency/income-tax-folio-s5-f4-c1-income-tax-reporting-currency.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-22",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-22",
+        "verifier": "fresh source checker 2026-12-22 (separate agent, not the writer)",
+        "note": "Value February 28, 2017 is printed on the cited page fetched 2026-12-22 and supports this sentence."
+      }
+    },
+    {
+      "id": "bcb1ee5acf7a",
+      "value": "March 1, 2017",
+      "context": "For days before March 1, 2017, the folio says the Bank of Canada noon rate should be used.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-5-international-residency/series-5-international-residency-folio-4-foreign-currency/income-tax-folio-s5-f4-c1-income-tax-reporting-currency.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-22",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-22",
+        "verifier": "fresh source checker 2026-12-22 (separate agent, not the writer)",
+        "note": "Value March 1, 2017 is printed on the cited page fetched 2026-12-22 and supports this sentence."
+      }
+    },
+    {
+      "id": "73eb124323f1",
+      "value": "16",
+      "context": "Its background page says that by 16:30 ET on days when its Ottawa head office is open, it publishes daily average exchange rates for Canada's top trading partners and top global trading currencies, expressed as the number of Canadian dollars required to buy one unit of the foreign currency.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.bankofcanada.ca/rates/exchange/background-information-on-foreign-exchange-rates/",
+      "sourceName": "Bank of Canada",
+      "asOf": "2026-12-22",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-22",
+        "verifier": "fresh source checker 2026-12-22 (separate agent, not the writer)",
+        "note": "Extractor records 16 and 30 from the printed time 16:30 ET on the Bank of Canada page fetched 2026-12-22."
+      }
+    },
+    {
+      "id": "3c53e251c15a",
+      "value": "30",
+      "context": "Its background page says that by 16:30 ET on days when its Ottawa head office is open, it publishes daily average exchange rates for Canada's top trading partners and top global trading currencies, expressed as the number of Canadian dollars required to buy one unit of the foreign currency.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.bankofcanada.ca/rates/exchange/background-information-on-foreign-exchange-rates/",
+      "sourceName": "Bank of Canada",
+      "asOf": "2026-12-22",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-22",
+        "verifier": "fresh source checker 2026-12-22 (separate agent, not the writer)",
+        "note": "Extractor records 16 and 30 from the printed time 16:30 ET on the Bank of Canada page fetched 2026-12-22."
+      }
+    },
+    {
+      "id": "9ad8ecbcf3c5",
+      "value": "00",
+      "context": "The Bank explains its method: indicative mid-market quotes for each currency pair are collected every minute between 8:00 and 16:00 ET, giving 480 observations over eight hours.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.bankofcanada.ca/rates/exchange/background-information-on-foreign-exchange-rates/",
+      "sourceName": "Bank of Canada",
+      "asOf": "2026-12-22",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-22",
+        "verifier": "fresh source checker 2026-12-22 (separate agent, not the writer)",
+        "note": "Extractor records 00 from printed clock times such as 8:00, 16:00 or 12:00 on the Bank of Canada page fetched 2026-12-22."
+      }
+    },
+    {
+      "id": "26ca6b6007a8",
+      "value": "16",
+      "context": "The Bank explains its method: indicative mid-market quotes for each currency pair are collected every minute between 8:00 and 16:00 ET, giving 480 observations over eight hours.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.bankofcanada.ca/rates/exchange/background-information-on-foreign-exchange-rates/",
+      "sourceName": "Bank of Canada",
+      "asOf": "2026-12-22",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-22",
+        "verifier": "fresh source checker 2026-12-22 (separate agent, not the writer)",
+        "note": "Value 16 is printed on the cited page fetched 2026-12-22 and supports this sentence."
+      }
+    },
+    {
+      "id": "364c0fbef6e4",
+      "value": "480",
+      "context": "The Bank explains its method: indicative mid-market quotes for each currency pair are collected every minute between 8:00 and 16:00 ET, giving 480 observations over eight hours.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.bankofcanada.ca/rates/exchange/background-information-on-foreign-exchange-rates/",
+      "sourceName": "Bank of Canada",
+      "asOf": "2026-12-22",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-22",
+        "verifier": "fresh source checker 2026-12-22 (separate agent, not the writer)",
+        "note": "Value 480 is printed on the cited page fetched 2026-12-22 and supports this sentence."
+      }
+    },
+    {
+      "id": "7f01023a96b0",
+      "value": "2.5",
+      "context": "The observations are sorted, the highest 2.5 per cent (12 observations) and the lowest 2.5 per cent are deleted, and the average of the remaining quotes is calculated.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.bankofcanada.ca/rates/exchange/background-information-on-foreign-exchange-rates/",
+      "sourceName": "Bank of Canada",
+      "asOf": "2026-12-22",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-22",
+        "verifier": "fresh source checker 2026-12-22 (separate agent, not the writer)",
+        "note": "Value 2.5 is printed on the cited page fetched 2026-12-22 and supports this sentence."
+      }
+    },
+    {
+      "id": "4d9c017dca57",
+      "value": "12",
+      "context": "The observations are sorted, the highest 2.5 per cent (12 observations) and the lowest 2.5 per cent are deleted, and the average of the remaining quotes is calculated.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.bankofcanada.ca/rates/exchange/background-information-on-foreign-exchange-rates/",
+      "sourceName": "Bank of Canada",
+      "asOf": "2026-12-22",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-22",
+        "verifier": "fresh source checker 2026-12-22 (separate agent, not the writer)",
+        "note": "Value 12 is printed on the cited page fetched 2026-12-22 and supports this sentence."
+      }
+    },
+    {
+      "id": "447a09fac9f7",
+      "value": "00",
+      "context": "On Christmas Eve and New Year's Eve, or the business day before if either falls on a weekend, quotes are collected between 8:00 and 12:00 ET, giving 240 data points.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.bankofcanada.ca/rates/exchange/background-information-on-foreign-exchange-rates/",
+      "sourceName": "Bank of Canada",
+      "asOf": "2026-12-22",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-22",
+        "verifier": "fresh source checker 2026-12-22 (separate agent, not the writer)",
+        "note": "Extractor records 00 from printed clock times such as 8:00, 16:00 or 12:00 on the Bank of Canada page fetched 2026-12-22."
+      }
+    },
+    {
+      "id": "8164f931da45",
+      "value": "12",
+      "context": "On Christmas Eve and New Year's Eve, or the business day before if either falls on a weekend, quotes are collected between 8:00 and 12:00 ET, giving 240 data points.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.bankofcanada.ca/rates/exchange/background-information-on-foreign-exchange-rates/",
+      "sourceName": "Bank of Canada",
+      "asOf": "2026-12-22",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-22",
+        "verifier": "fresh source checker 2026-12-22 (separate agent, not the writer)",
+        "note": "Value 12 is printed on the cited page fetched 2026-12-22 and supports this sentence."
+      }
+    },
+    {
+      "id": "d1cc59c7e32b",
+      "value": "240",
+      "context": "On Christmas Eve and New Year's Eve, or the business day before if either falls on a weekend, quotes are collected between 8:00 and 12:00 ET, giving 240 data points.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.bankofcanada.ca/rates/exchange/background-information-on-foreign-exchange-rates/",
+      "sourceName": "Bank of Canada",
+      "asOf": "2026-12-22",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-22",
+        "verifier": "fresh source checker 2026-12-22 (separate agent, not the writer)",
+        "note": "Value 240 is printed on the cited page fetched 2026-12-22 and supports this sentence."
+      }
+    },
+    {
+      "id": "5ed8c0feb411",
+      "value": "$200",
+      "context": "Separately, gains or losses on capital transactions of foreign currency itself, meaning money, follow the CRA's $200 rule, explained in foreign currency gains and losses .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-22",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-22",
+        "verifier": "fresh source checker 2026-12-22 (separate agent, not the writer)",
+        "note": "Value $200 is printed on the cited page fetched 2026-12-22 and supports this sentence."
+      }
+    },
+    {
+      "id": "3be19edc3141",
+      "value": "1.30",
+      "context": "Suppose the illustration exchange rate is 1.30 Canadian dollars per US dollar on the purchase date and 1.36 on the sale date.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on illustration amounts, not a sourced figure"
+      }
+    },
+    {
+      "id": "34f2c3ca7bfc",
+      "value": "1.36",
+      "context": "Suppose the illustration exchange rate is 1.30 Canadian dollars per US dollar on the purchase date and 1.36 on the sale date.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on illustration amounts, not a sourced figure"
+      }
+    },
+    {
+      "id": "8aa954adcb18",
+      "value": "1.30",
+      "context": "Adjusted cost base, at the acquisition date rate US$10,000 1.30 $13,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on illustration amounts, not a sourced figure"
+      }
+    },
+    {
+      "id": "2407f5fd1e7f",
+      "value": "$13,000",
+      "context": "Adjusted cost base, at the acquisition date rate US$10,000 1.30 $13,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on illustration amounts, not a sourced figure"
+      }
+    },
+    {
+      "id": "0f80ca85de73",
+      "value": "1.36",
+      "context": "Proceeds, at the sale date rate US$11,000 1.36 $14,960",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on illustration amounts, not a sourced figure"
+      }
+    },
+    {
+      "id": "666ed716552c",
+      "value": "$14,960",
+      "context": "Proceeds, at the sale date rate US$11,000 1.36 $14,960",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on illustration amounts, not a sourced figure"
+      }
+    },
+    {
+      "id": "c0a63d30f4d7",
+      "value": "$1,960",
+      "context": "Capital gain in Canadian dollars $1,960",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on illustration amounts, not a sourced figure"
+      }
+    },
+    {
+      "id": "29439384406b",
+      "value": "1.30",
+      "context": "The arithmetic: US$10,000 times 1.30 is $13,000, and US$11,000 times 1.36 is $14,960.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on illustration amounts, not a sourced figure"
+      }
+    },
+    {
+      "id": "fb0c4fcd5a28",
+      "value": "$13,000,",
+      "context": "The arithmetic: US$10,000 times 1.30 is $13,000, and US$11,000 times 1.36 is $14,960.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on illustration amounts, not a sourced figure"
+      }
+    },
+    {
+      "id": "24f5a483d646",
+      "value": "1.36",
+      "context": "The arithmetic: US$10,000 times 1.30 is $13,000, and US$11,000 times 1.36 is $14,960.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on illustration amounts, not a sourced figure"
+      }
+    },
+    {
+      "id": "e2fe6fbe041f",
+      "value": "$14,960",
+      "context": "The arithmetic: US$10,000 times 1.30 is $13,000, and US$11,000 times 1.36 is $14,960.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on illustration amounts, not a sourced figure"
+      }
+    },
+    {
+      "id": "2bdc38049439",
+      "value": "$14,960",
+      "context": "The Canadian-dollar gain is $14,960 minus $13,000, which is $1,960.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on illustration amounts, not a sourced figure"
+      }
+    },
+    {
+      "id": "9b84b7290503",
+      "value": "$13,000,",
+      "context": "The Canadian-dollar gain is $14,960 minus $13,000, which is $1,960.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on illustration amounts, not a sourced figure"
+      }
+    },
+    {
+      "id": "51bb9907cfd5",
+      "value": "$1,960",
+      "context": "The Canadian-dollar gain is $14,960 minus $13,000, which is $1,960.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on illustration amounts, not a sourced figure"
+      }
+    },
+    {
+      "id": "98e8e43bdaa2",
+      "value": "$13,600",
+      "context": "If each amount had been converted at the sale-date rate, the cost would have been $13,600 and the gain $1,360, which would not follow the CRA's rule of using the acquisition-date rate for the cost.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on illustration amounts, not a sourced figure"
+      }
+    },
+    {
+      "id": "3e924282ffb5",
+      "value": "$1,360,",
+      "context": "If each amount had been converted at the sale-date rate, the cost would have been $13,600 and the gain $1,360, which would not follow the CRA's rule of using the acquisition-date rate for the cost.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "labelled illustration or arithmetic on illustration amounts, not a sourced figure"
+      }
+    },
+    {
+      "id": "c8bce18183a0",
+      "value": "February 28, 2017",
+      "context": "For a day after February 28, 2017, the folio says the relevant spot rate is the rate quoted by the Bank of Canada on that day, unless an acceptable alternative source is used.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-5-international-residency/series-5-international-residency-folio-4-foreign-currency/income-tax-folio-s5-f4-c1-income-tax-reporting-currency.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-22",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-22",
+        "verifier": "fresh source checker 2026-12-22 (separate agent, not the writer)",
+        "note": "Value February 28, 2017 is printed on the cited page fetched 2026-12-22 and supports this sentence."
+      }
+    }
+  ]
+}

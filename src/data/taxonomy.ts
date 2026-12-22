@@ -574,8 +574,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the withholding tax guide, which shows what is lost in each account type, then the Norbert's Gambit walkthrough for converting currency cheaply. Tax rules link to the CRA and treaty sources, and conversion costs come from the brokerages' own pages.",
       "Account choice and brokerage choice are covered in their own hubs; this hub assumes you've made those decisions.",
     ],
-    decisions: ["How much foreign withholding tax do I lose in each account?", "US-listed or Canadian-listed ETF?", "How do I convert currency cheaply?", "Do US holdings create estate issues?", "Who files a US estate tax return on US stocks or US real estate?"],
-    startHere: ["us-estate-tax-canadians", "us-withholding-tax-by-account-canada", "norberts-gambit-canada-guide"],
+    decisions: ["How much foreign withholding tax do I lose in each account?", "US-listed or Canadian-listed ETF?", "How do I convert currency cheaply?", "Do US holdings create estate issues?", "Who files a US estate tax return on US stocks or US real estate?", "How does the CRA's $200 rule apply to foreign currency gains?", "Which exchange rates do I use for foreign investments?", "What is an ADR and what fees does it carry?", "What risks come with investing internationally?", "What does a \".U\" symbol mean on a Canadian exchange?"],
+    startHere: ["us-withholding-tax-by-account-canada", "norberts-gambit-canada-guide", "foreign-currency-gains-losses-canada", "exchange-rates-for-foreign-investments-tax-canada", "american-depositary-receipts-canada", "international-investing-risks-canadians", "usd-traded-securities-canadian-exchanges", "us-estate-tax-canadians"],
   },
   "taxes/brackets-basics": {
     intro: [
@@ -700,8 +700,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the seller's bill, line by line, then the downsizing page if the next question is tax, Old Age Security, and the cash left after buying a smaller home. The principal residence formula, a rental sale, and buyer land transfer tax live in their own guides and are linked rather than repeated.",
       "New guides are being added to this hub.",
     ],
-    decisions: ["What does selling a house cost, line by line?", "Does the principal residence exemption cover my sale?", "What happens to OAS and the next home's land transfer tax if I downsize?", "What happens when I sell a former rental?"],
-    startHere: ["cost-of-selling-a-house-canada", "downsizing-home-retirement-canada"],
+    decisions: ["What does selling a house cost, line by line?", "Does the principal residence exemption cover my sale?", "What happens to OAS and the next home's land transfer tax if I downsize?", "What happens when I sell a former rental?", "What does a mortgage discharge cost when I sell?", "Can I sell my home myself?", "How do competing offers work for Ontario sellers?", "What defects must an Ontario seller disclose?", "How does bridge financing work between buying and selling?"],
+    startHere: ["cost-of-selling-a-house-canada", "mortgage-discharge-when-selling-home-canada", "selling-your-home-yourself-canada", "competing-offers-home-sellers-ontario", "seller-disclosure-defects-home-sale-ontario", "bridge-financing-canada", "downsizing-home-retirement-canada"],
   },
   "credit-cards/cash-back": {
     intro: [

@@ -1,0 +1,34 @@
+{
+  "slug": "usd-traded-securities-canadian-exchanges",
+  "title": "USD-Traded Securities on Canadian Exchanges: What the \".U\" Symbol Means",
+  "family": "core",
+  "category": "investing",
+  "subcategory": "us-global",
+  "targetQuery": "usd traded securities canadian exchanges .U",
+  "secondaryQueries": [],
+  "infoGain": "Plain-language guide to CIRO's UMIR guidance on dual-currency trading, with a labelled Canadian-dollar tax example.",
+  "money": false,
+  "offers": [],
+  "ebook": "investing-guide",
+  "publishDate": "2026-12-22",
+  "agentChecks": {
+    "2a": {
+      "pass": true,
+      "by": "fresh source checker 2026-12-22 (separate agent, not the writer)",
+      "on": "2026-12-22",
+      "note": "Opening answer states that some Canadian marketplaces trade certain listed securities in both currencies and that the US-dollar symbol typically ends in .U. Each question H2 opens with the definition, the suffix, trading features, distinct-security treatment, prices, arbitrage, highly-liquid aggregation, why an investor might use the US-dollar version, tax conversion, the labelled example, or the checklist."
+    },
+    "4a": {
+      "pass": true,
+      "by": "fresh source checker 2026-12-22 (separate agent, not the writer)",
+      "on": "2026-12-22",
+      "note": "No invented quotes, tests, or first-person experience. The 1.35 and 1.40 rates are labelled illustrations. US$2,000 times 1.35 is $2,700, US$2,200 times 1.40 is $3,080, and the gain is $380. Guide T4037, fetched today at HTTP 200, prints the foreign-currency capital-property conversion rule that replaced the earlier 404 CRA URL. Disclaimer now names CIRO and the CRA."
+    },
+    "6a": {
+      "pass": true,
+      "by": "fresh source checker 2026-12-22 (separate agent, not the writer)",
+      "on": "2026-12-22",
+      "note": "not a money page"
+    }
+  }
+}

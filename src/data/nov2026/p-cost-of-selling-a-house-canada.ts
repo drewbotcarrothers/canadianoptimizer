@@ -186,6 +186,9 @@ const content = `<div class="container">
         <li><a href="/blog/mortgage-prepayment-penalty-ird-canada/">Mortgage prepayment penalty and the IRD</a></li>
         <li><a href="/blog/downsizing-home-retirement-canada/">Downsizing a home in retirement</a></li>
         <li><a href="/blog/land-transfer-tax-closing-costs-canada/">Land transfer tax and buyer closing costs</a></li>
+        <li><a href="/blog/mortgage-discharge-when-selling-home-canada/">Mortgage discharge when selling a home</a></li>
+        <li><a href="/blog/selling-your-home-yourself-canada/">Selling your home yourself in Canada</a></li>
+        <li><a href="/blog/competing-offers-home-sellers-ontario/">Competing offers for home sellers in Ontario</a></li>
     </ul>
 
     <div class="cta-section">

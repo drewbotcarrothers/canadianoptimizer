@@ -150,6 +150,9 @@ const content = `<div class="container">
         <li><a href="/blog/tax-efficient-investing/">Tax-efficient investing</a></li>
         <li><a href="/blog/buying-us-stocks-from-canada/">Buying US stocks from Canada</a></li>
         <li><a href="/blog/change-tax-return-refile-t1-adj/">Changing a return the CRA has assessed</a></li>
+        <li><a href="/blog/american-depositary-receipts-canada/">American depositary receipts for Canadians</a></li>
+        <li><a href="/blog/international-investing-risks-canadians/">International investing risks for Canadians</a></li>
+        <li><a href="/blog/exchange-rates-for-foreign-investments-tax-canada/">Exchange rates for foreign investments</a></li>
     </ul>
 
     <div class="cta-section">

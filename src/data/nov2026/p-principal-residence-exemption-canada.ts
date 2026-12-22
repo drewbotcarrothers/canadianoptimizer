@@ -137,6 +137,9 @@ const content = `<div class="container">
         <li><a href="/blog/capital-loss-carryforward-canada/">Net capital losses</a></li>
         <li><a href="/blog/rental-property-tax-deductions-canada/">Rental property deductions</a></li>
         <li><a href="/blog/final-tax-return-deceased-canada/">Final return after a death</a></li>
+        <li><a href="/blog/seller-disclosure-defects-home-sale-ontario/">Seller disclosure of defects in an Ontario home sale</a></li>
+        <li><a href="/blog/competing-offers-home-sellers-ontario/">Competing offers for home sellers in Ontario</a></li>
+        <li><a href="/blog/selling-your-home-yourself-canada/">Selling your home yourself in Canada</a></li>
     </ul>
 
     <div class="cta-section">

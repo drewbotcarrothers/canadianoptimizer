@@ -1,0 +1,80 @@
+===== mortgage-discharge-when-selling-home-canada =====
+
+
+> site@0.1.0 content:figures
+> node scripts/content/figures.mjs check mortgage-discharge-when-selling-home-canada --date 2026-12-22
+
+mortgage-discharge-when-selling-home-canada: PASS {"numbers":14,"rows":13,"missing":0,"sourced":7,"example":6,"derived":0,"unclassified":0,"sources":3}
+
+===== selling-your-home-yourself-canada =====
+
+
+> site@0.1.0 content:figures
+> node scripts/content/figures.mjs check selling-your-home-yourself-canada --date 2026-12-22
+
+selling-your-home-yourself-canada: PASS {"numbers":14,"rows":12,"missing":0,"sourced":8,"example":4,"derived":0,"unclassified":0,"sources":4}
+
+===== competing-offers-home-sellers-ontario =====
+
+
+> site@0.1.0 content:figures
+> node scripts/content/figures.mjs check competing-offers-home-sellers-ontario --date 2026-12-22
+
+competing-offers-home-sellers-ontario: PASS {"numbers":6,"rows":6,"missing":0,"sourced":1,"example":5,"derived":0,"unclassified":0,"sources":4}
+
+===== seller-disclosure-defects-home-sale-ontario =====
+
+
+> site@0.1.0 content:figures
+> node scripts/content/figures.mjs check seller-disclosure-defects-home-sale-ontario --date 2026-12-22
+
+seller-disclosure-defects-home-sale-ontario: PASS {"numbers":1,"rows":1,"missing":0,"sourced":0,"example":1,"derived":0,"unclassified":0,"sources":7}
+
+===== bridge-financing-canada =====
+
+
+> site@0.1.0 content:figures
+> node scripts/content/figures.mjs check bridge-financing-canada --date 2026-12-22
+
+bridge-financing-canada: PASS {"numbers":39,"rows":35,"missing":0,"sourced":10,"example":25,"derived":0,"unclassified":0,"sources":4}
+
+===== foreign-currency-gains-losses-canada =====
+
+
+> site@0.1.0 content:figures
+> node scripts/content/figures.mjs check foreign-currency-gains-losses-canada --date 2026-12-22
+
+foreign-currency-gains-losses-canada: PASS {"numbers":56,"rows":52,"missing":0,"sourced":37,"example":15,"derived":0,"unclassified":0,"sources":5}
+
+===== exchange-rates-for-foreign-investments-tax-canada =====
+
+
+> site@0.1.0 content:figures
+> node scripts/content/figures.mjs check exchange-rates-for-foreign-investments-tax-canada --date 2026-12-22
+
+exchange-rates-for-foreign-investments-tax-canada: PASS {"numbers":37,"rows":34,"missing":0,"sourced":17,"example":17,"derived":0,"unclassified":0,"sources":5}
+
+===== american-depositary-receipts-canada =====
+
+
+> site@0.1.0 content:figures
+> node scripts/content/figures.mjs check american-depositary-receipts-canada --date 2026-12-22
+
+american-depositary-receipts-canada: PASS {"numbers":20,"rows":20,"missing":0,"sourced":9,"example":11,"derived":0,"unclassified":0,"sources":3}
+
+===== international-investing-risks-canadians =====
+
+
+> site@0.1.0 content:figures
+> node scripts/content/figures.mjs check international-investing-risks-canadians --date 2026-12-22
+
+international-investing-risks-canadians: PASS {"numbers":20,"rows":20,"missing":0,"sourced":0,"example":20,"derived":0,"unclassified":0,"sources":3}
+
+===== usd-traded-securities-canadian-exchanges =====
+
+
+> site@0.1.0 content:figures
+> node scripts/content/figures.mjs check usd-traded-securities-canadian-exchanges --date 2026-12-22
+
+usd-traded-securities-canadian-exchanges: PASS {"numbers":25,"rows":25,"missing":0,"sourced":9,"example":16,"derived":0,"unclassified":0,"sources":3}
+

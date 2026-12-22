@@ -1433,6 +1433,9 @@ const investingClusterPostsRaw: InvestingPost[] = [
         <li><a href="/blog/best-etfs-tfsa-canada/">ETFs that belong in a TFSA once the withholding rule is settled</a></li>
         <li><a href="/blog/wealthsimple-vs-questrade/">Wealthsimple versus Questrade on commissions and currency conversion</a></li>
         <li><a href="/blog/diy-etf-portfolio-asset-location-canada/">Which account should hold each sleeve of a DIY ETF portfolio</a></li>
+        <li><a href="/blog/foreign-currency-gains-losses-canada/">Foreign currency gains and losses: the CRA's $200 rule</a></li>
+        <li><a href="/blog/exchange-rates-for-foreign-investments-tax-canada/">Exchange rates for foreign investments</a></li>
+        <li><a href="/blog/usd-traded-securities-canadian-exchanges/">USD-traded securities on Canadian exchanges</a></li>
     </ul>
 
     <div class="cta-section">
@@ -1831,6 +1834,9 @@ const investingClusterPostsRaw: InvestingPost[] = [
         <li><a href="/blog/total-cost-reporting-canada/">Total cost reporting in Canada</a></li>
         <li><a href="/blog/wealthsimple-vs-questrade/">Wealthsimple vs Questrade</a></li>
         <li><a href="/blog/all-in-one-etfs-vs-diy-canada/">All-in-one ETFs vs DIY</a></li>
+        <li><a href="/blog/american-depositary-receipts-canada/">American depositary receipts for Canadians</a></li>
+        <li><a href="/blog/international-investing-risks-canadians/">International investing risks for Canadians</a></li>
+        <li><a href="/blog/foreign-currency-gains-losses-canada/">Foreign currency gains and losses: the CRA's $200 rule</a></li>
     </ul>
 
     <div class="cta-section">
