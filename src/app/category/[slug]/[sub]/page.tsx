@@ -4,9 +4,11 @@ import ArticleCard from '@/components/ui/ArticleCard';
 import Breadcrumbs from '@/components/ui/Breadcrumbs';
 import SchemaMarkup from '@/components/seo/SchemaMarkup';
 import EbookCTA from '@/components/ebooks/EbookCTA';
+import CashBackHub from '@/components/hubs/CashBackHub';
 import { notFound } from 'next/navigation';
 import { posts } from '@/data/posts';
 import { ebookForPost } from '@/data/ebooks';
+import { CASH_BACK_HUB_CHECKED } from '@/data/cash-back-hub';
 import { HUB_CONTENT, HUB_INTROS_UPDATED } from '@/data/taxonomy';
 import {
   breadcrumbSchema,
@@ -85,7 +87,11 @@ export default async function SubcategoryPage({
     .filter((post): post is (typeof categoryPosts)[number] => Boolean(post));
   const pillar = posts.find((post) => post.slug === PILLAR_SLUGS[slug]);
   const siblings = (categoryData.subcategories ?? []).filter((item) => item.slug !== sub);
-  const updated = [HUB_INTROS_UPDATED, ...categoryPosts.map((post) => post.updated || post.date)].sort().pop() ?? HUB_INTROS_UPDATED;
+  const updated = [
+    HUB_INTROS_UPDATED,
+    slug === 'credit-cards' && sub === 'cash-back' ? CASH_BACK_HUB_CHECKED : HUB_INTROS_UPDATED,
+    ...categoryPosts.map((post) => post.updated || post.date),
+  ].sort().pop() ?? HUB_INTROS_UPDATED;
   const ebook = ebookForPost(slug, sub);
 
   const pagePath = `/category/${categoryData.slug}/${subcategory.slug}/`;
@@ -123,6 +129,16 @@ export default async function SubcategoryPage({
           </div>
           <h1 className="text-4xl md:text-5xl font-bold text-charcoal mb-4">{subcategory.pageTitle}</h1>
           <p className="text-xl text-gray-600 max-w-3xl mb-6">{subcategory.description}</p>
+          {slug === 'credit-cards' && sub === 'cash-back' ? (
+            <p className="mb-6">
+              <Link
+                href="/blog/best-cash-back-credit-cards-canada/"
+                className="inline-flex items-center rounded-full bg-canadian-red px-5 py-2.5 text-sm font-semibold text-white hover:bg-canadian-red-hover"
+              >
+                Read the cash-back cards by spending category guide
+              </Link>
+            </p>
+          ) : null}
           {content ? (
             <div className="max-w-3xl space-y-4 text-gray-700 leading-relaxed" data-hub-intro>
               {content.intro.map((paragraph, index) => (
@@ -142,6 +158,8 @@ export default async function SubcategoryPage({
             Updated {formatMonthYear(updated)} · {categoryPosts.length} {categoryPosts.length === 1 ? 'guide' : 'guides'} by Andrew
           </p>
         </header>
+
+        {slug === 'credit-cards' && sub === 'cash-back' ? <CashBackHub /> : null}
 
         {startHere.length > 0 ? (
           <section aria-labelledby="hub-start-here" className="mb-12 bg-white p-8 rounded-2xl shadow-sm border border-gray-100">
