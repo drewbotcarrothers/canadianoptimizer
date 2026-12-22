@@ -134,6 +134,16 @@ export const CORE_CALCULATORS: CalculatorEntry[] = [
     description:
       'Size your emergency cash reserve in months of essential household expenses and compare HISA yields.',
   },
+  {
+    id: 'inflation-calculator',
+    title: 'Canada Inflation Calculator: CPI & Purchasing Power',
+    shortTitle: 'Inflation Calculator',
+    href: '/calculators/inflation-calculator/',
+    category: 'Budgeting & Saving',
+    badge: 'CPI 1914–2026',
+    description:
+      'Convert past Canadian dollars with Statistics Canada CPI from 1914, check a raise against inflation, and reverse-calculate what today’s dollars were worth.',
+  },
 ];
 
 export const REFERENCE_HUBS: CalculatorEntry[] = [

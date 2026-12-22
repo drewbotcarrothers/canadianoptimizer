@@ -78,6 +78,11 @@ const CALC_POOL = {
     label: '2027 CPP, EI & OAS Clawback Calculator',
     badge: '2027 Caps',
   },
+  inflation: {
+    href: '/calculators/inflation-calculator/',
+    label: 'Canada Inflation Calculator (CPI & Purchasing Power)',
+    badge: 'CPI 1914–2026',
+  },
 } as const;
 
 export default function RelatedCalculatorsForPost({
@@ -129,6 +134,9 @@ export default function RelatedCalculatorsForPost({
   }
   if (/hourly|overtime|wage|minimum-wage|raise|severance|pay-transparency/.test(haystack)) {
     candidates.push(CALC_POOL.hourlyToSalary, CALC_POOL.incomeTax);
+  }
+  if (/inflation|cpi|purchasing-power|real-return|cost-of-living/.test(haystack)) {
+    candidates.push(CALC_POOL.inflation, CALC_POOL.retirement, CALC_POOL.emergencyFund);
   }
   if (/tax|bracket|cpp|ei\b|income|salary|raise|severance|refund|t4/.test(haystack)) {
     candidates.push(

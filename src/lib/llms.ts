@@ -107,7 +107,7 @@ ${subcategoryLines.join('\n')}
 ## Key pages
 
 - [Home](${SITE_URL}/)
-- [All Calculators](${SITE_URL}/calculators/): 2027 Canadian income tax, TFSA/RRSP/FHSA, retirement, mortgage prepayment, rent vs. buy, credit card rewards, and emergency fund calculators
+- [All Calculators](${SITE_URL}/calculators/): 2027 Canadian income tax, TFSA/RRSP/FHSA, retirement, mortgage prepayment, rent vs. buy, credit card rewards, emergency fund, and Canada inflation calculators
 - [About Andrew](${SITE_URL}/about/)
 - [All articles](${SITE_URL}/blog/)
 - [Ebooks](${SITE_URL}/ebooks/)
@@ -119,6 +119,7 @@ ${ALL_PRODUCTS.map((p) => `- [${p.title}](${SITE_URL}/ebooks/${p.slug}/): ${form
 - [RRSP Tax Refund Calculator (2026 & 2027)](${SITE_URL}/calculators/rrsp-tax-refund-calculator/): estimate 2026 (March 1, 2027 deadline) and 2027 RRSP tax refunds and marginal bracket shifts across all 13 provinces and territories
 - [Hourly to Salary & Take-Home Pay Calculator (2027)](${SITE_URL}/calculators/hourly-to-salary-calculator/): convert hourly pay and 1.5x overtime into 2027 annual, monthly, and biweekly take-home pay across all 13 jurisdictions (plus 20 scenario pages for $25–$50/hr across ON, BC, AB, QC)
 - [2027 CPP, EI & OAS Clawback Calculator](${SITE_URL}/calculators/cpp-ei-oas-clawback-calculator/): calculate 2027 CPP/CPP2/EI/QPP/QPIP payroll max-outs and 2025–2027 OAS recovery tax (clawback) above $97,801
+- [Canada Inflation Calculator](${SITE_URL}/calculators/inflation-calculator/): convert past Canadian dollars with Statistics Canada All-items CPI from 1914 through 2025, plus the November 2026 monthly index, and check a raise against inflation
 - [2027 contribution limits](${SITE_URL}/2027-contribution-limits/): 2027 TFSA dollar limit $7,500 (cumulative room since 2009: $116,500), plus RRSP, FHSA, and RESP limits, with the official source and an as-of date
 - [2027 combined marginal tax rates](${SITE_URL}/2027-combined-marginal-tax-rates/): federal plus provincial brackets for all 13 jurisdictions
 - [TFSA vs RRSP vs FHSA calculator](${SITE_URL}/tfsa-rrsp-fhsa-calculator/): after-tax comparison capped at the official limits with 2027 provincial bracket lookup
