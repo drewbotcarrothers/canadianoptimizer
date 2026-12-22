@@ -1813,174 +1813,256 @@ export const creditCardClusterPosts: CardPost[] = [
   {
     ...cardPost(
     'best-balance-transfer-credit-cards-canada',
-    'Best Balance Transfer Credit Cards in Canada (2026)',
-    'As of October 30, 2026, four issuer pages state balance-transfer promos: CIBC Select (0%, 10 months, 1% fee), Scotiabank Value (0%, 9 months, 1%), MBNA True Line (0%, 12 months, 3%) and Tangerine (1.95%, 6 months, 1%). On a $5,000 example, the fee mattered more than the longest clock.',
+    'Best Balance Transfer Credit Cards: 0% Offers and Fees',
+    'BMO Preferred Rate lists 0% for 18 statement periods with a 3% fee. CIBC Select lists 0% for up to 10 months with a 1% fee. Compare clocks, fees and rates.',
     `<div class="container">
 
     <div class="hook">
-        The best balance transfer credit card in Canada is the one with the <span class="highlight">lowest fee on a clock you can actually finish</span>, not the longest 0 percent offer. As of October 30, 2026, CIBC Select Visa states 0 percent for up to 10 months with a 1 percent fee, Scotiabank Value Visa 0 percent for 9 months with a 1 percent fee, MBNA True Line 0 percent for 12 months with a 3 percent fee, and Tangerine Money-Back 1.95 percent for 6 statement periods with a 1 percent fee. In our $5,000 illustration, the 1 percent, 10-month offer cost less than the 3 percent, 12-month offer at every monthly payment we tested.
+        A balance transfer credit card in Canada is useful when the fee and the clock fit the payment you can make. <span class="highlight">The longest published 0 percent window on December 22, 2026 is 18 statement periods</span> on BMO Preferred Rate Mastercard, with a 3 percent transfer fee. CIBC Select Visa and Scotiabank Value Visa publish a 1 percent fee on shorter 0 percent clocks. The table below lines those issuer terms up so you can price the fee against the months you actually need.
     </div>
 
-    <p>A balance transfer moves debt from one credit card to another, usually at a promotional rate for a set number of months, in exchange for a one-time fee. The <a href="/category/credit-cards/">credit cards hub</a> has the rest of the cluster, and the overview is <a href="/blog/best-credit-cards-canada/">best credit cards in Canada</a>. What to do with the payment you free up is <a href="/blog/debt-payoff-vs-investing-canada/">debt payoff versus investing</a>. A rewards card is the wrong tool while you carry a balance. The <a href="/blog/credit-card-rewards-calculator/">rewards calculator</a> assumes you pay in full. This page assumes you do not.</p>
+    <p>On December 22, 2026, <a href="https://www.bmo.com/en-ca/main/personal/credit-cards/preferred-rate-mastercard/">BMO Preferred Rate Mastercard</a> lists 0 percent for 18 statement periods with a 3 percent fee. <a href="https://www.cibc.com/en/personal-banking/credit-cards/all-credit-cards/select-visa-card.html">CIBC Select Visa</a> lists 0 percent for up to 10 months with a 1 percent fee. <a href="https://www.scotiabank.com/ca/en/personal/credit-cards/low-interest.html">Scotiabank Value Visa</a> lists 0 percent for 9 months with a 1 percent fee. See the <a href="/category/credit-cards/balance-transfer-low-interest/">balance transfer hub</a>.</p>
 
     <div class="callout">
         <strong>Key takeaways:</strong>
         <ul>
-            <li>Quote a promo only from the issuer page. Aggregator roundups are not the source for the numbers below. All four offers were read on the issuer sites on October 30, 2026.</li>
-            <li>The fee is paid up front and never comes back. The clock only helps if your monthly payment is big enough to finish inside it.</li>
-            <li>On $5,000, the payment that clears the balance inside the promo is about $561 a month on Scotiabank (9 months), $505 on CIBC (10 months) and $429 on MBNA (12 months), fee included.</li>
-            <li>Once you carry a promo balance, CIBC says new purchases lose the interest-free grace period unless you pay the whole amount due. Keep spending on a different card.</li>
-            <li>MBNA’s promo ends early if a minimum payment is late. Set up an automatic minimum payment the day the card arrives.</li>
-            <li>Quebec terms can differ. CIBC says Quebec residents are not charged its promotional transfer fee, and MBNA says fees may vary by region.</li>
+            <li>Quote a promo only from the issuer page. Every figure in the table was read on the issuer site on December 22, 2026.</li>
+            <li>BMO Preferred Rate Mastercard is the longest 0 percent clock in this review, at 18 statement periods, with a 3 percent fee and a $29 annual fee refunded in the first year.</li>
+            <li>CIBC Select Visa and Scotiabank Value Visa publish the lowest 0 percent transfer fee in this review, at 1 percent. CIBC’s clock is up to 10 months. Scotiabank’s clock is 9 months.</li>
+            <li>On a $5,000 illustration, finishing inside BMO’s 18 periods needs about $286 a month, fee included. CIBC’s 10 months needs $505. Scotiabank’s 9 months needs $561.</li>
+            <li>Once a promo balance sits on the card, new purchases usually lose the interest-free grace period unless you pay the amount due in full. Keep spending on a different card.</li>
+            <li>Quebec terms can differ. CIBC says Quebec residents are not charged its promotional transfer fee. MBNA says rates and fees may vary by region.</li>
         </ul>
     </div>
 
-    <h2>Which balance transfer offers are on issuer sites in October 2026?</h2>
+    <p>A balance transfer moves debt from one credit card to another, usually at a promotional rate for a set number of months, in exchange for a one-time fee. The <a href="/category/credit-cards/balance-transfer-low-interest/">balance transfer and low-interest hub</a> holds the rest of this cluster, and the category overview is the <a href="/category/credit-cards/">credit cards hub</a>. The broader card map is <a href="/blog/best-credit-cards-canada/">best credit cards in Canada</a>. What to do with the payment you free up is <a href="/blog/debt-payoff-vs-investing-canada/">debt payoff versus investing</a>. A rewards card is the wrong tool while you carry a balance. The <a href="/blog/credit-card-rewards-calculator/">rewards calculator</a> assumes you pay in full. This page assumes you do not.</p>
 
-    <p>Four issuer pages stated a balance-transfer promo clearly enough to quote on October 30, 2026. If your bank is not in this table, its offer was not verified here. Open that issuer’s page. Do not borrow a review site’s “0 percent for 18 months.”</p>
+    <p class="did-you-know" data-info-gain><strong>Did you know:</strong> BMO’s Preferred Rate terms, read December 22, 2026, apply 0 percent only to transfers posted in the first 18 statement periods after the account opens. A transfer made in month 6 therefore gets the leftover periods, and any unpaid amount after that window moves to the 15.99 percent cash-advance rate on BMO’s November 2, 2026 cost-of-borrowing summary.</p>
 
-    <table>
-        <caption>Balance-transfer terms stated by the issuer, checked October 30, 2026</caption>
-        <thead>
-            <tr>
-                <th>Card</th>
-                <th>Promo rate and clock</th>
-                <th>Transfer fee</th>
-                <th>Rate after the promo</th>
-                <th>Annual fee</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td>CIBC Select Visa</td>
-                <td>0% for up to 10 months on transfers of $100 or more, chosen at online application. Up to 50% of the assigned credit limit.</td>
-                <td>1%</td>
-                <td>13.99% (CIBC’s rate summary for balance transfers and cash advances on this card)</td>
-                <td>$29, first year rebated</td>
-            </tr>
-            <tr>
-                <td>Scotiabank Value Visa</td>
-                <td>0% for 9 months from account opening. Accounts opened July 2, 2026 to January 3, 2027.</td>
-                <td>1% (minimum $5)</td>
-                <td>13.99% (cash advance rate, which Scotiabank applies to balance transfers)</td>
-                <td>$29, first year waived</td>
-            </tr>
-            <tr>
-                <td>MBNA True Line Mastercard</td>
-                <td>0% for 12 statement periods on transfers made within 90 days of account opening.</td>
-                <td>3% (minimum $3.50)</td>
-                <td>17.99% (standard balance-transfer rate)</td>
-                <td>$0</td>
-            </tr>
-            <tr>
-                <td>Tangerine Money-Back Credit Card</td>
-                <td>1.95% on balances transferred within 30 days of opening, for 6 statement periods from the last eligible transfer.</td>
-                <td>1%</td>
-                <td>22.95%</td>
-                <td>$0</td>
-            </tr>
-        </tbody>
-    </table>
+    <h2>Which balance transfer credit cards publish a promo in December 2026?</h2>
 
-    <p>The purchase rates are different numbers again: 13.99 percent on CIBC Select and Scotiabank Value, 12.99 percent on MBNA True Line and 20.95 percent on Tangerine Money-Back, per the same issuer pages. Approval, your credit limit and the offer you are shown at application decide what you actually get.</p>
+    <p>Six issuer pages stated a balance-transfer promo clearly enough to quote on December 22, 2026. Four of those promos are 0 percent. Tangerine lists 1.95 percent, and RBC Visa Classic Low Rate Option lists 1.9 percent. If your bank is missing from this table, its offer was not verified here. Open that issuer’s page.</p>
 
-    <h2>What does each offer cost on a $5,000 balance?</h2>
-
-    <p>Price the fee against the interest you stop paying, at the monthly payment you can really make. The table below runs the same $5,000 balance through each issuer’s stated terms at four payment levels, and compares it with staying on an old card at 21.99 percent, the purchase rate CIBC lists for most of its personal cards. The 21.99 percent is a stand-in for the card you are leaving. Use your own statement rate.</p>
-
-    <div class="example-box">
-        <strong>Illustration only: total interest plus fee to clear $5,000, by monthly payment</strong>
+    <div class="table-wrapper">
         <table>
+            <caption>Balance-transfer terms stated by the issuer, checked December 22, 2026</caption>
             <thead>
                 <tr>
-                    <th>Monthly payment</th>
-                    <th>Stay at 21.99%</th>
-                    <th>CIBC Select</th>
-                    <th>Scotiabank Value</th>
-                    <th>MBNA True Line</th>
-                    <th>Tangerine</th>
+                    <th>Card</th>
+                    <th>Promo rate and length</th>
+                    <th>Transfer fee</th>
+                    <th>Regular purchase / balance-transfer APR</th>
+                    <th>Annual fee</th>
                 </tr>
             </thead>
             <tbody>
-                <tr><td>$300</td><td>$1,021</td><td>$149</td><td>$179</td><td>$226</td><td>$531</td></tr>
-                <tr><td>$430</td><td>$675</td><td>$63</td><td>$77</td><td>$150</td><td>$266</td></tr>
-                <tr><td>$505</td><td>$568</td><td>$50</td><td>$56</td><td>$150</td><td>$193</td></tr>
-                <tr><td>$561</td><td>$510</td><td>$50</td><td>$50</td><td>$150</td><td>$156</td></tr>
+                <tr class="highlight-row">
+                    <td><a href="https://www.bmo.com/en-ca/main/personal/credit-cards/preferred-rate-mastercard/">BMO Preferred Rate Mastercard</a></td>
+                    <td>0% on transfers posted in the first 18 statement periods. Applications on or after September 15, 2026. Minimum transfer $100.</td>
+                    <td>3%</td>
+                    <td>13.99% purchases. 15.99% cash advances and balance transfers after the promo, on BMO’s summary valid November 2, 2026.</td>
+                    <td>$29, first year refunded</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.mbna.ca/en/credit-cards/low-interest/true-line-mastercard">MBNA True Line Mastercard</a></td>
+                    <td>0% for 12 statement periods on transfers completed within 90 days of account opening.</td>
+                    <td>3% (minimum $3.50) on each transfer initiated with the application</td>
+                    <td>12.99% purchases. 17.99% standard balance-transfer rate.</td>
+                    <td>$0</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.cibc.com/en/personal-banking/credit-cards/all-credit-cards/select-visa-card.html">CIBC Select Visa</a></td>
+                    <td>0% for up to 10 months on transfers of $100 or more, chosen at online application. Up to 50% of the assigned credit limit.</td>
+                    <td>1%</td>
+                    <td>13.99% purchases. 13.99% cash advances, balance transfers and convenience cheques, on CIBC’s summary current as of October 14, 2026.</td>
+                    <td>$29, first year rebated</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.scotiabank.com/ca/en/personal/credit-cards/low-interest.html">Scotiabank Value Visa</a></td>
+                    <td>0% for 9 months from account opening. Accounts opened July 2, 2026 to January 3, 2027.</td>
+                    <td>1% (minimum $5)</td>
+                    <td>13.99% purchases. 13.99% cash advances, which Scotiabank applies to balance transfers.</td>
+                    <td>$29, first year waived</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.tangerine.ca/en/personal/spend/credit-cards/money-back-credit-card">Tangerine Money-Back Credit Card</a></td>
+                    <td>1.95% on balances transferred in the first 30 days, for 6 statement periods from the last eligible transfer.</td>
+                    <td>1% promotional fee. Regular balance-transfer fee 3%, minimum $5.</td>
+                    <td>20.95% purchases. 22.95% after the promo.</td>
+                    <td>$0</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.rbcroyalbank.com/credit-cards/low-interest/rbc-visa-classic-low-rate.html">RBC Visa Classic Low Rate Option</a></td>
+                    <td>1.9% for the first 10 months on balance transfers. Apply by January 12, 2027.</td>
+                    <td>$5 cash-advance fee per transaction on this introductory offer</td>
+                    <td>12.99% purchases. 14.99% cash advances, including balance transfers.</td>
+                    <td>$20, first year waived</td>
+                </tr>
             </tbody>
         </table>
-        <p>Method: the fee is added to the balance on day one, interest is the balance times the annual rate divided by 12 each month, the promo rate applies for the stated months, then the issuer’s stated after-promo rate. No new purchases, every payment on time. Card issuers calculate interest daily, so your statement will differ by a few dollars. This is a ceiling check, not a quote.</p>
     </div>
 
-    <p>Two things fall out of the table. First, the 3 percent fee is $150 on $5,000, and the longer clock never earned it back, even at $430 a month when the extra two months should help the most. Second, Tangerine’s rate jumps to 22.95 percent after six statement periods, so it only works if you can pay roughly $850 a month. If your realistic payment is under about $430, every option runs past its clock, and the after-promo rate starts to matter as much as the fee.</p>
+    <p>BMO’s public terms also list a separate welcome offer on named World Elite cards: 0 percent for the first 12 statement periods with a 2 percent fee, for applications submitted on or after December 15, 2025. Those cards carry higher annual fees and, on BMO’s November 2, 2026 summary, a 23.99 percent cash-advance rate after the promo (21.99 percent for Quebec residents). They are a different product from Preferred Rate. TD Low Rate Visa, checked the same day, lists 0 percent on purchases for 6 months. That purchase promo is a separate offer from a balance-transfer promo.</p>
+
+    <p>Approval, your credit limit and the offer you are shown at application decide what you actually get. Scotiabank’s Value Visa terms say people who held a Scotiabank personal credit card in the past 2 years are not eligible for the 0 percent offer. BMO’s Preferred Rate offer is limited to new accounts.</p>
+
+    <h2>Which card has the longest 0 percent window, and which has the lowest fee?</h2>
+
+    <p>BMO Preferred Rate Mastercard has the longest 0 percent window in this review, at 18 statement periods, with a 3 percent fee. CIBC Select Visa and Scotiabank Value Visa have the lowest published fee on a 0 percent promo, at 1 percent. MBNA True Line sits in between on length, 12 statement periods, and matches BMO on the 3 percent fee, with a $0 annual fee.</p>
+
+    <div class="table-wrapper">
+        <table>
+            <caption>Choose the published offer that matches the payment you can make, December 22, 2026</caption>
+            <thead>
+                <tr>
+                    <th>If this is your constraint</th>
+                    <th>Start with</th>
+                    <th>What you give up</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>You need the longest 0 percent clock</td>
+                    <td>BMO Preferred Rate Mastercard, 18 statement periods</td>
+                    <td>A 3 percent fee, and a $29 annual fee from year two unless a BMO rebate applies</td>
+                </tr>
+                <tr>
+                    <td>You can finish in 10 months and want the lower fee</td>
+                    <td>CIBC Select Visa, 0 percent, 1 percent fee</td>
+                    <td>Eight fewer months than BMO’s published window</td>
+                </tr>
+                <tr>
+                    <td>You can finish in 9 months</td>
+                    <td>Scotiabank Value Visa, 0 percent, 1 percent fee, minimum $5</td>
+                    <td>The account must open by January 3, 2027, and recent Scotiabank cardholders are excluded</td>
+                </tr>
+                <tr>
+                    <td>You want a $0 annual fee and 12 months at 0 percent</td>
+                    <td>MBNA True Line Mastercard</td>
+                    <td>A 3 percent fee, minimum $3.50, and a 17.99 percent rate after the promo</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <h2>What does each offer cost on a $5,000 balance?</h2>
+
+    <p>Price the fee against the interest you stop paying, at the monthly payment you can really make. The table below runs the same $5,000 balance through each issuer’s stated terms at four payment levels, and compares it with staying on an old card at 21.99 percent, the purchase rate CIBC lists for most of its personal cards on the October 14, 2026 summary. The 21.99 percent is a stand-in for the card you are leaving. Use your own statement rate.</p>
+
+    <div class="example-box">
+        <strong>Illustration only: total interest plus fee to clear $5,000, by monthly payment</strong>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Monthly payment</th>
+                        <th>Stay at 21.99%</th>
+                        <th>BMO Preferred Rate</th>
+                        <th>CIBC Select</th>
+                        <th>Scotiabank Value</th>
+                        <th>MBNA True Line</th>
+                        <th>Tangerine</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>$300</td><td>$1,021</td><td>$150</td><td>$149</td><td>$179</td><td>$226</td><td>$531</td></tr>
+                    <tr><td>$429</td><td>$677</td><td>$150</td><td>$63</td><td>$77</td><td>$150</td><td>$268</td></tr>
+                    <tr><td>$505</td><td>$568</td><td>$150</td><td>$50</td><td>$56</td><td>$150</td><td>$193</td></tr>
+                    <tr><td>$561</td><td>$510</td><td>$150</td><td>$50</td><td>$50</td><td>$150</td><td>$156</td></tr>
+                </tbody>
+            </table>
+        </div>
+        <p>Method: the fee is added to the balance on day one, interest is the balance times the annual rate divided by 12 each month, the promo rate applies for the stated months, then the issuer’s stated after-promo rate. No new purchases, every payment on time. Card issuers calculate interest daily, so your statement will differ by a few dollars. Annual fees are left out of this table. Treat the figures as a ceiling check. RBC’s 1.9 percent offer is omitted from the columns because its introductory fee on this page is $5 per transaction, plus 1.9 percent interest during the 10 months.</p>
+    </div>
+
+    <p>At $300 a month, BMO’s 18-period clock finishes inside the promo, so the cost in this illustration is the $150 fee. CIBC’s 1 percent fee is $50, and the leftover months at 13.99 percent bring the illustrated cost to $149. At $429 a month and above, the 1 percent offers cost less in this illustration because the shorter clocks still finish, or nearly finish, before the after-promo rate starts. Tangerine’s rate jumps to 22.95 percent after six statement periods, so it only works if the payment is large enough to clear the balance quickly. If your realistic payment is under about $286 on $5,000, every 0 percent option in this table runs past its clock, and the after-promo rate starts to matter as much as the fee.</p>
 
     <h2>How much do you need to pay each month to finish inside the promo?</h2>
 
-    <p>Divide the balance plus the fee by the number of promo months. On $5,000, that is about $561 a month for Scotiabank’s 9 months, $505 for CIBC’s 10 months and $429 for MBNA’s 12 months. Tangerine’s 1.95 percent over six periods needs about $846 a month. If that payment does not fit your budget, choose the offer with the lower after-promo rate, not the longer clock.</p>
+    <p>On a 0 percent offer, divide the balance plus the fee by the number of promo months. On $5,000, that is about $286 a month for BMO’s 18 periods, $429 for MBNA’s 12 periods, $505 for CIBC’s 10 months and $561 for Scotiabank’s 9 months. Tangerine’s 1.95 percent over six periods needs a larger payment, because interest still accrues. If that payment does not fit your budget, read the after-promo rate before you apply.</p>
 
     <h2>How are payments applied when you have a promo balance?</h2>
 
-    <p>Federal law sets the rule for payments above the minimum. Under section 627.35 of the Bank Act, a bank must apply the extra either to the highest-rate balance first, or across your balances in proportion to their size. The bank chooses the method, and it is in your cardholder agreement. RBC, for example, publishes that it allocates excess payments proportionally.</p>
+    <p>The Financial Consumer Agency of Canada says the minimum payment typically goes to the lowest-rate part of the balance, and any amount above the minimum goes either to the highest-rate part or across the balance in proportion. The issuer chooses the method, and it is in your cardholder agreement. BMO’s balance-transfer page says that outside Quebec, a payment above the minimum is allocated proportionately when purchase and promo balances sit on the same account. In Quebec, BMO says the extra payment goes first to the highest credit rate.</p>
 
     <div class="warning-box">
         <strong>New purchases on a promo card are how the offer gets expensive.</strong>
-        <p>CIBC’s page says that once you have a promotional-rate balance, you lose the interest-free grace period on new purchases unless you pay the amount due, including the promo balance, in full each month. If your issuer allocates payments proportionally, part of every payment goes to the 0 percent balance while groceries charged at the purchase rate keep accruing interest. Put spending on a card you pay in full. Put the debt on the promo card. They are different jobs.</p>
+        <p>CIBC’s Select Visa page says that once you have a promotional-rate balance, you lose the interest-free grace period on new purchases unless you pay the amount due, including the promo balance, in full each month. BMO’s terms say that to avoid purchase interest after a transfer, you must pay the entire account balance, including the transferred amount, by the due date. If your issuer allocates payments proportionally, part of every payment goes to the 0 percent balance while groceries charged at the purchase rate keep accruing interest. Put spending on a card you pay in full. Put the debt on the promo card. They are different jobs.</p>
     </div>
 
-    <p>MBNA’s legal text adds a second trap: the promotional rate ends, and the remaining transferred balance moves to the 17.99 percent standard rate, from the second statement period after any late minimum payment. One missed autopay can cost you the rest of the clock.</p>
+    <p>MBNA’s legal text adds a second trap. The promotional rate ends, and the remaining transferred balance moves to the 17.99 percent standard rate, from the second statement period after any late minimum payment. One missed autopay can cost you the rest of the clock. RBC’s Classic Low Rate page says a missed minimum that is still unpaid when the next statement is prepared ends the 1.9 percent introductory rate.</p>
 
     <h2>How do you do a balance transfer, step by step?</h2>
 
     <ol>
-        <li><strong>Write down your current rate and balance.</strong> Use your statement, not memory.</li>
-        <li><strong>Pick the payment you can make every month.</strong> Then choose the clock and fee that fit that payment, using the table above as a check.</li>
-        <li><strong>Apply and request the transfer in the window.</strong> CIBC asks at online application, MBNA within 90 days of opening, Tangerine within 30 days. Check that the old card is with a different issuer. MBNA’s terms, for example, say a transfer cannot pay down another balance with MBNA or its TD Bank Group affiliates.</li>
-        <li><strong>Keep paying the old card until the transfer posts.</strong> Transfers take days, and a missed payment on the old card is still a missed payment.</li>
+        <li><strong>Write down your current rate and balance.</strong> Use your statement.</li>
+        <li><strong>Pick the payment you can make every month.</strong> Then choose the clock and fee that fit that payment, using the tables above as a check.</li>
+        <li><strong>Apply and request the transfer in the window.</strong> CIBC asks at online application. MBNA’s 0 percent offer covers transfers completed within 90 days of opening. Tangerine’s promo covers balances transferred in the first 30 days. BMO’s Preferred Rate promo covers transfers posted in the first 18 statement periods. Check that the old card is with a different issuer. MBNA’s terms say a transfer cannot pay down another balance with MBNA or its TD Bank Group affiliates. BMO and Scotiabank say balances from their own cards are not eligible.</li>
+        <li><strong>Keep paying the old card until the transfer posts.</strong> Transfers take days, and a missed payment on the old card is still a missed payment. BMO says most transfers complete within 11 business days. CIBC says most complete within two weeks.</li>
         <li><strong>Set an automatic payment for the full monthly amount.</strong> At minimum, automate the minimum so a late payment cannot end the promo.</li>
-        <li><strong>Mark the promo end date in your calendar.</strong> MBNA and Tangerine count the clock in statement periods from the transfer, so confirm the exact end date on your statement or offer terms.</li>
+        <li><strong>Mark the promo end date in your calendar.</strong> MBNA, Tangerine and BMO count the clock in statement periods, so confirm the exact end date on your statement or offer terms.</li>
     </ol>
 
-    <p>A transfer that uses half the new limit, which is CIBC’s own cap language, can also leave you with high utilization on that card. Utilization is a credit-score input, covered in the guide to <a href="/blog/credit-card-utilization-applications-credit-score-canada/">utilization and applications</a>. Opening the card is a new inquiry. If you are about to apply for a mortgage, weigh that before you apply. If your balance is bigger than any promo you can finish, the <a href="/blog/consumer-proposal-vs-bankruptcy-canada/">consumer proposal versus bankruptcy guide</a> covers the formal options.</p>
+    <p>A transfer that uses half the new limit, which is CIBC’s own cap language, can also leave that card close to its limit. Credit use against the limit is a credit-score input, covered in the guide to <a href="/blog/credit-card-utilization-applications-credit-score-canada/">credit use and applications</a>. Opening the card is a new inquiry. Weigh a mortgage application before you apply. When the balance is bigger than any promo you can finish, the <a href="/blog/consumer-proposal-vs-bankruptcy-canada/">consumer proposal versus bankruptcy guide</a> covers the formal options. When you need more months than a card promo gives you, compare a loan in <a href="/blog/balance-transfer-vs-consolidation-loan-canada/">balance transfer versus consolidation loan</a>.</p>
 
     <h2>Frequently asked questions</h2>
 
-    <h3>What is the best balance transfer card in Canada in 2026?</h3>
-    <p>The one whose clock is longer than your payoff, whose fee you have priced, and whose after-promo rate you have read. On the issuer pages checked October 30, 2026, CIBC Select and Scotiabank Value charge a 1 percent fee and fall back to 13.99 percent. MBNA True Line gives the longest 0 percent clock, 12 months, but charges 3 percent. In our $5,000 illustration, the 1 percent offers were cheaper at every payment level we tested.</p>
+    <h3>What is the best balance transfer credit card in Canada in 2026?</h3>
+    <p>The one whose clock is longer than your payoff, whose fee you have priced, and whose after-promo rate you have read. On issuer pages checked December 22, 2026, BMO Preferred Rate Mastercard lists the longest 0 percent window, 18 statement periods, with a 3 percent fee. CIBC Select Visa and Scotiabank Value Visa list a 1 percent fee on 10-month and 9-month 0 percent clocks. In the $5,000 illustration, the 1 percent offers cost less once the monthly payment was high enough to finish those shorter clocks.</p>
+
+    <h3>What is the longest 0 percent balance transfer offer in Canada right now?</h3>
+    <p>Among the issuer pages checked December 22, 2026, BMO Preferred Rate Mastercard lists 0 percent on balance transfers posted in the first 18 statement periods, with a 3 percent fee. MBNA True Line lists 12 statement periods. CIBC Select lists up to 10 months. Scotiabank Value lists 9 months.</p>
+
+    <h3>Which balance transfer card has the lowest fee?</h3>
+    <p>On the 0 percent offers checked December 22, 2026, CIBC Select Visa and Scotiabank Value Visa list a 1 percent transfer fee. Scotiabank’s minimum is $5. Tangerine also lists a 1 percent promotional fee, on a 1.95 percent promo. RBC’s introductory offer lists a $5 cash-advance fee per transaction, with a 1.9 percent rate for 10 months.</p>
 
     <h3>What is the CIBC Select Visa interest rate after the promo?</h3>
-    <p>CIBC’s summary of annual interest rates and fees (form 11995, October 2026) lists 13.99 percent for purchases and 13.99 percent for cash advances, balance transfers and convenience cheques on the CIBC Select Visa. Any transferred balance left after the 10 months moves to that rate.</p>
+    <p>CIBC’s summary of annual interest rates and fees (form 11995, current as of October 14, 2026) lists 13.99 percent for purchases and 13.99 percent for cash advances, balance transfers and convenience cheques on the CIBC Select Visa. Any transferred balance left after the 10 months moves to that rate.</p>
 
     <h3>Does MBNA charge 3 percent to transfer?</h3>
-    <p>Yes, per the legal text on the True Line product page checked October 30, 2026: a transaction fee equal to 3.00 percent of each balance transfer initiated with the application, with a minimum of $3.50. MBNA says rates and fees may vary by region, so read the fee line on the transfer screen before you confirm.</p>
+    <p>Yes. The legal text on the True Line product page checked December 22, 2026 states a transaction fee equal to 3.00 percent of each balance transfer initiated with the application, with a minimum of $3.50. MBNA says rates and fees may vary by region, so read the fee line on the transfer screen before you confirm.</p>
 
     <h3>Should I transfer a balance and keep spending on the new card?</h3>
-    <p>No. CIBC says the promo balance removes the grace period on new purchases unless the whole amount due is paid in full. New purchases can accrue interest immediately. Put spending on a card you pay in full.</p>
+    <p>CIBC says the promo balance removes the grace period on new purchases unless the whole amount due is paid in full. New purchases can accrue interest immediately. Put spending on a card you pay in full.</p>
 
     <h3>What happens if I miss a payment during the promo?</h3>
-    <p>It depends on the issuer’s terms. MBNA’s True Line legal text says a late minimum payment ends the promotional rate from the second statement period after it. CIBC’s rate summary says that if a required payment is late two or more times in any 12-month period, higher rates (25.99 or 27.99 percent) apply for at least 12 months. Automate at least the minimum.</p>
+    <p>The result depends on the issuer’s terms. MBNA’s True Line legal text says a late minimum payment ends the promotional rate from the second statement period after it. CIBC’s rate summary says that if a required payment is late two or more times in any 12-month period, higher rates (25.99 or 27.99 percent) apply for at least 12 months. The FCAC says a late payment can also cost you a promotional rate. Automate at least the minimum.</p>
 
     <h3>What if I cannot pay the balance off before the promo ends?</h3>
-    <p>Then the after-promo rate is the product. It is 13.99 percent on CIBC Select and Scotiabank Value, 17.99 percent on MBNA True Line and 22.95 percent on Tangerine Money-Back, per the issuer pages. A payment plan you can finish beats a promo you cannot.</p>
-
-    <h3>Does a balance transfer help my taxes?</h3>
-    <p>Personal credit-card interest is not a deduction. Moving it does not create a credit. The value is the interest you do not pay. Business interest is a different test and is not what these consumer offers are for.</p>
+    <p>Then the after-promo rate is the product. It is 15.99 percent on BMO Preferred Rate cash advances and balance transfers, 13.99 percent on CIBC Select and Scotiabank Value, 17.99 percent on MBNA True Line, 22.95 percent on Tangerine Money-Back and 14.99 percent on RBC Visa Classic Low Rate Option, per the issuer pages checked December 22, 2026. A payment plan you can finish beats a promo you cannot.</p>
 
     <h2>Sources</h2>
     <ul>
-        <li><a href="https://www.cibc.com/en/personal-banking/credit-cards/all-credit-cards/select-visa-card.html">CIBC Select Visa</a> (checked October 30, 2026)</li>
-        <li><a href="https://www.cibc.com/content/dam/cibc-public-assets/personal-banking/credit-cards/documents/cibc-creditcard-annual-interest-rate-fees-11995-en.pdf">CIBC summary of annual interest rates and fees (11995-2026/10)</a></li>
-        <li><a href="https://www.cibc.com/en/personal-banking/credit-cards/balance-transfers.html">CIBC: credit card balance transfers</a></li>
-        <li><a href="https://www.scotiabank.com/ca/en/personal/credit-cards/visa/value-card.html">Scotiabank Value Visa</a></li>
-        <li><a href="https://www.mbna.ca/en/credit-cards/low-interest/true-line-mastercard">MBNA True Line Mastercard</a></li>
-        <li><a href="https://www.tangerine.ca/en/products/spending/creditcard/money-back">Tangerine Money-Back Credit Card</a></li>
-        <li><a href="https://laws-lois.justice.gc.ca/eng/acts/B-1.01/section-627.35.html">Bank Act, section 627.35: allocation of payments</a></li>
-        <li><a href="https://www.rbcroyalbank.com/onlineservices/balancetransferinfo.html">RBC: balance transfer important information</a></li>
-        <li><a href="https://www.obsi.ca/en/news/posts/consumer-bulletin-things-to-consider-before-you-accept-a-balance-transfer-offer/">OBSI: things to consider before you accept a balance transfer offer</a></li>
-        <li><a href="https://www.canada.ca/en/financial-consumer-agency/services/credit-cards.html">FCAC: credit cards</a></li>
+        <li><a href="https://www.bmo.com/en-ca/main/personal/credit-cards/preferred-rate-mastercard/">BMO Preferred Rate Mastercard</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.bmo.com/popups/main/personal/credit-cards/terms-and-conditions-en/">BMO credit card offer terms and conditions</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.bmo.com/pdf/cost-of-borrowing-en.pdf">BMO important information about credit cards, valid November 2, 2026</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.bmo.com/en-ca/main/personal/credit-cards/balance-transfer/">BMO: credit card balance transfer</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.cibc.com/en/personal-banking/credit-cards/all-credit-cards/select-visa-card.html">CIBC Select Visa</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.cibc.com/content/dam/cibc-public-assets/personal-banking/credit-cards/documents/cibc-creditcard-annual-interest-rate-fees-11995-en.pdf">CIBC summary of annual interest rates and fees (11995-2026/10)</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.cibc.com/en/personal-banking/credit-cards/balance-transfers.html">CIBC: credit card balance transfers</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.scotiabank.com/ca/en/personal/credit-cards/visa/value-card.html">Scotiabank Value Visa</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.scotiabank.com/ca/en/personal/credit-cards/low-interest.html">Scotiabank low-interest credit cards</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.scotiabank.com/ca/en/personal/loans-lines/help-me-choose-payments/Value-Fee-Visa.html">Scotiabank Value Visa offer conditions</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.mbna.ca/en/credit-cards/low-interest/true-line-mastercard">MBNA True Line Mastercard</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.tangerine.ca/en/personal/spend/credit-cards/money-back-credit-card">Tangerine Money-Back Credit Card</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.rbcroyalbank.com/credit-cards/low-interest/rbc-visa-classic-low-rate.html">RBC Visa Classic Low Rate Option</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.td.com/ca/en/personal-banking/products/credit-cards/low-rate/low-rate-visa-card">TD Low Rate Visa</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/pay-off-credit-card.html">FCAC: paying off your credit card</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.canada.ca/en/financial-consumer-agency/services/credit-cards.html">FCAC: credit cards</a>, reviewed December 22, 2026</li>
+        <li><a href="https://www.obsi.ca/en/news/posts/consumer-bulletin-things-to-consider-before-you-accept-a-balance-transfer-offer/">OBSI: things to consider before you accept a balance transfer offer</a>, reviewed December 22, 2026</li>
+    </ul>
+
+    <h2>Related reading</h2>
+    <ul>
+        <li><a href="/blog/balance-transfer-vs-consolidation-loan-canada/">Balance transfer versus consolidation loan: which costs less?</a></li>
+        <li><a href="/blog/credit-card-grace-period-canada/">Credit card grace period: how the 21-day rule works</a></li>
+        <li><a href="/blog/credit-card-minimum-payment-canada/">Credit card minimum payments: rules and real payoff time</a></li>
+        <li><a href="/blog/best-credit-cards-canada/">Best credit cards in Canada by category</a></li>
     </ul>
 
     <div class="cta-section">
         <p><strong>The promo is a calendar. The fee is due whether you finish or not.</strong></p>
-        <p>Pay the transferred balance on a schedule you can see. The rest of the year’s tax is the 2026 tax guide, not a reason to carry a card balance.</p>
+        <p>Pay the transferred balance on a schedule you can see. The rest of the year’s tax is the 2026 tax guide.</p>
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
@@ -1988,11 +2070,11 @@ export const creditCardClusterPosts: CardPost[] = [
 
     <p><strong>Related:</strong> <a href="/blog/credit-card-grace-period-canada/">Credit card grace period: how the 21-day rule works</a> &middot; <a href="/blog/credit-card-minimum-payment-canada/">Credit card minimum payments: rules and real payoff time</a></p>
 
-    ${footer('September 27, 2026', 'October 30, 2026')}
+    ${footer('September 27, 2026', 'December 22, 2026')}
 
 </div>`
     ),
-    updated: '2026-10-30',
+    updated: '2026-12-22',
     youtubeId: '3YpljsPmKAw',
     youtubeTitle: 'Is the Longest 0% Balance Transfer the Best?',
     youtubeUploadDate: '2026-11-01T05:41:00-05:00',
