@@ -1,0 +1,38 @@
+{
+  "slug": "health-insurance-early-retirement-canada",
+  "title": "Health Insurance When You Retire Early in Canada",
+  "family": "core",
+  "category": "retirement",
+  "subcategory": "early-retirement",
+  "targetQuery": "health insurance early retirement canada",
+  "secondaryQueries": [
+    "convert group health benefits canada",
+    "trillium drug program",
+    "medical expense tax credit 2026"
+  ],
+  "infoGain": "OHIP, MSP, RAMQ, and AHCIP gaps before 65, set beside Trillium, Fair PharmaCare, RAMQ drug costs, the 2026 medical-expense ceiling of $2,890, and a labelled self-insure versus convert comparison.",
+  "ebook": "retirement-guide",
+  "money": false,
+  "offers": [],
+  "publishDate": "2026-12-23",
+  "agentChecks": {
+    "2a": {
+      "pass": true,
+      "by": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+      "on": "2026-12-23",
+      "note": "The paragraph after the hook answers the query, and each question H2 and FAQ opens with a direct answer."
+    },
+    "4a": {
+      "pass": true,
+      "by": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+      "on": "2026-12-23",
+      "note": "No invented quotes, first-person experience, tests, or reviewed-by claims. Examples are labelled."
+    },
+    "6a": {
+      "pass": true,
+      "by": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+      "on": "2026-12-23",
+      "note": "not a money page"
+    }
+  }
+}

@@ -1242,7 +1242,7 @@ export const insuranceClusterPosts: InsurancePost[] = [
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/ontario-auto-insurance-accident-benefits-changes/">Ontario auto insurance changes: which accident benefits became optional</a> &middot; <a href="/blog/direct-compensation-property-damage-ontario/">Direct compensation (DCPD) in Ontario: how your insurer pays</a> &middot; <a href="/blog/car-loan-vs-lease-canada/">Car loan versus lease: the total, not the payment</a></p>
+    <p><strong>Related:</strong> <a href="/blog/ontario-auto-insurance-accident-benefits-changes/">Ontario auto insurance changes: which accident benefits became optional</a> &middot; <a href="/blog/direct-compensation-property-damage-ontario/">Direct compensation (DCPD) in Ontario: how your insurer pays</a> &middot; <a href="/blog/car-loan-vs-lease-canada/">Car loan versus lease: the total, not the payment</a> &middot; <a href="/blog/winter-tire-discount-car-insurance-canada/">Winter tire discounts</a> &middot; <a href="/blog/at-fault-accident-car-insurance-canada/">Fault after a crash</a> &middot; <a href="/blog/comprehensive-vs-collision-car-insurance-canada/">Comprehensive versus collision</a></p>
 
     ${footer(published)}
 
@@ -1602,7 +1602,7 @@ export const insuranceClusterPosts: InsurancePost[] = [
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    <p><strong>Related:</strong> <a href="/blog/ontario-auto-insurance-accident-benefits-changes/">Ontario auto insurance changes: which accident benefits became optional</a> &middot; <a href="/blog/direct-compensation-property-damage-ontario/">Direct compensation (DCPD) in Ontario: how your insurer pays</a></p>
+    <p><strong>Related:</strong> <a href="/blog/ontario-auto-insurance-accident-benefits-changes/">Ontario auto insurance changes: which accident benefits became optional</a> &middot; <a href="/blog/direct-compensation-property-damage-ontario/">Direct compensation (DCPD) in Ontario: how your insurer pays</a> &middot; <a href="/blog/winter-tire-discount-car-insurance-canada/">Winter tire discounts</a> &middot; <a href="/blog/young-and-new-driver-car-insurance-canada/">Young and new driver insurance</a> &middot; <a href="/blog/gap-insurance-and-depreciation-waiver-canada/">Gap insurance versus OPCF 43</a></p>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about comparing Canadian auto insurance as of November 11, 2026. It is not a quote, a broker recommendation, or insurance or legal advice. Premiums, discounts, and mandatory coverages differ by province and insurer. Discount ranges quoted are Ontario regulator ranges, not promised savings. Read the declaration and the FSRA or public-insurer page for your province before you decline a benefit.</p>

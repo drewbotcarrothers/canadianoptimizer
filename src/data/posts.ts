@@ -44,6 +44,7 @@ import { batch20261219Posts } from './nov2026/batch-2026-12-19';
 import { batch20261220Posts } from './nov2026/batch-2026-12-20';
 import { batch20261221Posts } from './nov2026/batch-2026-12-21';
 import { batch20261222Posts } from './nov2026/batch-2026-12-22';
+import { batch20261223Posts } from './nov2026/batch-2026-12-23';
 import { batch20261205Posts } from './nov2026/batch-2026-12-05';
 import { batch20261206Posts } from './nov2026/batch-2026-12-06';
 
@@ -20074,7 +20075,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
 <a class="cta-button" href="https://canadianoptimizer.com/ebooks/">Get the Free Ebook →</a>
 </div>
 
-    <p><strong>Related:</strong> <a href="/blog/rrsp-at-death-canada/">What happens to your RRSP or RRIF when you die</a> &middot; <a href="/blog/executor-duties-canada/">Executor duties in Canada</a> &middot; <a href="/blog/power-of-attorney-canada-guide/">Power of attorney by province</a> &middot; <a href="/blog/joint-vs-individual-life-insurance-canada/">Joint vs individual life insurance: first-to-die, last-to-die, or two policies</a></p>
+    <p><strong>Related:</strong> <a href="/blog/rrsp-at-death-canada/">What happens to your RRSP or RRIF when you die</a> &middot; <a href="/blog/executor-duties-canada/">Executor duties in Canada</a> &middot; <a href="/blog/power-of-attorney-canada-guide/">Power of attorney by province</a> &middot; <a href="/blog/joint-vs-individual-life-insurance-canada/">Joint vs individual life insurance: first-to-die, last-to-die, or two policies</a> &middot; <a href="/blog/health-insurance-early-retirement-canada/">Health insurance when you retire early</a> &middot; <a href="/blog/coast-fire-and-barista-fire-canada/">Coast FIRE and Barista FIRE</a> &middot; <a href="/blog/cpp-dropout-years-early-retirement-canada/">How early retirement affects CPP</a></p>
 
 <div class="article-footer">
 <p><strong>Disclaimer:</strong> This guide is for informational purposes only and does not constitute financial, legal, or tax advice. Canadian retirement rules are complex and subject to change. Always consult with a qualified financial planner or tax professional before making major retirement decisions.</p>
@@ -27503,6 +27504,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
   ...batch20261220Posts,
   ...batch20261221Posts,
   ...batch20261222Posts,
+  ...batch20261223Posts,
   ...batch20261205Posts,
   ...batch20261206Posts,
 

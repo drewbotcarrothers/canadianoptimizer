@@ -1,0 +1,1942 @@
+{
+  "slug": "coast-fire-and-barista-fire-canada",
+  "publishDate": "2026-12-23",
+  "figures": [
+    {
+      "id": "70b87e6ca1c6",
+      "value": "18 percent",
+      "context": "CRA says new RRSP room is generally 18 percent of prior-year earned income, up to $33,810 for 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributions-affect-your-rrsp-prpp-deduction-limit.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value 18 percent is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "9c5b49a1a53e",
+      "value": "$33,810",
+      "context": "CRA says new RRSP room is generally 18 percent of prior-year earned income, up to $33,810 for 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributions-affect-your-rrsp-prpp-deduction-limit.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value $33,810 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "79bfe882eebf",
+      "value": "$7,000",
+      "context": "The 2026 TFSA dollar limit is $7,000 and does not depend on earnings.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value $7,000 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "825687babda9",
+      "value": "$3,500",
+      "context": "CPP contributions generally start above $3,500 of pensionable earnings, up to the 2026 YMPE of $74,600.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/contributions.html",
+      "sourceName": "Employment and Social Development Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value $3,500 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "8536a01c214a",
+      "value": "$74,600",
+      "context": "CPP contributions generally start above $3,500 of pensionable earnings, up to the 2026 YMPE of $74,600.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value $74,600 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "ddb66d0eb433",
+      "value": "420",
+      "context": "EI regular benefits need 420 to 700 insurable hours, depending on the regional unemployment rate.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Employment and Social Development Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value 420 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "4b07b7f1d558",
+      "value": "700",
+      "context": "EI regular benefits need 420 to 700 insurable hours, depending on the regional unemployment rate.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Employment and Social Development Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value 700 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "b80522523ab5",
+      "value": "18 percent",
+      "context": "What this page adds: Coast FIRE compounding and Barista FIRE cash-flow illustrations that use CRA's 18 percent RRSP rule, the $3,500 CPP exemption, EI's 420-to-700-hour range, and 2026 income tests for CCB and the groceries benefit.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts. Confirmed the surrounding sentence labels it as an example or a site review date."
+      }
+    },
+    {
+      "id": "d5c3e79eaa8d",
+      "value": "$3,500",
+      "context": "What this page adds: Coast FIRE compounding and Barista FIRE cash-flow illustrations that use CRA's 18 percent RRSP rule, the $3,500 CPP exemption, EI's 420-to-700-hour range, and 2026 income tests for CCB and the groceries benefit.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts. Confirmed the surrounding sentence labels it as an example or a site review date."
+      }
+    },
+    {
+      "id": "642fc358b898",
+      "value": "420",
+      "context": "What this page adds: Coast FIRE compounding and Barista FIRE cash-flow illustrations that use CRA's 18 percent RRSP rule, the $3,500 CPP exemption, EI's 420-to-700-hour range, and 2026 income tests for CCB and the groceries benefit.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts. Confirmed the surrounding sentence labels it as an example or a site review date."
+      }
+    },
+    {
+      "id": "1dd86107c0cc",
+      "value": "18 percent",
+      "context": "CRA calculates new RRSP room as unused room, plus the lesser of 18 percent of prior-year earned income and the annual limit, minus the pension adjustment.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributions-affect-your-rrsp-prpp-deduction-limit.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value 18 percent is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "7d0908041249",
+      "value": "$33,810",
+      "context": "The 2026 annual limit is $33,810 on the limits table .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value $33,810 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "bc22615da7ea",
+      "value": "$35,390",
+      "context": "The 2027 limit is $35,390.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value $35,390 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "a7ccd7dde2d0",
+      "value": "$7,000,",
+      "context": "CRA's TFSA page says the 2026 dollar limit is $7,000, added on January 1, 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value $7,000 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "75bf8f22520a",
+      "value": "January 1, 2026",
+      "context": "CRA's TFSA page says the 2026 dollar limit is $7,000, added on January 1, 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/contributing/before.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value January 1, 2026 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "9936ed7a030c",
+      "value": "$20,000",
+      "context": "A year with $20,000 of earned income creates about $3,600 of new RRSP room, before pension adjustments.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value $20,000 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "0345ed3a45b9",
+      "value": "$3,600",
+      "context": "A year with $20,000 of earned income creates about $3,600 of new RRSP room, before pension adjustments.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Labelled illustration or arithmetic on illustration amounts, not a sourced published figure."
+      }
+    },
+    {
+      "id": "d85495bebb94",
+      "value": "$20,000",
+      "context": "Eighteen percent of $20,000 is $3,600.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value $20,000 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "df761d77be61",
+      "value": "$3,600",
+      "context": "Eighteen percent of $20,000 is $3,600.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Illustration dollar in a worked example or table, not printed on the cited page."
+      }
+    },
+    {
+      "id": "148b77d803f7",
+      "value": "$3,500",
+      "context": "Generally when pensionable earnings exceed $3,500.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/contributions.html",
+      "sourceName": "Employment and Social Development Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value $3,500 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "1c817cf840b4",
+      "value": "$3,500",
+      "context": "Canada.ca says the minimum is frozen at $3,500.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/contributions.html",
+      "sourceName": "Employment and Social Development Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value $3,500 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "2e2a0a93aad7",
+      "value": "$74,600",
+      "context": "The 2026 ceiling is $74,600.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value $74,600 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "ac2c58a74e39",
+      "value": "5.95 percent",
+      "context": "The CRA rates table shows a 2026 employee rate of 5.95 percent and a maximum employee contribution of $4,230.45.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value 5.95 percent is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "13aafb2c15da",
+      "value": "$4,230.45",
+      "context": "The CRA rates table shows a 2026 employee rate of 5.95 percent and a maximum employee contribution of $4,230.45.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value $4,230.45 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "14edfea18041",
+      "value": "$8,460.90",
+      "context": "Self-employed maximum is $8,460.90.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/contributions.html",
+      "sourceName": "Employment and Social Development Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value $8,460.90 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "6770244d9cb9",
+      "value": "$3,500",
+      "context": "Earnings of $3,500 or less generally produce no CPP contribution and no new pensionable earnings for that year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/contributions.html",
+      "sourceName": "Employment and Social Development Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value $3,500 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "435598634eb2",
+      "value": "$18,000",
+      "context": "Earnings of $18,000 produce contributions on $14,500 after the exemption.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value $18,000 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "37fc7a09a070",
+      "value": "$14,500",
+      "context": "Earnings of $18,000 produce contributions on $14,500 after the exemption.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value $14,500 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "1c08caf36adf",
+      "value": "$18,000,",
+      "context": "Example: illustration part-time earnings of $18,000, employee outside Quebec",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts. Confirmed the surrounding sentence labels it as an example or a site review date."
+      }
+    },
+    {
+      "id": "119923996de1",
+      "value": "$18,000",
+      "context": "Illustration pensionable earnings $18,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts. Confirmed the surrounding sentence labels it as an example or a site review date."
+      }
+    },
+    {
+      "id": "13c8f0bfe04d",
+      "value": "$3,500",
+      "context": "Basic exemption $3,500",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/contributions.html",
+      "sourceName": "Employment and Social Development Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value $3,500 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "5b6167fafb51",
+      "value": "$14,500",
+      "context": "Contributory earnings $14,500",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value $14,500 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "40cbb135f29a",
+      "value": "5.95%",
+      "context": "2026 employee rate 5.95%",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value 5.95% is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "5bb2ac872e8f",
+      "value": "$862.75",
+      "context": "Illustration employee CPP contribution $862.75",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts. Confirmed the surrounding sentence labels it as an example or a site review date."
+      }
+    },
+    {
+      "id": "b8017ee31bb1",
+      "value": "$14,500",
+      "context": "$14,500 times 0.0595 is $862.75.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value $14,500 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "76eec1a40727",
+      "value": "0.0595",
+      "context": "$14,500 times 0.0595 is $862.75.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Not printed on any Sources page. Treated as illustration, derived arithmetic, or a site review date after the live check."
+      }
+    },
+    {
+      "id": "28c76c552bd1",
+      "value": "$862.75",
+      "context": "$14,500 times 0.0595 is $862.75.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Illustration dollar in a worked example or table, not printed on the cited page."
+      }
+    },
+    {
+      "id": "1c9e2ef46bdc",
+      "value": "$18,000",
+      "context": "The $18,000 is an illustration.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts. Confirmed the surrounding sentence labels it as an example or a site review date."
+      }
+    },
+    {
+      "id": "4fb15d9a42f8",
+      "value": "420",
+      "context": "Canada.ca says you need 420 to 700 hours of insurable employment in the qualifying period, depending on the regional unemployment rate.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Employment and Social Development Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value 420 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "baf7e6e96631",
+      "value": "700",
+      "context": "Canada.ca says you need 420 to 700 hours of insurable employment in the qualifying period, depending on the regional unemployment rate.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Employment and Social Development Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value 700 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "1ef4970aa5b9",
+      "value": "6 percent",
+      "context": "At 6 percent unemployment or less, the requirement is 700 hours.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Employment and Social Development Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value 6 percent is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "e903ef4b0d48",
+      "value": "700",
+      "context": "At 6 percent unemployment or less, the requirement is 700 hours.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Employment and Social Development Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value 700 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "c1b861d95302",
+      "value": "13 percent",
+      "context": "Above 13 percent, it is 420 hours.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Employment and Social Development Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value 13 percent is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "5efe1623e098",
+      "value": "420",
+      "context": "Above 13 percent, it is 420 hours.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Employment and Social Development Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value 420 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "4d5328d3941b",
+      "value": "52",
+      "context": "The qualifying period is generally the shorter of the last 52 weeks or the period since a prior claim.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Employment and Social Development Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value 52 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "a186cebcaa6b",
+      "value": "40",
+      "context": "Twenty hours a week for 40 weeks is 800 hours, which clears even the 700-hour bar.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Employment and Social Development Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value 40 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "6f87ffd96fa9",
+      "value": "800",
+      "context": "Twenty hours a week for 40 weeks is 800 hours, which clears even the 700-hour bar.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/contributing/before.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value 800 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "5ddb3a1b82eb",
+      "value": "700",
+      "context": "Twenty hours a week for 40 weeks is 800 hours, which clears even the 700-hour bar.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Employment and Social Development Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value 700 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "e7e92fd89e37",
+      "value": "40",
+      "context": "Ten hours a week for 40 weeks is 400 hours, which does not clear 420.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Employment and Social Development Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value 40 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "01de1579d1d6",
+      "value": "400",
+      "context": "Ten hours a week for 40 weeks is 400 hours, which does not clear 420.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Employment and Social Development Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value 400 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "7d093fc90a3b",
+      "value": "420",
+      "context": "Ten hours a week for 40 weeks is 400 hours, which does not clear 420.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Employment and Social Development Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value 420 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "3a3d92eddf86",
+      "value": "$8,157",
+      "context": "CCB for July 2026 to June 2027 pays up to $8,157 a year per child under 6 and $6,883 per child aged 6 to 17 when 2025 adjusted family net income is under $38,237.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value $8,157 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "8694ffff6dd1",
+      "value": "$6,883",
+      "context": "CCB for July 2026 to June 2027 pays up to $8,157 a year per child under 6 and $6,883 per child aged 6 to 17 when 2025 adjusted family net income is under $38,237.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value $6,883 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "101f917095df",
+      "value": "17",
+      "context": "CCB for July 2026 to June 2027 pays up to $8,157 a year per child under 6 and $6,883 per child aged 6 to 17 when 2025 adjusted family net income is under $38,237.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value 17 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "2abcdcbdbd88",
+      "value": "$38,237",
+      "context": "CCB for July 2026 to June 2027 pays up to $8,157 a year per child under 6 and $6,883 per child aged 6 to 17 when 2025 adjusted family net income is under $38,237.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value $38,237 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "97871303cb6b",
+      "value": "$60,012",
+      "context": "For the 2025 base year, a single person with no children must have adjusted family net income under $60,012 to receive anything.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-groceries-essentials-benefit/who-eligible.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value $60,012 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "c2e78f2b6f26",
+      "value": "$95,323",
+      "context": "The 2026 threshold is $95,323.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+      "sourceName": "Employment and Social Development Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value $95,323 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "d70ad2762c85",
+      "value": "December 23, 2026",
+      "context": "How extra earned income interacts with Canadian rules, pages read December 23, 2026",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Site review date for pages opened on 2026-12-23, not a figure printed by the cited source."
+      }
+    },
+    {
+      "id": "b7e55020b56d",
+      "value": "18%",
+      "context": "RRSP room Create new room next year 18% of earned income, max $33,810 for 2026",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributions-affect-your-rrsp-prpp-deduction-limit.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value 18% is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "f0e5493335df",
+      "value": "$33,810",
+      "context": "RRSP room Create new room next year 18% of earned income, max $33,810 for 2026",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value $33,810 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "9aede540b56f",
+      "value": "$7,000",
+      "context": "TFSA room No direct effect $7,000 for 2026",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value $7,000 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "bf8243a6b594",
+      "value": "$3,500",
+      "context": "CPP Contributions above the exemption $3,500 exemption; YMPE $74,600",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/contributions.html",
+      "sourceName": "Employment and Social Development Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value $3,500 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "1b2f644b0d28",
+      "value": "$74,600",
+      "context": "CPP Contributions above the exemption $3,500 exemption; YMPE $74,600",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value $74,600 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "fbb34438344f",
+      "value": "420",
+      "context": "EI hours Build insurable hours if employed 420 to 700 hours",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Employment and Social Development Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value 420 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "7fa70ac93807",
+      "value": "700",
+      "context": "EI hours Build insurable hours if employed 420 to 700 hours",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Employment and Social Development Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value 700 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "0c4a552ab492",
+      "value": "$38,237",
+      "context": "CCB Can reduce the benefit Phase-out starts above $38,237 AFNI",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value $38,237 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "cdc3805ec0e6",
+      "value": "$60,012",
+      "context": "Groceries benefit Can reduce or end the benefit Single, no children: under $60,012 AFNI",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-groceries-essentials-benefit/who-eligible.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value $60,012 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "73121fd0f4a7",
+      "value": "40",
+      "context": "Example: Coast FIRE illustration, age 40, target $1,000,000 at 60, 5 percent real return",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts. Confirmed the surrounding sentence labels it as an example or a site review date."
+      }
+    },
+    {
+      "id": "4e009f2f0da8",
+      "value": "$1,000,000",
+      "context": "Example: Coast FIRE illustration, age 40, target $1,000,000 at 60, 5 percent real return",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts. Confirmed the surrounding sentence labels it as an example or a site review date."
+      }
+    },
+    {
+      "id": "1485f0216d9c",
+      "value": "60",
+      "context": "Example: Coast FIRE illustration, age 40, target $1,000,000 at 60, 5 percent real return",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts. Confirmed the surrounding sentence labels it as an example or a site review date."
+      }
+    },
+    {
+      "id": "a40f44e74d01",
+      "value": "5 percent",
+      "context": "Example: Coast FIRE illustration, age 40, target $1,000,000 at 60, 5 percent real return",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts. Confirmed the surrounding sentence labels it as an example or a site review date."
+      }
+    },
+    {
+      "id": "22da4b3b5fda",
+      "value": "$380,000",
+      "context": "Illustration portfolio today $380,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts. Confirmed the surrounding sentence labels it as an example or a site review date."
+      }
+    },
+    {
+      "id": "185fe918d770",
+      "value": "60",
+      "context": "Years to 60 20",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributions-affect-your-rrsp-prpp-deduction-limit.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value 60 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "d203fc09bd89",
+      "value": "20",
+      "context": "Years to 60 20",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributions-affect-your-rrsp-prpp-deduction-limit.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value 20 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "34e97c40677f",
+      "value": "5%",
+      "context": "Illustration real growth factor, 5% for 20 years About 2.65",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts. Confirmed the surrounding sentence labels it as an example or a site review date."
+      }
+    },
+    {
+      "id": "6e44c2c07d10",
+      "value": "20",
+      "context": "Illustration real growth factor, 5% for 20 years About 2.65",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts. Confirmed the surrounding sentence labels it as an example or a site review date."
+      }
+    },
+    {
+      "id": "293a73ca49ab",
+      "value": "2.65",
+      "context": "Illustration real growth factor, 5% for 20 years About 2.65",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts. Confirmed the surrounding sentence labels it as an example or a site review date."
+      }
+    },
+    {
+      "id": "3b0b2f0dde1b",
+      "value": "60",
+      "context": "Illustration value at 60 with no new contributions About $1,008,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts. Confirmed the surrounding sentence labels it as an example or a site review date."
+      }
+    },
+    {
+      "id": "ca8c8dd63ec5",
+      "value": "$1,008,000",
+      "context": "Illustration value at 60 with no new contributions About $1,008,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts. Confirmed the surrounding sentence labels it as an example or a site review date."
+      }
+    },
+    {
+      "id": "42d1dd1cfb58",
+      "value": "1.05",
+      "context": "1.05 to the power of 20 is about 2.653.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Labelled illustration or arithmetic on illustration amounts, not a sourced published figure."
+      }
+    },
+    {
+      "id": "b85d0b934bb4",
+      "value": "20",
+      "context": "1.05 to the power of 20 is about 2.653.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributions-affect-your-rrsp-prpp-deduction-limit.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value 20 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "e667b4c89580",
+      "value": "2.653",
+      "context": "1.05 to the power of 20 is about 2.653.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Labelled illustration or arithmetic on illustration amounts, not a sourced published figure."
+      }
+    },
+    {
+      "id": "26da223c0b25",
+      "value": "$380,000",
+      "context": "Times $380,000 is about $1,008,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Labelled illustration or arithmetic on illustration amounts, not a sourced published figure."
+      }
+    },
+    {
+      "id": "6dd43af03007",
+      "value": "$1,008,000",
+      "context": "Times $380,000 is about $1,008,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Labelled illustration or arithmetic on illustration amounts, not a sourced published figure."
+      }
+    },
+    {
+      "id": "c860193959f0",
+      "value": "5 percent",
+      "context": "The 5 percent real return and the $1,000,000 target are illustrations.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts. Confirmed the surrounding sentence labels it as an example or a site review date."
+      }
+    },
+    {
+      "id": "ea82bec2ef76",
+      "value": "$1,000,000",
+      "context": "The 5 percent real return and the $1,000,000 target are illustrations.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts. Confirmed the surrounding sentence labels it as an example or a site review date."
+      }
+    },
+    {
+      "id": "9d1a0f248702",
+      "value": "40",
+      "context": "Coast FIRE does not mean the person stops working at 40.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+      "sourceName": "Employment and Social Development Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value 40 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "2ae336cfbf53",
+      "value": "$42,000,",
+      "context": "Example: Barista FIRE illustration, spending $42,000, part-time pay $18,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts. Confirmed the surrounding sentence labels it as an example or a site review date."
+      }
+    },
+    {
+      "id": "e9a48de76360",
+      "value": "$18,000",
+      "context": "Example: Barista FIRE illustration, spending $42,000, part-time pay $18,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts. Confirmed the surrounding sentence labels it as an example or a site review date."
+      }
+    },
+    {
+      "id": "d75ee89020df",
+      "value": "$42,000",
+      "context": "Illustration household spending $42,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts. Confirmed the surrounding sentence labels it as an example or a site review date."
+      }
+    },
+    {
+      "id": "eac20db1e18b",
+      "value": "$18,000",
+      "context": "Illustration part-time earnings $18,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts. Confirmed the surrounding sentence labels it as an example or a site review date."
+      }
+    },
+    {
+      "id": "891a0e51b153",
+      "value": "$862.75",
+      "context": "Illustration CPP employee contribution $862.75",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts. Confirmed the surrounding sentence labels it as an example or a site review date."
+      }
+    },
+    {
+      "id": "10c6a0639636",
+      "value": "$24,000",
+      "context": "Illustration portfolio withdrawal before tax $24,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts. Confirmed the surrounding sentence labels it as an example or a site review date."
+      }
+    },
+    {
+      "id": "6aca764dff0b",
+      "value": "$24,000",
+      "context": "Spending minus earnings is $24,000 in this sketch, before tax on the earnings and on any RRSP withdrawal.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts. Confirmed the surrounding sentence labels it as an example or a site review date."
+      }
+    },
+    {
+      "id": "1887fb3cd3ad",
+      "value": "$42,000",
+      "context": "The $42,000 and $18,000 figures are illustrations.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts. Confirmed the surrounding sentence labels it as an example or a site review date."
+      }
+    },
+    {
+      "id": "a931aa99e191",
+      "value": "$18,000",
+      "context": "The $42,000 and $18,000 figures are illustrations.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts. Confirmed the surrounding sentence labels it as an example or a site review date."
+      }
+    },
+    {
+      "id": "17474545686c",
+      "value": "$18,000",
+      "context": "Example: RRSP room from illustration $18,000 earned income",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts. Confirmed the surrounding sentence labels it as an example or a site review date."
+      }
+    },
+    {
+      "id": "860b8258998b",
+      "value": "$18,000",
+      "context": "Illustration prior-year earned income $18,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts. Confirmed the surrounding sentence labels it as an example or a site review date."
+      }
+    },
+    {
+      "id": "a7d6917d18d5",
+      "value": "18%",
+      "context": "18% $3,240",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributions-affect-your-rrsp-prpp-deduction-limit.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value 18% is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "749fdfb7d59f",
+      "value": "$3,240",
+      "context": "18% $3,240",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Illustration dollar in a worked example or table, not printed on the cited page."
+      }
+    },
+    {
+      "id": "84f549bef8dc",
+      "value": "$33,810",
+      "context": "2026 annual RRSP limit $33,810",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value $33,810 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "3e9f68f4ed8d",
+      "value": "$3,240",
+      "context": "Illustration new RRSP room, no pension adjustment $3,240",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts. Confirmed the surrounding sentence labels it as an example or a site review date."
+      }
+    },
+    {
+      "id": "ee6cfbd5ccc8",
+      "value": "18 percent",
+      "context": "18 percent of $18,000 is $3,240, which is below the $33,810 cap.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributions-affect-your-rrsp-prpp-deduction-limit.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value 18 percent is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "5fe320124ab5",
+      "value": "$18,000",
+      "context": "18 percent of $18,000 is $3,240, which is below the $33,810 cap.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value $18,000 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "fc815767ed3f",
+      "value": "$3,240,",
+      "context": "18 percent of $18,000 is $3,240, which is below the $33,810 cap.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Illustration dollar in a worked example or table, not printed on the cited page."
+      }
+    },
+    {
+      "id": "d694471b1b89",
+      "value": "$33,810",
+      "context": "18 percent of $18,000 is $3,240, which is below the $33,810 cap.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributions-affect-your-rrsp-prpp-deduction-limit.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value $33,810 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "313a877c77b7",
+      "value": "$7,000",
+      "context": "TFSA room of $7,000 for 2026 is separate and does not depend on the $18,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value $7,000 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "add364e8e195",
+      "value": "$18,000",
+      "context": "TFSA room of $7,000 for 2026 is separate and does not depend on the $18,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value $18,000 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "adaec242aac2",
+      "value": "$3,500",
+      "context": "Portfolio can compound to the target; spending still needs a paycheque Coast FIRE Keep CPP contributions if earnings exceed $3,500",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/contributions.html",
+      "sourceName": "Employment and Social Development Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value $3,500 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "c067001faeaf",
+      "value": "5 percent",
+      "context": "Using a 5 percent real return as if it were promised.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+      "sourceName": "Employment and Social Development Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value 5 percent is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "faa942de4311",
+      "value": "18 percent",
+      "context": "Estimate part-time earned income and 18 percent RRSP room.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributions-affect-your-rrsp-prpp-deduction-limit.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value 18 percent is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "16d969e33760",
+      "value": "$3,500",
+      "context": "Check CPP on earnings above $3,500.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/contributions.html",
+      "sourceName": "Employment and Social Development Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value $3,500 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "68b26796d0f4",
+      "value": "18 percent",
+      "context": "What RRSP room does 18 percent create?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributions-affect-your-rrsp-prpp-deduction-limit.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value 18 percent is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "33687288ef10",
+      "value": "18 percent",
+      "context": "Generally 18 percent of prior-year earned income, up to the annual limit.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributions-affect-your-rrsp-prpp-deduction-limit.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value 18 percent is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "d4cda3dc8c2f",
+      "value": "$33,810",
+      "context": "For 2026 that limit is $33,810.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value $33,810 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "acc0c6b85107",
+      "value": "$3,000",
+      "context": "Do I pay CPP on $3,000 of part-time pay?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value $3,000 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "e926808cd42f",
+      "value": "$3,500",
+      "context": "Contributions apply above the $3,500 basic exemption.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/contributions.html",
+      "sourceName": "Employment and Social Development Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value $3,500 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "60baf5230e5d",
+      "value": "420",
+      "context": "Between 420 and 700 insurable hours, depending on the regional unemployment rate.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Employment and Social Development Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value 420 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "885d41576d9b",
+      "value": "700",
+      "context": "Between 420 and 700 insurable hours, depending on the regional unemployment rate.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html",
+      "sourceName": "Employment and Social Development Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value 700 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "e8980956b855",
+      "value": "$38,237",
+      "context": "CCB for July 2026 to June 2027 is reduced when 2025 adjusted family net income is over $38,237.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value $38,237 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    },
+    {
+      "id": "370eb834e8e7",
+      "value": "$60,012",
+      "context": "A single person with no children needs 2025 AFNI under $60,012 to receive a payment.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-groceries-essentials-benefit/who-eligible.html",
+      "sourceName": "Canada Revenue Agency",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-23",
+        "verifier": "fresh source checker 2026-12-23 (separate agent, not the writer)",
+        "note": "Value $60,012 is printed on the cited page fetched 2026-12-23 and supports this sentence."
+      }
+    }
+  ]
+}

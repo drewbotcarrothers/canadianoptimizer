@@ -882,8 +882,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the early retirement guide, which covers bridge years, the effect on CPP and withdrawal order. The retire-at-55 guide tests a specific case with labelled spending scenarios, and the lifestyle guide covers purpose, health and staying connected.",
       "The retirement planning hub has the calculator to test your own numbers.",
     ],
-    decisions: ["How do I fund the years before pensions start?", "How does retiring early change my CPP?", "Can I retire at 55 on what I have?", "What will I do with my time?"],
-    startHere: ["early-retirement-fire-canada", "retire-at-55-one-million-canada", "how-to-enjoy-retirement"],
+    decisions: ["How do I fund the years before pensions start?", "How does retiring early change my CPP?", "Can I retire at 55 on what I have?", "What will I do with my time?", "How do zero-income years affect CPP?", "How do I manage sequence-of-returns risk?", "How do I bridge income before CPP and OAS?", "What health coverage replaces a group plan?", "How do Coast FIRE and Barista FIRE work in Canada?"],
+    startHere: ["early-retirement-fire-canada", "retire-at-55-one-million-canada", "cpp-dropout-years-early-retirement-canada", "bridging-early-retirement-before-cpp-oas-canada", "sequence-of-returns-risk-early-retirement-canada", "health-insurance-early-retirement-canada", "coast-fire-and-barista-fire-canada", "how-to-enjoy-retirement"],
   },
   "budgeting-saving/savings-gics-cash": {
     intro: [
@@ -1017,8 +1017,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the province-by-province guide, then how to lower your premium. Rules link to each province's insurer or regulator, and discount ranges come from the regulator's or insurer's own pages with the date checked.",
       "Province pages are added where each province's own rules and numbers justify a separate page.",
     ],
-    decisions: ["Is my province's system public or private?", "How can I lower my premium?", "Which Ontario accident benefits are still mandatory?", "How does direct compensation pay for car damage?", "Which discounts apply to me?", "Which deductible makes sense?"],
-    startHere: ["car-insurance-by-province-canada", "lower-car-insurance-canada", "ontario-auto-insurance-accident-benefits-changes", "direct-compensation-property-damage-ontario"],
+    decisions: ["Is my province's system public or private?", "How can I lower my premium?", "Which Ontario accident benefits are still mandatory?", "How does direct compensation pay for car damage?", "Which discounts apply to me?", "Which deductible makes sense?", "Does a winter-tire discount apply?", "How is fault decided after a crash?", "When should I drop collision or comprehensive?", "Do I need gap insurance or a depreciation waiver?", "How should a new driver be listed?"],
+    startHere: ["car-insurance-by-province-canada", "lower-car-insurance-canada", "winter-tire-discount-car-insurance-canada", "at-fault-accident-car-insurance-canada", "comprehensive-vs-collision-car-insurance-canada", "gap-insurance-and-depreciation-waiver-canada", "young-and-new-driver-car-insurance-canada", "ontario-auto-insurance-accident-benefits-changes", "direct-compensation-property-damage-ontario"],
   },
   "insurance/home-tenant": {
     intro: [
