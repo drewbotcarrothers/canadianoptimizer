@@ -6,8 +6,10 @@ const IBC = 'https://www.ibc.ca/insurance-basics/auto/types-of-auto-coverage';
 const FSRA = 'https://www.fsrao.ca/consumers/auto-insurance/purchasing-your-policy/how-save-auto-insurance';
 const SGI = 'https://sgi.sk.ca/basic-auto-damage-insurance';
 const ICBC = 'https://icbc.com/claims/crash-responsibility-fault/If-you-are-responsible';
+const ICBC_NOT = 'https://icbc.com/claims/crash-responsibility-fault/if-you-are-not-responsible';
+const MPI = 'https://www.mpi.mb.ca/basic-all-perils-coverage/';
 
-const disclaimer = `General education, not a quote or insurance advice. Coverage definitions are from the Insurance Bureau of Canada's types-of-auto-coverage page, read December 23, 2026. FSRA's note that collision or comprehensive may not be cost-effective on a vehicle worth less than $2,000 is from FSRA's savings page, read the same day. SGI's actual-cash-value wording and $700 passenger deductible are from SGI's basic damage page. ICBC's statement that Collision pays your repairs when you are responsible is from ICBC. Vehicle values, deductibles, and premiums in the examples are labelled illustrations unless a cited page prints them. Confirm the declaration, the lender's insurance clause, and a current actual-cash-value estimate before you drop a coverage.`;
+const disclaimer = `General education, not a quote or insurance advice. Coverage definitions are from the Insurance Bureau of Canada's types-of-auto-coverage page, read December 23, 2026. FSRA's note that collision or comprehensive may not be cost-effective on a vehicle worth less than $2,000 is from FSRA's savings page, read the same day. SGI's actual-cash-value wording and $700 passenger deductible are from SGI's basic damage page. ICBC's statement that Collision pays your repairs when you are responsible, and that Basic Vehicle Damage pays up to $200,000 when you are not responsible, are from ICBC. MPI's Basic all-perils wording is from MPI. Vehicle values, deductibles, and premiums in the examples are labelled illustrations unless a cited page prints them. Confirm the declaration, the lender's insurance clause, and a current actual-cash-value estimate before you drop a coverage.`;
 
 const content = `<div class="container">
 
@@ -137,7 +139,7 @@ const content = `<div class="container">
     </div>
 
     <h2 id="province">How do the provinces differ?</h2>
-    <p>The physical-damage names are similar. Who sells them is not. In B.C., ICBC Basic includes vehicle damage for a not-responsible crash up to $200,000, and Collision is optional for at-fault damage. In Saskatchewan, basic plate insurance already includes collision damage subject to the deductible. In Manitoba, basic Autopac includes all-perils style physical damage. In Ontario and Alberta, collision and comprehensive are optional add-ons to a private policy.</p>
+    <p>The physical-damage names are similar. Who sells them is not. In B.C., <a href="${ICBC_NOT}">ICBC</a> says Basic Vehicle Damage pays repairs up to $200,000 if you are not responsible for a crash in B.C., and Collision is optional for at-fault damage. In Saskatchewan, basic plate insurance already includes collision damage subject to the deductible. In Manitoba, <a href="${MPI}">MPI</a> says Basic all-perils coverage insures the vehicle against accidental loss or damage, including collision, upset, vandalism, theft, hail, and fire. In Ontario and Alberta, collision and comprehensive are optional add-ons to a private policy.</p>
     <p>That is why "drop collision" is not the same sentence in Regina and Toronto. In Saskatchewan you may be talking about an extension policy that lowers a deductible, not about deleting collision entirely. Read the public insurer's page for the plate, then the optional quote.</p>
     <p>Direct compensation in Ontario can pay your car when you are not at fault, even without collision, subject to the DCPD rules. Collision is what pays when you are at fault. Dropping collision in Ontario is a decision about at-fault and single-vehicle crashes, not about every crash.</p>
 
@@ -211,6 +213,8 @@ const content = `<div class="container">
         <li><a href="${FSRA}">FSRA: How to save on auto insurance</a>, $2,000 vehicle note and deductibles, reviewed December 23, 2026</li>
         <li><a href="${SGI}">SGI: Basic auto damage insurance</a>, actual cash value and $700 deductible, reviewed December 23, 2026</li>
         <li><a href="${ICBC}">ICBC: If you are responsible</a>, Collision coverage, reviewed December 23, 2026</li>
+        <li><a href="${ICBC_NOT}">ICBC: If you are not responsible</a>, Basic Vehicle Damage up to $200,000, reviewed December 23, 2026</li>
+        <li><a href="${MPI}">MPI: Basic all-perils coverage</a>, reviewed December 23, 2026</li>
     </ul>
 
     <h2>Related reading</h2>

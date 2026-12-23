@@ -118,7 +118,7 @@ const content = `<div class="container">
     </div>
 
     <h2 id="examples">What do labelled premium examples look like?</h2>
-    <p>They look like arithmetic on an illustration premium, not like a promised saving. FSRA does not print a 2026 winter-tire percentage. The examples below use illustration discounts of 2 percent and 5 percent only to show the multiplication. Those percentages are not a quote and are not a current FSRA average.</p>
+    <p>They look like arithmetic on an illustration premium, not like a promised saving. FSRA does not print a 2026 winter-tire percentage. The Ontario example below uses an illustration discount of 3 percent only to show the multiplication. That percentage is not a quote and is not a current FSRA average.</p>
 
     <div class="example-box">
         <strong>Example: Ontario driver, illustration premium $1,800, illustration discount 3 percent</strong>

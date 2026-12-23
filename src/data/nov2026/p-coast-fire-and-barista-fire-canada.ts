@@ -10,6 +10,7 @@ const RATES = 'https://www.canada.ca/en/revenue-agency/services/tax/businesses/t
 const EI = 'https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html';
 const CCB = 'https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html';
 const CGEB = 'https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-groceries-essentials-benefit/who-eligible.html';
+const CGEB_HOME = 'https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-groceries-essentials-benefit.html';
 const OAS = 'https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html';
 
 const disclaimer = `General education, not tax, benefits or investment advice. RRSP 18 percent room, the 2026 RRSP limit of $33,810, the 2026 TFSA limit of $7,000, and CPP ceilings are from CRA and Canada.ca pages read December 23, 2026. EI hours of 420 to 700 are from the EI eligibility page. CCB amounts for July 2026 to June 2027 and Canada Groceries and Essentials Benefit thresholds are from CRA pages. The 2026 OAS recovery threshold is $95,323. Compounding and cash-flow figures in the examples are labelled illustrations, including the 5 percent real-return assumption. They are not a forecast. Confirm CRA, Service Canada, and the EI region table before you change work hours.`;
@@ -82,7 +83,7 @@ const content = `<div class="container">
 
     <h2 id="benefits">Which benefits shrink when Barista income rises?</h2>
     <p>Income-tested benefits. <a href="${CCB}">CCB</a> for July 2026 to June 2027 pays up to $8,157 a year per child under 6 and $6,883 per child aged 6 to 17 when 2025 adjusted family net income is under $38,237. Above that, the benefit is reduced. A parent who adds part-time earnings can raise family net income and lower next July's CCB.</p>
-    <p><a href="${CGEB}">The Canada Groceries and Essentials Benefit</a>, which replaced the GST/HST credit as of July 2026, is also income-tested. For the 2025 base year, a single person with no children must have adjusted family net income under $60,012 to receive anything. Part-time earnings can cross that line.</p>
+    <p><a href="${CGEB_HOME}">The Canada Groceries and Essentials Benefit</a> replaced the GST/HST credit in July 2026. <a href="${CGEB}">The eligibility page</a> is income-tested. For the 2025 base year, a single person with no children must have adjusted family net income under $60,012 to receive anything. Part-time earnings can cross that line.</p>
     <p>Once OAS starts, <a href="${OAS}">recovery tax</a> uses net income. The 2026 threshold is $95,323. Barista income plus RRSP withdrawals can approach that line in later years. GIS is even more tightly income-tested and is usually incompatible with meaningful employment income. Model the benefit year, which often uses last year's tax return.</p>
 
     <div class="table-wrapper">
@@ -211,7 +212,8 @@ const content = `<div class="container">
         <li><a href="${RATES}">CRA: CPP contribution rates</a>, 2026 employee rate 5.95 percent, reviewed December 23, 2026</li>
         <li><a href="${EI}">Canada.ca: EI regular benefits eligibility</a>, 420 to 700 hours, reviewed December 23, 2026</li>
         <li><a href="${CCB}">CRA: Canada Child Benefit amounts</a>, July 2026 to June 2027, reviewed December 23, 2026</li>
-        <li><a href="${CGEB}">CRA: Canada Groceries and Essentials Benefit eligibility</a>, reviewed December 23, 2026</li>
+        <li><a href="${CGEB_HOME}">CRA: Canada Groceries and Essentials Benefit</a>, replaced the GST/HST credit in July 2026, reviewed December 23, 2026</li>
+        <li><a href="${CGEB}">CRA: Canada Groceries and Essentials Benefit eligibility</a>, 2025 base-year threshold $60,012 for a single person with no children, reviewed December 23, 2026</li>
         <li><a href="${OAS}">Canada.ca: OAS recovery tax</a>, 2026 threshold $95,323, reviewed December 23, 2026</li>
     </ul>
 

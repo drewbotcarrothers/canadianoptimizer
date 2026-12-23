@@ -9,6 +9,7 @@ const MSP = 'https://www2.gov.bc.ca/gov/content/health/health-drug-coverage/msp/
 const MSP_NOT = 'https://www2.gov.bc.ca/gov/content/health/health-drug-coverage/msp/bc-residents/benefits/services-not-covered-by-msp';
 const FPC = 'https://www2.gov.bc.ca/gov/content/health/health-drug-coverage/pharmacare-for-bc-residents/who-we-cover/fair-pharmacare-plan';
 const RAMQ = 'https://www.ramq.gouv.qc.ca/en/citizens/health-insurance/obtain-information-covered-services';
+const RAMQ_DRUG = 'https://www.ramq.gouv.qc.ca/en/citizens/prescription-drug-insurance';
 const RAMQ_RX = 'https://www.ramq.gouv.qc.ca/en/citizens/prescription-drug-insurance/amount-pay-prescription-drugs';
 const AHCIP = 'https://www.alberta.ca/ahcip-what-is-covered';
 const METC = 'https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html';
@@ -16,7 +17,7 @@ const METC_LINE = 'https://www.canada.ca/en/revenue-agency/services/tax/individu
 const SUN = 'https://www.sunlife.ca/en/choices/leaving-group-benefits/';
 const CLHIA = 'https://edge.sitecorecloud.io/canadianlif6db0-clhiae7ca-prodc652-d83e/media/Project/CLHIA/CLHIA/Documents/Public/Guidelines/en/2026-G3-Guideline-EN-Public.pdf';
 
-const disclaimer = `General education, not medical, insurance or tax advice. OHIP, Ontario Drug Benefit, Trillium, MSP, Fair PharmaCare, RAMQ, and AHCIP points are from those program pages, read December 23, 2026. RAMQ public-plan deductible and co-insurance figures are for July 1, 2026 to June 30, 2027. The 2026 medical-expense ceiling of $2,890 is from the CRA indexation chart dated December 14, 2026. Sun Life's 60-day health conversion window is that insurer's published rule, not a national statute. CLHIA Guideline G3 describes a 31-day life-insurance conversion. Premiums and out-of-pocket costs in the examples are labelled illustrations. Confirm the provincial page, the group booklet, and the conversion deadline before you cancel coverage.`;
+const disclaimer = `General education, not medical, insurance or tax advice. OHIP, Ontario Drug Benefit, Trillium, MSP, Fair PharmaCare, RAMQ, and AHCIP points are from those program pages, read December 23, 2026. RAMQ public-plan deductible and co-insurance figures are for July 1, 2026 to June 30, 2027. Quebec's duty to hold prescription-drug coverage is from RAMQ's prescription-drug page. The 2026 medical-expense ceiling of $2,890 is from the CRA indexation chart dated December 14, 2026. Sun Life's 60-day health conversion window is that insurer's published rule, not a national statute. CLHIA Guideline G3 describes a 31-day life-insurance conversion. Premiums and out-of-pocket costs in the examples are labelled illustrations. Confirm the provincial page, the group booklet, and the conversion deadline before you cancel coverage.`;
 
 const content = `<div class="container">
 
@@ -54,8 +55,8 @@ const content = `<div class="container">
     <h2 id="public">What does a provincial health plan still cover if you retire at 55?</h2>
     <p>Medically necessary physician and hospital care, if you remain eligible. The gaps are the services a workplace plan usually paid. <a href="${OHIP}">OHIP</a>, updated November 9, 2026, covers doctor visits, hospital stays, medically necessary lab tests, and some other listed services. It does not cover prescription drugs outside hospital, dental care in a dentist's office, eyeglasses, or most services from non-physicians.</p>
     <p><a href="${MSP}">B.C. MSP</a> pays medically required physician and midwife services, hospital dental surgery, and diagnostic services. <a href="${MSP_NOT}">MSP's not-covered list</a> includes routine dental, routine eye exams for ages 19 to 64, eyeglasses, prescription drugs, and psychologist services. PharmaCare is the drug program, separate from MSP.</p>
-    <p><a href="${RAMQ}">RAMQ</a> covers medically necessary medical services from participating professionals. It lists acupuncture, chiropractic, and cosmetic services among non-covered examples. Prescription drugs are a separate RAMQ plan, and Quebec residents generally must have drug coverage.</p>
-    <p><a href="${AHCIP}">AHCIP</a> covers medically necessary physician services and hospital care. Alberta.ca says residents often need supplementary insurance for prescription drugs, dental, and vision. Partial optometry coverage applies to children 18 and under and seniors 65 and over, not to a 55-year-old retiree without a listed medical condition.</p>
+    <p><a href="${RAMQ}">RAMQ</a> covers medically necessary medical services from participating professionals. It lists acupuncture, chiropractic, and cosmetic services among non-covered examples. Prescription drugs are a separate RAMQ plan. <a href="${RAMQ_DRUG}">RAMQ's prescription-drug page</a> says everyone who has taken up residence in Quebec permanently must have prescription drug insurance coverage.</p>
+    <p><a href="${AHCIP}">AHCIP</a> covers medically necessary physician services and hospital care. Alberta.ca lists prescription drugs provided in non-hospital settings, routine dental care, and eyeglasses among services not covered. Partial optometry coverage applies to children 18 and under and seniors 65 and over, not to a 55-year-old retiree without a listed medical condition.</p>
 
     <div class="table-wrapper">
         <table>
@@ -192,6 +193,7 @@ const content = `<div class="container">
         <li><a href="${MSP_NOT}">gov.bc.ca: Services not covered by MSP</a>, reviewed December 23, 2026</li>
         <li><a href="${FPC}">gov.bc.ca: Fair PharmaCare</a>, updated December 14, 2026, reviewed December 23, 2026</li>
         <li><a href="${RAMQ}">RAMQ: Covered services</a>, reviewed December 23, 2026</li>
+        <li><a href="${RAMQ_DRUG}">RAMQ: Prescription drug insurance</a>, compulsory coverage for permanent residents, reviewed December 23, 2026</li>
         <li><a href="${RAMQ_RX}">RAMQ: Amount to pay for prescription drugs</a>, July 1, 2026 to June 30, 2027, reviewed December 23, 2026</li>
         <li><a href="${AHCIP}">Alberta.ca: AHCIP what is covered</a>, reviewed December 23, 2026</li>
         <li><a href="${METC}">CRA: Indexation adjustment</a>, 2026 METC ceiling $2,890, dated December 14, 2026, reviewed December 23, 2026</li>

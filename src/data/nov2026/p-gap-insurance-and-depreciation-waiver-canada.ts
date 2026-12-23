@@ -4,7 +4,7 @@ const D = '2026-12-23';
 const HUB = '/category/insurance/auto-insurance/';
 const OPCF = 'https://www.fsrao.ca/opcf-43-removing-depreciation-deduction';
 const FORM = 'https://www.fsrao.ca/media/14976/download';
-const FORMS = 'https://www.fsrao.ca/industry/auto-insurance/forms-auto-insurance/automobile-insurance-policy-oap-1-forms';
+const FORMS = 'https://www.fsrao.ca/opcf-43a-removing-depreciation-deduction-specified-lessees';
 const SEF = 'https://www.alberta.ca/system/files/custom_downloaded_images/insurance-automobile-endorsement-sef-43r.pdf';
 const SEFL = 'https://www.alberta.ca/system/files/custom_downloaded_images/insurance-automobile-endorsement-sef-43r%28l%29.pdf';
 const AB = 'https://www.alberta.ca/automobile-insurance';
@@ -57,7 +57,7 @@ const content = `<div class="container">
     <p>It removes the insurer's right to deduct depreciation, then caps the payment. <a href="${OPCF}">FSRA's OPCF 43 page</a>, last updated February 1, 2026, says the endorsement removes the insurer's right to deduct depreciation in the event of a total loss. Form AF-074 is the approved form.</p>
     <p><a href="${FORM}">The 2026 OPCF 43 form</a> says the most the insurer will pay is the lowest of three amounts, including taxes: the actual purchase price of the automobile and its equipment; the manufacturer's suggested list price on the original purchase date; or the cost of replacing the automobile with a new automobile of the same make and model, similarly equipped. The deductible on the certificate still applies.</p>
     <p>If a Direct Compensation property-damage payment is less than the OPCF 43 amount, and you have not elected out of DCPD, the endorsement can pay the difference, but only if you have All Perils or Collision or Upset. The DCPD deductible is not included in that top-up. Read that paragraph on the form before you assume DCPD alone pays replacement cost.</p>
-    <p><a href="${FORMS}">FSRA's OAP 1 forms page</a> also lists OPCF 43A, Removing Depreciation Deduction for Specified Lessee(s). A lease needs the lessee form, not the owner form.</p>
+    <p><a href="${FORMS}">FSRA's OPCF 43A page</a>, last updated February 1, 2026, is the specified-lessee form, Removing Depreciation Deduction for Specified Lessee(s). A lease needs the lessee form, not the owner form.</p>
 
     <h2 id="gap">How is dealer gap insurance different?</h2>
     <p>Gap insurance looks at the loan or lease. OPCF 43 looks at the car. Gap is usually sold by a dealer, a lender, or a separate insurer. It is designed to pay the difference between the auto insurer's settlement and the amount required to discharge the finance contract, subject to its own caps and exclusions.</p>
@@ -197,7 +197,7 @@ const content = `<div class="container">
     <ul>
         <li><a href="${OPCF}">FSRA: OPCF 43 Removing Depreciation Deduction</a>, last update February 1, 2026, reviewed December 23, 2026</li>
         <li><a href="${FORM}">FSRA form AF-074E (2026), OPCF 43</a>, reviewed December 23, 2026</li>
-        <li><a href="${FORMS}">FSRA: Automobile Insurance Policy (OAP 1) forms, including OPCF 43A</a>, reviewed December 23, 2026</li>
+        <li><a href="${FORMS}">FSRA: OPCF 43A Removing Depreciation Deduction for Specified Lessee(s)</a>, last update February 1, 2026, reviewed December 23, 2026</li>
         <li><a href="${SEF}">Alberta SEF 43R Limited Waiver of Depreciation</a>, effective January 1, 2022, reviewed December 23, 2026</li>
         <li><a href="${SEFL}">Alberta SEF 43R(L) Specified Lessee waiver</a>, effective January 1, 2022, reviewed December 23, 2026</li>
         <li><a href="${AB}">Alberta.ca: Automobile insurance endorsements</a>, reviewed December 23, 2026</li>

@@ -1,0 +1,55 @@
+54 checks, 0 failed
+  OK winter 3% of 1800: got 54.0 want 54
+  OK winter after discount: got 1746 want 1746
+  OK hail 4800-500: got 4300 want 4300
+  OK 2000-1000 claim: got 1000 want 1000
+  OK years 1000/420: got 2.4 want 2.4
+  OK theft 18000-500: got 17500 want 17500
+  OK years 17500/280: got 62.5 want 62.5
+  OK opcf cap lowest: got 45200 want 45200
+  OK opcf cheque: got 44200 want 44200
+  OK acv cheque: got 35500 want 35500
+  OK acv shortfall: got 6300 want 6300
+  OK opcf leftover: got 2400 want 2400
+  OK neg equity hole: got 5300 want 5300
+  OK occasional add-on: got 550 want 550
+  OK occasional vs separate: got 2350 want 2350
+  OK g2 10% of 3600: got 360.0 want 360
+  OK g2 after: got 3240 want 3240
+  OK 60 months: got 504 want 504
+  OK 65 months: got 564 want 564
+  OK 17% of 504: got 86 want 86
+  OK 17% of 564: got 96 want 96
+  OK 900 at 60: got 576.0 want 576
+  OK 900 at 70: got 1278.0 want 1278
+  OK path A y1: got 760000 want 760000
+  OK path A y2 before spend: got 912000 want 912000
+  OK path B y1: got 1160000 want 1160000
+  OK path B y2 before spend: got 928000 want 928000
+  OK oas annual: got 9150.0 want 9150
+  OK spend left: got 38850 want 38850
+  OK two-year buffer: got 80000 want 80000
+  OK rrsp above BPA: got 3548 want 3548
+  OK bridge 55 sums to 46000: got 46000 want 46000
+  OK bridge 56 sums to 46000: got 46000 want 46000
+  OK bridge 57 sums to 46000: got 46000 want 46000
+  OK bridge 58 sums to 46000: got 46000 want 46000
+  OK bridge 59 sums to 46000: got 46000 want 46000
+  OK bridge 60 sums to 46000: got 46000 want 46000
+  OK bridge 61 sums to 46000: got 46000 want 46000
+  OK bridge 62 sums to 46000: got 46000 want 46000
+  OK bridge 63 sums to 46000: got 46000 want 46000
+  OK bridge 64 sums to 46000: got 46000 want 46000
+  OK 3% of 50000: got 1500.0 want 1500
+  OK metc above: got 2500 want 2500
+  OK self insure cash: got 4200 want 4200
+  OK ramq 60 example: got 32.88 want 32.88
+  OK cpp contributory: got 14500 want 14500
+  OK cpp employee: got 862.75 want 862.75
+  OK rrsp 18% of 20000: got 3600.0 want 3600
+  OK rrsp 18% of 18000: got 3240.0 want 3240
+  OK ei 20h*40w: got 800 want 800
+  OK ei 10h*40w: got 400 want 400
+  OK coast growth: got 2.653 want 2.653
+  OK coast value: got 1008253 want 1008253
+  OK barista withdrawal: got 24000 want 24000

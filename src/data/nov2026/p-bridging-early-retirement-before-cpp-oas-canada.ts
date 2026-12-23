@@ -11,6 +11,7 @@ const CPP_AMT = 'https://www.canada.ca/en/services/benefits/publicpensions/cpp/a
 const TFSA = 'https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html';
 const RRSP = 'https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributions-affect-your-rrsp-prpp-deduction-limit.html';
 const INDEX = 'https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html';
+const RATES = 'https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html';
 
 const disclaimer = `General education, not tax or pension advice. OAS eligibility, the 40-year full-pension rule, October to December 2026 payment amounts, and recovery-tax thresholds are from Canada.ca pages read December 23, 2026. The 2026 OAS recovery threshold of $95,323 is from the recovery-tax table and the CRA indexation chart dated 2026-12-14. CPP start-age adjustments and the January 2026 maximum are from Canada.ca. TFSA and RRSP limits are from the CRA limits table. Bridge-table dollars are labelled illustrations. Workplace bridge benefits vary by plan. Confirm Service Canada, the CRA, and the pension administrator before you set a withdrawal order.`;
 
@@ -78,7 +79,7 @@ const content = `<div class="container">
     <p><a href="${TFSA}">CRA's limits table</a> lists a 2026 TFSA dollar limit of $7,000 and a 2027 limit of $7,500. <a href="${RRSP}">The RRSP deduction-limit page</a> says new room is generally 18 percent of prior-year earned income, up to the annual limit, which is $33,810 for 2026. Bridge years with no earned income generally create no new RRSP room.</p>
 
     <h2 id="tax">How do brackets and credits change a bridge withdrawal?</h2>
-    <p>Each taxable dollar stacks on other taxable income. The CRA indexation chart lists 2026 federal brackets starting at 14 percent up to $58,523, then 20.5 percent, 26 percent, 29 percent, and 33 percent. Provincial tax sits on top. This page does not reprint every provincial bracket. Use the province of residence for the year.</p>
+    <p>Each taxable dollar stacks on other taxable income. <a href="${RATES}">The CRA 2026 federal rates page</a> taxes income from $0 to $58,523 at 14 percent, then 20.5 percent, 26 percent, 29 percent, and 33 percent. Provincial tax sits on top. This page does not reprint every provincial bracket. Use the province of residence for the year.</p>
     <p>The basic personal amount for 2026 is up to $16,452 on that chart, with a smaller amount at high income. A bridge year with only a modest RRSP withdrawal can be lightly taxed. A bridge year that also includes a pension, consulting income, or a large RRSP withdrawal can jump a bracket. Spreading RRSP withdrawals across several low years is the usual reason to start them before 65.</p>
     <p>Age 65 adds the age amount and pension-income splitting for eligible pension income. CPP is not eligible for splitting. RRIF income at 65 can be. That is one reason some people convert part of an RRSP at 65 even if they do not need the cash. The conversion deadline remains the year you turn 71.</p>
 
@@ -181,6 +182,7 @@ const content = `<div class="container">
         <li><a href="${OAS_PAY}">Canada.ca: OAS payment amounts</a>, October to December 2026, reviewed December 23, 2026</li>
         <li><a href="${OAS_REC}">Canada.ca: OAS recovery tax</a>, 2026 threshold $95,323, reviewed December 23, 2026</li>
         <li><a href="${INDEX}">CRA: Indexation adjustment</a>, dated December 14, 2026, reviewed December 23, 2026</li>
+        <li><a href="${RATES}">CRA: Current year tax rates and income brackets (2026)</a>, 14 percent up to $58,523, reviewed December 23, 2026</li>
         <li><a href="${CPP_START}">Canada.ca: When to start CPP</a>, reviewed December 23, 2026</li>
         <li><a href="${CPP_AMT}">Canada.ca: CPP amount</a>, reviewed December 23, 2026</li>
         <li><a href="${TFSA}">CRA: TFSA, RRSP, YMPE limits</a>, reviewed December 23, 2026</li>
