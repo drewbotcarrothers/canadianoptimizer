@@ -219,7 +219,7 @@ export const oct2026RetirementPosts = [
     <p>Three percent after inflation, every year, including the first year. A real sequence that is weak at the start, while you are withdrawing $60,000 or $80,000, breaks these plans sooner than the table. The table is the calm path. It is the one you should be able to survive a worse path than, not the one you should spend up to.</p>
 
     <h3>Where do OAS clawbacks fit?</h3>
-    <p>They fit on the person's net income, not on the couple's combined mood. The July 2026 to June 2027 recovery starts at $93,454 of 2025 net world income. An RRSP withdrawal counts. A TFSA withdrawal does not. If the only way to fund $80,000 is a large RRSP withdrawal, run the recovery tax before you call the OAS column income.</p>
+    <p>They fit on the person's net income, not on the couple's combined mood. The July 2026 to June 2027 recovery starts at $93,454 of 2025 net world income. An RRSP withdrawal counts. A TFSA withdrawal does not. If the only way to fund $80,000 is a large RRSP withdrawal, run the recovery tax before you call the OAS column income. The bridge years before CPP and OAS are <a href="/blog/bridging-early-retirement-before-cpp-oas-canada/">the bridging guide</a>. Health coverage after a group plan ends is <a href="/blog/health-insurance-early-retirement-canada/">health insurance in early retirement</a>. Part-time work that shrinks withdrawals is <a href="/blog/coast-fire-and-barista-fire-canada/">Coast FIRE and Barista FIRE</a>.</p>
 
     <h2>Sources</h2>
     <ul>

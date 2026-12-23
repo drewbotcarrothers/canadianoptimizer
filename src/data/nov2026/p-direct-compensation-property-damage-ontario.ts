@@ -152,6 +152,9 @@ const content = `<div class="container">
         <li><a href="/blog/insurance-shopping-without-over-insuring-canada/">Shopping without over-insuring</a> — self-insuring a loss you can pay.</li>
         <li><a href="/blog/canadian-insurance-planning-guide/">Insurance planning guide</a> — which contract pays which loss.</li>
         <li><a href="/blog/disability-insurance-canada-guide/">Disability insurance</a> — income after an injury, which direct compensation does not replace.</li>
+        <li><a href="/blog/at-fault-accident-car-insurance-canada/">Fault determination after a crash</a> — Ontario rules beside Quebec, B.C., Saskatchewan, and Manitoba.</li>
+        <li><a href="/blog/comprehensive-vs-collision-car-insurance-canada/">Comprehensive versus collision</a> — what pays when direct compensation does not.</li>
+        <li><a href="/blog/gap-insurance-and-depreciation-waiver-canada/">Gap insurance versus OPCF 43</a> — the total-loss cheque on a newer car.</li>
     </ul>
 
     <div class="cta-section">

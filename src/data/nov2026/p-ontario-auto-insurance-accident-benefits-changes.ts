@@ -184,6 +184,8 @@ const content = `<div class="container">
         <li><a href="/blog/insurance-shopping-without-over-insuring-canada/">Shopping without over-insuring</a> — when a second policy pays the same loss.</li>
         <li><a href="/blog/private-health-dental-insurance-canada/">Private health and dental insurance</a> — workplace health coverage is not section 61.</li>
         <li><a href="/blog/canadian-insurance-planning-guide/">Insurance planning guide</a> — the order of the household's policies.</li>
+        <li><a href="/blog/at-fault-accident-car-insurance-canada/">Fault determination after a crash</a> — who pays for the car, separate from accident benefits.</li>
+        <li><a href="/blog/young-and-new-driver-car-insurance-canada/">Young and new driver insurance</a> — listing the driver who actually drives most.</li>
     </ul>
 
     <div class="cta-section">

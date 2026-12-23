@@ -1,0 +1,2742 @@
+{
+  "slug": "bridging-early-retirement-before-cpp-oas-canada",
+  "publishDate": "2026-12-23",
+  "figures": [
+    {
+      "id": "a377af52bd46",
+      "value": "60",
+      "context": "CPP can start at 60.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "9420aa70d4d3",
+      "value": "65",
+      "context": "OAS cannot start before 65.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/eligibility.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "1e924ca9cfcb",
+      "value": "40",
+      "context": "A full OAS pension generally needs 40 years of Canadian residence after 18.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "c3503b91b399",
+      "value": "18",
+      "context": "A full OAS pension generally needs 40 years of Canadian residence after 18.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "21b2fc9813a1",
+      "value": "65",
+      "context": "Canada.ca says OAS requires age 65, and a full pension generally needs 40 years of residence after 18.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "b14a1ab48745",
+      "value": "40",
+      "context": "Canada.ca says OAS requires age 65, and a full pension generally needs 40 years of residence after 18.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "d3e37a9c5090",
+      "value": "18",
+      "context": "Canada.ca says OAS requires age 65, and a full pension generally needs 40 years of residence after 18.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "579345ff1309",
+      "value": "40",
+      "context": "Partial OAS is years divided by 40, with a 10-year minimum if you live in Canada.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "derived arithmetic; awaiting independent checker"
+      }
+    },
+    {
+      "id": "ba95438420dc",
+      "value": "10",
+      "context": "Partial OAS is years divided by 40, with a 10-year minimum if you live in Canada.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "derived arithmetic; awaiting independent checker"
+      }
+    },
+    {
+      "id": "e3a49cc8543f",
+      "value": "$95,323",
+      "context": "For 2026 income, the OAS recovery tax starts at $95,323.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "34eb4cd9f932",
+      "value": "60",
+      "context": "CPP can start at 60 with a 36 percent reduction.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "1c5a4b04bdb5",
+      "value": "36 percent",
+      "context": "CPP can start at 60 with a 36 percent reduction.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "11cb8658b6f4",
+      "value": "55",
+      "context": "Age 55 to 59 has no CPP and no OAS.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "a14e2301df03",
+      "value": "59",
+      "context": "Age 55 to 59 has no CPP and no OAS.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "a7a185414735",
+      "value": "60",
+      "context": "Age 60 to 64 can include CPP, reduced, and still no OAS.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "3ad1eef1be35",
+      "value": "64",
+      "context": "Age 60 to 64 can include CPP, reduced, and still no OAS.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "57e2f795a063",
+      "value": "65",
+      "context": "OAS at 65 depends on residence.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/eligibility.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "628c24b937fd",
+      "value": "18",
+      "context": "Forty years after 18 is the usual full-pension test.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/eligibility.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "da48b57e1eca",
+      "value": "$7,000",
+      "context": "The 2026 TFSA dollar limit is $7,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "026791228491",
+      "value": "$33,810",
+      "context": "The 2026 RRSP dollar limit is $33,810.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "4db1bc27a73b",
+      "value": "10",
+      "context": "What this page adds: a labelled 10-year bridge from 55 to 65 that sequences non-registered, TFSA, RRSP, and a workplace pension beside the OAS 40-year rule and the 2026 recovery-tax threshold of $95,323.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "illustration, review date, or labelled example; awaiting independent checker"
+      }
+    },
+    {
+      "id": "1c8f83b0c0c9",
+      "value": "55",
+      "context": "What this page adds: a labelled 10-year bridge from 55 to 65 that sequences non-registered, TFSA, RRSP, and a workplace pension beside the OAS 40-year rule and the 2026 recovery-tax threshold of $95,323.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "illustration, review date, or labelled example; awaiting independent checker"
+      }
+    },
+    {
+      "id": "bb94126e43b6",
+      "value": "65",
+      "context": "What this page adds: a labelled 10-year bridge from 55 to 65 that sequences non-registered, TFSA, RRSP, and a workplace pension beside the OAS 40-year rule and the 2026 recovery-tax threshold of $95,323.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "illustration, review date, or labelled example; awaiting independent checker"
+      }
+    },
+    {
+      "id": "e1b9cfc7624b",
+      "value": "40",
+      "context": "What this page adds: a labelled 10-year bridge from 55 to 65 that sequences non-registered, TFSA, RRSP, and a workplace pension beside the OAS 40-year rule and the 2026 recovery-tax threshold of $95,323.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "illustration, review date, or labelled example; awaiting independent checker"
+      }
+    },
+    {
+      "id": "60716692c6bd",
+      "value": "$95,323",
+      "context": "What this page adds: a labelled 10-year bridge from 55 to 65 that sequences non-registered, TFSA, RRSP, and a workplace pension beside the OAS 40-year rule and the 2026 recovery-tax threshold of $95,323.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "illustration, review date, or labelled example; awaiting independent checker"
+      }
+    },
+    {
+      "id": "eb90b5a27b33",
+      "value": "10",
+      "context": "A 10-year illustration table",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "illustration, review date, or labelled example; awaiting independent checker"
+      }
+    },
+    {
+      "id": "0789a3343184",
+      "value": "65",
+      "context": "OAS requires age 65.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/eligibility.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "c61737995782",
+      "value": "55",
+      "context": "A retirement at 55 therefore has a five-year window with neither pension, then a five-year window that can include CPP but not OAS, then OAS.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "2b127261cf0c",
+      "value": "55",
+      "context": "A workplace defined-benefit pension may start at 55, 60, or 65, with or without a bridge benefit.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/eligibility.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "9f20ad50d3b3",
+      "value": "60",
+      "context": "A workplace defined-benefit pension may start at 55, 60, or 65, with or without a bridge benefit.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/eligibility.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "725f3758281d",
+      "value": "65",
+      "context": "A workplace defined-benefit pension may start at 55, 60, or 65, with or without a bridge benefit.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/eligibility.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "7f979052ff5d",
+      "value": "65",
+      "context": "A bridge benefit that ends at 65 is designed for the OAS start, not for a retirement at 52.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/eligibility.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "5ef1f6cbf5ab",
+      "value": "52",
+      "context": "A bridge benefit that ends at 65 is designed for the OAS start, not for a retirement at 52.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/eligibility.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "965030acd0a9",
+      "value": "65",
+      "context": "The January 2026 maximum at 65 is $1,507.65 a month.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/eligibility.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "ee70d2d9c8ba",
+      "value": "$1,507.65",
+      "context": "The January 2026 maximum at 65 is $1,507.65 a month.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/eligibility.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "d0d5eca887b8",
+      "value": "18",
+      "context": "Canada.ca says a partial pension is years in Canada after 18, divided by 40.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "derived arithmetic; awaiting independent checker"
+      }
+    },
+    {
+      "id": "48d2d7070c2f",
+      "value": "40",
+      "context": "Canada.ca says a partial pension is years in Canada after 18, divided by 40.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "derived arithmetic; awaiting independent checker"
+      }
+    },
+    {
+      "id": "7042e88ebd95",
+      "value": "50 percent",
+      "context": "Twenty years is 50 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "de90ad95de36",
+      "value": "10",
+      "context": "While living in Canada, 10 years is the minimum.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "15c97d831d60",
+      "value": "20",
+      "context": "Living outside Canada, 20 years is the minimum.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "0c33f38f9a05",
+      "value": "$762.50",
+      "context": "October to December 2026 full OAS is up to $762.50 a month from 65 to 74, and up to $838.75 from 75.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/eligibility.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "05b77d3667ee",
+      "value": "65",
+      "context": "October to December 2026 full OAS is up to $762.50 a month from 65 to 74, and up to $838.75 from 75.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/eligibility.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "f8ef48669f4c",
+      "value": "74",
+      "context": "October to December 2026 full OAS is up to $762.50 a month from 65 to 74, and up to $838.75 from 75.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/eligibility.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "d5fa36ed24cc",
+      "value": "$838.75",
+      "context": "October to December 2026 full OAS is up to $762.50 a month from 65 to 74, and up to $838.75 from 75.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/eligibility.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "5e45839f8bae",
+      "value": "75",
+      "context": "October to December 2026 full OAS is up to $762.50 a month from 65 to 74, and up to $838.75 from 75.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/eligibility.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "0d1a0b1123da",
+      "value": "10",
+      "context": "The payments page says not to use those maximums if you have 10 to 40 years of residence.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "c3c350949b83",
+      "value": "40",
+      "context": "The payments page says not to use those maximums if you have 10 to 40 years of residence.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "677e71eb5a52",
+      "value": "$95,323,",
+      "context": "The recovery-tax page shows a 2026 income-year threshold of $95,323, with recovery of 15 percent of income above the threshold.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "a39a43583c2e",
+      "value": "15 percent",
+      "context": "The recovery-tax page shows a 2026 income-year threshold of $95,323, with recovery of 15 percent of income above the threshold.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "a050e656aa94",
+      "value": "December 14, 2026",
+      "context": "The CRA indexation chart , dated December 14, 2026, prints the same $95,323 for 2026 and $97,801 for 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "a88c093cba65",
+      "value": "$95,323",
+      "context": "The CRA indexation chart , dated December 14, 2026, prints the same $95,323 for 2026 and $97,801 for 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "2a1901e5bdc7",
+      "value": "$97,801",
+      "context": "The CRA indexation chart , dated December 14, 2026, prints the same $95,323 for 2026 and $97,801 for 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "0870903be333",
+      "value": "66",
+      "context": "A large RRSP withdrawal at 66 can trigger recovery.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "884f382e8531",
+      "value": "December 23, 2026",
+      "context": "Public pensions on the bridge, pages read December 23, 2026",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "illustration, review date, or labelled example; awaiting independent checker"
+      }
+    },
+    {
+      "id": "89dc6f7ae8a0",
+      "value": "55",
+      "context": "55 to 59 Not available Not available",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/eligibility.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "75777d0834d5",
+      "value": "59",
+      "context": "55 to 59 Not available Not available",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/eligibility.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "d7ddfcd61428",
+      "value": "60",
+      "context": "60 to 64 Available, reduced 0.6% per month before 65 Not available",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/eligibility.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "b52a802ceaaa",
+      "value": "64",
+      "context": "60 to 64 Available, reduced 0.6% per month before 65 Not available",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/eligibility.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "e24501758185",
+      "value": "0.6%",
+      "context": "60 to 64 Available, reduced 0.6% per month before 65 Not available",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/eligibility.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "6ff64fb0ab3f",
+      "value": "65",
+      "context": "60 to 64 Available, reduced 0.6% per month before 65 Not available",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/eligibility.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "b56b4cc63e51",
+      "value": "65",
+      "context": "65 to 70 Available; deferral adds 0.7% per month after 65 Available; full pension generally needs 40 years after 18",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "a8459275e62c",
+      "value": "70",
+      "context": "65 to 70 Available; deferral adds 0.7% per month after 65 Available; full pension generally needs 40 years after 18",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "6db6547839c2",
+      "value": "0.7%",
+      "context": "65 to 70 Available; deferral adds 0.7% per month after 65 Available; full pension generally needs 40 years after 18",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "2c4d265805c7",
+      "value": "40",
+      "context": "65 to 70 Available; deferral adds 0.7% per month after 65 Available; full pension generally needs 40 years after 18",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "f670524c6daf",
+      "value": "18",
+      "context": "65 to 70 Available; deferral adds 0.7% per month after 65 Available; full pension generally needs 40 years after 18",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "6d46f93755b2",
+      "value": "January 1",
+      "context": "TFSA withdrawals are tax-free and restore room the next January 1.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "56de33ad3fd2",
+      "value": "65",
+      "context": "A workplace pension is taxable pension income, and some of it may be splittable at 65.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/eligibility.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "f88c81c54d77",
+      "value": "$7,000",
+      "context": "CRA's limits table lists a 2026 TFSA dollar limit of $7,000 and a 2027 limit of $7,500.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "9c0e0d7e7e8e",
+      "value": "$7,500",
+      "context": "CRA's limits table lists a 2026 TFSA dollar limit of $7,000 and a 2027 limit of $7,500.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "4d0d60ee8b65",
+      "value": "18 percent",
+      "context": "The RRSP deduction-limit page says new room is generally 18 percent of prior-year earned income, up to the annual limit, which is $33,810 for 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "b0167c72f46d",
+      "value": "$33,810",
+      "context": "The RRSP deduction-limit page says new room is generally 18 percent of prior-year earned income, up to the annual limit, which is $33,810 for 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "129079b92e06",
+      "value": "14 percent",
+      "context": "The CRA indexation chart lists 2026 federal brackets starting at 14 percent up to $58,523, then 20.5 percent, 26 percent, 29 percent, and 33 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "b8a37c15b802",
+      "value": "$58,523,",
+      "context": "The CRA indexation chart lists 2026 federal brackets starting at 14 percent up to $58,523, then 20.5 percent, 26 percent, 29 percent, and 33 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "d0169be24394",
+      "value": "20.5 percent",
+      "context": "The CRA indexation chart lists 2026 federal brackets starting at 14 percent up to $58,523, then 20.5 percent, 26 percent, 29 percent, and 33 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "41ee810bed45",
+      "value": "26 percent",
+      "context": "The CRA indexation chart lists 2026 federal brackets starting at 14 percent up to $58,523, then 20.5 percent, 26 percent, 29 percent, and 33 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "568c5a234f33",
+      "value": "29 percent",
+      "context": "The CRA indexation chart lists 2026 federal brackets starting at 14 percent up to $58,523, then 20.5 percent, 26 percent, 29 percent, and 33 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "14e4e257f2a6",
+      "value": "33 percent",
+      "context": "The CRA indexation chart lists 2026 federal brackets starting at 14 percent up to $58,523, then 20.5 percent, 26 percent, 29 percent, and 33 percent.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "0b33b241f454",
+      "value": "$16,452",
+      "context": "The basic personal amount for 2026 is up to $16,452 on that chart, with a smaller amount at high income.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "03167beac189",
+      "value": "65",
+      "context": "Spreading RRSP withdrawals across several low years is the usual reason to start them before 65.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/eligibility.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "99869e1487df",
+      "value": "65",
+      "context": "Age 65 adds the age amount and pension-income splitting for eligible pension income.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/eligibility.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "dce7270441b5",
+      "value": "65",
+      "context": "RRIF income at 65 can be.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/eligibility.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "93599e4d6dc5",
+      "value": "65",
+      "context": "That is one reason some people convert part of an RRSP at 65 even if they do not need the cash.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/eligibility.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "6cc133340d34",
+      "value": "71",
+      "context": "The conversion deadline remains the year you turn 71.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/eligibility.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "be7bd5146b59",
+      "value": "10",
+      "context": "What does a 10-year illustration bridge look like?",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "illustration, review date, or labelled example; awaiting independent checker"
+      }
+    },
+    {
+      "id": "2e132b726616",
+      "value": "55",
+      "context": "The table is an illustration for a single person retiring at 55 with no workplace pension.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "illustration, review date, or labelled example; awaiting independent checker"
+      }
+    },
+    {
+      "id": "b608746ddfe1",
+      "value": "55",
+      "context": "Illustration bridge from 55 to 65.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "illustration, review date, or labelled example; awaiting independent checker"
+      }
+    },
+    {
+      "id": "c4723966af56",
+      "value": "65",
+      "context": "Illustration bridge from 55 to 65.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "illustration, review date, or labelled example; awaiting independent checker"
+      }
+    },
+    {
+      "id": "938ce37eaaa2",
+      "value": "$46,000",
+      "context": "Spending $46,000 a year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/eligibility.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "9a8474f6a461",
+      "value": "$46,000",
+      "context": "Age Public pension in this illustration Illustration source of the $46,000 Tax note",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "illustration, review date, or labelled example; awaiting independent checker"
+      }
+    },
+    {
+      "id": "b9cda6a34530",
+      "value": "55",
+      "context": "55 None $20,000 non-registered, $16,000 TFSA, $10,000 RRSP RRSP slice is taxable",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "3dd378f3ba7d",
+      "value": "$20,000",
+      "context": "55 None $20,000 non-registered, $16,000 TFSA, $10,000 RRSP RRSP slice is taxable",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "9e18d011e591",
+      "value": "$16,000",
+      "context": "55 None $20,000 non-registered, $16,000 TFSA, $10,000 RRSP RRSP slice is taxable",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "4d475f82ae62",
+      "value": "$10,000",
+      "context": "55 None $20,000 non-registered, $16,000 TFSA, $10,000 RRSP RRSP slice is taxable",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "0f9bd5c1490a",
+      "value": "56",
+      "context": "56 None $18,000 non-registered, $16,000 TFSA, $12,000 RRSP Low-bracket RRSP melt",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "be99336b0ac4",
+      "value": "$18,000",
+      "context": "56 None $18,000 non-registered, $16,000 TFSA, $12,000 RRSP Low-bracket RRSP melt",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "e4f85a6ca4bd",
+      "value": "$16,000",
+      "context": "56 None $18,000 non-registered, $16,000 TFSA, $12,000 RRSP Low-bracket RRSP melt",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "e1b9a2943001",
+      "value": "$12,000",
+      "context": "56 None $18,000 non-registered, $16,000 TFSA, $12,000 RRSP Low-bracket RRSP melt",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "9f639cf016b2",
+      "value": "57",
+      "context": "57 None $16,000 non-registered, $16,000 TFSA, $14,000 RRSP Same",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "d2ba126c7b66",
+      "value": "$16,000",
+      "context": "57 None $16,000 non-registered, $16,000 TFSA, $14,000 RRSP Same",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "fd2e8c6e7c77",
+      "value": "$14,000",
+      "context": "57 None $16,000 non-registered, $16,000 TFSA, $14,000 RRSP Same",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "2bd07b1a84d8",
+      "value": "58",
+      "context": "58 None $14,000 non-registered, $16,000 TFSA, $16,000 RRSP Same",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "56005ce568b7",
+      "value": "$14,000",
+      "context": "58 None $14,000 non-registered, $16,000 TFSA, $16,000 RRSP Same",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "bc7c3c1f05b7",
+      "value": "$16,000",
+      "context": "58 None $14,000 non-registered, $16,000 TFSA, $16,000 RRSP Same",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "d6b0c785d873",
+      "value": "59",
+      "context": "59 None $12,000 non-registered, $16,000 TFSA, $18,000 RRSP Same",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "42a818a09a87",
+      "value": "$12,000",
+      "context": "59 None $12,000 non-registered, $16,000 TFSA, $18,000 RRSP Same",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "9cd88541b39f",
+      "value": "$16,000",
+      "context": "59 None $12,000 non-registered, $16,000 TFSA, $18,000 RRSP Same",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "695cc7a738cd",
+      "value": "$18,000",
+      "context": "59 None $12,000 non-registered, $16,000 TFSA, $18,000 RRSP Same",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "2bd4fffa4032",
+      "value": "60",
+      "context": "60 CPP optional, not taken here $10,000 non-registered, $16,000 TFSA, $20,000 RRSP CPP still delayed",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "63998a91fb30",
+      "value": "$10,000",
+      "context": "60 CPP optional, not taken here $10,000 non-registered, $16,000 TFSA, $20,000 RRSP CPP still delayed",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "5836e0de0fc4",
+      "value": "$16,000",
+      "context": "60 CPP optional, not taken here $10,000 non-registered, $16,000 TFSA, $20,000 RRSP CPP still delayed",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "c9a39eaa093d",
+      "value": "$20,000",
+      "context": "60 CPP optional, not taken here $10,000 non-registered, $16,000 TFSA, $20,000 RRSP CPP still delayed",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "bb064c88121f",
+      "value": "61",
+      "context": "61 CPP optional, not taken here $8,000 non-registered, $16,000 TFSA, $22,000 RRSP Same",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "72e4da877fd2",
+      "value": "$8,000",
+      "context": "61 CPP optional, not taken here $8,000 non-registered, $16,000 TFSA, $22,000 RRSP Same",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "c36b2cf0172c",
+      "value": "$16,000",
+      "context": "61 CPP optional, not taken here $8,000 non-registered, $16,000 TFSA, $22,000 RRSP Same",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "8330bd8fcdfd",
+      "value": "$22,000",
+      "context": "61 CPP optional, not taken here $8,000 non-registered, $16,000 TFSA, $22,000 RRSP Same",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "c64f70d8d19a",
+      "value": "62",
+      "context": "62 CPP optional, not taken here $6,000 non-registered, $16,000 TFSA, $24,000 RRSP Same",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "16ebed2f1b5f",
+      "value": "$6,000",
+      "context": "62 CPP optional, not taken here $6,000 non-registered, $16,000 TFSA, $24,000 RRSP Same",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "c55b5ff0b9e2",
+      "value": "$16,000",
+      "context": "62 CPP optional, not taken here $6,000 non-registered, $16,000 TFSA, $24,000 RRSP Same",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "4f9269fc9173",
+      "value": "$24,000",
+      "context": "62 CPP optional, not taken here $6,000 non-registered, $16,000 TFSA, $24,000 RRSP Same",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "bc04b1e5cd39",
+      "value": "63",
+      "context": "63 CPP optional, not taken here $4,000 non-registered, $16,000 TFSA, $26,000 RRSP Same",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "55bf4f5c5736",
+      "value": "$4,000",
+      "context": "63 CPP optional, not taken here $4,000 non-registered, $16,000 TFSA, $26,000 RRSP Same",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "63ca8df7e63f",
+      "value": "$16,000",
+      "context": "63 CPP optional, not taken here $4,000 non-registered, $16,000 TFSA, $26,000 RRSP Same",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "ec0ae39b3a7f",
+      "value": "$26,000",
+      "context": "63 CPP optional, not taken here $4,000 non-registered, $16,000 TFSA, $26,000 RRSP Same",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "964e8211d198",
+      "value": "64",
+      "context": "64 CPP optional, not taken here $2,000 non-registered, $16,000 TFSA, $28,000 RRSP Last year before OAS",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "3f92c9810c74",
+      "value": "$2,000",
+      "context": "64 CPP optional, not taken here $2,000 non-registered, $16,000 TFSA, $28,000 RRSP Last year before OAS",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "fc934d815e51",
+      "value": "$16,000",
+      "context": "64 CPP optional, not taken here $2,000 non-registered, $16,000 TFSA, $28,000 RRSP Last year before OAS",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "7921b72e63e6",
+      "value": "$28,000",
+      "context": "64 CPP optional, not taken here $2,000 non-registered, $16,000 TFSA, $28,000 RRSP Last year before OAS",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "ee5eaa2c0592",
+      "value": "65",
+      "context": "65 OAS can start; CPP can start or continue Pensions first, then TFSA or RRIF as needed OAS recovery tested on net income",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "b04e880f290c",
+      "value": "$46,000",
+      "context": "The $46,000 spending and the account slices are illustrations.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "illustration, review date, or labelled example; awaiting independent checker"
+      }
+    },
+    {
+      "id": "b9b9633c6caa",
+      "value": "65",
+      "context": "This illustration delays CPP to 65.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "illustration, review date, or labelled example; awaiting independent checker"
+      }
+    },
+    {
+      "id": "22a48d3e7023",
+      "value": "60",
+      "context": "A different household might start CPP at 60 and shrink the RRSP slice.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "cf4c1bc44830",
+      "value": "$7,000,",
+      "context": "The 2026 annual limit is $7,000, plus unused room and prior withdrawals.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "9dc569630f40",
+      "value": "$20,000",
+      "context": "Example: illustration RRSP withdrawal of $20,000 at age 60, no other income",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "illustration, review date, or labelled example; awaiting independent checker"
+      }
+    },
+    {
+      "id": "d53707615fa3",
+      "value": "60",
+      "context": "Example: illustration RRSP withdrawal of $20,000 at age 60, no other income",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "illustration, review date, or labelled example; awaiting independent checker"
+      }
+    },
+    {
+      "id": "7ab8029ef66f",
+      "value": "$20,000",
+      "context": "Illustration RRSP withdrawal $20,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "illustration, review date, or labelled example; awaiting independent checker"
+      }
+    },
+    {
+      "id": "26a19ec2a772",
+      "value": "$16,452",
+      "context": "2026 maximum basic personal amount $16,452",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "768312d5bafa",
+      "value": "$3,548",
+      "context": "Illustration income above that amount $3,548",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "illustration, review date, or labelled example; awaiting independent checker"
+      }
+    },
+    {
+      "id": "94539ea95423",
+      "value": "$20,000",
+      "context": "The $20,000 is an illustration.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "illustration, review date, or labelled example; awaiting independent checker"
+      }
+    },
+    {
+      "id": "ccf2d9d38515",
+      "value": "$16,452",
+      "context": "The $16,452 is the 2026 maximum basic personal amount on the CRA chart.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "85121d70e9af",
+      "value": "55",
+      "context": "A defined-benefit pension that starts at 55 is taxable.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/eligibility.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "4e5655b585a4",
+      "value": "55",
+      "context": "Some plans pay a bridge benefit from 55 or 60 until 65.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/eligibility.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "bec80b7c3fc6",
+      "value": "60",
+      "context": "Some plans pay a bridge benefit from 55 or 60 until 65.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/eligibility.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "73fae3d46284",
+      "value": "65",
+      "context": "Some plans pay a bridge benefit from 55 or 60 until 65.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/eligibility.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "d2b5a6ba1f6c",
+      "value": "10",
+      "context": "A non-indexed bridge loses purchasing power across a 10-year gap.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/eligibility.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "a5d1bca9404a",
+      "value": "56",
+      "context": "Read the provincial pension regulator before you assume a LIRA can fund age 56.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/eligibility.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "bf5feceb783a",
+      "value": "60",
+      "context": "Starting CPP at 60 without pricing the 36 percent permanent reduction.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "53d9c60017f7",
+      "value": "36 percent",
+      "context": "Starting CPP at 60 without pricing the 36 percent permanent reduction.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "0b6d9c2e1936",
+      "value": "40",
+      "context": "Assuming 40 years of residence if you immigrated as an adult.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "8422482e3ecf",
+      "value": "$95,323",
+      "context": "Ignoring the 2026 recovery threshold of $95,323 once OAS starts.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "42121906b090",
+      "value": "65",
+      "context": "List spending from the retirement age to 65, then from 65 onward.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/eligibility.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "10b960421245",
+      "value": "18",
+      "context": "Confirm OAS residence years after 18.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/eligibility.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "16cbe9045578",
+      "value": "60",
+      "context": "Get CPP estimates at 60, 65, and 70 from Service Canada.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/eligibility.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "d763e9ad4c18",
+      "value": "65",
+      "context": "Get CPP estimates at 60, 65, and 70 from Service Canada.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/eligibility.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "1fee68d1fb6b",
+      "value": "70",
+      "context": "Get CPP estimates at 60, 65, and 70 from Service Canada.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/eligibility.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "20078e8e50b6",
+      "value": "60",
+      "context": "Revisit at 60, 65, and 71.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/eligibility.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "5f07541bded9",
+      "value": "65",
+      "context": "Revisit at 60, 65, and 71.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/eligibility.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "7a37aaf078bb",
+      "value": "71",
+      "context": "Revisit at 60, 65, and 71.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/eligibility.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "b61a50e85e98",
+      "value": "65",
+      "context": "2026 recovery threshold noted for years after 65.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "b913a3cf16a7",
+      "value": "60",
+      "context": "Can I get OAS at 60?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/eligibility.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "b586ec986ea4",
+      "value": "65",
+      "context": "OAS starts at 65.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/eligibility.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "9c492d01b108",
+      "value": "70",
+      "context": "You can defer it to 70.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/eligibility.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "1f3ebc679bc1",
+      "value": "40",
+      "context": "Generally 40 years after age 18.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "6ce83517537a",
+      "value": "18",
+      "context": "Generally 40 years after age 18.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "15390f325b2d",
+      "value": "40",
+      "context": "A partial pension is years divided by 40.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "derived arithmetic; awaiting independent checker"
+      }
+    },
+    {
+      "id": "d58330e56d4b",
+      "value": "10",
+      "context": "Living in Canada, 10 years is the minimum to receive any OAS.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "b1bb0973f31f",
+      "value": "$95,323",
+      "context": "The recovery-tax table and the CRA indexation chart both show $95,323 for 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "b13cf62d3805",
+      "value": "15 percent",
+      "context": "Recovery is 15 percent of income above the threshold.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "5c04d5e2f836",
+      "value": "$7,000,",
+      "context": "The 2026 dollar limit is $7,000, plus unused room.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "520f0aa501bb",
+      "value": "18 percent",
+      "context": "New room is generally 18 percent of prior-year earned income, up to the annual limit.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributions-affect-your-rrsp-prpp-deduction-limit.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "0926123703fd",
+      "value": "65",
+      "context": "It can replace the cash OAS would have paid, until the plan's end age, often 65.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/eligibility.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "ef6a6ab45c1d",
+      "value": "10",
+      "context": "Is the 10-year table a recommended withdrawal order?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/eligibility.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    }
+  ]
+}

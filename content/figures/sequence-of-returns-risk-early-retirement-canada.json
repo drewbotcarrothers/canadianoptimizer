@@ -1,0 +1,1590 @@
+{
+  "slug": "sequence-of-returns-risk-early-retirement-canada",
+  "publishDate": "2026-12-23",
+  "figures": [
+    {
+      "id": "5c0d7f977d3d",
+      "value": "40",
+      "context": "A 40-year retirement can survive a poor average return and still fail if the poor years arrive first.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cdic.ca/depositors/whats-covered/deposits-held-in-one-name/",
+      "sourceName": "Canada Deposit Insurance Corporation",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "6913d3eb865d",
+      "value": "10",
+      "context": "Sequence-of-returns risk is the damage from withdrawing while the portfolio is down, especially in the first 5 to 10 years.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cdic.ca/depositors/whats-covered/deposits-held-in-one-name/",
+      "sourceName": "Canada Deposit Insurance Corporation",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "255c5cec4f00",
+      "value": "50",
+      "context": "Canada Pension Plan and Old Age Security create an inflation-indexed floor later, not at age 50.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cdic.ca/depositors/whats-covered/deposits-held-in-one-name/",
+      "sourceName": "Canada Deposit Insurance Corporation",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "2a3cc357d7f9",
+      "value": "$762.50",
+      "context": "For October to December 2026, full OAS is up to $762.50 a month from 65 to 74.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "daf569cc76d7",
+      "value": "65",
+      "context": "For October to December 2026, full OAS is up to $762.50 a month from 65 to 74.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "20f7cd10c315",
+      "value": "74",
+      "context": "For October to December 2026, full OAS is up to $762.50 a month from 65 to 74.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "96a0244b53d8",
+      "value": "$100,000",
+      "context": "CDIC covers eligible deposits up to $100,000 per category at a member institution.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cdic.ca/depositors/whats-covered/deposits-held-in-one-name/",
+      "sourceName": "Canada Deposit Insurance Corporation",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "4edcaaf66b50",
+      "value": "35",
+      "context": "A 35-to-45-year horizon makes the first decade more important, because a depleted portfolio has less time and less capital to recover.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cdic.ca/depositors/whats-covered/deposits-held-in-one-name/",
+      "sourceName": "Canada Deposit Insurance Corporation",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "75594507fa5d",
+      "value": "60",
+      "context": "CPP can start at 60 with a permanent reduction.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "b586ec986ea4",
+      "value": "65",
+      "context": "OAS starts at 65.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "d41074e8960c",
+      "value": "52",
+      "context": "They do not fund age 52.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cdic.ca/depositors/whats-covered/deposits-held-in-one-name/",
+      "sourceName": "Canada Deposit Insurance Corporation",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "833bb2172571",
+      "value": "$100,000",
+      "context": "CDIC's $100,000 limit is per category, per member institution.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cdic.ca/depositors/whats-covered/deposits-held-in-one-name/",
+      "sourceName": "Canada Deposit Insurance Corporation",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "3f07fba3be6a",
+      "value": "$100,000",
+      "context": "What this page adds: a labelled Canadian portfolio path that shows why the first decade of withdrawals matters, plus CDIC's $100,000 cash-bucket limit and the CPP and OAS floor that starts later, not at the retirement date.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "illustration, review date, or labelled example; awaiting independent checker"
+      }
+    },
+    {
+      "id": "fe686cc22748",
+      "value": "50",
+      "context": "A person who retires at 50 and lives to 95 has a 45-year horizon.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cdic.ca/depositors/whats-covered/deposits-held-in-one-name/",
+      "sourceName": "Canada Deposit Insurance Corporation",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "3aa0068b2906",
+      "value": "95",
+      "context": "A person who retires at 50 and lives to 95 has a 45-year horizon.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cdic.ca/depositors/whats-covered/deposits-held-in-one-name/",
+      "sourceName": "Canada Deposit Insurance Corporation",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "164b24a7065c",
+      "value": "45",
+      "context": "A person who retires at 50 and lives to 95 has a 45-year horizon.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cdic.ca/depositors/whats-covered/deposits-held-in-one-name/",
+      "sourceName": "Canada Deposit Insurance Corporation",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "83c193f7fc03",
+      "value": "65",
+      "context": "A person who retires at 65 has a shorter withdrawal window before the same public pensions start, because those pensions can start around the retirement date.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cdic.ca/depositors/whats-covered/deposits-held-in-one-name/",
+      "sourceName": "Canada Deposit Insurance Corporation",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "c93f321a0cfd",
+      "value": "20 percent",
+      "context": "If markets fall 20 percent in year two and the retiree still sells units to fund spending, those units are gone.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cdic.ca/depositors/whats-covered/deposits-held-in-one-name/",
+      "sourceName": "Canada Deposit Insurance Corporation",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "8090e9677a19",
+      "value": "20 percent",
+      "context": "The same 20 percent fall in year 25 hurts less if CPP and OAS already pay part of the spending, and if the portfolio is larger or smaller for other reasons.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "715949ec2aa8",
+      "value": "25",
+      "context": "The same 20 percent fall in year 25 hurts less if CPP and OAS already pay part of the spending, and if the portfolio is larger or smaller for other reasons.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "a377af52bd46",
+      "value": "60",
+      "context": "CPP can start at 60.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "0cbcdb180d41",
+      "value": "65",
+      "context": "OAS can start at 65.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "ec09dfdf0920",
+      "value": "65",
+      "context": "Canada.ca says CPP before 65 is reduced by 0.6 percent a month, 36 percent at 60, and after 65 it increases by 0.7 percent a month, 42 percent at 70.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "786af8220b3d",
+      "value": "0.6 percent",
+      "context": "Canada.ca says CPP before 65 is reduced by 0.6 percent a month, 36 percent at 60, and after 65 it increases by 0.7 percent a month, 42 percent at 70.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "2977ae56e57b",
+      "value": "36 percent",
+      "context": "Canada.ca says CPP before 65 is reduced by 0.6 percent a month, 36 percent at 60, and after 65 it increases by 0.7 percent a month, 42 percent at 70.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "1e00cb3e1276",
+      "value": "60",
+      "context": "Canada.ca says CPP before 65 is reduced by 0.6 percent a month, 36 percent at 60, and after 65 it increases by 0.7 percent a month, 42 percent at 70.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "d33a6441fb07",
+      "value": "0.7 percent",
+      "context": "Canada.ca says CPP before 65 is reduced by 0.6 percent a month, 36 percent at 60, and after 65 it increases by 0.7 percent a month, 42 percent at 70.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "40e570d4dc25",
+      "value": "42 percent",
+      "context": "Canada.ca says CPP before 65 is reduced by 0.6 percent a month, 36 percent at 60, and after 65 it increases by 0.7 percent a month, 42 percent at 70.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "8fa60f7491fa",
+      "value": "70",
+      "context": "Canada.ca says CPP before 65 is reduced by 0.6 percent a month, 36 percent at 60, and after 65 it increases by 0.7 percent a month, 42 percent at 70.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/when-start.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "8ebef4ce0657",
+      "value": "$1,507.65",
+      "context": "The CPP amount page lists a January 2026 maximum of $1,507.65 at 65 and a July 2026 average of $858.34.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/amount.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "a8bf67fbf9f7",
+      "value": "65",
+      "context": "The CPP amount page lists a January 2026 maximum of $1,507.65 at 65 and a July 2026 average of $858.34.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/amount.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "6d1f6f363640",
+      "value": "$858.34",
+      "context": "The CPP amount page lists a January 2026 maximum of $1,507.65 at 65 and a July 2026 average of $858.34.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/amount.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "8d488ebbf44d",
+      "value": "$762.50",
+      "context": "The OAS payments page lists up to $762.50 a month from 65 to 74, and up to $838.75 from 75, for October to December 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "fb213faa892b",
+      "value": "65",
+      "context": "The OAS payments page lists up to $762.50 a month from 65 to 74, and up to $838.75 from 75, for October to December 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "dc91a3808f50",
+      "value": "74",
+      "context": "The OAS payments page lists up to $762.50 a month from 65 to 74, and up to $838.75 from 75, for October to December 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "fa287528a536",
+      "value": "$838.75",
+      "context": "The OAS payments page lists up to $762.50 a month from 65 to 74, and up to $838.75 from 75, for October to December 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "c47a16f63f94",
+      "value": "75",
+      "context": "The OAS payments page lists up to $762.50 a month from 65 to 74, and up to $838.75 from 75, for October to December 2026.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "6a3dc1b9dca8",
+      "value": "60",
+      "context": "An early retiree who starts CPP at 60 reduces portfolio withdrawals from 60 onward, at the cost of a permanently smaller CPP cheque.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/amount.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "d9e33e7a7992",
+      "value": "$100,000",
+      "context": "Eligible deposits at member institutions, up to $100,000 per category.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cdic.ca/depositors/whats-covered/deposits-held-in-one-name/",
+      "sourceName": "Canada Deposit Insurance Corporation",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "1da98c989b3c",
+      "value": "$100,000",
+      "context": "CDIC says savings accounts, chequing accounts, and term deposits including GICs held in one name are combined for a $100,000 limit.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cdic.ca/depositors/whats-covered/deposits-held-in-one-name/",
+      "sourceName": "Canada Deposit Insurance Corporation",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "e7fb383a8b5c",
+      "value": "$100,000",
+      "context": "A cash buffer larger than $100,000 in one name at one bank is partly uninsured if that bank fails.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cdic.ca/depositors/whats-covered/deposits-held-in-one-name/",
+      "sourceName": "Canada Deposit Insurance Corporation",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "2a388969bf59",
+      "value": "December 23, 2026",
+      "context": "Cash-bucket tools and the protection that applies, December 23, 2026",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cdic.ca/depositors/whats-covered/deposits-held-in-one-name/",
+      "sourceName": "Canada Deposit Insurance Corporation",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "86a2ea84c8ea",
+      "value": "$100,000",
+      "context": "HISA at a CDIC member Spending cash, refillable Counts toward the $100,000 one-name limit with other deposits",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cdic.ca/depositors/whats-covered/deposits-held-in-one-name/",
+      "sourceName": "Canada Deposit Insurance Corporation",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "4abd2bd8db02",
+      "value": "$1,000,000",
+      "context": "Example: illustration $1,000,000 portfolio, $40,000 first-year spending, two orders of returns",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "illustration, review date, or labelled example; awaiting independent checker"
+      }
+    },
+    {
+      "id": "e13ebe541f86",
+      "value": "$40,000",
+      "context": "Example: illustration $1,000,000 portfolio, $40,000 first-year spending, two orders of returns",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "illustration, review date, or labelled example; awaiting independent checker"
+      }
+    },
+    {
+      "id": "0b852acf051d",
+      "value": "$1,000,000",
+      "context": "Start $1,000,000",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cdic.ca/depositors/whats-covered/deposits-held-in-one-name/",
+      "sourceName": "Canada Deposit Insurance Corporation",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "2b006ded5d82",
+      "value": "20%",
+      "context": "Path A, year 1 return -20%, then withdraw $40,000 $760,000",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cdic.ca/depositors/whats-covered/deposits-held-in-one-name/",
+      "sourceName": "Canada Deposit Insurance Corporation",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "460799b89305",
+      "value": "$40,000",
+      "context": "Path A, year 1 return -20%, then withdraw $40,000 $760,000",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cdic.ca/depositors/whats-covered/deposits-held-in-one-name/",
+      "sourceName": "Canada Deposit Insurance Corporation",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "f444b86554e5",
+      "value": "$760,000",
+      "context": "Path A, year 1 return -20%, then withdraw $40,000 $760,000",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cdic.ca/depositors/whats-covered/deposits-held-in-one-name/",
+      "sourceName": "Canada Deposit Insurance Corporation",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "d4aa1ff7f41a",
+      "value": "20%",
+      "context": "Path A, year 2 return +20% $912,000 before spending",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cdic.ca/depositors/whats-covered/deposits-held-in-one-name/",
+      "sourceName": "Canada Deposit Insurance Corporation",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "169319ccbb4b",
+      "value": "$912,000",
+      "context": "Path A, year 2 return +20% $912,000 before spending",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cdic.ca/depositors/whats-covered/deposits-held-in-one-name/",
+      "sourceName": "Canada Deposit Insurance Corporation",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "9a16e7bf4383",
+      "value": "20%",
+      "context": "Path B, year 1 return +20%, then withdraw $40,000 $1,160,000",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cdic.ca/depositors/whats-covered/deposits-held-in-one-name/",
+      "sourceName": "Canada Deposit Insurance Corporation",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "bbcdaf764ffd",
+      "value": "$40,000",
+      "context": "Path B, year 1 return +20%, then withdraw $40,000 $1,160,000",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cdic.ca/depositors/whats-covered/deposits-held-in-one-name/",
+      "sourceName": "Canada Deposit Insurance Corporation",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "1fa599781cd1",
+      "value": "$1,160,000",
+      "context": "Path B, year 1 return +20%, then withdraw $40,000 $1,160,000",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cdic.ca/depositors/whats-covered/deposits-held-in-one-name/",
+      "sourceName": "Canada Deposit Insurance Corporation",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "c1d546964af8",
+      "value": "20%",
+      "context": "Path B, year 2 return -20% $928,000 before spending",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cdic.ca/depositors/whats-covered/deposits-held-in-one-name/",
+      "sourceName": "Canada Deposit Insurance Corporation",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "cfba57e871d7",
+      "value": "$928,000",
+      "context": "Path B, year 2 return -20% $928,000 before spending",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cdic.ca/depositors/whats-covered/deposits-held-in-one-name/",
+      "sourceName": "Canada Deposit Insurance Corporation",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "e5ba06cd6eec",
+      "value": "000,000",
+      "context": "Path A: 1,000,000 times 0.80 is 800,000, minus 40,000 is 760,000.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "derived arithmetic; awaiting independent checker"
+      }
+    },
+    {
+      "id": "8a4cb240d0fe",
+      "value": "0.80",
+      "context": "Path A: 1,000,000 times 0.80 is 800,000, minus 40,000 is 760,000.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "derived arithmetic; awaiting independent checker"
+      }
+    },
+    {
+      "id": "343b74a39084",
+      "value": "800,000",
+      "context": "Path A: 1,000,000 times 0.80 is 800,000, minus 40,000 is 760,000.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "derived arithmetic; awaiting independent checker"
+      }
+    },
+    {
+      "id": "0df587aef98d",
+      "value": "40,000",
+      "context": "Path A: 1,000,000 times 0.80 is 800,000, minus 40,000 is 760,000.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "derived arithmetic; awaiting independent checker"
+      }
+    },
+    {
+      "id": "fed3c1668245",
+      "value": "760,000",
+      "context": "Path A: 1,000,000 times 0.80 is 800,000, minus 40,000 is 760,000.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "derived arithmetic; awaiting independent checker"
+      }
+    },
+    {
+      "id": "488303cc6f6e",
+      "value": "000,000",
+      "context": "Path B: 1,000,000 times 1.20 is 1,200,000, minus 40,000 is 1,160,000.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "derived arithmetic; awaiting independent checker"
+      }
+    },
+    {
+      "id": "59c06bc71cc0",
+      "value": "1.20",
+      "context": "Path B: 1,000,000 times 1.20 is 1,200,000, minus 40,000 is 1,160,000.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "derived arithmetic; awaiting independent checker"
+      }
+    },
+    {
+      "id": "a0d7b5c86b7f",
+      "value": "200,000",
+      "context": "Path B: 1,000,000 times 1.20 is 1,200,000, minus 40,000 is 1,160,000.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "derived arithmetic; awaiting independent checker"
+      }
+    },
+    {
+      "id": "7ebad1ec6510",
+      "value": "40,000",
+      "context": "Path B: 1,000,000 times 1.20 is 1,200,000, minus 40,000 is 1,160,000.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "derived arithmetic; awaiting independent checker"
+      }
+    },
+    {
+      "id": "ca7695483bc9",
+      "value": "160,000",
+      "context": "Path B: 1,000,000 times 1.20 is 1,200,000, minus 40,000 is 1,160,000.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "derived arithmetic; awaiting independent checker"
+      }
+    },
+    {
+      "id": "884cc4fcfddc",
+      "value": "$80,000",
+      "context": "Example: illustration two-year cash buffer of $80,000 inside CDIC limits",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "illustration, review date, or labelled example; awaiting independent checker"
+      }
+    },
+    {
+      "id": "600bef5e9aff",
+      "value": "$40,000",
+      "context": "Illustration annual spending from the portfolio $40,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "illustration, review date, or labelled example; awaiting independent checker"
+      }
+    },
+    {
+      "id": "b8f2e1f98ecf",
+      "value": "$80,000",
+      "context": "Two-year cash buffer $80,000",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cdic.ca/depositors/whats-covered/deposits-held-in-one-name/",
+      "sourceName": "Canada Deposit Insurance Corporation",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "c69913f3ed1b",
+      "value": "$100,000",
+      "context": "CDIC one-name limit at one member $100,000",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cdic.ca/depositors/whats-covered/deposits-held-in-one-name/",
+      "sourceName": "Canada Deposit Insurance Corporation",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "71dc94d92c79",
+      "value": "$80,000",
+      "context": "Buffer fits inside one-name coverage $80,000",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cdic.ca/depositors/whats-covered/deposits-held-in-one-name/",
+      "sourceName": "Canada Deposit Insurance Corporation",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "47c1ef4a7de7",
+      "value": "$40,000",
+      "context": "The $40,000 and $80,000 figures are illustrations.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "illustration, review date, or labelled example; awaiting independent checker"
+      }
+    },
+    {
+      "id": "be816f8ea600",
+      "value": "$80,000",
+      "context": "The $40,000 and $80,000 figures are illustrations.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "illustration, review date, or labelled example; awaiting independent checker"
+      }
+    },
+    {
+      "id": "cccf33652fe6",
+      "value": "$100,000",
+      "context": "The $100,000 limit is CDIC's.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cdic.ca/depositors/whats-covered/deposits-held-in-one-name/",
+      "sourceName": "Canada Deposit Insurance Corporation",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "133178ad3081",
+      "value": "65",
+      "context": "Example: OAS floor from 65, illustration spending $48,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "illustration, review date, or labelled example; awaiting independent checker"
+      }
+    },
+    {
+      "id": "20769f421c64",
+      "value": "$48,000",
+      "context": "Example: OAS floor from 65, illustration spending $48,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "illustration, review date, or labelled example; awaiting independent checker"
+      }
+    },
+    {
+      "id": "f7cdf0582a77",
+      "value": "$48,000",
+      "context": "Illustration household spending $48,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "illustration, review date, or labelled example; awaiting independent checker"
+      }
+    },
+    {
+      "id": "3e6681863d72",
+      "value": "65",
+      "context": "Full OAS at 65, Oct-Dec 2026 maximum, times 12 $9,150",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "derived arithmetic; awaiting independent checker"
+      }
+    },
+    {
+      "id": "5710ef9376eb",
+      "value": "12",
+      "context": "Full OAS at 65, Oct-Dec 2026 maximum, times 12 $9,150",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "derived arithmetic; awaiting independent checker"
+      }
+    },
+    {
+      "id": "1ad96fbe0379",
+      "value": "$9,150",
+      "context": "Full OAS at 65, Oct-Dec 2026 maximum, times 12 $9,150",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "derived arithmetic; awaiting independent checker"
+      }
+    },
+    {
+      "id": "4503e458b396",
+      "value": "$38,850",
+      "context": "Illustration spending left for CPP, pensions, and portfolio $38,850",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "illustration, review date, or labelled example; awaiting independent checker"
+      }
+    },
+    {
+      "id": "727e4ff2bae1",
+      "value": "$9,150",
+      "context": "$9,150 is 762.50 times 12, using the October to December 2026 maximum for a full pension.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "derived arithmetic; awaiting independent checker"
+      }
+    },
+    {
+      "id": "182b5f558dad",
+      "value": "762.50",
+      "context": "$9,150 is 762.50 times 12, using the October to December 2026 maximum for a full pension.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "derived arithmetic; awaiting independent checker"
+      }
+    },
+    {
+      "id": "fb46729d1762",
+      "value": "12",
+      "context": "$9,150 is 762.50 times 12, using the October to December 2026 maximum for a full pension.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "derived arithmetic; awaiting independent checker"
+      }
+    },
+    {
+      "id": "e8bd78f3f687",
+      "value": "65",
+      "context": "Sequence risk before 65 is still a portfolio problem.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cdic.ca/depositors/whats-covered/deposits-held-in-one-name/",
+      "sourceName": "Canada Deposit Insurance Corporation",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "fa5ed473f6d9",
+      "value": "10 percent",
+      "context": "Spending can fall 10 percent in a bad year Guardrails plus a smaller buffer Lifestyle in the down year",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cdic.ca/depositors/whats-covered/deposits-held-in-one-name/",
+      "sourceName": "Canada Deposit Insurance Corporation",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "fc10d8300587",
+      "value": "4 percent",
+      "context": "Using a 4 percent rule from a foreign paper as if it were a Canadian statute.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cdic.ca/depositors/whats-covered/deposits-held-in-one-name/",
+      "sourceName": "Canada Deposit Insurance Corporation",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "8103e25bf9a6",
+      "value": "$250,000",
+      "context": "Holding a $250,000 cash buffer in one name at one CDIC member and calling it all insured.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cdic.ca/depositors/whats-covered/deposits-held-in-one-name/",
+      "sourceName": "Canada Deposit Insurance Corporation",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "3736dab0f607",
+      "value": "50",
+      "context": "Counting CPP at 50.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/amount.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "c372843b7f66",
+      "value": "60",
+      "context": "It cannot start before 60.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cdic.ca/depositors/whats-covered/deposits-held-in-one-name/",
+      "sourceName": "Canada Deposit Insurance Corporation",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "0ef8218e9807",
+      "value": "60",
+      "context": "Model CPP at 60, 65, and 70 separately.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/amount.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "adbd169ae595",
+      "value": "65",
+      "context": "Model CPP at 60, 65, and 70 separately.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/amount.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "f455e68dbf34",
+      "value": "70",
+      "context": "Model CPP at 60, 65, and 70 separately.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/amount.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "ed73c4a5402c",
+      "value": "January 1",
+      "context": "Revisit after a large market move, not only on January 1.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cdic.ca/depositors/whats-covered/deposits-held-in-one-name/",
+      "sourceName": "Canada Deposit Insurance Corporation",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "c673923bfa34",
+      "value": "50",
+      "context": "Why is it worse if I retire at 50?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cdic.ca/depositors/whats-covered/deposits-held-in-one-name/",
+      "sourceName": "Canada Deposit Insurance Corporation",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "b55859fb9adf",
+      "value": "35",
+      "context": "You may withdraw for 35 to 45 years, and CPP and OAS do not start at 50.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "646270f58075",
+      "value": "45",
+      "context": "You may withdraw for 35 to 45 years, and CPP and OAS do not start at 50.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "9338e921c4be",
+      "value": "50",
+      "context": "You may withdraw for 35 to 45 years, and CPP and OAS do not start at 50.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    },
+    {
+      "id": "9fcfe1fb68f6",
+      "value": "$100,000",
+      "context": "CDIC combines one-name deposits, including GICs, up to $100,000 per category.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cdic.ca/depositors/whats-covered/deposits-held-in-one-name/",
+      "sourceName": "Canada Deposit Insurance Corporation",
+      "asOf": "2026-12-23",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "draft classification by writer; awaiting independent checker"
+      }
+    }
+  ]
+}
