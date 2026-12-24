@@ -1,0 +1,630 @@
+{
+  "slug": "robo-advisor-vs-bank-advisor-canada",
+  "publishDate": "2026-12-24",
+  "figures": [
+    {
+      "id": "f837a942bfe5",
+      "value": "20",
+      "context": "What this page adds: the registration-category split between a bank dealing representative and a robo portfolio manager, a proprietary-versus-open shelf test, and labelled 20-year wealth comparisons that add management fees to ETF MERs instead of quoting a single headline rate.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "736e0f601c90",
+      "value": "20",
+      "context": "Worked 20-year examples",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "220504f072b3",
+      "value": "December 24, 2026",
+      "context": "Registration, duty and shelf, from CSA, CIRO and FSRA materials read December 24, 2026",
+      "kind": "example",
+      "sourceUrl": "https://www.ciro.ca/office-investor/investing-basics/transferring-accounts-between-firms",
+      "sourceName": "Canadian Investment Regulatory Organization",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Site review date printed in the post, not a published official figure."
+      }
+    },
+    {
+      "id": "d60cb90dc07d",
+      "value": "January 1, 2027",
+      "context": "CIRO says that beginning January 1, 2027, annual reports will show fund expenses in dollars and as a percentage.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/office-investor/investing-basics/total-cost-reporting-what-investors-need-know-2027",
+      "sourceName": "Canadian Investment Regulatory Organization",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "CIRO says beginning January 1, 2027 investors will see the new annual-report information."
+      }
+    },
+    {
+      "id": "61503145d64a",
+      "value": "0.50%",
+      "context": "A 0.50% fee plus tax is not a 0.50% fee.",
+      "kind": "example",
+      "sourceUrl": "https://www.getsmarteraboutmoney.ca/learning-path/working-with-an-advisor/8-questions-to-ask-an-advisor/",
+      "sourceName": "GetSmarterAboutMoney",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled illustration percentage or chart rate, not a figure printed on the cited official page."
+      }
+    },
+    {
+      "id": "6a0b48f0981b",
+      "value": "20",
+      "context": "What do labelled 20-year wealth comparisons look like?",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "1eca5fa6c873",
+      "value": "$150,000,",
+      "context": "Example: illustration $150,000, 20 years, 5% return before fees",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "84121cb8a55a",
+      "value": "20",
+      "context": "Example: illustration $150,000, 20 years, 5% return before fees",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "d13025b8fc95",
+      "value": "5%",
+      "context": "Example: illustration $150,000, 20 years, 5% return before fees",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "f7fa0c98feb7",
+      "value": "$150,000",
+      "context": "Illustration starting balance $150,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "5704875c0575",
+      "value": "2.00%",
+      "context": "Illustration bank-fund all-in cost 2.00%",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "f312e6261bd8",
+      "value": "0.70%",
+      "context": "Illustration robo fee plus ETF MER 0.70%",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "fe39302d506e",
+      "value": "$3,000",
+      "context": "Illustration first-year bank-fund cost $3,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "77a2b10385e1",
+      "value": "$1,050",
+      "context": "Illustration first-year robo all-in cost $1,050",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "0ad0f85207ef",
+      "value": "$1,950",
+      "context": "Illustration first-year gap $1,950",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "45502a9afce9",
+      "value": "2.00%",
+      "context": "The 2.00% and 0.70% rates are illustrations.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "f6552669a39d",
+      "value": "0.70%",
+      "context": "The 2.00% and 0.70% rates are illustrations.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "6a8ec8d8fd5e",
+      "value": "$150,000",
+      "context": "First-year cost is the rate times $150,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "7121c0990ada",
+      "value": "20",
+      "context": "Over 20 years the gap compounds.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "d62bedc5ba52",
+      "value": "20",
+      "context": "A flat 20-year sum of $1,950 is $39,000 if the balance never grew.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "21bfaf7f21d3",
+      "value": "$1,950",
+      "context": "A flat 20-year sum of $1,950 is $39,000 if the balance never grew.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "5cf95130b24f",
+      "value": "$39,000",
+      "context": "A flat 20-year sum of $1,950 is $39,000 if the balance never grew.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "35068db0e500",
+      "value": "0.50%",
+      "context": "Illustration robo management fee 0.50%",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "908731ac66e9",
+      "value": "0.20%",
+      "context": "Illustration ETF MER 0.20%",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "bb1125ba1d82",
+      "value": "0.70%",
+      "context": "Illustration all-in robo cost 0.70%",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "e900a2ac3c31",
+      "value": "0.50%",
+      "context": "The 0.50% and 0.20% figures are illustrations.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "98ccc8f91b9d",
+      "value": "0.20%",
+      "context": "The 0.50% and 0.20% figures are illustrations.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "dcc1d3a76218",
+      "value": "20",
+      "context": "Example: illustration 20-year first-year-gap floor",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "54b3c1443e48",
+      "value": "$150,000",
+      "context": "Illustration annual gap on $150,000 $1,950",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "157d67b37601",
+      "value": "$1,950",
+      "context": "Illustration annual gap on $150,000 $1,950",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "da550211c03d",
+      "value": "20",
+      "context": "Years 20",
+      "kind": "example",
+      "sourceUrl": "https://www.getsmarteraboutmoney.ca/learning-path/working-with-an-advisor/8-questions-to-ask-an-advisor/",
+      "sourceName": "GetSmarterAboutMoney",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled illustration horizon or fee rate."
+      }
+    },
+    {
+      "id": "c69f11d9d900",
+      "value": "20",
+      "context": "Illustration 20-year floor, no compounding of the gap $39,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "184f1d1435b2",
+      "value": "$39,000",
+      "context": "Illustration 20-year floor, no compounding of the gap $39,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "2389b3985d1c",
+      "value": "$150,000",
+      "context": "Illustration: first-year all-in cost on $150,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "fec30e343700",
+      "value": "$1,050",
+      "context": "$1,050",
+      "kind": "example",
+      "sourceUrl": "https://www.getsmarteraboutmoney.ca/learning-path/working-with-an-advisor/8-questions-to-ask-an-advisor/",
+      "sourceName": "GetSmarterAboutMoney",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Not printed as this figure on the cited official page. Treated as illustration or derived arithmetic after the live check."
+      }
+    },
+    {
+      "id": "f55e7fdbb51c",
+      "value": "$3,000",
+      "context": "$3,000",
+      "kind": "example",
+      "sourceUrl": "https://www.getsmarteraboutmoney.ca/learning-path/working-with-an-advisor/8-questions-to-ask-an-advisor/",
+      "sourceName": "GetSmarterAboutMoney",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Not printed as this figure on the cited official page. Treated as illustration or derived arithmetic after the live check."
+      }
+    },
+    {
+      "id": "7efcb09f9fca",
+      "value": "10",
+      "context": "CIRO says the receiving firm starts the transfer, that it usually takes about 10 days, and that proprietary products may not move in kind.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/office-investor/investing-basics/transferring-accounts-between-firms",
+      "sourceName": "Canadian Investment Regulatory Organization",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Value 10 is printed on the cited page opened 2026-12-24 and supports this sentence."
+      }
+    },
+    {
+      "id": "22ce1d57e2f0",
+      "value": "2%",
+      "context": "That split is often cheaper than a 2% mutual-fund MER, and it is a different service from a bank advisor who combines product sales with limited planning.",
+      "kind": "example",
+      "sourceUrl": "https://www.getsmarteraboutmoney.ca/learning-path/working-with-an-advisor/8-questions-to-ask-an-advisor/",
+      "sourceName": "GetSmarterAboutMoney",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled illustration horizon or fee rate."
+      }
+    },
+    {
+      "id": "f27ffebb1380",
+      "value": "January 1, 2027",
+      "context": "CIRO says that beginning January 1, 2027, annual reports will show fund costs in dollars and as a percentage.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ciro.ca/office-investor/investing-basics/total-cost-reporting-what-investors-need-know-2027",
+      "sourceName": "Canadian Investment Regulatory Organization",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "CIRO says beginning January 1, 2027 investors will see the new annual-report information."
+      }
+    }
+  ]
+}

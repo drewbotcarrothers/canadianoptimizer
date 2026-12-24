@@ -241,6 +241,8 @@ export const mutualFundFeesSeriesAVsFCanada = invPost(
         <li><a href="/blog/total-cost-reporting-canada/">Total cost reporting: what your statement now shows</a></li>
         <li><a href="/blog/questions-to-ask-financial-advisor-canada/">Questions to ask a financial advisor</a></li>
         <li><a href="/blog/best-robo-advisors-canada/">Best robo-advisors in Canada</a></li>
+        <li><a href="/blog/mutual-fund-mer-and-trailing-commissions-canada/">Canadian mutual fund fees: MER, trailers and the DSC ban</a></li>
+        <li><a href="/blog/crm3-total-cost-reporting-canada/">CRM3 total cost reporting</a></li>
     </ul>
 
     <div class="cta-section">

@@ -240,6 +240,8 @@ export const isAFinancialAdvisorWorthItCanada = invPost(
         <li><a href="/blog/total-cost-reporting-canada/">How to read your first all-in fee report</a></li>
         <li><a href="/blog/mer-drag-index-funds-canada/">MER drag and index funds</a></li>
         <li><a href="/blog/transfer-investment-account-leave-advisor-canada/">How to leave your advisor</a></li>
+        <li><a href="/blog/fee-only-financial-planner-canada/">Fee-only financial planners</a></li>
+        <li><a href="/blog/switching-financial-advisors-canada/">Switching financial advisors</a></li>
     </ul>
 
     <div class="cta-section">

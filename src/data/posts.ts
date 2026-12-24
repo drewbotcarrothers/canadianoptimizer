@@ -45,6 +45,7 @@ import { batch20261220Posts } from './nov2026/batch-2026-12-20';
 import { batch20261221Posts } from './nov2026/batch-2026-12-21';
 import { batch20261222Posts } from './nov2026/batch-2026-12-22';
 import { batch20261223Posts } from './nov2026/batch-2026-12-23';
+import { batch20261224Posts } from './nov2026/batch-2026-12-24';
 import { batch20261205Posts } from './nov2026/batch-2026-12-05';
 import { batch20261206Posts } from './nov2026/batch-2026-12-06';
 
@@ -23516,6 +23517,11 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <li><a href="/blog/primary-residence-vs-rental-property-canada/">Principal residence versus rental</a> — the tax classification is a different test from the insurance form.</li>
         <li><a href="/blog/landlord-incorporation-when-it-pays-canada/">Landlord incorporation</a> — a corporation is not a liability policy.</li>
         <li><a href="/blog/insurance-shopping-without-over-insuring-canada/">Shopping without over-insuring</a> — deductibles as a deliberate self-insure.</li>
+        <li><a href="/blog/sewer-backup-insurance-canada/">Sewer backup insurance</a> — limits, deductibles and municipal prevention rebates.</li>
+        <li><a href="/blog/tenant-insurance-canada-guide/">Tenant insurance in Canada</a> — coverage, lease rules and settlement methods.</li>
+        <li><a href="/blog/earthquake-insurance-canada/">Earthquake insurance in Canada</a> — percentage deductibles and seismic zones.</li>
+        <li><a href="/blog/home-insurance-deductible-canada/">Home insurance deductibles</a> — how to choose a deductible and when not to claim.</li>
+        <li><a href="/blog/vacant-home-and-snowbird-home-insurance-canada/">Vacant home and snowbird insurance rules</a> — heating checks and vacancy permits.</li>
         <li><a href="/blog/trip-cancellation-vs-trip-interruption-insurance-canada/">Trip cancellation vs trip interruption insurance</a></li>
         <li><a href="/blog/super-visa-health-insurance-parents-grandparents-canada/">Super visa health insurance for parents and grandparents</a></li>
         <li><a href="/blog/travel-advisories-and-travel-insurance-canada/">Travel advisories and travel insurance</a></li>
@@ -27505,6 +27511,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
   ...batch20261221Posts,
   ...batch20261222Posts,
   ...batch20261223Posts,
+  ...batch20261224Posts,
   ...batch20261205Posts,
   ...batch20261206Posts,
 

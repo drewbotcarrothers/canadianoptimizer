@@ -200,6 +200,8 @@ export const advisorComplaintObsiCipfCanada = invPost(
         <li><a href="/blog/transfer-investment-account-leave-advisor-canada/">Leave your advisor</a></li>
         <li><a href="/blog/is-a-financial-advisor-worth-it-canada/">Is a 1% advisor worth it?</a></li>
         <li><a href="/blog/fee-only-advice-only-planners-canada/">Fee-only planners</a></li>
+        <li><a href="/blog/switching-financial-advisors-canada/">Switching financial advisors without a tax hit</a></li>
+        <li><a href="/blog/fee-only-financial-planner-canada/">Fee-only planner credentials and fees</a></li>
     </ul>
 
     <p><strong>Related:</strong> <a href="/blog/bank-complaint-process-canada/">How to complain about a bank: steps, deadlines and the ombudsman</a></p>

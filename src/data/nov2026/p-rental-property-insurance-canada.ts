@@ -191,6 +191,9 @@ const content = `<div class="container">
         <li><a href="/blog/home-tenant-insurance-coverage-gaps-canada/">Home and tenant coverage gaps</a> — rebuild cost, water endorsements, and special limits, which this page leaves alone.</li>
         <li><a href="/blog/condo-insurance-canada/">Condo insurance</a> — the corporation's policy versus the unit owner's, including when the unit is rented.</li>
         <li><a href="/blog/overland-flood-insurance-canada/">Overland flood</a> — water across the ground, which is not the burst-pipe peril.</li>
+        <li><a href="/blog/tenant-insurance-canada-guide/">Tenant insurance</a> — the renter's contents and liability form, which a landlord policy does not replace.</li>
+        <li><a href="/blog/vacant-home-and-snowbird-home-insurance-canada/">Vacant home and snowbird rules</a> — occupancy conditions when a house sits empty.</li>
+        <li><a href="/blog/sewer-backup-insurance-canada/">Sewer backup insurance</a> — the drain endorsement on a house or rental.</li>
         <li><a href="/blog/secondary-suite-house-hacking-canada/">Secondary suites</a> — the tax and financing file that sits beside the insurance form.</li>
         <li><a href="/blog/renting-a-room-tax-canada/">Renting a room</a> — how the income is taxed when you still live there.</li>
         <li><a href="/blog/short-term-rental-income-tax-canada/">Short-term rental income tax</a> — the non-compliant expense denial, including insurance.</li>

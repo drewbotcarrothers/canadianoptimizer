@@ -1,0 +1,502 @@
+{
+  "slug": "tenant-insurance-canada-guide",
+  "publishDate": "2026-12-24",
+  "figures": [
+    {
+      "id": "5c06ca91e44a",
+      "value": "December 24, 2026",
+      "context": "Who usually insures what in a rented home, from FCAC and AMF pages read December 24, 2026",
+      "kind": "example",
+      "sourceUrl": "https://lautorite.qc.ca/grand-public/assurance/assurance-habitation",
+      "sourceName": "Autorit\u00e9 des march\u00e9s financiers",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Site review date printed in the post, not a published official figure."
+      }
+    },
+    {
+      "id": "b793fa285b68",
+      "value": "December 15, 2026",
+      "context": "The Guide to Ontario's standard lease , updated December 15, 2026, says that in section 11 the landlord and tenant can agree whether the tenant must have liability insurance.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/guide-ontarios-standard-lease",
+      "sourceName": "Government of Ontario",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Value December 15, 2026 is printed on the cited page opened 2026-12-24 and supports this sentence."
+      }
+    },
+    {
+      "id": "78e8a5dc6014",
+      "value": "April 30, 2018",
+      "context": "The standard lease is required for most residential tenancy agreements signed on or after April 30, 2018.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/guide-ontarios-standard-lease",
+      "sourceName": "Government of Ontario",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Value April 30, 2018 is printed on the cited page opened 2026-12-24 and supports this sentence."
+      }
+    },
+    {
+      "id": "d7f479127991",
+      "value": "March 4, 2026",
+      "context": "The Residential Tenancy Branch tenancy-agreements page , last updated March 4, 2026, says additional terms are generally binding if the tenant agrees to them and if they do not contradict the Residential Tenancy Act.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/housing-tenancy/residential-tenancies/starting-a-tenancy/tenancy-agreements",
+      "sourceName": "Government of British Columbia",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Value March 4, 2026 is printed on the cited page opened 2026-12-24 and supports this sentence."
+      }
+    },
+    {
+      "id": "db8cbc73c7ba",
+      "value": "21",
+      "context": "The same page says every agreement needs the standard terms required by the Act, and that landlords must give the tenant a copy within 21 days of signing.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/housing-tenancy/residential-tenancies/starting-a-tenancy/tenancy-agreements",
+      "sourceName": "Government of British Columbia",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "BC tenancy-agreements page says landlords must give the tenant a copy within 21 days of signing. Ontario standard-lease guide prints the same 21-day copy rule."
+      }
+    },
+    {
+      "id": "b5dab751b4fb",
+      "value": "9355",
+      "context": "The cited decision is 9355-9706 Qu\u00e9bec inc. c.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.tal.gouv.qc.ca/en/summary-decisions-conditions-of-the-lease",
+      "sourceName": "Tribunal administratif du logement",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Value 9355 is printed on the cited page opened 2026-12-24 and supports this sentence."
+      }
+    },
+    {
+      "id": "e8bc4512b24b",
+      "value": "December 17, 2019",
+      "context": "Kwart Owusu, December 17, 2019.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.tal.gouv.qc.ca/en/summary-decisions-conditions-of-the-lease",
+      "sourceName": "Tribunal administratif du logement",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Value December 17, 2019 is printed on the cited page opened 2026-12-24 and supports this sentence."
+      }
+    },
+    {
+      "id": "574da2fe9432",
+      "value": "October 19, 2022",
+      "context": "Fekrache, October 19, 2022, the lessor asked to amend the building by-law to require liability insurance.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.tal.gouv.qc.ca/en/summary-decisions-conditions-of-the-lease",
+      "sourceName": "Tribunal administratif du logement",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Value October 19, 2022 is printed on the cited page opened 2026-12-24 and supports this sentence."
+      }
+    },
+    {
+      "id": "cb30606a826c",
+      "value": "December 24, 2026",
+      "context": "Lease rules on tenant insurance, official pages read December 24, 2026",
+      "kind": "example",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/insurance/home.html",
+      "sourceName": "Government of Canada",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Site review date printed in the post, not a published official figure."
+      }
+    },
+    {
+      "id": "4a345eb68973",
+      "value": "11",
+      "context": "Ontario Standard lease s. 11: parties can require liability insurance; contents cover is the tenant's choice Which box is ticked, and whether proof can be requested",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/guide-ontarios-standard-lease",
+      "sourceName": "Government of Ontario",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Value 11 is printed on the cited page opened 2026-12-24 and supports this sentence."
+      }
+    },
+    {
+      "id": "bfb32ff052b7",
+      "value": "$8,000",
+      "context": "Illustration replacement cost of damaged contents $8,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "4deab610c740",
+      "value": "$3,200",
+      "context": "Illustration actual cash value after depreciation $3,200",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "381e68821fff",
+      "value": "$500",
+      "context": "Illustration deductible $500",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "a70f6c5a0a56",
+      "value": "$2,700",
+      "context": "Illustration ACV settlement after deductible $2,700",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "a3e86a9c48dd",
+      "value": "$7,500",
+      "context": "Illustration replacement-cost settlement after deductible $7,500",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "be4c2824d3a8",
+      "value": "$8,000,",
+      "context": "The $8,000, $3,200 and $500 figures are illustrations.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "f01aac287518",
+      "value": "$3,200",
+      "context": "The $8,000, $3,200 and $500 figures are illustrations.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "a614acbccb15",
+      "value": "$500",
+      "context": "The $8,000, $3,200 and $500 figures are illustrations.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "da18bb026548",
+      "value": "$4,800",
+      "context": "The $4,800 gap between the two settlements is why the settlement method belongs on the declarations page.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "25f597db15a6",
+      "value": "$2,000",
+      "context": "FCAC's own computer example uses a $2,000 purchase and a five-year age to show depreciation; those figures are the agency's illustration, not this household.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/insurance/home.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "FCAC home-insurance page prints the $2,000 computer and five-year replacement-value illustration."
+      }
+    },
+    {
+      "id": "718a9a453c95",
+      "value": "$40,000",
+      "context": "Illustration building repair billed to the tenant $40,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "df97717f74ee",
+      "value": "$1,000,000",
+      "context": "Illustration tenant liability limit $1,000,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "2cedcdef284a",
+      "value": "$40,000",
+      "context": "Illustration amount inside the liability limit $40,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "f8bfb14bd646",
+      "value": "$40,000",
+      "context": "The $40,000 repair and the $1,000,000 limit are illustrations.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "8378438c2a18",
+      "value": "$1,000,000",
+      "context": "The $40,000 repair and the $1,000,000 limit are illustrations.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "3add0a881d64",
+      "value": "$3,600",
+      "context": "Illustration hotel and extra food for one month $3,600",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "f8a2b366e60c",
+      "value": "$900",
+      "context": "Illustration normal monthly food and transit $900",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "f575f0a5ed5a",
+      "value": "$2,700",
+      "context": "Illustration ALE claim, increase over normal costs $2,700",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "1710b8cc96f8",
+      "value": "$600",
+      "context": "A tenant with a $600 contents loss and a $500 deductible is in that conversation.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/insurance/make-claim.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Value $600 was not on the originally cited page; it is printed on https://www.canada.ca/en/financial-consumer-agency/services/insurance/make-claim.html, opened 2026-12-24."
+      }
+    },
+    {
+      "id": "1e21f3ced4b3",
+      "value": "$500",
+      "context": "A tenant with a $600 contents loss and a $500 deductible is in that conversation.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/insurance/make-claim.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Value $500 was not on the originally cited page; it is printed on https://www.canada.ca/en/financial-consumer-agency/services/insurance/make-claim.html, opened 2026-12-24."
+      }
+    },
+    {
+      "id": "5cbb6bf50f7d",
+      "value": "October 19, 2022",
+      "context": "A TAL summary dated October 19, 2022, dismissed an attempt to add a liability-insurance clause to a building by-law, calling it a disguised rent increase.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.tal.gouv.qc.ca/en/summary-decisions-conditions-of-the-lease",
+      "sourceName": "Tribunal administratif du logement",
+      "asOf": "2026-12-24",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Value October 19, 2022 is printed on the cited page opened 2026-12-24 and supports this sentence."
+      }
+    }
+  ]
+}
