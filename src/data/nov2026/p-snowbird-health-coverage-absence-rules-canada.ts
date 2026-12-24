@@ -206,6 +206,7 @@ const content = `<div class="container">
         <li><a href="/blog/private-health-dental-insurance-canada/">Private health and dental</a> — the domestic contract a travel policy does not replace.</li>
         <li><a href="/blog/healthcare-costs-retirement/">Healthcare costs in retirement</a> — drugs and dental after you are home.</li>
         <li><a href="/blog/housing-decisions-retirement/">Housing decisions in retirement</a> — a long absence is also a housing plan.</li>
+        <li><a href="/blog/vacant-home-and-snowbird-home-insurance-canada/">Vacant home and snowbird home-insurance rules</a> — the house clock, which is not the health-card clock.</li>
         <li><a href="/blog/canadian-insurance-planning-guide/">Insurance planning guide</a> — where this certificate sits among the others.</li>
         <li><a href="/blog/super-visa-health-insurance-parents-grandparents-canada/">Super visa health insurance for parents and grandparents</a></li>
         <li><a href="/blog/travel-advisories-and-travel-insurance-canada/">Travel advisories and travel insurance</a></li>

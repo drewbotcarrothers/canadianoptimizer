@@ -175,6 +175,10 @@ const content = `<div class="container">
 
     <h2>Related reading</h2>
     <ul>
+        <li><a href="/blog/sewer-backup-insurance-canada/">Sewer backup insurance</a> — drain backup, which is a different endorsement from overland flood.</li>
+        <li><a href="/blog/tenant-insurance-canada-guide/">Tenant insurance</a> — a renter's contents after a flood, which the landlord's policy does not replace.</li>
+        <li><a href="/blog/home-insurance-deductible-canada/">Home insurance deductibles</a> — flood deductibles are often higher than the base deductible.</li>
+        <li><a href="/blog/earthquake-insurance-canada/">Earthquake insurance</a> — another catastrophe endorsement with its own deductible.</li>
         <li><a href="/blog/home-tenant-insurance-coverage-gaps-canada/">Home and tenant coverage gaps</a> — the wider map of what a base form leaves out.</li>
         <li><a href="/blog/condo-insurance-canada/">Condo insurance</a> — the corporation's policy versus the unit owner's, including a water-leak deductible.</li>
         <li><a href="/blog/insurance-shopping-without-over-insuring-canada/">Shopping without over-insuring</a> — buy the loss once.</li>

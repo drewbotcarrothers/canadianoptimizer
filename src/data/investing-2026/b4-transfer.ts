@@ -232,6 +232,9 @@ export const transferInvestmentAccountLeaveAdvisorCanada = invPost(
         <li><a href="/blog/mutual-fund-fees-series-a-vs-f-canada/">Mutual fund fees: Series A vs F</a></li>
         <li><a href="/blog/questions-to-ask-financial-advisor-canada/">Questions to ask a financial advisor</a></li>
         <li><a href="/blog/is-a-financial-advisor-worth-it-canada/">Is a 1% advisor worth it?</a></li>
+        <li><a href="/blog/switching-financial-advisors-canada/">Switching financial advisors without a tax hit</a></li>
+        <li><a href="/blog/robo-advisor-vs-bank-advisor-canada/">Robo-advisor versus bank advisor</a></li>
+        <li><a href="/blog/mutual-fund-mer-and-trailing-commissions-canada/">Mutual fund MER and trailing commissions</a></li>
     </ul>
 
     <div class="cta-section">

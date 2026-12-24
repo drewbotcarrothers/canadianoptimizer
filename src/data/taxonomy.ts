@@ -555,8 +555,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "The guides compare what each option really charges, the questions to ask before you sign, red flags, how complaints work, and how to switch without triggering tax in a taxable account. Fees come from the providers' own disclosure pages with the date checked.",
       "If you are weighing doing it yourself instead, the passive ETF hub shows the low-maintenance DIY path.",
     ],
-    decisions: ["What does a robo-advisor or advisor really cost me?", "Which questions should I ask before signing?", "What are the red flags?", "How do I switch without triggering tax?"],
-    startHere: [],
+    decisions: ["What does a robo-advisor or advisor really cost me?", "Which questions should I ask before signing?", "What are the red flags?", "How do I switch without triggering tax?", "How does a fee-only planner charge, and is the fee deductible?", "How do I read a CRM3 total-cost report?", "What do mutual-fund MER, trailers and the DSC ban mean?", "How do I switch advisors without a tax hit?", "How does a robo-advisor compare with a bank advisor?"],
+    startHere: ["fee-only-financial-planner-canada", "crm3-total-cost-reporting-canada", "mutual-fund-mer-and-trailing-commissions-canada", "switching-financial-advisors-canada", "robo-advisor-vs-bank-advisor-canada", "robo-advisor-vs-financial-advisor-canada", "best-robo-advisors-canada"],
   },
   "investing/brokerages-platforms": {
     intro: [
@@ -1026,8 +1026,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with overland flood if the question is which water event a policy or a disaster program pays, then condo insurance if the question is the corporation's policy versus yours. The coverage gaps guide is the wider map of dwelling, contents, liability, and rental exclusions. Rules below are from statutes and government pages with the date checked.",
       "Landlords should also read the landlords hub in Real Estate for the tax side of a rental.",
     ],
-    decisions: ["What does my home or tenant policy not cover?", "Does a homeowner policy cover a rental, or do I need landlord insurance?", "Does my policy cover overland flood, or only a burst pipe?", "Who pays the condo corporation's deductible?", "What changes if I rent out my place?"],
-    startHere: ["rental-property-insurance-canada", "overland-flood-insurance-canada", "condo-insurance-canada", "home-tenant-insurance-coverage-gaps-canada"],
+    decisions: ["What does my home or tenant policy not cover?", "Does a homeowner policy cover a rental, or do I need landlord insurance?", "Does my policy cover overland flood, or only a burst pipe?", "Who pays the condo corporation's deductible?", "What changes if I rent out my place?", "Is sewer backup covered, and what does a municipal subsidy pay?", "Can a landlord require tenant insurance?", "When is earthquake insurance worth the percentage deductible?", "How do I choose a home-insurance deductible?", "What changes if the house is vacant or I am away for the winter?"],
+    startHere: ["rental-property-insurance-canada", "overland-flood-insurance-canada", "sewer-backup-insurance-canada", "tenant-insurance-canada-guide", "earthquake-insurance-canada", "home-insurance-deductible-canada", "vacant-home-and-snowbird-home-insurance-canada", "condo-insurance-canada", "home-tenant-insurance-coverage-gaps-canada"],
   },
   "government-benefits/family-child": {
     intro: [

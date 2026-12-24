@@ -269,6 +269,9 @@ export const roboAdvisorVsFinancialAdvisorCanada = invPost(
         <li><a href="/blog/couch-potato-portfolio-canada/">Couch potato investing in Canada</a></li>
         <li><a href="/blog/mer-drag-index-funds-canada/">MER drag on index funds</a></li>
         <li><a href="/blog/how-to-invest-canada-guide/">How to invest in Canada</a></li>
+        <li><a href="/blog/robo-advisor-vs-bank-advisor-canada/">Robo-advisor versus bank advisor</a></li>
+        <li><a href="/blog/fee-only-financial-planner-canada/">Fee-only financial planners</a></li>
+        <li><a href="/blog/switching-financial-advisors-canada/">Switching financial advisors</a></li>
         <li><a href="/blog/build-retirement-plan-7-steps/">Build a retirement plan in 7 steps</a></li>
     </ul>
 

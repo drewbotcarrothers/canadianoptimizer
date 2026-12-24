@@ -191,6 +191,11 @@ const content = `<div class="container">
     <ul>
         <li><a href="/blog/home-tenant-insurance-coverage-gaps-canada/">Home and tenant coverage gaps</a> — the base form, including the condo row in brief.</li>
         <li><a href="/blog/overland-flood-insurance-canada/">Overland flood insurance</a> — water from outside, which a unit policy may still exclude.</li>
+        <li><a href="/blog/sewer-backup-insurance-canada/">Sewer backup insurance</a> — drain backup on a unit or house policy.</li>
+        <li><a href="/blog/earthquake-insurance-canada/">Earthquake insurance</a> — the percentage deductible on a unit or house endorsement.</li>
+        <li><a href="/blog/home-insurance-deductible-canada/">Home insurance deductibles</a> — when a small claim is not worth filing.</li>
+        <li><a href="/blog/tenant-insurance-canada-guide/">Tenant insurance</a> — the renter's form when the condo unit is leased.</li>
+        <li><a href="/blog/vacant-home-and-snowbird-home-insurance-canada/">Vacant home and snowbird rules</a> — absence conditions on a unit policy.</li>
         <li><a href="/blog/insurance-shopping-without-over-insuring-canada/">Shopping without over-insuring</a> — do not buy the strata's loss twice.</li>
         <li><a href="/blog/canadian-insurance-planning-guide/">Insurance planning guide</a> — where the unit policy sits in the stack.</li>
         <li><a href="/blog/housing-decisions-retirement/">Housing decisions in retirement</a> — a condo move does not keep the old homeowner policy.</li>

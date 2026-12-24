@@ -204,6 +204,8 @@ export const feeOnlyAdviceOnlyPlannersCanada = invPost(
         <li><a href="/blog/questions-to-ask-financial-advisor-canada/">Questions to ask an advisor</a></li>
         <li><a href="/blog/check-financial-advisor-registration-canada/">Check advisor registration</a></li>
         <li><a href="/blog/advisor-complaint-obsi-cipf-canada/">When an advisor gets it wrong</a></li>
+        <li><a href="/blog/fee-only-financial-planner-canada/">Fee-only financial planners: credentials, tax and break-even math</a></li>
+        <li><a href="/blog/robo-advisor-vs-bank-advisor-canada/">Robo-advisor versus bank advisor</a></li>
     </ul>
 
     <div class="cta-section">

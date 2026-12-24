@@ -260,6 +260,8 @@ export const totalCostReportingCanada = invPost(
         <li><a href="/blog/check-financial-advisor-registration-canada/">How to check an advisor is registered</a></li>
         <li><a href="/blog/mer-drag-index-funds-canada/">MER drag on index funds</a></li>
         <li><a href="/blog/best-robo-advisors-canada/">Best robo-advisors in Canada</a></li>
+        <li><a href="/blog/crm3-total-cost-reporting-canada/">CRM3 total cost reporting: how to audit the 2026 fee report</a></li>
+        <li><a href="/blog/mutual-fund-mer-and-trailing-commissions-canada/">Mutual fund MER, trailers and the DSC ban</a></li>
     </ul>
 
     <div class="cta-section">
