@@ -15,7 +15,7 @@ const content = `<div class="container">
         For years the annual statement showed the dealer's fee and left the fund's own cost in a percentage somewhere else. <span class="highlight">CRM3, also called Total Cost Reporting, puts fund expenses on the same annual report, in dollars, starting with the 2026 year.</span> The fee map sits in the <a href="${HUB}">hands-off investing hub</a>.
     </div>
 
-    <p>CRM3 Total Cost Reporting in Canada requires dealers and insurers to show fund costs in dollars and as a percentage. The CSA and CCIR enhancements took effect January 1, 2026. The first enhanced annual reports cover the year ending December 31, 2026. CIRO says investors will see the new information beginning January 1, 2027. No new fees are being added.</p>
+    <p>CRM3 Total Cost Reporting in Canada requires dealers and insurers to show fund costs in dollars and as a percentage. The CSA and CCIR notice says the enhancements take effect January 1, 2026, and the first enhanced reports cover the year ending December 31, 2026. CIRO says investors will see the new information beginning January 1, 2027. No new fees are being added.</p>
 
     <div class="callout">
         <strong>Key takeaways:</strong>

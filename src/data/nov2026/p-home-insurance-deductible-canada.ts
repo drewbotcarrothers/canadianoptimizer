@@ -8,6 +8,7 @@ const FCAC_CLAIM = 'https://www.canada.ca/en/financial-consumer-agency/services/
 const FCAC_DIS = 'https://www.canada.ca/en/financial-consumer-agency/services/insurance/unexpected-events-disasters.html';
 const FSRA = 'https://www.fsrao.ca/consumers/property-and-other-insurance/helping-you-navigate-property-insurance';
 const IBC_GLOSS = 'https://www.ibc.ca/insurance-basics/glossary';
+const IBC_FAQ = 'https://www.ibc.ca/stay-protected/severe-weather-centre/severe-weather-insurance-faqs';
 const AMF = 'https://lautorite.qc.ca/grand-public/assurance/assurance-habitation';
 
 const disclaimer = `General education, not insurance or legal advice, and not a quote. Deductible definitions and the claim example are from Financial Consumer Agency of Canada pages. FSRA's consumer questions and the AMF franchise example are from those regulators' pages. IBC's glossary defines a deductible. Dollar results in the labelled examples are illustrations, including the $1,000, $2,500 and $5,000 deductible choices, which are not a published national menu. Confirm the current declarations page and a written quote before you change a deductible.`;
@@ -206,7 +207,7 @@ const content = `<div class="container">
     <h3>Does a deductible apply if I am not at fault?</h3>
     <p>Yes, on a property claim. IBC's glossary says the obligation to pay a deductible is not based on whether the insured is at fault.</p>
     <h3>How long do I have to submit a claim?</h3>
-    <p>FCAC says the limit usually varies from 90 days to 12 months from the date of the loss. Check your policy. IBC notes a two-year legal window in some property claims, and still recommends reporting as soon as possible.</p>
+    <p>FCAC says the limit usually varies from 90 days to 12 months from the date of the loss. Check your policy. <a href="${IBC_FAQ}">IBC's severe-weather claims FAQ</a> says most homeowner policies have a two-year time limit to report or settle a claim, and still recommends reporting as soon as possible.</p>
 
     <p>A deductible decision is easier after the coverage itself is right. Missing endorsements and vacancy conditions can deny a claim entirely, which no deductible choice can fix.</p>
 
@@ -218,6 +219,7 @@ const content = `<div class="container">
         <li><a href="${FCAC_DIS}">Financial Consumer Agency of Canada: Unexpected events and disasters</a>, flood and earthquake deductibles, reviewed December 24, 2026</li>
         <li><a href="${FSRA}">FSRA: Helping you navigate property insurance</a>, reviewed December 24, 2026</li>
         <li><a href="${IBC_GLOSS}">Insurance Bureau of Canada: Glossary</a>, deductible, reviewed December 24, 2026</li>
+        <li><a href="${IBC_FAQ}">Insurance Bureau of Canada: Severe weather insurance FAQs</a>, two-year claim window, reviewed December 24, 2026</li>
         <li><a href="${AMF}">AMF: Assurance habitation</a>, franchise example, reviewed December 24, 2026</li>
     </ul>
 

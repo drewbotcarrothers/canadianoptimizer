@@ -5,6 +5,7 @@ const HUB = '/category/insurance/home-tenant/';
 const FCAC = 'https://www.canada.ca/en/financial-consumer-agency/services/insurance/unexpected-events-disasters.html';
 const IBC_EQ = 'https://www.ibc.ca/stay-protected/protect-your-property/earthquake';
 const IBC_TAKE = 'https://www.ibc.ca/news-insights/in-focus/preparing-for-the-inevitable-why-canada-must-address-its-earthquake-risk-now';
+const IBC_FACILITY = 'https://www.ibc.ca/issues-and-advocacy/climate/canada-must-prepare-for-a-catastrophic-earthquake';
 const NR_WEST = 'https://www.earthquakescanada.nrcan.gc.ca/zones/westcan-en.php';
 const NR_EAST = 'https://www.earthquakescanada.nrcan.gc.ca/zones/eastcan-en.php';
 const FSRA = 'https://www.fsrao.ca/consumers/property-and-other-insurance/helping-you-navigate-property-insurance';
@@ -182,7 +183,7 @@ const content = `<div class="container">
         <strong>Watch out:</strong>
         <p>The expensive mix-up is assuming earthquake cover is inside a standard home policy. IBC says it is not. Another mix-up is reading the base $1,000 deductible as the earthquake deductible. FCAC says the earthquake deductible is usually a percentage. A third is assuming fire after a quake is excluded; ask, because fire is often a base peril. A fourth is declining available cover and assuming a government program will rebuild the house. FCAC says disaster assistance may be unavailable if the peril was insurable and you did not buy it.</p>
     </div>
-    <p>A licensed broker can quote the endorsement. A structural engineer can assess a house after a quake. This page is education. In November 2026 IBC reported that the federal government had tabled legislation for a Canadian Earthquake Insurance Facility aimed at insurer stability after a catastrophic quake. That facility is not a homeowner claim cheque. Do not treat a backstop for insurers as a substitute for the endorsement.</p>
+    <p>A licensed broker can quote the endorsement. A structural engineer can assess a house after a quake. This page is education. <a href="${IBC_FACILITY}">IBC's earthquake-preparedness page</a> says that in November 2026 the federal government tabled legislation to establish the Canadian Earthquake Insurance Facility, a framework to provide financial support to property and casualty insurers after a catastrophic earthquake. That facility is not a homeowner claim cheque. Do not treat a backstop for insurers as a substitute for the endorsement.</p>
 
     <h2 id="checklist">Checklist</h2>
     <ul class="checklist">
@@ -228,6 +229,7 @@ const content = `<div class="container">
         <li><a href="${FCAC}">Financial Consumer Agency of Canada: Home insurance for unexpected events and disasters</a>, earthquake deductible range, reviewed December 24, 2026</li>
         <li><a href="${IBC_EQ}">Insurance Bureau of Canada: Earthquake Protection</a>, reviewed December 24, 2026</li>
         <li><a href="${IBC_TAKE}">Insurance Bureau of Canada: Why Canada must address its earthquake risk now</a>, November 12, 2025, take-up estimates, reviewed December 24, 2026</li>
+        <li><a href="${IBC_FACILITY}">Insurance Bureau of Canada: Canada must prepare for a catastrophic earthquake</a>, November 2026 facility legislation, reviewed December 24, 2026</li>
         <li><a href="${NR_WEST}">Natural Resources Canada: Seismic zones in Western Canada</a>, reviewed December 24, 2026</li>
         <li><a href="${NR_EAST}">Natural Resources Canada: Earthquake zones in Eastern Canada</a>, reviewed December 24, 2026</li>
         <li><a href="${FSRA}">FSRA: Helping you navigate property insurance</a>, reviewed December 24, 2026</li>

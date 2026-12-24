@@ -16,7 +16,7 @@ const content = `<div class="container">
         The sticker on a mutual fund is the MER. The cost that matters is the MER plus trading costs, plus any advice fee sitting outside the fund. <span class="highlight">New deferred sales charges have been banned since June 1, 2022, and discount brokers can no longer take trailing commissions.</span> The fee map sits in the <a href="${HUB}">hands-off investing hub</a>.
     </div>
 
-    <p>Canadian mutual fund fees are the MER, the trading expense ratio, and any separate advice fee. The OSC says the deferred sales charge ban took effect June 1, 2022, matching the CSA ban. The CSA banned trailing commissions for order-execution-only dealers on the same date. CIRO says the Fund Expense Ratio is the MER plus the TER. Series A, F and D are different ways of paying for advice.</p>
+    <p>Canadian mutual fund fees are the MER, the trading expense ratio, and any separate advice fee. GetSmarterAboutMoney says the deferred sales charge option is banned as of June 1, 2022. The CSA banned trailing commissions for order-execution-only dealers on the same date. CIRO says the Fund Expense Ratio is the MER plus the TER. Series A, F and D are different ways of paying for advice.</p>
 
     <div class="callout">
         <strong>Key takeaways:</strong>
@@ -191,7 +191,7 @@ const content = `<div class="container">
     <h3>What is a mutual fund MER in Canada?</h3>
     <p>It is the fund's management expense ratio: management fee, operating costs and taxes, as a percentage of assets. Trading costs sit in the TER. CIRO says FER equals MER plus TER.</p>
     <h3>Are deferred sales charges still allowed?</h3>
-    <p>Not for new sales after June 1, 2022. The OSC said no new DSC sales would be permitted from that date. Old schedules could run their course.</p>
+    <p>Not for new sales after June 1, 2022. The OSC anticipated that effective date, and GetSmarterAboutMoney says the deferred sales charge option is banned as of June 1, 2022. Old schedules could run their course.</p>
     <h3>Can a discount broker still receive trailing commissions?</h3>
     <p>No. The CSA banned trailing commissions to order-execution-only dealers effective June 1, 2022.</p>
     <h3>Is Series F always cheaper than Series A?</h3>

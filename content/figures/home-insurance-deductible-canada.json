@@ -6,32 +6,32 @@
       "id": "aae07126d34b",
       "value": "$600",
       "context": "FCAC's claim example: a $600 claim with a $500 deductible pays $100, and the premium may still rise later.",
-      "kind": "example",
-      "sourceUrl": "",
-      "sourceName": "",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/insurance/make-claim.html",
+      "sourceName": "Financial Consumer Agency of Canada",
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "FCAC claims page prints the $600 claim, $500 deductible and $100 reimbursement illustration."
       }
     },
     {
       "id": "77753a5c1243",
       "value": "$500",
       "context": "FCAC's claim example: a $600 claim with a $500 deductible pays $100, and the premium may still rise later.",
-      "kind": "example",
-      "sourceUrl": "",
-      "sourceName": "",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/insurance/make-claim.html",
+      "sourceName": "Financial Consumer Agency of Canada",
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "FCAC claims page prints the $600 claim, $500 deductible and $100 reimbursement illustration."
       }
     },
     {
@@ -44,10 +44,10 @@
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
       }
     },
     {
@@ -60,10 +60,10 @@
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
       }
     },
     {
@@ -76,10 +76,10 @@
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
       }
     },
     {
@@ -92,138 +92,138 @@
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
       }
     },
     {
       "id": "406b1197d3d2",
       "value": "$2,000",
       "context": "FCAC's \"how insurance works\" page uses a $2,000 claim and a $500 deductible: the insurer covers $1,500.",
-      "kind": "example",
-      "sourceUrl": "https://www.ibc.ca/insurance-basics/glossary",
-      "sourceName": "",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/insurance/determining-insurance-needs.html",
+      "sourceName": "Financial Consumer Agency of Canada",
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "FCAC how-insurance-works page prints the $2,000 claim, $500 deductible and $1,500 coverage illustration."
       }
     },
     {
       "id": "c2f2ad14474d",
       "value": "$500",
       "context": "FCAC's \"how insurance works\" page uses a $2,000 claim and a $500 deductible: the insurer covers $1,500.",
-      "kind": "example",
-      "sourceUrl": "https://www.ibc.ca/insurance-basics/glossary",
-      "sourceName": "",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/insurance/determining-insurance-needs.html",
+      "sourceName": "Financial Consumer Agency of Canada",
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "FCAC how-insurance-works page prints the $2,000 claim, $500 deductible and $1,500 coverage illustration."
       }
     },
     {
       "id": "fe4aea9ba3f1",
       "value": "$1,500",
       "context": "FCAC's \"how insurance works\" page uses a $2,000 claim and a $500 deductible: the insurer covers $1,500.",
-      "kind": "example",
-      "sourceUrl": "https://www.ibc.ca/insurance-basics/glossary",
-      "sourceName": "",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/insurance/determining-insurance-needs.html",
+      "sourceName": "Financial Consumer Agency of Canada",
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "FCAC how-insurance-works page prints the $2,000 claim, $500 deductible and $1,500 coverage illustration."
       }
     },
     {
       "id": "006fbfa53db7",
       "value": "$5,000",
       "context": "A $5,000 deductible that forces a credit-card balance after a kitchen fire is not a saving.",
-      "kind": "sourced",
+      "kind": "example",
       "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/insurance/home.html",
-      "sourceName": "Government of Canada",
+      "sourceName": "Financial Consumer Agency of Canada",
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Not printed as this figure on the cited official page. Treated as illustration or derived arithmetic after the live check."
       }
     },
     {
       "id": "506fb42778c4",
       "value": "$1,000",
       "context": "If raising the deductible from $1,000 to $2,500 saves a small premium and you cannot fund $2,500, keep the lower deductible.",
-      "kind": "sourced",
+      "kind": "example",
       "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/insurance/make-claim.html",
-      "sourceName": "Government of Canada",
+      "sourceName": "Financial Consumer Agency of Canada",
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Not printed as this figure on the cited official page. Treated as illustration or derived arithmetic after the live check."
       }
     },
     {
       "id": "ef84af1351a7",
       "value": "$2,500",
       "context": "If raising the deductible from $1,000 to $2,500 saves a small premium and you cannot fund $2,500, keep the lower deductible.",
-      "kind": "sourced",
+      "kind": "example",
       "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/insurance/make-claim.html",
-      "sourceName": "Government of Canada",
+      "sourceName": "Financial Consumer Agency of Canada",
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Not printed as this figure on the cited official page. Treated as illustration or derived arithmetic after the live check."
       }
     },
     {
       "id": "425922136741",
       "value": "$2,500,",
       "context": "If raising the deductible from $1,000 to $2,500 saves a small premium and you cannot fund $2,500, keep the lower deductible.",
-      "kind": "sourced",
+      "kind": "example",
       "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/insurance/make-claim.html",
-      "sourceName": "Government of Canada",
+      "sourceName": "Financial Consumer Agency of Canada",
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Not printed as this figure on the cited official page. Treated as illustration or derived arithmetic after the live check."
       }
     },
     {
       "id": "74a14aac3d79",
       "value": "$2,500",
       "context": "If you can fund $2,500 and the saving is meaningful over several claim-free years, the higher deductible can be the better buy.",
-      "kind": "sourced",
+      "kind": "example",
       "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/insurance/make-claim.html",
-      "sourceName": "Government of Canada",
+      "sourceName": "Financial Consumer Agency of Canada",
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Not printed as this figure on the cited official page. Treated as illustration or derived arithmetic after the live check."
       }
     },
     {
@@ -232,14 +232,14 @@
       "context": "The same page says earthquake deductibles are usually a percentage of the coverage limit, ranging from 5% to 20%.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/insurance/unexpected-events-disasters.html",
-      "sourceName": "Government of Canada",
+      "sourceName": "Financial Consumer Agency of Canada",
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Value 5% is printed on the cited page opened 2026-12-24 and supports this sentence."
       }
     },
     {
@@ -248,62 +248,62 @@
       "context": "The same page says earthquake deductibles are usually a percentage of the coverage limit, ranging from 5% to 20%.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/insurance/unexpected-events-disasters.html",
-      "sourceName": "Government of Canada",
+      "sourceName": "Financial Consumer Agency of Canada",
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Value 20% is printed on the cited page opened 2026-12-24 and supports this sentence."
       }
     },
     {
       "id": "73efbacf378d",
       "value": "$2,500",
       "context": "A household that raises the base deductible to $2,500 and leaves a $5,000 water deductible has not simplified the cash need.",
-      "kind": "sourced",
+      "kind": "example",
       "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/insurance/make-claim.html",
-      "sourceName": "Government of Canada",
+      "sourceName": "Financial Consumer Agency of Canada",
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Not printed as this figure on the cited official page. Treated as illustration or derived arithmetic after the live check."
       }
     },
     {
       "id": "051804f9d480",
       "value": "$5,000",
       "context": "A household that raises the base deductible to $2,500 and leaves a $5,000 water deductible has not simplified the cash need.",
-      "kind": "sourced",
+      "kind": "example",
       "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/insurance/make-claim.html",
-      "sourceName": "Government of Canada",
+      "sourceName": "Financial Consumer Agency of Canada",
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Not printed as this figure on the cited official page. Treated as illustration or derived arithmetic after the live check."
       }
     },
     {
       "id": "3d4eafb8b96d",
       "value": "December 24, 2026",
       "context": "Deductible types to list from the declarations page, December 24, 2026",
-      "kind": "sourced",
+      "kind": "example",
       "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/insurance/home.html",
       "sourceName": "Government of Canada",
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Site review date printed in the post, not a published official figure."
       }
     },
     {
@@ -312,14 +312,14 @@
       "context": "Earthquake Usually a percentage of the coverage limit, FCAC: 5% to 20% The percentage, and which limit it uses",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/insurance/unexpected-events-disasters.html",
-      "sourceName": "Government of Canada",
+      "sourceName": "Financial Consumer Agency of Canada",
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Value 5% is printed on the cited page opened 2026-12-24 and supports this sentence."
       }
     },
     {
@@ -328,46 +328,46 @@
       "context": "Earthquake Usually a percentage of the coverage limit, FCAC: 5% to 20% The percentage, and which limit it uses",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/insurance/unexpected-events-disasters.html",
-      "sourceName": "Government of Canada",
+      "sourceName": "Financial Consumer Agency of Canada",
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Value 20% is printed on the cited page opened 2026-12-24 and supports this sentence."
       }
     },
     {
       "id": "e041df357f0b",
       "value": "$600",
       "context": "The agency's example is a $600 claim with a $500 deductible: the insurer reimburses $100, and premiums may rise enough that you pay more over the long term than the $100 you saved.",
-      "kind": "example",
+      "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/insurance/make-claim.html",
-      "sourceName": "",
+      "sourceName": "Financial Consumer Agency of Canada",
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "FCAC claims page prints the $600 claim, $500 deductible and $100 reimbursement illustration."
       }
     },
     {
       "id": "f882fc0d1eee",
       "value": "$500",
       "context": "The agency's example is a $600 claim with a $500 deductible: the insurer reimburses $100, and premiums may rise enough that you pay more over the long term than the $100 you saved.",
-      "kind": "example",
+      "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/insurance/make-claim.html",
-      "sourceName": "",
+      "sourceName": "Financial Consumer Agency of Canada",
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "FCAC claims page prints the $600 claim, $500 deductible and $100 reimbursement illustration."
       }
     },
     {
@@ -380,26 +380,26 @@
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
       }
     },
     {
       "id": "19f4aa907a96",
       "value": "$100",
       "context": "The agency's example is a $600 claim with a $500 deductible: the insurer reimburses $100, and premiums may rise enough that you pay more over the long term than the $100 you saved.",
-      "kind": "example",
+      "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/insurance/make-claim.html",
-      "sourceName": "",
+      "sourceName": "Financial Consumer Agency of Canada",
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "FCAC claims page prints the $600 claim, $500 deductible and $100 reimbursement illustration."
       }
     },
     {
@@ -408,14 +408,14 @@
       "context": "FCAC also says most insurers have time limits for submitting a claim, usually from 90 days to 12 months.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/insurance/make-claim.html",
-      "sourceName": "Government of Canada",
+      "sourceName": "Financial Consumer Agency of Canada",
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Value 90 is printed on the cited page opened 2026-12-24 and supports this sentence."
       }
     },
     {
@@ -424,14 +424,14 @@
       "context": "FCAC also says most insurers have time limits for submitting a claim, usually from 90 days to 12 months.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/insurance/make-claim.html",
-      "sourceName": "Government of Canada",
+      "sourceName": "Financial Consumer Agency of Canada",
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Value 12 is printed on the cited page opened 2026-12-24 and supports this sentence."
       }
     },
     {
@@ -444,10 +444,10 @@
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
       }
     },
     {
@@ -460,10 +460,10 @@
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
       }
     },
     {
@@ -476,74 +476,74 @@
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
       }
     },
     {
       "id": "d79fda4b0feb",
       "value": "$600",
       "context": "The $600 and $500 figures in the first example are FCAC's own illustration.",
-      "kind": "example",
-      "sourceUrl": "",
-      "sourceName": "",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/insurance/make-claim.html",
+      "sourceName": "Financial Consumer Agency of Canada",
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "FCAC claims page prints the $600 claim, $500 deductible and $100 reimbursement illustration."
       }
     },
     {
       "id": "b6d3c6a3c62e",
       "value": "$500",
       "context": "The $600 and $500 figures in the first example are FCAC's own illustration.",
-      "kind": "example",
-      "sourceUrl": "",
-      "sourceName": "",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/insurance/make-claim.html",
+      "sourceName": "Financial Consumer Agency of Canada",
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "FCAC claims page prints the $600 claim, $500 deductible and $100 reimbursement illustration."
       }
     },
     {
       "id": "9ca41b927f61",
       "value": "$600",
       "context": "Claim amount, FCAC illustration $600",
-      "kind": "example",
-      "sourceUrl": "",
-      "sourceName": "",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/insurance/make-claim.html",
+      "sourceName": "Financial Consumer Agency of Canada",
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "FCAC claims page prints the $600 claim, $500 deductible and $100 reimbursement illustration."
       }
     },
     {
       "id": "91b4c2ba6f59",
       "value": "$500",
       "context": "Deductible, FCAC illustration $500",
-      "kind": "example",
-      "sourceUrl": "",
-      "sourceName": "",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/insurance/make-claim.html",
+      "sourceName": "Financial Consumer Agency of Canada",
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "FCAC claims page prints the $600 claim, $500 deductible and $100 reimbursement illustration."
       }
     },
     {
@@ -552,14 +552,14 @@
       "context": "Insurer reimbursement $100",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/insurance/make-claim.html",
-      "sourceName": "Government of Canada",
+      "sourceName": "Financial Consumer Agency of Canada",
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "FCAC claims page prints the $600 claim, $500 deductible and $100 reimbursement illustration."
       }
     },
     {
@@ -568,14 +568,14 @@
       "context": "FCAC says the premium may increase enough that you pay more over the long term than the $100 saved.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/insurance/make-claim.html",
-      "sourceName": "Government of Canada",
+      "sourceName": "Financial Consumer Agency of Canada",
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "FCAC claims page prints the $600 claim, $500 deductible and $100 reimbursement illustration."
       }
     },
     {
@@ -588,10 +588,10 @@
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
       }
     },
     {
@@ -604,10 +604,10 @@
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
       }
     },
     {
@@ -620,10 +620,10 @@
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
       }
     },
     {
@@ -636,10 +636,10 @@
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
       }
     },
     {
@@ -652,10 +652,10 @@
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
       }
     },
     {
@@ -668,10 +668,10 @@
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
       }
     },
     {
@@ -684,10 +684,10 @@
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
       }
     },
     {
@@ -700,10 +700,10 @@
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
       }
     },
     {
@@ -716,10 +716,10 @@
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
       }
     },
     {
@@ -732,10 +732,10 @@
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
       }
     },
     {
@@ -748,10 +748,10 @@
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
       }
     },
     {
@@ -764,10 +764,10 @@
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
       }
     },
     {
@@ -780,10 +780,10 @@
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
       }
     },
     {
@@ -796,10 +796,10 @@
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
       }
     },
     {
@@ -812,10 +812,10 @@
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
       }
     },
     {
@@ -828,10 +828,10 @@
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
       }
     },
     {
@@ -844,10 +844,10 @@
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
       }
     },
     {
@@ -860,10 +860,10 @@
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
       }
     },
     {
@@ -876,10 +876,10 @@
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
       }
     },
     {
@@ -892,10 +892,10 @@
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
       }
     },
     {
@@ -908,26 +908,26 @@
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
       }
     },
     {
       "id": "55f92a2c108b",
       "value": "$300",
       "context": "A $300 payment can be smaller than a later premium increase.",
-      "kind": "sourced",
+      "kind": "example",
       "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/insurance/home.html",
-      "sourceName": "Government of Canada",
+      "sourceName": "Financial Consumer Agency of Canada",
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Not printed as this figure on the cited official page. Treated as illustration or derived arithmetic after the live check."
       }
     },
     {
@@ -940,10 +940,10 @@
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
       }
     },
     {
@@ -956,10 +956,10 @@
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
       }
     },
     {
@@ -972,10 +972,10 @@
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
       }
     },
     {
@@ -988,186 +988,186 @@
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
       }
     },
     {
       "id": "cd4db9d10dcf",
       "value": "$1,000",
       "context": "If the household planned only for the $1,000 base deductible, the cash shock is the $5,000 water deductible.",
-      "kind": "sourced",
+      "kind": "example",
       "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/insurance/home.html",
-      "sourceName": "Government of Canada",
+      "sourceName": "Financial Consumer Agency of Canada",
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Not printed as this figure on the cited official page. Treated as illustration or derived arithmetic after the live check."
       }
     },
     {
       "id": "94efc71e53cc",
       "value": "$5,000",
       "context": "If the household planned only for the $1,000 base deductible, the cash shock is the $5,000 water deductible.",
-      "kind": "sourced",
+      "kind": "example",
       "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/insurance/home.html",
-      "sourceName": "Government of Canada",
+      "sourceName": "Financial Consumer Agency of Canada",
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Not printed as this figure on the cited official page. Treated as illustration or derived arithmetic after the live check."
       }
     },
     {
       "id": "bd31cbc4fa27",
       "value": "$500",
       "context": "Its example: with a $500 franchise, insured damage of $20,000 produces a payment of $19,500.",
-      "kind": "example",
+      "kind": "sourced",
       "sourceUrl": "https://lautorite.qc.ca/grand-public/assurance/assurance-habitation",
-      "sourceName": "",
+      "sourceName": "Autorit\u00e9 des march\u00e9s financiers",
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "AMF home-insurance page prints the $500 franchise, $20,000 damage and $19,500 payment illustration."
       }
     },
     {
       "id": "ed06ac50f1e2",
       "value": "$20,000",
       "context": "Its example: with a $500 franchise, insured damage of $20,000 produces a payment of $19,500.",
-      "kind": "example",
+      "kind": "sourced",
       "sourceUrl": "https://lautorite.qc.ca/grand-public/assurance/assurance-habitation",
-      "sourceName": "",
+      "sourceName": "Autorit\u00e9 des march\u00e9s financiers",
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "AMF home-insurance page prints the $500 franchise, $20,000 damage and $19,500 payment illustration."
       }
     },
     {
       "id": "9e781935736c",
       "value": "$19,500",
       "context": "Its example: with a $500 franchise, insured damage of $20,000 produces a payment of $19,500.",
-      "kind": "example",
+      "kind": "sourced",
       "sourceUrl": "https://lautorite.qc.ca/grand-public/assurance/assurance-habitation",
-      "sourceName": "",
+      "sourceName": "Autorit\u00e9 des march\u00e9s financiers",
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "AMF home-insurance page prints the $500 franchise, $20,000 damage and $19,500 payment illustration."
       }
     },
     {
       "id": "682b6145d1bb",
       "value": "$300",
       "context": "Another mix-up is filing a $300 net claim and losing a claims-free discount for several years.",
-      "kind": "sourced",
+      "kind": "example",
       "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/insurance/home.html",
-      "sourceName": "Government of Canada",
+      "sourceName": "Financial Consumer Agency of Canada",
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Not printed as this figure on the cited official page. Treated as illustration or derived arithmetic after the live check."
       }
     },
     {
       "id": "4088d433651f",
       "value": "$1,000,",
       "context": "\"What is the premium at a $1,000, $2,500 and $5,000 base deductible?",
-      "kind": "sourced",
+      "kind": "example",
       "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/insurance/make-claim.html",
-      "sourceName": "Government of Canada",
+      "sourceName": "Financial Consumer Agency of Canada",
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Not printed as this figure on the cited official page. Treated as illustration or derived arithmetic after the live check."
       }
     },
     {
       "id": "199d72cb0783",
       "value": "$2,500",
       "context": "\"What is the premium at a $1,000, $2,500 and $5,000 base deductible?",
-      "kind": "sourced",
+      "kind": "example",
       "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/insurance/make-claim.html",
-      "sourceName": "Government of Canada",
+      "sourceName": "Financial Consumer Agency of Canada",
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Not printed as this figure on the cited official page. Treated as illustration or derived arithmetic after the live check."
       }
     },
     {
       "id": "f2ec62d35fa3",
       "value": "$5,000",
       "context": "\"What is the premium at a $1,000, $2,500 and $5,000 base deductible?",
-      "kind": "sourced",
+      "kind": "example",
       "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/insurance/make-claim.html",
-      "sourceName": "Government of Canada",
+      "sourceName": "Financial Consumer Agency of Canada",
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Not printed as this figure on the cited official page. Treated as illustration or derived arithmetic after the live check."
       }
     },
     {
       "id": "8c7ed77dafef",
       "value": "$1,000",
       "context": "Should I choose a $1,000 or a $2,500 deductible?",
-      "kind": "sourced",
+      "kind": "example",
       "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/insurance/make-claim.html",
-      "sourceName": "Government of Canada",
+      "sourceName": "Financial Consumer Agency of Canada",
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Not printed as this figure on the cited official page. Treated as illustration or derived arithmetic after the live check."
       }
     },
     {
       "id": "47f081e54e8e",
       "value": "$2,500",
       "context": "Should I choose a $1,000 or a $2,500 deductible?",
-      "kind": "sourced",
+      "kind": "example",
       "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/insurance/make-claim.html",
-      "sourceName": "Government of Canada",
+      "sourceName": "Financial Consumer Agency of Canada",
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Not printed as this figure on the cited official page. Treated as illustration or derived arithmetic after the live check."
       }
     },
     {
@@ -1180,10 +1180,10 @@
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
       }
     },
     {
@@ -1196,10 +1196,10 @@
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
       }
     },
     {
@@ -1208,14 +1208,14 @@
       "context": "FCAC says earthquake deductibles are usually 5% to 20% of the coverage limit.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/insurance/unexpected-events-disasters.html",
-      "sourceName": "Government of Canada",
+      "sourceName": "Financial Consumer Agency of Canada",
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Value 5% is printed on the cited page opened 2026-12-24 and supports this sentence."
       }
     },
     {
@@ -1224,62 +1224,62 @@
       "context": "FCAC says earthquake deductibles are usually 5% to 20% of the coverage limit.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/insurance/unexpected-events-disasters.html",
-      "sourceName": "Government of Canada",
+      "sourceName": "Financial Consumer Agency of Canada",
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Value 20% is printed on the cited page opened 2026-12-24 and supports this sentence."
       }
     },
     {
       "id": "1d1fe13005f8",
       "value": "$500",
       "context": "The AMF's example is a $500 franchise on $20,000 of insured damage, producing a $19,500 payment.",
-      "kind": "example",
-      "sourceUrl": "",
-      "sourceName": "",
+      "kind": "sourced",
+      "sourceUrl": "https://lautorite.qc.ca/grand-public/assurance/assurance-habitation",
+      "sourceName": "Autorit\u00e9 des march\u00e9s financiers",
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "AMF home-insurance page prints the $500 franchise, $20,000 damage and $19,500 payment illustration."
       }
     },
     {
       "id": "bfb888dd5a90",
       "value": "$20,000",
       "context": "The AMF's example is a $500 franchise on $20,000 of insured damage, producing a $19,500 payment.",
-      "kind": "example",
-      "sourceUrl": "",
-      "sourceName": "",
+      "kind": "sourced",
+      "sourceUrl": "https://lautorite.qc.ca/grand-public/assurance/assurance-habitation",
+      "sourceName": "Autorit\u00e9 des march\u00e9s financiers",
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "AMF home-insurance page prints the $500 franchise, $20,000 damage and $19,500 payment illustration."
       }
     },
     {
       "id": "6e74b2a5d09f",
       "value": "$19,500",
       "context": "The AMF's example is a $500 franchise on $20,000 of insured damage, producing a $19,500 payment.",
-      "kind": "example",
-      "sourceUrl": "",
-      "sourceName": "",
+      "kind": "sourced",
+      "sourceUrl": "https://lautorite.qc.ca/grand-public/assurance/assurance-habitation",
+      "sourceName": "Autorit\u00e9 des march\u00e9s financiers",
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "AMF home-insurance page prints the $500 franchise, $20,000 damage and $19,500 payment illustration."
       }
     },
     {
@@ -1288,14 +1288,14 @@
       "context": "FCAC says the limit usually varies from 90 days to 12 months from the date of the loss.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/insurance/make-claim.html",
-      "sourceName": "Government of Canada",
+      "sourceName": "Financial Consumer Agency of Canada",
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Value 90 is printed on the cited page opened 2026-12-24 and supports this sentence."
       }
     },
     {
@@ -1304,14 +1304,14 @@
       "context": "FCAC says the limit usually varies from 90 days to 12 months from the date of the loss.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/insurance/make-claim.html",
-      "sourceName": "Government of Canada",
+      "sourceName": "Financial Consumer Agency of Canada",
       "asOf": "2026-12-24",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "draft classification by writer; awaiting independent checker"
+        "status": "match",
+        "checkedOn": "2026-12-24",
+        "verifier": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+        "note": "Value 12 is printed on the cited page opened 2026-12-24 and supports this sentence."
       }
     }
   ]

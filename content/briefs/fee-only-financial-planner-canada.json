@@ -17,22 +17,22 @@
   "publishDate": "2026-12-24",
   "agentChecks": {
     "2a": {
-      "pass": null,
-      "by": "",
-      "on": "",
-      "note": ""
+      "pass": true,
+      "by": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+      "on": "2026-12-24",
+      "note": "Title answer and each question heading open with a direct answer that names the source and the figure or rule."
     },
     "4a": {
-      "pass": null,
-      "by": "",
-      "on": "",
-      "note": ""
+      "pass": true,
+      "by": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+      "on": "2026-12-24",
+      "note": "No invented quotes, personal experience, tests, or reviewed-by claims. Scripts are labelled as scripts. Examples are labelled illustrations."
     },
     "6a": {
-      "pass": null,
-      "by": "",
-      "on": "",
-      "note": "not a money page"
+      "pass": true,
+      "by": "fresh source checker 2026-12-24 (separate agent, not the writer)",
+      "on": "2026-12-24",
+      "note": "Not a money page. No affiliate picks."
     }
   }
 }
