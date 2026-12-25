@@ -424,17 +424,18 @@ export const retirementClusterPosts: RetirementPost[] = [
     youtubeUploadDate: '2026-10-19T02:23:16-04:00',
     youtubeDuration: 'PT6M50S',
   },
-  retirementPost(
+  {
+    ...retirementPost(
     'rrsp-to-rrif-conversion',
     'Converting Your RRSP to a RRIF: Timing, Age 71, and Using a Younger Spouse’s Age',
     'December 31 of the year you turn 71 is the last day you can contribute to an RRSP. By then you withdraw the plan, transfer it to a RRIF, or buy an annuity. A direct transfer is not withheld.',
     `<div class="container">
 
     <div class="hook">
-        December 31 of the year you turn 71 is the last day you can contribute to your RRSPs. In that same year you have to choose one of three options for the plans: <span class="highlight">withdraw them, transfer them to a RRIF, or use them to buy an annuity</span>. A withdrawal is taxed, and the issuer withholds. A direct transfer to a RRIF, or a purchase of an annuity, is not withheld. You can do any of this earlier. You do not have to wait for 71.
+        December 31 of the year you turn 71 is the last day you can contribute to your RRSPs. In that same year you have to choose one of three options for the plans: <span class="highlight">withdraw them, transfer them to a RRIF, or use them to buy an annuity</span>. A withdrawal is taxed, and the issuer withholds. A direct transfer to a RRIF, or a purchase of an annuity, is not withheld. You can do any of this earlier. You do not have to wait for 71. If you were born in 1955, the deadline is <strong>December 31, 2026</strong>.
     </div>
 
-    <p>The retirement pillar is <a href="/blog/how-much-money-retire-canada/">how much you need to retire</a>. The sequence around the accounts is <a href="/blog/build-retirement-plan-7-steps/">the seven-step plan</a>. Project the balances, with CPP and OAS amounts you type yourself, in the <a href="/blog/canadian-retirement-calculator/">Canadian retirement calculator</a>. This page is the legal deadline and the three doors, not the spending target.</p>
+    <p>The retirement pillar is <a href="/blog/how-much-money-retire-canada/">how much you need to retire</a>. The sequence around the accounts is <a href="/blog/build-retirement-plan-7-steps/">the seven-step plan</a>. Project the balances, with CPP and OAS amounts you type yourself, in the <a href="/blog/canadian-retirement-calculator/">Canadian retirement calculator</a>. This page is the legal deadline and the three doors, not the spending target. Every retirement guide is on the <a href="/category/retirement/">Retirement hub</a>.</p>
 
     <div class="callout">
         <strong>Key takeaways:</strong>
@@ -443,13 +444,48 @@ export const retirementClusterPosts: RetirementPost[] = [
             <li>The issuer does not withhold on a direct transfer to a RRIF or on an annuity purchase. You are taxed later, when RRIF or annuity payments are paid to you.</li>
             <li>The RRIF minimum starts the year after the RRIF is opened, not in the opening year. The factor can use a spouse’s or common-law partner’s age if you elect it.</li>
             <li>Once a RRIF is established, CRA says no more contributions can be made to it. New savings stay in an RRSP, a TFSA, or a non-registered account.</li>
+            <li>If you want the minimum based on a younger spouse’s or common-law partner’s age, CRA’s Guide T4040 says you select it on the original RRIF application, and once made the election cannot be changed.</li>
+            <li>A cash withdrawal from an RRSP is withheld at 10%, 20% or 30% outside Quebec, depending on the amount (5%, 10% or 15% federal in Quebec, plus Quebec tax). The full withdrawal is income for that year.</li>
             <li>An advanced life deferred annuity is a separate contract that can start as late as the year you turn 85, inside a dollar limit and a 25% limit. It is not a way to skip the age-71 choice on the rest of the RRSP.</li>
         </ul>
     </div>
 
     <h2>What has to happen in the year you turn 71?</h2>
 
-    <p>CRA’s “options for your own RRSPs” page is short on purpose. In the year you turn 71 you choose withdraw, transfer to a RRIF, or buy an annuity. Withdrawing means the issuer withholds tax. The page points at the withdrawals guidance for the rates. Those rates are not copied here, because that page was not the one reviewed for the percentages. Transferring the property directly to a RRIF, or using it to buy an annuity, does not trigger that withholding. The tax shows up when you are paid. RRIF payments go on the return for the year you receive them.</p>
+    <p>CRA’s “options for your own RRSPs” page is short on purpose. In the year you turn 71 you choose withdraw, transfer to a RRIF, or buy an annuity. Withdrawing means the issuer withholds tax, at the rates in the next section. Transferring the property directly to a RRIF, or using it to buy an annuity, does not trigger that withholding. The tax shows up when you are paid. RRIF payments go on the return for the year you receive them.</p>
+
+    <div class="table-wrapper">
+        <table>
+            <caption>The three doors in the year you turn 71, from CRA pages checked December 5, 2026</caption>
+            <thead>
+                <tr>
+                    <th>Door</th>
+                    <th>Tax withheld when you choose it?</th>
+                    <th>When it is taxed</th>
+                    <th>Yearly minimum?</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>Withdraw the RRSP in cash</td><td>Yes: 10%, 20% or 30% outside Quebec, by amount</td><td>All of it, in the year of the withdrawal</td><td>No, the plan is gone</td></tr>
+                <tr><td>Direct transfer to a RRIF</td><td>No</td><td>As payments are made to you</td><td>Yes, from the year after the RRIF is opened</td></tr>
+                <tr><td>Buy an annuity</td><td>No</td><td>As annuity payments are made to you</td><td>No RRIF minimum; the contract sets the payment</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <h2>How much is withheld if you cash out the RRSP instead?</h2>
+
+    <p>CRA’s withdrawal page sets the issuer’s withholding for Canadian residents at 10% on amounts up to $5,000, 20% on amounts over $5,000 up to and including $15,000, and 30% on amounts over $15,000. In Quebec the federal rates are 5%, 10% and 15%, and Quebec tax is withheld as well. CRA notes the withholding may not be enough for your bracket, so you can owe more when you file. Non-residents are generally withheld at 25% unless a treaty reduces it.</p>
+
+    <div class="example-box">
+        <strong>Example: $300,000 RRSP cashed out in December 2026, outside Quebec</strong>
+        <div class="example-calculation">
+            <div class="line"><span>Withdrawal</span><span>$300,000</span></div>
+            <div class="line"><span>Withholding rate (amount over $15,000)</span><span>30%</span></div>
+            <div class="line total"><span>Withheld by the issuer</span><span>$90,000</span></div>
+        </div>
+        <p>Illustration. The whole $300,000 is 2026 income on your return, and the $90,000 is only a prepayment toward that bill. A direct transfer of the same $300,000 to a RRIF has nothing withheld and nothing added to 2026 income. The detailed RRIF withholding rules are in <a href="/blog/rrif-withdrawal-withholding-tax-canada/">RRIF withdrawals and withholding tax</a>.</p>
+    </div>
 
     <p>You can convert part of an RRSP and leave the rest until later in that year, as long as every dollar has gone through one of the three doors by the end of the year you turn 71. The page does not describe a grace period into the next January. December 31 is the contribution deadline on the parent page, and the choice of what the plan becomes sits in that same year. If you have more than one RRSP, the choice is available on each plan. A spouse’s RRSP is a different annuitant. The age that matters for that plan is the annuitant’s age, which the spousal page of the same guide is for. Attribution on a spousal plan is <a href="/blog/spousal-rrsp-canada/">the spousal RRSP guide</a>, not a sentence to invent here.</p>
 
@@ -458,13 +494,24 @@ export const retirementClusterPosts: RetirementPost[] = [
     <p>Nothing on the age-71 page requires you to keep the RRSP until then. People convert earlier because they want a payment stream, because a RRIF payment at 65 can be eligible pension income, or because they want the investments in a RRIF the carrier already knows how to pay from. People wait because an RRSP has no annual minimum and a RRIF does, starting the next year. The minimum table is <a href="/blog/rrif-minimum-withdrawal/">RRIF minimum withdrawals</a>. If you are 64 and you do not need the income, opening a RRIF in December creates a minimum the following year, at age 65, using 1 ÷ (90 − 65), which is 4%. That may be exactly the payment you wanted for the pension credit. It may also be income you did not need. Write the year down before you sign the transfer.</p>
 
     <div class="example-box">
-        <strong>Illustration: turn 71 in 2026, convert in December, spouse is 64</strong>
-        <p>Contributions to the RRSP stop December 31, 2026. A direct transfer to a RRIF that month is not withheld. There is no RRIF minimum in 2026, because the minimum starts the year after the plan is opened. In 2027 the carrier uses the age at the start of 2027. If you elect your own age, you are 72 at the start of that year if your birthday fell in 2026, and the “all other RRIFs” factor at 72 is 0.0540. If you elect your spouse, who is 65 at the start of 2027, the factor is 1/25, or 0.04, instead. On a $300,000 value, those two floors are $16,200 and $12,000. Both products are arithmetic on the factors in the minimum article. Neither is the amount you must spend. You can withdraw more.</p>
+        <strong>Example: born in 1955, $300,000 moved to a RRIF in December 2026</strong>
+        <p>Contributions to the RRSP stop December 31, 2026. A direct transfer to a RRIF that month is not withheld, and there is no RRIF minimum in 2026, because the minimum is zero in the year the fund is opened. In 2027 the carrier uses the age in whole years on January 1, 2027. Unless your birthday is January 1, you are still 71 that day, so the “all other RRIFs” factor is 0.0528. If you elected the age of a spouse who turned 65 in 2026, the factor is 1 ÷ (90 − 65), or 0.04. A spouse who turned 60 in 2026 gives 1 ÷ 30, about 0.0333.</p>
+        <div class="example-calculation">
+            <div class="line"><span>Your age, 71: $300,000 × 0.0528</span><span>$15,840</span></div>
+            <div class="line"><span>Spouse’s age, 65: $300,000 × 0.04</span><span>$12,000</span></div>
+            <div class="line"><span>Spouse’s age, 60: $300,000 ÷ 30</span><span>$10,000</span></div>
+            <div class="line total"><span>Smaller forced 2027 income with a 65-year-old spouse’s age</span><span>$3,840</span></div>
+        </div>
+        <p>Illustration: arithmetic on CRA’s prescribed factors, using the value on January 1, 2027. These are floors, not the amount you must spend. You can always withdraw more, and anything above the minimum is withheld.</p>
     </div>
 
     <h2>Can you use a younger spouse’s age?</h2>
 
     <p>Yes. CRA’s receiving-income page says the carrier calculates the minimum from your age at the beginning of each year, and that you can elect to have the payment based on your spouse’s or common-law partner’s age. The election does not move the income onto their return. It only changes the factor. To put income on their return you use pension income splitting, if the payment qualifies, which is a different form and generally wants you to be 65. The two are easy to confuse because both mention a spouse. One shrinks the forced withdrawal. The other allocates up to half of eligible pension income. Do both only if both are actually useful. Details of the allocation are <a href="/blog/pension-income-splitting-canada/">pension income splitting</a>.</p>
+
+    <h2>Can you add the younger-spouse election later?</h2>
+
+    <p>Not on the same RRIF once payments start. CRA’s Guide T4040 says you must select the spouse’s or common-law partner’s age when you fill out the original RRIF application, and once you make the election you cannot change it. CRA’s RRIF circular, IC78-18R7, puts it as an election made before you receive any payment, which stays in place even if the spouse dies. The same circular says you can set up another RRIF, transfer funds to it, and make a new election for that RRIF. So the practical step is simple: decide before you sign, and tick the box on the application if a smaller minimum is what you want.</p>
 
     <div class="tip-box">
         <strong>The RRIF is not a new RRSP:</strong>
@@ -475,16 +522,22 @@ export const retirementClusterPosts: RetirementPost[] = [
 
     <p>The annuity door at 71 is a purchase from the RRSP, not a withdrawal, so the issuer does not withhold on the purchase itself. You then have whatever payment the contract pays, for life or for the guarantee the contract actually has. This page does not quote a monthly income per $100,000, because no Canada.ca page reviewed on October 3, 2026 published a national annuity rate. The product comparison is <a href="/blog/annuities-canada-guide/">annuities in Canada</a>.</p>
 
-    <p>An advanced life deferred annuity is a further contract, not a fourth box on the age-71 page that lets the whole RRSP sit untouched until 85. CRA says an ALDA is a life annuity, payments must start before the end of the year you turn 85, a licensed provider has to issue it, and transfers are limited. The lifetime ALDA dollar limit on the CRA limits table is $180,000 for 2026. A separate 25% limit applies to the plan the money comes from. Excess left in the contract is taxed at 1% a month. Moving some of a RRIF or RRSP into an ALDA does not erase the age-71 choice for the balance that stays behind.</p>
+    <p>An advanced life deferred annuity is a further contract, not a fourth box on the age-71 page that lets the whole RRSP sit untouched until 85. CRA says an ALDA is a life annuity, payments must start before the end of the year you turn 85, a licensed provider has to issue it, and transfers are limited. The lifetime ALDA dollar limit on the CRA limits table is $180,000 for 2026 and $190,000 for 2027. A separate 25% limit applies to the plan the money comes from. Excess left in the contract is taxed at 1% a month. Moving some of a RRIF or RRSP into an ALDA does not erase the age-71 choice for the balance that stays behind.</p>
 
     <h2>What if a Home Buyers’ Plan or Lifelong Learning Plan is still open?</h2>
 
-    <p>The age-71 hub links to HBP repayment when the participant reaches 71, and to the LLP if you participated. The repayment mechanics were not on the options page reviewed here, so this article does not state a dollar of income inclusion or a final-year repayment. If either plan is still outstanding in the year you turn 71, open those CRA pages before you convert, because an unpaid balance can become income in a year you are also closing the RRSP. That is a different problem from the RRIF minimum.</p>
+    <p>You cannot contribute to an RRSP after the end of the year you turn 71, so you also cannot make Home Buyers’ Plan (HBP) repayments after that year. CRA’s HBP repayment page gives three choices in the year you turn 71: repay the whole remaining balance, make a partial repayment, or repay nothing. After a partial repayment, the balance left at the start of the year you turn 72 is divided by the years remaining in your repayment period, and that amount is added to your income on line 12900 each year. If you repay nothing, the balance is spread the same way. An open Lifelong Learning Plan balance has its own CRA page; read it before you convert, because an unpaid balance can become income in the same years the RRIF minimum starts.</p>
 
     <h2>Frequently asked questions</h2>
 
     <h3>Can I convert the RRSP the year before I turn 71?</h3>
     <p>Yes. The age-71 rule is a deadline, not a start date. Convert earlier if you want RRIF payments, including payments that can qualify as pension income at 65. Wait if you want to avoid a minimum you do not need. The first minimum is the calendar year after the opening year, at the age you have at the start of that year.</p>
+
+    <h3>If I turn 71 in 2026, what is my first RRIF minimum?</h3>
+    <p>None in 2026 if you open the RRIF this year. The first minimum is in 2027: the RRIF’s value on January 1, 2027 times the factor for your age in whole years that day, which is 71 for most people born in 1955, or 0.0528. On $300,000 that is $15,840. A younger spouse’s age, if you elected it, gives a smaller factor.</p>
+
+    <h3>Can I switch to my spouse’s age after the RRIF is set up?</h3>
+    <p>Not on that RRIF once you have been paid from it. T4040 says to select it on the original application and that it cannot be changed. IC78-18R7 allows a new election only on a new RRIF that you fund by transfer.</p>
 
     <h3>Does a transfer to a RRIF use contribution room?</h3>
     <p>No. It is a transfer of property already inside a registered plan. CRA says the issuer does not withhold on that direct transfer. New contributions are a different event, and they have to land in the RRSP by December 31 of the year you turn 71. You cannot contribute new money to the RRIF after it exists.</p>
@@ -493,7 +546,7 @@ export const retirementClusterPosts: RetirementPost[] = [
     <p>No. The election changes the minimum factor. The annuitant is still the person who receives the payment and reports it, unless you also split eligible pension income on Form T1032. A younger spouse who is under 65 does not turn your RRIF payment into their pension income by being the age on the factor.</p>
 
     <h3>What happens if I do nothing?</h3>
-    <p>The options page does not describe a comfortable default. It says you have to choose withdraw, RRIF, or annuity. A collapsed plan that is simply paid out is the withdrawal door, with withholding and with the whole amount in income. That is the outcome to avoid by signing the transfer, not a strategy.</p>
+    <p>The options page does not describe a comfortable default. It says you have to choose withdraw, RRIF, or annuity. A collapsed plan that is simply paid out is the withdrawal door, with withholding of up to 30% outside Quebec and with the whole amount in income. That is the outcome to avoid by signing the transfer, not a strategy.</p>
 
     <h3>Can I have a RRIF and an RRSP in the same year?</h3>
     <p>Yes, before the end of the year you turn 71. After that, the RRSP has to have been withdrawn, transferred, or annuitized. You can hold more than one RRIF. CRA also says you can hold a self-directed RRIF, with the same general investment rules as a self-directed RRSP. The carrier still calculates one minimum per account.</p>
@@ -507,7 +560,12 @@ export const retirementClusterPosts: RetirementPost[] = [
         <li><a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/rrsp-options-when-you-turn-71/options-your-rrsps.html">CRA: options for your own RRSPs</a>, page details 2025-01-03</li>
         <li><a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/registered-retirement-income-fund-rrif/receiving-income-a-rrif.html">CRA: receiving income from a RRIF</a></li>
         <li><a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/registered-retirement-income-fund-rrif/setting-a-rrif.html">CRA: setting up a RRIF</a></li>
-        <li><a href="https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html">CRA: MP, RRSP, ALDA, TFSA limits and the YMPE</a></li>
+        <li><a href="https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html">CRA: MP, RRSP, ALDA, TFSA limits and the YMPE</a>, checked December 5, 2026</li>
+        <li><a href="https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/completing-slips-summaries/t4rsp-t4rif-information-returns/payments/minimum-amount-a-rrif.html">CRA: minimum amount from a RRIF</a> and <a href="https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/completing-slips-summaries/t4rsp-t4rif-information-returns/payments/chart-prescribed-factors.html">chart of prescribed factors</a>, checked December 5, 2026</li>
+        <li><a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/making-withdrawals/tax-rates-on-withdrawals.html">CRA: tax rates on RRSP withdrawals</a>, checked December 5, 2026</li>
+        <li><a href="https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4040/rrsps-other-registered-plans-retirement.html">CRA Guide T4040, RRSPs and Other Registered Plans for Retirement</a> (Chart 5, spouse-age election), checked December 5, 2026</li>
+        <li><a href="https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/ic78-18/registered-retirement-income-funds.html">CRA Information Circular IC78-18R7, Registered Retirement Income Funds</a>, checked December 5, 2026</li>
+        <li><a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/what-home-buyers-plan/repay-funds-withdrawn-rrsp-s-under-home-buyers-plan.html">CRA: repaying the Home Buyers’ Plan</a> (participant reaches 71), checked December 5, 2026</li>
     </ul>
 
         <p><strong>Related:</strong> <a href="/blog/rrif-withdrawal-withholding-tax-canada/">RRIF withdrawals and withholding tax: what is held back</a> &middot; <a href="/blog/rrif-minimum-only-mistake/">Should you only take the RRIF minimum? The tax and OAS math</a> &middot; <a href="/blog/seniors-tax-credits-canada/">Tax credits for seniors: age amount, pension amount and more</a> &middot; <a href="/blog/rrsp-at-death-canada/">What happens to your RRSP or RRIF when you die</a></p>
@@ -518,10 +576,12 @@ export const retirementClusterPosts: RetirementPost[] = [
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
-    ${footer}
+    ${footer.replace(`Published: ${published} | Category: Retirement`, `Published: ${published} | Updated: December 5, 2026 | Category: Retirement`)}
 
 </div>`
   ),
+    updated: '2026-12-05',
+  },
 
   retirementPost(
     'pension-income-splitting-canada',
