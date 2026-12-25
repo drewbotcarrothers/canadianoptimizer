@@ -17607,200 +17607,162 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
     categorySlug: "retirement",
     author: "Andrew",
     date: "2026-03-14",
-    updated: "2026-09-26",
+    updated: "2026-12-25",
+    youtubeId: "uWuHJWSi9KE",
+    youtubeTitle: "I Wouldn't Leave a Large RRSP Untouched",
+    youtubeUploadDate: "2026-12-24T14:38:47Z",
+    youtubeDuration: "PT17M42S",
     excerpt: "Why drawing an RRSP down before age 71 can change RRIF tax and OAS recovery, and the timing mistakes that make an early withdrawal backfire.",
     image: "/images/blog/rrsp-meltdown-strategy.png",
     content: `<div class="container">
 <h1>The RRSP Meltdown Strategy: Why Drawing Down Early Could Save You Thousands</h1>
 <div class="hook">
-<strong>Most Canadian retirees leave their RRSPs untouched until age 71 — then watch mandatory RRIF withdrawals catapult them into higher tax brackets and trigger brutal Old Age Security (OAS) clawbacks.</strong> You've spent decades carefully building this nest egg, but the system is about to work against you. Here's what nobody tells you: the smartest move might be to deliberately start emptying your RRSP years before you're forced to.
+<strong>Leaving a large RRSP untouched until age 71 can stack mandatory RRIF withdrawals on top of CPP and OAS, and that stack can push income into the OAS recovery tax.</strong> The RRSP meltdown is the deliberate choice to withdraw some of that money in lower-income years, while you still control the timing. The 2026 RRSP dollar limit is $33,810, the 2027 limit is $35,390, and the OAS recovery tax starts at $95,323 of 2026 income and $97,801 of 2027 income.
   </div>
-<p>This strategy, called the "RRSP meltdown," can help you reclaim thousands in lost tax credits and lower benefits. Let's break down exactly how it works and whether it's right for you.</p>
+<p>An RRSP is tax deferral, not tax elimination. Withdrawals are ordinary income. A planned drawdown before 71 can fill lower brackets and shrink the later RRIF minimum. It only helps when you have lower-income years to fill, and when the tax you pay now is cheaper than the tax and lost OAS later. The Canada Revenue Agency (CRA) and Service Canada pages linked under Sources are the figures used here, checked December 25, 2026.</p>
+<div class="callout">
+<strong>Key takeaways:</strong>
+<ul>
+<li>The 2026 RRSP dollar limit is $33,810. The 2027 dollar limit is $35,390. Room is 18% of prior-year earned income, up to that dollar limit, plus unused room.</li>
+<li>An RRSP must mature by December 31 of the year you turn 71. For most RRIFs the minimum is 5.28% at 71, 5.40% at 72, 6.82% at 80, and 20% at 95 or older.</li>
+<li>OAS recovery tax is 15% of net world income above $95,323 for 2026 income and $97,801 for 2027 income. For 2026 income, OAS is fully repaid at $155,320 (ages 65 to 74) or $161,320 (75 and over).</li>
+<li>Outside Quebec, RRSP withholding is 10% up to $5,000, 20% over $5,000 up to $15,000, and 30% over $15,000. Withholding is a prepayment, not the final tax.</li>
+<li>The strategy needs lower-income years and cash or TFSA money to live on. A large withdrawal in a high-income year can cost more than waiting.</li>
+</ul>
+</div>
 <!-- Pro Tip Box -->
 <div class="tip-box">
-<strong>Pro Tip:</strong> The RRSP meltdown only works if you have years of lower taxable income (like between early retirement and CPP start). Without low-income years to fill, the strategy loses its power.
+<strong>Pro Tip:</strong> The RRSP meltdown only works if you have years of lower taxable income, such as the gap between leaving work and starting CPP or OAS. Without those years, the strategy loses its power.
   </div>
 <h2>Understanding How RRSPs Really Work</h2>
 <p>
-    Most Canadians think of the RRSP as a tax shelter — you contribute, the money grows tax-free, and you're done. That's half the story. The RRSP is actually a <strong>tax-deferral vehicle</strong>, not a tax-elimination one. You get a deduction today, but you'll pay tax on every dollar you withdraw later.
+    Most Canadians think of the RRSP as a tax shelter: you contribute, the money grows, and you are done. That is half the story. The RRSP is a <strong>tax-deferral vehicle</strong>, not a tax-elimination one. You get a deduction today, and you pay tax on every dollar you withdraw later. The CRA says you generally have to pay tax when you cash in, make withdrawals, or receive payments from the plan.
   </p>
 <p>
-    This math only works in your favor if you contribute at a higher tax rate than you withdraw at. For example, if you contribute $10,000 to your RRSP while earning $120,000 per year (paying 43% marginal tax in Ontario), you save $4,300 in tax. But if you withdraw that same $10,000 later while earning only $40,000 per year (paying 20% marginal tax), you'll owe just $2,000 in tax. That's a $2,300 advantage.
+    The deferral helps when the deduction is claimed at a higher rate than the later withdrawal. Take a labelled illustration, not a tax quote. A $10,000 contribution deducted while Ontario taxable income is in the 2026 federal 26% bracket, which starts above $117,045, saves federal tax at that rate before provincial tax. The same $10,000 withdrawn later, while taxable income is still in the 2026 federal 14% bracket, which runs to $58,523, is taxed federally at 14% before credits and provincial tax. The gap is the point of the deferral. Contribute at a lower rate and withdraw at a higher rate, and the deferral works against you.
   </p>
 <p>
-    Now flip that scenario: contribute at a lower rate, withdraw at a higher rate, and you've lost money. This is exactly what's happening to millions of Canadians approaching 71. They contributed during peak earning years but will be forced to withdraw during peak tax rates — when they're stacked with CPP, OAS, and pension income.
+    That second pattern is the risk at 71. Contributions often happen in peak earning years. Forced RRIF withdrawals later can land on top of CPP, OAS, and pension income.
   </p>
 <h3>The RRSP Compounding Advantage</h3>
 <p>
-    Inside the RRSP, investment returns are sheltered from annual tax. If you're earning 6% annually on $500,000, that's $30,000 in growth — none of which triggers capital gains tax or dividend tax until you withdraw. Over 20 years, this compounding becomes powerful. But this advantage only matters if the withdrawals themselves aren't taxed into oblivion.
+    Inside the RRSP, investment returns are not taxed each year. A labelled illustration: 6% on $500,000 is $30,000 of growth, and that growth is not a capital gain or a dividend on that year's return. Over 20 years the compounding is useful. It only helps if the later withdrawals are not stacked into a high bracket and the OAS recovery tax.
   </p>
 <!-- Important Box -->
 <div class="warning-box">
-<strong>Important:</strong> RRSP growth is tax-sheltered, but withdrawals are fully taxable at your marginal rate. Every dollar withdrawn counts as income in the year you take it out.
+<strong>Important:</strong> RRSP growth is tax-sheltered while it stays in the plan. Withdrawals are fully taxable as income in the year you take them.
   </div>
 <h2>RRSP Contribution Room: Know Your Limits</h2>
 <p>
-    Your annual RRSP contribution room is <strong>18% of your previous year's earned income, with a maximum of $32,490 for 2026</strong>. You can carry unused room forward indefinitely, which is why some Canadians have $300,000+ in unused room accumulated over decades.
+    The CRA calculates new RRSP room as 18% of the previous year's earned income, up to the annual dollar limit, then adjusts for unused room and the pension adjustment. The <a href="https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html">CRA registered-plan limits table</a> lists the RRSP dollar limit at <strong>$33,810 for 2026</strong> and <strong>$35,390 for 2027</strong>. The 2026 limit is reached at $187,833.33 of prior-year earned income, because $33,810 divided by 18% is $187,833.33. Unused room carries forward.
   </p>
 <p>
-    Find your exact contribution room on your CRA Notice of Assessment (arrives each summer) or by logging into CRA My Account online. This is non-negotiable — the CRA tracks every dollar, and penalties for overcontribution are steep: <strong>1% per month on excess amounts</strong>.
+    Your exact deduction limit is on the CRA notice of assessment, or in CRA My Account. The CRA charges <strong>1% per month</strong> on contributions that exceed the deduction limit by more than <strong>$2,000</strong>. That $2,000 is a cushion on the penalty, not extra deduction room.
   </p>
 <p>
-    There's a $2,000 overcontribution buffer. You can exceed your limit by that amount without penalty, giving you a small safety margin. Beyond $2,000, expect monthly penalties until you withdraw the excess.
+    Contributions from February 3, 2025 to March 1, 2027 can be used for a deduction on the 2026 return. March 1, 2027 is the 2026 contribution deadline.
   </p>
 <h3>How Contribution Room Accumulates</h3>
 <p>
-    Contribution room is like a bank account. Every year you don't max out your RRSP, that room sits there waiting. A 45-year-old who earned $200,000 for the last 20 years but never contributed to an RRSP might have $180,000+ in accumulated room. This flexibility is powerful — you can catch up in high-income years or low-income years strategically.
+    Unused room stays available. A long stretch of earned income with no RRSP contributions can leave a large unused balance, still capped each year by 18% of earned income and that year's dollar limit. The notice of assessment is the figure to use. Do not estimate the unused total from a round annual maximum.
   </p>
 <h2>Spousal RRSPs: The Retirement Income-Splitting Tool</h2>
 <p>
-    If you're in a relationship, the <strong>spousal RRSP</strong> is one of the most underused tax strategies in Canada. Here's how it works: you contribute to your spouse's RRSP (not your own) and claim the deduction yourself. Your spouse owns the account and will pay tax on withdrawals.
+    A <strong>spousal or common-law partner RRSP</strong> lets you contribute to your spouse's plan and claim the deduction yourself, using your own deduction limit. The spouse is the annuitant and generally reports the withdrawal, unless the attribution rule applies. The CRA says you can contribute to a spouse's RRSP until December 31 of the year the spouse turns 71, even after you can no longer contribute to your own plan.
   </p>
 <p>
-    Why is this powerful? Because you're shifting future taxable income to the lower-earning spouse. If you earn $150,000 and your spouse earns $60,000, contributing to their RRSP reduces your income and increases theirs in retirement — perfectly splitting income and minimizing household tax.
+    The point is to move future taxable withdrawals toward the lower-income spouse. A labelled illustration: one spouse earns $150,000 and the other earns $60,000. A contribution to the lower earner's RRSP uses the higher earner's deduction limit. Later withdrawals are meant to be taxed to the annuitant.
   </p>
 <p>
-    The only catch: a <strong>3-year attribution rule</strong> applies. If your spouse withdraws within three years of the contribution, that income gets attributed back to you for tax purposes. Make a spousal RRSP contribution in January 2026? Your spouse can't withdraw it without attribution until January 2029. After year three, the funds are theirs entirely.
+    Attribution can undo that. If you contributed to any spousal RRSP in the year of the withdrawal, or in either of the two preceding calendar years, the CRA can include all or part of the withdrawal in your income. A contribution in 2026 can affect withdrawals in 2026, 2027, and 2028. The couple reports the split on Form T2205. After that window, a withdrawal is generally taxed to the annuitant, subject to the CRA exceptions.
   </p>
 <h3>Spousal RRSP Example</h3>
 <p>
-    Sarah earns $180,000 and her husband Mark earns $45,000. Sarah contributes $32,490 (the 2026 maximum) to Mark's RRSP. Sarah claims the deduction on her return, reducing her taxable income to $147,510. Mark owns the account. When Mark retires in 2035 and withdraws funds, the income is taxed to him at his lower rate. By age 72, Mark's income might be only $35,000 (from minimal CPP), so withdrawals from his spousal RRSP are taxed at roughly 20% instead of the 43% Sarah would pay. That's massive leverage.
+    Labelled illustration, not a filing. Sarah's 2026 earned income is high enough that her RRSP dollar limit is the 2026 maximum of $33,810. She contributes $33,810 to Mark's RRSP and deducts it, so her taxable income falls by $33,810. Mark owns the account. If Mark later withdraws outside the attribution window, the income is his. The tax on that withdrawal depends on his other income and the brackets in that year. It is not a flat 20% or 43%.
   </p>
 <!-- Pro Tip Box -->
 <div class="tip-box">
-<strong>Pro Tip:</strong> <a href="/blog/rrsp-playbook/">Spousal</a> RRSPs are most valuable when there's a significant income gap. If both spouses earn similar amounts, the benefit shrinks considerably.
+<strong>Pro Tip:</strong> <a href="/blog/rrsp-playbook/">Spousal</a> RRSPs are most useful when the two incomes are far apart. If both spouses earn similar amounts, the later tax gap is smaller. See the <a href="/blog/spousal-rrsp-canada/">spousal RRSP guide</a> for the contribution and attribution steps.
   </div>
 <h2>The RRSP Meltdown Strategy Explained</h2>
 <p>
-    The meltdown strategy is deliberately drawing down your RRSP during low-income years, years before you hit 71 and are forced to convert to a RRIF. The goal is to "fill the bucket" of lower tax brackets while you can choose the timing.
+    The meltdown is a planned series of RRSP withdrawals in lower-income years, before the plan must mature at 71. The aim is to use lower brackets while you can still choose the amount.
   </p>
 <p>
-    Here's the scenario: You retire at 62. You have $800,000 in RRSPs and no other income (yet). CPP doesn't start until 60 (or 62, or 70 — your choice). OAS doesn't arrive until 65. For the next few years, you're in a perfect situation: minimal taxable income and time to withdraw.
+    Labelled illustration: you leave work at 62 with $800,000 in RRSPs and little other taxable income. CPP can start as early as 60 or as late as 70. OAS can start at 65 or be delayed to 70. The years before those pensions start are often the cheapest years to take RRSP income.
   </p>
 <p>
-    Instead of leaving that $800,000 untouched, you deliberately withdraw $50,000 per year from age 62 to 70. You're filling up your lower tax bracket and avoiding the tax tsunami that hits at 71 when mandatory RRIF minimums force withdrawals whether you like it or not.
+    Instead of leaving the $800,000 untouched, you might withdraw a set amount each year from 62 to 70. The right amount is the one that fills the brackets you are willing to pay, not a slogan such as $50,000. After 71, a RRIF minimum forces a withdrawal whether you need the cash or not.
   </p>
 <h3>Why This Works: The Tax Bracket Cliff at 71</h3>
 <p>
-    At age 71, RRSPs automatically become RRIFs (Registered Retirement Income Funds). Starting at age 72, you're forced to withdraw a minimum percentage — <strong>5.28% of the account balance, increasing to 20% by age 95</strong>. You have no choice. The CRA calculates the minimum and you must withdraw at least that amount.
+    An RRSP must mature by December 31 of the year you turn 71. On maturity the funds must be withdrawn, transferred to a RRIF, or used to buy an annuity. A direct transfer to a RRIF is not withheld. A cash withdrawal is taxable and withheld.
   </p>
 <p>
-    If you have $800,000 in the RRIF at age 72, you're forced to withdraw $42,240 that year. At age 80, that increases to $94,400. At age 90, it's $144,000. These mandatory withdrawals stack on top of CPP (average $18,000/year) and OAS (up to $22,000/year), creating a taxable income spike that pushes you into the 40%+ tax bracket.
+    The carrier pays a RRIF minimum every year after the year the RRIF is set up. The minimum is the January 1 value times the prescribed factor for the annuitant's age, or the spouse's age if that election was made when the RRIF was set up. Under 71 the factor is 1 divided by (90 minus age). From 71, most RRIFs use the CRA "all other RRIFs" chart: <strong>5.28% at 71, 5.40% at 72, rising to 20% at 95 or older</strong>.
   </p>
 <p>
-    The meltdown strategy prevents this cliff. By withdrawing gradually from 62–70, you spread the tax hit across multiple years, keeping your taxable income in the 20–30% bracket instead of jumping to 43%. The dollar difference is staggering.
+    Labelled illustration on an $800,000 RRIF, using those factors and ignoring growth: at 72 the minimum is 5.40% × $800,000 = <strong>$43,200</strong>. At 80 it is 6.82% × $800,000 = <strong>$54,560</strong>. At 90 it is 11.92% × $800,000 = <strong>$95,360</strong>. Those amounts sit on top of CPP and OAS. Service Canada's July 2026 average CPP retirement pension for new beneficiaries at 65 is $858.34 a month, or $10,300.08 a year. The October to December 2026 maximum OAS is $762.50 a month at 65 to 74, or $9,150 over 12 months at that rate. A large RRIF minimum can still push total income toward the OAS recovery line. The 2026 federal brackets are 14% to $58,523, 20.5% to $117,045, 26% to $181,440, 29% to $258,482, and 33% above that. Ontario adds its own rates and, at higher Ontario tax, a surtax.
+  </p>
+<p>
+    Spreading withdrawals across the years before 71 can keep more of the income in lower brackets. It does not guarantee a lower lifetime tax bill. Growth given up, GIS, and a later high-income year all change the result.
   </p>
 <h2>The Real Payoff: OAS Clawback Reduction</h2>
 <p>
-    Here's what truly makes the RRSP meltdown valuable: it prevents OAS clawback. In 2026, your OAS benefit starts to reduce if your net income exceeds $86,912. For every dollar above that threshold, you lose $0.15 in OAS. Once you hit $137,908, your OAS is completely eliminated.
+    OAS recovery tax is 15% of net world income above the year's threshold. The CRA indexation table, updated December 14, 2026, lists the repayment threshold at <strong>$95,323 for 2026</strong> and <strong>$97,801 for 2027</strong>. Service Canada's recovery-tax table, checked the same day, still opens with the 2025 threshold of $93,454 and lists 2026 income at $95,323 for the July 2027 to June 2028 recovery period. For 2026 income, OAS is fully repaid at $155,320 if you are 65 to 74, and at $161,320 if you are 75 or older. Those October to December 2026 full-repayment amounts are marked final. A 2027 full-repayment amount is not on that Service Canada table yet.
   </p>
 <p>
-    Let's run the numbers on two scenarios: a couple with $800,000 in RRSPs, CPP of $18,000 each, and no other income.
+    The recovery on 2026 income is withheld from OAS paid from July 2027 to June 2028. The 2025 threshold of $93,454 still governs OAS paid from July 2026 to June 2027. Use the income year that matches the withdrawal year.
   </p>
-<!-- Data Table -->
-<table class="comparison-table">
-<thead>
-<tr>
-<th>Scenario</th>
-<th>RRSP/RRIF Withdrawals</th>
-<th>Total Income (Age 75)</th>
-<th>OAS Received</th>
-<th>Total Tax Owed</th>
-<th>Net Retirement Income</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>No Meltdown</strong><br/>(Wait until RRIF forced minimums)</td>
-<td>$47,200 minimum<br/>(5.5% of RRIF)</td>
-<td>$83,200</td>
-<td>$22,000<br/>(full OAS)</td>
-<td>$14,800</td>
-<td>$90,400</td>
-</tr>
-<tr>
-<td><strong>With Meltdown</strong><br/>(Drew $50K/year ages 62-70)</td>
-<td>$28,700 minimum<br/>(lower RRIF balance)</td>
-<td>$68,700</td>
-<td>$22,000<br/>(full OAS, no clawback)</td>
-<td>$9,200</td>
-<td>$80,500</td>
-</tr>
-</tbody>
-</table>
 <p>
-    Wait — that example shows no meltdown producing higher net income. That's because I made the numbers unrealistic. Let me redo this with accurate 2026 Ontario tax rates.
+    Labelled illustration, 2026 income, ages 65 to 74. A RRIF of $1,800,000 at age 72 has a minimum of 5.40% × $1,800,000 = $97,200. Add the October to December 2026 maximum OAS of $9,150 and the 2026 maximum CPP retirement pension of $18,091.80. Income is $124,441.80. Recovery tax is ($124,441.80 − $95,323) × 15% = <strong>$4,367.82</strong>, before any other income. A smaller RRIF, or a meltdown that reduced the balance before 72, can keep the same pension amounts under $95,323. This is arithmetic on the published factors and thresholds. It is not a forecast of your pension.
   </p>
 <!-- Example Box -->
 <div class="example-box">
-<strong>Realistic Example: Meltdown vs. No Meltdown</strong><br/><br/>
-<strong>Background:</strong> Carl retired at 60 with $1,000,000 in RRSPs. He's single, lives in Ontario, and expects no other income besides CPP (starting at 65: $18,000/year) and OAS (starting at 65: $22,000/year).<br/><br/>
-<strong>Scenario A: No Meltdown (Let It Grow)</strong><br/>
-    Age 60–64: No withdrawals, RRSP grows at 5% annually → $1,276,282 at age 65<br/>
-    Age 65–70: Takes only CPP ($18,000) and OAS ($22,000) = $40,000 income/year<br/>
-    Age 71: Converts RRSP to RRIF (balance now $1,628,895)<br/>
-    Age 72: Forced minimum <a href="/blog/retirement-withdrawal-strategy/">withdrawal</a> = 5.28% × $1,628,895 = <strong>$86,046</strong><br/>
-    Total age 72 income: $18,000 (CPP) + $22,000 (OAS) + $86,046 (RRIF) = <strong>$126,046</strong><br/>
-    Ontario tax at age 72: <strong>$22,150</strong> (20% effective rate)<br/>
-    OAS clawback: ($126,046 − $86,912) × 15% = <strong>$5,871 lost OAS</strong><br/>
-    Net income after tax and clawback: <strong>$98,025</strong><br/><br/>
-<strong>Scenario B: With Meltdown (Strategic Withdrawals)</strong><br/>
-    Age 60–64: Withdraws $60,000/year (4 years × $60,000 = $240,000)<br/>
-    RRSP balance at 65: $1,000,000 − $240,000 + growth = ~$900,000<br/>
-    Age 65–70: Withdraws $50,000/year (6 years × $50,000 = $300,000)<br/>
-    Age 65–70 income: $50,000 (withdrawal) + $18,000 (CPP) + $22,000 (OAS) = $90,000/year<br/>
-    Ontario tax ages 65–70: ~$11,600/year (because most withdrawal is sheltered by basic personal amount and OAS clawback starts at $86,912)<br/>
-    RRSP balance at 71: ~$450,000 (heavily depleted)<br/>
-    Age 72: Forced minimum withdrawal = 5.28% × $450,000 = <strong>$23,760</strong><br/>
-    Age 72 total income: $18,000 (CPP) + $22,000 (<a href="/blog/oas-gis-clawback-canada/">OAS</a>) + $23,760 (RRIF) = <strong>$63,760</strong><br/>
-    Ontario tax at age 72: <strong>$5,900</strong> (10% effective rate)<br/>
-    OAS clawback: Zero (income below $86,912 threshold)<br/>
-    Net income after tax: <strong>$57,860</strong><br/><br/>
-<strong>The Comparison:</strong><br/>
-    Scenario A net income at 72: $98,025<br/>
-    Scenario B net income at 72: $57,860<br/>
-<strong>Difference: Scenario A is $40,165 higher in year 72 alone.</strong><br/><br/>
-<strong>But wait — let's look at ages 65–70 combined and the long-term picture:</strong><br/>
-    Scenario A: Ages 65–70, Carl receives $40,000/year with no RRIF tax, no OAS clawback. Net: ~$36,000/year × 6 = $216,000<br/>
-    Scenario B: Ages 65–70, Carl pays tax on $90,000/year. Effective net after tax: ~$78,400/year × 6 = $470,400<br/><br/>
-    This reveals the true power of the meltdown: <strong>you're receiving more spendable income in your early retirement years</strong> when you're most active and want to travel, spend time with family, and enjoy life. The tradeoff is lower income at 82+, when you're less likely to spend it.<br/><br/>
-    Additionally, in Scenario A, Carl's lifelong tax burden from 72 onwards is higher due to OAS clawback and forced high RRIF withdrawals. The meltdown saves him significant tax over his lifetime and protects his OAS.
+<strong>Labelled illustration: wait, or draw down before 71</strong><br/><br/>
+This example uses a 5% annual growth rate as an assumption. It is not a forecast. Carl is single and lives in Ontario. He leaves work at 60 with $1,000,000 in an RRSP. CPP and OAS are shown at the official amounts named below, not as his personal quote.<br/><br/>
+<strong>Path A: leave the RRSP until 71</strong><br/>
+    Eleven years of 5% growth, with no withdrawal, turns $1,000,000 into $1,000,000 × (1.05)^11 = <strong>$1,710,339.36</strong> at the start of the year he is 71. If that balance is still $1,710,339.36 on January 1 of the year he is 72, the 5.40% minimum is <strong>$92,358.33</strong>.<br/>
+    Add the October to December 2026 maximum OAS of $9,150 and the July 2026 average CPP of $10,300.08. Income in that illustration is $111,808.41. Against the 2026 OAS threshold of $95,323, the excess is $16,485.41, and 15% of that excess is <strong>$2,472.81</strong> of OAS recovery tax. Against the 2027 threshold of $97,801, the excess is $14,007.41, and the recovery tax is <strong>$2,101.11</strong>.<br/><br/>
+<strong>Path B: draw the RRSP down before 71</strong><br/>
+    The same person withdraws enough in the lower-income years to leave a much smaller RRIF. Suppose the January 1 balance at 72 is $450,000. The 5.40% minimum is <strong>$24,300</strong>. With the same $9,150 of OAS and $10,300.08 of CPP, income is $43,750.08, which is under both the 2026 and 2027 OAS thresholds. Recovery tax in that illustration is zero.<br/><br/>
+    Path A produces more registered income at 72, and it can produce OAS recovery tax. Path B produces less registered income at 72, and it uses the earlier years to pay tax on the withdrawals. Which path leaves more after tax depends on the brackets in each year, other income, GIS, and how long the money stays invested. The illustration shows the RRIF and OAS arithmetic. It does not quote Carl's Ontario tax.
   </div>
 <h2>Beyond OAS: Other Benefits of the Meltdown</h2>
 <h3>Avoiding the Tax Spike at 71+</h3>
 <p>
-    The forced RRIF minimums create a hard wall at age 72. If you haven't strategically reduced your RRSP before that date, you're at the mercy of mandatory withdrawals. A smaller RRIF balance means smaller forced withdrawals and lower tax.
+    The RRIF minimum starts the year after the RRIF is set up. A smaller January 1 balance means a smaller forced withdrawal. That is the mechanical reason a meltdown can lower later taxable income. It is not a promise that every early withdrawal saves tax.
   </p>
 <h3>Maintaining GIS Eligibility</h3>
 <p>
-    The Guaranteed Income Supplement (GIS) is a need-based program for low-income seniors. If your net income exceeds roughly $21,000, you don't qualify for GIS. But if you meltdown your RRSP strategically, you can keep your net income low enough to qualify for or maximize GIS, adding thousands per year.
+    For October to December 2026, a single, widowed, or divorced person can receive GIS only if annual income is less than <strong>$23,112</strong>. The maximum GIS in that case is $1,138.90 a month. GIS is recalculated each July from the previous year's income. An RRSP withdrawal counts. A TFSA withdrawal does not. If GIS is in reach, a meltdown that pushes income over the GIS line can cost more than it saves. Plan GIS on its own test.
   </p>
-<h3>Reducing Estate Tax (Deemed Disposition)</h3>
+<h3>Reducing the Tax on Death</h3>
 <p>
-    When you die, your RRSPs are deemed to be withdrawn and fully taxed in your final tax year (unless left to a spouse or dependent child). A $500,000 RRSP left to your estate could trigger $150,000+ in tax in your final year. By melting down early, you reduce this liability and leave more to your heirs.
+    The CRA generally treats the fair market value of an unmatured RRSP as received immediately before death, and that amount is included in the deceased's income for the year of death. A transfer to a surviving spouse or common-law partner can defer that inclusion when the rollover conditions are met. A large remaining balance can therefore be taxed in one year, at whatever brackets that final return reaches. Drawing the plan down over several lower-income years can reduce the balance left at death. The tax saved is the difference in rates, not a flat percentage of the balance.
   </p>
 <h3>Protecting Other Income-Tested Benefits</h3>
 <p>
-    Beyond OAS and GIS, dozens of provincial and federal benefits are income-tested: property tax credits, prescription drug programs, heating assistance, even some health care coverage. A lower net income from strategic RRSP withdrawals can preserve eligibility for multiple programs.
+    OAS and GIS are the federal tests most retirees meet first. Other credits and provincial programs also use net income. A lower net income can change those tests. Check the program's own page. Do not assume a provincial credit uses the OAS threshold.
   </p>
 <!-- Important Box -->
 <div class="warning-box">
-<strong>Important:</strong> The meltdown strategy only works if you have low-income years to fill. If you're earning $100,000+ even in early retirement, the strategy loses its tax advantage.
+<strong>Important:</strong> The meltdown only works if you have lower-income years to fill. If taxable income is already high, an extra RRSP withdrawal is taxed at that higher rate and can start or increase OAS recovery tax.
   </div>
 <h2>RRIF Conversion: The Age 71 Deadline</h2>
 <p>
-    You must convert your RRSP to a RRIF (or an annuity) by December 31 of the year you turn 71. This is not optional. The CRA will force the conversion if you don't, and the timeline is final.
+    December 31 of the year you turn 71 is the last day you can contribute to your own RRSP. By the end of that year the RRSP must mature: withdraw it, transfer it to a RRIF, or use it to buy an annuity. You can convert earlier. You do not have to wait for 71.
   </p>
 <p>
-    A RRIF is similar to an RRSP but with mandatory minimum withdrawals each year. Unlike an RRSP where you control withdrawals entirely, a RRIF forces you to take a percentage of the balance out annually. For 2026, here are the minimum withdrawal percentages by age:
+    A RRIF must pay at least the minimum each year after the year it is set up. No tax is withheld on the minimum. Tax is withheld on amounts above the minimum, using the same lump-sum rates as an RRSP withdrawal. For most RRIFs, these are the CRA factors and the minimum on a $500,000 January 1 balance:
   </p>
 <!-- Minimum Withdrawal Table -->
 <table class="rrif-table">
 <thead>
 <tr>
 <th>Age</th>
-<th>Minimum Withdrawal %</th>
-<th>On $500,000 Balance</th>
+<th>Minimum withdrawal %</th>
+<th>On $500,000 balance</th>
 </tr>
 </thead>
 <tbody>
@@ -17811,8 +17773,8 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
 </tr>
 <tr>
 <td>72</td>
-<td>5.28%</td>
-<td>$26,400</td>
+<td>5.40%</td>
+<td>$27,000</td>
 </tr>
 <tr>
 <td>75</td>
@@ -17821,18 +17783,18 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
 </tr>
 <tr>
 <td>80</td>
-<td>7.85%</td>
-<td>$39,250</td>
+<td>6.82%</td>
+<td>$34,100</td>
 </tr>
 <tr>
 <td>85</td>
-<td>10.43%</td>
-<td>$52,150</td>
+<td>8.51%</td>
+<td>$42,550</td>
 </tr>
 <tr>
 <td>90</td>
-<td>15.68%</td>
-<td>$78,400</td>
+<td>11.92%</td>
+<td>$59,600</td>
 </tr>
 <tr>
 <td>95</td>
@@ -17841,88 +17803,115 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
 </tr>
 </tbody>
 </table>
+<p>Source: CRA chart of prescribed factors, "all other RRIFs," checked December 25, 2026. Dollar amounts are the factor times $500,000. A qualifying RRIF uses 5.26% at 71, then the same factors as all other RRIFs from 72. Pre-March 1986 RRIFs can use a different column.</p>
 <h3>The Spouse's Age Advantage</h3>
 <p>
-    If you're in a relationship, you can elect to use your spouse's age for RRIF calculations, not your own. This is only beneficial if your spouse is younger. If your spouse is 68 when you turn 71, you can use their age to calculate minimums. The withdrawal percentage drops from 5.28% to 4.92% (the rate for age 68), slowing your forced withdrawals and keeping more in the account longer.
+    When the RRIF is set up, you can elect to use a younger spouse's or common-law partner's age. The factor then follows that younger age. At 68, the factor is 1 divided by (90 − 68) = 1/22, which is about 4.55%, compared with 5.28% at 71. The election has to be made when the RRIF is set up. It lowers the forced minimum. It does not change the tax on amounts you choose to withdraw above the minimum.
   </p>
 <p>
-    This is automatically the smartest choice if you have a younger spouse and aren't doing the meltdown strategy. But if you're melting down, you probably don't care about minimizing forced withdrawals — you're trying to accelerate them.
+    A younger-spouse election is useful when you want the smallest required withdrawal. A meltdown is the opposite choice: you are taking more than the minimum on purpose, in years when the tax is cheaper.
   </p>
 <h2>Common Meltdown Questions</h2>
 <h3>Won't Withdrawals Trigger Withholding Tax?</h3>
 <p>
-    Yes, and you need to account for this. When you withdraw from an RRSP, the institution withholds tax automatically:
+    Yes. On an RRSP withdrawal, the institution withholds tax. For residents of Canada outside Quebec, the CRA rates are:
   </p>
 <ul>
-<li><strong>Up to $15,000 withdrawn:</strong> 10% withholding tax</li>
-<li><strong>$15,001–$30,000:</strong> 20% withholding tax</li>
-<li><strong>Over $30,000:</strong> 30% withholding tax</li>
+<li><strong>Up to $5,000:</strong> 10% (5% in Quebec)</li>
+<li><strong>Over $5,000, up to and including $15,000:</strong> 20% (10% in Quebec)</li>
+<li><strong>Over $15,000:</strong> 30% (15% in Quebec)</li>
 </ul>
 <p>
-    If you withdraw $50,000, the bank will withhold $10,000 (20%). You'll only receive $40,000. The $10,000 is sent to the CRA as a prepayment of your tax. On your tax return, you'll calculate your actual tax and get a refund (in most cases during low-income years) or owe the balance.
+    Quebec also withholds provincial tax. If you withdraw $50,000 outside Quebec, withholding is 30%, or $15,000, and you receive $35,000. The $15,000 is a prepayment. On the return, the withdrawal is income, and you settle the difference. Withholding can be less than the tax the withdrawal actually causes.
   </p>
 <p>
-    Plan for this. If you want $50,000 spendable income, you need to withdraw enough to cover the withholding tax.
+    If you need a set amount of cash, withdraw enough to cover the withholding, or keep other cash for the tax. On a RRIF, the minimum itself is not withheld.
   </p>
 <h3>What If I Need the Money Before 62?</h3>
 <p>
-    You can withdraw from your RRSP anytime, including before retirement. The withholding tax and full income taxation still apply. Home Buyers' Plan (HBP) and Lifelong Learning Plan (LLP) allow tax-free RRSP withdrawals for specific purposes, but they're one-time opportunities and require repayment over 15 years.
+    You can withdraw from an unlocked RRSP at any time. The withdrawal is taxable, and withholding applies. The Home Buyers' Plan and the Lifelong Learning Plan are separate. HBP repayments run over 15 years. LLP repayments run over 10 years. Amounts not repaid on time are included in income. Those plans are not a meltdown.
   </p>
 <p>
-    For a true meltdown strategy, you need years of low income ahead. If you're working full-time, the strategy doesn't apply.
+    A true meltdown needs lower-income years ahead. Full-time employment usually fills the brackets the strategy is trying to use.
   </p>
 <h3>What About Capital Gains and Dividends in My RRSP?</h3>
 <p>
-    Inside an RRSP, capital gains and dividends are sheltered from tax. When you withdraw, the entire amount (including accumulated gains) is taxed as income at your marginal rate. This is why the meltdown works best with lump-sum withdrawals — you're taking gains out during low-income years, not high-income years.
+    Gains and dividends inside the RRSP are not taxed as gains or dividends. The whole withdrawal is ordinary income. Spreading withdrawals across several years can keep each year's income in a lower bracket. One large withdrawal can jump several brackets in a single year.
   </p>
 <!-- Pro Tip Box -->
 <div class="tip-box">
-<strong>Pro Tip:</strong> If your RRSP has significant capital gains and you're planning a meltdown, withdraw in tranches across multiple years to spread the tax impact. Withdrawing $500,000 in one year could push you into the 43% bracket; withdrawing $50,000 per year for 10 years keeps you in the 20% bracket.
+<strong>Pro Tip:</strong> If you are planning a meltdown, size each year's withdrawal against that year's other income and the current brackets. A $500,000 withdrawal in one year and ten $50,000 withdrawals are not the same tax event.
   </div>
 <h2>Is the RRSP Meltdown Right for You?</h2>
 <p>
-    The meltdown strategy works best if you meet these conditions:
+    The meltdown is more likely to help if:
   </p>
 <ul>
-<li><strong>You can retire early or reduce income significantly.</strong> The strategy requires years of low taxable income. If you're working full-time until 70, this won't apply.</li>
-<li><strong>You have a substantial RRSP balance.</strong> If you have only $100,000, the meltdown saves tax but isn't life-changing. With $500,000+, the savings are real.</li>
-<li><strong>Your retirement income sources are predictable.</strong> If you don't know when CPP will start or what other income you'll have, planning a meltdown is harder.</li>
-<li><strong>You want to enjoy spending in early retirement.</strong> The meltdown shifts income to your 60s and 70s (when you're active) away from your 80s and 90s (when you're less likely to spend).</li>
-<li><strong>OAS clawback is a concern.</strong> If your projected retirement income will push you into OAS clawback territory, the meltdown is especially valuable.</li>
+<li><strong>You can retire or cut taxable income for several years.</strong> The strategy needs those years. Working until 70 often removes them.</li>
+<li><strong>The RRSP is large enough that later minimums will matter.</strong> A modest balance may stay inside the lower brackets even if you wait. A balance that will force large RRIF payments is the case to model.</li>
+<li><strong>You can estimate CPP, OAS, and other income.</strong> The OAS test uses one person's net income for the calendar year.</li>
+<li><strong>You want more spending money in the earlier retirement years,</strong> and you accept a smaller RRIF later.</li>
+<li><strong>OAS recovery tax is a realistic risk</strong> once CPP, OAS, and the RRIF minimum are stacked.</li>
 </ul>
 <p>
-    The meltdown strategy doesn't work if:
+    The meltdown is a poor fit if:
   </p>
 <ul>
-<li>You're working until 70+ and won't have low-income years.</li>
-<li>You have substantial non-registered investments, rental income, or business income that will keep your taxable income high.</li>
-<li>You expect to be in a lower tax bracket in your 80s than your 60s (rare, but possible).</li>
-<li>You're concerned about running out of money and want to keep your RRSP growing as long as possible.</li>
+<li>You will keep high employment or business income through your 60s.</li>
+<li>Non-registered income, rent, or a pension already fills the brackets and the OAS line.</li>
+<li>You expect a lower tax rate later, which is uncommon once RRIF minimums start, but possible if income falls.</li>
+<li>You may need GIS. For October to December 2026, the single GIS income cutoff is $23,112.</li>
+<li>You are worried about running out of money and want the RRSP left intact as long as the rules allow.</li>
 </ul>
 <h2>Working With Your Accountant</h2>
 <p>
-    The meltdown strategy involves complex tax projections. You'll need to:
+    A meltdown is a year-by-year projection. The useful inputs are:
   </p>
 <ul>
-<li>Project your income for each year of the meltdown period</li>
-<li>Calculate how much to withdraw to stay under OAS clawback thresholds</li>
-<li>Account for withholding tax and actual tax owing</li>
-<li>Model your RRIF balance and minimum withdrawals at 71+</li>
-<li>Compare your total lifetime tax under different withdrawal scenarios</li>
+<li>Expected income for each year of the drawdown</li>
+<li>The OAS threshold for that income year: $95,323 for 2026 and $97,801 for 2027</li>
+<li>Withholding on the withdrawal, and the tax that will actually be owing</li>
+<li>The RRIF balance and minimum from 72 onward</li>
+<li>GIS, if that test is close</li>
 </ul>
 <p>
-    This is not a DIY task. A fee-only accountant or tax planner can model your specific situation and tell you exactly how much to withdraw each year. The cost ($500–$2,000) is easily recouped if the meltdown saves you even $3,000–$5,000 in annual tax.
+    A tax professional can model your own return. This page is general education. It is not a calculation of your tax.
   </p>
 <h2>The Bottom Line</h2>
 <p>
-    The RRSP meltdown strategy is counterintuitive: deliberately withdrawing from a tax-sheltered account and paying tax now saves you money in the long run. By filling your lower tax brackets during early retirement, you reduce your taxable income in your 70s, protect your OAS, and keep more money in your pocket over your lifetime.
+    The RRSP meltdown means paying tax on purpose, in years when the rate and the OAS test are cheaper, so later RRIF minimums and the final return are smaller. It can protect OAS when the alternative is a large forced withdrawal after 71. It can also backfire if you withdraw too much, too soon, or in a year when GIS or a high bracket is the real constraint.
   </p>
 <p>
-    For Canadians with substantial RRSPs who can retire early, the meltdown is not optional — it's essential tax planning. The difference between a strategic approach and simply letting your RRSP grow until forced withdrawal could be hundreds of thousands of dollars in tax and lost benefits.
+    For a large RRSP and a real gap before CPP and OAS, the decision is the size of each year's withdrawal, checked against the current dollar limit, the RRIF factors, and the OAS threshold for that year.
   </p>
 <p>
-<strong>The power isn't in how much you save. It's in when you save it — and when you spend it.</strong>
+<strong>The useful question is when the RRSP dollar is taxed, and what other income is on the return that year.</strong>
 </p>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html">CRA: RRSP, TFSA and related dollar limits</a>, checked December 25, 2026. RRSP dollar limit $33,810 for 2026 and $35,390 for 2027.</li>
+<li><a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributions-affect-your-rrsp-prpp-deduction-limit.html">CRA: How contributions affect your RRSP deduction limit</a>, checked December 25, 2026. 18% rule, 2026 limit $33,810, 1% monthly tax above the $2,000 cushion, March 1, 2027 deadline for the 2026 return, and age 71.</li>
+<li><a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/making-withdrawals.html">CRA: Making RRSP withdrawals</a>, checked December 25, 2026. Withdrawals are generally taxable.</li>
+<li><a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/making-withdrawals/tax-rates-on-withdrawals.html">CRA: Tax rates on RRSP withdrawals</a>, checked December 25, 2026. 10%, 20% and 30% withholding outside Quebec.</li>
+<li><a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributing-your-spouse-s-common-law-partner-s-rrsps.html">CRA: Contributing to a spouse's or common-law partner's RRSP</a>, checked December 25, 2026. The contributor uses their own deduction limit, and can contribute until the spouse turns 71.</li>
+<li><a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/making-withdrawals/withdrawing-spousal-common-law-partner-rrsps.html">CRA: Withdrawing from spousal or common-law partner RRSPs</a>, checked December 25, 2026. Attribution in the year of withdrawal or the two preceding years, and Form T2205.</li>
+<li><a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/rrsp-options-when-you-turn-71.html">CRA: RRSP options when you turn 71</a>, checked December 25, 2026. December 31 of the year you turn 71 is the last contribution day.</li>
+<li><a href="https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4040/rrsps-other-registered-plans-retirement.html">CRA Guide T4040: RRSPs and other registered plans for retirement</a>, checked December 25, 2026. An RRSP must mature by the last day of the year you turn 71.</li>
+<li><a href="https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/completing-slips-summaries/t4rsp-t4rif-information-returns/payments/chart-prescribed-factors.html">CRA: Chart of RRIF prescribed factors</a>, checked December 25, 2026. 5.28% at 71, 5.40% at 72, 6.82% at 80, 8.51% at 85, 11.92% at 90, and 20% at 95 or older. Under 71 the factor is 1 ÷ (90 − age).</li>
+<li><a href="https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/completing-slips-summaries/t4rsp-t4rif-information-returns/payments/minimum-amount-a-rrif.html">CRA: Minimum amount from a RRIF</a>, checked December 25, 2026. January 1 value times the factor, and the younger-spouse election.</li>
+<li><a href="https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs.html">CRA: RRSP and RRIF withholding FAQ</a>, checked December 25, 2026. No withholding on the RRIF minimum; excess amounts use the lump-sum rates.</li>
+<li><a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html">CRA: Indexation adjustment for personal income tax and benefit amounts</a>, checked December 25, 2026. Page updated December 14, 2026. OAS repayment threshold $95,323 for 2026 and $97,801 for 2027. 2026 and 2027 federal bracket thresholds, basic personal amount, and age amount.</li>
+<li><a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html">CRA: Current year tax rates and income brackets (2026)</a>, checked December 25, 2026. Federal rates from 14% to 33%, and 2026 Ontario rates from 5.05% to 13.16%.</li>
+<li><a href="https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4032-payroll-deductions-tables-previous-years/t4032on-jan-2026/t4032on-january-general-information.html">CRA: Ontario payroll deductions tables, January 2026</a>, checked December 25, 2026. 2026 Ontario brackets, basic personal amount $12,989, and 2026 surtax thresholds $5,818 and $7,446.</li>
+<li><a href="https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4032-payroll-deductions-tables/t4032on-jan/t4032on-january-general-information.html">CRA: Ontario payroll deductions tables, January 2027</a>, checked December 25, 2026. 2027 federal rates at 14%, 2027 Ontario brackets starting at $55,023, Ontario basic personal amount $13,261, and 2027 Ontario surtax thresholds $5,940 and $7,603.</li>
+<li><a href="https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html">Service Canada: OAS pension recovery tax</a>, checked December 25, 2026. 15% rate; 2025 threshold $93,454; 2026 threshold $95,323; 2026 full repayment $155,320 (65 to 74) and $161,320 (75 and over).</li>
+<li><a href="https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html">Service Canada: OAS payment amounts</a>, checked December 25, 2026. October to December 2026 maximum OAS $762.50 (65 to 74) and $838.75 (75 and over); GIS income cutoffs; January to March 2027 increase of 0.4%.</li>
+<li><a href="https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/guaranteed-income-supplement/benefit-amount.html">Service Canada: GIS amounts</a>, checked December 25, 2026. Single income cutoff $23,112 and maximum $1,138.90 a month.</li>
+<li><a href="https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html">Service Canada: CPP payment amounts</a>, checked December 25, 2026. July 2026 average retirement pension at 65, $858.34; 2026 maximum, $1,507.65 a month.</li>
+<li><a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/what-home-buyers-plan/repay-funds-withdrawn-rrsp-s-under-home-buyers-plan.html">CRA: Repaying HBP withdrawals</a>, checked December 25, 2026. 15-year repayment period.</li>
+<li><a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/lifelong-learning-plan/repayments-your-rrsp-under.html">CRA: Repaying LLP withdrawals</a>, checked December 25, 2026. 10-year repayment period.</li>
+<li><a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/report-income/rrsp.html">CRA: RRSP income on a deceased person's return</a>, checked December 25, 2026. Fair market value included at death, with a spouse or common-law partner rollover when the conditions are met.</li>
+</ul>
 <h2>Ready to Build Your Complete Retirement Plan?</h2>
 <p>
     Download <em>The Canadian Retirement Guide</em> — our free 71-page ebook covering everything from CPP optimization to estate planning. <strong><a href="#">[Get the Free Ebook]</a></strong>
@@ -17939,8 +17928,8 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
 </div>
 
 <div class="article-footer">
-<p><strong>Disclaimer:</strong> This guide is for informational purposes only and does not constitute financial, legal, or tax advice. Canadian retirement rules are complex and subject to change. Always consult with a qualified financial planner or tax professional before making major retirement decisions.</p>
-<p><em>Last updated: March 2026. Based on 2026 CRA and Service Canada thresholds.</em></p>
+<p><strong>Disclaimer:</strong> This guide is for informational purposes only and does not constitute financial, legal, or tax advice. Canadian retirement rules are complex and subject to change. The examples are labelled illustrations. Confirm the current CRA and Service Canada pages before you withdraw, convert, or file. Always consult with a qualified financial planner or tax professional before making major retirement decisions.</p>
+<p><em>Last updated: December 25, 2026. Based on 2026 and 2027 CRA and Service Canada figures checked that day.</em></p>
 </div>
 </div>`
   },
