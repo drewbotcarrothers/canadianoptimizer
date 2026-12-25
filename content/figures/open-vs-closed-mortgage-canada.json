@@ -1,0 +1,278 @@
+{
+  "slug": "open-vs-closed-mortgage-canada",
+  "publishDate": "2026-12-25",
+  "figures": [
+    {
+      "id": "7546dab207a6",
+      "value": "December 25, 2026",
+      "context": "Open and closed mortgages, as FCAC describes them, reviewed December 25, 2026",
+      "kind": "example",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/choose-mortgage.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-25",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-25",
+        "verifier": "fresh source checker 2026-12-25 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "ed4470d25b8d",
+      "value": "$200,000",
+      "context": "FCAC's example is a $200,000 balance at 6 percent with 36 months left, producing a $3,000 three-month charge and a $12,000 differential, so the penalty is $12,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-25",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-25",
+        "verifier": "fresh source checker 2026-12-25 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "c24ca1fb7044",
+      "value": "6 percent",
+      "context": "FCAC's example is a $200,000 balance at 6 percent with 36 months left, producing a $3,000 three-month charge and a $12,000 differential, so the penalty is $12,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-25",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-25",
+        "verifier": "fresh source checker 2026-12-25 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "851e25607c29",
+      "value": "36",
+      "context": "FCAC's example is a $200,000 balance at 6 percent with 36 months left, producing a $3,000 three-month charge and a $12,000 differential, so the penalty is $12,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-25",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-25",
+        "verifier": "fresh source checker 2026-12-25 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "4a9f92a7ce6a",
+      "value": "$3,000",
+      "context": "FCAC's example is a $200,000 balance at 6 percent with 36 months left, producing a $3,000 three-month charge and a $12,000 differential, so the penalty is $12,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-25",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-25",
+        "verifier": "fresh source checker 2026-12-25 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "3660abb7fef6",
+      "value": "$12,000",
+      "context": "FCAC's example is a $200,000 balance at 6 percent with 36 months left, producing a $3,000 three-month charge and a $12,000 differential, so the penalty is $12,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-25",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-25",
+        "verifier": "fresh source checker 2026-12-25 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "625ebf039e18",
+      "value": "December 25, 2026",
+      "context": "Those are FCAC's inputs, not a rate on offer on December 25, 2026.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-25",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-25",
+        "verifier": "fresh source checker 2026-12-25 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "a11123973be2",
+      "value": "$200,000",
+      "context": "FCAC illustration balance $200,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-25",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-25",
+        "verifier": "fresh source checker 2026-12-25 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "a9f3905e024d",
+      "value": "$3,000",
+      "context": "FCAC three months' interest $3,000",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/reduce-prepayment-penalties.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-25",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-25",
+        "verifier": "fresh source checker 2026-12-25 (separate agent, not the writer)",
+        "note": "Value $3,000 is printed on the cited page opened 2026-12-25."
+      }
+    },
+    {
+      "id": "ca2b76cc783e",
+      "value": "$12,000",
+      "context": "FCAC interest rate differential $12,000",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/reduce-prepayment-penalties.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-25",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-25",
+        "verifier": "fresh source checker 2026-12-25 (separate agent, not the writer)",
+        "note": "Value $12,000 is printed on the cited page opened 2026-12-25."
+      }
+    },
+    {
+      "id": "9db4d548e288",
+      "value": "$12,000",
+      "context": "FCAC penalty, the higher amount $12,000",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/reduce-prepayment-penalties.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-25",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-25",
+        "verifier": "fresh source checker 2026-12-25 (separate agent, not the writer)",
+        "note": "Value $12,000 is printed on the cited page opened 2026-12-25."
+      }
+    },
+    {
+      "id": "a4e129632a62",
+      "value": "36",
+      "context": "If this household is likely to sell while 36 months remain, a $12,000 penalty is the closed-mortgage exit cost in FCAC's example.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-25",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-25",
+        "verifier": "fresh source checker 2026-12-25 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "d050babbe9e1",
+      "value": "$12,000",
+      "context": "If this household is likely to sell while 36 months remain, a $12,000 penalty is the closed-mortgage exit cost in FCAC's example.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-25",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-25",
+        "verifier": "fresh source checker 2026-12-25 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "ac65fe6b5a75",
+      "value": "$12,000",
+      "context": "Whether the higher open rate costs more than $12,000 over the months actually held is a separate calculation that needs the two rates the lender quotes.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-25",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-25",
+        "verifier": "fresh source checker 2026-12-25 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts."
+      }
+    },
+    {
+      "id": "557c655a97f1",
+      "value": "21",
+      "context": "FCAC's renewal page says a federally regulated lender must provide a renewal statement at least 21 days before the end of the term.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/renew-mortgage.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-25",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-25",
+        "verifier": "fresh source checker 2026-12-25 (separate agent, not the writer)",
+        "note": "Value 21 is printed on the cited page opened 2026-12-25."
+      }
+    },
+    {
+      "id": "ff3ac3c10f2a",
+      "value": "21",
+      "context": "At renewal, read the statement that must arrive at least 21 days before the term ends.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/renew-mortgage.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-25",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-25",
+        "verifier": "fresh source checker 2026-12-25 (separate agent, not the writer)",
+        "note": "Value 21 is printed on the cited page opened 2026-12-25."
+      }
+    },
+    {
+      "id": "914412c52345",
+      "value": "21",
+      "context": "FCAC says a federally regulated lender must provide a renewal statement at least 21 days before the end of the existing term, and must also notify you 21 days before the end of the term if it will not renew.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/renew-mortgage.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-25",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-25",
+        "verifier": "fresh source checker 2026-12-25 (separate agent, not the writer)",
+        "note": "Value 21 is printed on the cited page opened 2026-12-25."
+      }
+    }
+  ]
+}
