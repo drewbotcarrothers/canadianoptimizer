@@ -25,7 +25,7 @@ const content = `<div class="container">
         <ul>
             <li><a href="${LICAT}">OSFI</a> says life insurers must maintain, at minimum, a LICAT Total Ratio of 90% and a Core Ratio of 55%. The supervisory targets are 100% and 70%.</li>
             <li><a href="${MFC}">Manulife</a> designates common and preferred dividends paid to Canadian residents as eligible dividends unless it states otherwise.</li>
-            <li>Manulife's 2026 quarterly common dividend was CDN$0.48500 in Q1, Q2, and Q3, up from CDN$0.440 in the 2025 quarters shown on the same page.</li>
+            <li>Manulife's 2026 quarterly common dividend was CDN$0.48500 in Q1, Q2, and Q3, up from CDN$0.440 in Q1, Q2, and Q3 2025. Q4 2025 was already CDN$0.485.</li>
             <li><a href="${CRA_CORP}">CRA</a> lists an additional 1.5% tax on banks and life insurers, subject to a $100 million exemption shared by group members.</li>
             <li>This page does not recommend any insurer stock. Dividends are not guaranteed. Read the latest capital ratio in the company's own report.</li>
         </ul>
@@ -70,7 +70,7 @@ const content = `<div class="container">
     <p>The table copies OSFI's published percentages. A company's own reported ratio belongs in its quarterly report. This page does not quote a live company ratio, because those figures move each quarter.</p>
 
     <h2 id="manulife">What has Manulife published?</h2>
-    <p><a href="${MFC}">Manulife's dividend page</a>, read December 26, 2026, shows a common dividend of CDN$0.48500 for Q1, Q2, and Q3 2026. The Q3 dates were declared November 4, 2026, record November 20, 2026, and payable December 21, 2026. The 2025 quarterly amount on the same history table was CDN$0.440. The page also describes a Canadian dividend reinvestment plan for registered holders.</p>
+    <p><a href="${MFC}">Manulife's dividend page</a>, read December 26, 2026, shows a common dividend of CDN$0.48500 for Q1, Q2, and Q3 2026. The Q3 dates were declared November 4, 2026, record November 20, 2026, and payable December 21, 2026. The same history table shows CDN$0.440 for Q1, Q2, and Q3 2025, then CDN$0.485 for Q4 2025, with a record date of February 25, 2026, and a payable date of March 19, 2026. The page also describes a Canadian dividend reinvestment plan for registered holders.</p>
     <p>Those figures are one issuer's published history. They are not a sector average and not a forecast of the next declaration. Sun Life and Great-West Lifeco publish their own dividend pages. Read the issuer you actually hold.</p>
 
     <div class="table-wrapper">
