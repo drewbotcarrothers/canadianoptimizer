@@ -6,10 +6,11 @@ const QV = 'https://www.quadravest.com/dfn-fund-features';
 const AIF = 'https://www.quadravest.com/_files/ugd/78f11d_5e72c671dc3d4c60919dd3bb9528d823.pdf';
 const CRA_DIV = 'https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12000-taxable-amount-dividends-eligible-other-than-eligible-taxable-canadian-corporations.html';
 const CRA_DTC = 'https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-40425-federal-dividend-tax-credit.html';
+const CRA_WS = 'https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/5000-d1/5000-d1-25e.pdf';
 const CRA_CORP = 'https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html';
 const GSAM = 'https://www.getsmarteraboutmoney.ca/learning-path/stocks/how-stocks-and-dividends-work/';
 
-const disclaimer = `General education, not investment or tax advice. Dividend 15 Split Corp. figures come from Quadravest's fund-features page and the February 23, 2026 annual information form, both read December 26, 2026. Preferred and Class A objectives, the $10.00 and $15.00 issue prices, and the December 1, 2029 termination date are the issuer's published terms, not a promise that those amounts will be paid. Example share counts are illustrations. Confirm the current NAV, distribution, and prospectus before you buy either class.`;
+const disclaimer = `General education, not investment or tax advice. Dividend 15 Split Corp. figures come from Quadravest's fund-features page and the February 23, 2026 annual information form, both read December 26, 2026. Preferred and Class A objectives, the $10.00 and $15.00 issue prices, and the December 1, 2029 termination date are the issuer's published terms, not a promise that those amounts will be paid. The 138% eligible-dividend gross-up and the 15.0198% federal credit come from CRA's 2025 Federal Worksheet, read the same day. Example share counts are illustrations. Confirm the current NAV, distribution, and prospectus before you buy either class.`;
 
 const content = `<div class="container">
 
@@ -96,7 +97,7 @@ const content = `<div class="container">
     </div>
 
     <h2 id="tax">How are the dividends taxed?</h2>
-    <p>If the corporation designates the dividends as eligible, a Canadian resident reports the taxable amount and can claim the dividend tax credit in a taxable account. For 2025, CRA's worksheet grosses an eligible dividend up by multiplying the cash by 138%, and the federal credit is 15.0198% of the taxable amount when no slip is issued. The longer provincial table is <a href="/blog/dividend-tax-credit-by-province-canada/">the dividend tax credit by province</a>.</p>
+    <p>If the corporation designates the dividends as eligible, a Canadian resident reports the taxable amount and can claim the dividend tax credit in a taxable account. For 2025, <a href="${CRA_WS}">CRA's Federal Worksheet</a> grosses an eligible dividend up by multiplying the cash by 138%, and the federal credit is 15.0198% of the taxable amount when no slip is issued. The longer provincial table is <a href="/blog/dividend-tax-credit-by-province-canada/">the dividend tax credit by province</a>.</p>
     <p>Inside a TFSA the credit is unused and the dividend is tax-free. Inside an RRSP the credit is unused and a later withdrawal is ordinary income. A split-share preferred is still equity. It is not a GIC and it is not CDIC-insured. Preferred-share mechanics outside the split-share structure are in <a href="/blog/preferred-shares-canada/">preferred shares in Canada</a>.</p>
     <p>A sale of either class is a capital gain or loss in a non-registered account. Track adjusted cost base, including reinvested dividends if a DRIP applies. That worksheet is the <a href="/blog/adjusted-cost-base-canada-guide/">ACB guide</a>.</p>
 
@@ -182,6 +183,7 @@ const content = `<div class="container">
         <li><a href="${AIF}">Dividend 15 Split Corp. annual information form, February 23, 2026</a>, reviewed December 26, 2026</li>
         <li><a href="${CRA_DIV}">Canada Revenue Agency: lines 12000 and 12010, taxable dividends</a>, reviewed December 26, 2026</li>
         <li><a href="${CRA_DTC}">Canada Revenue Agency: federal dividend tax credit</a>, reviewed December 26, 2026</li>
+        <li><a href="${CRA_WS}">Canada Revenue Agency: 2025 Federal Worksheet, lines 12000 and 40425</a>, reviewed December 26, 2026</li>
         <li><a href="${CRA_CORP}">Canada Revenue Agency: corporation tax rates</a>, reviewed December 26, 2026</li>
         <li><a href="${GSAM}">GetSmarterAboutMoney (OSC): common and preferred shares</a>, reviewed December 26, 2026</li>
     </ul>

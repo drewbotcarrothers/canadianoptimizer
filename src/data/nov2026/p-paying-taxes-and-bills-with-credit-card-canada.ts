@@ -7,10 +7,11 @@ const CRA_THIRD = 'https://www.canada.ca/en/revenue-agency/services/about-canada
 const CRA_MAKE = 'https://www.canada.ca/en/revenue-agency/services/payments/payments-cra/individual-payments/make-payment.html';
 const PAYSIMPLY = 'https://help.paymentsource.net/paysimply/en/articles/21-what-are-the-fees-for-paying-my-taxes-or-bills-wit';
 const PLASTIQ = 'https://plastiq.com/cra/';
+const PLASTIQ_PRICE = 'https://plastiq.com/pricing/';
 const CHOOSE = 'https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/choose-credit-card.html';
 const FCAC_CARDS = 'https://www.canada.ca/en/financial-consumer-agency/services/credit-cards.html';
 
-const disclaimer = `General education, not tax, payment, or card advice. CRA payment-method rules come from Canada.ca pages read December 26, 2026. PaySimply's help centre, updated December 14, 2026, lists a 2.49% credit-card fee for CRA payments and 2.5% for other billers. Plastiq's CRA page lists 2.49%. Example payment amounts and reward rates are illustrations. Confirm the live fee, whether the charge earns rewards, and the CRA due date before you pay.`;
+const disclaimer = `General education, not tax, payment, or card advice. CRA payment-method rules come from Canada.ca pages read December 26, 2026. PaySimply's help centre, updated December 14, 2026, lists a 2.49% credit-card fee for CRA payments and 2.5% for other billers. Plastiq's CRA page lists 2.49%. Plastiq's pricing page lists a 2.99% card fee. Example payment amounts and reward rates are illustrations. Confirm the live fee, whether the charge earns rewards, and the CRA due date before you pay.`;
 
 const content = `<div class="container">
 
@@ -53,7 +54,7 @@ const content = `<div class="container">
 
     <h2 id="fees">What do the listed providers charge?</h2>
     <p>PaySimply's help centre, updated December 14, 2026, lists a 2.49% credit-card fee for CRA payments, 2.5% for all other billers, 1.5% for debit, and 1.0% for Interac e-Transfer. In-person Canada Post cash or debit fees on that page are $3.95 from $1.00 to $1,000.00, $5.95 from $1,000.01 to $2,000.00, and $7.95 from $2,000.01 to $3,000.00.</p>
-    <p>Plastiq's CRA page says "Pay just 2.49%." Plastiq's general pricing page has listed a 2.99% card fee for other payments. Use the CRA page for a CRA payment, and confirm the fee on the checkout screen before you pay.</p>
+    <p><a href="${PLASTIQ}">Plastiq's CRA page</a> says "Pay just 2.49%." <a href="${PLASTIQ_PRICE}">Plastiq's pricing page</a>, read December 26, 2026, lists a 2.99% card-payment fee. Use the CRA page for a CRA payment, and confirm the fee on the checkout screen before you pay.</p>
 
     <div class="table-wrapper">
         <table>
@@ -123,7 +124,7 @@ const content = `<div class="container">
     </div>
 
     <h2 id="bills">What about rent and other bills?</h2>
-    <p>PaySimply lists a 2.5% credit-card fee for billers other than the CRA. A landlord or municipality may or may not accept cards directly. If a third party is required, the same fee-versus-reward test applies. FCAC's card hub notes that a merchant may add a surcharge, except in Quebec, and that the surcharge may be up to 2.4%. A surcharge and a third-party fee are different charges. Read the checkout screen.</p>
+    <p>PaySimply lists a 2.5% credit-card fee for billers other than the CRA. A landlord or municipality may or may not accept cards directly. If a third party is required, the same fee-versus-reward test applies. <a href="${CHOOSE}">FCAC's choosing-a-card page</a> notes that a merchant may add a surcharge, except in Quebec, and that the surcharge may be up to 2.4%. A surcharge and a third-party fee are different charges. Read the checkout screen.</p>
     <p>Do not pay a bill by card to delay a cash shortfall unless the interest has been priced. A purchase rate near 20% is more expensive than most card rewards. FCAC says to pay the balance in full if interest is to be avoided. The rewards calculator can test a stack after the fee is known: <a href="/blog/credit-card-rewards-calculator/">credit card rewards calculator</a>.</p>
 
     <h2 id="steps">How do you decide?</h2>
@@ -191,6 +192,7 @@ const content = `<div class="container">
         <li><a href="${CRA_MAKE}">Canada Revenue Agency: make a payment, including My Payment debit rules</a>, reviewed December 26, 2026</li>
         <li><a href="${PAYSIMPLY}">PaySimply Help Centre: fees for taxes and bills, updated December 14, 2026</a>, reviewed December 26, 2026</li>
         <li><a href="${PLASTIQ}">Plastiq: pay CRA taxes by credit card</a>, reviewed December 26, 2026</li>
+        <li><a href="${PLASTIQ_PRICE}">Plastiq: pricing, including the 2.99% card-payment fee</a>, reviewed December 26, 2026</li>
         <li><a href="${CHOOSE}">Financial Consumer Agency of Canada: choosing a credit card</a>, reviewed December 26, 2026</li>
         <li><a href="${FCAC_CARDS}">Financial Consumer Agency of Canada: credit cards hub</a>, reviewed December 26, 2026</li>
     </ul>

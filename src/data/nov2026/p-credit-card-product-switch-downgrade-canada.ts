@@ -150,7 +150,7 @@ const content = `<div class="container">
     <h3>Can an account with a supplementary cardholder be switched?</h3>
     <p>Ask the issuer. FCAC says the primary cardholder may add and remove additional cardholders. A product change can affect supplementary fees. The liability rules are in the <a href="/blog/authorized-user-supplementary-credit-card-canada/">authorized-user guide</a>.</p>
     <h3>Should an unused no-fee card be closed?</h3>
-    <p>FCAC says consider keeping an account open if it has no annual fee, is easy to manage, and can be used occasionally. A unused no-fee card can still help utilization and age.</p>
+    <p>FCAC says consider keeping an account open if it has no annual fee, is easy to manage, and can be used occasionally. An unused no-fee card can still help utilization and age.</p>
 
     <h2>Sources</h2>
     <ul>
