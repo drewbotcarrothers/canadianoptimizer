@@ -47,6 +47,7 @@ import { batch20261222Posts } from './nov2026/batch-2026-12-22';
 import { batch20261223Posts } from './nov2026/batch-2026-12-23';
 import { batch20261224Posts } from './nov2026/batch-2026-12-24';
 import { batch20261225Posts } from './nov2026/batch-2026-12-25';
+import { batch20261226Posts } from './nov2026/batch-2026-12-26';
 import { batch20261205Posts } from './nov2026/batch-2026-12-05';
 import { batch20261206Posts } from './nov2026/batch-2026-12-06';
 
@@ -27503,6 +27504,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
   ...batch20261223Posts,
   ...batch20261224Posts,
   ...batch20261225Posts,
+  ...batch20261226Posts,
   ...batch20261205Posts,
   ...batch20261206Posts,
 
