@@ -4,7 +4,7 @@
 | `canadian-reit-distributions-income-canada` | core | 2138 | PASS (manual items open) | — |
 | `split-share-corporations-canada` | core | 2250 | PASS (manual items open) | — |
 | `canadian-dividend-stocks-vs-etfs-tax-and-income` | vs | 1985 | PASS (manual items open) | — |
-| `canadian-life-insurer-dividends` | core | 2012 | PASS (manual items open) | — |
+| `canadian-life-insurer-dividends` | core | 2036 | PASS (manual items open) | — |
 | `authorized-user-supplementary-credit-card-canada` | core | 2065 | PASS (manual items open) | — |
 | `credit-card-product-switch-downgrade-canada` | how-to | 1766 | PASS (manual items open) | — |
 | `two-player-credit-card-strategy-canada` | core | 2044 | PASS (manual items open) | — |
@@ -125,7 +125,7 @@
 |---|---|---|---|
 | 1 | Information gain visible | PASS | "What this page adds: OSFI's published LICAT minimums and supervisory targets set beside Ma…" |
 | 2 | Answer first | PASS | answer 51 words; 0 question H2s not opened by a paragraph |
-| 3 | Figures sourced and re-verified | PASS | {"numbers":66,"rows":63,"missing":0,"sourced":48,"example":15,"derived":0,"unclassified":0,"sources":7};  |
+| 3 | Figures sourced and re-verified | PASS | {"numbers":68,"rows":65,"missing":0,"sourced":50,"example":15,"derived":0,"unclassified":0,"sources":7};  |
 | 4 | No invented claims | PASS | 0 first-person "I", 0 blockquotes (check each is Andrew's own words or an official quote) |
 | 5 | Not a clone (5-gram overlap < 30%) | PASS | closest ex-dividend-date-canada 3.2% |
 | 6 | Evidence-first money page | N/A | family core |
@@ -140,7 +140,7 @@
 | 15 | No duplicate here or on sister sites | PASS | checked against 1836 sister-site URLs |
 | 16 | Byline "Andrew" only | PASS | author "Andrew"; footer "Published: December 26, 2026 \| Category: Investing \| Author: Andrew" |
 | 17 | /how-we-use-ai/ live and linked | PASS | page true, footer true, about true |
-| 18 | Length ≥ 2000 words (core) | PASS | 2012 words before Sources |
+| 18 | Length ≥ 2000 words (core) | PASS | 2036 words before Sources |
 | 19 | en-CA, date guard, live ebook | PASS | end CTA: investing-guide |
 | 20 | Pilot gate | N/A | family core |
 | 2a | Agent: answers read as answers | PASS | agent: fresh source checker 2026-12-26 (separate agent, not the writer) 2026-12-26 Title answer and each question heading open with a direct answer that names the source and the figure or rule. |

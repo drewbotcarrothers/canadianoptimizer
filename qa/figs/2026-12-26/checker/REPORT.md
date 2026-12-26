@@ -27,7 +27,7 @@ Passed: 10. Held: 0.
 ## Live figures confirmed on December 26, 2026
 
 - CDS and OSC: T+1 from May 27, 2024.
-- Manulife: Q3 2026 declared November 4, 2026, record November 20, 2026, payable December 21, 2026, CDN$0.48500; 2025 quarters CDN$0.440 then CDN$0.485; eligible-dividend designation after December 31, 2005.
+- Manulife: Q3 2026 declared November 4, 2026, record November 20, 2026, payable December 21, 2026, CDN$0.48500; Q1–Q3 2025 CDN$0.440; Q4 2025 CDN$0.485 with record February 25, 2026 and payable March 19, 2026; eligible-dividend designation after December 31, 2005.
 - Vanguard VDY: MER 0.22%, management fee 0.20%, 59 stocks, 12-month yield 3.21% as at November 30, 2026; Royal Bank 15.25860%; December 30, 2026 income $0.16173 payable January 7, 2027; 2025 mix $2.19840 / $0.76462 / $0.00151 / $2.96453.
 - RioCan: 2025 $1.1540, 58.49% / 3.34% / 38.17%; 2024 $1.1075, 60.90% / 18.71% / 20.39%; T3 mailing by March 31, 2026.
 - Quadravest DFN: preferred $0.05833 and 7.00%, Class A $0.10 and 8.0%, termination December 1, 2029, NAV $17.89 on December 15, 2026, Pfd-3 as of March 27, 2026; AIF issue prices $10.00 and $15.00.
@@ -45,7 +45,7 @@ Passed: 10. Held: 0.
 1. **Split-share tax rates.** The 15.0198% federal credit is printed on CRA's 2025 Federal Worksheet, not on the line 40425 page. The post now cites and lists that worksheet.
 2. **CRA card-fee sources.** The 2.99% Plastiq figure is now cited to Plastiq's pricing page and listed in Sources. The 2.4% merchant-surcharge sentence now cites FCAC's choosing-a-card page, which is the page that prints that figure.
 3. **Grammar.** `credit-card-product-switch-downgrade-canada` said "A unused no-fee card". Changed to "An unused no-fee card".
-4. **Figure logs.** Site review dates classified as example. Illustration arithmetic reclassified as example or derived. Rounded VDY chart labels 11.07% and 6.13% recorded as derived from 11.06768% and 6.12884%. Every row is stamped `match` on 2026-12-26.
+4. **Figure logs.** Site review dates classified as example. Illustration arithmetic reclassified as example or derived. Rounded VDY chart labels 11.07% and 6.13% recorded as derived from 11.06768% and 6.12884%. After the remote Manulife Q4 2025 correction, the two new date rows were stamped `match`. Every row is stamped `match` on 2026-12-26.
 
 No sourced dollar, rate, or statutory threshold in the posts was wrong against the live page.
 
