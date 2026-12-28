@@ -4,6 +4,7 @@ import './globals.css';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import FavoriteButton from '@/components/layout/FavoriteButton';
+import AnalyticsTracker from '@/components/analytics/AnalyticsTracker';
 import Script from 'next/script';
 import { SITE_URL } from '@/lib/site';
 
@@ -51,6 +52,7 @@ export default function RootLayout({
           {`
             window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
+            window.gtag = gtag;
             gtag('js', new Date());
 
             gtag('config', 'G-F9J729SEZS');
@@ -58,6 +60,7 @@ export default function RootLayout({
         </Script>
       </head>
       <body className={`${inter.variable} antialiased min-h-screen flex flex-col font-sans text-charcoal bg-white`}>
+        <AnalyticsTracker />
         <Header />
         <main className="flex-grow">
           {children}

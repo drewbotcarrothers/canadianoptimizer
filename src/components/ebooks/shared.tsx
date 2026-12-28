@@ -4,6 +4,7 @@ import {
   formatPrice,
   getProduct,
   isBuyable,
+  priceCad,
   REFUND_DAYS,
   SUPPORT_EMAIL,
   type EbookFaq,
@@ -107,7 +108,11 @@ export function ProductCard({ slug, context }: { slug: ProductSlug; context: str
     <Link
       href={`/ebooks/${slug}/`}
       data-ebook-card={slug}
+      data-ebook={slug}
       data-context={context}
+      data-ga-begin-checkout=""
+      data-item-name={product.title}
+      data-value={String(priceCad(slug))}
       className="group flex h-full flex-col overflow-hidden rounded-xl border border-gray-100 bg-white shadow-sm transition-shadow hover:shadow-md"
     >
       <div className="flex items-center justify-center bg-light-slate p-6">

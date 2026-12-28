@@ -1,4 +1,4 @@
-import { checkoutUrl, formatPrice, type ProductSlug } from '@/data/ebooks';
+import { checkoutUrl, formatPrice, getProduct, priceCad, type ProductSlug } from '@/data/ebooks';
 
 type Props = {
   slug: ProductSlug;
@@ -16,6 +16,8 @@ type Props = {
 export default function BuyButton({ slug, placement, label, className = '' }: Props) {
   const href = checkoutUrl(slug, placement);
   const price = formatPrice(slug);
+  const product = getProduct(slug);
+  const itemName = product?.title ?? slug;
   const base =
     'inline-flex items-center justify-center rounded-md px-8 py-4 text-lg font-bold text-center transition-colors';
 
@@ -39,6 +41,9 @@ export default function BuyButton({ slug, placement, label, className = '' }: Pr
       href={href}
       data-ebook={slug}
       data-placement={placement}
+      data-ga-begin-checkout=""
+      data-item-name={itemName}
+      data-value={String(priceCad(slug))}
       rel="noopener"
       className={`${base} bg-canadian-red text-white hover:bg-canadian-red-hover ${className}`}
     >
