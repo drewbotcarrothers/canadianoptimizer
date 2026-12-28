@@ -1605,6 +1605,15 @@ export const realEstateClusterPosts: EstatePost[] = [
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <h2>More in this hub</h2>
+    <ul>
+        <li><a href="/blog/heloc-borrowing-limit-canada/">HELOC borrowing limits</a></li>
+        <li><a href="/blog/heloc-interest-rate-canada/">HELOC interest rates</a></li>
+        <li><a href="/blog/heloc-vs-second-mortgage-canada/">HELOC vs second mortgage</a></li>
+        <li><a href="/blog/interest-only-heloc-payments-canada/">Interest-only HELOC payments</a></li>
+        <li><a href="/blog/heloc-fees-canada/">HELOC fees</a></li>
+    </ul>
+
     ${footer(published)}
 
 </div>`

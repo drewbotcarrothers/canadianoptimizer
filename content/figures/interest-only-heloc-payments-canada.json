@@ -1,0 +1,838 @@
+{
+  "slug": "interest-only-heloc-payments-canada",
+  "publishDate": "2026-12-28",
+  "figures": [
+    {
+      "id": "3b6394ee377a",
+      "value": "$40,000",
+      "context": "The illustration below uses a $40,000 balance and an illustration rate of 5.45%, made up of the Bank of Canada prime rate of 4.95% on December 23, 2026, from the Daily Digest , plus an illustration margin of 0.50%.",
+      "kind": "example",
+      "sourceUrl": "https://www.bankofcanada.ca/rates/daily-digest/",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "88efc4c52163",
+      "value": "5.45%",
+      "context": "The illustration below uses a $40,000 balance and an illustration rate of 5.45%, made up of the Bank of Canada prime rate of 4.95% on December 23, 2026, from the Daily Digest , plus an illustration margin of 0.50%.",
+      "kind": "example",
+      "sourceUrl": "https://www.bankofcanada.ca/rates/daily-digest/",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "59a7b77ab093",
+      "value": "4.95%",
+      "context": "The illustration below uses a $40,000 balance and an illustration rate of 5.45%, made up of the Bank of Canada prime rate of 4.95% on December 23, 2026, from the Daily Digest , plus an illustration margin of 0.50%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.bankofcanada.ca/rates/daily-digest/",
+      "sourceName": "Bank of Canada Daily Digest",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "batch-2026-12-28 builder (verified against official primary sources)",
+        "note": "Verified 2026-12-28 on Bank of Canada Daily Digest: Prime rate 4.95% on 2026-12-23 and 2026-12-16 (+/- 0.00)."
+      }
+    },
+    {
+      "id": "0fc537387076",
+      "value": "December 23, 2026",
+      "context": "The illustration below uses a $40,000 balance and an illustration rate of 5.45%, made up of the Bank of Canada prime rate of 4.95% on December 23, 2026, from the Daily Digest , plus an illustration margin of 0.50%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.bankofcanada.ca/rates/daily-digest/",
+      "sourceName": "Bank of Canada Daily Digest",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "batch-2026-12-28 builder (verified against official primary sources)",
+        "note": "Verified 2026-12-28 on Bank of Canada Daily Digest: Prime rate 4.95% on 2026-12-23 and 2026-12-16 (+/- 0.00)."
+      }
+    },
+    {
+      "id": "65265a49dcb9",
+      "value": "0.50%",
+      "context": "The illustration below uses a $40,000 balance and an illustration rate of 5.45%, made up of the Bank of Canada prime rate of 4.95% on December 23, 2026, from the Daily Digest , plus an illustration margin of 0.50%.",
+      "kind": "example",
+      "sourceUrl": "https://www.bankofcanada.ca/rates/daily-digest/",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "7dbe561fa6f5",
+      "value": "5.45%",
+      "context": "Interest is estimated as balance × 5.45% ÷ 12, and the rate is assumed to stay the same.",
+      "kind": "example",
+      "sourceUrl": "https://www.bankofcanada.ca/rates/daily-digest/",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "6deeddb5521d",
+      "value": "12",
+      "context": "Interest is estimated as balance × 5.45% ÷ 12, and the rate is assumed to stay the same.",
+      "kind": "example",
+      "sourceUrl": "https://www.bankofcanada.ca/rates/daily-digest/",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "1efb7eb87c43",
+      "value": "$40,000",
+      "context": "Illustration only: $40,000 HELOC balance at 5.45%, interest-only payments versus fixed principal payments",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "6b4fff6a04d9",
+      "value": "5.45%",
+      "context": "Illustration only: $40,000 HELOC balance at 5.45%, interest-only payments versus fixed principal payments",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "6eda81631f29",
+      "value": "60",
+      "context": "Repayment approach First month's payment Months to repay Total interest paid Balance after 60 months",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "848f56741971",
+      "value": "$181.67",
+      "context": "Interest only $181.67 Never, while only interest is paid $181.67 every month, indefinitely $40,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "ef0df1fa0062",
+      "value": "$40,000",
+      "context": "Interest only $181.67 Never, while only interest is paid $181.67 every month, indefinitely $40,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "eb87f31f89f0",
+      "value": "$500",
+      "context": "Interest plus $500 principal $681.67 80 $7,357.50 $10,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "df3365d86c22",
+      "value": "$681.67",
+      "context": "Interest plus $500 principal $681.67 80 $7,357.50 $10,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "df40a112ecac",
+      "value": "80",
+      "context": "Interest plus $500 principal $681.67 80 $7,357.50 $10,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "67b90505d219",
+      "value": "$7,357.50",
+      "context": "Interest plus $500 principal $681.67 80 $7,357.50 $10,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "16762147f035",
+      "value": "$10,000",
+      "context": "Interest plus $500 principal $681.67 80 $7,357.50 $10,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "7ba62812cec9",
+      "value": "$1,000",
+      "context": "Interest plus $1,000 principal $1,181.67 40 $3,724.17 $0",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "227a9a53dcea",
+      "value": "$1,181.67",
+      "context": "Interest plus $1,000 principal $1,181.67 40 $3,724.17 $0",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "1ce0f5a9fbdd",
+      "value": "40",
+      "context": "Interest plus $1,000 principal $1,181.67 40 $3,724.17 $0",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "e31ddf7170dc",
+      "value": "$3,724.17",
+      "context": "Interest plus $1,000 principal $1,181.67 40 $3,724.17 $0",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "f72b6bae39a0",
+      "value": "$0",
+      "context": "Interest plus $1,000 principal $1,181.67 40 $3,724.17 $0",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "e4a6405d466c",
+      "value": "$40,000",
+      "context": "Interest: $40,000 × 5.45% ÷ 12 $181.67",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "7784b1d999e9",
+      "value": "5.45%",
+      "context": "Interest: $40,000 × 5.45% ÷ 12 $181.67",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "d56e7c749a99",
+      "value": "12",
+      "context": "Interest: $40,000 × 5.45% ÷ 12 $181.67",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "7544caf70dd6",
+      "value": "$181.67",
+      "context": "Interest: $40,000 × 5.45% ÷ 12 $181.67",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "4ea2257ccc98",
+      "value": "$500",
+      "context": "Interest plus $500 principal $681.67",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "943109ad536a",
+      "value": "$681.67",
+      "context": "Interest plus $500 principal $681.67",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "1cf1063cf749",
+      "value": "$1,000",
+      "context": "Interest plus $1,000 principal $1,181.67",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "2b67494dd2b7",
+      "value": "$1,181.67",
+      "context": "Interest plus $1,000 principal $1,181.67",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "39a24c501a53",
+      "value": "$40,000",
+      "context": "Months to clear $40,000 at $500 a month of principal 80",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "8fd09a4f442e",
+      "value": "$500",
+      "context": "Months to clear $40,000 at $500 a month of principal 80",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "d468d9aa8bb9",
+      "value": "80",
+      "context": "Months to clear $40,000 at $500 a month of principal 80",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "33675c684e3a",
+      "value": "$500",
+      "context": "Paying $500 a month of principal clears the illustration balance in 80 months and costs about $7,357 in interest.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "c415a77c6f8b",
+      "value": "80",
+      "context": "Paying $500 a month of principal clears the illustration balance in 80 months and costs about $7,357 in interest.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "621a59bedaa2",
+      "value": "$7,357",
+      "context": "Paying $500 a month of principal clears the illustration balance in 80 months and costs about $7,357 in interest.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "c330c24e6314",
+      "value": "$1,000",
+      "context": "Paying $1,000 a month of principal clears it in 40 months and costs about $3,724.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "e506a4b9d54c",
+      "value": "40",
+      "context": "Paying $1,000 a month of principal clears it in 40 months and costs about $3,724.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "5464478076d4",
+      "value": "$3,724",
+      "context": "Paying $1,000 a month of principal clears it in 40 months and costs about $3,724.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "28b9bb4065dc",
+      "value": "$181.67",
+      "context": "Paying only the interest keeps the payment at $181.67 but leaves the full $40,000 owing after 60 months, and after any number of months.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "f74add4ac958",
+      "value": "$40,000",
+      "context": "Paying only the interest keeps the payment at $181.67 but leaves the full $40,000 owing after 60 months, and after any number of months.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "3045b82550ef",
+      "value": "60",
+      "context": "Paying only the interest keeps the payment at $181.67 but leaves the full $40,000 owing after 60 months, and after any number of months.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "4ea0b006d162",
+      "value": "$40,000",
+      "context": "Illustration only: interest-only payment on a $40,000 balance at three illustration rates",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "a16ce328c070",
+      "value": "$40,000",
+      "context": "Illustration rate Monthly interest on $40,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "87d2d1745145",
+      "value": "5.45%",
+      "context": "5.45% $181.67",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "f9122d2ff4bd",
+      "value": "$181.67",
+      "context": "5.45% $181.67",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "71ec2fd2bd32",
+      "value": "5.95%",
+      "context": "5.95% $198.33",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "15f51fcf860e",
+      "value": "$198.33",
+      "context": "5.95% $198.33",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "05fab2e7c998",
+      "value": "6.45%",
+      "context": "6.45% $215.00",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "2eadfcd6a975",
+      "value": "$215.00",
+      "context": "6.45% $215.00",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "a52828822104",
+      "value": "$33.33",
+      "context": "In this illustration, a one-point rise adds $33.33 a month to the interest-only payment on $40,000, and the balance still does not fall.",
+      "kind": "example",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/interest-rates-rise.html",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "f9417cefe268",
+      "value": "$40,000,",
+      "context": "In this illustration, a one-point rise adds $33.33 a month to the interest-only payment on $40,000, and the balance still does not fall.",
+      "kind": "example",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/interest-rates-rise.html",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    }
+  ]
+}

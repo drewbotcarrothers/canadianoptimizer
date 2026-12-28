@@ -1237,6 +1237,15 @@ export const budgetingClusterPosts: BudgetPost[] = [
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <h2>More in this hub</h2>
+    <ul>
+        <li><a href="/blog/sinking-funds-canada/">Sinking funds for irregular yearly bills</a></li>
+        <li><a href="/blog/zero-based-budget-canada/">Zero-based budgeting</a></li>
+        <li><a href="/blog/fifty-thirty-twenty-budget-canada/">The 50/30/20 budget</a></li>
+        <li><a href="/blog/irregular-income-budget-canada/">Budgeting with irregular income</a></li>
+        <li><a href="/blog/net-worth-tracker-canada/">How to track your net worth</a></li>
+    </ul>
+
     ${footer}
 
 </div>`

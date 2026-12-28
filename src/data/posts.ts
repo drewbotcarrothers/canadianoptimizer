@@ -48,6 +48,7 @@ import { batch20261223Posts } from './nov2026/batch-2026-12-23';
 import { batch20261224Posts } from './nov2026/batch-2026-12-24';
 import { batch20261225Posts } from './nov2026/batch-2026-12-25';
 import { batch20261226Posts } from './nov2026/batch-2026-12-26';
+import { batch20261228Posts } from './nov2026/batch-2026-12-28';
 import { batch20261205Posts } from './nov2026/batch-2026-12-05';
 import { batch20261206Posts } from './nov2026/batch-2026-12-06';
 
@@ -1996,8 +1997,7 @@ const allPosts: BlogPostRecord[] = [
                 <td>You pay a percentage fee. Only worth it when bonus value clearly exceeds that fee.</td>
             </tr>
             <tr>
-                <td>Supplementary card spend</td>
-                <td>Often yes</td>
+                <td>Supplementary card spend</td>                <td>Often yes</td>
                 <td>Confirm in the terms. The primary cardholder is still liable for the balance.</td>
             </tr>
         </tbody>
@@ -3996,8 +3996,7 @@ const allPosts: BlogPostRecord[] = [
     <ul>
         <li><strong>Search the award before you transfer or commit spend.</strong> Dynamic pricing means two Toronto–Vancouver dates can imply very different CPP.</li>
         <li><strong>Subtract carrier surcharges and taxes</strong> still paid in cash. A “cheap” award with heavy surcharges can lose to a sale fare.</li>
-        <li><strong>Partner awards</strong> can be strong or poor; judge each routing on CPP, not on the partner logo.</li>
-        <li><strong>Co-brand vs flexible transfer in</strong> — a co-brand Aeroplan card earns the currency directly; flexible points transfer in only when the award beats the flexible program’s own portal.</li>
+        <li><strong>Partner awards</strong> can be strong or poor; judge each routing on CPP, not on the partner logo.</li>        <li><strong>Co-brand vs flexible transfer in</strong> — a co-brand Aeroplan card earns the currency directly; flexible points transfer in only when the award beats the flexible program’s own portal.</li>
     </ul>
 
     <div class="example-box">
@@ -5996,8 +5995,7 @@ const allPosts: BlogPostRecord[] = [
 <td>16.03%</td>
 </tr>
 <tr>
-<td><strong>New Brunswick</strong></td>
-<td>$16,476</td>
+<td><strong>New Brunswick</strong></td><td>$16,476</td>
 <td>16.48%</td>
 </tr>
 <tr>
@@ -7996,8 +7994,7 @@ const allPosts: BlogPostRecord[] = [
 <td>Tax-free</td>
 </tr>
 <tr>
-<td><strong>Withdrawals</strong></td>
-<td>Tax-free (for home purchase)</td>
+<td><strong>Withdrawals</strong></td><td>Tax-free (for home purchase)</td>
 <td>Fully taxable</td>
 <td>Tax-free</td>
 </tr>
@@ -9996,7 +9993,6 @@ Total CPP Contribution: $9,181
         <h2>Master Business Expenses Reference Table</h2>
 
         <p>Use this table to quickly determine deductibility, required documentation, and audit risk levels for common self-employed expenses:</p>
-
         <table>
 <thead>
 <tr>
@@ -11997,7 +11993,6 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
         <p>Once you're divorced or separated, you can no longer claim the spousal amount credit or dependent credits for your ex. Your tax cost goes up immediately in the year of separation. Plan for this by increasing tax withholding or setting aside funds if you were benefiting from these credits.</p>
 
         <h3>Recalculation of Benefits</h3>
-
         <p>CCB, GST/HST credits, and other income-tested benefits recalculate based on your individual net income. If you were lower-income in a high-income household, separation may actually increase your government benefits.</p>
 
         <div class="tip-box">
@@ -13996,8 +13991,7 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
 
 </div>`
   },
-  {
-    title: "Tax Record-Keeping Guide for Canadians | CRA Requirements",
+  {    title: "Tax Record-Keeping Guide for Canadians | CRA Requirements",
     slug: "tax-record-keeping",
     category: "Taxes",
     categorySlug: "taxes",
@@ -15996,7 +15990,6 @@ Deductible vehicle expenses: $7,300 × 72% = $5,256
 <span class="term-name">Basic Personal Amount (BPA)</span>
 <p class="term-def">The amount of income every Canadian can earn tax-free at the federal level. For 2026, the BPA is $16,452. It's applied as a non-refundable credit worth approximately $2,303 (14% of $16,452). Each province has its own basic personal amount.</p>
 </div>
-
         <div class="term">
 <span class="term-name">Bracket Creep</span>
 <p class="term-def">The phenomenon where inflation pushes your income into a higher tax bracket even though your real purchasing power hasn't increased. The CRA combats this by indexing bracket thresholds to inflation annually (2.0% for 2026).</p>
@@ -17996,8 +17989,7 @@ This example uses a 5% annual growth rate as an assumption. It is not a forecast
 <th>Annual Limit</th>
 <th>Cumulative Total</th>
 </tr>
-</thead>
-<tbody>
+</thead><tbody>
 <tr>
 <td>2009–2012</td>
 <td>$5,000</td>
@@ -19996,8 +19988,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
 <td>Everyone with assets or minor children</td>
 <td>$500–$1,500</td>
 </tr>
-<tr>
-<td><strong>POA for Property</strong></td>
+<tr><td><strong>POA for Property</strong></td>
 <td>Names someone to manage finances if incapacitated</td>
 <td>Everyone (especially those with complex finances)</td>
 <td>$300–$800</td>
@@ -21389,6 +21380,15 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
 
     <p><strong>Related:</strong> <a href="/blog/margin-investing-canada/">Margin accounts: CIRO's rates and line 22100</a> &middot; <a href="/blog/reverse-mortgage-canada/">Reverse mortgages: no monthly payment, interest added to the balance</a></p>
 
+    <h2>More in this hub</h2>
+    <ul>
+        <li><a href="/blog/heloc-borrowing-limit-canada/">HELOC borrowing limits</a></li>
+        <li><a href="/blog/heloc-interest-rate-canada/">HELOC interest rates</a></li>
+        <li><a href="/blog/heloc-vs-second-mortgage-canada/">HELOC vs second mortgage</a></li>
+        <li><a href="/blog/interest-only-heloc-payments-canada/">Interest-only HELOC payments</a></li>
+        <li><a href="/blog/heloc-fees-canada/">HELOC fees</a></li>
+    </ul>
+
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about the Smith Manoeuvre and interest deductibility for Canadian residents. It is not tax, legal, investment, or mortgage advice, and it is not a recommendation to borrow, to invest, or to use any lender's product. Paragraph 20(1)(c), the folio positions, loan-to-value caps, and contract terms change. Dollar figures are illustrations of a spread, not projections and not rate quotes. Have a CPA and, where leverage is large, a planner review your file before you start.</p>
         <div class="footer-note">Published: September 14, 2026 | Category: Real Estate | Author: Andrew</div>
@@ -21663,6 +21663,15 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
     </div>
 
     <p><strong>Related:</strong> <a href="/blog/refinance-mortgage-debt-consolidation-canada/">Refinance a mortgage to consolidate debt: the 80% limit</a> &middot; <a href="/blog/margin-investing-canada/">Margin interest and the same direct-use test</a> &middot; <a href="/blog/reverse-mortgage-canada/">Reverse mortgages in Canada: cost, repayment and the HELOC alternative</a></p>
+
+    <h2>More in this hub</h2>
+    <ul>
+        <li><a href="/blog/heloc-borrowing-limit-canada/">HELOC borrowing limits</a></li>
+        <li><a href="/blog/heloc-interest-rate-canada/">HELOC interest rates</a></li>
+        <li><a href="/blog/heloc-vs-second-mortgage-canada/">HELOC vs second mortgage</a></li>
+        <li><a href="/blog/interest-only-heloc-payments-canada/">Interest-only HELOC payments</a></li>
+        <li><a href="/blog/heloc-fees-canada/">HELOC fees</a></li>
+    </ul>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about interest deductibility and home equity lines of credit for Canadian residents. It is not tax, legal, or lending advice. The direct-use test is factual. Folio positions and lender terms change. The dollar figures in the cash-dam illustration are a teaching picture, not your rent and not a quote. Have a CPA review a leverage or cash-dam plan before you rely on the deduction.</p>
@@ -21978,8 +21987,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
                     <td>Title insurance</td>
                     <td>A lender policy, and an owner's policy that is a separate premium</td>
                     <td>Ask for both premiums. A lender policy protects the lender.</td>
-                </tr>
-                <tr>
+                </tr>                <tr>
                     <td>Mortgage default insurance</td>
                     <td>The premium when the down payment is under 20% and the loan is insured. Some provinces charge sales tax on it.</td>
                     <td>The premium is often added to the mortgage, so you pay interest on it. The schedule is the <a href="/blog/cmhc-mortgage-insurance-canada/">CMHC guide</a>. This page does not quote the premium rates.</td>
@@ -23978,8 +23986,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
 
 </div>`
   },
-  {
-    title: "How to Buy Insurance Without Stacking the Same Risk Twice",
+  {    title: "How to Buy Insurance Without Stacking the Same Risk Twice",
     slug: "insurance-shopping-without-over-insuring-canada",
     category: "Insurance",
     categorySlug: "insurance",
@@ -25978,8 +25985,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
             </tr>
             <tr>
                 <td>Housing add-ons</td>
-                <td>Alarm contracts, water-heater or HVAC rental, maintenance plans that duplicate the home policy, services the condo fee already includes.</td>
-                <td>A buyout quote you accept from memory. Get the current buyout in writing and compare it with a replacement you could fund or finance. Do not use a stranger's buyout figure.</td>
+                <td>Alarm contracts, water-heater or HVAC rental, maintenance plans that duplicate the home policy, services the condo fee already includes.</td>                <td>A buyout quote you accept from memory. Get the current buyout in writing and compare it with a replacement you could fund or finance. Do not use a stranger's buyout figure.</td>
             </tr>
         </tbody>
     </table>
@@ -26044,6 +26050,15 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <p>Employment expenses, childcare, and the registered contributions you refused to cut are return items. The 2026 tax guide is that file.</p>
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
+
+    <h2>More in this hub</h2>
+    <ul>
+        <li><a href="/blog/sinking-funds-canada/">Sinking funds for irregular yearly bills</a></li>
+        <li><a href="/blog/zero-based-budget-canada/">Zero-based budgeting</a></li>
+        <li><a href="/blog/fifty-thirty-twenty-budget-canada/">The 50/30/20 budget</a></li>
+        <li><a href="/blog/irregular-income-budget-canada/">Budgeting with irregular income</a></li>
+        <li><a href="/blog/net-worth-tracker-canada/">How to track your net worth</a></li>
+    </ul>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about reviewing household contracts in Canada. It is not insurance, tax, legal, or credit advice, and it is not a recommendation to cancel a policy or a service. Premiums, buyouts, device balances, and cancellation terms are specific to your contracts. The dollar figures in the payback example are illustrative. Read the renewal and the cancellation clause, and confirm coverage with a licensed broker before you replace a policy to save a premium.</p>
@@ -26179,6 +26194,15 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <p>Spousal RRSPs, family benefits, and whose name takes the deduction are tax. The 2026 tax guide is the return side of the household.</p>
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
+
+    <h2>More in this hub</h2>
+    <ul>
+        <li><a href="/blog/sinking-funds-canada/">Sinking funds for irregular yearly bills</a></li>
+        <li><a href="/blog/zero-based-budget-canada/">Zero-based budgeting</a></li>
+        <li><a href="/blog/fifty-thirty-twenty-budget-canada/">The 50/30/20 budget</a></li>
+        <li><a href="/blog/irregular-income-budget-canada/">Budgeting with irregular income</a></li>
+        <li><a href="/blog/net-worth-tracker-canada/">How to track your net worth</a></li>
+    </ul>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about organizing money as a Canadian couple. It is not tax, family-law, or financial advice. Common-law tests, attribution rules, FHSA eligibility, and benefit calculations change and depend on your facts. Dollar figures in the split example are illustrative. Provincial property rights are not the CRA test. Have a CPA review a spousal plan, and a family lawyer review an agreement, before you rely on either.</p>
@@ -26470,6 +26494,15 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <p>Room, instalments, and a payroll plan that already used the deduction are easy to double. The 2026 tax guide is the ceiling on the stack.</p>
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
+
+    <h2>More in this hub</h2>
+    <ul>
+        <li><a href="/blog/sinking-funds-canada/">Sinking funds for irregular yearly bills</a></li>
+        <li><a href="/blog/zero-based-budget-canada/">Zero-based budgeting</a></li>
+        <li><a href="/blog/fifty-thirty-twenty-budget-canada/">The 50/30/20 budget</a></li>
+        <li><a href="/blog/irregular-income-budget-canada/">Budgeting with irregular income</a></li>
+        <li><a href="/blog/net-worth-tracker-canada/">How to track your net worth</a></li>
+    </ul>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about scheduling household transfers in Canada. It is not tax, banking, or investment advice, and it is not a recommendation of any institution or fund. Pre-authorized debit rules, contribution room, and settlement timing are specific to your accounts and change. No fee, rate, or room figure is stated as current. Confirm RRSP and TFSA room with CRA, and confirm debit dates with your bank, before you rely on an automation.</p>
@@ -27505,6 +27538,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
   ...batch20261224Posts,
   ...batch20261225Posts,
   ...batch20261226Posts,
+  ...batch20261228Posts,
   ...batch20261205Posts,
   ...batch20261206Posts,
 

@@ -1,0 +1,790 @@
+{
+  "slug": "heloc-vs-second-mortgage-canada",
+  "publishDate": "2026-12-28",
+  "figures": [
+    {
+      "id": "83d1695b5e5a",
+      "value": "65%",
+      "context": "FCAC lists a HELOC limit of 65% of the appraised value and a second mortgage limit of 80% of the appraised value minus the first mortgage balance.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/home-equity-line-credit.html",
+      "sourceName": "Financial Consumer Agency of Canada, HELOC page",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "batch-2026-12-28 builder (verified against official primary sources)",
+        "note": "Verified 2026-12-28 on FCAC HELOC page: 65% max LTV, >35% standalone equity, 20% combined equity, prime+1% example, 30-day written notice for rate changes."
+      }
+    },
+    {
+      "id": "71d9cd6ca5b4",
+      "value": "80%",
+      "context": "FCAC lists a HELOC limit of 65% of the appraised value and a second mortgage limit of 80% of the appraised value minus the first mortgage balance.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/borrow-home-equity.html",
+      "sourceName": "Financial Consumer Agency of Canada, borrowing against home equity",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "batch-2026-12-28 builder (verified against official primary sources)",
+        "note": "Verified 2026-12-28 on FCAC Borrowing on home equity page: up to 80% of appraised home value minus remaining mortgage."
+      }
+    },
+    {
+      "id": "65596b3e54c2",
+      "value": "65%",
+      "context": "FCAC lists a HELOC credit limit of 65% of the appraised value of your home, with a variable rate and access as needed.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/home-equity-line-credit.html",
+      "sourceName": "Financial Consumer Agency of Canada, HELOC page",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "batch-2026-12-28 builder (verified against official primary sources)",
+        "note": "Verified 2026-12-28 on FCAC HELOC page: 65% max LTV, >35% standalone equity, 20% combined equity, prime+1% example, 30-day written notice for rate changes."
+      }
+    },
+    {
+      "id": "c42b7a7b1821",
+      "value": "80%",
+      "context": "FCAC lists a second mortgage credit limit of 80% of the appraised value minus the balance of your mortgage, with a fixed or variable rate that is generally higher than on the first mortgage.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/borrow-home-equity.html",
+      "sourceName": "Financial Consumer Agency of Canada, borrowing against home equity",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "batch-2026-12-28 builder (verified against official primary sources)",
+        "note": "Verified 2026-12-28 on FCAC Borrowing on home equity page: up to 80% of appraised home value minus remaining mortgage."
+      }
+    },
+    {
+      "id": "68014dc7f49a",
+      "value": "80%",
+      "context": "The same page describes a home equity loan as a one-time lump sum of up to 80% of the home's value, repaid in fixed amounts on a fixed term and schedule, with payments covering principal and interest.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/borrow-home-equity.html",
+      "sourceName": "Financial Consumer Agency of Canada, borrowing against home equity",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "batch-2026-12-28 builder (verified against official primary sources)",
+        "note": "Verified 2026-12-28 on FCAC Borrowing on home equity page: up to 80% of appraised home value minus remaining mortgage."
+      }
+    },
+    {
+      "id": "5e14da8cf0df",
+      "value": "December 28, 2026",
+      "context": "Second mortgage and HELOC compared, from FCAC's comparison of home equity options, reviewed December 28, 2026",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "c893f2c2d32a",
+      "value": "80%",
+      "context": "Credit limit 80% of the appraised value of your home, minus the balance of your mortgage 65% of the appraised value of your home",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/borrow-home-equity.html",
+      "sourceName": "Financial Consumer Agency of Canada, borrowing against home equity",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "batch-2026-12-28 builder (verified against official primary sources)",
+        "note": "Verified 2026-12-28 on FCAC Borrowing on home equity page: up to 80% of appraised home value minus remaining mortgage."
+      }
+    },
+    {
+      "id": "86c2493a2298",
+      "value": "65%",
+      "context": "Credit limit 80% of the appraised value of your home, minus the balance of your mortgage 65% of the appraised value of your home",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/home-equity-line-credit.html",
+      "sourceName": "Financial Consumer Agency of Canada, HELOC page",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "batch-2026-12-28 builder (verified against official primary sources)",
+        "note": "Verified 2026-12-28 on FCAC HELOC page: 65% max LTV, >35% standalone equity, 20% combined equity, prime+1% example, 30-day written notice for rate changes."
+      }
+    },
+    {
+      "id": "ce79de14c37b",
+      "value": "80%",
+      "context": "A second mortgage can reach further up the home's value, to 80% minus the mortgage balance, while a HELOC stops at 65%.",
+      "kind": "example",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/borrow-home-equity.html",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "77bb439e525a",
+      "value": "65%",
+      "context": "A second mortgage can reach further up the home's value, to 80% minus the mortgage balance, while a HELOC stops at 65%.",
+      "kind": "example",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/borrow-home-equity.html",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "a9d3ce7d435b",
+      "value": "80%",
+      "context": "FCAC says you may usually borrow up to 80% of your home's value against home equity, and gives an example: a home worth $250,000 has a maximum of $200,000, and if $150,000 is owed on the mortgage, the maximum remaining amount is $50,000.",
+      "kind": "example",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/borrow-home-equity.html",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "a46aeca0237c",
+      "value": "$250,000",
+      "context": "FCAC says you may usually borrow up to 80% of your home's value against home equity, and gives an example: a home worth $250,000 has a maximum of $200,000, and if $150,000 is owed on the mortgage, the maximum remaining amount is $50,000.",
+      "kind": "example",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/borrow-home-equity.html",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "7ce369d7de11",
+      "value": "$200,000,",
+      "context": "FCAC says you may usually borrow up to 80% of your home's value against home equity, and gives an example: a home worth $250,000 has a maximum of $200,000, and if $150,000 is owed on the mortgage, the maximum remaining amount is $50,000.",
+      "kind": "example",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/borrow-home-equity.html",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "249ff3f71d54",
+      "value": "$150,000",
+      "context": "FCAC says you may usually borrow up to 80% of your home's value against home equity, and gives an example: a home worth $250,000 has a maximum of $200,000, and if $150,000 is owed on the mortgage, the maximum remaining amount is $50,000.",
+      "kind": "example",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/borrow-home-equity.html",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "fc49da1d4e4d",
+      "value": "$50,000",
+      "context": "FCAC says you may usually borrow up to 80% of your home's value against home equity, and gives an example: a home worth $250,000 has a maximum of $200,000, and if $150,000 is owed on the mortgage, the maximum remaining amount is $50,000.",
+      "kind": "example",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/borrow-home-equity.html",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "8c2f75880ece",
+      "value": "$700,000",
+      "context": "Illustration home value $700,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "3c59e13d2522",
+      "value": "$400,000",
+      "context": "Illustration first mortgage balance $400,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "c29dcd5e3d75",
+      "value": "65%",
+      "context": "HELOC 65% line: $700,000 × 0.65 $455,000",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/home-equity-line-credit.html",
+      "sourceName": "Financial Consumer Agency of Canada, HELOC page",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "batch-2026-12-28 builder (verified against official primary sources)",
+        "note": "Verified 2026-12-28 on FCAC HELOC page: 65% max LTV, >35% standalone equity, 20% combined equity, prime+1% example, 30-day written notice for rate changes."
+      }
+    },
+    {
+      "id": "c6a2c3cbbfdf",
+      "value": "$700,000",
+      "context": "HELOC 65% line: $700,000 × 0.65 $455,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "2056c641ab38",
+      "value": "0.65",
+      "context": "HELOC 65% line: $700,000 × 0.65 $455,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "2d1440288319",
+      "value": "$455,000",
+      "context": "HELOC 65% line: $700,000 × 0.65 $455,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "e73333272ed9",
+      "value": "$455,000",
+      "context": "HELOC room: $455,000 − $400,000 $55,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "6fad5e54b1ec",
+      "value": "$400,000",
+      "context": "HELOC room: $455,000 − $400,000 $55,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "b16ceb7a1f47",
+      "value": "$55,000",
+      "context": "HELOC room: $455,000 − $400,000 $55,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "1cccd995947a",
+      "value": "80%",
+      "context": "Second mortgage 80% line: $700,000 × 0.80 $560,000",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/borrow-home-equity.html",
+      "sourceName": "Financial Consumer Agency of Canada, borrowing against home equity",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "batch-2026-12-28 builder (verified against official primary sources)",
+        "note": "Verified 2026-12-28 on FCAC Borrowing on home equity page: up to 80% of appraised home value minus remaining mortgage."
+      }
+    },
+    {
+      "id": "e56ed18a180d",
+      "value": "$700,000",
+      "context": "Second mortgage 80% line: $700,000 × 0.80 $560,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "0f90e203c41b",
+      "value": "0.80",
+      "context": "Second mortgage 80% line: $700,000 × 0.80 $560,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "d612535c1035",
+      "value": "$560,000",
+      "context": "Second mortgage 80% line: $700,000 × 0.80 $560,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "66b68749ecae",
+      "value": "$560,000",
+      "context": "Second mortgage room: $560,000 − $400,000 $160,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "3ad599daaaaf",
+      "value": "$400,000",
+      "context": "Second mortgage room: $560,000 − $400,000 $160,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "f108cd79e29f",
+      "value": "$160,000",
+      "context": "Second mortgage room: $560,000 − $400,000 $160,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "0c784d84f180",
+      "value": "$55,000",
+      "context": "In this illustration, the HELOC could reach $55,000 and the second mortgage could reach $160,000, before lender policies, income and credit checks.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "2d1e499985ee",
+      "value": "$160,000,",
+      "context": "In this illustration, the HELOC could reach $55,000 and the second mortgage could reach $160,000, before lender policies, income and credit checks.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "57f47fa51305",
+      "value": "65%",
+      "context": "The illustration shows why some homeowners look at a second mortgage: when the first mortgage balance is already close to 65% of the value, the HELOC room can be small while the room up to 80% is larger.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "167a24496dcd",
+      "value": "80%",
+      "context": "The illustration shows why some homeowners look at a second mortgage: when the first mortgage balance is already close to 65% of the value, the HELOC room can be small while the room up to 80% is larger.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "56165777a3fb",
+      "value": "$60,000",
+      "context": "Illustration only: one year of simple interest on $60,000 at three illustration rates, before fees",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "27a4fab7b58a",
+      "value": "$60,000",
+      "context": "Illustration rate Interest on $60,000 for one year",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "2d272e4e389d",
+      "value": "5.45%",
+      "context": "5.45% $3,270",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "4197b4c7b3c5",
+      "value": "$3,270",
+      "context": "5.45% $3,270",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "5c9f60c8e917",
+      "value": "7.00%",
+      "context": "7.00% $4,200",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "1f0002b2c0cd",
+      "value": "$4,200",
+      "context": "7.00% $4,200",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "6b8d368db8e0",
+      "value": "$930",
+      "context": "Difference $930",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "678c7eb395a3",
+      "value": "1.55",
+      "context": "A 1.55-point gap on a $60,000 balance held for a full year is $930 before fees.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "07a495b51001",
+      "value": "$60,000",
+      "context": "A 1.55-point gap on a $60,000 balance held for a full year is $930 before fees.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "e1162ab19666",
+      "value": "$930",
+      "context": "A 1.55-point gap on a $60,000 balance held for a full year is $930 before fees.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "3cbb95f3f861",
+      "value": "65%",
+      "context": "Over time, in amounts you don't know yet: a HELOC gives revolving access, if you have room under 65%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/home-equity-line-credit.html",
+      "sourceName": "Financial Consumer Agency of Canada, HELOC page",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "batch-2026-12-28 builder (verified against official primary sources)",
+        "note": "Verified 2026-12-28 on FCAC HELOC page: 65% max LTV, >35% standalone equity, 20% combined equity, prime+1% example, 30-day written notice for rate changes."
+      }
+    },
+    {
+      "id": "42e454555ce3",
+      "value": "65%",
+      "context": "All at once, with a set payoff plan: compare a second mortgage or home equity loan, especially if you need room above 65%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/home-equity-line-credit.html",
+      "sourceName": "Financial Consumer Agency of Canada, HELOC page",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "batch-2026-12-28 builder (verified against official primary sources)",
+        "note": "Verified 2026-12-28 on FCAC HELOC page: 65% max LTV, >35% standalone equity, 20% combined equity, prime+1% example, 30-day written notice for rate changes."
+      }
+    },
+    {
+      "id": "dcc68d902150",
+      "value": "80%",
+      "context": "FCAC lists a second mortgage limit of 80% of the appraised value minus the mortgage balance, and a HELOC limit of 65%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/borrow-home-equity.html",
+      "sourceName": "Financial Consumer Agency of Canada, borrowing against home equity",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "batch-2026-12-28 builder (verified against official primary sources)",
+        "note": "Verified 2026-12-28 on FCAC Borrowing on home equity page: up to 80% of appraised home value minus remaining mortgage."
+      }
+    },
+    {
+      "id": "504734f77284",
+      "value": "65%",
+      "context": "FCAC lists a second mortgage limit of 80% of the appraised value minus the mortgage balance, and a HELOC limit of 65%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/home-equity-line-credit.html",
+      "sourceName": "Financial Consumer Agency of Canada, HELOC page",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "batch-2026-12-28 builder (verified against official primary sources)",
+        "note": "Verified 2026-12-28 on FCAC HELOC page: 65% max LTV, >35% standalone equity, 20% combined equity, prime+1% example, 30-day written notice for rate changes."
+      }
+    }
+  ]
+}
