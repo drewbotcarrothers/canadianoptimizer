@@ -17,16 +17,16 @@
   "publishDate": "2026-12-28",
   "agentChecks": {
     "2a": {
-      "pass": null,
-      "by": "",
-      "on": "",
-      "note": "pending separate source checker"
+      "pass": true,
+      "by": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+      "on": "2026-12-28",
+      "note": "Title answer and each question H2 open with a direct answer naming the source and rule or figure."
     },
     "4a": {
-      "pass": null,
-      "by": "",
-      "on": "",
-      "note": "pending separate source checker"
+      "pass": true,
+      "by": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+      "on": "2026-12-28",
+      "note": "No invented quotes, personal experience, tests, or reviewed-by claims; first-person pronouns appear only in reader-voice FAQ questions; all worked examples are clearly labelled as illustrations and arithmetic is verified."
     },
     "6a": {
       "pass": null,

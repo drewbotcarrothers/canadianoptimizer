@@ -8,14 +8,14 @@
       "context": "FCAC lists a HELOC limit of 65% of the appraised value and a second mortgage limit of 80% of the appraised value minus the first mortgage balance.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/home-equity-line-credit.html",
-      "sourceName": "Financial Consumer Agency of Canada, HELOC page",
+      "sourceName": "Financial Consumer Agency of Canada",
       "asOf": "2026-12-28",
       "derivedFrom": [],
       "verify": {
         "status": "match",
         "checkedOn": "2026-12-28",
-        "verifier": "batch-2026-12-28 builder (verified against official primary sources)",
-        "note": "Verified 2026-12-28 on FCAC HELOC page: 65% max LTV, >35% standalone equity, 20% combined equity, prime+1% example, 30-day written notice for rate changes."
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Value 65% confirmed on cited primary source opened 2026-12-28."
       }
     },
     {
@@ -24,14 +24,14 @@
       "context": "FCAC lists a HELOC limit of 65% of the appraised value and a second mortgage limit of 80% of the appraised value minus the first mortgage balance.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/borrow-home-equity.html",
-      "sourceName": "Financial Consumer Agency of Canada, borrowing against home equity",
+      "sourceName": "Financial Consumer Agency of Canada",
       "asOf": "2026-12-28",
       "derivedFrom": [],
       "verify": {
         "status": "match",
         "checkedOn": "2026-12-28",
-        "verifier": "batch-2026-12-28 builder (verified against official primary sources)",
-        "note": "Verified 2026-12-28 on FCAC Borrowing on home equity page: up to 80% of appraised home value minus remaining mortgage."
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Value 80% confirmed on cited primary source opened 2026-12-28."
       }
     },
     {
@@ -40,14 +40,14 @@
       "context": "FCAC lists a HELOC credit limit of 65% of the appraised value of your home, with a variable rate and access as needed.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/home-equity-line-credit.html",
-      "sourceName": "Financial Consumer Agency of Canada, HELOC page",
+      "sourceName": "Financial Consumer Agency of Canada",
       "asOf": "2026-12-28",
       "derivedFrom": [],
       "verify": {
         "status": "match",
         "checkedOn": "2026-12-28",
-        "verifier": "batch-2026-12-28 builder (verified against official primary sources)",
-        "note": "Verified 2026-12-28 on FCAC HELOC page: 65% max LTV, >35% standalone equity, 20% combined equity, prime+1% example, 30-day written notice for rate changes."
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Value 65% confirmed on cited primary source opened 2026-12-28."
       }
     },
     {
@@ -56,14 +56,14 @@
       "context": "FCAC lists a second mortgage credit limit of 80% of the appraised value minus the balance of your mortgage, with a fixed or variable rate that is generally higher than on the first mortgage.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/borrow-home-equity.html",
-      "sourceName": "Financial Consumer Agency of Canada, borrowing against home equity",
+      "sourceName": "Financial Consumer Agency of Canada",
       "asOf": "2026-12-28",
       "derivedFrom": [],
       "verify": {
         "status": "match",
         "checkedOn": "2026-12-28",
-        "verifier": "batch-2026-12-28 builder (verified against official primary sources)",
-        "note": "Verified 2026-12-28 on FCAC Borrowing on home equity page: up to 80% of appraised home value minus remaining mortgage."
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Value 80% confirmed on cited primary source opened 2026-12-28."
       }
     },
     {
@@ -72,14 +72,14 @@
       "context": "The same page describes a home equity loan as a one-time lump sum of up to 80% of the home's value, repaid in fixed amounts on a fixed term and schedule, with payments covering principal and interest.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/borrow-home-equity.html",
-      "sourceName": "Financial Consumer Agency of Canada, borrowing against home equity",
+      "sourceName": "Financial Consumer Agency of Canada",
       "asOf": "2026-12-28",
       "derivedFrom": [],
       "verify": {
         "status": "match",
         "checkedOn": "2026-12-28",
-        "verifier": "batch-2026-12-28 builder (verified against official primary sources)",
-        "note": "Verified 2026-12-28 on FCAC Borrowing on home equity page: up to 80% of appraised home value minus remaining mortgage."
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Value 80% confirmed on cited primary source opened 2026-12-28."
       }
     },
     {
@@ -92,10 +92,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
       }
     },
     {
@@ -104,14 +104,14 @@
       "context": "Credit limit 80% of the appraised value of your home, minus the balance of your mortgage 65% of the appraised value of your home",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/borrow-home-equity.html",
-      "sourceName": "Financial Consumer Agency of Canada, borrowing against home equity",
+      "sourceName": "Financial Consumer Agency of Canada",
       "asOf": "2026-12-28",
       "derivedFrom": [],
       "verify": {
         "status": "match",
         "checkedOn": "2026-12-28",
-        "verifier": "batch-2026-12-28 builder (verified against official primary sources)",
-        "note": "Verified 2026-12-28 on FCAC Borrowing on home equity page: up to 80% of appraised home value minus remaining mortgage."
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Value 80% confirmed on cited primary source opened 2026-12-28."
       }
     },
     {
@@ -120,14 +120,14 @@
       "context": "Credit limit 80% of the appraised value of your home, minus the balance of your mortgage 65% of the appraised value of your home",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/home-equity-line-credit.html",
-      "sourceName": "Financial Consumer Agency of Canada, HELOC page",
+      "sourceName": "Financial Consumer Agency of Canada",
       "asOf": "2026-12-28",
       "derivedFrom": [],
       "verify": {
         "status": "match",
         "checkedOn": "2026-12-28",
-        "verifier": "batch-2026-12-28 builder (verified against official primary sources)",
-        "note": "Verified 2026-12-28 on FCAC HELOC page: 65% max LTV, >35% standalone equity, 20% combined equity, prime+1% example, 30-day written notice for rate changes."
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Value 65% confirmed on cited primary source opened 2026-12-28."
       }
     },
     {
@@ -140,10 +140,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
       }
     },
     {
@@ -156,10 +156,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
       }
     },
     {
@@ -172,10 +172,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
       }
     },
     {
@@ -188,10 +188,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
       }
     },
     {
@@ -204,10 +204,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
       }
     },
     {
@@ -220,10 +220,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
       }
     },
     {
@@ -236,10 +236,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
       }
     },
     {
@@ -252,10 +252,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
       }
     },
     {
@@ -268,234 +268,234 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
       }
     },
     {
       "id": "c29dcd5e3d75",
       "value": "65%",
-      "context": "HELOC 65% line: $700,000 × 0.65 $455,000",
+      "context": "HELOC 65% line: $700,000 \u00d7 0.65 $455,000",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/home-equity-line-credit.html",
-      "sourceName": "Financial Consumer Agency of Canada, HELOC page",
+      "sourceName": "Financial Consumer Agency of Canada",
       "asOf": "2026-12-28",
       "derivedFrom": [],
       "verify": {
         "status": "match",
         "checkedOn": "2026-12-28",
-        "verifier": "batch-2026-12-28 builder (verified against official primary sources)",
-        "note": "Verified 2026-12-28 on FCAC HELOC page: 65% max LTV, >35% standalone equity, 20% combined equity, prime+1% example, 30-day written notice for rate changes."
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Value 65% confirmed on cited primary source opened 2026-12-28."
       }
     },
     {
       "id": "c6a2c3cbbfdf",
       "value": "$700,000",
-      "context": "HELOC 65% line: $700,000 × 0.65 $455,000",
+      "context": "HELOC 65% line: $700,000 \u00d7 0.65 $455,000",
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
-      "asOf": "2026-12-28",
-      "derivedFrom": [],
-      "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
-      }
-    },
-    {
-      "id": "2056c641ab38",
-      "value": "0.65",
-      "context": "HELOC 65% line: $700,000 × 0.65 $455,000",
-      "kind": "example",
-      "sourceUrl": "",
-      "sourceName": "",
-      "asOf": "2026-12-28",
-      "derivedFrom": [],
-      "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
-      }
-    },
-    {
-      "id": "2d1440288319",
-      "value": "$455,000",
-      "context": "HELOC 65% line: $700,000 × 0.65 $455,000",
-      "kind": "example",
-      "sourceUrl": "",
-      "sourceName": "",
-      "asOf": "2026-12-28",
-      "derivedFrom": [],
-      "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
-      }
-    },
-    {
-      "id": "e73333272ed9",
-      "value": "$455,000",
-      "context": "HELOC room: $455,000 − $400,000 $55,000",
-      "kind": "example",
-      "sourceUrl": "",
-      "sourceName": "",
-      "asOf": "2026-12-28",
-      "derivedFrom": [],
-      "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
-      }
-    },
-    {
-      "id": "6fad5e54b1ec",
-      "value": "$400,000",
-      "context": "HELOC room: $455,000 − $400,000 $55,000",
-      "kind": "example",
-      "sourceUrl": "",
-      "sourceName": "",
-      "asOf": "2026-12-28",
-      "derivedFrom": [],
-      "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
-      }
-    },
-    {
-      "id": "b16ceb7a1f47",
-      "value": "$55,000",
-      "context": "HELOC room: $455,000 − $400,000 $55,000",
-      "kind": "example",
-      "sourceUrl": "",
-      "sourceName": "",
-      "asOf": "2026-12-28",
-      "derivedFrom": [],
-      "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
-      }
-    },
-    {
-      "id": "1cccd995947a",
-      "value": "80%",
-      "context": "Second mortgage 80% line: $700,000 × 0.80 $560,000",
-      "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/borrow-home-equity.html",
-      "sourceName": "Financial Consumer Agency of Canada, borrowing against home equity",
       "asOf": "2026-12-28",
       "derivedFrom": [],
       "verify": {
         "status": "match",
         "checkedOn": "2026-12-28",
-        "verifier": "batch-2026-12-28 builder (verified against official primary sources)",
-        "note": "Verified 2026-12-28 on FCAC Borrowing on home equity page: up to 80% of appraised home value minus remaining mortgage."
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
+      }
+    },
+    {
+      "id": "2056c641ab38",
+      "value": "0.65",
+      "context": "HELOC 65% line: $700,000 \u00d7 0.65 $455,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
+      }
+    },
+    {
+      "id": "2d1440288319",
+      "value": "$455,000",
+      "context": "HELOC 65% line: $700,000 \u00d7 0.65 $455,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
+      }
+    },
+    {
+      "id": "e73333272ed9",
+      "value": "$455,000",
+      "context": "HELOC room: $455,000 \u2212 $400,000 $55,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
+      }
+    },
+    {
+      "id": "6fad5e54b1ec",
+      "value": "$400,000",
+      "context": "HELOC room: $455,000 \u2212 $400,000 $55,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
+      }
+    },
+    {
+      "id": "b16ceb7a1f47",
+      "value": "$55,000",
+      "context": "HELOC room: $455,000 \u2212 $400,000 $55,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
+      }
+    },
+    {
+      "id": "1cccd995947a",
+      "value": "80%",
+      "context": "Second mortgage 80% line: $700,000 \u00d7 0.80 $560,000",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/borrow-home-equity.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Value 80% confirmed on cited primary source opened 2026-12-28."
       }
     },
     {
       "id": "e56ed18a180d",
       "value": "$700,000",
-      "context": "Second mortgage 80% line: $700,000 × 0.80 $560,000",
+      "context": "Second mortgage 80% line: $700,000 \u00d7 0.80 $560,000",
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
       "asOf": "2026-12-28",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
       }
     },
     {
       "id": "0f90e203c41b",
       "value": "0.80",
-      "context": "Second mortgage 80% line: $700,000 × 0.80 $560,000",
+      "context": "Second mortgage 80% line: $700,000 \u00d7 0.80 $560,000",
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
       "asOf": "2026-12-28",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
       }
     },
     {
       "id": "d612535c1035",
       "value": "$560,000",
-      "context": "Second mortgage 80% line: $700,000 × 0.80 $560,000",
+      "context": "Second mortgage 80% line: $700,000 \u00d7 0.80 $560,000",
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
       "asOf": "2026-12-28",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
       }
     },
     {
       "id": "66b68749ecae",
       "value": "$560,000",
-      "context": "Second mortgage room: $560,000 − $400,000 $160,000",
+      "context": "Second mortgage room: $560,000 \u2212 $400,000 $160,000",
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
       "asOf": "2026-12-28",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
       }
     },
     {
       "id": "3ad599daaaaf",
       "value": "$400,000",
-      "context": "Second mortgage room: $560,000 − $400,000 $160,000",
+      "context": "Second mortgage room: $560,000 \u2212 $400,000 $160,000",
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
       "asOf": "2026-12-28",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
       }
     },
     {
       "id": "f108cd79e29f",
       "value": "$160,000",
-      "context": "Second mortgage room: $560,000 − $400,000 $160,000",
+      "context": "Second mortgage room: $560,000 \u2212 $400,000 $160,000",
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
       "asOf": "2026-12-28",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
       }
     },
     {
@@ -508,10 +508,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
       }
     },
     {
@@ -524,10 +524,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
       }
     },
     {
@@ -540,10 +540,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
       }
     },
     {
@@ -556,10 +556,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
       }
     },
     {
@@ -572,10 +572,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
       }
     },
     {
@@ -588,10 +588,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
       }
     },
     {
@@ -604,10 +604,10 @@
       "asOf": "2026-12-28",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
       }
     },
     {
@@ -620,10 +620,10 @@
       "asOf": "2026-12-28",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
       }
     },
     {
@@ -636,10 +636,10 @@
       "asOf": "2026-12-28",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
       }
     },
     {
@@ -652,10 +652,10 @@
       "asOf": "2026-12-28",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
       }
     },
     {
@@ -668,10 +668,10 @@
       "asOf": "2026-12-28",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
       }
     },
     {
@@ -684,10 +684,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
       }
     },
     {
@@ -700,10 +700,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
       }
     },
     {
@@ -716,10 +716,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": ""
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
       }
     },
     {
@@ -728,14 +728,14 @@
       "context": "Over time, in amounts you don't know yet: a HELOC gives revolving access, if you have room under 65%.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/home-equity-line-credit.html",
-      "sourceName": "Financial Consumer Agency of Canada, HELOC page",
+      "sourceName": "Financial Consumer Agency of Canada",
       "asOf": "2026-12-28",
       "derivedFrom": [],
       "verify": {
         "status": "match",
         "checkedOn": "2026-12-28",
-        "verifier": "batch-2026-12-28 builder (verified against official primary sources)",
-        "note": "Verified 2026-12-28 on FCAC HELOC page: 65% max LTV, >35% standalone equity, 20% combined equity, prime+1% example, 30-day written notice for rate changes."
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Value 65% confirmed on cited primary source opened 2026-12-28."
       }
     },
     {
@@ -744,14 +744,14 @@
       "context": "All at once, with a set payoff plan: compare a second mortgage or home equity loan, especially if you need room above 65%.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/home-equity-line-credit.html",
-      "sourceName": "Financial Consumer Agency of Canada, HELOC page",
+      "sourceName": "Financial Consumer Agency of Canada",
       "asOf": "2026-12-28",
       "derivedFrom": [],
       "verify": {
         "status": "match",
         "checkedOn": "2026-12-28",
-        "verifier": "batch-2026-12-28 builder (verified against official primary sources)",
-        "note": "Verified 2026-12-28 on FCAC HELOC page: 65% max LTV, >35% standalone equity, 20% combined equity, prime+1% example, 30-day written notice for rate changes."
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Value 65% confirmed on cited primary source opened 2026-12-28."
       }
     },
     {
@@ -760,14 +760,14 @@
       "context": "FCAC lists a second mortgage limit of 80% of the appraised value minus the mortgage balance, and a HELOC limit of 65%.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/borrow-home-equity.html",
-      "sourceName": "Financial Consumer Agency of Canada, borrowing against home equity",
+      "sourceName": "Financial Consumer Agency of Canada",
       "asOf": "2026-12-28",
       "derivedFrom": [],
       "verify": {
         "status": "match",
         "checkedOn": "2026-12-28",
-        "verifier": "batch-2026-12-28 builder (verified against official primary sources)",
-        "note": "Verified 2026-12-28 on FCAC Borrowing on home equity page: up to 80% of appraised home value minus remaining mortgage."
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Value 80% confirmed on cited primary source opened 2026-12-28."
       }
     },
     {
@@ -776,14 +776,14 @@
       "context": "FCAC lists a second mortgage limit of 80% of the appraised value minus the mortgage balance, and a HELOC limit of 65%.",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/home-equity-line-credit.html",
-      "sourceName": "Financial Consumer Agency of Canada, HELOC page",
+      "sourceName": "Financial Consumer Agency of Canada",
       "asOf": "2026-12-28",
       "derivedFrom": [],
       "verify": {
         "status": "match",
         "checkedOn": "2026-12-28",
-        "verifier": "batch-2026-12-28 builder (verified against official primary sources)",
-        "note": "Verified 2026-12-28 on FCAC HELOC page: 65% max LTV, >35% standalone equity, 20% combined equity, prime+1% example, 30-day written notice for rate changes."
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Value 65% confirmed on cited primary source opened 2026-12-28."
       }
     }
   ]
