@@ -398,6 +398,15 @@ export const oct2026RealEstatePosts = [
         <li><a href="https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-20.html">Justice Laws: Income Tax Act, section 20, including paragraph 20(1)(c)</a></li>
     </ul>
 
+    <h2>More in this hub</h2>
+    <ul>
+        <li><a href="/blog/heloc-borrowing-limit-canada/">HELOC borrowing limits</a></li>
+        <li><a href="/blog/heloc-interest-rate-canada/">HELOC interest rates</a></li>
+        <li><a href="/blog/heloc-vs-second-mortgage-canada/">HELOC vs second mortgage</a></li>
+        <li><a href="/blog/interest-only-heloc-payments-canada/">Interest-only HELOC payments</a></li>
+        <li><a href="/blog/heloc-fees-canada/">HELOC fees</a></li>
+    </ul>
+
     ${footer}
 
 </div>`

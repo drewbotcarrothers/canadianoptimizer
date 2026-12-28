@@ -690,8 +690,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the Smith Manoeuvre guide, then HELOC strategies that keep the CRA's tracing rules satisfied, readvanceable mortgages, and cash damming for landlords and the self-employed. Deductibility rules link to the CRA's own guidance, and every guide spells out what happens when markets or rates move against you.",
       "These strategies involve leverage. Each guide says when to get advice from a tax professional for your own file.",
     ],
-    decisions: ["Is the Smith Manoeuvre right for me?", "How do I keep HELOC interest deductible?", "Which readvanceable mortgage features matter?", "What could go wrong?"],
-    startHere: ["smith-maneuver-canada-steps-risks", "heloc-strategies-cra-clean-canada", "readvanceable-mortgage-canada", "cash-damming-canada"],
+    decisions: ["Is the Smith Manoeuvre right for me?", "How do I keep HELOC interest deductible?", "Which readvanceable mortgage features matter?", "What could go wrong?", "How much can I borrow on a HELOC?", "How is a HELOC interest rate set?", "HELOC or second mortgage?", "What does an interest-only HELOC payment cost over time?", "What fees come with a HELOC?"],
+    startHere: ["smith-maneuver-canada-steps-risks", "heloc-strategies-cra-clean-canada", "readvanceable-mortgage-canada", "cash-damming-canada", "heloc-borrowing-limit-canada", "heloc-interest-rate-canada", "heloc-vs-second-mortgage-canada", "interest-only-heloc-payments-canada", "heloc-fees-canada"],
   },
   "real-estate/closing-costs-transfer-tax": {
     intro: [
@@ -918,8 +918,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the money automation stack and the fixed-cost audit, then the couples' money system if you share finances. The budgeting apps guide compares tools by what you give up, with features and prices from each app's own page and the date checked.",
       "Savings targets and emergency funds have their own hub.",
     ],
-    decisions: ["How do I automate my money?", "Which fixed costs can I cut?", "How should my partner and I share money?", "Which budgeting app fits me?"],
-    startHere: ["money-automation-stack-canada", "fixed-cost-audit-canada", "couples-money-system-canada", "best-budgeting-apps-canada"],
+    decisions: ["How do I automate my money?", "Which fixed costs can I cut?", "How should my partner and I share money?", "Which budgeting app fits me?", "How do I save for irregular yearly bills?", "How does a zero-based budget work?", "How does the 50/30/20 budget work?", "How do I budget with irregular income?", "How do I track net worth?"],
+    startHere: ["money-automation-stack-canada", "fixed-cost-audit-canada", "couples-money-system-canada", "best-budgeting-apps-canada", "sinking-funds-canada", "zero-based-budget-canada", "fifty-thirty-twenty-budget-canada", "irregular-income-budget-canada", "net-worth-tracker-canada"],
   },
   "budgeting-saving/saving-goals": {
     intro: [

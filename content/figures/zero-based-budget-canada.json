@@ -1,0 +1,806 @@
+{
+  "slug": "zero-based-budget-canada",
+  "publishDate": "2026-12-28",
+  "figures": [
+    {
+      "id": "fe38bf7cecf8",
+      "value": "$400",
+      "context": "If $400 is assigned to a TFSA contribution, that $400 has a job.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
+      }
+    },
+    {
+      "id": "c462c7091243",
+      "value": "$5,200",
+      "context": "The worksheet below is an illustration for a made-up household with $5,200 of monthly take-home pay.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
+      }
+    },
+    {
+      "id": "a81541db429e",
+      "value": "$5,200",
+      "context": "Illustration only: zero-based budget for a made-up household with $5,200 monthly take-home pay",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
+      }
+    },
+    {
+      "id": "2a7b31831ccc",
+      "value": "$1,950",
+      "context": "Rent Need $1,950",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
+      }
+    },
+    {
+      "id": "c382279069e4",
+      "value": "$220",
+      "context": "Utilities Need $220",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
+      }
+    },
+    {
+      "id": "3d320bfad09e",
+      "value": "$750",
+      "context": "Groceries Need $750",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
+      }
+    },
+    {
+      "id": "6b1f95d579af",
+      "value": "$260",
+      "context": "Transportation and transit Need $260",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
+      }
+    },
+    {
+      "id": "60a63470a449",
+      "value": "$160",
+      "context": "Phone and internet Need $160",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
+      }
+    },
+    {
+      "id": "d51dfdd3f47e",
+      "value": "$210",
+      "context": "Insurance Need $210",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
+      }
+    },
+    {
+      "id": "bed8077e804c",
+      "value": "$150",
+      "context": "Minimum debt payment Debt $150",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
+      }
+    },
+    {
+      "id": "6419b388242c",
+      "value": "$350",
+      "context": "Sinking funds Saving $350",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
+      }
+    },
+    {
+      "id": "e99fd9b2c150",
+      "value": "$300",
+      "context": "Emergency fund Saving $300",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
+      }
+    },
+    {
+      "id": "b1c3c839680e",
+      "value": "$400",
+      "context": "TFSA contribution Saving $400",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
+      }
+    },
+    {
+      "id": "fcb12b3aa82a",
+      "value": "$300",
+      "context": "Dining out and entertainment Want $300",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
+      }
+    },
+    {
+      "id": "9712abda45f5",
+      "value": "$150",
+      "context": "Personal spending Want $150",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
+      }
+    },
+    {
+      "id": "6baa28491d3d",
+      "value": "$5,200",
+      "context": "Total assigned $5,200",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
+      }
+    },
+    {
+      "id": "fc310bdad452",
+      "value": "$0",
+      "context": "Income minus assigned $0",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
+      }
+    },
+    {
+      "id": "4c8361c0fa19",
+      "value": "$1,950",
+      "context": "Needs: $1,950 + $220 + $750 + $260 + $160 + $210 $3,550",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
+      }
+    },
+    {
+      "id": "f90c2e28bd4a",
+      "value": "$220",
+      "context": "Needs: $1,950 + $220 + $750 + $260 + $160 + $210 $3,550",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
+      }
+    },
+    {
+      "id": "69d7f8950ef5",
+      "value": "$750",
+      "context": "Needs: $1,950 + $220 + $750 + $260 + $160 + $210 $3,550",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
+      }
+    },
+    {
+      "id": "4876ab4c1b4f",
+      "value": "$260",
+      "context": "Needs: $1,950 + $220 + $750 + $260 + $160 + $210 $3,550",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
+      }
+    },
+    {
+      "id": "7111d53d499d",
+      "value": "$160",
+      "context": "Needs: $1,950 + $220 + $750 + $260 + $160 + $210 $3,550",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
+      }
+    },
+    {
+      "id": "fd1c7fdf1cf5",
+      "value": "$210",
+      "context": "Needs: $1,950 + $220 + $750 + $260 + $160 + $210 $3,550",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
+      }
+    },
+    {
+      "id": "108f06265a90",
+      "value": "$3,550",
+      "context": "Needs: $1,950 + $220 + $750 + $260 + $160 + $210 $3,550",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
+      }
+    },
+    {
+      "id": "63421e5d6c1a",
+      "value": "$150",
+      "context": "Debt: minimum payment $150",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
+      }
+    },
+    {
+      "id": "2d3ed241ddf5",
+      "value": "$350",
+      "context": "Saving: $350 + $300 + $400 $1,050",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
+      }
+    },
+    {
+      "id": "1258ea7a1d2b",
+      "value": "$300",
+      "context": "Saving: $350 + $300 + $400 $1,050",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
+      }
+    },
+    {
+      "id": "54e34ea21b4d",
+      "value": "$400",
+      "context": "Saving: $350 + $300 + $400 $1,050",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
+      }
+    },
+    {
+      "id": "994afff00662",
+      "value": "$1,050",
+      "context": "Saving: $350 + $300 + $400 $1,050",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
+      }
+    },
+    {
+      "id": "83abd75e1f48",
+      "value": "$300",
+      "context": "Wants: $300 + $150 $450",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
+      }
+    },
+    {
+      "id": "2298cb88d189",
+      "value": "$150",
+      "context": "Wants: $300 + $150 $450",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
+      }
+    },
+    {
+      "id": "0770da352a98",
+      "value": "$450",
+      "context": "Wants: $300 + $150 $450",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
+      }
+    },
+    {
+      "id": "ad7b4183d223",
+      "value": "$3,550",
+      "context": "$3,550 + $150 + $1,050 + $450 $5,200",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
+      }
+    },
+    {
+      "id": "2f8f332d9583",
+      "value": "$150",
+      "context": "$3,550 + $150 + $1,050 + $450 $5,200",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
+      }
+    },
+    {
+      "id": "6e593362848f",
+      "value": "$1,050",
+      "context": "$3,550 + $150 + $1,050 + $450 $5,200",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
+      }
+    },
+    {
+      "id": "7fe48964b2ef",
+      "value": "$450",
+      "context": "$3,550 + $150 + $1,050 + $450 $5,200",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
+      }
+    },
+    {
+      "id": "b40f99d72b8a",
+      "value": "$5,200",
+      "context": "$3,550 + $150 + $1,050 + $450 $5,200",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
+      }
+    },
+    {
+      "id": "db28aa038101",
+      "value": "$1,050",
+      "context": "In this illustration, $1,050 of the $5,200, or about 20.2%, is assigned to saving, and the plan reaches zero.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
+      }
+    },
+    {
+      "id": "a11662f64bb7",
+      "value": "$5,200,",
+      "context": "In this illustration, $1,050 of the $5,200, or about 20.2%, is assigned to saving, and the plan reaches zero.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
+      }
+    },
+    {
+      "id": "8818101b9940",
+      "value": "20.2%",
+      "context": "In this illustration, $1,050 of the $5,200, or about 20.2%, is assigned to saving, and the plan reaches zero.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
+      }
+    },
+    {
+      "id": "912819ed51b1",
+      "value": "$830",
+      "context": "Suppose the illustration household spends $830 on groceries instead of $750.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
+      }
+    },
+    {
+      "id": "b2bc3344410b",
+      "value": "$750",
+      "context": "Suppose the illustration household spends $830 on groceries instead of $750.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
+      }
+    },
+    {
+      "id": "2b45d676f3c8",
+      "value": "$80",
+      "context": "The $80 gap can come from dining out, which drops from $300 to $220.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
+      }
+    },
+    {
+      "id": "137ae3fd0fe3",
+      "value": "$300",
+      "context": "The $80 gap can come from dining out, which drops from $300 to $220.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
+      }
+    },
+    {
+      "id": "a6089a110bfb",
+      "value": "$220",
+      "context": "The $80 gap can come from dining out, which drops from $300 to $220.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
+      }
+    },
+    {
+      "id": "91abdc35d9fc",
+      "value": "$5,200,",
+      "context": "The total stays $5,200, and the savings jobs stay intact.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
+      }
+    },
+    {
+      "id": "329d26334408",
+      "value": "$350",
+      "context": "In the illustration worksheet, $350 a month is assigned to sinking funds for those bills.",
+      "kind": "example",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/savings-investments/setting-up-emergency-funds.html",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
+      }
+    },
+    {
+      "id": "53126f4c9061",
+      "value": "$300",
+      "context": "The illustration assigns $300 a month to that job.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts verified 2026-12-28."
+      }
+    },
+    {
+      "id": "ccea0bde8947",
+      "value": "$3",
+      "context": "FCAC gives a small-spending example: if you spend $3 a day on coffee, it will cost you more than $1,000 a year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/make-budget.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Value $3 confirmed on cited primary source opened 2026-12-28."
+      }
+    },
+    {
+      "id": "208852029570",
+      "value": "$1,000",
+      "context": "FCAC gives a small-spending example: if you spend $3 a day on coffee, it will cost you more than $1,000 a year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/make-budget.html",
+      "sourceName": "Financial Consumer Agency of Canada",
+      "asOf": "2026-12-28",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-28",
+        "verifier": "fresh source checker 2026-12-28 (separate agent, not the writer)",
+        "note": "Value $1,000 confirmed on cited primary source opened 2026-12-28."
+      }
+    }
+  ]
+}

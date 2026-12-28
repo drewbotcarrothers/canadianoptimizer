@@ -1,0 +1,16 @@
+fetch start 2026-12-28 (independent live httpFetch) urls=15
+01 status=200 len=13152 https://www.canada.ca/en/financial-consumer-agency/services/mortgages/home-equity-line-credit.html
+02 status=200 len=7453 https://www.canada.ca/en/financial-consumer-agency/services/mortgages/borrow-home-equity.html
+03 status=200 len=5465 https://www.osfi-bsif.gc.ca/en/news/osfi-takes-focused-action-reduce-systemic-banking-system-risk
+04 status=200 len=12405 https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/clarification-treatment-innovative-real-estate-secured-lending-products-under-guideline-b-20
+05 status=200 len=8184 https://www.canada.ca/en/financial-consumer-agency/services/loans/loans-lines-credit.html
+06 status=200 len=9301 https://www.canada.ca/en/financial-consumer-agency/services/rights-responsibilities/rights-credit-loans/rights-lines-of-credit.html
+07 status=200 len=10313 https://www.canada.ca/en/financial-consumer-agency/services/interest-rates-rise.html
+08 status=200 len=10431 https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/
+09 status=200 len=12173 https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/
+10 status=200 len=10470 https://www.bankofcanada.ca/rates/daily-digest/
+11 status=200 len=7748 https://www.canada.ca/en/financial-consumer-agency/services/savings-investments/setting-up-emergency-funds.html
+12 status=200 len=8733 https://www.canada.ca/en/financial-consumer-agency/services/make-budget.html
+13 status=200 len=5128 https://www.canada.ca/en/financial-consumer-agency/services/savings-investments/savings-investment-goals.html
+14 status=200 len=2166 https://itools-ioutils.fcac-acfc.gc.ca/BP-PB/budget-planner
+15 status=200 len=4983 https://www.canada.ca/en/financial-consumer-agency/services/losing-job.html
