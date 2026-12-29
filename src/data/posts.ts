@@ -49,6 +49,7 @@ import { batch20261224Posts } from './nov2026/batch-2026-12-24';
 import { batch20261225Posts } from './nov2026/batch-2026-12-25';
 import { batch20261226Posts } from './nov2026/batch-2026-12-26';
 import { batch20261228Posts } from './nov2026/batch-2026-12-28';
+import { batch20261229Posts } from './nov2026/batch-2026-12-29';
 import { batch20261205Posts } from './nov2026/batch-2026-12-05';
 import { batch20261206Posts } from './nov2026/batch-2026-12-06';
 
@@ -24753,6 +24754,15 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
 
     <p><strong>Related:</strong> <a href="/blog/critical-illness-vs-disability-insurance-canada/">Critical illness vs disability insurance: which gap is bigger?</a> &middot; <a href="/blog/ei-working-while-on-claim-canada/">Working while on EI: how earnings reduce your benefits</a> &middot; <a href="/blog/record-of-employment-roe-canada/">Record of employment: what it is and what to do if it is wrong</a> &middot; <a href="/blog/ei-quit-job-just-cause-canada/">Quitting your job and EI: what counts as just cause</a> &middot; <a href="/blog/ei-overpayment-benefit-repayment-canada/">EI overpayments and the benefit repayment: what you may owe</a> &middot; <a href="/blog/ei-premiums-maximum-insurable-earnings-canada/">EI premiums: 2027 rate, maximum insurable earnings and what you pay</a></p>
 
+    <h2>More in this hub</h2>
+    <ul>
+        <li><a href="/blog/ei-biweekly-reports-canada/">EI biweekly reports</a></li>
+        <li><a href="/blog/ei-while-taking-training-canada/">EI while taking training</a></li>
+        <li><a href="/blog/ei-outside-canada-travel/">EI while travelling outside Canada</a></li>
+        <li><a href="/blog/combining-ei-benefits-canada/">Combining EI benefits</a></li>
+        <li><a href="/blog/ei-for-apprentices-canada/">EI for apprentices</a></li>
+    </ul>
+
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about how Employment Insurance and, in Quebec, parental insurance interact with other income. It is not legal, tax, or employment advice, and it is not a prediction of entitlement. Hour requirements, week maximums, premium rates, and working-while-on-claim formulas change. No weekly payment is stated here. Apply through Service Canada or Retraite Québec's parental plan as applicable, and get advice before you quit, opt in, or report a week you are unsure about.</p>
         <div class="footer-note">Published: September 19, 2026 | Category: Government Benefits | Author: Andrew</div>
@@ -27539,6 +27549,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
   ...batch20261225Posts,
   ...batch20261226Posts,
   ...batch20261228Posts,
+  ...batch20261229Posts,
   ...batch20261205Posts,
   ...batch20261206Posts,
 

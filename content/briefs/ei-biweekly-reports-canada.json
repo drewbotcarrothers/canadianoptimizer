@@ -1,0 +1,39 @@
+{
+  "slug": "ei-biweekly-reports-canada",
+  "title": "EI Biweekly Reports: How to Fill Out and Submit Them",
+  "family": "core",
+  "category": "government-benefits",
+  "subcategory": "employment-insurance",
+  "targetQuery": "ei biweekly reports",
+  "secondaryQueries": [
+    "how to complete ei report",
+    "ei report deadline",
+    "ei reporting exemption"
+  ],
+  "infoGain": "A worked reporting calendar for two example employers that shows how daily hours and gross earnings become the weekly totals on an EI report, including the separate rounding rules for hours and money.",
+  "ebook": "government-benefits-guide",
+  "money": false,
+  "offers": [],
+  "publishDate": "2026-12-29",
+  "videoAngle": "How to complete an EI report without the common rounding mistakes.",
+  "agentChecks": {
+    "2a": {
+      "pass": true,
+      "by": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+      "on": "2026-12-29",
+      "note": "Opening paragraph and each question H2/FAQ open with a direct answer naming the source and rule or figure."
+    },
+    "4a": {
+      "pass": true,
+      "by": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+      "on": "2026-12-29",
+      "note": "No invented quotes, personal experience, tests, or reviewed-by claims; first-person pronouns appear only in reader-voice scripts and FAQ questions; worked examples are labelled as illustrations and arithmetic verified."
+    },
+    "6a": {
+      "pass": null,
+      "by": "",
+      "on": "",
+      "note": "money pages only: picks by buyer type, one CTA per pick, non-affiliate option shown"
+    }
+  }
+}

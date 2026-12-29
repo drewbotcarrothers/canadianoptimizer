@@ -190,6 +190,13 @@ const content = `<div class="container">
 
     <p><strong>Related:</strong> <a href="/blog/ei-working-while-on-claim-canada/">Working while on EI: how earnings reduce your benefits</a> &middot; <a href="/blog/record-of-employment-roe-canada/">Record of employment: what it is and what to do if it is wrong</a></p>
 
+    <h2>More in this hub</h2>
+    <ul>
+        <li><a href="/blog/ei-biweekly-reports-canada/">EI biweekly reports</a></li>
+        <li><a href="/blog/ei-outside-canada-travel/">EI while travelling outside Canada</a></li>
+        <li><a href="/blog/combining-ei-benefits-canada/">Combining EI benefits</a></li>
+    </ul>
+
     ${batchFooter(D, 'Government Benefits', disclaimer)}
 
 </div>`;

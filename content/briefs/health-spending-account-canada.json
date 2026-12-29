@@ -1,0 +1,39 @@
+{
+  "slug": "health-spending-account-canada",
+  "title": "Health Spending Account in Canada: Tax Rules and Claims",
+  "family": "core",
+  "category": "insurance",
+  "subcategory": "health-dental",
+  "targetQuery": "health spending account canada",
+  "secondaryQueries": [
+    "health care spending account CRA",
+    "private health services plan",
+    "HCSA vs wellness account"
+  ],
+  "infoGain": "A side-by-side explanation of insured plans, self-insured health spending accounts and direct employer reimbursements, showing how the CRA measures each one and how employees should order their claims.",
+  "ebook": "insurance-guide",
+  "money": false,
+  "offers": [],
+  "publishDate": "2026-12-29",
+  "videoAngle": "Health spending account vs wellness account: why the tax treatment differs.",
+  "agentChecks": {
+    "2a": {
+      "pass": true,
+      "by": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+      "on": "2026-12-29",
+      "note": "Opening paragraph and each question H2/FAQ open with a direct answer naming the source and rule or figure."
+    },
+    "4a": {
+      "pass": true,
+      "by": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+      "on": "2026-12-29",
+      "note": "No invented quotes, personal experience, tests, or reviewed-by claims; first-person pronouns appear only in reader-voice scripts and FAQ questions; worked examples are labelled as illustrations and arithmetic verified."
+    },
+    "6a": {
+      "pass": null,
+      "by": "",
+      "on": "",
+      "note": "money pages only: picks by buyer type, one CTA per pick, non-affiliate option shown"
+    }
+  }
+}

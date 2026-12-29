@@ -244,6 +244,15 @@ export const governmentBenefitsClusterPosts: BenefitsPost[] = [
 
     <p><strong>Related:</strong> <a href="/blog/canada-workers-benefit-guide/">Canada Workers Benefit: who qualifies and how much you can get</a> &middot; <a href="/blog/why-did-my-ccb-change/">Why did my CCB change? The July reset and other causes</a></p>
 
+    <h2>More in this hub</h2>
+    <ul>
+        <li><a href="/blog/ei-biweekly-reports-canada/">EI biweekly reports</a></li>
+        <li><a href="/blog/ei-while-taking-training-canada/">EI while taking training</a></li>
+        <li><a href="/blog/ei-outside-canada-travel/">EI while travelling outside Canada</a></li>
+        <li><a href="/blog/combining-ei-benefits-canada/">Combining EI benefits</a></li>
+        <li><a href="/blog/ei-for-apprentices-canada/">EI for apprentices</a></li>
+    </ul>
+
     ${footer(published)}
 
 </div>`

@@ -1,0 +1,598 @@
+{
+  "slug": "ambulance-fees-canada",
+  "publishDate": "2026-12-29",
+  "figures": [
+    {
+      "id": "4ed3b533b662",
+      "value": "$80",
+      "context": "British Columbia Emergency Health Services charges MSP beneficiaries a flat $80 for emergency transport, while Alberta lists $385 for a ground ambulance assessment with transport, before any non-resident surcharge.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.bcehs.ca/about/billing/fees",
+      "sourceName": "BC Emergency Health Services: Ambulance fees",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value $80 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "bff25fd03848",
+      "value": "$385",
+      "context": "British Columbia Emergency Health Services charges MSP beneficiaries a flat $80 for emergency transport, while Alberta lists $385 for a ground ambulance assessment with transport, before any non-resident surcharge.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/ambulance-and-emergency-health-services",
+      "sourceName": "Alberta: Ambulance and emergency health services",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value $385 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "8573681050a8",
+      "value": "$50",
+      "context": "For British Columbia residents with MSP coverage, BC Emergency Health Services charges $50 for a response without transport and $80 for emergency transport.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.bcehs.ca/about/billing/fees",
+      "sourceName": "BC Emergency Health Services: Ambulance fees",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value $50 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "50f0cd314795",
+      "value": "$80",
+      "context": "For British Columbia residents with MSP coverage, BC Emergency Health Services charges $50 for a response without transport and $80 for emergency transport.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.bcehs.ca/about/billing/fees",
+      "sourceName": "BC Emergency Health Services: Ambulance fees",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value $80 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "2b9aefb82c47",
+      "value": "April 1, 2020",
+      "context": "Those fees are listed as effective April 1, 2020 on the agency's current fee page.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.bcehs.ca/about/billing/fees",
+      "sourceName": "BC Emergency Health Services: Ambulance fees",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value April 1, 2020 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "015f64594032",
+      "value": "911",
+      "context": "911 response, no transport: ground or air $50",
+      "kind": "sourced",
+      "sourceUrl": "https://www.bcehs.ca/about/billing/fees",
+      "sourceName": "BC Emergency Health Services: Ambulance fees",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value 911 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "a0f4c254a5eb",
+      "value": "$50",
+      "context": "911 response, no transport: ground or air $50",
+      "kind": "sourced",
+      "sourceUrl": "https://www.bcehs.ca/about/billing/fees",
+      "sourceName": "BC Emergency Health Services: Ambulance fees",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value $50 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "67e3b71b9ae9",
+      "value": "911",
+      "context": "911 ambulance transport for an MSP beneficiary: ground or air $80",
+      "kind": "sourced",
+      "sourceUrl": "https://www.bcehs.ca/about/billing/fees",
+      "sourceName": "BC Emergency Health Services: Ambulance fees",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value 911 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "40ddc752efd4",
+      "value": "$80",
+      "context": "911 ambulance transport for an MSP beneficiary: ground or air $80",
+      "kind": "sourced",
+      "sourceUrl": "https://www.bcehs.ca/about/billing/fees",
+      "sourceName": "BC Emergency Health Services: Ambulance fees",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value $80 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "18b97cf56e9b",
+      "value": "$0",
+      "context": "Inter-hospital transfer for an MSP beneficiary $0",
+      "kind": "sourced",
+      "sourceUrl": "https://www.bcehs.ca/about/billing/fees",
+      "sourceName": "BC Emergency Health Services: Ambulance fees",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value $0 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "15876f5271a1",
+      "value": "$80",
+      "context": "Inter-facility transfer for an MSP beneficiary, such as between a residential care home and a hospital $80",
+      "kind": "sourced",
+      "sourceUrl": "https://www.bcehs.ca/about/billing/fees",
+      "sourceName": "BC Emergency Health Services: Ambulance fees",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value $80 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "c5bc8c6af0bb",
+      "value": "$848",
+      "context": "Non-MSP beneficiary: ground ambulance $848 flat fee",
+      "kind": "sourced",
+      "sourceUrl": "https://www.bcehs.ca/about/billing/fees",
+      "sourceName": "BC Emergency Health Services: Ambulance fees",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value $848 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "41972b1e86e9",
+      "value": "$4,394",
+      "context": "Non-MSP beneficiary: helicopter ambulance $4,394 per hour",
+      "kind": "sourced",
+      "sourceUrl": "https://www.bcehs.ca/about/billing/fees",
+      "sourceName": "BC Emergency Health Services: Ambulance fees",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value $4,394 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "86365d613712",
+      "value": "$11",
+      "context": "Non-MSP beneficiary: airplane ambulance $11 per statute mile ($6.94 per kilometre)",
+      "kind": "sourced",
+      "sourceUrl": "https://www.bcehs.ca/about/billing/fees",
+      "sourceName": "BC Emergency Health Services: Ambulance fees",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value $11 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "37f94d31e613",
+      "value": "$6.94",
+      "context": "Non-MSP beneficiary: airplane ambulance $11 per statute mile ($6.94 per kilometre)",
+      "kind": "sourced",
+      "sourceUrl": "https://www.bcehs.ca/about/billing/fees",
+      "sourceName": "BC Emergency Health Services: Ambulance fees",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value $6.94 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "3eb3a63128f1",
+      "value": "$250",
+      "context": "Alberta lists $250 for a ground ambulance patient assessment without transport and $385 for an assessment with transport.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/ambulance-and-emergency-health-services",
+      "sourceName": "Alberta: Ambulance and emergency health services",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value $250 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "02a36d5c7861",
+      "value": "$385",
+      "context": "Alberta lists $250 for a ground ambulance patient assessment without transport and $385 for an assessment with transport.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/ambulance-and-emergency-health-services",
+      "sourceName": "Alberta: Ambulance and emergency health services",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value $385 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "38ba3e26efcf",
+      "value": "$200",
+      "context": "The Alberta government also lists a $200 surcharge for non-Alberta residents.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/ambulance-and-emergency-health-services",
+      "sourceName": "Alberta: Ambulance and emergency health services",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value $200 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "35d771997b7c",
+      "value": "65",
+      "context": "Alberta's listed exemptions say you may not have to pay if you are covered by Alberta Seniors Coverage at age 65 or older, are First Nations covered through federal programs, receive Income Support or are covered by Alberta health benefit programs, or are moved through an interfacility transfer between approved facilities.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/ambulance-and-emergency-health-services",
+      "sourceName": "Alberta: Ambulance and emergency health services",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value 65 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "6808d257a4fe",
+      "value": "$250",
+      "context": "Assessment without transport $250 Patient is assessed but not taken to hospital",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/ambulance-and-emergency-health-services",
+      "sourceName": "Alberta: Ambulance and emergency health services",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value $250 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "02c50eaa7a04",
+      "value": "$385",
+      "context": "Assessment with transport $385 Patient is assessed and transported",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/ambulance-and-emergency-health-services",
+      "sourceName": "Alberta: Ambulance and emergency health services",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value $385 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "36fca7d26b12",
+      "value": "$200",
+      "context": "Non-Alberta resident Additional $200 surcharge Added to the applicable rate",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/ambulance-and-emergency-health-services",
+      "sourceName": "Alberta: Ambulance and emergency health services",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value $200 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "bd21d48ee145",
+      "value": "$385",
+      "context": "Alberta resident: assessment with transport $385",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/ambulance-and-emergency-health-services",
+      "sourceName": "Alberta: Ambulance and emergency health services",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value $385 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "a99e36f01312",
+      "value": "$385",
+      "context": "Non-resident: assessment with transport $385",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/ambulance-and-emergency-health-services",
+      "sourceName": "Alberta: Ambulance and emergency health services",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value $385 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "4843bcd10423",
+      "value": "$200",
+      "context": "Non-resident surcharge $200",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/ambulance-and-emergency-health-services",
+      "sourceName": "Alberta: Ambulance and emergency health services",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value $200 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "2a86543af4fa",
+      "value": "$585",
+      "context": "Non-resident total, illustration $585",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts; arithmetic independently rechecked 2026-12-29."
+      }
+    },
+    {
+      "id": "7b8249c149b4",
+      "value": "$80",
+      "context": "BCEHS lists $80 for ground transport of an MSP beneficiary and a flat $848 ground fee for a non-MSP beneficiary.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.bcehs.ca/about/billing/fees",
+      "sourceName": "BC Emergency Health Services: Ambulance fees",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value $80 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "80fab2774137",
+      "value": "$848",
+      "context": "BCEHS lists $80 for ground transport of an MSP beneficiary and a flat $848 ground fee for a non-MSP beneficiary.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.bcehs.ca/about/billing/fees",
+      "sourceName": "BC Emergency Health Services: Ambulance fees",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value $848 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "616e81c2a384",
+      "value": "12",
+      "context": "For processing delays, BCEHS requires both that it did not issue the initial invoice within 12 months of the service and that paying would cause significant financial hardship.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.bcehs.ca/about/billing/appeals-process",
+      "sourceName": "BC Emergency Health Services: Ambulance billing appeals process",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value 12 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "176f3c1c5e73",
+      "value": "$42,000",
+      "context": "For that provision, it defines the financial hardship requirement as adjusted family net income below $42,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.bcehs.ca/about/billing/appeals-process",
+      "sourceName": "BC Emergency Health Services: Ambulance billing appeals process",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value $42,000 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "5074d0a46815",
+      "value": "911",
+      "context": "Alberta specifically tells people to call 911 for life-threatening or urgent conditions such as chest pain, difficulty breathing, unconsciousness, serious injury, stroke symptoms or severe bleeding.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/ambulance-and-emergency-health-services",
+      "sourceName": "Alberta: Ambulance and emergency health services",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value 911 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "b7ff09dde5fd",
+      "value": "$80",
+      "context": "BC Emergency Health Services lists $80 for emergency transport of an MSP beneficiary and $50 for a response without transport.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.bcehs.ca/about/billing/fees",
+      "sourceName": "BC Emergency Health Services: Ambulance fees",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value $80 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "7eb46f7126c2",
+      "value": "$50",
+      "context": "BC Emergency Health Services lists $80 for emergency transport of an MSP beneficiary and $50 for a response without transport.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.bcehs.ca/about/billing/fees",
+      "sourceName": "BC Emergency Health Services: Ambulance fees",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value $50 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "8c394fa1d1a0",
+      "value": "$250",
+      "context": "Alberta lists $250 for a ground ambulance assessment without transport and $385 for assessment with transport, plus a $200 surcharge for non-Alberta residents.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/ambulance-and-emergency-health-services",
+      "sourceName": "Alberta: Ambulance and emergency health services",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value $250 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "3a8ccf16a6b0",
+      "value": "$385",
+      "context": "Alberta lists $250 for a ground ambulance assessment without transport and $385 for assessment with transport, plus a $200 surcharge for non-Alberta residents.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/ambulance-and-emergency-health-services",
+      "sourceName": "Alberta: Ambulance and emergency health services",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value $385 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "e1d6c25eb943",
+      "value": "$200",
+      "context": "Alberta lists $250 for a ground ambulance assessment without transport and $385 for assessment with transport, plus a $200 surcharge for non-Alberta residents.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/ambulance-and-emergency-health-services",
+      "sourceName": "Alberta: Ambulance and emergency health services",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value $200 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "07f528ff9d70",
+      "value": "65",
+      "context": "Alberta says patients may not be required to pay if they are covered by Alberta Seniors Coverage, which it lists for people aged 65 and older.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/ambulance-and-emergency-health-services",
+      "sourceName": "Alberta: Ambulance and emergency health services",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value 65 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "slug": "vision-care-coverage-canada",
+  "title": "Vision Care Coverage in Canada: Who Pays for Eye Exams?",
+  "family": "core",
+  "category": "insurance",
+  "subcategory": "health-dental",
+  "targetQuery": "vision care coverage canada",
+  "secondaryQueries": [
+    "are eye exams covered",
+    "ohip eye exam age",
+    "does provincial health insurance cover glasses"
+  ],
+  "infoGain": "A side-by-side view of Ontario, British Columbia and Alberta showing the age at which routine eye exam coverage stops, how often seniors are covered, and which separate programs help pay for glasses.",
+  "ebook": "insurance-guide",
+  "money": false,
+  "offers": [],
+  "publishDate": "2026-12-29",
+  "videoAngle": "Why your eye exam may be covered but your glasses are not.",
+  "agentChecks": {
+    "2a": {
+      "pass": true,
+      "by": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+      "on": "2026-12-29",
+      "note": "Opening paragraph and each question H2/FAQ open with a direct answer naming the source and rule or figure."
+    },
+    "4a": {
+      "pass": true,
+      "by": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+      "on": "2026-12-29",
+      "note": "No invented quotes, personal experience, tests, or reviewed-by claims; first-person pronouns appear only in reader-voice scripts and FAQ questions; worked examples are labelled as illustrations and arithmetic verified."
+    },
+    "6a": {
+      "pass": null,
+      "by": "",
+      "on": "",
+      "note": "money pages only: picks by buyer type, one CTA per pick, non-affiliate option shown"
+    }
+  }
+}

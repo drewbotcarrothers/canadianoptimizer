@@ -1,0 +1,39 @@
+{
+  "slug": "ei-outside-canada-travel",
+  "title": "Can You Leave Canada While Receiving EI Benefits?",
+  "family": "core",
+  "category": "government-benefits",
+  "subcategory": "employment-insurance",
+  "targetQuery": "leave canada while on ei",
+  "secondaryQueries": [
+    "ei outside canada",
+    "travel while collecting unemployment canada",
+    "ei and vacation"
+  ],
+  "infoGain": "A comparison of travel rules across regular, sickness, parental and caregiving EI, with an illustrated day count showing that the exception period starts the day after you leave Canada.",
+  "ebook": "government-benefits-guide",
+  "money": false,
+  "offers": [],
+  "publishDate": "2026-12-29",
+  "videoAngle": "EI and travel: which trips are allowed and for how long.",
+  "agentChecks": {
+    "2a": {
+      "pass": true,
+      "by": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+      "on": "2026-12-29",
+      "note": "Opening paragraph and each question H2/FAQ open with a direct answer naming the source and rule or figure."
+    },
+    "4a": {
+      "pass": true,
+      "by": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+      "on": "2026-12-29",
+      "note": "No invented quotes, personal experience, tests, or reviewed-by claims; first-person pronouns appear only in reader-voice scripts and FAQ questions; worked examples are labelled as illustrations and arithmetic verified."
+    },
+    "6a": {
+      "pass": null,
+      "by": "",
+      "on": "",
+      "note": "money pages only: picks by buyer type, one CTA per pick, non-affiliate option shown"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "slug": "combining-ei-benefits-canada",
+  "title": "Combining EI Benefits: Switching Between EI Types",
+  "family": "core",
+  "category": "government-benefits",
+  "subcategory": "employment-insurance",
+  "targetQuery": "combining ei benefits",
+  "secondaryQueries": [
+    "switch from regular ei to sickness benefits",
+    "maximum weeks of combined ei benefits",
+    "ei claim period extension"
+  ],
+  "infoGain": "A set of illustrated timelines comparing a claim that mixes regular and special benefits with a claim made up only of special benefits, including the rule about starting each special benefit during the initial benefit period.",
+  "ebook": "government-benefits-guide",
+  "money": false,
+  "offers": [],
+  "publishDate": "2026-12-29",
+  "videoAngle": "How to switch from regular EI to sickness, parental or caregiving benefits.",
+  "agentChecks": {
+    "2a": {
+      "pass": true,
+      "by": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+      "on": "2026-12-29",
+      "note": "Opening paragraph and each question H2/FAQ open with a direct answer naming the source and rule or figure."
+    },
+    "4a": {
+      "pass": true,
+      "by": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+      "on": "2026-12-29",
+      "note": "No invented quotes, personal experience, tests, or reviewed-by claims; first-person pronouns appear only in reader-voice scripts and FAQ questions; worked examples are labelled as illustrations and arithmetic verified."
+    },
+    "6a": {
+      "pass": null,
+      "by": "",
+      "on": "",
+      "note": "money pages only: picks by buyer type, one CTA per pick, non-affiliate option shown"
+    }
+  }
+}

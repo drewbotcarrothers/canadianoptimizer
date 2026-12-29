@@ -1,0 +1,39 @@
+{
+  "slug": "ei-for-apprentices-canada",
+  "title": "EI for Apprentices in Canada: Applying for Each Training Block",
+  "family": "core",
+  "category": "government-benefits",
+  "subcategory": "employment-insurance",
+  "targetQuery": "ei for apprentices",
+  "secondaryQueries": [
+    "apprentice ei reference code",
+    "ei benefits during apprenticeship school",
+    "canada apprentice loan"
+  ],
+  "infoGain": "A timeline comparing the first and later training blocks of an apprenticeship, plus an illustrated cash-flow plan that separates EI income, borrowed money and out-of-pocket training costs.",
+  "ebook": "government-benefits-guide",
+  "money": false,
+  "offers": [],
+  "publishDate": "2026-12-29",
+  "videoAngle": "How apprentices apply for EI before each block of technical training.",
+  "agentChecks": {
+    "2a": {
+      "pass": true,
+      "by": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+      "on": "2026-12-29",
+      "note": "Opening paragraph and each question H2/FAQ open with a direct answer naming the source and rule or figure."
+    },
+    "4a": {
+      "pass": true,
+      "by": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+      "on": "2026-12-29",
+      "note": "No invented quotes, personal experience, tests, or reviewed-by claims; first-person pronouns appear only in reader-voice scripts and FAQ questions; worked examples are labelled as illustrations and arithmetic verified."
+    },
+    "6a": {
+      "pass": null,
+      "by": "",
+      "on": "",
+      "note": "money pages only: picks by buyer type, one CTA per pick, non-affiliate option shown"
+    }
+  }
+}

@@ -185,6 +185,15 @@ export const insuranceClusterPosts: InsurancePost[] = [
 
     <p><strong>Related:</strong> <a href="/blog/overland-flood-insurance-canada/">Overland flood insurance in Canada: what's covered and what isn't</a> &middot; <a href="/blog/condo-insurance-canada/">Condo insurance in Canada: corporation policy versus yours</a></p>
 
+    <h2>More in this hub</h2>
+    <ul>
+        <li><a href="/blog/vision-care-coverage-canada/">Vision care coverage</a></li>
+        <li><a href="/blog/hearing-aid-coverage-canada/">Hearing aid coverage</a></li>
+        <li><a href="/blog/ambulance-fees-canada/">Ambulance fees</a></li>
+        <li><a href="/blog/physiotherapy-massage-coverage-canada/">Physiotherapy and massage coverage</a></li>
+        <li><a href="/blog/health-spending-account-canada/">Health spending accounts</a></li>
+    </ul>
+
     ${footer(published)}
 
 </div>`
@@ -1073,6 +1082,15 @@ export const insuranceClusterPosts: InsurancePost[] = [
     </div>
 
     <p><strong>Related:</strong> <a href="/blog/provincial-drug-plans-canada/">Provincial drug plans: who's covered and what you pay</a> &middot; <a href="/blog/national-pharmacare-canada/">National pharmacare: what the Pharmacare Act covers so far</a> &middot; <a href="/blog/provincial-health-coverage-waiting-period-canada/">Provincial health coverage waiting periods for newcomers and movers</a> &middot; <a href="/blog/snowbird-health-coverage-absence-rules-canada/">How long you can leave Canada and keep provincial health coverage</a></p>
+
+    <h2>More in this hub</h2>
+    <ul>
+        <li><a href="/blog/vision-care-coverage-canada/">Vision care coverage</a></li>
+        <li><a href="/blog/hearing-aid-coverage-canada/">Hearing aid coverage</a></li>
+        <li><a href="/blog/ambulance-fees-canada/">Ambulance fees</a></li>
+        <li><a href="/blog/physiotherapy-massage-coverage-canada/">Physiotherapy and massage coverage</a></li>
+        <li><a href="/blog/health-spending-account-canada/">Health spending accounts</a></li>
+    </ul>
 
     ${footer(published)}
 

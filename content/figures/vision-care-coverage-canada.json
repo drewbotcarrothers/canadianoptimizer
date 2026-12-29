@@ -1,0 +1,822 @@
+{
+  "slug": "vision-care-coverage-canada",
+  "publishDate": "2026-12-29",
+  "figures": [
+    {
+      "id": "03cfb4685347",
+      "value": "12",
+      "context": "According to Ontario, OHIP covers a major eye exam every 12 months for people 19 or younger, but OHIP does not cover eyeglasses or contact lenses.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/what-ohip-covers",
+      "sourceName": "Ontario: What OHIP covers",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value 12 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "34ffc6be7f86",
+      "value": "19",
+      "context": "According to Ontario, OHIP covers a major eye exam every 12 months for people 19 or younger, but OHIP does not cover eyeglasses or contact lenses.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/what-ohip-covers",
+      "sourceName": "Ontario: What OHIP covers",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value 19 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "659d8b0263c6",
+      "value": "19",
+      "context": "Ontario covers routine exams through age 19, while Alberta and British Columbia cover routine exams at 18 and under.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/what-ohip-covers",
+      "sourceName": "Ontario: What OHIP covers",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value 19 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "45e5e0a4cfb0",
+      "value": "18",
+      "context": "Ontario covers routine exams through age 19, while Alberta and British Columbia cover routine exams at 18 and under.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/health/health-drug-coverage/msp/bc-residents/benefits/services-covered-by-msp/supplementary-benefits",
+      "sourceName": "British Columbia: MSP supplementary benefits",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value 18 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "ee666b97eb84",
+      "value": "19",
+      "context": "Ontario (OHIP) 19 or younger: one major exam every 12 months, plus any minor assessments needed 20 and older: coverage if an eligible medical condition affects the eyes 65 and older without an eligible condition: one major exam every 18 months and two additional follow-up minor assessments",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/what-ohip-covers",
+      "sourceName": "Ontario: What OHIP covers",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value 19 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "fc861112ae37",
+      "value": "12",
+      "context": "Ontario (OHIP) 19 or younger: one major exam every 12 months, plus any minor assessments needed 20 and older: coverage if an eligible medical condition affects the eyes 65 and older without an eligible condition: one major exam every 18 months and two additional follow-up minor assessments",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/what-ohip-covers",
+      "sourceName": "Ontario: What OHIP covers",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value 12 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "803900395405",
+      "value": "20",
+      "context": "Ontario (OHIP) 19 or younger: one major exam every 12 months, plus any minor assessments needed 20 and older: coverage if an eligible medical condition affects the eyes 65 and older without an eligible condition: one major exam every 18 months and two additional follow-up minor assessments",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/what-ohip-covers",
+      "sourceName": "Ontario: What OHIP covers",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value 20 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "0eb8538c3a61",
+      "value": "65",
+      "context": "Ontario (OHIP) 19 or younger: one major exam every 12 months, plus any minor assessments needed 20 and older: coverage if an eligible medical condition affects the eyes 65 and older without an eligible condition: one major exam every 18 months and two additional follow-up minor assessments",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/what-ohip-covers",
+      "sourceName": "Ontario: What OHIP covers",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value 65 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "7b4300bd1b81",
+      "value": "18",
+      "context": "Ontario (OHIP) 19 or younger: one major exam every 12 months, plus any minor assessments needed 20 and older: coverage if an eligible medical condition affects the eyes 65 and older without an eligible condition: one major exam every 18 months and two additional follow-up minor assessments",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/what-ohip-covers",
+      "sourceName": "Ontario: What OHIP covers",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value 18 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "9f7b8f65c136",
+      "value": "18",
+      "context": "British Columbia (MSP) 18 and under Medically required exams for all MSP beneficiaries; routine exams from 19 to 64 are not covered 65 and over",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/health/health-drug-coverage/msp/bc-residents/benefits/services-covered-by-msp/supplementary-benefits",
+      "sourceName": "British Columbia: MSP supplementary benefits",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value 18 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "06b04e09d07e",
+      "value": "19",
+      "context": "British Columbia (MSP) 18 and under Medically required exams for all MSP beneficiaries; routine exams from 19 to 64 are not covered 65 and over",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/health/health-drug-coverage/msp/bc-residents/benefits/services-not-covered-by-msp",
+      "sourceName": "British Columbia: Services Not Covered by the Medical Services Plan (MSP)",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value 19 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "33fbe647262b",
+      "value": "64",
+      "context": "British Columbia (MSP) 18 and under Medically required exams for all MSP beneficiaries; routine exams from 19 to 64 are not covered 65 and over",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/health/health-drug-coverage/msp/bc-residents/benefits/services-not-covered-by-msp",
+      "sourceName": "British Columbia: Services Not Covered by the Medical Services Plan (MSP)",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value 64 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "31767342c486",
+      "value": "65",
+      "context": "British Columbia (MSP) 18 and under Medically required exams for all MSP beneficiaries; routine exams from 19 to 64 are not covered 65 and over",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/health/health-drug-coverage/msp/bc-residents/benefits/services-covered-by-msp/supplementary-benefits",
+      "sourceName": "British Columbia: MSP supplementary benefits",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value 65 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "dc68d696ba84",
+      "value": "18",
+      "context": "Alberta (AHCIP) 18 or younger: one complete routine exam and one diagnostic procedure per benefit year Medically necessary eye care for specific conditions; routine exams from 19 to 64 are not covered 65 and older: same routine benefit as children",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/ahcip-what-is-covered",
+      "sourceName": "Alberta: Health care services covered in Alberta",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value 18 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "eaca7be83009",
+      "value": "19",
+      "context": "Alberta (AHCIP) 18 or younger: one complete routine exam and one diagnostic procedure per benefit year Medically necessary eye care for specific conditions; routine exams from 19 to 64 are not covered 65 and older: same routine benefit as children",
+      "kind": "derived",
+      "sourceUrl": "https://www.alberta.ca/ahcip-what-is-covered",
+      "sourceName": "Alberta: Health care services covered in Alberta",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Derived from official figures on the cited pages; independently rechecked 2026-12-29 for 19."
+      }
+    },
+    {
+      "id": "0b109e3b3bb1",
+      "value": "64",
+      "context": "Alberta (AHCIP) 18 or younger: one complete routine exam and one diagnostic procedure per benefit year Medically necessary eye care for specific conditions; routine exams from 19 to 64 are not covered 65 and older: same routine benefit as children",
+      "kind": "derived",
+      "sourceUrl": "https://www.alberta.ca/ahcip-what-is-covered",
+      "sourceName": "Alberta: Health care services covered in Alberta",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Derived from official figures on the cited pages; independently rechecked 2026-12-29 for 64."
+      }
+    },
+    {
+      "id": "08eee4a5b131",
+      "value": "65",
+      "context": "Alberta (AHCIP) 18 or younger: one complete routine exam and one diagnostic procedure per benefit year Medically necessary eye care for specific conditions; routine exams from 19 to 64 are not covered 65 and older: same routine benefit as children",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/ahcip-what-is-covered",
+      "sourceName": "Alberta: Health care services covered in Alberta",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value 65 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "133b4435da09",
+      "value": "19",
+      "context": "The most noticeable difference is at age 19.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/what-ohip-covers",
+      "sourceName": "Ontario: What OHIP covers",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value 19 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "95861c9079bf",
+      "value": "20",
+      "context": "Ontario's list of eligible medical conditions for people aged 20 and older includes diabetes, glaucoma that requires or has had treatment, certain cataracts, retinal and corneal disease, and several other eye conditions.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/what-ohip-covers",
+      "sourceName": "Ontario: What OHIP covers",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value 20 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "c74c6df3f4e8",
+      "value": "19",
+      "context": "British Columbia and Alberta both draw the line at routine exams for adults aged 19 to 64, and both allow optometrists to charge extra in some cases.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/ahcip-what-is-covered",
+      "sourceName": "Alberta: Health care services covered in Alberta",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value 19 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "0381a9ee50ec",
+      "value": "64",
+      "context": "British Columbia and Alberta both draw the line at routine exams for adults aged 19 to 64, and both allow optometrists to charge extra in some cases.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/ahcip-what-is-covered",
+      "sourceName": "Alberta: Health care services covered in Alberta",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value 64 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "56c0187426d8",
+      "value": "July 1",
+      "context": "Alberta's benefit year runs from July 1 to June 30, according to Alberta Health .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/ahcip-what-is-covered",
+      "sourceName": "Alberta: Health care services covered in Alberta",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value July 1 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "2f85ff39554c",
+      "value": "June 30",
+      "context": "Alberta's benefit year runs from July 1 to June 30, according to Alberta Health .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/ahcip-what-is-covered",
+      "sourceName": "Alberta: Health care services covered in Alberta",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value June 30 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "12ad42dd7ac8",
+      "value": "$230",
+      "context": "Alberta's Dental and Optical Assistance for Seniors gives eligible seniors up to $230 every 3 years for prescription eyeglasses and related items.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/dental-optical-assistance-seniors",
+      "sourceName": "Alberta: Dental and Optical Assistance for Seniors",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value $230 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "b92621ced084",
+      "value": "27",
+      "context": "The 2026–27 benefit year, from July 1, 2026 to June 30, 2027, uses 2025 total income to decide eligibility: up to $32,690 for a single senior and up to $65,380 for a senior couple.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/dental-optical-assistance-seniors",
+      "sourceName": "Alberta: Dental and Optical Assistance for Seniors",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value 27 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "5eb635e2fddc",
+      "value": "July 1, 2026",
+      "context": "The 2026–27 benefit year, from July 1, 2026 to June 30, 2027, uses 2025 total income to decide eligibility: up to $32,690 for a single senior and up to $65,380 for a senior couple.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/dental-optical-assistance-seniors",
+      "sourceName": "Alberta: Dental and Optical Assistance for Seniors",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value July 1, 2026 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "0b4b9940e0b3",
+      "value": "June 30, 2027",
+      "context": "The 2026–27 benefit year, from July 1, 2026 to June 30, 2027, uses 2025 total income to decide eligibility: up to $32,690 for a single senior and up to $65,380 for a senior couple.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/dental-optical-assistance-seniors",
+      "sourceName": "Alberta: Dental and Optical Assistance for Seniors",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value June 30, 2027 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "de579fc19734",
+      "value": "$32,690",
+      "context": "The 2026–27 benefit year, from July 1, 2026 to June 30, 2027, uses 2025 total income to decide eligibility: up to $32,690 for a single senior and up to $65,380 for a senior couple.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/dental-optical-assistance-seniors",
+      "sourceName": "Alberta: Dental and Optical Assistance for Seniors",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value $32,690 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "3c6dc208132b",
+      "value": "$65,380",
+      "context": "The 2026–27 benefit year, from July 1, 2026 to June 30, 2027, uses 2025 total income to decide eligibility: up to $32,690 for a single senior and up to $65,380 for a senior couple.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/dental-optical-assistance-seniors",
+      "sourceName": "Alberta: Dental and Optical Assistance for Seniors",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value $65,380 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "a1c529512182",
+      "value": "12",
+      "context": "Alberta says claims must be submitted within 12 months of the expense.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/dental-optical-assistance-seniors",
+      "sourceName": "Alberta: Dental and Optical Assistance for Seniors",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value 12 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "54a77e3d05c8",
+      "value": "20",
+      "context": "Assume a parent is between 20 and 64, has no medical eye condition, and has a private plan.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts; arithmetic independently rechecked 2026-12-29."
+      }
+    },
+    {
+      "id": "426adcdfc859",
+      "value": "64",
+      "context": "Assume a parent is between 20 and 64, has no medical eye condition, and has a private plan.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts; arithmetic independently rechecked 2026-12-29."
+      }
+    },
+    {
+      "id": "017b72341ddb",
+      "value": "$120",
+      "context": "Parent's routine eye exam, illustration price $120",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts; arithmetic independently rechecked 2026-12-29."
+      }
+    },
+    {
+      "id": "b2eef65b1dc8",
+      "value": "$400",
+      "context": "Parent's prescription glasses, illustration price $400",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts; arithmetic independently rechecked 2026-12-29."
+      }
+    },
+    {
+      "id": "66951d9efbc0",
+      "value": "$520",
+      "context": "Total cost, illustration $520",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts; arithmetic independently rechecked 2026-12-29."
+      }
+    },
+    {
+      "id": "b93d324ecc1b",
+      "value": "$300",
+      "context": "Private plan reimbursement, illustration $300",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts; arithmetic independently rechecked 2026-12-29."
+      }
+    },
+    {
+      "id": "5b16dd49991f",
+      "value": "$220",
+      "context": "Unreimbursed cost, illustration $220",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts; arithmetic independently rechecked 2026-12-29."
+      }
+    },
+    {
+      "id": "a02f849a1891",
+      "value": "$300",
+      "context": "The illustration assumes the private plan pays $300 toward the parent's combined costs.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Labelled example, illustration, review date, or arithmetic on illustration amounts; arithmetic independently rechecked 2026-12-29."
+      }
+    },
+    {
+      "id": "9670e802b2e3",
+      "value": "19",
+      "context": "In the same illustration, the household's child is under 19, so OHIP covers the child's routine major exam, while the child's glasses still need another source of payment.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/what-ohip-covers",
+      "sourceName": "Ontario: What OHIP covers",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value 19 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "8a7afb7f87c3",
+      "value": "65",
+      "context": "If you are choosing private coverage because you are self-employed or retiring before 65, compare vision benefits alongside dental and drug coverage in the private health and dental insurance guide .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/dental-optical-assistance-seniors",
+      "sourceName": "Alberta: Dental and Optical Assistance for Seniors",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value 65 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "ef85542df492",
+      "value": "19",
+      "context": "OHIP covers routine major eye exams for people 19 and younger, for adults aged 20 and older with certain medical conditions, and for people 65 and older, within limits set by Ontario.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/what-ohip-covers",
+      "sourceName": "Ontario: What OHIP covers",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value 19 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "b88e0c3a3a8b",
+      "value": "20",
+      "context": "OHIP covers routine major eye exams for people 19 and younger, for adults aged 20 and older with certain medical conditions, and for people 65 and older, within limits set by Ontario.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/what-ohip-covers",
+      "sourceName": "Ontario: What OHIP covers",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value 20 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "741806fc2ef7",
+      "value": "65",
+      "context": "OHIP covers routine major eye exams for people 19 and younger, for adults aged 20 and older with certain medical conditions, and for people 65 and older, within limits set by Ontario.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/what-ohip-covers",
+      "sourceName": "Ontario: What OHIP covers",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value 65 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "c17f197ba9c4",
+      "value": "20",
+      "context": "Adults aged 20 to 64 without an eligible condition generally pay for routine exams themselves.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/what-ohip-covers",
+      "sourceName": "Ontario: What OHIP covers",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value 20 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "77b8ef7b7b3b",
+      "value": "64",
+      "context": "Adults aged 20 to 64 without an eligible condition generally pay for routine exams themselves.",
+      "kind": "derived",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/health/health-drug-coverage/msp/bc-residents/benefits/services-not-covered-by-msp",
+      "sourceName": "British Columbia: Services Not Covered by the Medical Services Plan (MSP)",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Derived from official figures on the cited pages; independently rechecked 2026-12-29 for 64."
+      }
+    },
+    {
+      "id": "7242a4944d1d",
+      "value": "19",
+      "context": "Does Alberta cover eye exams for a 19-year-old?",
+      "kind": "derived",
+      "sourceUrl": "https://www.alberta.ca/ahcip-what-is-covered",
+      "sourceName": "Alberta: Health care services covered in Alberta",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Derived from official figures on the cited pages; independently rechecked 2026-12-29 for 19."
+      }
+    },
+    {
+      "id": "7b1ea4a2e8ce",
+      "value": "19",
+      "context": "Alberta's AHCIP does not cover routine eye exams for residents aged 19 to 64.",
+      "kind": "derived",
+      "sourceUrl": "https://www.alberta.ca/ahcip-what-is-covered",
+      "sourceName": "Alberta: Health care services covered in Alberta",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Derived from official figures on the cited pages; independently rechecked 2026-12-29 for 19."
+      }
+    },
+    {
+      "id": "8073cdf5d7d9",
+      "value": "64",
+      "context": "Alberta's AHCIP does not cover routine eye exams for residents aged 19 to 64.",
+      "kind": "derived",
+      "sourceUrl": "https://www.alberta.ca/ahcip-what-is-covered",
+      "sourceName": "Alberta: Health care services covered in Alberta",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Derived from official figures on the cited pages; independently rechecked 2026-12-29 for 64."
+      }
+    },
+    {
+      "id": "f884c75dc6d1",
+      "value": "65",
+      "context": "For people aged 65 and older who do not have an eligible medical condition affecting their eyes, OHIP covers one major eye exam every 18 months and two additional follow-up minor assessments.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/what-ohip-covers",
+      "sourceName": "Ontario: What OHIP covers",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value 65 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "b3a9842ee087",
+      "value": "18",
+      "context": "For people aged 65 and older who do not have an eligible medical condition affecting their eyes, OHIP covers one major eye exam every 18 months and two additional follow-up minor assessments.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/what-ohip-covers",
+      "sourceName": "Ontario: What OHIP covers",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value 18 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    },
+    {
+      "id": "2117cecce766",
+      "value": "$230",
+      "context": "Eligible seniors in Alberta's Dental and Optical Assistance for Seniors programs can receive up to $230 every 3 years toward prescription eyeglasses and certain related items.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.alberta.ca/dental-optical-assistance-seniors",
+      "sourceName": "Alberta: Dental and Optical Assistance for Seniors",
+      "asOf": "2026-12-29",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-29",
+        "verifier": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+        "note": "Value $230 confirmed on cited primary source opened live 2026-12-29; surrounding claim compared with the page text."
+      }
+    }
+  ]
+}
