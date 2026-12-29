@@ -949,11 +949,12 @@ export const realEstateClusterPosts: EstatePost[] = [
     youtubeDuration: 'PT6M20S',
   },
 
-  estatePost(
-    'mortgage-stress-test-canada',
-    'The Mortgage Stress Test Explained (Minimum Qualifying Rate)',
-    'As of September 2026, you qualify at the greater of your contract rate plus 2 percentage points or 5.25%. The floor matters only under 3.25%.',
-    `<div class="container">
+  {
+    ...estatePost(
+      'mortgage-stress-test-canada',
+      'The Mortgage Stress Test Explained (Minimum Qualifying Rate)',
+      'As of September 2026, you qualify at the greater of your contract rate plus 2 percentage points or 5.25%. The floor matters only under 3.25%.',
+      `<div class="container">
 
     <div class="hook">
         As of September 2026, Canada's mortgage stress test uses one qualifying rate: the <span class="highlight">greater of the contract rate plus 2 percentage points, or 5.25%</span>. OSFI sets that minimum for uninsured mortgages at federally regulated lenders. CMHC uses the same rate when it calculates insured debt-service ratios. The 5.25% floor is the binding number only when the contract rate is below 3.25%.
@@ -1076,7 +1077,12 @@ export const realEstateClusterPosts: EstatePost[] = [
     ${footer(published)}
 
 </div>`
-  ),
+    ),
+    youtubeId: 'zSYrGDWxA6k',
+    youtubeTitle: 'The Mortgage Stress Test Costs Buyers More...',
+    youtubeUploadDate: '2026-12-26T07:34:05-05:00',
+    youtubeDuration: 'PT12M26S',
+  },
 
   estatePost(
     'mortgage-prepayment-penalty-ird-canada',
