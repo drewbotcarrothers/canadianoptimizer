@@ -1,0 +1,39 @@
+{
+  "slug": "ei-while-taking-training-canada",
+  "title": "Can You Collect EI While Going to School or Training?",
+  "family": "core",
+  "category": "government-benefits",
+  "subcategory": "employment-insurance",
+  "targetQuery": "collect ei while going to school",
+  "secondaryQueries": [
+    "ei referred training",
+    "ei non-referred training",
+    "taking a course while on ei"
+  ],
+  "infoGain": "A decision table comparing referred and non-referred EI training, with a timeline illustration showing what happens when a course continues after a claimant's remaining benefit weeks run out.",
+  "ebook": "government-benefits-guide",
+  "money": false,
+  "offers": [],
+  "publishDate": "2026-12-29",
+  "videoAngle": "Referred vs non-referred training while collecting EI.",
+  "agentChecks": {
+    "2a": {
+      "pass": true,
+      "by": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+      "on": "2026-12-29",
+      "note": "Opening paragraph and each question H2/FAQ open with a direct answer naming the source and rule or figure."
+    },
+    "4a": {
+      "pass": true,
+      "by": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+      "on": "2026-12-29",
+      "note": "No invented quotes, personal experience, tests, or reviewed-by claims; first-person pronouns appear only in reader-voice scripts and FAQ questions; worked examples are labelled as illustrations and arithmetic verified."
+    },
+    "6a": {
+      "pass": null,
+      "by": "",
+      "on": "",
+      "note": "money pages only: picks by buyer type, one CTA per pick, non-affiliate option shown"
+    }
+  }
+}

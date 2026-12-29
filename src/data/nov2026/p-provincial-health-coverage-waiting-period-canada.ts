@@ -239,6 +239,13 @@ const content = `<div class="container">
 
     <p><strong>Related:</strong> <a href="/blog/benefits-for-newcomers-canada/">Government benefits for newcomers to Canada: what to apply for in year one</a> &middot; <a href="/blog/snowbird-health-coverage-absence-rules-canada/">How long you can leave Canada and keep provincial health coverage</a></p>
 
+    <h2>More in this hub</h2>
+    <ul>
+        <li><a href="/blog/hearing-aid-coverage-canada/">Hearing aid coverage</a></li>
+        <li><a href="/blog/ambulance-fees-canada/">Ambulance fees</a></li>
+        <li><a href="/blog/physiotherapy-massage-coverage-canada/">Physiotherapy and massage coverage</a></li>
+    </ul>
+
     ${batchFooter(D, 'Insurance', disclaimer)}
 
 </div>`;

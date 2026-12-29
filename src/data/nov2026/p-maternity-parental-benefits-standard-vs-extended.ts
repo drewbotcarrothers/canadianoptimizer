@@ -203,6 +203,13 @@ const content = `<div class="container">
 
     <p><strong>Related:</strong> <a href="/blog/t4e-slip-explained-canada/">T4E slip: taxes on EI benefits and repayments</a> &middot; <a href="/blog/ei-sickness-benefits-canada/">EI sickness benefits: eligibility, weeks and how to apply</a> &middot; <a href="/blog/ei-caregiving-benefits-canada/">EI caregiving benefits: compassionate care vs family caregiver</a> &middot; <a href="/blog/ei-working-while-on-claim-canada/">Working while on EI: how earnings reduce your benefits</a> &middot; <a href="/blog/record-of-employment-roe-canada/">Record of employment: what it is and what to do if it is wrong</a> &middot; <a href="/blog/ei-overpayment-benefit-repayment-canada/">EI overpayments and the benefit repayment: what you may owe</a> &middot; <a href="/blog/maternity-parental-job-protected-leave-canada/">Job-protected maternity and parental leave</a></p>
 
+    <h2>More in this hub</h2>
+    <ul>
+        <li><a href="/blog/ei-biweekly-reports-canada/">EI biweekly reports</a></li>
+        <li><a href="/blog/ei-outside-canada-travel/">EI while travelling outside Canada</a></li>
+        <li><a href="/blog/combining-ei-benefits-canada/">Combining EI benefits</a></li>
+    </ul>
+
     ${batchFooter(D, 'Government Benefits', disclaimer)}
 
 </div>`;

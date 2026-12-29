@@ -1,0 +1,39 @@
+{
+  "slug": "ambulance-fees-canada",
+  "title": "Ambulance Fees in Canada: What You Pay by Province",
+  "family": "core",
+  "category": "insurance",
+  "subcategory": "health-dental",
+  "targetQuery": "ambulance fees canada",
+  "secondaryQueries": [
+    "is an ambulance free in canada",
+    "alberta ambulance cost",
+    "bc ambulance fees"
+  ],
+  "infoGain": "A comparison of published British Columbia and Alberta ambulance fees for transported and non-transported patients, residents and non-residents, followed by a checklist for handling the invoice.",
+  "ebook": "insurance-guide",
+  "money": false,
+  "offers": [],
+  "publishDate": "2026-12-29",
+  "videoAngle": "How much an ambulance costs in B.C., Alberta and Ontario.",
+  "agentChecks": {
+    "2a": {
+      "pass": true,
+      "by": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+      "on": "2026-12-29",
+      "note": "Opening paragraph and each question H2/FAQ open with a direct answer naming the source and rule or figure."
+    },
+    "4a": {
+      "pass": true,
+      "by": "fresh source checker 2026-12-29 (separate agent, not the writer)",
+      "on": "2026-12-29",
+      "note": "No invented quotes, personal experience, tests, or reviewed-by claims; first-person pronouns appear only in reader-voice scripts and FAQ questions; worked examples are labelled as illustrations and arithmetic verified."
+    },
+    "6a": {
+      "pass": null,
+      "by": "",
+      "on": "",
+      "note": "money pages only: picks by buyer type, one CTA per pick, non-affiliate option shown"
+    }
+  }
+}

@@ -182,6 +182,13 @@ const content = `<div class="container">
         <a href="/ebooks/insurance-guide/" class="cta-button">See the Insurance Guide</a>
     </div>
 
+    <h2>More in this hub</h2>
+    <ul>
+        <li><a href="/blog/vision-care-coverage-canada/">Vision care coverage</a></li>
+        <li><a href="/blog/ambulance-fees-canada/">Ambulance fees</a></li>
+        <li><a href="/blog/health-spending-account-canada/">Health spending accounts</a></li>
+    </ul>
+
     ${batchFooter(D, 'Insurance', disclaimer)}
 
 </div>`;
